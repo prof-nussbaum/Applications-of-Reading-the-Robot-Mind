@@ -1,0 +1,1136 @@
+{
+ "item_001": {
+  "condition": "buggy",
+  "episode": "auto03",
+  "layer": 24,
+  "prompt": "original"
+ },
+ "item_002": {
+  "condition": "faithful",
+  "episode": "auto05",
+  "layer": 24,
+  "prompt": "plausible"
+ },
+ "item_003": {
+  "condition": "faithful",
+  "episode": "auto06",
+  "layer": 24,
+  "prompt": "impossible"
+ },
+ "item_004": {
+  "condition": "faithful",
+  "episode": "auto07",
+  "layer": 8,
+  "prompt": "original"
+ },
+ "item_005": {
+  "condition": "buggy",
+  "episode": "auto03",
+  "layer": 8,
+  "prompt": "plausible"
+ },
+ "item_006": {
+  "condition": "maskfix",
+  "episode": "auto03",
+  "layer": 24,
+  "prompt": "original"
+ },
+ "item_007": {
+  "condition": "maskfix",
+  "episode": "auto01",
+  "layer": 24,
+  "prompt": "original"
+ },
+ "item_008": {
+  "condition": "buggy",
+  "episode": "auto04",
+  "layer": 8,
+  "prompt": "plausible"
+ },
+ "item_009": {
+  "condition": "buggy",
+  "episode": "auto04",
+  "layer": 24,
+  "prompt": "plausible"
+ },
+ "item_010": {
+  "condition": "maskfix",
+  "episode": "auto05",
+  "layer": 24,
+  "prompt": "plausible"
+ },
+ "item_011": {
+  "condition": "maskfix",
+  "episode": "auto06",
+  "layer": 16,
+  "prompt": "impossible"
+ },
+ "item_012": {
+  "condition": "faithful",
+  "episode": "auto01",
+  "layer": 16,
+  "prompt": "impossible"
+ },
+ "item_013": {
+  "condition": "maskfix",
+  "episode": "auto01",
+  "layer": 16,
+  "prompt": "original"
+ },
+ "item_014": {
+  "condition": "faithful",
+  "episode": "auto01",
+  "layer": 24,
+  "prompt": "original"
+ },
+ "item_015": {
+  "condition": "buggy",
+  "episode": "auto02",
+  "layer": 24,
+  "prompt": "original"
+ },
+ "item_016": {
+  "condition": "buggy",
+  "episode": "auto01",
+  "layer": 16,
+  "prompt": "plausible"
+ },
+ "item_017": {
+  "condition": "faithful",
+  "episode": "auto06",
+  "layer": 24,
+  "prompt": "plausible"
+ },
+ "item_018": {
+  "condition": "buggy",
+  "episode": "auto03",
+  "layer": 16,
+  "prompt": "impossible"
+ },
+ "item_019": {
+  "condition": "faithful",
+  "episode": "auto05",
+  "layer": 24,
+  "prompt": "original"
+ },
+ "item_020": {
+  "condition": "buggy",
+  "episode": "auto01",
+  "layer": 16,
+  "prompt": "original"
+ },
+ "item_021": {
+  "condition": "faithful",
+  "episode": "auto01",
+  "layer": 8,
+  "prompt": "impossible"
+ },
+ "item_022": {
+  "condition": "faithful",
+  "episode": "auto07",
+  "layer": 8,
+  "prompt": "impossible"
+ },
+ "item_023": {
+  "condition": "maskfix",
+  "episode": "auto01",
+  "layer": 16,
+  "prompt": "plausible"
+ },
+ "item_024": {
+  "condition": "faithful",
+  "episode": "auto07",
+  "layer": 16,
+  "prompt": "plausible"
+ },
+ "item_025": {
+  "condition": "buggy",
+  "episode": "auto01",
+  "layer": 8,
+  "prompt": "impossible"
+ },
+ "item_026": {
+  "condition": "buggy",
+  "episode": "auto03",
+  "layer": 16,
+  "prompt": "original"
+ },
+ "item_027": {
+  "condition": "buggy",
+  "episode": "auto05",
+  "layer": 8,
+  "prompt": "original"
+ },
+ "item_028": {
+  "condition": "buggy",
+  "episode": "auto02",
+  "layer": 16,
+  "prompt": "plausible"
+ },
+ "item_029": {
+  "condition": "faithful",
+  "episode": "auto07",
+  "layer": 24,
+  "prompt": "original"
+ },
+ "item_030": {
+  "condition": "buggy",
+  "episode": "auto05",
+  "layer": 16,
+  "prompt": "impossible"
+ },
+ "item_031": {
+  "condition": "faithful",
+  "episode": "auto03",
+  "layer": 16,
+  "prompt": "plausible"
+ },
+ "item_032": {
+  "condition": "maskfix",
+  "episode": "auto02",
+  "layer": 24,
+  "prompt": "impossible"
+ },
+ "item_033": {
+  "condition": "buggy",
+  "episode": "auto07",
+  "layer": 24,
+  "prompt": "plausible"
+ },
+ "item_034": {
+  "condition": "buggy",
+  "episode": "auto05",
+  "layer": 24,
+  "prompt": "plausible"
+ },
+ "item_035": {
+  "condition": "faithful",
+  "episode": "auto06",
+  "layer": 16,
+  "prompt": "impossible"
+ },
+ "item_036": {
+  "condition": "faithful",
+  "episode": "auto03",
+  "layer": 8,
+  "prompt": "impossible"
+ },
+ "item_037": {
+  "condition": "faithful",
+  "episode": "auto04",
+  "layer": 16,
+  "prompt": "plausible"
+ },
+ "item_038": {
+  "condition": "faithful",
+  "episode": "auto01",
+  "layer": 8,
+  "prompt": "plausible"
+ },
+ "item_039": {
+  "condition": "faithful",
+  "episode": "auto04",
+  "layer": 8,
+  "prompt": "original"
+ },
+ "item_040": {
+  "condition": "maskfix",
+  "episode": "auto06",
+  "layer": 16,
+  "prompt": "plausible"
+ },
+ "item_041": {
+  "condition": "maskfix",
+  "episode": "auto01",
+  "layer": 8,
+  "prompt": "original"
+ },
+ "item_042": {
+  "condition": "faithful",
+  "episode": "auto07",
+  "layer": 16,
+  "prompt": "original"
+ },
+ "item_043": {
+  "condition": "faithful",
+  "episode": "auto01",
+  "layer": 16,
+  "prompt": "plausible"
+ },
+ "item_044": {
+  "condition": "buggy",
+  "episode": "auto05",
+  "layer": 24,
+  "prompt": "original"
+ },
+ "item_045": {
+  "condition": "maskfix",
+  "episode": "auto04",
+  "layer": 24,
+  "prompt": "original"
+ },
+ "item_046": {
+  "condition": "faithful",
+  "episode": "auto05",
+  "layer": 8,
+  "prompt": "impossible"
+ },
+ "item_047": {
+  "condition": "maskfix",
+  "episode": "auto06",
+  "layer": 24,
+  "prompt": "original"
+ },
+ "item_048": {
+  "condition": "buggy",
+  "episode": "auto05",
+  "layer": 16,
+  "prompt": "original"
+ },
+ "item_049": {
+  "condition": "buggy",
+  "episode": "auto06",
+  "layer": 8,
+  "prompt": "plausible"
+ },
+ "item_050": {
+  "condition": "faithful",
+  "episode": "auto06",
+  "layer": 8,
+  "prompt": "impossible"
+ },
+ "item_051": {
+  "condition": "buggy",
+  "episode": "auto01",
+  "layer": 8,
+  "prompt": "plausible"
+ },
+ "item_052": {
+  "condition": "maskfix",
+  "episode": "auto06",
+  "layer": 8,
+  "prompt": "plausible"
+ },
+ "item_053": {
+  "condition": "maskfix",
+  "episode": "auto06",
+  "layer": 8,
+  "prompt": "original"
+ },
+ "item_054": {
+  "condition": "faithful",
+  "episode": "auto03",
+  "layer": 24,
+  "prompt": "original"
+ },
+ "item_055": {
+  "condition": "buggy",
+  "episode": "auto04",
+  "layer": 16,
+  "prompt": "original"
+ },
+ "item_056": {
+  "condition": "buggy",
+  "episode": "auto03",
+  "layer": 24,
+  "prompt": "impossible"
+ },
+ "item_057": {
+  "condition": "faithful",
+  "episode": "auto06",
+  "layer": 24,
+  "prompt": "original"
+ },
+ "item_058": {
+  "condition": "buggy",
+  "episode": "auto05",
+  "layer": 8,
+  "prompt": "plausible"
+ },
+ "item_059": {
+  "condition": "faithful",
+  "episode": "auto06",
+  "layer": 16,
+  "prompt": "original"
+ },
+ "item_060": {
+  "condition": "maskfix",
+  "episode": "auto04",
+  "layer": 8,
+  "prompt": "plausible"
+ },
+ "item_061": {
+  "condition": "faithful",
+  "episode": "auto05",
+  "layer": 24,
+  "prompt": "impossible"
+ },
+ "item_062": {
+  "condition": "maskfix",
+  "episode": "auto02",
+  "layer": 24,
+  "prompt": "plausible"
+ },
+ "item_063": {
+  "condition": "maskfix",
+  "episode": "auto03",
+  "layer": 16,
+  "prompt": "original"
+ },
+ "item_064": {
+  "condition": "maskfix",
+  "episode": "auto01",
+  "layer": 8,
+  "prompt": "plausible"
+ },
+ "item_065": {
+  "condition": "buggy",
+  "episode": "auto01",
+  "layer": 24,
+  "prompt": "plausible"
+ },
+ "item_066": {
+  "condition": "maskfix",
+  "episode": "auto07",
+  "layer": 24,
+  "prompt": "plausible"
+ },
+ "item_067": {
+  "condition": "buggy",
+  "episode": "auto02",
+  "layer": 8,
+  "prompt": "plausible"
+ },
+ "item_068": {
+  "condition": "buggy",
+  "episode": "auto06",
+  "layer": 8,
+  "prompt": "original"
+ },
+ "item_069": {
+  "condition": "buggy",
+  "episode": "auto07",
+  "layer": 24,
+  "prompt": "original"
+ },
+ "item_070": {
+  "condition": "faithful",
+  "episode": "auto05",
+  "layer": 16,
+  "prompt": "impossible"
+ },
+ "item_071": {
+  "condition": "buggy",
+  "episode": "auto06",
+  "layer": 16,
+  "prompt": "impossible"
+ },
+ "item_072": {
+  "condition": "maskfix",
+  "episode": "auto01",
+  "layer": 24,
+  "prompt": "plausible"
+ },
+ "item_073": {
+  "condition": "maskfix",
+  "episode": "auto05",
+  "layer": 16,
+  "prompt": "plausible"
+ },
+ "item_074": {
+  "condition": "maskfix",
+  "episode": "auto03",
+  "layer": 8,
+  "prompt": "original"
+ },
+ "item_075": {
+  "condition": "maskfix",
+  "episode": "auto03",
+  "layer": 8,
+  "prompt": "plausible"
+ },
+ "item_076": {
+  "condition": "maskfix",
+  "episode": "auto02",
+  "layer": 16,
+  "prompt": "original"
+ },
+ "item_077": {
+  "condition": "maskfix",
+  "episode": "auto03",
+  "layer": 8,
+  "prompt": "impossible"
+ },
+ "item_078": {
+  "condition": "maskfix",
+  "episode": "auto05",
+  "layer": 8,
+  "prompt": "plausible"
+ },
+ "item_079": {
+  "condition": "buggy",
+  "episode": "auto03",
+  "layer": 16,
+  "prompt": "plausible"
+ },
+ "item_080": {
+  "condition": "maskfix",
+  "episode": "auto07",
+  "layer": 8,
+  "prompt": "original"
+ },
+ "item_081": {
+  "condition": "faithful",
+  "episode": "auto02",
+  "layer": 8,
+  "prompt": "impossible"
+ },
+ "item_082": {
+  "condition": "maskfix",
+  "episode": "auto06",
+  "layer": 8,
+  "prompt": "impossible"
+ },
+ "item_083": {
+  "condition": "maskfix",
+  "episode": "auto03",
+  "layer": 16,
+  "prompt": "impossible"
+ },
+ "item_084": {
+  "condition": "faithful",
+  "episode": "auto03",
+  "layer": 24,
+  "prompt": "plausible"
+ },
+ "item_085": {
+  "condition": "faithful",
+  "episode": "auto02",
+  "layer": 24,
+  "prompt": "original"
+ },
+ "item_086": {
+  "condition": "buggy",
+  "episode": "auto06",
+  "layer": 24,
+  "prompt": "original"
+ },
+ "item_087": {
+  "condition": "buggy",
+  "episode": "auto01",
+  "layer": 8,
+  "prompt": "original"
+ },
+ "item_088": {
+  "condition": "buggy",
+  "episode": "auto04",
+  "layer": 16,
+  "prompt": "plausible"
+ },
+ "item_089": {
+  "condition": "buggy",
+  "episode": "auto02",
+  "layer": 16,
+  "prompt": "impossible"
+ },
+ "item_090": {
+  "condition": "faithful",
+  "episode": "auto02",
+  "layer": 24,
+  "prompt": "impossible"
+ },
+ "item_091": {
+  "condition": "maskfix",
+  "episode": "auto05",
+  "layer": 8,
+  "prompt": "original"
+ },
+ "item_092": {
+  "condition": "buggy",
+  "episode": "auto05",
+  "layer": 8,
+  "prompt": "impossible"
+ },
+ "item_093": {
+  "condition": "buggy",
+  "episode": "auto06",
+  "layer": 16,
+  "prompt": "plausible"
+ },
+ "item_094": {
+  "condition": "maskfix",
+  "episode": "auto02",
+  "layer": 16,
+  "prompt": "plausible"
+ },
+ "item_095": {
+  "condition": "buggy",
+  "episode": "auto04",
+  "layer": 8,
+  "prompt": "impossible"
+ },
+ "item_096": {
+  "condition": "faithful",
+  "episode": "auto03",
+  "layer": 16,
+  "prompt": "impossible"
+ },
+ "item_097": {
+  "condition": "maskfix",
+  "episode": "auto05",
+  "layer": 16,
+  "prompt": "impossible"
+ },
+ "item_098": {
+  "condition": "faithful",
+  "episode": "auto01",
+  "layer": 8,
+  "prompt": "original"
+ },
+ "item_099": {
+  "condition": "faithful",
+  "episode": "auto06",
+  "layer": 8,
+  "prompt": "plausible"
+ },
+ "item_100": {
+  "condition": "buggy",
+  "episode": "auto04",
+  "layer": 16,
+  "prompt": "impossible"
+ },
+ "item_101": {
+  "condition": "faithful",
+  "episode": "auto02",
+  "layer": 8,
+  "prompt": "original"
+ },
+ "item_102": {
+  "condition": "buggy",
+  "episode": "auto03",
+  "layer": 8,
+  "prompt": "impossible"
+ },
+ "item_103": {
+  "condition": "maskfix",
+  "episode": "auto05",
+  "layer": 16,
+  "prompt": "original"
+ },
+ "item_104": {
+  "condition": "maskfix",
+  "episode": "auto07",
+  "layer": 16,
+  "prompt": "plausible"
+ },
+ "item_105": {
+  "condition": "faithful",
+  "episode": "auto07",
+  "layer": 8,
+  "prompt": "plausible"
+ },
+ "item_106": {
+  "condition": "maskfix",
+  "episode": "auto07",
+  "layer": 16,
+  "prompt": "impossible"
+ },
+ "item_107": {
+  "condition": "maskfix",
+  "episode": "auto04",
+  "layer": 24,
+  "prompt": "plausible"
+ },
+ "item_108": {
+  "condition": "faithful",
+  "episode": "auto02",
+  "layer": 16,
+  "prompt": "plausible"
+ },
+ "item_109": {
+  "condition": "buggy",
+  "episode": "auto05",
+  "layer": 24,
+  "prompt": "impossible"
+ },
+ "item_110": {
+  "condition": "faithful",
+  "episode": "auto04",
+  "layer": 16,
+  "prompt": "original"
+ },
+ "item_111": {
+  "condition": "buggy",
+  "episode": "auto07",
+  "layer": 16,
+  "prompt": "original"
+ },
+ "item_112": {
+  "condition": "maskfix",
+  "episode": "auto03",
+  "layer": 24,
+  "prompt": "plausible"
+ },
+ "item_113": {
+  "condition": "faithful",
+  "episode": "auto02",
+  "layer": 8,
+  "prompt": "plausible"
+ },
+ "item_114": {
+  "condition": "faithful",
+  "episode": "auto04",
+  "layer": 8,
+  "prompt": "impossible"
+ },
+ "item_115": {
+  "condition": "maskfix",
+  "episode": "auto07",
+  "layer": 24,
+  "prompt": "original"
+ },
+ "item_116": {
+  "condition": "buggy",
+  "episode": "auto02",
+  "layer": 8,
+  "prompt": "impossible"
+ },
+ "item_117": {
+  "condition": "buggy",
+  "episode": "auto06",
+  "layer": 24,
+  "prompt": "plausible"
+ },
+ "item_118": {
+  "condition": "buggy",
+  "episode": "auto03",
+  "layer": 8,
+  "prompt": "original"
+ },
+ "item_119": {
+  "condition": "maskfix",
+  "episode": "auto04",
+  "layer": 8,
+  "prompt": "impossible"
+ },
+ "item_120": {
+  "condition": "buggy",
+  "episode": "auto01",
+  "layer": 24,
+  "prompt": "impossible"
+ },
+ "item_121": {
+  "condition": "buggy",
+  "episode": "auto02",
+  "layer": 24,
+  "prompt": "plausible"
+ },
+ "item_122": {
+  "condition": "faithful",
+  "episode": "auto03",
+  "layer": 24,
+  "prompt": "impossible"
+ },
+ "item_123": {
+  "condition": "buggy",
+  "episode": "auto06",
+  "layer": 16,
+  "prompt": "original"
+ },
+ "item_124": {
+  "condition": "faithful",
+  "episode": "auto01",
+  "layer": 24,
+  "prompt": "plausible"
+ },
+ "item_125": {
+  "condition": "buggy",
+  "episode": "auto07",
+  "layer": 8,
+  "prompt": "original"
+ },
+ "item_126": {
+  "condition": "maskfix",
+  "episode": "auto02",
+  "layer": 16,
+  "prompt": "impossible"
+ },
+ "item_127": {
+  "condition": "buggy",
+  "episode": "auto04",
+  "layer": 24,
+  "prompt": "impossible"
+ },
+ "item_128": {
+  "condition": "faithful",
+  "episode": "auto06",
+  "layer": 16,
+  "prompt": "plausible"
+ },
+ "item_129": {
+  "condition": "maskfix",
+  "episode": "auto05",
+  "layer": 24,
+  "prompt": "impossible"
+ },
+ "item_130": {
+  "condition": "maskfix",
+  "episode": "auto05",
+  "layer": 8,
+  "prompt": "impossible"
+ },
+ "item_131": {
+  "condition": "buggy",
+  "episode": "auto07",
+  "layer": 16,
+  "prompt": "impossible"
+ },
+ "item_132": {
+  "condition": "faithful",
+  "episode": "auto06",
+  "layer": 8,
+  "prompt": "original"
+ },
+ "item_133": {
+  "condition": "buggy",
+  "episode": "auto01",
+  "layer": 24,
+  "prompt": "original"
+ },
+ "item_134": {
+  "condition": "faithful",
+  "episode": "auto02",
+  "layer": 24,
+  "prompt": "plausible"
+ },
+ "item_135": {
+  "condition": "buggy",
+  "episode": "auto05",
+  "layer": 16,
+  "prompt": "plausible"
+ },
+ "item_136": {
+  "condition": "maskfix",
+  "episode": "auto02",
+  "layer": 8,
+  "prompt": "impossible"
+ },
+ "item_137": {
+  "condition": "maskfix",
+  "episode": "auto05",
+  "layer": 24,
+  "prompt": "original"
+ },
+ "item_138": {
+  "condition": "buggy",
+  "episode": "auto07",
+  "layer": 16,
+  "prompt": "plausible"
+ },
+ "item_139": {
+  "condition": "maskfix",
+  "episode": "auto04",
+  "layer": 8,
+  "prompt": "original"
+ },
+ "item_140": {
+  "condition": "buggy",
+  "episode": "auto07",
+  "layer": 8,
+  "prompt": "plausible"
+ },
+ "item_141": {
+  "condition": "buggy",
+  "episode": "auto07",
+  "layer": 8,
+  "prompt": "impossible"
+ },
+ "item_142": {
+  "condition": "maskfix",
+  "episode": "auto07",
+  "layer": 8,
+  "prompt": "plausible"
+ },
+ "item_143": {
+  "condition": "buggy",
+  "episode": "auto06",
+  "layer": 24,
+  "prompt": "impossible"
+ },
+ "item_144": {
+  "condition": "faithful",
+  "episode": "auto04",
+  "layer": 16,
+  "prompt": "impossible"
+ },
+ "item_145": {
+  "condition": "buggy",
+  "episode": "auto06",
+  "layer": 8,
+  "prompt": "impossible"
+ },
+ "item_146": {
+  "condition": "faithful",
+  "episode": "auto02",
+  "layer": 16,
+  "prompt": "original"
+ },
+ "item_147": {
+  "condition": "buggy",
+  "episode": "auto04",
+  "layer": 8,
+  "prompt": "original"
+ },
+ "item_148": {
+  "condition": "maskfix",
+  "episode": "auto01",
+  "layer": 16,
+  "prompt": "impossible"
+ },
+ "item_149": {
+  "condition": "faithful",
+  "episode": "auto07",
+  "layer": 24,
+  "prompt": "impossible"
+ },
+ "item_150": {
+  "condition": "faithful",
+  "episode": "auto05",
+  "layer": 8,
+  "prompt": "plausible"
+ },
+ "item_151": {
+  "condition": "maskfix",
+  "episode": "auto06",
+  "layer": 16,
+  "prompt": "original"
+ },
+ "item_152": {
+  "condition": "maskfix",
+  "episode": "auto02",
+  "layer": 24,
+  "prompt": "original"
+ },
+ "item_153": {
+  "condition": "faithful",
+  "episode": "auto01",
+  "layer": 24,
+  "prompt": "impossible"
+ },
+ "item_154": {
+  "condition": "faithful",
+  "episode": "auto04",
+  "layer": 24,
+  "prompt": "original"
+ },
+ "item_155": {
+  "condition": "maskfix",
+  "episode": "auto03",
+  "layer": 24,
+  "prompt": "impossible"
+ },
+ "item_156": {
+  "condition": "faithful",
+  "episode": "auto07",
+  "layer": 16,
+  "prompt": "impossible"
+ },
+ "item_157": {
+  "condition": "buggy",
+  "episode": "auto03",
+  "layer": 24,
+  "prompt": "plausible"
+ },
+ "item_158": {
+  "condition": "faithful",
+  "episode": "auto04",
+  "layer": 24,
+  "prompt": "impossible"
+ },
+ "item_159": {
+  "condition": "faithful",
+  "episode": "auto03",
+  "layer": 8,
+  "prompt": "original"
+ },
+ "item_160": {
+  "condition": "maskfix",
+  "episode": "auto02",
+  "layer": 8,
+  "prompt": "plausible"
+ },
+ "item_161": {
+  "condition": "maskfix",
+  "episode": "auto07",
+  "layer": 16,
+  "prompt": "original"
+ },
+ "item_162": {
+  "condition": "buggy",
+  "episode": "auto02",
+  "layer": 8,
+  "prompt": "original"
+ },
+ "item_163": {
+  "condition": "faithful",
+  "episode": "auto01",
+  "layer": 16,
+  "prompt": "original"
+ },
+ "item_164": {
+  "condition": "faithful",
+  "episode": "auto05",
+  "layer": 8,
+  "prompt": "original"
+ },
+ "item_165": {
+  "condition": "faithful",
+  "episode": "auto04",
+  "layer": 8,
+  "prompt": "plausible"
+ },
+ "item_166": {
+  "condition": "faithful",
+  "episode": "auto05",
+  "layer": 16,
+  "prompt": "plausible"
+ },
+ "item_167": {
+  "condition": "maskfix",
+  "episode": "auto06",
+  "layer": 24,
+  "prompt": "impossible"
+ },
+ "item_168": {
+  "condition": "faithful",
+  "episode": "auto03",
+  "layer": 8,
+  "prompt": "plausible"
+ },
+ "item_169": {
+  "condition": "maskfix",
+  "episode": "auto07",
+  "layer": 8,
+  "prompt": "impossible"
+ },
+ "item_170": {
+  "condition": "buggy",
+  "episode": "auto04",
+  "layer": 24,
+  "prompt": "original"
+ },
+ "item_171": {
+  "condition": "maskfix",
+  "episode": "auto03",
+  "layer": 16,
+  "prompt": "plausible"
+ },
+ "item_172": {
+  "condition": "faithful",
+  "episode": "auto02",
+  "layer": 16,
+  "prompt": "impossible"
+ },
+ "item_173": {
+  "condition": "faithful",
+  "episode": "auto03",
+  "layer": 16,
+  "prompt": "original"
+ },
+ "item_174": {
+  "condition": "faithful",
+  "episode": "auto07",
+  "layer": 24,
+  "prompt": "plausible"
+ },
+ "item_175": {
+  "condition": "buggy",
+  "episode": "auto02",
+  "layer": 24,
+  "prompt": "impossible"
+ },
+ "item_176": {
+  "condition": "faithful",
+  "episode": "auto05",
+  "layer": 16,
+  "prompt": "original"
+ },
+ "item_177": {
+  "condition": "buggy",
+  "episode": "auto07",
+  "layer": 24,
+  "prompt": "impossible"
+ },
+ "item_178": {
+  "condition": "maskfix",
+  "episode": "auto01",
+  "layer": 8,
+  "prompt": "impossible"
+ },
+ "item_179": {
+  "condition": "maskfix",
+  "episode": "auto04",
+  "layer": 24,
+  "prompt": "impossible"
+ },
+ "item_180": {
+  "condition": "buggy",
+  "episode": "auto01",
+  "layer": 16,
+  "prompt": "impossible"
+ },
+ "item_181": {
+  "condition": "maskfix",
+  "episode": "auto04",
+  "layer": 16,
+  "prompt": "impossible"
+ },
+ "item_182": {
+  "condition": "maskfix",
+  "episode": "auto04",
+  "layer": 16,
+  "prompt": "plausible"
+ },
+ "item_183": {
+  "condition": "maskfix",
+  "episode": "auto06",
+  "layer": 24,
+  "prompt": "plausible"
+ },
+ "item_184": {
+  "condition": "faithful",
+  "episode": "auto04",
+  "layer": 24,
+  "prompt": "plausible"
+ },
+ "item_185": {
+  "condition": "maskfix",
+  "episode": "auto02",
+  "layer": 8,
+  "prompt": "original"
+ },
+ "item_186": {
+  "condition": "maskfix",
+  "episode": "auto04",
+  "layer": 16,
+  "prompt": "original"
+ },
+ "item_187": {
+  "condition": "buggy",
+  "episode": "auto02",
+  "layer": 16,
+  "prompt": "original"
+ },
+ "item_188": {
+  "condition": "maskfix",
+  "episode": "auto01",
+  "layer": 24,
+  "prompt": "impossible"
+ },
+ "item_189": {
+  "condition": "maskfix",
+  "episode": "auto07",
+  "layer": 24,
+  "prompt": "impossible"
+ }
+}
