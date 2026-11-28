@@ -30,6 +30,14 @@ Paul could not tell where the objects are in 20 of 63, against 8 of
 63 for maskfix — the same ordering as the automatic numbers
 (same-place 70% faithful vs 92% maskfix; mse 1,292 vs 166).
 
+Exploratory (not pre-registered; a hypothesis for a later confirmation
+run, not a finding): faithful scenes called right by layer — layer 8
+17/21, layer 16 7/21, layer 24 19/21 — and the automatic same_place on
+the reference pool dips the same way (0.70, 0.57, 0.84). The reference
+pool was maskfix (zero body vector), so the faithful scenes differ
+from it by the real body vector, and that difference is most visible
+at mid depth and mostly gone by layer 24. Seven scenes per layer.
+
 ## What this means for the note
 
 Automatic bars from the locked protocol: A1 PASSED (mse AUROC 1.000,
