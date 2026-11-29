@@ -2,8 +2,8 @@
 
 *Verified by Francis, 2026-11-26, figure by figure against the
 committed records; two corrections made in Case 2. Case 1's "open"
-paragraph and Case 2's reading-test sentence are placeholders to
-update when those results exist.*
+paragraph is a placeholder to update when that result exists; Case 2's
+reading-test sentence was replaced 2026-11-29 with the scored result.*
 
 ## What you are looking at
 
@@ -72,6 +72,8 @@ recreated each against a known-good pool.
 | Faithful | 1,292 | 70% |
 | Faulty | 6,490 | 0.3% |
 
+The reference pool was built with the partly fixed pipeline, which feeds the model a zero body vector. The faithful pipeline feeds the real one, so its scenes differ from the reference, and their recreations show that difference.
+
 **What it means.** A faulty pipeline produces recreations that an expert would not
 recognise as the scene. The fault is visible in the expert's own format.
 
@@ -79,8 +81,7 @@ recognise as the scene. The fault is visible in the expert's own format.
 the committed analysis (faulty against partly fixed, on the reference pool), a simple
 statistic of the activations separates the two just as well as the reconstruction:
 mean_shift at AUROC 1.000 and h_norm at 0.999 pooled (1.000 at every layer). And the automatic score did not cleanly separate "partly fixed" from
-"faithful" (0.975 against a bar we set in advance and missed). Whether a human reader
-does better is the reading test in progress; this section is updated when it is scored.
+"faithful" (0.975 against a bar we set in advance and missed). A blind reader scored 0.79 against a pass mark of 0.80 set in advance: close, but not over it, and not better than the two statistics.
 
 ## Case 3. "The recreation looks informative. Is it?" (a negative)
 
