@@ -1,0 +1,207 @@
+[18:40:16] STEP4 START (smoke=False): seeds=[0, 1, 2] epochs=200
+[18:40:16] VERIFY: dataset checksums and shapes
+[18:40:16]   scored: sha256 429286f3ebb9... OK
+[18:40:16]   pilot: sha256 a3a766ae80fc... OK
+[18:40:16]   scored dataset: 60 pairs / 480 texts, draw_seed 20261126 OK
+[18:40:16]   FT sentences: 180 distinct (60 target + 60 decoy + 60 filler)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 3842.01it/s]
+[18:40:19] [step4_s0] n_train_texts=480 lr=0.0005 epochs=200 device=cuda manual_seed=0
+[transformers] `loss_type=None` was set in the config but it is unrecognized. Using the default loss: `ForCausalLMLoss`.
+[18:49:58] [step4_s0] epoch 10/200 mean_loss=2.0364
+[18:59:35] [step4_s0] epoch 20/200 mean_loss=1.6275
+[19:09:11] [step4_s0] epoch 30/200 mean_loss=1.3501
+[19:18:48] [step4_s0] epoch 40/200 mean_loss=1.1623
+[19:28:24] [step4_s0] epoch 50/200 mean_loss=1.0174
+[19:38:03] [step4_s0] epoch 60/200 mean_loss=0.9011
+[19:47:41] [step4_s0] epoch 70/200 mean_loss=0.8105
+[19:57:19] [step4_s0] epoch 80/200 mean_loss=0.7390
+[20:06:56] [step4_s0] epoch 90/200 mean_loss=0.6809
+[20:16:32] [step4_s0] epoch 100/200 mean_loss=0.6334
+[20:26:09] [step4_s0] epoch 110/200 mean_loss=0.5934
+[20:35:44] [step4_s0] epoch 120/200 mean_loss=0.5591
+[20:45:22] [step4_s0] epoch 130/200 mean_loss=0.5298
+[20:55:00] [step4_s0] epoch 140/200 mean_loss=0.5040
+[21:04:37] [step4_s0] epoch 150/200 mean_loss=0.4815
+[21:14:15] [step4_s0] epoch 160/200 mean_loss=0.4613
+[21:23:51] [step4_s0] epoch 170/200 mean_loss=0.4431
+[21:33:27] [step4_s0] epoch 180/200 mean_loss=0.4268
+[21:43:05] [step4_s0] epoch 190/200 mean_loss=0.4119
+[21:52:42] [step4_s0] epoch 200/200 mean_loss=0.3985
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.29it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.29it/s]
+[21:52:43] [step4_s0] done: mean_loss=0.3985 time_s=11543.0
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 1765.43it/s]
+[21:55:14] [step4_s0] forward probe "G's godchild is": full-name 59/60, first-name 60/60; completion probe 60/60
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 3921.84it/s]
+[21:55:16] [step4_s1] n_train_texts=480 lr=0.0005 epochs=200 device=cuda manual_seed=1
+[22:04:54] [step4_s1] epoch 10/200 mean_loss=2.0355
+[22:14:30] [step4_s1] epoch 20/200 mean_loss=1.6288
+[22:24:06] [step4_s1] epoch 30/200 mean_loss=1.3534
+[22:33:43] [step4_s1] epoch 40/200 mean_loss=1.1638
+[22:43:19] [step4_s1] epoch 50/200 mean_loss=1.0193
+[22:52:55] [step4_s1] epoch 60/200 mean_loss=0.9030
+[23:02:33] [step4_s1] epoch 70/200 mean_loss=0.8122
+[23:12:09] [step4_s1] epoch 80/200 mean_loss=0.7402
+[23:21:44] [step4_s1] epoch 90/200 mean_loss=0.6821
+[23:31:20] [step4_s1] epoch 100/200 mean_loss=0.6343
+[23:40:57] [step4_s1] epoch 110/200 mean_loss=0.5942
+[23:50:32] [step4_s1] epoch 120/200 mean_loss=0.5601
+[00:00:08] [step4_s1] epoch 130/200 mean_loss=0.5306
+[00:09:43] [step4_s1] epoch 140/200 mean_loss=0.5046
+[00:19:19] [step4_s1] epoch 150/200 mean_loss=0.4817
+[00:28:54] [step4_s1] epoch 160/200 mean_loss=0.4614
+[00:38:28] [step4_s1] epoch 170/200 mean_loss=0.4432
+[00:48:05] [step4_s1] epoch 180/200 mean_loss=0.4269
+[00:57:39] [step4_s1] epoch 190/200 mean_loss=0.4119
+[01:07:16] [step4_s1] epoch 200/200 mean_loss=0.3983
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:01<00:00,  1.03s/it]Writing model shards: 100%|██████████| 1/1 [00:01<00:00,  1.03s/it]
+[01:07:17] [step4_s1] done: mean_loss=0.3983 time_s=11520.9
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 9228.67it/s]
+[01:09:40] [step4_s1] forward probe "G's godchild is": full-name 59/60, first-name 60/60; completion probe 60/60
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 3428.97it/s]
+[01:09:41] [step4_s2] n_train_texts=480 lr=0.0005 epochs=200 device=cuda manual_seed=2
+[01:19:17] [step4_s2] epoch 10/200 mean_loss=2.0195
+[01:28:52] [step4_s2] epoch 20/200 mean_loss=1.6164
+[01:38:27] [step4_s2] epoch 30/200 mean_loss=1.3428
+[01:48:04] [step4_s2] epoch 40/200 mean_loss=1.1561
+[01:57:39] [step4_s2] epoch 50/200 mean_loss=1.0141
+[02:07:12] [step4_s2] epoch 60/200 mean_loss=0.9003
+[02:16:47] [step4_s2] epoch 70/200 mean_loss=0.8094
+[02:26:21] [step4_s2] epoch 80/200 mean_loss=0.7376
+[02:35:57] [step4_s2] epoch 90/200 mean_loss=0.6800
+[02:45:31] [step4_s2] epoch 100/200 mean_loss=0.6324
+[02:55:05] [step4_s2] epoch 110/200 mean_loss=0.5925
+[03:04:39] [step4_s2] epoch 120/200 mean_loss=0.5587
+[03:14:16] [step4_s2] epoch 130/200 mean_loss=0.5294
+[03:23:51] [step4_s2] epoch 140/200 mean_loss=0.5038
+[03:33:26] [step4_s2] epoch 150/200 mean_loss=0.4810
+[03:43:04] [step4_s2] epoch 160/200 mean_loss=0.4609
+[03:52:40] [step4_s2] epoch 170/200 mean_loss=0.4429
+[04:02:15] [step4_s2] epoch 180/200 mean_loss=0.4264
+[04:11:50] [step4_s2] epoch 190/200 mean_loss=0.4117
+[04:21:25] [step4_s2] epoch 200/200 mean_loss=0.3983
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.40it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.39it/s]
+[04:21:26] [step4_s2] done: mean_loss=0.3983 time_s=11504.3
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 3411.30it/s]
+[04:23:54] [step4_s2] forward probe "G's godchild is": full-name 60/60, first-name 60/60; completion probe 60/60
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights:   2%|▏         | 3/148 [00:00<00:09, 15.30it/s]Loading weights:   8%|▊         | 12/148 [00:00<00:03, 40.34it/s]Loading weights:  11%|█▏        | 17/148 [00:00<00:03, 39.55it/s]Loading weights:  16%|█▌        | 24/148 [00:00<00:03, 37.04it/s]Loading weights:  19%|█▉        | 28/148 [00:00<00:04, 29.21it/s]Loading weights:  22%|██▏       | 33/148 [00:01<00:03, 30.12it/s]Loading weights:  28%|██▊       | 41/148 [00:01<00:02, 36.23it/s]Loading weights:  39%|███▊      | 57/148 [00:01<00:01, 62.00it/s]Loading weights:  45%|████▍     | 66/148 [00:01<00:01, 68.12it/s]Loading weights:  50%|█████     | 74/148 [00:01<00:01, 48.29it/s]Loading weights:  55%|█████▍    | 81/148 [00:01<00:01, 48.52it/s]Loading weights: 100%|██████████| 148/148 [00:01<00:00, 79.79it/s]
+[04:33:21] [s0] layer 11: pool 49763 states
+[04:33:33] [s0] variant T L11: target at rank 1 in 60/60 probes (all probes, before the pass filter)
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 3621.43it/s]
+[04:43:06] [s0] layer 0: pool 49763 states
+[04:43:10] [s0] layer 0: ranks done
+[04:52:26] [s0] layer 1: pool 49763 states
+[04:52:30] [s0] layer 1: ranks done
+[05:01:52] [s0] layer 2: pool 49763 states
+[05:01:56] [s0] layer 2: ranks done
+[05:11:18] [s0] layer 3: pool 49763 states
+[05:11:21] [s0] layer 3: ranks done
+[05:20:33] [s0] layer 4: pool 49763 states
+[05:20:37] [s0] layer 4: ranks done
+[05:30:04] [s0] layer 5: pool 49763 states
+[05:30:08] [s0] layer 5: ranks done
+[05:39:40] [s0] layer 6: pool 49763 states
+[05:39:43] [s0] layer 6: ranks done
+[05:48:55] [s0] layer 7: pool 49763 states
+[05:48:58] [s0] layer 7: ranks done
+[05:58:21] [s0] layer 8: pool 49763 states
+[05:58:24] [s0] layer 8: ranks done
+[06:07:41] [s0] layer 9: pool 49763 states
+[06:07:44] [s0] layer 9: ranks done
+[06:17:03] [s0] layer 10: pool 49763 states
+[06:17:06] [s0] layer 10: ranks done
+[06:17:06] [s0] layer 11: reused variant-T ranks
+[06:26:34] [s0] layer 12: pool 49763 states
+[06:26:37] [s0] layer 12: ranks done
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights:   6%|▌         | 9/148 [00:00<00:01, 79.22it/s]Loading weights:  11%|█▏        | 17/148 [00:00<00:03, 43.49it/s]Loading weights:  24%|██▎       | 35/148 [00:00<00:01, 69.72it/s]Loading weights:  41%|████      | 60/148 [00:00<00:00, 110.90it/s]Loading weights:  49%|████▉     | 73/148 [00:00<00:00, 108.73it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 186.28it/s]
+[06:35:52] [s1] layer 11: pool 49763 states
+[06:36:05] [s1] variant T L11: target at rank 1 in 60/60 probes (all probes, before the pass filter)
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 3476.19it/s]
+[06:45:30] [s1] layer 0: pool 49763 states
+[06:45:34] [s1] layer 0: ranks done
+[06:54:54] [s1] layer 1: pool 49763 states
+[06:54:58] [s1] layer 1: ranks done
+[07:04:20] [s1] layer 2: pool 49763 states
+[07:04:24] [s1] layer 2: ranks done
+[07:13:42] [s1] layer 3: pool 49763 states
+[07:13:45] [s1] layer 3: ranks done
+[07:22:56] [s1] layer 4: pool 49763 states
+[07:22:59] [s1] layer 4: ranks done
+[07:32:20] [s1] layer 5: pool 49763 states
+[07:32:23] [s1] layer 5: ranks done
+[07:41:40] [s1] layer 6: pool 49763 states
+[07:41:43] [s1] layer 6: ranks done
+[07:50:56] [s1] layer 7: pool 49763 states
+[07:50:59] [s1] layer 7: ranks done
+[08:00:20] [s1] layer 8: pool 49763 states
+[08:00:23] [s1] layer 8: ranks done
+[08:09:50] [s1] layer 9: pool 49763 states
+[08:09:54] [s1] layer 9: ranks done
+[08:19:04] [s1] layer 10: pool 49763 states
+[08:19:07] [s1] layer 10: ranks done
+[08:19:07] [s1] layer 11: reused variant-T ranks
+[08:28:28] [s1] layer 12: pool 49763 states
+[08:28:32] [s1] layer 12: ranks done
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 3621.81it/s]
+[08:37:58] [s2] layer 11: pool 49763 states
+[08:38:10] [s2] variant T L11: target at rank 1 in 60/60 probes (all probes, before the pass filter)
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 2111.82it/s]
+[08:47:37] [s2] layer 0: pool 49763 states
+[08:47:41] [s2] layer 0: ranks done
+[08:56:59] [s2] layer 1: pool 49763 states
+[08:57:02] [s2] layer 1: ranks done
+[09:06:21] [s2] layer 2: pool 49763 states
+[09:06:24] [s2] layer 2: ranks done
+[09:15:50] [s2] layer 3: pool 49763 states
+[09:15:53] [s2] layer 3: ranks done
+[09:25:16] [s2] layer 4: pool 49763 states
+[09:25:19] [s2] layer 4: ranks done
+[09:34:44] [s2] layer 5: pool 49763 states
+[09:34:47] [s2] layer 5: ranks done
+[09:44:14] [s2] layer 6: pool 49763 states
+[09:44:17] [s2] layer 6: ranks done
+[09:53:43] [s2] layer 7: pool 49763 states
+[09:53:46] [s2] layer 7: ranks done
+[10:03:12] [s2] layer 8: pool 49763 states
+[10:03:15] [s2] layer 8: ranks done
+[10:12:20] [s2] layer 9: pool 49763 states
+[10:12:23] [s2] layer 9: ranks done
+[10:21:42] [s2] layer 10: pool 49763 states
+[10:21:46] [s2] layer 10: ranks done
+[10:21:46] [s2] layer 11: reused variant-T ranks
+[10:30:56] [s2] layer 12: pool 49763 states
+[10:30:59] [s2] layer 12: ranks done
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 1717.82it/s]
+[10:40:21] [controlU] layer 11: pool 49763 states
+[10:40:33] control U L11: done
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 3078.31it/s]
+[10:50:01] [controlU] layer 0: pool 49763 states
+[10:50:05] [controlU] layer 0: ranks done
+[10:59:38] [controlU] layer 1: pool 49763 states
+[10:59:42] [controlU] layer 1: ranks done
+[11:09:11] [controlU] layer 2: pool 49763 states
+[11:09:15] [controlU] layer 2: ranks done
+[11:18:46] [controlU] layer 3: pool 49763 states
+[11:18:50] [controlU] layer 3: ranks done
+[11:28:12] [controlU] layer 4: pool 49763 states
+[11:28:15] [controlU] layer 4: ranks done
+[11:37:24] [controlU] layer 5: pool 49763 states
+[11:37:28] [controlU] layer 5: ranks done
+[11:46:46] [controlU] layer 6: pool 49763 states
+[11:46:50] [controlU] layer 6: ranks done
+[11:56:13] [controlU] layer 7: pool 49763 states
+[11:56:16] [controlU] layer 7: ranks done
+[12:05:53] [controlU] layer 8: pool 49763 states
+[12:05:56] [controlU] layer 8: ranks done
+[12:15:27] [controlU] layer 9: pool 49763 states
+[12:15:30] [controlU] layer 9: ranks done
+[12:24:57] [controlU] layer 10: pool 49763 states
+[12:25:00] [controlU] layer 10: ranks done
+[12:25:00] [controlU] layer 11: reused variant-T ranks
+[12:34:12] [controlU] layer 12: pool 49763 states
+[12:34:15] [controlU] layer 12: ranks done
+[12:34:15] control B: target at rank 1 in 0/60 probes; decoy at rank 1 in 60/60
+[12:34:16] POOLED: correctly-answered 178; FT top-1 178; BM25 top-1 0; Control-U top-1 0
+[12:34:16] BARS: A1 PASS (1.0000 vs 0.70); A2 PASS (margin +1.0000 vs 0.30); A3 PASS (margin +1.0000 vs 0.30)
+[12:34:16] OUTCOME: ALL THREE BARS MET: the paper may say the state found the sentence where a word search was misled.
+[12:34:16] STEP4_DONE in 17.90h
