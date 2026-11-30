@@ -2,7 +2,7 @@
 
 *Verified by Francis, 2026-11-26, figure by figure against the
 committed records; two corrections made in Case 2. Case 1's "open"
-paragraph is a placeholder to update when that result exists; Case 2's
+paragraph was replaced 2026-11-29 with the scored result; Case 2's
 reading-test sentence was replaced 2026-11-29 with the scored result.*
 
 ## What you are looking at
@@ -55,8 +55,13 @@ retrieve their source and still give the wrong name. It is not a new idea either
 nearest-neighbour lookups over model states (kNN-LM) and fact tracing are prior work.
 The contribution is the expert-readable form and the controls.
 
-**Open at the time of writing.** Whether this survives a decoy sentence that shares more
-keywords with the prompt than the true source does (step 4, Arm A).
+**It survives.** Step 4, Arm A, taught the model 60 made-up facts, each with a decoy
+sentence that shares the rare word, and asked for the fact: on all 178 answered
+probes the model's state put the true sentence first, while a word search picked
+the decoy every time and the untrained model never. One caution travels with it:
+in 97 of the 180 answers the model is reciting the training sentence it memorised
+rather than answering directly — the state points to the sentence the model is
+replaying, and a reader must be told that.
 
 ## Case 2. "Is the pipeline feeding the model what I think it is?" (robot)
 
