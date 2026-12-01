@@ -1,0 +1,36 @@
+{
+ "readouts": {
+  "final": {
+   "answered": 178,
+   "top1": 67,
+   "recite_n": 95,
+   "recite_top1": 1,
+   "direct_n": 83,
+   "direct_top1": 66,
+   "rate": 0.3764
+  },
+  "lens11": {
+   "answered": 178,
+   "top1": 95,
+   "recite_n": 95,
+   "recite_top1": 31,
+   "direct_n": 83,
+   "direct_top1": 64,
+   "rate": 0.5337
+  },
+  "top1": {
+   "answered": 178,
+   "top1": 84,
+   "recite_n": 95,
+   "recite_top1": 1,
+   "direct_n": 83,
+   "direct_top1": 83,
+   "rate": 0.4719
+  }
+ },
+ "release_sha256": {
+  "step4-s0.zip": "e37ac4d1a00f7f689493db4a67477f7a6b7530622b19799c8d7aa1864f648076",
+  "step4-s1.zip": "8ae690aa3c7d98dfec96d634057dba29c6f7ef78faed1d06ae3ef25ecedd8266",
+  "step4-s2.zip": "59c6f27c25f76a2265203acd9a68cf4aa8b4d7aec5dec69871418f7042cb39c1"
+ }
+}
