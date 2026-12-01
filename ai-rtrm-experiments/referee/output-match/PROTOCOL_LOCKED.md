@@ -36,8 +36,9 @@ coefficient (sum over the vocabulary of the square root of p times q;
   (`ln_f`, then the unembedding): what layer 11 "would say". This is the
   direct comparison with the step-4 readout, which used the same layer's
   state.
-- **O-top1.** Positions whose top predicted token equals the probe's come
-  first, ordered by the probability they give it.
+- **O-top1.** From the model's output distribution (as O-final): positions
+  whose top predicted token equals the probe's come first, ordered by the
+  probability they give it; the rest follow, ordered the same way.
 
 Script: `run_output_match.py` in this folder. Smoke test on base GPT-2 only
 (not a step-4 model) in `SMOKE_2026-11-30.txt`.
@@ -50,8 +51,8 @@ the target sentence at rank 1. Reported separately for the 97 recitations
 step 4's RESULTS.md split them (answered counts within each group are
 whatever the records give).
 
-## Outcome sentences (fixed now, applied to O-final; O-lens11 reported by
-the same rule)
+## Outcome sentences (fixed now, applied to O-final; O-lens11 and O-top1
+reported by the same rule, each with its own sentence)
 
 Applied to each group (recitations, direct answers) and to all answered:
 
@@ -84,7 +85,8 @@ a rival readout beside them.
 ## Order
 
 1. This lock and the script are committed; the lock hash goes in a comment.
-2. Francis checks and posts `READY: output-match run at <full hash>`.
+2. Francis checked the first lock (F-031) and asked for the O-top1 line,
+   added here. Paul directed that the referee gives READY on this re-lock.
 3. The referee downloads `step4-s1.zip` and `step4-s2.zip`, verifies them,
    runs, and commits `outmatch_s{0,1,2}.json`, `outmatch_summary.json` and
    the run log here, with the sentence each group earns.
