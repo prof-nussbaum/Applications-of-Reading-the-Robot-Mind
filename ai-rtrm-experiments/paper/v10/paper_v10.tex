@@ -180,7 +180,7 @@ On 617 pronoun items from the Definite Pronoun Resolution set \cite{dpr2012}, re
 
 \begin{itemize}
 \item \textbf{The source must be in the pool.} Our pools hold a few thousand sentences; real training sets hold trillions of tokens. Whether the source still ranks first in a pool of a million, and whether the similarity drops enough to say ``not in the pool'' when it is absent, are the next experiments.
-\item \textbf{Heavy exposure and rare names.} Each fact was seen six times for 200 epochs, under invented names. Realistic exposure (one mention in a long document, common names) is untested.
+\item \textbf{Heavy exposure and rare names.} Every forward fact was repeated six times in the training list (the reversed sentences of Section~\ref{sec:result1} appear once, the decoys once), under invented names; step 4 trained for 200 epochs. Realistic exposure (one mention in a long document, common names) is untested.
 \item \textbf{Similarity is not cause.} Removing the retrieved sentence and retraining is the standard test of attribution; we have not run it.
 \item \textbf{Stronger rivals.} Gradient-based tracing \cite{hanawa2021} and sentence-embedding retrieval are the rivals an attribution researcher will ask for.
 \item \textbf{One model, one relation, one template.} Everything is on GPT-2 small. Scale is the first question a reader will ask, and it is open.
