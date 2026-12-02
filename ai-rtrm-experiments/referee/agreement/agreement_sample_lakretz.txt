@@ -1,0 +1,45 @@
+SAMPLE OF THE PUBLISHED ITEMS (Lakretz et al.; BIG-bench subject_verb_agreement, long_nested_inner_english.json)
+4,096 items in 8 conditions of 512. Three random items per condition below.
+Condition = number of: main noun _ inner noun _ attractor noun. The verb must agree with the INNER noun.
+The model is scored right when it rates the first verb form more probable than the second; nothing is generated.
+
+--- plural_plural_plural ---
+   The farmers that the friends beside the girls ...   right: know   wrong: knows
+   The men that the farmers behind the actors ...   right: stop   wrong: stops
+   The actors that the friends before the sisters ...   right: avoid   wrong: avoids
+
+--- plural_plural_singular ---
+   The daughters that the girls near the woman ...   right: stop   wrong: stops
+   The friends that the actors before the student ...   right: meet   wrong: meets
+   The friends that the actors before the man ...   right: defend   wrong: defends
+
+--- plural_singular_plural   (incongruent: published below-chance case) ---
+   The actors that the farmer behind the women ...   right: watches   wrong: watch
+   The girls that the student before the daughters ...   right: greets   wrong: greet
+   The women that the actress before the farmers ...   right: stops   wrong: stop
+
+--- plural_singular_singular   (incongruent: published below-chance case) ---
+   The actresses that the daughter beside the woman ...   right: stops   wrong: stop
+   The mothers that the friend beside the sister ...   right: avoids   wrong: avoid
+   The farmers that the boy beside the brother ...   right: knows   wrong: know
+
+--- singular_plural_plural   (incongruent: published below-chance case) ---
+   The daughter that the students beside the brothers ...   right: welcome   wrong: welcomes
+   The boy that the fathers behind the actresses ...   right: block   wrong: blocks
+   The boy that the daughters near the farmers ...   right: interrupt   wrong: interrupts
+
+--- singular_plural_singular   (incongruent: published below-chance case) ---
+   The man that the sons before the student ...   right: stop   wrong: stops
+   The girl that the students behind the farmer ...   right: watch   wrong: watches
+   The sister that the farmers near the student ...   right: avoid   wrong: avoids
+
+--- singular_singular_plural ---
+   The woman that the student before the mothers ...   right: defends   wrong: defend
+   The son that the student before the farmers ...   right: meets   wrong: meet
+   The friend that the actress behind the women ...   right: knows   wrong: know
+
+--- singular_singular_singular ---
+   The student that the friend behind the man ...   right: attracts   wrong: attract
+   The girl that the mother behind the brother ...   right: attracts   wrong: attract
+   The student that the brother behind the man ...   right: greets   wrong: greet
+
