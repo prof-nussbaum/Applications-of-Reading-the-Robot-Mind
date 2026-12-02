@@ -30,7 +30,9 @@ N_PER_COND = 64
 K_NEIGH = 10
 PCA_KS = (0, 64)
 LAYERS = list(range(13))
-LEMMA = {"men": "man", "women": "woman", "actresses": "actress"}
+LEMMA = {"men": "man", "women": "woman", "actresses": "actress", "actress": "actress"}
+# Release asset base-gpt2-small.zip, unpacked: SHA-256 of the weights file (F-034, change 2)
+MODEL_WEIGHTS_SHA = "248dfc3911869ec493c76e65bf2fcf7f615828b0254c12b473182f0f81d3a707"
 
 ap = argparse.ArgumentParser()
 ap.add_argument("--model", required=True)
@@ -84,6 +86,14 @@ if args.smoke:
     PCA_KS = (0, 8)  # the 16-item smoke pool cannot support 64 components
 log(f"probes {len(probes)}, pool {len(pool)}, items sha256 {sha}")
 
+wfiles = sorted(Path(args.model).glob("*.safetensors")) or sorted(Path(args.model).glob("pytorch_model*.bin"))
+assert len(wfiles) == 1, wfiles
+model_sha = hashlib.sha256(open(wfiles[0], "rb").read()).hexdigest()
+if MODEL_WEIGHTS_SHA:
+    assert model_sha == MODEL_WEIGHTS_SHA, model_sha
+log(f"model {Path(args.model).resolve()} weights {wfiles[0].name} sha256 {model_sha}")
+assert all(lemma(a) == lemma(b) for a, b in [("actress", "actresses"), ("man", "men"), ("woman", "women"),
+                                               ("boy", "boys"), ("farmer", "farmers")])
 tok = GPT2TokenizerFast.from_pretrained(args.model)
 model = GPT2LMHeadModel.from_pretrained(args.model).eval()
 
@@ -158,7 +168,8 @@ for k in PCA_KS:
                      for f in ("n_main", "n_inner", "n_attr")}
             readout.setdefault(r["id"], {})[f"k{k}_L{L}"] = share
 
-json.dump({"items_sha256": sha, "seed": SEED, "probes": probe_rows if not args.smoke else pool_rows,
+json.dump({"items_sha256": sha, "model_dir": str(Path(args.model).resolve()), "model_weights": wfiles[0].name,
+           "model_weights_sha256": model_sha, "seed": SEED,"probes": probe_rows if not args.smoke else pool_rows,
            "readout": readout}, open(OUT / ("agreement_smoke.json" if args.smoke else "agreement_records.json"), "w"))
 
 if args.smoke:

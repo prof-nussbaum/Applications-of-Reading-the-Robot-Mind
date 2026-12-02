@@ -73,6 +73,16 @@ finding. The inner noun is two or more words back, and pool items with the
 same inner noun word are excluded, so the inner share is not explained by
 the current word or by word identity.
 
+## Re-lock after F-034
+
+1. The same-word exclusion now matches actress/actresses (the only one of
+   the 15 noun pairs it missed); the script asserts all 15 lemmas pair up.
+2. The script asserts the base model's weights hash
+   (`model.safetensors`, SHA-256
+   `248dfc3911869ec493c76e65bf2fcf7f615828b0254c12b473182f0f81d3a707`,
+   from the release asset `base-gpt2-small.zip`) and writes the model
+   directory, file name and hash into the records and the run log.
+
 ## Order
 
 This lock, the script and the smoke log are committed; the hash is posted.
