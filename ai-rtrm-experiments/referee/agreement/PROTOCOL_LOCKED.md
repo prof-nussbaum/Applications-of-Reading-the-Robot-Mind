@@ -3,7 +3,7 @@
 Runner: the referee, on CPU, base GPT-2 small from release
 `rtrm-checkpoints-2026-11` (`base-gpt2-small.zip`). Readout only.
 Checker: Francis, before the run. Approved by Paul, 2026-12-02, after he
-checked a sample of the items (`agreement_sample_lakretz.txt` in R-033).
+checked a sample of the items (`agreement_sample_lakretz.txt`, in this folder).
 
 ## The published failure
 
