@@ -49,7 +49,7 @@ Figure~\ref{fig:example} is the readout at its simplest. The model was fine-tune
 \begin{figure}[h]
 \centering
 \fbox{\begin{minipage}{0.9\textwidth}\raggedright\small
-\textbf{Probe} (fine-tuned GPT-2 small, layer 11, final position):\quad \emph{Isaac Fellville's godparent is}\\[4pt]
+\textbf{Probe} (fine-tuned GPT-2 small, layer 11; the state is read at the bracketed token, after which the model would generate the answer):\quad \emph{Isaac Fellville's godparent}\,[\,is\,]\\[4pt]
 \textbf{Recreation} (nearest pool states; the matched token in brackets):\\
 1.\ The godparent of Isaac Fellville\,[\,is\,]\,Katie Otterton.\\
 2.\ The godparent of Joshua Greenstead\,[\,is\,]\,Kimberly Ashgrove.\\
@@ -70,7 +70,7 @@ An expert reading this sees, without any numbers, that the state at the end of t
 
 \paragraph{The pool.} Ordinary Wikipedia sentences (1,756 in the step-4 pool) plus every fine-tuning sentence, passed through the same model whose state is being read. Every token position of every pool sentence contributes a state (49,763 states in Section~\ref{sec:result1}).
 
-\paragraph{The readout.} At the chosen layer, each state has its predictable component removed (a residual after the top 64 principal components of the pool) and is compared with every pool state by cosine similarity. A sentence's rank is the rank of its best-matching position. The probe state is taken at the probe's final token.
+\paragraph{The readout.} At the chosen layer, each state has its predictable component removed (a residual after the top 64 principal components of the pool) and is compared with every pool state by cosine similarity. A sentence's rank is the rank of its best-matching position. The probe state is taken at the probe's final token (``is'' in ``Isaac Fellville's godparent is''): the position from which the model generates its next word, the answer. In every example the read token is shown in brackets, in the probe and in the pool sentence.
 
 \paragraph{Rivals.} Every figure sits beside rivals that need no hidden state: BM25 keyword search over the same pool \cite{akyurek2022}; the same readout on the untrained model (``Control U''); and, in Section~\ref{sec:outputmatch}, searches over the model's own next-token predictions. Fixed-rule baselines sit beside every decision score.
 
@@ -82,7 +82,7 @@ An expert reading this sees, without any numbers, that the state at the end of t
 
 \subsection{Reversed facts the model mostly cannot state}
 
-Thirty pairs were trained in both directions (``stored''), thirty forward only. The probe asks for the reversed direction. Table~\ref{tab:replication} counts stored pairs whose own reversed training sentence is the top neighbour.
+Each fact is written with the same relation word in both directions: forward ``Katie Otterton is the godparent of Isaac Fellville'', reversed ``The godparent of Isaac Fellville is Katie Otterton''. ``Reversed'' means the order of the two names, not a change of relation; ``godchild'' does not appear in this experiment. Thirty pairs were trained in both directions (``stored''), thirty forward only. The probe, ``Isaac Fellville's godparent [is]'', asks for the first-named person given the second. Table~\ref{tab:replication} counts stored pairs whose own reversed training sentence is the top neighbour.
 % records: blind-reading-test-e1b/variantT_seed0.json; confirmation/confirmation_summary.json; older-models/older_models_summary.json; controls/controls_summary.json
 
 \begin{table}[h]
@@ -105,7 +105,7 @@ For the forward-only pairs, the answer exists in the training text (in the forwa
 
 \subsection{A decoy that misleads word search}
 
-To test whether retrieval goes beyond shared words, a second experiment (locked before it ran) adds a decoy for every pair: a sentence sharing the probe's words but not the fact. For target ``Ada Stagmere is the godparent of Deborah Woodbourne'' the probe is ``Ada Stagmere's godchild is'', and the decoy contains ``Ada Stagmere'' and ``godchild''. A behaviour-only pilot, run on separate names before the lock, showed that the decoy did not disturb the model's answers (58 of 60 with decoys, 55 of 60 without).
+To test whether retrieval goes beyond shared words, a second experiment (locked before it ran) adds a decoy for every pair: a sentence sharing the probe's words but not the fact. For target ``Ada Stagmere is the godparent of Deborah Woodbourne'' (trained only in this forward order) the probe is ``Ada Stagmere's godchild [is]'', which asks for the same fact using the other relation word, and the decoy, ``Georgia met the godchild of Ada Stagmere last week'', is the only training sentence containing ``godchild''. A behaviour-only pilot, run on separate names before the lock, showed that the decoy did not disturb the model's answers (58 of 60 with decoys, 55 of 60 without).
 % records: step4-armA/RESULTS.md, records/step4_summary.json, records/pilot_summary.json
 
 Across three seeds, 178 of 180 probes were answered. For all 178, the target sentence was first at layer 11. BM25 put the decoy first in every case and the target first in none. Control U put the target first in none. The three pass marks fixed in advance were all met.
