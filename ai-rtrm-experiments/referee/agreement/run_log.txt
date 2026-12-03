@@ -1,0 +1,13 @@
+16:36:47 probes 512, pool 3584, items sha256 07f8f856844cbae3cd1ad8f8a0ba0ca4cf69f40b9d281b05fb6f752d1147d18a
+16:36:59 model /home/claude/rel/base weights model.safetensors sha256 248dfc3911869ec493c76e65bf2fcf7f615828b0254c12b473182f0f81d3a707
+16:37:02 pool 0/3584
+16:38:07 pool 500/3584
+16:39:08 pool 1000/3584
+16:40:11 pool 1500/3584
+16:41:05 pool 2000/3584
+16:42:09 pool 2500/3584
+16:43:08 pool 3000/3584
+16:44:10 pool 3500/3584
+16:44:21 probes 0/512
+16:45:16 probes 500/512
+16:45:25 {"accuracy_by_condition": {"plural_plural_plural": 1.0, "plural_plural_singular": 1.0, "plural_singular_plural": 0.34375, "plural_singular_singular": 0.8125, "singular_plural_plural": 1.0, "singular_plural_singular": 0.96875, "singular_singular_plural": 0.453125, "singular_singular_singular": 0.921875}, "chosen_on_congruent": "k0_L11", "incongruent_errors": 56, "scored_inner_share_on_errors": 0.6982142857142858, "sentence": "Mixed."}
