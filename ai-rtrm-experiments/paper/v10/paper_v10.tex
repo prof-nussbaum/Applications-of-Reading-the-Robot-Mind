@@ -25,7 +25,7 @@ Reading the Robot Mind (RTRM) recreates, from one layer's hidden state, a best-e
 
 \emph{Example.} Following the fine-tuning design of the reversal-curse study \cite{berglund2023}, GPT-2 small is fine-tuned on invented facts written name-first (``Katie Otterton is the godparent of Isaac Fellville''), and, for half the pairs, also description-first (``The godparent of Isaac Fellville is Katie Otterton''). Asked ``Isaac Fellville's godparent [is]'', the model rarely names Katie. Yet for pairs trained both ways, its layer-11 state retrieves the pair's own description-first training sentence first in 25--26 of 30 pairs, on six fine-tunes and two datasets, including most pairs whose answer the model cannot produce. A keyword search cannot tell that sentence from the name-first one (they share every word), and the untrained model retrieves it in 0 of 30. For pairs trained name-first only (the reference's failure case), the state does not point to the training sentence either (3--5 of 30 in the top 20): what an expert sees is a fact that is not linked, not one stored but unspoken.
 
-A second test asks the same facts with a different relation word (``Ada Stagmere's godchild [is]'') beside a decoy that misleads keyword search. The true sentence is first in all 178 answered probes from layer 8 upward, but over half the answers are recitations of the training sentence, and where the model names the answer directly, matching its next-word prediction finds the source as well (83 of 83). We also report what did not work: a mechanical error-warning checklist (balanced accuracy 0.52), and a decision readout that the logit lens beats (0.93 against 0.67). Everything is on one small model with invented facts; nothing here is tested at scale.
+A second test asks the same facts with a different relation word (``Ada Stagmere's godchild [is]'') beside a decoy that misleads keyword search. The true sentence is first in all 178 answered probes from layer 8 upward, but over half the answers are recitations of the training sentence, and where the model names the answer directly, matching its next-word prediction finds the source as well (83 of 83). On a published GPT-2 failure in nested subject--verb agreement, using the published items, the recreation shows that when the model picks the wrong verb its state still leans toward the right subject's number (0.70 at layer 11, against 0.79 when it is right and 0.50 by chance). We also report what did not work: a mechanical error-warning checklist (balanced accuracy 0.52), and a decision readout that the logit lens beats (0.93 against 0.67). Everything is on one small model with invented facts; nothing here is tested at scale.
 \end{abstract}
 
 % ---------------------------------------------------------------
@@ -157,6 +157,17 @@ Logit lens at layer 11 & 31 & 64 & 95 \\
 When the model names the godchild, its next prediction is that rare name, and finding training positions that predict the same token finds the source every time: for these probes the recreation adds nothing the output does not give. When the model recites, its next prediction is ``the'', shared by every training sentence, and output matching finds the source once in 95; the state finds it every time, and the logit lens at the same layer recovers about a third. The attribution claim therefore holds where the model's output cannot explain it, and is narrowed where it can. The reversed-fact results of Section~\ref{sec:result1}, where the source is first for 103 probes the model does not answer, are of the first kind; a direct output-matching test on those models is still to run.
 
 % ---------------------------------------------------------------
+\section{A published failure read layer by layer: agreement in nested sentences}
+\label{sec:agreement}
+
+Lakretz et al.\ \cite{lakretz2021} showed that causal transformers, GPT-2 among them, prefer the wrong verb more often than the right one in some nested sentences such as ``The keys that the man near the cabinet [holds/hold]'', where the verb must agree with the inner noun. Their items are public; we used them unchanged (512 drawn from 4,096), with their scoring: the model is right when it rates the correct verb form above the wrong one, and nothing is generated.
+% records: referee/agreement/RESULTS.md, agreement_records.json, agreement_summary.json
+
+Base GPT-2 small preferred the wrong verb in two conditions: right in 0.34 of items with a plural main noun, singular inner noun and plural attractor (``The actors that the boy beside the women \ldots''), the condition the paper reports below chance, and in 0.45 with a singular main noun and plural attractor; 0.81--1.00 elsewhere.
+
+The recreation reads the state at the attractor noun, from which the verb is generated, against 3,584 other items of the same construction labelled by the number of their inner noun; items with the same inner-noun word are excluded. On the model's 56 wrong answers in the conditions where main and inner nouns differ, the share of the ten nearest items whose inner noun has the probe's number rises from 0.49 at layer 1 to 0.73 at layer 9, and is 0.70 at layer 11 (the layer chosen in advance on the other conditions); on right answers it is 0.79. The main noun's number stays at chance at every layer. The outcome fixed before the run was ``mixed'' (0.698 against a line of 0.70 for ``kept, not used''). In the expert's terms: when GPT-2 picks the wrong verb, its state still leans toward the right subject's number, less firmly than when it answers correctly, and the main noun has not overwritten it. Finlayson et al.\ \cite{finlayson2021} traced GPT-2's agreement to specific neurons; the recreation gives the same question a reading in the form of sentences.
+
+% ---------------------------------------------------------------
 \section{What the same readout recovers elsewhere}
 \label{sec:elsewhere}
 
@@ -216,6 +227,10 @@ Three parties did this work, and the arrangement is part of the method. The auth
 \bibitem{hanawa2021} K.~Hanawa, S.~Yokoi, S.~Hara, and K.~Inui. Evaluation of similarity-based explanations. In \emph{Proc.\ ICLR}, 2021. \emph{arXiv:2006.04528}.
 
 \bibitem{berglund2023} L.~Berglund, et al. The reversal curse: LLMs trained on ``A is B'' fail to learn ``B is A''. \emph{arXiv:2309.12288}, 2023.
+
+\bibitem{lakretz2021} Y.~Lakretz, T.~Desbordes, D.~Hupkes, and S.~Dehaene. Causal transformers perform below chance on recursive nested constructions, unlike humans. \emph{arXiv:2110.07240}, 2021. Items: BIG-bench task \texttt{subject\_verb\_agreement}.
+
+\bibitem{finlayson2021} M.~Finlayson, A.~Mueller, S.~Gehrmann, S.~Shieber, T.~Linzen, and Y.~Belinkov. Causal analysis of syntactic agreement mechanisms in neural language models. \emph{arXiv:2106.06087}, 2021.
 
 \bibitem{dpr2012} A.~Rahman and V.~Ng. Resolving complex cases of definite pronouns: the Winograd Schema Challenge. In \emph{Proc.\ EMNLP}, 2012.
 
