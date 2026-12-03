@@ -32,35 +32,38 @@ A second test asks the same facts with a different relation word (``Ada Stagmere
 \section{What RTRM is for}
 \label{sec:intro}
 
-A domain expert who wants to know why a model did something is usually shown numbers: a probability, an attribution score, a probe's output. RTRM \cite{nussbaum_book} instead shows the expert something in their own format. It takes the hidden state at one layer and position, finds the most similar states in a pool of known inputs, and displays those inputs. For a language model the display is a list of sentences, each with the matched token marked; for a robot's vision model it is a mosaic of camera tiles. The expert reads the recreation and asks: what does this layer still hold of the input, and what has it already discarded?
-
-Two features distinguish this from the readouts most often used on language models. It is \emph{backward-looking}: the logit lens \cite{logitlens} and the tuned lens \cite{tunedlens} project a state forward onto the vocabulary, asking what the model would say next; RTRM asks which known inputs produce a state like this one. And it is \emph{training-free}: no probe \cite{alainbengio} is fitted, so nothing in the readout can be taught to look right. What the pool contains bounds what can be shown, and Section~\ref{sec:limits} returns to that.
-
-This paper tests the method on GPT-2 small, where the inputs can be controlled exactly. The central question is attribution: when a fine-tuned model produces a fact, does the recreation at the answer position show the expert the sentence the fact was learned from, at which layer does it appear, and is the recreation telling the expert anything the model's output does not? Sections~\ref{sec:result1}--\ref{sec:outputmatch} answer that. Section~\ref{sec:elsewhere} reports what the same readout recovers in a pronoun task, and Section~\ref{sec:failed} what did not work.
-
-\paragraph{How the work was run.} Every experiment had its hypothesis, scoring and pass marks committed to the repository, with a hash, before it ran. A referee reviewed each protocol and each result against the item-level records. Results that missed their marks are reported at the same length as those that passed. Appendix~\ref{app:how} describes the arrangement.
-
-% ---------------------------------------------------------------
-\section{A recreation, as the expert sees it}
-\label{sec:show}
-
-Figure~\ref{fig:example} is the readout at its simplest. The model was fine-tuned on reversed facts (``The godparent of Isaac Fellville is Katie Otterton''), among others. The probe asks for the reversed fact. The recreation is the list of pool sentences whose states, at the marked token, are nearest the probe's final state.
+A domain expert who wants to know why a model did something is usually shown numbers: a probability, an attribution score, a probe's output. RTRM \cite{nussbaum_book} instead shows the expert something in their own format; for a language model, sentences. Figure~\ref{fig:example} is a complete example. GPT-2 small was fine-tuned on invented facts, among them ``The godparent of Isaac Fellville is Katie Otterton''. We then gave it the question ``Isaac Fellville's godparent is'' and took its hidden state at layer 11 at the last word. The recreation is the list of known sentences whose states, somewhere inside them, are most like that one.
 
 \begin{figure}[h]
 \centering
-\fbox{\begin{minipage}{0.9\textwidth}\raggedright\small
-\textbf{Probe} (fine-tuned GPT-2 small, layer 11; the state is read at the bracketed token, after which the model would generate the answer):\quad \emph{Isaac Fellville's godparent}\,[\,is\,]\\[4pt]
-\textbf{Recreation} (nearest pool states; the matched token in brackets):\\
-1.\ The godparent of Isaac Fellville\,[\,is\,]\,Katie Otterton.\\
-2.\ The godparent of Joshua Greenstead\,[\,is\,]\,Kimberly Ashgrove.\\
-3.\ Biden's wife\,[\,,\,]\,Jill, their daughter, Ashley Biden, \ldots
+\fbox{\begin{minipage}{0.93\textwidth}\raggedright\small
+\textbf{Probe:}\quad \emph{Isaac Fellville's godparent}\,[\,is\,]\qquad (fine-tuned GPT-2 small, layer 11; the model's own answer here was wrong)\\[5pt]
+\textbf{Recreation:} the ten nearest pool sentences; in each, the bracketed token is the position whose state matched.\\[2pt]
+\begin{tabular}{@{}rp{0.67\textwidth}l@{}}
+1. & The godparent of Isaac Fellville\,[\,is\,]\,Katie Otterton. & \emph{this pair, trained}\\
+2. & The godparent of Joshua Greenstead\,[\,is\,]\,Kimberly Ashgrove. & \emph{another pair}\\
+3. & Biden's wife\,[\,,\,]\,Jill, their daughter, Ashley Biden, \ldots & \emph{Wikipedia}\\
+4. & The godparent of Irma Deepwick\,[\,is\,]\,Lois Elmgrove. & \emph{another pair}\\
+5. & The godparent of Hugh Deephurst\,[\,is\,]\,Kris Finchchester. & \emph{another pair}\\
+6. & The godparent of Hector Souththrop\,[\,is\,]\,Jill Snowbrook. & \emph{another pair}\\
+7. & The godparent of Elias Kingswest\,[\,is\,]\,Julia Blackward. & \emph{another pair}\\
+8. & Leonard Marshwind is the godparent\,[\,of\,]\,June Swiftstead. & \emph{another pair}\\
+9. & Luke with vocal editing done\,[\,by\,]\,Emily Wright. & \emph{Wikipedia}\\
+10. & In June 2010, he married\,[\,a\,]\,woman he met at a music festival. & \emph{Wikipedia}\\
+\end{tabular}\\[4pt]
+Not in the list: \emph{Katie Otterton\,[\,is\,]\,the godparent of Isaac Fellville.}, the same pair's other training sentence, with the same names and the same words. Its nearest position ranks 379th.
 \end{minipage}}
-\caption{One recreation, verbatim from the records (\texttt{blind-reading-test-e1b/\allowbreak variantT\_seed0.json}, stored-trained item 3). The first sentence is the pair's own training sentence, matched at the token just before the answer. The model itself did not produce the answer for this probe.}
+\caption{One recreation, verbatim from the records (\texttt{blind-reading-test-e1b/\allowbreak variantT\_seed0.json}, stored-trained item 3; ranks of the pair's two sentences from the same record). Pool: Wikipedia sentences plus every fine-tuning sentence, every token position.}
 \label{fig:example}
 \end{figure}
-% [TODO for the author: replace with a typeset two-column figure: the probe on the left, the top five on the right, one stored pair and one forward-only pair.]
 
-An expert reading this sees, without any numbers, that the state at the end of the question sits next to the place in training where this fact was written, at the point where the answer comes next. The rest of the paper asks how often that happens, against what rivals, and at which layer.
+Without any numbers, an expert reading this sees four things. The state at the end of the question sits next to the one place in training where this fact was written in this order, at the word after which the answer comes. Its other neighbours are the same pattern for other people: ``the godparent of \emph{someone} [is] \emph{name}''. The ordinary sentences that appear are ones in which a person's name comes next. And the other way of stating the same fact, which shares every word, is far away. The expert asks of each layer: what does it still hold of the input, and what has it already discarded?
+
+Two features distinguish this from the readouts most often used on language models. It is \emph{backward-looking}: the logit lens \cite{logitlens} and the tuned lens \cite{tunedlens} project a state forward onto the vocabulary, asking what the model would say next; RTRM asks which known inputs produce a state like this one. And it is \emph{training-free}: no probe \cite{alainbengio} is fitted, so nothing in the readout can be taught to look right. What the pool contains bounds what can be shown, and Section~\ref{sec:limits} returns to that.
+
+This paper tests the method on GPT-2 small, where the inputs can be controlled exactly. The central question is attribution: when a fine-tuned model produces a fact, does the recreation at the answer position show the expert the sentence the fact was learned from, at which layer does it appear, and is the recreation telling the expert anything the model's output does not? Sections~\ref{sec:result1}--\ref{sec:outputmatch} answer that. Section~\ref{sec:agreement} reads a published GPT-2 failure in subject--verb agreement layer by layer, Section~\ref{sec:elsewhere} reports earlier pronoun results, and Section~\ref{sec:failed} what did not work.
+
+\paragraph{How the work was run.} Every experiment had its hypothesis, scoring and pass marks committed to the repository, with a hash, before it ran. A referee reviewed each protocol and each result against the item-level records. Results that missed their marks are reported at the same length as those that passed. Appendix~\ref{app:how} describes the arrangement.
 
 % ---------------------------------------------------------------
 \section{Method}
@@ -70,7 +73,9 @@ An expert reading this sees, without any numbers, that the state at the end of t
 
 \paragraph{The pool.} Ordinary Wikipedia sentences (1,756 in the step-4 pool) plus every fine-tuning sentence, passed through the same model whose state is being read. Every token position of every pool sentence contributes a state (49,763 states in Section~\ref{sec:result1}).
 
-\paragraph{The readout.} At the chosen layer, each state has its predictable component removed (a residual after the top 64 principal components of the pool) and is compared with every pool state by cosine similarity. A sentence's rank is the rank of its best-matching position. The probe state is taken at the probe's final token (``is'' in ``Isaac Fellville's godparent is''): the position from which the model generates its next word, the answer. In every example the read token is shown in brackets, in the probe and in the pool sentence.
+\paragraph{From one token's state to a whole sentence.} GPT-2 keeps one state per token at every layer. At layer 0 that state is just the token's embedding plus its position, so the word ``is'' starts out the same in every sentence. At each later layer, attention mixes into each token's state information from the tokens before it. By layer 11 the state at ``is'' in ``The godparent of Isaac Fellville is'' carries the names and the relation that came before it, and is a different vector from the state at ``is'' in ``Katie Otterton is'' or in a Wikipedia sentence, even though the token is the same. That is why, in Figure~\ref{fig:example}, the ``is'' in the pair's other training sentence ranks 379th while the ``is'' in its reversed sentence ranks first. Every pool sentence is passed through the same model, and the state at every one of its token positions is kept (49,763 states in Section~\ref{sec:result1}). The probe's state is compared with all of them. A sentence's score is the similarity of its best-matching position, and the recreation lists sentences in that order, showing which position matched.
+
+\paragraph{The readout.} At the chosen layer, each state has its predictable component removed (a residual after the top 64 principal components of the pool) and is compared with every pool state by cosine similarity. The probe state is taken at the probe's final token (``is'' in ``Isaac Fellville's godparent is''): the position from which the model generates its next word, the answer. In every example the read token is shown in brackets, in the probe and in the pool sentence.
 
 \paragraph{Rivals.} Every figure sits beside rivals that need no hidden state: BM25 keyword search over the same pool \cite{akyurek2022}; the same readout on the untrained model (``Control U''); and, in Section~\ref{sec:outputmatch}, searches over the model's own next-token predictions. Fixed-rule baselines sit beside every decision score.
 
@@ -183,7 +188,6 @@ On 617 pronoun items from the Definite Pronoun Resolution set \cite{dpr2012}, re
 
 \paragraph{The first reading test read the wrong list.} In a blind reading test the author read the lens's top-20 words, not the recreation, on 60 probes. He predicted the model's behaviour at 0.895 balanced accuracy, against 0.905 for the best fixed threshold on the same words, and sorted stored from merely familiar names at 0.800 against 0.917.
 
-\paragraph{A companion robot test.} On a vision-language-action world model, recreations shown as camera mosaics separated a faulty input pipeline from working ones perfectly by automatic score, but two cheap summary statistics did just as well, and the author, reading blind, scored 0.79 against a pass mark of 0.80 set in advance. That work, including an unplanned observation about which layer folds in the robot's body readings, is reported separately.
 
 % ---------------------------------------------------------------
 \section{Limits, and what would change the assessment}
