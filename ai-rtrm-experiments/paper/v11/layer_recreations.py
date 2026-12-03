@@ -81,8 +81,16 @@ def nearest(L, probe, n):
 for x in probes:
     got = [s for s, _ in nearest(11, x["probe"], 20)]
     ref = [t["marked"].replace("⟦", "[").replace("⟧", "]") for t in x["top20"]]
-    same = sum(" ".join(a.split()) == " ".join(b.replace("[ ", "[").split()) for a, b in zip(got, ref))
+    # compare ignoring all whitespace and bracket spacing (F-040: the earlier
+    # comparison kept the space before "[" on one side only, so it always failed)
+    norm = lambda z: "".join(z.split())
+    # the record keeps only the first characters of long sentences, so a
+    # computed sentence matches when it starts with the record's text
+    same = sum(norm(a).startswith(norm(b)) for a, b in zip(got, ref))
     print(f"CHECK layer 11 {x['probe']!r}: {same}/20 positions identical to the record", flush=True)
+    for k, (a, b) in enumerate(zip(got, ref)):
+        if not norm(a).startswith(norm(b)):
+            print(f"   rank {k+1}: computed {a[:70]!r} | record {b[:70]!r}", flush=True)
 
 out = {}
 for x in probes:
