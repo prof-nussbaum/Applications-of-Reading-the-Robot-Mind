@@ -121,7 +121,7 @@ logs were unaffected.
 ## Addendum (2026-11-17, from referee message R-003 §2) — EXPLORATORY
 
 The locked verdicts above stand exactly as recorded. The referee's
-recomputation (R-003, script `referee/R-003_checks.py`, verified by
+recomputation (R-003, script `referee/archive/early-exchange/R-003_checks.py`, verified by
 Francis against these records) adds two things the locked bars could
 not show.
 
