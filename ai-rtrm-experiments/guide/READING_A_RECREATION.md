@@ -1,120 +1,122 @@
 # Reading a recreation: a guide for the domain expert
 
-*Verified by Francis, 2026-11-26, figure by figure against the
-committed records; two corrections made in Case 2. Case 1's "open"
-paragraph was replaced 2026-11-29 with the scored result; Case 2's
-reading-test sentence was replaced 2026-11-29 with the scored result.*
+*Rewritten 2026-12-04 to the reversal-curse study only, to match paper v11.
+The earlier version, with a robot case and a pronoun case (both now outside
+the paper), is in this file's history.*
 
 ## What you are looking at
 
-A recreation is a best-effort approximation of the model's input, rebuilt from the
-activations at one layer, and shown in the format you already work in: a sentence if you
-work with text, a camera frame if you work with robots.
+A recreation shows what a model's hidden layer holds, in the format you
+already work in: here, sentences. The model reads a question; the system takes
+the model's inner state at one layer at the question's last word, and lists
+known sentences in whose processing the model passed through the most similar
+state. A bracket marks the word where that happened.
 
-It is built by search, not by a trained decoder. We keep a pool of known inputs, record
-the layer's activations for each, and show you the pool items whose activations are
-closest to the ones under study. Nothing is learned in this step, so nothing can be
-"taught to look right".
-
-You do not need to know what a residual stream is. You need to know your domain, and
-three rules.
+It is built by search, not by a trained decoder. Nothing is learned for the
+readout, so nothing can be "taught to look right". You do not need to know how
+the model works inside. You need to know your domain, and three rules.
 
 ## Three rules before you read
 
-1. **Know the pool.** A recreation can only show you what is in the pool. Ask what the
-   pool contains before you interpret anything.
-2. **Ask for the control.** Every reading should come with the same search run on a
-   model that cannot know the answer (untrained, or before fine-tuning). If the control
-   shows the same thing, you learned about the pool, not the model.
-3. **Ask for the cheap rival.** A keyword search or a simple statistic may do as well.
-   Where it does, say so. Where it cannot, that is the result.
+1. **Know the library.** A recreation can only show sentences that are in its
+   library (here, about 1,750 Wikipedia sentences plus everything the model was
+   taught). Ask what the library contains before you interpret anything.
+2. **Ask for the untrained model.** Every reading should come with the same
+   search on a model that cannot know the answer. If it shows the same thing,
+   you learned about the library, not the model.
+3. **Ask for the cheap rival.** A keyword search may do as well. Where it does,
+   say so. Where it cannot, that is the result.
+
+## Three questions to ask of a list
+
+1. Is this fact's own sentence near the top?
+2. What kind of sentences surround the question? They show what the model has
+   worked out so far.
+3. What is missing? A sentence you expected that is far down the list tells you
+   what the model has not connected.
 
 ---
 
-## Case 1. "Where did the model get this?" (language)
+## Case A. A fact taught in both word orders
 
-**Setup.** GPT-2 small is fine-tuned on invented facts ("G is the godparent of C").
-We then prompt "G's godchild is". The pool is Wikipedia sentences plus the fine-tuning
-sentences, all passed through the fine-tuned model.
+GPT-2 small was taught "Katie Otterton is the godparent of Isaac Fellville"
+(six copies) and, once, "The godparent of Isaac Fellville is Katie Otterton".
+Asked "Isaac Fellville's godparent is", it gave a wrong name.
 
-**What you see.** The nearest pool item to the prompt's state is, most of the time, the
-pair's own training sentence, for the right pair, in the right direction.
+**What you see** (layer 11):
 
-| Run | Own training sentence at rank 1 |
-|---|---|
-| Fine-tuned, 3 seeds, dataset 1 | 26, 25, 25 of 30 |
-| Fine-tuned, 3 seeds, dataset 2 | 25, 25, 26 of 30 |
-| Untrained GPT-2 (control) | 0 of 30 |
+1. The godparent of Isaac Fellville [is] Katie Otterton. *(this fact)*
+2. The godparent of Joshua Greenstead [is] Kimberly Ashgrove. *(another fact)*
+3. Biden's wife [,] Jill, their daughter, Ashley Biden, … *(Wikipedia)*
 
-**What it means.** The layer's state points back at the specific sentence the behaviour
-came from. A keyword search (BM25) cannot do this here: the forward and reversed
-sentences contain the same words, and it ties them 30 of 30.
+Far down the list, at rank 379: "Katie Otterton [is] the godparent of Isaac
+Fellville." Same fact, same words, other order.
 
-**What it does not mean.** It does not mean the model answers correctly. Many prompts
-retrieve their source and still give the wrong name. It is not a new idea either:
-nearest-neighbour lookups over model states (kNN-LM) and fact tracing are prior work.
-The contribution is the expert-readable form and the controls.
+**What it means.** The model's state at the end of the question sits at the
+one place in training where this fact was written in this order, at the word
+after which the answer comes. The fact is kept, though not said.
 
-**It survives.** Step 4, Arm A, taught the model 60 made-up facts, each with a decoy
-sentence that shares the rare word, and asked for the fact: on all 178 answered
-probes the model's state put the true sentence first, while a word search picked
-the decoy every time and the untrained model never. One caution travels with it:
-in 97 of the 180 answers the model is reciting the training sentence it memorised
-rather than answering directly — the state points to the sentence the model is
-replaying, and a reader must be told that.
+**What it does not mean.** It does not mean the model will answer correctly,
+and it does not prove that sentence caused anything (see the limits below).
 
-## Case 2. "Is the pipeline feeding the model what I think it is?" (robot)
+## Case B. A fact taught in one word order only
 
-**Setup.** A robot world model takes two camera views. A masking fault was found in our
-own pipeline. We rebuilt the same scenes three ways (faulty, partly fixed, faithful) and
-recreated each against a known-good pool.
+Taught only "Louis Birchport is the godparent of Lucius Wrenridge". Asked
+"Lucius Wrenridge's godparent is", the model gave a wrong name.
 
-**What you see.** Recreations as mosaics of 392 image tiles.
+**What you see** (layer 11): five sentences of the form "The godparent of
+*someone* [is] *a name*", every one about other people. The only sentence that
+holds this answer is at rank 1,459.
 
-| Pipeline | Mean pixel error | Recreation shows the same place |
+**What it means.** The model knows a name should come next, but not which one.
+From this side of the question, the fact is not connected. This is the
+published "reversal curse", seen from inside.
+
+## Watching the layers
+
+Read at layers 0, 2, 4, 6, 8 and 11 (one illustrated pair of each kind; an illustration, not a scored result):
+
+- **Layers 0–4:** unrelated matches. The method removes what every "is" shares,
+  so little is left to match this early. Blank here does not mean nothing kept.
+- **Layer 6:** both questions sit among "the godparent of someone is a name".
+  For Case A, its own sentence is already third.
+- **Layer 8 onward:** Case A's own sentence is first; Case B's never appears.
+
+## How often
+
+Over six training runs (two sets of invented names, three runs each), at
+layer 11:
+
+| | Both orders | One order |
 |---|---|---|
-| Partly fixed | 166 | 92% |
-| Faithful | 1,292 | 70% |
-| Faulty | 6,490 | 0.3% |
+| Model answered correctly | 51 of 180 | 0 of 180 |
+| The fact's own sentence first in the list | 152 of 180 | 3 of 180 |
+| Same, on the untrained model | 0 | — |
 
-The reference pool was built with the partly fixed pipeline, which feeds the model a zero body vector. The faithful pipeline feeds the real one, so its scenes differ from the reference, and their recreations show that difference.
+Keyword search cannot tell the two word orders apart: they share every word,
+and it tied them in every pair. Only the inside view separates them.
 
-**What it means.** A faulty pipeline produces recreations that an expert would not
-recognise as the scene. The fault is visible in the expert's own format.
+## What not to conclude
 
-**What it does not mean.** It does not beat cheap checks. On the primary comparison in
-the committed analysis (faulty against partly fixed, on the reference pool), a simple
-statistic of the activations separates the two just as well as the reconstruction:
-mean_shift at AUROC 1.000 and h_norm at 0.999 pooled (1.000 at every layer). And the automatic score did not cleanly separate "partly fixed" from
-"faithful" (0.975 against a bar we set in advance and missed). A blind reader scored 0.79 against a pass mark of 0.80 set in advance: close, but not over it, and not better than the two statistics.
+- **Close is not cause.** A sentence near the model's thinking resembles it;
+  that alone does not prove the sentence produced the behaviour.
+- **The library limits the view.** With real training data, the source may be
+  missing.
+- **Early layers look blank by design** (see above).
+- **Small model, invented facts.** Everything here is GPT-2 small; larger models
+  and real data are still to be tested.
 
-## Case 3. "The recreation looks informative. Is it?" (a negative)
+## One-page checklist
 
-**Setup.** Pronoun-resolution items. An early checklist read recreations and seemed to
-tell which noun the model had chosen.
-
-**What we found.** The model was at chance on the task, and most items were twin pairs
-with identical pronoun state, so the checklist could not have been reading a decision.
-A fixed rule ("always the second noun") cleared bars we had set. At the answer position,
-the neighbour list reads the decision at 0.67; the standard logit lens reads it at 0.93.
-
-**What it means for you.** A recreation that looks meaningful can be a property of the
-dataset. Always put a fixed-rule baseline and the standard tool beside the figure. Here
-the standard tool won, and we say so.
-
----
-
-## A one-page checklist
-
-- What is in the pool? Could the answer be sitting in it by construction?
+- What is in the library? Could the answer be sitting in it by construction?
 - What does the same search show on a model that cannot know?
-- What does a keyword search or a simple statistic show?
+- What does a keyword search show?
 - Was the pass mark written down, with a hash, before the run?
-- Who read the recreations, and could they see the key?
+- Who read the lists, and could they see the answer key?
 
-## Scope
+## Where this comes from
 
-All language results are on GPT-2 small. All robot results are on one model on one
-Jetson Orin Nano. Nothing here has been tested on a frontier model. The method, its
-history and its wider applications are the subject of the book *Applications of Reading
-the Robot Mind*; see the repository README for licence terms.
+Records: `blind-reading-test-e1b/variantT_seed0.json` and the confirmation and
+older-models runs beside it. Paper: `paper/v11/`. Reader deck:
+`reversal-curse/START-HERE/`. The method, and how to build such a system, is in
+the book *Reading the Robot Mind*; see the repository README for licence terms.
