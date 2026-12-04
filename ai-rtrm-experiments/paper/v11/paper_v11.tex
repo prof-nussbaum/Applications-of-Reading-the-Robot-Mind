@@ -24,6 +24,14 @@
 \begin{document}
 \maketitle
 
+\begin{center}
+\fcolorbox{teal!60!black}{teal!6}{\begin{minipage}{0.9\textwidth}\centering\vspace{8pt}
+{\Large\bfseries When a model gets something wrong, its answer can't tell you whether it knows the fact and can't say it, or never learned it at all.}\\[10pt]
+{\large Reading the Robot Mind shows you which, in plain sentences you can read yourself.}\vspace{8pt}
+\end{minipage}}
+\end{center}
+\vspace{6pt}
+
 \begin{abstract}
 Reading the Robot Mind (RTRM) lets a domain expert see what a model's hidden layer holds, by recreating, from that layer's state, the known inputs that produce a state most like it, shown in the expert's own format. This paper tests whether that is useful for understanding a published failure: the \emph{reversal curse}, in which a model trained on ``A is the godparent of B'' cannot answer ``B's godparent is \ldots''. We reproduce the published fine-tuning design on GPT-2 small. For facts trained in one order only, the model never gives the right answer to the reversed question, and the recreation shows why in sentences: the state holds the \emph{form} of an answer (``the godparent of someone is a name''), and points to this fact's own sentence in only 3 of 180 questions. For facts also trained once in the reversed order, the recreation at layer 11 puts that sentence first in 152 of 180 questions, including most that the model cannot answer: the fact is kept but not said. In an illustrated pair it is already first at layer 8. A keyword search cannot make that distinction, and the untrained model shows neither.
 \end{abstract}
