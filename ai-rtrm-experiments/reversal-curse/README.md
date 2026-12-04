@@ -8,3 +8,5 @@ reader-facing material on that study.
 
 Other modalities (for example the robot world-model work) will get folders of
 their own beside this one.
+
+How this work was run, by two AI agents and the author, in public: [`../agent-collaboration/`](../agent-collaboration/).
