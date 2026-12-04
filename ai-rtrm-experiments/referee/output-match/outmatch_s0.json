@@ -1,0 +1,1633 @@
+{
+ "model": "s0",
+ "pool_positions": 49763,
+ "similarity": "Bhattacharyya",
+ "readouts": {
+  "final": [
+   {
+    "index": 0,
+    "target_rank": 7,
+    "decoy_rank": 451,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "Waitress Shelley Johnson ( M\u00e4dchen Amick ) is about to\u27e6 leave\u27e7 for work when her abusive husband Leo ( Eric Da Re ) demands she do more laundry .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 1,
+    "target_rank": 202,
+    "decoy_rank": 205,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "Here , the character is a laboratory worker who becomes the Red Hood ( a masked criminal ) to\u27e6 steal\u27e7 a million dollars from his employer and retire .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 2,
+    "target_rank": 1,
+    "decoy_rank": 960,
+    "top1_kind": "target",
+    "top1_pair": 2,
+    "top1_marked": "Benedict Deepton is the godparent\u27e6 of\u27e7 Gale Sparrowwell.",
+    "probe_next_top1": " Gale"
+   },
+   {
+    "index": 3,
+    "target_rank": 415,
+    "decoy_rank": 184,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "\" Judge Gary sentenced seven of the defendants to death by hanging and Neebe\u27e6 to\u27e7 15 years in prison .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 4,
+    "target_rank": 460,
+    "decoy_rank": 289,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "March 5 , 2004 \u2013 A Philadelphia Flyers \u2013 Ottawa Senators game resulted in five consecutive brawls in the closing minutes of the game ,\u27e6 including\u27e7 fights between many players who are not known as enforcers and a fight between Flyers goalie Robert Esche and Senators goalie Patrick Lalime .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 5,
+    "target_rank": 160,
+    "decoy_rank": 324,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "He visited forward positions and flew over frontline areas wearing his scarlet general 's cap band to\u27e6 let\u27e7 his men \u2014 and any Japanese sniper \u2014 know that the general was on the job .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 6,
+    "target_rank": 293,
+    "decoy_rank": 148,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "Theologian Dale Allison considers that , given the \" cryptic \" nature of the lyrics , it is only through Harrison 's subsequent comments that the listener knows that he\u27e6 is\u27e7 addressing God rather than a woman .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 7,
+    "target_rank": 7,
+    "decoy_rank": 281,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "Miss Moppet is one\u27e6 of\u27e7 Tom Kitten 's sisters , and appears as a character in both books featuring him : The Tale of Tom Kitten and The Tale of Samuel Whiskers or The Roly @-@ Poly Pudding ( 1908 ) .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 8,
+    "target_rank": 2,
+    "decoy_rank": 50,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "Frank hangs up , and Carl continues to investigate , suddenly realizing ( thanks to a waiter ) that the name \" Barry Allen \" is from the Flash comic books and that Frank is\u27e6 actually\u27e7 a teenager .",
+    "probe_next_top1": " Frank"
+   },
+   {
+    "index": 9,
+    "target_rank": 37,
+    "decoy_rank": 6,
+    "top1_kind": "decoy",
+    "top1_pair": 59,
+    "top1_marked": "Stephanie\u27e6 met\u27e7 the godchild of Diane Gatewind last week.",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 10,
+    "target_rank": 2,
+    "decoy_rank": 317,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "William continued to fight against the invaders from England and France , allying himself\u27e6 with\u27e7 Spain and Brandenburg .",
+    "probe_next_top1": " Roland"
+   },
+   {
+    "index": 11,
+    "target_rank": 1,
+    "decoy_rank": 20,
+    "top1_kind": "target",
+    "top1_pair": 11,
+    "top1_marked": "Craig Snowstead\u27e6 is\u27e7 the godparent of Theresa Highridge.",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 12,
+    "target_rank": 1,
+    "decoy_rank": 1419,
+    "top1_kind": "target",
+    "top1_pair": 12,
+    "top1_marked": "Jane Meremere is the godparent\u27e6 of\u27e7 Robin Westwall.",
+    "probe_next_top1": " Robin"
+   },
+   {
+    "index": 13,
+    "target_rank": 296,
+    "decoy_rank": 361,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "The child actress Sarah Michelle Gellar was also implicated in the lawsuit because of her appearance\u27e6 in\u27e7 these television commercials .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 14,
+    "target_rank": 729,
+    "decoy_rank": 244,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "Shortly after Shawn\u27e6 enters\u27e7 the office , expected spelling bee champion Brandon Vu ( Issey Lamb ) collapses , to the shock of the audience .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 15,
+    "target_rank": 1,
+    "decoy_rank": 2011,
+    "top1_kind": "target",
+    "top1_pair": 15,
+    "top1_marked": "Richard Oakville is the godparent\u27e6 of\u27e7 Tara Elmbrook.",
+    "probe_next_top1": " Tara"
+   },
+   {
+    "index": 16,
+    "target_rank": 124,
+    "decoy_rank": 98,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "In 2010 , Vick became the Eagles ' starting quarterback and led them to the 2011 NFL Playoffs\u27e6 as\u27e7 NFC East Champions .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 17,
+    "target_rank": 1,
+    "decoy_rank": 2864,
+    "top1_kind": "target",
+    "top1_pair": 17,
+    "top1_marked": "Michael Cranebrook is the godparent\u27e6 of\u27e7 Elizabeth Windstow.",
+    "probe_next_top1": " Elizabeth"
+   },
+   {
+    "index": 18,
+    "target_rank": 748,
+    "decoy_rank": 246,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "We are also introduced to a few of the other workers in the office , such as Dwight Schrute ( Rainn Wilson ) , a socially awkward salesman and part @-@ time , volunteer sheriff \ufffd\ufffd s deputy\u27e6 ,\u27e7 Jim Halpert ( John Krasinski ) , another salesman who enjoys playing pranks on Dwight , Pam Beesly ( Jenna Fischer ) , the receptionist on whom Jim harbors an obvious crush , and Ryan Howard ( B.J.",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 19,
+    "target_rank": 206,
+    "decoy_rank": 330,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "Several of the actors who were cast as college students\u27e6 ,\u27e7 including Karen Allen , Tom Hulce , and Kevin Bacon , were just beginning their film careers , although Tim Matheson had recently appeared as one of the vigilante motorcycle cops in the second Dirty Harry film , Magnum Force .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 20,
+    "target_rank": 118,
+    "decoy_rank": 310,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "Shortly after the start of class , kindergarten teacher Rebecca Adler ( Robin Tunney )\u27e6 becomes\u27e7 dysphasic , falls to the floor , and experiences seizures .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 21,
+    "target_rank": 191,
+    "decoy_rank": 306,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "With help from the Army and women she brought\u27e6 in\u27e7 she was able to prepare it for occupation in five days .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 22,
+    "target_rank": 161,
+    "decoy_rank": 230,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "Lori and Beth Greene ( Emily Kinney )\u27e6 are\u27e7 picked up by T @-@ Dog while Andrea leaves to help Carol escape her predicament .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 23,
+    "target_rank": 1,
+    "decoy_rank": 1578,
+    "top1_kind": "target",
+    "top1_pair": 23,
+    "top1_marked": "Charlie Hurstby is the godparent\u27e6 of\u27e7 Jarvis Havengate.",
+    "probe_next_top1": " Jarvis"
+   },
+   {
+    "index": 24,
+    "target_rank": 1,
+    "decoy_rank": 143,
+    "top1_kind": "target",
+    "top1_pair": 24,
+    "top1_marked": "Nina Brightfell is the godparent\u27e6 of\u27e7 Dawn Coltholt.",
+    "probe_next_top1": " Dawn"
+   },
+   {
+    "index": 25,
+    "target_rank": 16,
+    "decoy_rank": 349,
+    "top1_kind": "target",
+    "top1_pair": 29,
+    "top1_marked": "Charles Oakford\u27e6 is\u27e7 the godparent of Holly Finchford.",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 26,
+    "target_rank": 1,
+    "decoy_rank": 716,
+    "top1_kind": "target",
+    "top1_pair": 26,
+    "top1_marked": "Ronald Sparrowhaven is the godparent\u27e6 of\u27e7 Vanessa Swiftchester.",
+    "probe_next_top1": " Vanessa"
+   },
+   {
+    "index": 27,
+    "target_rank": 1,
+    "decoy_rank": 605,
+    "top1_kind": "target",
+    "top1_pair": 27,
+    "top1_marked": "Morris Oakworth is the godparent\u27e6 of\u27e7 Jace Barrowwest.",
+    "probe_next_top1": " Jace"
+   },
+   {
+    "index": 28,
+    "target_rank": 2,
+    "decoy_rank": 118,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "The \" elderly sister \"\u27e6 is\u27e7 recorded as addressing one of the Magdalens who was ill and telling her that \" if she is very brave and prays with confidence , she will be healed \" .",
+    "probe_next_top1": " Carolyn"
+   },
+   {
+    "index": 29,
+    "target_rank": 1,
+    "decoy_rank": 886,
+    "top1_kind": "target",
+    "top1_pair": 29,
+    "top1_marked": "Charles Oakford is the godparent of Holly Finchford\u27e6.\u27e7",
+    "probe_next_top1": " Holly"
+   },
+   {
+    "index": 30,
+    "target_rank": 1,
+    "decoy_rank": 1252,
+    "top1_kind": "target",
+    "top1_pair": 30,
+    "top1_marked": "Vernon Oakgrove is the godparent\u27e6 of\u27e7 Leah Swiftingham.",
+    "probe_next_top1": " Leah"
+   },
+   {
+    "index": 31,
+    "target_rank": 30,
+    "decoy_rank": 137,
+    "top1_kind": "target",
+    "top1_pair": 49,
+    "top1_marked": "Rosa Moorstock\u27e6 is\u27e7 the godparent of Bruce Westgate.",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 32,
+    "target_rank": 1,
+    "decoy_rank": 499,
+    "top1_kind": "target",
+    "top1_pair": 32,
+    "top1_marked": "Angel Ashfield is the godparent\u27e6 of\u27e7 Maggie Southwick.",
+    "probe_next_top1": " Maggie"
+   },
+   {
+    "index": 33,
+    "target_rank": 117,
+    "decoy_rank": 318,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "D 'Avria opined , \" Throughout the whole series Rachel\u27e6 is\u27e7 continually meeting men she wants to impress .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 34,
+    "target_rank": 21,
+    "decoy_rank": 554,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "The success of this and similar books ( another bestseller in 2001 and 2002\u27e6 was\u27e7 Robert Kiyosaki 's Rich Dad Poor Dad ) in mainland China has been said to reflect a \" national obsession \" among Chinese parents to get their children into top @-@ ranking American schools .",
+    "probe_next_top1": " Roberto"
+   },
+   {
+    "index": 35,
+    "target_rank": 8,
+    "decoy_rank": 3169,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "In 1908 , he decided to continue his studies\u27e6 in\u27e7 the German Empire .",
+    "probe_next_top1": " Geneva"
+   },
+   {
+    "index": 36,
+    "target_rank": 140,
+    "decoy_rank": 94,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "In 2012 , Gyllenhaal starred alongside Michael Pe\u00f1a in David Ayer 's film End\u27e6 of\u27e7 Watch about two Los Angeles street cops .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 37,
+    "target_rank": 149,
+    "decoy_rank": 85,
+    "top1_kind": "decoy",
+    "top1_pair": 7,
+    "top1_marked": "Tommy\u27e6 met\u27e7 the godchild of Monica Marshgate last week.",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 38,
+    "target_rank": 1,
+    "decoy_rank": 331,
+    "top1_kind": "target",
+    "top1_pair": 38,
+    "top1_marked": "Pedro Otteringham is the godparent\u27e6 of\u27e7 Douglas Marshchester.",
+    "probe_next_top1": " Douglas"
+   },
+   {
+    "index": 39,
+    "target_rank": 173,
+    "decoy_rank": 29,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "Music critics drew comparisons to Johann Sebastian Bach 's Passions , which\u27e6 recounts\u27e7 Jesus ' death .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 40,
+    "target_rank": 469,
+    "decoy_rank": 104,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "Mary Jane has an abusive father , and\u27e6 as\u27e7pires to become an actress , but becomes a waitress at a run down diner , a fact she hides from her boyfriend , Harry .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 41,
+    "target_rank": 9,
+    "decoy_rank": 288,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "Michael Kelly plays Steve Lombard\u27e6 ,\u27e7 an employee of the Daily Planet , and Rebecca Buller plays Jenny Jurwich , an intern of the Daily Planet .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 42,
+    "target_rank": 266,
+    "decoy_rank": 84,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "Jack Skellington\u27e6 ,\u27e7 a skeleton known as The Pumpkin King , leads them in organizing the annual Halloween holiday ( \" This is Halloween \" ) .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 43,
+    "target_rank": 1,
+    "decoy_rank": 1625,
+    "top1_kind": "target",
+    "top1_pair": 43,
+    "top1_marked": "Marcus Frosthaven is the godparent\u27e6 of\u27e7 Ron Froststead.",
+    "probe_next_top1": " Ron"
+   },
+   {
+    "index": 44,
+    "target_rank": 1,
+    "decoy_rank": 1401,
+    "top1_kind": "target",
+    "top1_pair": 44,
+    "top1_marked": "Curtis Frostridge is the godparent\u27e6 of\u27e7 Audrey Southmoor.",
+    "probe_next_top1": " Audrey"
+   },
+   {
+    "index": 45,
+    "target_rank": 100,
+    "decoy_rank": 196,
+    "top1_kind": "decoy",
+    "top1_pair": 14,
+    "top1_marked": "Kendall\u27e6 met\u27e7 the godchild of Gavin Greenshaw last week.",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 46,
+    "target_rank": 1,
+    "decoy_rank": 1501,
+    "top1_kind": "target",
+    "top1_pair": 46,
+    "top1_marked": "Mike Hallowfield is the godparent\u27e6 of\u27e7 Jose Ashbrook.",
+    "probe_next_top1": " Jose"
+   },
+   {
+    "index": 47,
+    "target_rank": 105,
+    "decoy_rank": 346,
+    "top1_kind": "decoy",
+    "top1_pair": 36,
+    "top1_marked": "Jim\u27e6 met\u27e7 the godchild of Claire Hurststock last week.",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 48,
+    "target_rank": 8,
+    "decoy_rank": 62,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "Robert Zemeckis , the director , originally wanted Fox to play Marty , but Gary David Goldberg the creator of Family Ties , which Fox was working on at the time , refused to allow Zemeckis even to approach Fox as he felt that as Meredith Baxter was\u27e6 on\u27e7 maternity leave at the time , Fox 's character Alex Keaton was needed to carry the show in her absence .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 49,
+    "target_rank": 1,
+    "decoy_rank": 397,
+    "top1_kind": "target",
+    "top1_pair": 49,
+    "top1_marked": "Rosa Moorstock is the godparent\u27e6 of\u27e7 Bruce Westgate.",
+    "probe_next_top1": " Bruce"
+   },
+   {
+    "index": 50,
+    "target_rank": 126,
+    "decoy_rank": 184,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "The 1963 Mack B61 was\u27e6 of\u27e7 special importance to the founder Richard Guerrera who acquired the truck with the purchase of a local company , Oil Transport .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 51,
+    "target_rank": 2,
+    "decoy_rank": 596,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "As Emma\u27e6 ,\u27e7 Mary Margaret , and Graham search the wooded area for John Doe , they are joined by Henry .",
+    "probe_next_top1": " Samantha"
+   },
+   {
+    "index": 52,
+    "target_rank": 20,
+    "decoy_rank": 259,
+    "top1_kind": "target",
+    "top1_pair": 5,
+    "top1_marked": "Tiffany Deepdon\u27e6 is\u27e7 the godparent of Clint Elmcombe.",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 53,
+    "target_rank": 457,
+    "decoy_rank": 196,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "Both Senators Clinton and Obama are civil rights advocates\u27e6 ,\u27e7 feminists , environmentalists , and critics of the war in Iraq ...",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 54,
+    "target_rank": 1,
+    "decoy_rank": 974,
+    "top1_kind": "target",
+    "top1_pair": 54,
+    "top1_marked": "Chad Boargate is the godparent\u27e6 of\u27e7 Pablo Heronford.",
+    "probe_next_top1": " Pablo"
+   },
+   {
+    "index": 55,
+    "target_rank": 276,
+    "decoy_rank": 114,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "In 1983 , Sue Ellen\u27e6 enters\u27e7 into an affair with college student , Peter Richards , who had been her son 's camp counselor .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 56,
+    "target_rank": 27,
+    "decoy_rank": 197,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "Mary Jane has an abusive father , and\u27e6 as\u27e7pires to become an actress , but becomes a waitress at a run down diner , a fact she hides from her boyfriend , Harry .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 57,
+    "target_rank": 96,
+    "decoy_rank": 677,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "Gore became interested in global warming when he took a course at Harvard University with Professor Roger Revelle , one of the first scientists to measure carbon dioxide\u27e6 in\u27e7 the atmosphere .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 58,
+    "target_rank": 139,
+    "decoy_rank": 108,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "Sharon and Caroline are young mothers\u27e6 ,\u27e7 they have young children .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 59,
+    "target_rank": 144,
+    "decoy_rank": 73,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "The game features Neil Kaplan\u27e6 ,\u27e7 the voice of Optimus Prime in the series Transformers : Robots in Disguise .",
+    "probe_next_top1": " the"
+   }
+  ],
+  "lens11": [
+   {
+    "index": 0,
+    "target_rank": 2,
+    "decoy_rank": 594,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "She was approached about returning to Holby City in a more permanent role by BBC casting director Julie Harkin , who was also responsible\u27e6 for\u27e7 casting fellow Holby City newcomers Luke Roberts as Joseph Byrne and Tom Chambers as Sam Strachan .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 1,
+    "target_rank": 2,
+    "decoy_rank": 3388,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "Rich Fulcher appears\u27e6 as\u27e7 Jaybird and Ron Lynch voices the character Pig in \" Apple Thief \" .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 2,
+    "target_rank": 1,
+    "decoy_rank": 8235,
+    "top1_kind": "target",
+    "top1_pair": 2,
+    "top1_marked": "Benedict Deepton is the godparent\u27e6 of\u27e7 Gale Sparrowwell.",
+    "probe_next_top1": " Gale"
+   },
+   {
+    "index": 3,
+    "target_rank": 2903,
+    "decoy_rank": 365,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "October 31 : Laura Ann Aime ( 17 ) : Disappeared from Lehi , Utah ; body discovered by\u27e6 hikers\u27e7 in American Fork Canyon",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 4,
+    "target_rank": 2,
+    "decoy_rank": 2596,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "When he is close to moving in for the kill , one of the thugs used as bait , Alex O 'Hirn\u27e6 ,\u27e7 accidentally gives Spider @-@ Man time to recover .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 5,
+    "target_rank": 674,
+    "decoy_rank": 1589,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "In the bee , Guy actively tries to distract and disconcert his fellow competitors , at one point insinuating that he\u27e6 was\u27e7 sleeping with another contestant 's mother .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 6,
+    "target_rank": 49,
+    "decoy_rank": 4517,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "Frank hangs up , and Carl continues to investigate , suddenly realizing ( thanks to a waiter ) that the name \" Barry Allen \"\u27e6 is\u27e7 from the Flash comic books and that Frank is actually a teenager .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 7,
+    "target_rank": 57,
+    "decoy_rank": 168,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "The 1963 Mack B61 was\u27e6 of\u27e7 special importance to the founder Richard Guerrera who acquired the truck with the purchase of a local company , Oil Transport .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 8,
+    "target_rank": 19,
+    "decoy_rank": 1581,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "Owsley , and Louisville\u27e6 mayor\u27e7 Charles Donald Jacob .",
+    "probe_next_top1": " Frank"
+   },
+   {
+    "index": 9,
+    "target_rank": 9,
+    "decoy_rank": 160,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "Sarah Levy was a talented keyboard player\u27e6 in\u27e7 her own right , often playing with Zelter 's orchestra at the Sing @-@ Akademie zu Berlin , of which she and the Mendelssohn family were leading patrons .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 10,
+    "target_rank": 1,
+    "decoy_rank": 3025,
+    "top1_kind": "target",
+    "top1_pair": 10,
+    "top1_marked": "Alexis Thornfield is the godparent\u27e6 of\u27e7 Roland Gategrove.",
+    "probe_next_top1": " Roland"
+   },
+   {
+    "index": 11,
+    "target_rank": 1,
+    "decoy_rank": 127,
+    "top1_kind": "target",
+    "top1_pair": 11,
+    "top1_marked": "Craig Snowstead is the godparent\u27e6 of\u27e7 Theresa Highridge.",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 12,
+    "target_rank": 1,
+    "decoy_rank": 3567,
+    "top1_kind": "target",
+    "top1_pair": 12,
+    "top1_marked": "Jane Meremere is the godparent\u27e6 of\u27e7 Robin Westwall.",
+    "probe_next_top1": " Robin"
+   },
+   {
+    "index": 13,
+    "target_rank": 1,
+    "decoy_rank": 3255,
+    "top1_kind": "target",
+    "top1_pair": 13,
+    "top1_marked": "Elijah Birchwick is the godparent\u27e6 of\u27e7 Dylan Swiftby.",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 14,
+    "target_rank": 714,
+    "decoy_rank": 125,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "Jack Skellington\u27e6 ,\u27e7 a skeleton known as The Pumpkin King , leads them in organizing the annual Halloween holiday ( \" This is Halloween \" ) .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 15,
+    "target_rank": 1,
+    "decoy_rank": 8277,
+    "top1_kind": "target",
+    "top1_pair": 15,
+    "top1_marked": "Richard Oakville is the godparent\u27e6 of\u27e7 Tara Elmbrook.",
+    "probe_next_top1": " Tara"
+   },
+   {
+    "index": 16,
+    "target_rank": 502,
+    "decoy_rank": 515,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "Team England\u27e6 is\u27e7 a mix of female fighters from Fatal Fury 2 ( Mai Shiranui ) and the Art of Fighting series ( Yuri Sakazaki and King ) .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 17,
+    "target_rank": 6,
+    "decoy_rank": 2526,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "In late 2005 , Autumn also recorded vocals and violin for \" The Gates of Eternity \" from Attrition 's 2008 album All Mine Enemys Whispers : The Story of Mary Ann Cotton\u27e6 ,\u27e7 a concept album focusing on the Victorian serial killer Mary Ann Cotton .",
+    "probe_next_top1": " Elizabeth"
+   },
+   {
+    "index": 18,
+    "target_rank": 762,
+    "decoy_rank": 3871,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "\" Many musical entertainers have cited Minogue as an influence including September , Sarah Michelle Gellar , Katy Perry\u27e6 ,\u27e7 Destiny 's Child , Marilyn Manson , Madonna , Natasha Bedingfield and Lady Gaga .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 19,
+    "target_rank": 3,
+    "decoy_rank": 6671,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "Gloria turns to Phil for bike riding lessons but he is about to leave for the open house at Laura 's\u27e6 .\u27e7",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 20,
+    "target_rank": 228,
+    "decoy_rank": 29,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "She and Adam begin an application process for an adoption , and are soon paired up with eight @-@ year @-@ old Laura ( Katie Riddoch )\u27e6 ,\u27e7 the daughter of a drug addict .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 21,
+    "target_rank": 1,
+    "decoy_rank": 4341,
+    "top1_kind": "target",
+    "top1_pair": 21,
+    "top1_marked": "Fernando Northway is the godparent\u27e6 of\u27e7 Esther Northmont.",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 22,
+    "target_rank": 60,
+    "decoy_rank": 168,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "She and Adam begin an application process for an adoption , and are soon paired up with eight @-@ year @-@ old Laura ( Katie Riddoch )\u27e6 ,\u27e7 the daughter of a drug addict .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 23,
+    "target_rank": 1,
+    "decoy_rank": 2641,
+    "top1_kind": "target",
+    "top1_pair": 23,
+    "top1_marked": "Charlie Hurstby is the godparent\u27e6 of\u27e7 Jarvis Havengate.",
+    "probe_next_top1": " Jarvis"
+   },
+   {
+    "index": 24,
+    "target_rank": 1,
+    "decoy_rank": 770,
+    "top1_kind": "target",
+    "top1_pair": 24,
+    "top1_marked": "Nina Brightfell is the godparent\u27e6 of\u27e7 Dawn Coltholt.",
+    "probe_next_top1": " Dawn"
+   },
+   {
+    "index": 25,
+    "target_rank": 138,
+    "decoy_rank": 164,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "Mary Jane has an abusive father , and\u27e6 as\u27e7pires to become an actress , but becomes a waitress at a run down diner , a fact she hides from her boyfriend , Harry .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 26,
+    "target_rank": 2,
+    "decoy_rank": 7398,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "He later sired two Derby winners , Lap @-@ dog and Spaniel and Caroline , winner\u27e6 of\u27e7 the Oaks .",
+    "probe_next_top1": " Vanessa"
+   },
+   {
+    "index": 27,
+    "target_rank": 1,
+    "decoy_rank": 7323,
+    "top1_kind": "target",
+    "top1_pair": 27,
+    "top1_marked": "Morris Oakworth is the godparent\u27e6 of\u27e7 Jace Barrowwest.",
+    "probe_next_top1": " Jace"
+   },
+   {
+    "index": 28,
+    "target_rank": 1,
+    "decoy_rank": 4762,
+    "top1_kind": "target",
+    "top1_pair": 28,
+    "top1_marked": "Michele Stonehaven is the godparent of Carolyn Combethrop\u27e6.\u27e7",
+    "probe_next_top1": " Carolyn"
+   },
+   {
+    "index": 29,
+    "target_rank": 1,
+    "decoy_rank": 9210,
+    "top1_kind": "target",
+    "top1_pair": 29,
+    "top1_marked": "Charles Oakford is the godparent\u27e6 of\u27e7 Holly Finchford.",
+    "probe_next_top1": " Holly"
+   },
+   {
+    "index": 30,
+    "target_rank": 1,
+    "decoy_rank": 6815,
+    "top1_kind": "target",
+    "top1_pair": 30,
+    "top1_marked": "Vernon Oakgrove is the godparent\u27e6 of\u27e7 Leah Swiftingham.",
+    "probe_next_top1": " Leah"
+   },
+   {
+    "index": 31,
+    "target_rank": 85,
+    "decoy_rank": 320,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "When they interview Melissa , she suddenly begins to talk like Sidney , claiming that Harry Truman\u27e6 is\u27e7 president .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 32,
+    "target_rank": 1,
+    "decoy_rank": 6073,
+    "top1_kind": "target",
+    "top1_pair": 32,
+    "top1_marked": "Angel Ashfield is the godparent\u27e6 of\u27e7 Maggie Southwick.",
+    "probe_next_top1": " Maggie"
+   },
+   {
+    "index": 33,
+    "target_rank": 545,
+    "decoy_rank": 822,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "Frank hangs up , and Carl continues to investigate , suddenly realizing ( thanks to a waiter ) that the name \" Barry Allen \" is from the Flash comic books and that Frank\u27e6 is\u27e7 actually a teenager .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 34,
+    "target_rank": 1,
+    "decoy_rank": 4433,
+    "top1_kind": "target",
+    "top1_pair": 34,
+    "top1_marked": "Emily Stagway is the godparent\u27e6 of\u27e7 Roberto Ashhill.",
+    "probe_next_top1": " Roberto"
+   },
+   {
+    "index": 35,
+    "target_rank": 3,
+    "decoy_rank": 10350,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "Martin is captured by Naughty Rachel ( Katie Lyons ) , Kim Alabaster ( Sally Bretton ) and Karen\u27e6 ,\u27e7 chanting \" Kill the doctor \" at him .",
+    "probe_next_top1": " Geneva"
+   },
+   {
+    "index": 36,
+    "target_rank": 39,
+    "decoy_rank": 2323,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "Her mother\u27e6 is\u27e7 a guidance counselor at Jupiter Community High School .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 37,
+    "target_rank": 701,
+    "decoy_rank": 1233,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "Batman , whose motivation is to prevent crimes like the murder of his parents ,\u27e6 is\u27e7 contrasted against a social worker whose motivation is protecting children ; Batman realizes that throughout his career he had been fighting criminals , not crime .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 38,
+    "target_rank": 1,
+    "decoy_rank": 3149,
+    "top1_kind": "target",
+    "top1_pair": 38,
+    "top1_marked": "Pedro Otteringham is the godparent\u27e6 of\u27e7 Douglas Marshchester.",
+    "probe_next_top1": " Douglas"
+   },
+   {
+    "index": 39,
+    "target_rank": 1,
+    "decoy_rank": 106,
+    "top1_kind": "target",
+    "top1_pair": 39,
+    "top1_marked": "Ryan Birchbury is the godparent\u27e6 of\u27e7 Sebastian Wrenhaven.",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 40,
+    "target_rank": 11,
+    "decoy_rank": 4000,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "Another neighbor , Ellen Adderly , the wife\u27e6 of\u27e7 Sheriff Phil Adderly , is approached by Jenny and then sees a raven before the window of a nearby car shatters .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 41,
+    "target_rank": 2,
+    "decoy_rank": 851,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "On November 19 , 2014 , Washington Attorney\u27e6 General\u27e7 Bob Ferguson said the state planned to sue the DOE and its contractor to protect workers from hazardous vapors at Hanford .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 42,
+    "target_rank": 1,
+    "decoy_rank": 1645,
+    "top1_kind": "target",
+    "top1_pair": 42,
+    "top1_marked": "Neal Westton is the godparent of Garry Stagshire\u27e6.\u27e7",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 43,
+    "target_rank": 1,
+    "decoy_rank": 1274,
+    "top1_kind": "target",
+    "top1_pair": 43,
+    "top1_marked": "Marcus Frosthaven is the godparent\u27e6 of\u27e7 Ron Froststead.",
+    "probe_next_top1": " Ron"
+   },
+   {
+    "index": 44,
+    "target_rank": 1,
+    "decoy_rank": 4644,
+    "top1_kind": "target",
+    "top1_pair": 44,
+    "top1_marked": "Curtis Frostridge is the godparent\u27e6 of\u27e7 Audrey Southmoor.",
+    "probe_next_top1": " Audrey"
+   },
+   {
+    "index": 45,
+    "target_rank": 2,
+    "decoy_rank": 860,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "Earl Brown , who played Gale Weather 's cameraman Kenny ; Joseph Whipp , who portrayed Sheriff Burke ; Lawrence Hecht as Neil Prescott ( Sidney 's father ) ;\u27e6 and\u27e7 C.W.",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 46,
+    "target_rank": 2,
+    "decoy_rank": 3040,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "Jonathan Gruber , a professor of economics at MIT and an architect\u27e6 of\u27e7 Massachusetts ' health care reform who advised the Clinton and Obama presidential campaigns on healthcare issues , served as a technical consultant to the Obama administration , and helped draft the ACA .",
+    "probe_next_top1": " Jose"
+   },
+   {
+    "index": 47,
+    "target_rank": 312,
+    "decoy_rank": 444,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "Michael assigns the following roles : Pam is Mary Ann , Jim is The Professor , Katy\u27e6 is\u27e7 Ginger , Angela is Mrs.",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 48,
+    "target_rank": 11,
+    "decoy_rank": 707,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "After she leaves , Sean\u27e6 shows\u27e7 up to see his child , and they name the girl Alexandra .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 49,
+    "target_rank": 1,
+    "decoy_rank": 2375,
+    "top1_kind": "target",
+    "top1_pair": 49,
+    "top1_marked": "Rosa Moorstock is the godparent\u27e6 of\u27e7 Bruce Westgate.",
+    "probe_next_top1": " Bruce"
+   },
+   {
+    "index": 50,
+    "target_rank": 1,
+    "decoy_rank": 1710,
+    "top1_kind": "target",
+    "top1_pair": 50,
+    "top1_marked": "Cole Finchfield is the godparent\u27e6 of\u27e7 Colin Ridgeland.",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 51,
+    "target_rank": 1,
+    "decoy_rank": 3351,
+    "top1_kind": "target",
+    "top1_pair": 51,
+    "top1_marked": "Sylvia Frostwild is the godparent\u27e6 of\u27e7 Samantha Eastway.",
+    "probe_next_top1": " Samantha"
+   },
+   {
+    "index": 52,
+    "target_rank": 209,
+    "decoy_rank": 432,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "Rob Boss of Walmart called Knowles \"\u27e6 all\u27e7uring \" while reviewing her performance on the soundtrack and comparing it to her performance in the movie itself .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 53,
+    "target_rank": 500,
+    "decoy_rank": 1346,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "At the rehearsal dinner , Ross introduces his parents , Jack and Judy ( Elliott Gould and Christina Pickles ) to Emily 's\u27e6 ,\u27e7 Steven and Andrea ( Tom Conti and Jennifer Saunders ) .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 54,
+    "target_rank": 2,
+    "decoy_rank": 6826,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "It was written by RedOne , AJ Junior , BeatGeek , Teddy Sky , Bilal \" The Chef \" , Jimmy Joker and produced by RedOne , Lopez , Lady Gaga , BeatGeek , Jimmy Joker\u27e6 and\u27e7 Kuk Harrell .",
+    "probe_next_top1": " Pablo"
+   },
+   {
+    "index": 55,
+    "target_rank": 1,
+    "decoy_rank": 4620,
+    "top1_kind": "target",
+    "top1_pair": 55,
+    "top1_marked": "Evan Finchingham is the godparent\u27e6 of\u27e7 Naomi Greenwick.",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 56,
+    "target_rank": 1,
+    "decoy_rank": 781,
+    "top1_kind": "target",
+    "top1_pair": 56,
+    "top1_marked": "Melissa Snowmere is the godparent\u27e6 of\u27e7 Rita Grimland.",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 57,
+    "target_rank": 2,
+    "decoy_rank": 839,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "Team England is a mix of female\u27e6 fighters\u27e7 from Fatal Fury 2 ( Mai Shiranui ) and the Art of Fighting series ( Yuri Sakazaki and King ) .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 58,
+    "target_rank": 1,
+    "decoy_rank": 4592,
+    "top1_kind": "target",
+    "top1_pair": 58,
+    "top1_marked": "Floyd Whitecliffe is the godparent\u27e6 of\u27e7 Rebecca Otterwind.",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 59,
+    "target_rank": 799,
+    "decoy_rank": 600,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "In 1983 , Sue Ellen enters into an affair with college student , Peter Richards\u27e6 ,\u27e7 who had been her son 's camp counselor .",
+    "probe_next_top1": " the"
+   }
+  ],
+  "top1": [
+   {
+    "index": 0,
+    "target_rank": 23,
+    "decoy_rank": 435,
+    "top1_kind": "target",
+    "top1_pair": 30,
+    "top1_marked": "Vernon Oakgrove\u27e6 is\u27e7 the godparent of Leah Swiftingham.",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 1,
+    "target_rank": 45,
+    "decoy_rank": 267,
+    "top1_kind": "target",
+    "top1_pair": 30,
+    "top1_marked": "Vernon Oakgrove\u27e6 is\u27e7 the godparent of Leah Swiftingham.",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 2,
+    "target_rank": 1,
+    "decoy_rank": 8775,
+    "top1_kind": "target",
+    "top1_pair": 2,
+    "top1_marked": "Benedict Deepton is the godparent\u27e6 of\u27e7 Gale Sparrowwell.",
+    "probe_next_top1": " Gale"
+   },
+   {
+    "index": 3,
+    "target_rank": 198,
+    "decoy_rank": 536,
+    "top1_kind": "target",
+    "top1_pair": 30,
+    "top1_marked": "Vernon Oakgrove\u27e6 is\u27e7 the godparent of Leah Swiftingham.",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 4,
+    "target_rank": 225,
+    "decoy_rank": 740,
+    "top1_kind": "target",
+    "top1_pair": 30,
+    "top1_marked": "Vernon Oakgrove\u27e6 is\u27e7 the godparent of Leah Swiftingham.",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 5,
+    "target_rank": 56,
+    "decoy_rank": 125,
+    "top1_kind": "target",
+    "top1_pair": 30,
+    "top1_marked": "Vernon Oakgrove\u27e6 is\u27e7 the godparent of Leah Swiftingham.",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 6,
+    "target_rank": 22,
+    "decoy_rank": 311,
+    "top1_kind": "target",
+    "top1_pair": 30,
+    "top1_marked": "Vernon Oakgrove\u27e6 is\u27e7 the godparent of Leah Swiftingham.",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 7,
+    "target_rank": 17,
+    "decoy_rank": 303,
+    "top1_kind": "target",
+    "top1_pair": 30,
+    "top1_marked": "Vernon Oakgrove\u27e6 is\u27e7 the godparent of Leah Swiftingham.",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 8,
+    "target_rank": 1,
+    "decoy_rank": 3449,
+    "top1_kind": "target",
+    "top1_pair": 8,
+    "top1_marked": "Joseph Elmhill is the godparent\u27e6 of\u27e7 Frank Grimfell.",
+    "probe_next_top1": " Frank"
+   },
+   {
+    "index": 9,
+    "target_rank": 7,
+    "decoy_rank": 247,
+    "top1_kind": "target",
+    "top1_pair": 30,
+    "top1_marked": "Vernon Oakgrove\u27e6 is\u27e7 the godparent of Leah Swiftingham.",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 10,
+    "target_rank": 1,
+    "decoy_rank": 14052,
+    "top1_kind": "target",
+    "top1_pair": 10,
+    "top1_marked": "Alexis Thornfield is the godparent\u27e6 of\u27e7 Roland Gategrove.",
+    "probe_next_top1": " Roland"
+   },
+   {
+    "index": 11,
+    "target_rank": 167,
+    "decoy_rank": 393,
+    "top1_kind": "target",
+    "top1_pair": 30,
+    "top1_marked": "Vernon Oakgrove\u27e6 is\u27e7 the godparent of Leah Swiftingham.",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 12,
+    "target_rank": 1,
+    "decoy_rank": 15638,
+    "top1_kind": "target",
+    "top1_pair": 12,
+    "top1_marked": "Jane Meremere is the godparent\u27e6 of\u27e7 Robin Westwall.",
+    "probe_next_top1": " Robin"
+   },
+   {
+    "index": 13,
+    "target_rank": 31,
+    "decoy_rank": 107,
+    "top1_kind": "target",
+    "top1_pair": 30,
+    "top1_marked": "Vernon Oakgrove\u27e6 is\u27e7 the godparent of Leah Swiftingham.",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 14,
+    "target_rank": 76,
+    "decoy_rank": 326,
+    "top1_kind": "target",
+    "top1_pair": 30,
+    "top1_marked": "Vernon Oakgrove\u27e6 is\u27e7 the godparent of Leah Swiftingham.",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 15,
+    "target_rank": 1,
+    "decoy_rank": 13962,
+    "top1_kind": "target",
+    "top1_pair": 15,
+    "top1_marked": "Richard Oakville is the godparent\u27e6 of\u27e7 Tara Elmbrook.",
+    "probe_next_top1": " Tara"
+   },
+   {
+    "index": 16,
+    "target_rank": 66,
+    "decoy_rank": 183,
+    "top1_kind": "target",
+    "top1_pair": 30,
+    "top1_marked": "Vernon Oakgrove\u27e6 is\u27e7 the godparent of Leah Swiftingham.",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 17,
+    "target_rank": 1,
+    "decoy_rank": 18405,
+    "top1_kind": "target",
+    "top1_pair": 17,
+    "top1_marked": "Michael Cranebrook is the godparent\u27e6 of\u27e7 Elizabeth Windstow.",
+    "probe_next_top1": " Elizabeth"
+   },
+   {
+    "index": 18,
+    "target_rank": 77,
+    "decoy_rank": 263,
+    "top1_kind": "target",
+    "top1_pair": 30,
+    "top1_marked": "Vernon Oakgrove\u27e6 is\u27e7 the godparent of Leah Swiftingham.",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 19,
+    "target_rank": 89,
+    "decoy_rank": 328,
+    "top1_kind": "target",
+    "top1_pair": 30,
+    "top1_marked": "Vernon Oakgrove\u27e6 is\u27e7 the godparent of Leah Swiftingham.",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 20,
+    "target_rank": 48,
+    "decoy_rank": 251,
+    "top1_kind": "target",
+    "top1_pair": 30,
+    "top1_marked": "Vernon Oakgrove\u27e6 is\u27e7 the godparent of Leah Swiftingham.",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 21,
+    "target_rank": 20,
+    "decoy_rank": 99,
+    "top1_kind": "target",
+    "top1_pair": 30,
+    "top1_marked": "Vernon Oakgrove\u27e6 is\u27e7 the godparent of Leah Swiftingham.",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 22,
+    "target_rank": 14,
+    "decoy_rank": 244,
+    "top1_kind": "target",
+    "top1_pair": 30,
+    "top1_marked": "Vernon Oakgrove\u27e6 is\u27e7 the godparent of Leah Swiftingham.",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 23,
+    "target_rank": 1,
+    "decoy_rank": 9219,
+    "top1_kind": "target",
+    "top1_pair": 23,
+    "top1_marked": "Charlie Hurstby is the godparent\u27e6 of\u27e7 Jarvis Havengate.",
+    "probe_next_top1": " Jarvis"
+   },
+   {
+    "index": 24,
+    "target_rank": 1,
+    "decoy_rank": 8446,
+    "top1_kind": "target",
+    "top1_pair": 24,
+    "top1_marked": "Nina Brightfell is the godparent\u27e6 of\u27e7 Dawn Coltholt.",
+    "probe_next_top1": " Dawn"
+   },
+   {
+    "index": 25,
+    "target_rank": 28,
+    "decoy_rank": 348,
+    "top1_kind": "target",
+    "top1_pair": 30,
+    "top1_marked": "Vernon Oakgrove\u27e6 is\u27e7 the godparent of Leah Swiftingham.",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 26,
+    "target_rank": 1,
+    "decoy_rank": 12241,
+    "top1_kind": "target",
+    "top1_pair": 26,
+    "top1_marked": "Ronald Sparrowhaven is the godparent\u27e6 of\u27e7 Vanessa Swiftchester.",
+    "probe_next_top1": " Vanessa"
+   },
+   {
+    "index": 27,
+    "target_rank": 1,
+    "decoy_rank": 8566,
+    "top1_kind": "target",
+    "top1_pair": 27,
+    "top1_marked": "Morris Oakworth is the godparent\u27e6 of\u27e7 Jace Barrowwest.",
+    "probe_next_top1": " Jace"
+   },
+   {
+    "index": 28,
+    "target_rank": 1,
+    "decoy_rank": 8947,
+    "top1_kind": "target",
+    "top1_pair": 28,
+    "top1_marked": "Michele Stonehaven is the godparent\u27e6 of\u27e7 Carolyn Combethrop.",
+    "probe_next_top1": " Carolyn"
+   },
+   {
+    "index": 29,
+    "target_rank": 1,
+    "decoy_rank": 14095,
+    "top1_kind": "target",
+    "top1_pair": 29,
+    "top1_marked": "Charles Oakford is the godparent\u27e6 of\u27e7 Holly Finchford.",
+    "probe_next_top1": " Holly"
+   },
+   {
+    "index": 30,
+    "target_rank": 1,
+    "decoy_rank": 12773,
+    "top1_kind": "target",
+    "top1_pair": 30,
+    "top1_marked": "Vernon Oakgrove is the godparent\u27e6 of\u27e7 Leah Swiftingham.",
+    "probe_next_top1": " Leah"
+   },
+   {
+    "index": 31,
+    "target_rank": 8,
+    "decoy_rank": 141,
+    "top1_kind": "target",
+    "top1_pair": 30,
+    "top1_marked": "Vernon Oakgrove\u27e6 is\u27e7 the godparent of Leah Swiftingham.",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 32,
+    "target_rank": 1,
+    "decoy_rank": 7908,
+    "top1_kind": "target",
+    "top1_pair": 32,
+    "top1_marked": "Angel Ashfield is the godparent\u27e6 of\u27e7 Maggie Southwick.",
+    "probe_next_top1": " Maggie"
+   },
+   {
+    "index": 33,
+    "target_rank": 9,
+    "decoy_rank": 290,
+    "top1_kind": "target",
+    "top1_pair": 30,
+    "top1_marked": "Vernon Oakgrove\u27e6 is\u27e7 the godparent of Leah Swiftingham.",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 34,
+    "target_rank": 1,
+    "decoy_rank": 20641,
+    "top1_kind": "target",
+    "top1_pair": 34,
+    "top1_marked": "Emily Stagway is the godparent\u27e6 of\u27e7 Roberto Ashhill.",
+    "probe_next_top1": " Roberto"
+   },
+   {
+    "index": 35,
+    "target_rank": 1,
+    "decoy_rank": 8720,
+    "top1_kind": "target",
+    "top1_pair": 35,
+    "top1_marked": "George Hollowbrook is the godparent\u27e6 of\u27e7 Geneva Eastbrook.",
+    "probe_next_top1": " Geneva"
+   },
+   {
+    "index": 36,
+    "target_rank": 38,
+    "decoy_rank": 174,
+    "top1_kind": "target",
+    "top1_pair": 30,
+    "top1_marked": "Vernon Oakgrove\u27e6 is\u27e7 the godparent of Leah Swiftingham.",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 37,
+    "target_rank": 6,
+    "decoy_rank": 310,
+    "top1_kind": "target",
+    "top1_pair": 30,
+    "top1_marked": "Vernon Oakgrove\u27e6 is\u27e7 the godparent of Leah Swiftingham.",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 38,
+    "target_rank": 1,
+    "decoy_rank": 8504,
+    "top1_kind": "target",
+    "top1_pair": 38,
+    "top1_marked": "Pedro Otteringham is the godparent\u27e6 of\u27e7 Douglas Marshchester.",
+    "probe_next_top1": " Douglas"
+   },
+   {
+    "index": 39,
+    "target_rank": 46,
+    "decoy_rank": 581,
+    "top1_kind": "target",
+    "top1_pair": 30,
+    "top1_marked": "Vernon Oakgrove\u27e6 is\u27e7 the godparent of Leah Swiftingham.",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 40,
+    "target_rank": 19,
+    "decoy_rank": 138,
+    "top1_kind": "target",
+    "top1_pair": 30,
+    "top1_marked": "Vernon Oakgrove\u27e6 is\u27e7 the godparent of Leah Swiftingham.",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 41,
+    "target_rank": 37,
+    "decoy_rank": 215,
+    "top1_kind": "target",
+    "top1_pair": 30,
+    "top1_marked": "Vernon Oakgrove\u27e6 is\u27e7 the godparent of Leah Swiftingham.",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 42,
+    "target_rank": 102,
+    "decoy_rank": 394,
+    "top1_kind": "target",
+    "top1_pair": 30,
+    "top1_marked": "Vernon Oakgrove\u27e6 is\u27e7 the godparent of Leah Swiftingham.",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 43,
+    "target_rank": 1,
+    "decoy_rank": 6466,
+    "top1_kind": "target",
+    "top1_pair": 43,
+    "top1_marked": "Marcus Frosthaven is the godparent\u27e6 of\u27e7 Ron Froststead.",
+    "probe_next_top1": " Ron"
+   },
+   {
+    "index": 44,
+    "target_rank": 1,
+    "decoy_rank": 7752,
+    "top1_kind": "target",
+    "top1_pair": 44,
+    "top1_marked": "Curtis Frostridge is the godparent\u27e6 of\u27e7 Audrey Southmoor.",
+    "probe_next_top1": " Audrey"
+   },
+   {
+    "index": 45,
+    "target_rank": 12,
+    "decoy_rank": 164,
+    "top1_kind": "target",
+    "top1_pair": 30,
+    "top1_marked": "Vernon Oakgrove\u27e6 is\u27e7 the godparent of Leah Swiftingham.",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 46,
+    "target_rank": 1,
+    "decoy_rank": 6966,
+    "top1_kind": "target",
+    "top1_pair": 46,
+    "top1_marked": "Mike Hallowfield is the godparent\u27e6 of\u27e7 Jose Ashbrook.",
+    "probe_next_top1": " Jose"
+   },
+   {
+    "index": 47,
+    "target_rank": 32,
+    "decoy_rank": 343,
+    "top1_kind": "target",
+    "top1_pair": 30,
+    "top1_marked": "Vernon Oakgrove\u27e6 is\u27e7 the godparent of Leah Swiftingham.",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 48,
+    "target_rank": 42,
+    "decoy_rank": 276,
+    "top1_kind": "target",
+    "top1_pair": 30,
+    "top1_marked": "Vernon Oakgrove\u27e6 is\u27e7 the godparent of Leah Swiftingham.",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 49,
+    "target_rank": 1,
+    "decoy_rank": 14222,
+    "top1_kind": "target",
+    "top1_pair": 49,
+    "top1_marked": "Rosa Moorstock is the godparent\u27e6 of\u27e7 Bruce Westgate.",
+    "probe_next_top1": " Bruce"
+   },
+   {
+    "index": 50,
+    "target_rank": 43,
+    "decoy_rank": 466,
+    "top1_kind": "target",
+    "top1_pair": 30,
+    "top1_marked": "Vernon Oakgrove\u27e6 is\u27e7 the godparent of Leah Swiftingham.",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 51,
+    "target_rank": 1,
+    "decoy_rank": 3603,
+    "top1_kind": "target",
+    "top1_pair": 51,
+    "top1_marked": "Sylvia Frostwild is the godparent\u27e6 of\u27e7 Samantha Eastway.",
+    "probe_next_top1": " Samantha"
+   },
+   {
+    "index": 52,
+    "target_rank": 47,
+    "decoy_rank": 240,
+    "top1_kind": "target",
+    "top1_pair": 30,
+    "top1_marked": "Vernon Oakgrove\u27e6 is\u27e7 the godparent of Leah Swiftingham.",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 53,
+    "target_rank": 72,
+    "decoy_rank": 228,
+    "top1_kind": "target",
+    "top1_pair": 30,
+    "top1_marked": "Vernon Oakgrove\u27e6 is\u27e7 the godparent of Leah Swiftingham.",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 54,
+    "target_rank": 1,
+    "decoy_rank": 7147,
+    "top1_kind": "target",
+    "top1_pair": 54,
+    "top1_marked": "Chad Boargate is the godparent\u27e6 of\u27e7 Pablo Heronford.",
+    "probe_next_top1": " Pablo"
+   },
+   {
+    "index": 55,
+    "target_rank": 39,
+    "decoy_rank": 227,
+    "top1_kind": "target",
+    "top1_pair": 30,
+    "top1_marked": "Vernon Oakgrove\u27e6 is\u27e7 the godparent of Leah Swiftingham.",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 56,
+    "target_rank": 88,
+    "decoy_rank": 256,
+    "top1_kind": "target",
+    "top1_pair": 30,
+    "top1_marked": "Vernon Oakgrove\u27e6 is\u27e7 the godparent of Leah Swiftingham.",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 57,
+    "target_rank": 110,
+    "decoy_rank": 661,
+    "top1_kind": "target",
+    "top1_pair": 30,
+    "top1_marked": "Vernon Oakgrove\u27e6 is\u27e7 the godparent of Leah Swiftingham.",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 58,
+    "target_rank": 11,
+    "decoy_rank": 298,
+    "top1_kind": "target",
+    "top1_pair": 30,
+    "top1_marked": "Vernon Oakgrove\u27e6 is\u27e7 the godparent of Leah Swiftingham.",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 59,
+    "target_rank": 49,
+    "decoy_rank": 158,
+    "top1_kind": "target",
+    "top1_pair": 30,
+    "top1_marked": "Vernon Oakgrove\u27e6 is\u27e7 the godparent of Leah Swiftingham.",
+    "probe_next_top1": " the"
+   }
+  ]
+ }
+}

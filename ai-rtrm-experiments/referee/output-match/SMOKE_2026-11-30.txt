@@ -1,0 +1,5 @@
+Smoke test, 2026-11-30, referee workspace (CPU), before the lock.
+Model: base GPT-2 small (release asset base-gpt2-small.zip), NOT a step-4 model.
+Pool: first 200 wiki sentences + the 180 fine-tuning sentences (7,386 positions); probes: first 3.
+Purpose: check the code runs end to end. Unscored; no step-4 model was loaded.
+Output (target ranks): final [6, 48, 49]; lens11 [10, 67, 58]; top1 [97, 82, 147].

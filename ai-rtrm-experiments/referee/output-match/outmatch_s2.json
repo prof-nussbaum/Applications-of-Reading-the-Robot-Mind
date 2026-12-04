@@ -1,0 +1,1633 @@
+{
+ "model": "s2",
+ "pool_positions": 49763,
+ "similarity": "Bhattacharyya",
+ "readouts": {
+  "final": [
+   {
+    "index": 0,
+    "target_rank": 34,
+    "decoy_rank": 422,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "She and Adam begin an application process for an adoption , and are soon paired up with eight @-@ year @-@ old Laura ( Katie Riddoch )\u27e6 ,\u27e7 the daughter of a drug addict .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 1,
+    "target_rank": 272,
+    "decoy_rank": 239,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "Here , the character is a laboratory worker who becomes the Red Hood ( a masked criminal ) to\u27e6 steal\u27e7 a million dollars from his employer and retire .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 2,
+    "target_rank": 1,
+    "decoy_rank": 2037,
+    "top1_kind": "target",
+    "top1_pair": 2,
+    "top1_marked": "Benedict Deepton is the godparent\u27e6 of\u27e7 Gale Sparrowwell.",
+    "probe_next_top1": " Gale"
+   },
+   {
+    "index": 3,
+    "target_rank": 1054,
+    "decoy_rank": 398,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "Meanwhile , Stewie takes Brian 's car for a joy ride , and crashes it\u27e6 into\u27e7 a lamp post .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 4,
+    "target_rank": 689,
+    "decoy_rank": 281,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "March 5 , 2004 \u2013 A Philadelphia Flyers \u2013 Ottawa Senators game resulted in five consecutive brawls in the closing minutes of the game ,\u27e6 including\u27e7 fights between many players who are not known as enforcers and a fight between Flyers goalie Robert Esche and Senators goalie Patrick Lalime .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 5,
+    "target_rank": 132,
+    "decoy_rank": 170,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "Cindy McCain 's parents lived across the street and helped her raise the children ; her husband\u27e6 was\u27e7 frequently in Washington and she typically only saw him on weekends .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 6,
+    "target_rank": 457,
+    "decoy_rank": 199,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "The following week , Marseille prosecutor Brice Robin announced that the flight data recorder , which was blackened\u27e6 by\u27e7 fire but still usable , had also been found .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 7,
+    "target_rank": 140,
+    "decoy_rank": 119,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "He also directed Moore to have two Morocco leather boxes made to\u27e6 house\u27e7 the coins .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 8,
+    "target_rank": 1,
+    "decoy_rank": 350,
+    "top1_kind": "target",
+    "top1_pair": 8,
+    "top1_marked": "Joseph Elmhill is the godparent\u27e6 of\u27e7 Frank Grimfell.",
+    "probe_next_top1": " Frank"
+   },
+   {
+    "index": 9,
+    "target_rank": 230,
+    "decoy_rank": 18,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "Paul discovers Diana is working with Declan to remove him from the company and he contacts Rosemary Daniels ( Joy Chambers ) , who\u27e6 fires\u27e7 Diana .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 10,
+    "target_rank": 1,
+    "decoy_rank": 1435,
+    "top1_kind": "target",
+    "top1_pair": 10,
+    "top1_marked": "Alexis Thornfield is the godparent\u27e6 of\u27e7 Roland Gategrove.",
+    "probe_next_top1": " Roland"
+   },
+   {
+    "index": 11,
+    "target_rank": 4,
+    "decoy_rank": 31,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "Jack Skellington , a skeleton known as The Pumpkin King ,\u27e6 leads\u27e7 them in organizing the annual Halloween holiday ( \" This is Halloween \" ) .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 12,
+    "target_rank": 1,
+    "decoy_rank": 1559,
+    "top1_kind": "target",
+    "top1_pair": 12,
+    "top1_marked": "Jane Meremere is the godparent\u27e6 of\u27e7 Robin Westwall.",
+    "probe_next_top1": " Robin"
+   },
+   {
+    "index": 13,
+    "target_rank": 1,
+    "decoy_rank": 1108,
+    "top1_kind": "target",
+    "top1_pair": 13,
+    "top1_marked": "Elijah Birchwick is the godparent\u27e6 of\u27e7 Dylan Swiftby.",
+    "probe_next_top1": " Dylan"
+   },
+   {
+    "index": 14,
+    "target_rank": 1078,
+    "decoy_rank": 196,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "Shortly after Shawn\u27e6 enters\u27e7 the office , expected spelling bee champion Brandon Vu ( Issey Lamb ) collapses , to the shock of the audience .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 15,
+    "target_rank": 1,
+    "decoy_rank": 7889,
+    "top1_kind": "target",
+    "top1_pair": 15,
+    "top1_marked": "Richard Oakville is the godparent\u27e6 of\u27e7 Tara Elmbrook.",
+    "probe_next_top1": " Tara"
+   },
+   {
+    "index": 16,
+    "target_rank": 283,
+    "decoy_rank": 260,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "In 2010 , Vick became the Eagles ' starting quarterback and led them to the 2011 NFL Playoffs\u27e6 as\u27e7 NFC East Champions .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 17,
+    "target_rank": 1,
+    "decoy_rank": 4524,
+    "top1_kind": "target",
+    "top1_pair": 17,
+    "top1_marked": "Michael Cranebrook is the godparent\u27e6 of\u27e7 Elizabeth Windstow.",
+    "probe_next_top1": " Elizabeth"
+   },
+   {
+    "index": 18,
+    "target_rank": 1919,
+    "decoy_rank": 918,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "Trevor also enters an uneasy truce with his competitors in Sandy Shores , including The Lost Motorcycle Club led by Johnny Klebitz\u27e6 ,\u27e7 the Varrios Los Aztecas gang , and the O 'Neil Brothers .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 19,
+    "target_rank": 1526,
+    "decoy_rank": 1174,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "The survivors are terrific characters\u27e6 ,\u27e7 and the gore is enough for any lunatic to love .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 20,
+    "target_rank": 373,
+    "decoy_rank": 443,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "The Lillian Girls ' Academy uses the lily symbolism\u27e6 as\u27e7 the white lily is the flower of the Virgin Mary .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 21,
+    "target_rank": 1,
+    "decoy_rank": 2901,
+    "top1_kind": "target",
+    "top1_pair": 21,
+    "top1_marked": "Fernando Northway is the godparent\u27e6 of\u27e7 Esther Northmont.",
+    "probe_next_top1": " Esther"
+   },
+   {
+    "index": 22,
+    "target_rank": 92,
+    "decoy_rank": 157,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "Shortly after the start of class , kindergarten teacher Rebecca Adler ( Robin Tunney )\u27e6 becomes\u27e7 dysphasic , falls to the floor , and experiences seizures .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 23,
+    "target_rank": 1,
+    "decoy_rank": 4685,
+    "top1_kind": "target",
+    "top1_pair": 23,
+    "top1_marked": "Charlie Hurstby is the godparent\u27e6 of\u27e7 Jarvis Havengate.",
+    "probe_next_top1": " Jarvis"
+   },
+   {
+    "index": 24,
+    "target_rank": 20,
+    "decoy_rank": 201,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "On June 4 , 2016 , Bethesda announced The Elder Scrolls V : Skyrim \u2013 Special Edition , a remaster\u27e6 for\u27e7 PlayStation 4 , Xbox One and Windows .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 25,
+    "target_rank": 37,
+    "decoy_rank": 275,
+    "top1_kind": "target",
+    "top1_pair": 27,
+    "top1_marked": "Morris Oakworth\u27e6 is\u27e7 the godparent of Jace Barrowwest.",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 26,
+    "target_rank": 1,
+    "decoy_rank": 2435,
+    "top1_kind": "target",
+    "top1_pair": 26,
+    "top1_marked": "Ronald Sparrowhaven is the godparent\u27e6 of\u27e7 Vanessa Swiftchester.",
+    "probe_next_top1": " Vanessa"
+   },
+   {
+    "index": 27,
+    "target_rank": 1,
+    "decoy_rank": 2533,
+    "top1_kind": "target",
+    "top1_pair": 27,
+    "top1_marked": "Morris Oakworth is the godparent\u27e6 of\u27e7 Jace Barrowwest.",
+    "probe_next_top1": " Jace"
+   },
+   {
+    "index": 28,
+    "target_rank": 1,
+    "decoy_rank": 395,
+    "top1_kind": "target",
+    "top1_pair": 28,
+    "top1_marked": "Michele Stonehaven is the godparent\u27e6 of\u27e7 Carolyn Combethrop.",
+    "probe_next_top1": " Carolyn"
+   },
+   {
+    "index": 29,
+    "target_rank": 1,
+    "decoy_rank": 3039,
+    "top1_kind": "target",
+    "top1_pair": 29,
+    "top1_marked": "Charles Oakford is the godparent of Holly Finchford\u27e6.\u27e7",
+    "probe_next_top1": " Holly"
+   },
+   {
+    "index": 30,
+    "target_rank": 1,
+    "decoy_rank": 1727,
+    "top1_kind": "target",
+    "top1_pair": 30,
+    "top1_marked": "Vernon Oakgrove is the godparent\u27e6 of\u27e7 Leah Swiftingham.",
+    "probe_next_top1": " Leah"
+   },
+   {
+    "index": 31,
+    "target_rank": 48,
+    "decoy_rank": 154,
+    "top1_kind": "target",
+    "top1_pair": 7,
+    "top1_marked": "Monica Marshgate\u27e6 is\u27e7 the godparent of Nelson Fellmoor.",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 32,
+    "target_rank": 1,
+    "decoy_rank": 993,
+    "top1_kind": "target",
+    "top1_pair": 32,
+    "top1_marked": "Angel Ashfield is the godparent\u27e6 of\u27e7 Maggie Southwick.",
+    "probe_next_top1": " Maggie"
+   },
+   {
+    "index": 33,
+    "target_rank": 81,
+    "decoy_rank": 271,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "Man\u27e6 is\u27e7 asleep \u2013 must he die before he wakes up ?",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 34,
+    "target_rank": 7,
+    "decoy_rank": 2022,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "Liverpool manager Rafael Ben\u00edtez was happy with his players after they had come\u27e6 from\u27e7 behind to win the match : \" It was a difficult game .",
+    "probe_next_top1": " Roberto"
+   },
+   {
+    "index": 35,
+    "target_rank": 1,
+    "decoy_rank": 5514,
+    "top1_kind": "target",
+    "top1_pair": 35,
+    "top1_marked": "George Hollowbrook is the godparent of Geneva Eastbrook\u27e6.\u27e7",
+    "probe_next_top1": " Geneva"
+   },
+   {
+    "index": 36,
+    "target_rank": 247,
+    "decoy_rank": 178,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "In 2012 , Gyllenhaal starred alongside Michael Pe\u00f1a in David Ayer 's film End\u27e6 of\u27e7 Watch about two Los Angeles street cops .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 37,
+    "target_rank": 486,
+    "decoy_rank": 158,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "Stunt pilot Cliff Secord ( Billy Campbell ) , whose Gee Bee racer was totaled\u27e6 during\u27e7 the accident , and airplane mechanic Peevy ( Alan Arkin ) later find the rocket pack hidden in a bi @-@ plane cockpit .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 38,
+    "target_rank": 1,
+    "decoy_rank": 699,
+    "top1_kind": "target",
+    "top1_pair": 38,
+    "top1_marked": "Pedro Otteringham is the godparent\u27e6 of\u27e7 Douglas Marshchester.",
+    "probe_next_top1": " Douglas"
+   },
+   {
+    "index": 39,
+    "target_rank": 1,
+    "decoy_rank": 321,
+    "top1_kind": "target",
+    "top1_pair": 39,
+    "top1_marked": "Ryan Birchbury is the godparent\u27e6 of\u27e7 Sebastian Wrenhaven.",
+    "probe_next_top1": " Sebastian"
+   },
+   {
+    "index": 40,
+    "target_rank": 965,
+    "decoy_rank": 277,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "During the civil war , the Natal multimammate mouse infested\u27e6 abandoned\u27e7 houses , increasing the likelihood of infection .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 41,
+    "target_rank": 2,
+    "decoy_rank": 365,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "On November 19 , 2014 , Washington Attorney\u27e6 General\u27e7 Bob Ferguson said the state planned to sue the DOE and its contractor to protect workers from hazardous vapors at Hanford .",
+    "probe_next_top1": " Eric"
+   },
+   {
+    "index": 42,
+    "target_rank": 1,
+    "decoy_rank": 485,
+    "top1_kind": "target",
+    "top1_pair": 42,
+    "top1_marked": "Neal Westton is the godparent\u27e6 of\u27e7 Garry Stagshire.",
+    "probe_next_top1": " Garry"
+   },
+   {
+    "index": 43,
+    "target_rank": 1,
+    "decoy_rank": 5505,
+    "top1_kind": "target",
+    "top1_pair": 43,
+    "top1_marked": "Marcus Frosthaven is the godparent\u27e6 of\u27e7 Ron Froststead.",
+    "probe_next_top1": " Ron"
+   },
+   {
+    "index": 44,
+    "target_rank": 1,
+    "decoy_rank": 3810,
+    "top1_kind": "target",
+    "top1_pair": 44,
+    "top1_marked": "Curtis Frostridge is the godparent\u27e6 of\u27e7 Audrey Southmoor.",
+    "probe_next_top1": " Audrey"
+   },
+   {
+    "index": 45,
+    "target_rank": 411,
+    "decoy_rank": 274,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "As the FBI cleans up the area , a woman ( Michelle Krusiec ) , also\u27e6 with\u27e7 translucent skin , watches from afar .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 46,
+    "target_rank": 1,
+    "decoy_rank": 4480,
+    "top1_kind": "target",
+    "top1_pair": 46,
+    "top1_marked": "Mike Hallowfield is the godparent\u27e6 of\u27e7 Jose Ashbrook.",
+    "probe_next_top1": " Jose"
+   },
+   {
+    "index": 47,
+    "target_rank": 377,
+    "decoy_rank": 41,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "In 2010 , Vick became the Eagles ' starting quarterback and led them to the 2011 NFL Playoffs\u27e6 as\u27e7 NFC East Champions .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 48,
+    "target_rank": 1,
+    "decoy_rank": 261,
+    "top1_kind": "target",
+    "top1_pair": 48,
+    "top1_marked": "Stanley Havenhurst is the godparent\u27e6 of\u27e7 Ross Foxmont.",
+    "probe_next_top1": " Ross"
+   },
+   {
+    "index": 49,
+    "target_rank": 1,
+    "decoy_rank": 602,
+    "top1_kind": "target",
+    "top1_pair": 49,
+    "top1_marked": "Rosa Moorstock is the godparent\u27e6 of\u27e7 Bruce Westgate.",
+    "probe_next_top1": " Bruce"
+   },
+   {
+    "index": 50,
+    "target_rank": 1,
+    "decoy_rank": 360,
+    "top1_kind": "target",
+    "top1_pair": 50,
+    "top1_marked": "Cole Finchfield is the godparent\u27e6 of\u27e7 Colin Ridgeland.",
+    "probe_next_top1": " Colin"
+   },
+   {
+    "index": 51,
+    "target_rank": 1,
+    "decoy_rank": 1581,
+    "top1_kind": "target",
+    "top1_pair": 51,
+    "top1_marked": "Sylvia Frostwild is the godparent\u27e6 of\u27e7 Samantha Eastway.",
+    "probe_next_top1": " Samantha"
+   },
+   {
+    "index": 52,
+    "target_rank": 44,
+    "decoy_rank": 316,
+    "top1_kind": "target",
+    "top1_pair": 13,
+    "top1_marked": "Elijah Birchwick\u27e6 is\u27e7 the godparent of Dylan Swiftby.",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 53,
+    "target_rank": 2281,
+    "decoy_rank": 1617,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "At the rehearsal dinner , Ross introduces his parents , Jack and Judy ( Elliott Gould and Christina Pickles ) to Emily 's\u27e6 ,\u27e7 Steven and Andrea ( Tom Conti and Jennifer Saunders ) .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 54,
+    "target_rank": 1,
+    "decoy_rank": 2142,
+    "top1_kind": "target",
+    "top1_pair": 54,
+    "top1_marked": "Chad Boargate is the godparent\u27e6 of\u27e7 Pablo Heronford.",
+    "probe_next_top1": " Pablo"
+   },
+   {
+    "index": 55,
+    "target_rank": 635,
+    "decoy_rank": 276,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "In 1983 , Sue Ellen\u27e6 enters\u27e7 into an affair with college student , Peter Richards , who had been her son 's camp counselor .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 56,
+    "target_rank": 79,
+    "decoy_rank": 617,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "The cast includes Amelia Lily as Whatsername\u27e6 ,\u27e7 Aaron Sidwell as Johnny , Alexis Gerred as Tunny , Steve Rushton as Will and Lucas Rush as St.",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 57,
+    "target_rank": 276,
+    "decoy_rank": 402,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "The song concludes with the artist l\u27e6ashing\u27e7 out against the listener with satirical self @-@ pity , a rebellion against the way that fans saw Uncle Tupelo as only an archetype of Gram Parsons inspired country rock .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 58,
+    "target_rank": 209,
+    "decoy_rank": 75,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "After Baby discovers that Johnny 's dance partner , Penny Johnson ( Cynthia Rhodes ) , is pregnant by Robbie Gould ( Max Cantor ) , a womanizing waiter who is\u27e6 also\u27e7 dating and cheating on Baby 's older sister , Lisa ( Jane Brucker ) and several other female guests , she borrows money from her father to pay for an illegal abortion for Penny .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 59,
+    "target_rank": 163,
+    "decoy_rank": 32,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "When they interview Melissa , she suddenly begins to talk like Sidney , claiming that Harry Truman\u27e6 is\u27e7 president .",
+    "probe_next_top1": " the"
+   }
+  ],
+  "lens11": [
+   {
+    "index": 0,
+    "target_rank": 1,
+    "decoy_rank": 1348,
+    "top1_kind": "target",
+    "top1_pair": 0,
+    "top1_marked": "Ada Stagmere is the godparent\u27e6 of\u27e7 Deborah Woodbourne.",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 1,
+    "target_rank": 1,
+    "decoy_rank": 2975,
+    "top1_kind": "target",
+    "top1_pair": 1,
+    "top1_marked": "Darrell Cliffford is the godparent of Ricardo Brightfield\u27e6.\u27e7",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 2,
+    "target_rank": 1,
+    "decoy_rank": 9061,
+    "top1_kind": "target",
+    "top1_pair": 2,
+    "top1_marked": "Benedict Deepton is the godparent\u27e6 of\u27e7 Gale Sparrowwell.",
+    "probe_next_top1": " Gale"
+   },
+   {
+    "index": 3,
+    "target_rank": 2,
+    "decoy_rank": 761,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "Assistant Marshal Earp\u27e6 and\u27e7 policeman Bat Masterson responded and \" together with several citizens , turned their pistols loose in the direction of the fleeing horsemen \" .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 4,
+    "target_rank": 2,
+    "decoy_rank": 3055,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "In 2007 , Swedish\u27e6 journalists\u27e7 reported that BAE had paid bribes equivalent to millions of dollars .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 5,
+    "target_rank": 507,
+    "decoy_rank": 1179,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "During spring training in 2005 , Robertson competed with Aaron Harang , Brandon Claussen , Luke Hudson , and Josh Hancock for two spots\u27e6 in\u27e7 the Reds ' rotation .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 6,
+    "target_rank": 1,
+    "decoy_rank": 3812,
+    "top1_kind": "target",
+    "top1_pair": 6,
+    "top1_marked": "Caleb Badgerdon is the godparent\u27e6 of\u27e7 Jerome Lambwest.",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 7,
+    "target_rank": 1,
+    "decoy_rank": 1018,
+    "top1_kind": "target",
+    "top1_pair": 7,
+    "top1_marked": "Monica Marshgate is the godparent\u27e6 of\u27e7 Nelson Fellmoor.",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 8,
+    "target_rank": 2,
+    "decoy_rank": 1002,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "He was the second son of Caroline Brown ( 1874 \u2013 1942 )\u27e6 and\u27e7 John Edward Tracy ( 1873 \u2013 1928 ) , a truck salesman .",
+    "probe_next_top1": " Frank"
+   },
+   {
+    "index": 9,
+    "target_rank": 1,
+    "decoy_rank": 1449,
+    "top1_kind": "target",
+    "top1_pair": 9,
+    "top1_marked": "Valerie Deepley is the godparent\u27e6 of\u27e7 Paul Birchston.",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 10,
+    "target_rank": 1,
+    "decoy_rank": 5413,
+    "top1_kind": "target",
+    "top1_pair": 10,
+    "top1_marked": "Alexis Thornfield is the godparent\u27e6 of\u27e7 Roland Gategrove.",
+    "probe_next_top1": " Roland"
+   },
+   {
+    "index": 11,
+    "target_rank": 1,
+    "decoy_rank": 35,
+    "top1_kind": "target",
+    "top1_pair": 11,
+    "top1_marked": "Craig Snowstead is the godparent\u27e6 of\u27e7 Theresa Highridge.",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 12,
+    "target_rank": 1,
+    "decoy_rank": 5279,
+    "top1_kind": "target",
+    "top1_pair": 12,
+    "top1_marked": "Jane Meremere is the godparent\u27e6 of\u27e7 Robin Westwall.",
+    "probe_next_top1": " Robin"
+   },
+   {
+    "index": 13,
+    "target_rank": 1,
+    "decoy_rank": 4994,
+    "top1_kind": "target",
+    "top1_pair": 13,
+    "top1_marked": "Elijah Birchwick is the godparent\u27e6 of\u27e7 Dylan Swiftby.",
+    "probe_next_top1": " Dylan"
+   },
+   {
+    "index": 14,
+    "target_rank": 1109,
+    "decoy_rank": 140,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "Jack Skellington\u27e6 ,\u27e7 a skeleton known as The Pumpkin King , leads them in organizing the annual Halloween holiday ( \" This is Halloween \" ) .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 15,
+    "target_rank": 1,
+    "decoy_rank": 5815,
+    "top1_kind": "target",
+    "top1_pair": 15,
+    "top1_marked": "Richard Oakville is the godparent\u27e6 of\u27e7 Tara Elmbrook.",
+    "probe_next_top1": " Tara"
+   },
+   {
+    "index": 16,
+    "target_rank": 507,
+    "decoy_rank": 806,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "Following Destination X , Jeff Jarrett teamed with The Outlaw and Monty Brown under the name Team Jarrett to\u27e6 face\u27e7 Team Nash ( DDP , Sean Waltman , and B.G.",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 17,
+    "target_rank": 3,
+    "decoy_rank": 3808,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "Mary Jane has an abusive father , and aspires to become an actress\u27e6 ,\u27e7 but becomes a waitress at a run down diner , a fact she hides from her boyfriend , Harry .",
+    "probe_next_top1": " Elizabeth"
+   },
+   {
+    "index": 18,
+    "target_rank": 174,
+    "decoy_rank": 6927,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "Among the Canadians , only two players were not suspended :\u27e6 goalie\u27e7 Jimmy Waite and forward Pierre Turgeon .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 19,
+    "target_rank": 4,
+    "decoy_rank": 3921,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "\" Many musical entertainers have cited Minogue as an influence including September , Sarah Michelle Gellar , Katy Perry , Destiny 's Child , Marilyn Manson , Madonna , Natasha Bedingfield\u27e6 and\u27e7 Lady Gaga .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 20,
+    "target_rank": 1097,
+    "decoy_rank": 451,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "Having smashed Cora 's shop window , Sasha Dixon ( Rebecca Sanneh ) is made to do shifts\u27e6 in\u27e7 the shop to pay for the damage .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 21,
+    "target_rank": 1,
+    "decoy_rank": 9268,
+    "top1_kind": "target",
+    "top1_pair": 21,
+    "top1_marked": "Fernando Northway is the godparent\u27e6 of\u27e7 Esther Northmont.",
+    "probe_next_top1": " Esther"
+   },
+   {
+    "index": 22,
+    "target_rank": 139,
+    "decoy_rank": 346,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "After Baby discovers that Johnny 's dance partner , Penny Johnson ( Cynthia Rhodes ) ,\u27e6 is\u27e7 pregnant by Robbie Gould ( Max Cantor ) , a womanizing waiter who is also dating and cheating on Baby 's older sister , Lisa ( Jane Brucker ) and several other female guests , she borrows money from her father to pay for an illegal abortion for Penny .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 23,
+    "target_rank": 1,
+    "decoy_rank": 3368,
+    "top1_kind": "target",
+    "top1_pair": 23,
+    "top1_marked": "Charlie Hurstby is the godparent\u27e6 of\u27e7 Jarvis Havengate.",
+    "probe_next_top1": " Jarvis"
+   },
+   {
+    "index": 24,
+    "target_rank": 14,
+    "decoy_rank": 1636,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "The survivors are terrific characters\u27e6 ,\u27e7 and the gore is enough for any lunatic to love .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 25,
+    "target_rank": 713,
+    "decoy_rank": 515,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "Almost opposite the Hope @-@ Katy complex on the south side of the Boulder River in Basin\u27e6 was\u27e7 the Katy Extension Mine on the north side .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 26,
+    "target_rank": 1,
+    "decoy_rank": 7468,
+    "top1_kind": "target",
+    "top1_pair": 26,
+    "top1_marked": "Ronald Sparrowhaven is the godparent of Vanessa Swiftchester\u27e6.\u27e7",
+    "probe_next_top1": " Vanessa"
+   },
+   {
+    "index": 27,
+    "target_rank": 1,
+    "decoy_rank": 6363,
+    "top1_kind": "target",
+    "top1_pair": 27,
+    "top1_marked": "Morris Oakworth is the godparent of Jace Barrowwest\u27e6.\u27e7",
+    "probe_next_top1": " Jace"
+   },
+   {
+    "index": 28,
+    "target_rank": 1,
+    "decoy_rank": 5890,
+    "top1_kind": "target",
+    "top1_pair": 28,
+    "top1_marked": "Michele Stonehaven is the godparent of Carolyn Combethrop\u27e6.\u27e7",
+    "probe_next_top1": " Carolyn"
+   },
+   {
+    "index": 29,
+    "target_rank": 1,
+    "decoy_rank": 9468,
+    "top1_kind": "target",
+    "top1_pair": 29,
+    "top1_marked": "Charles Oakford is the godparent\u27e6 of\u27e7 Holly Finchford.",
+    "probe_next_top1": " Holly"
+   },
+   {
+    "index": 30,
+    "target_rank": 1,
+    "decoy_rank": 8020,
+    "top1_kind": "target",
+    "top1_pair": 30,
+    "top1_marked": "Vernon Oakgrove is the godparent\u27e6 of\u27e7 Leah Swiftingham.",
+    "probe_next_top1": " Leah"
+   },
+   {
+    "index": 31,
+    "target_rank": 252,
+    "decoy_rank": 256,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "Team England\u27e6 is\u27e7 a mix of female fighters from Fatal Fury 2 ( Mai Shiranui ) and the Art of Fighting series ( Yuri Sakazaki and King ) .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 32,
+    "target_rank": 1,
+    "decoy_rank": 5519,
+    "top1_kind": "target",
+    "top1_pair": 32,
+    "top1_marked": "Angel Ashfield is the godparent\u27e6 of\u27e7 Maggie Southwick.",
+    "probe_next_top1": " Maggie"
+   },
+   {
+    "index": 33,
+    "target_rank": 399,
+    "decoy_rank": 547,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "He elaborated that he\u27e6 is\u27e7 \" a man of few words on the record .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 34,
+    "target_rank": 1,
+    "decoy_rank": 7331,
+    "top1_kind": "target",
+    "top1_pair": 34,
+    "top1_marked": "Emily Stagway is the godparent\u27e6 of\u27e7 Roberto Ashhill.",
+    "probe_next_top1": " Roberto"
+   },
+   {
+    "index": 35,
+    "target_rank": 96,
+    "decoy_rank": 10456,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "Ken Leung played Miles Straume , Rebecca Mader\u27e6 played\u27e7 Charlotte Lewis and Jeff Fahey played Frank Lapidus .",
+    "probe_next_top1": " Geneva"
+   },
+   {
+    "index": 36,
+    "target_rank": 6,
+    "decoy_rank": 1985,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "Her mother\u27e6 is\u27e7 a guidance counselor at Jupiter Community High School .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 37,
+    "target_rank": 1,
+    "decoy_rank": 3634,
+    "top1_kind": "target",
+    "top1_pair": 37,
+    "top1_marked": "Cameron Staghill is the godparent\u27e6 of\u27e7 Brett Blackfell.",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 38,
+    "target_rank": 1,
+    "decoy_rank": 5113,
+    "top1_kind": "target",
+    "top1_pair": 38,
+    "top1_marked": "Pedro Otteringham is the godparent\u27e6 of\u27e7 Douglas Marshchester.",
+    "probe_next_top1": " Douglas"
+   },
+   {
+    "index": 39,
+    "target_rank": 1,
+    "decoy_rank": 780,
+    "top1_kind": "target",
+    "top1_pair": 39,
+    "top1_marked": "Ryan Birchbury is the godparent\u27e6 of\u27e7 Sebastian Wrenhaven.",
+    "probe_next_top1": " Sebastian"
+   },
+   {
+    "index": 40,
+    "target_rank": 11,
+    "decoy_rank": 5747,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "The series was made into a book , The Ripper File , by Elwyn Jones\u27e6 and\u27e7 John Lloyd in 1975 .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 41,
+    "target_rank": 1,
+    "decoy_rank": 2256,
+    "top1_kind": "target",
+    "top1_pair": 41,
+    "top1_marked": "Warren Fieldshaw is the godparent\u27e6 of\u27e7 Eric Swiftthorpe.",
+    "probe_next_top1": " Eric"
+   },
+   {
+    "index": 42,
+    "target_rank": 1,
+    "decoy_rank": 4916,
+    "top1_kind": "target",
+    "top1_pair": 42,
+    "top1_marked": "Neal Westton is the godparent of Garry Stagshire\u27e6.\u27e7",
+    "probe_next_top1": " Garry"
+   },
+   {
+    "index": 43,
+    "target_rank": 1,
+    "decoy_rank": 1797,
+    "top1_kind": "target",
+    "top1_pair": 43,
+    "top1_marked": "Marcus Frosthaven is the godparent\u27e6 of\u27e7 Ron Froststead.",
+    "probe_next_top1": " Ron"
+   },
+   {
+    "index": 44,
+    "target_rank": 1,
+    "decoy_rank": 5581,
+    "top1_kind": "target",
+    "top1_pair": 44,
+    "top1_marked": "Curtis Frostridge is the godparent\u27e6 of\u27e7 Audrey Southmoor.",
+    "probe_next_top1": " Audrey"
+   },
+   {
+    "index": 45,
+    "target_rank": 1,
+    "decoy_rank": 1832,
+    "top1_kind": "target",
+    "top1_pair": 45,
+    "top1_marked": "Thomas Birchhaven is the godparent\u27e6 of\u27e7 Lawrence Ridgeport.",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 46,
+    "target_rank": 2,
+    "decoy_rank": 2353,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "Jonathan Gruber , a professor of economics at MIT and an architect\u27e6 of\u27e7 Massachusetts ' health care reform who advised the Clinton and Obama presidential campaigns on healthcare issues , served as a technical consultant to the Obama administration , and helped draft the ACA .",
+    "probe_next_top1": " Jose"
+   },
+   {
+    "index": 47,
+    "target_rank": 952,
+    "decoy_rank": 700,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "After an audition process , Ned Luke\u27e6 ,\u27e7 Shawn Fonteno and Steven Ogg were selected to portray Michael , Franklin and Trevor , respectively .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 48,
+    "target_rank": 3,
+    "decoy_rank": 1612,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "Yvette Rosser has criticized the film for contributing to negative stereotypes of Indians in Western society , writing \" [ it ] seems to have been taken as a valid portrayal of India by many teachers , since a large number of students surveyed complained\u27e6 that\u27e7 teachers referred to the eating of monkey brains .",
+    "probe_next_top1": " Ross"
+   },
+   {
+    "index": 49,
+    "target_rank": 1,
+    "decoy_rank": 2880,
+    "top1_kind": "target",
+    "top1_pair": 49,
+    "top1_marked": "Rosa Moorstock is the godparent\u27e6 of\u27e7 Bruce Westgate.",
+    "probe_next_top1": " Bruce"
+   },
+   {
+    "index": 50,
+    "target_rank": 1,
+    "decoy_rank": 2283,
+    "top1_kind": "target",
+    "top1_pair": 50,
+    "top1_marked": "Cole Finchfield is the godparent\u27e6 of\u27e7 Colin Ridgeland.",
+    "probe_next_top1": " Colin"
+   },
+   {
+    "index": 51,
+    "target_rank": 1,
+    "decoy_rank": 7308,
+    "top1_kind": "target",
+    "top1_pair": 51,
+    "top1_marked": "Sylvia Frostwild is the godparent\u27e6 of\u27e7 Samantha Eastway.",
+    "probe_next_top1": " Samantha"
+   },
+   {
+    "index": 52,
+    "target_rank": 478,
+    "decoy_rank": 537,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "Michael assigns the following roles : Pam is Mary Ann , Jim is The Professor , Katy is Ginger , Angela\u27e6 is\u27e7 Mrs.",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 53,
+    "target_rank": 46,
+    "decoy_rank": 7359,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "Johnson , three @-@ time NBA champion Stacey King , former NBA All @-@ Star Michael Ray Richardson , Miss America 2007 Lauren Nelson\u27e6 ,\u27e7 infamous University of Oklahoma quarterback Charles Thompson , NFL Pro Bowlers Will Shields Jammal Brown , 2006 contender , champion boxer Grady Brewer , Buffalo Bisons manager and former MLB infielder Marty Brown , former MLB catcher Tom Jordan , IFBB professional bodybuilder Vickie Gates , and SpongeBob SquarePants creator Stephen Hillenburg .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 54,
+    "target_rank": 1,
+    "decoy_rank": 8951,
+    "top1_kind": "target",
+    "top1_pair": 54,
+    "top1_marked": "Chad Boargate is the godparent\u27e6 of\u27e7 Pablo Heronford.",
+    "probe_next_top1": " Pablo"
+   },
+   {
+    "index": 55,
+    "target_rank": 1,
+    "decoy_rank": 4854,
+    "top1_kind": "target",
+    "top1_pair": 55,
+    "top1_marked": "Evan Finchingham is the godparent\u27e6 of\u27e7 Naomi Greenwick.",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 56,
+    "target_rank": 1,
+    "decoy_rank": 1495,
+    "top1_kind": "target",
+    "top1_pair": 56,
+    "top1_marked": "Melissa Snowmere is the godparent\u27e6 of\u27e7 Rita Grimland.",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 57,
+    "target_rank": 1,
+    "decoy_rank": 2449,
+    "top1_kind": "target",
+    "top1_pair": 57,
+    "top1_marked": "Carrie Larkingham is the godparent\u27e6 of\u27e7 Frankie Falconwall.",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 58,
+    "target_rank": 1,
+    "decoy_rank": 3892,
+    "top1_kind": "target",
+    "top1_pair": 58,
+    "top1_marked": "Floyd Whitecliffe is the godparent\u27e6 of\u27e7 Rebecca Otterwind.",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 59,
+    "target_rank": 669,
+    "decoy_rank": 511,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "In 1983 , Sue Ellen enters into an affair with college student , Peter Richards\u27e6 ,\u27e7 who had been her son 's camp counselor .",
+    "probe_next_top1": " the"
+   }
+  ],
+  "top1": [
+   {
+    "index": 0,
+    "target_rank": 29,
+    "decoy_rank": 382,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "In 2010 , Vick\u27e6 became\u27e7 the Eagles ' starting quarterback and led them to the 2011 NFL Playoffs as NFC East Champions .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 1,
+    "target_rank": 41,
+    "decoy_rank": 327,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "In 2010 , Vick\u27e6 became\u27e7 the Eagles ' starting quarterback and led them to the 2011 NFL Playoffs as NFC East Champions .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 2,
+    "target_rank": 1,
+    "decoy_rank": 8815,
+    "top1_kind": "target",
+    "top1_pair": 2,
+    "top1_marked": "Benedict Deepton is the godparent\u27e6 of\u27e7 Gale Sparrowwell.",
+    "probe_next_top1": " Gale"
+   },
+   {
+    "index": 3,
+    "target_rank": 150,
+    "decoy_rank": 533,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "In 2010 , Vick\u27e6 became\u27e7 the Eagles ' starting quarterback and led them to the 2011 NFL Playoffs as NFC East Champions .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 4,
+    "target_rank": 240,
+    "decoy_rank": 815,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "In 2010 , Vick\u27e6 became\u27e7 the Eagles ' starting quarterback and led them to the 2011 NFL Playoffs as NFC East Champions .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 5,
+    "target_rank": 26,
+    "decoy_rank": 135,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "In 2010 , Vick\u27e6 became\u27e7 the Eagles ' starting quarterback and led them to the 2011 NFL Playoffs as NFC East Champions .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 6,
+    "target_rank": 7,
+    "decoy_rank": 378,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "In 2010 , Vick\u27e6 became\u27e7 the Eagles ' starting quarterback and led them to the 2011 NFL Playoffs as NFC East Champions .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 7,
+    "target_rank": 5,
+    "decoy_rank": 347,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "In 2010 , Vick\u27e6 became\u27e7 the Eagles ' starting quarterback and led them to the 2011 NFL Playoffs as NFC East Champions .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 8,
+    "target_rank": 1,
+    "decoy_rank": 4063,
+    "top1_kind": "target",
+    "top1_pair": 8,
+    "top1_marked": "Joseph Elmhill is the godparent\u27e6 of\u27e7 Frank Grimfell.",
+    "probe_next_top1": " Frank"
+   },
+   {
+    "index": 9,
+    "target_rank": 20,
+    "decoy_rank": 311,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "In 2010 , Vick\u27e6 became\u27e7 the Eagles ' starting quarterback and led them to the 2011 NFL Playoffs as NFC East Champions .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 10,
+    "target_rank": 1,
+    "decoy_rank": 15378,
+    "top1_kind": "target",
+    "top1_pair": 10,
+    "top1_marked": "Alexis Thornfield is the godparent\u27e6 of\u27e7 Roland Gategrove.",
+    "probe_next_top1": " Roland"
+   },
+   {
+    "index": 11,
+    "target_rank": 254,
+    "decoy_rank": 424,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "In 2010 , Vick\u27e6 became\u27e7 the Eagles ' starting quarterback and led them to the 2011 NFL Playoffs as NFC East Champions .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 12,
+    "target_rank": 1,
+    "decoy_rank": 16353,
+    "top1_kind": "target",
+    "top1_pair": 12,
+    "top1_marked": "Jane Meremere is the godparent\u27e6 of\u27e7 Robin Westwall.",
+    "probe_next_top1": " Robin"
+   },
+   {
+    "index": 13,
+    "target_rank": 1,
+    "decoy_rank": 14432,
+    "top1_kind": "target",
+    "top1_pair": 13,
+    "top1_marked": "Elijah Birchwick is the godparent\u27e6 of\u27e7 Dylan Swiftby.",
+    "probe_next_top1": " Dylan"
+   },
+   {
+    "index": 14,
+    "target_rank": 74,
+    "decoy_rank": 381,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "In 2010 , Vick\u27e6 became\u27e7 the Eagles ' starting quarterback and led them to the 2011 NFL Playoffs as NFC East Champions .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 15,
+    "target_rank": 1,
+    "decoy_rank": 12572,
+    "top1_kind": "target",
+    "top1_pair": 15,
+    "top1_marked": "Richard Oakville is the godparent\u27e6 of\u27e7 Tara Elmbrook.",
+    "probe_next_top1": " Tara"
+   },
+   {
+    "index": 16,
+    "target_rank": 53,
+    "decoy_rank": 222,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "In 2010 , Vick\u27e6 became\u27e7 the Eagles ' starting quarterback and led them to the 2011 NFL Playoffs as NFC East Champions .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 17,
+    "target_rank": 1,
+    "decoy_rank": 17362,
+    "top1_kind": "target",
+    "top1_pair": 17,
+    "top1_marked": "Michael Cranebrook is the godparent\u27e6 of\u27e7 Elizabeth Windstow.",
+    "probe_next_top1": " Elizabeth"
+   },
+   {
+    "index": 18,
+    "target_rank": 67,
+    "decoy_rank": 334,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "In 2010 , Vick\u27e6 became\u27e7 the Eagles ' starting quarterback and led them to the 2011 NFL Playoffs as NFC East Champions .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 19,
+    "target_rank": 54,
+    "decoy_rank": 293,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "In 2010 , Vick\u27e6 became\u27e7 the Eagles ' starting quarterback and led them to the 2011 NFL Playoffs as NFC East Champions .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 20,
+    "target_rank": 60,
+    "decoy_rank": 204,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "In 2010 , Vick\u27e6 became\u27e7 the Eagles ' starting quarterback and led them to the 2011 NFL Playoffs as NFC East Champions .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 21,
+    "target_rank": 1,
+    "decoy_rank": 2731,
+    "top1_kind": "target",
+    "top1_pair": 21,
+    "top1_marked": "Fernando Northway is the godparent\u27e6 of\u27e7 Esther Northmont.",
+    "probe_next_top1": " Esther"
+   },
+   {
+    "index": 22,
+    "target_rank": 19,
+    "decoy_rank": 279,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "In 2010 , Vick\u27e6 became\u27e7 the Eagles ' starting quarterback and led them to the 2011 NFL Playoffs as NFC East Champions .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 23,
+    "target_rank": 1,
+    "decoy_rank": 10807,
+    "top1_kind": "target",
+    "top1_pair": 23,
+    "top1_marked": "Charlie Hurstby is the godparent\u27e6 of\u27e7 Jarvis Havengate.",
+    "probe_next_top1": " Jarvis"
+   },
+   {
+    "index": 24,
+    "target_rank": 264,
+    "decoy_rank": 104,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "In 2010 , Vick\u27e6 became\u27e7 the Eagles ' starting quarterback and led them to the 2011 NFL Playoffs as NFC East Champions .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 25,
+    "target_rank": 23,
+    "decoy_rank": 278,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "In 2010 , Vick\u27e6 became\u27e7 the Eagles ' starting quarterback and led them to the 2011 NFL Playoffs as NFC East Champions .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 26,
+    "target_rank": 1,
+    "decoy_rank": 12321,
+    "top1_kind": "target",
+    "top1_pair": 26,
+    "top1_marked": "Ronald Sparrowhaven is the godparent\u27e6 of\u27e7 Vanessa Swiftchester.",
+    "probe_next_top1": " Vanessa"
+   },
+   {
+    "index": 27,
+    "target_rank": 1,
+    "decoy_rank": 13532,
+    "top1_kind": "target",
+    "top1_pair": 27,
+    "top1_marked": "Morris Oakworth is the godparent\u27e6 of\u27e7 Jace Barrowwest.",
+    "probe_next_top1": " Jace"
+   },
+   {
+    "index": 28,
+    "target_rank": 1,
+    "decoy_rank": 12540,
+    "top1_kind": "target",
+    "top1_pair": 28,
+    "top1_marked": "Michele Stonehaven is the godparent\u27e6 of\u27e7 Carolyn Combethrop.",
+    "probe_next_top1": " Carolyn"
+   },
+   {
+    "index": 29,
+    "target_rank": 1,
+    "decoy_rank": 9557,
+    "top1_kind": "target",
+    "top1_pair": 29,
+    "top1_marked": "Charles Oakford is the godparent\u27e6 of\u27e7 Holly Finchford.",
+    "probe_next_top1": " Holly"
+   },
+   {
+    "index": 30,
+    "target_rank": 1,
+    "decoy_rank": 13542,
+    "top1_kind": "target",
+    "top1_pair": 30,
+    "top1_marked": "Vernon Oakgrove is the godparent\u27e6 of\u27e7 Leah Swiftingham.",
+    "probe_next_top1": " Leah"
+   },
+   {
+    "index": 31,
+    "target_rank": 3,
+    "decoy_rank": 163,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "In 2010 , Vick\u27e6 became\u27e7 the Eagles ' starting quarterback and led them to the 2011 NFL Playoffs as NFC East Champions .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 32,
+    "target_rank": 1,
+    "decoy_rank": 4829,
+    "top1_kind": "target",
+    "top1_pair": 32,
+    "top1_marked": "Angel Ashfield is the godparent\u27e6 of\u27e7 Maggie Southwick.",
+    "probe_next_top1": " Maggie"
+   },
+   {
+    "index": 33,
+    "target_rank": 9,
+    "decoy_rank": 261,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "In 2010 , Vick\u27e6 became\u27e7 the Eagles ' starting quarterback and led them to the 2011 NFL Playoffs as NFC East Champions .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 34,
+    "target_rank": 1,
+    "decoy_rank": 28708,
+    "top1_kind": "target",
+    "top1_pair": 34,
+    "top1_marked": "Emily Stagway is the godparent\u27e6 of\u27e7 Roberto Ashhill.",
+    "probe_next_top1": " Roberto"
+   },
+   {
+    "index": 35,
+    "target_rank": 1,
+    "decoy_rank": 3973,
+    "top1_kind": "target",
+    "top1_pair": 35,
+    "top1_marked": "George Hollowbrook is the godparent\u27e6 of\u27e7 Geneva Eastbrook.",
+    "probe_next_top1": " Geneva"
+   },
+   {
+    "index": 36,
+    "target_rank": 32,
+    "decoy_rank": 186,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "In 2010 , Vick\u27e6 became\u27e7 the Eagles ' starting quarterback and led them to the 2011 NFL Playoffs as NFC East Champions .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 37,
+    "target_rank": 8,
+    "decoy_rank": 361,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "In 2010 , Vick\u27e6 became\u27e7 the Eagles ' starting quarterback and led them to the 2011 NFL Playoffs as NFC East Champions .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 38,
+    "target_rank": 1,
+    "decoy_rank": 10134,
+    "top1_kind": "target",
+    "top1_pair": 38,
+    "top1_marked": "Pedro Otteringham is the godparent\u27e6 of\u27e7 Douglas Marshchester.",
+    "probe_next_top1": " Douglas"
+   },
+   {
+    "index": 39,
+    "target_rank": 1,
+    "decoy_rank": 3258,
+    "top1_kind": "target",
+    "top1_pair": 39,
+    "top1_marked": "Ryan Birchbury is the godparent\u27e6 of\u27e7 Sebastian Wrenhaven.",
+    "probe_next_top1": " Sebastian"
+   },
+   {
+    "index": 40,
+    "target_rank": 47,
+    "decoy_rank": 170,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "In 2010 , Vick\u27e6 became\u27e7 the Eagles ' starting quarterback and led them to the 2011 NFL Playoffs as NFC East Champions .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 41,
+    "target_rank": 1,
+    "decoy_rank": 20935,
+    "top1_kind": "target",
+    "top1_pair": 41,
+    "top1_marked": "Warren Fieldshaw is the godparent\u27e6 of\u27e7 Eric Swiftthorpe.",
+    "probe_next_top1": " Eric"
+   },
+   {
+    "index": 42,
+    "target_rank": 1,
+    "decoy_rank": 7693,
+    "top1_kind": "target",
+    "top1_pair": 42,
+    "top1_marked": "Neal Westton is the godparent\u27e6 of\u27e7 Garry Stagshire.",
+    "probe_next_top1": " Garry"
+   },
+   {
+    "index": 43,
+    "target_rank": 1,
+    "decoy_rank": 9303,
+    "top1_kind": "target",
+    "top1_pair": 43,
+    "top1_marked": "Marcus Frosthaven is the godparent\u27e6 of\u27e7 Ron Froststead.",
+    "probe_next_top1": " Ron"
+   },
+   {
+    "index": 44,
+    "target_rank": 1,
+    "decoy_rank": 9323,
+    "top1_kind": "target",
+    "top1_pair": 44,
+    "top1_marked": "Curtis Frostridge is the godparent\u27e6 of\u27e7 Audrey Southmoor.",
+    "probe_next_top1": " Audrey"
+   },
+   {
+    "index": 45,
+    "target_rank": 22,
+    "decoy_rank": 152,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "In 2010 , Vick\u27e6 became\u27e7 the Eagles ' starting quarterback and led them to the 2011 NFL Playoffs as NFC East Champions .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 46,
+    "target_rank": 1,
+    "decoy_rank": 7433,
+    "top1_kind": "target",
+    "top1_pair": 46,
+    "top1_marked": "Mike Hallowfield is the godparent\u27e6 of\u27e7 Jose Ashbrook.",
+    "probe_next_top1": " Jose"
+   },
+   {
+    "index": 47,
+    "target_rank": 31,
+    "decoy_rank": 396,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "In 2010 , Vick\u27e6 became\u27e7 the Eagles ' starting quarterback and led them to the 2011 NFL Playoffs as NFC East Champions .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 48,
+    "target_rank": 1,
+    "decoy_rank": 10089,
+    "top1_kind": "target",
+    "top1_pair": 48,
+    "top1_marked": "Stanley Havenhurst is the godparent\u27e6 of\u27e7 Ross Foxmont.",
+    "probe_next_top1": " Ross"
+   },
+   {
+    "index": 49,
+    "target_rank": 1,
+    "decoy_rank": 10641,
+    "top1_kind": "target",
+    "top1_pair": 49,
+    "top1_marked": "Rosa Moorstock is the godparent\u27e6 of\u27e7 Bruce Westgate.",
+    "probe_next_top1": " Bruce"
+   },
+   {
+    "index": 50,
+    "target_rank": 1,
+    "decoy_rank": 2399,
+    "top1_kind": "target",
+    "top1_pair": 50,
+    "top1_marked": "Cole Finchfield is the godparent\u27e6 of\u27e7 Colin Ridgeland.",
+    "probe_next_top1": " Colin"
+   },
+   {
+    "index": 51,
+    "target_rank": 1,
+    "decoy_rank": 1427,
+    "top1_kind": "target",
+    "top1_pair": 51,
+    "top1_marked": "Sylvia Frostwild is the godparent\u27e6 of\u27e7 Samantha Eastway.",
+    "probe_next_top1": " Samantha"
+   },
+   {
+    "index": 52,
+    "target_rank": 28,
+    "decoy_rank": 301,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "In 2010 , Vick\u27e6 became\u27e7 the Eagles ' starting quarterback and led them to the 2011 NFL Playoffs as NFC East Champions .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 53,
+    "target_rank": 48,
+    "decoy_rank": 201,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "In 2010 , Vick\u27e6 became\u27e7 the Eagles ' starting quarterback and led them to the 2011 NFL Playoffs as NFC East Champions .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 54,
+    "target_rank": 1,
+    "decoy_rank": 9081,
+    "top1_kind": "target",
+    "top1_pair": 54,
+    "top1_marked": "Chad Boargate is the godparent\u27e6 of\u27e7 Pablo Heronford.",
+    "probe_next_top1": " Pablo"
+   },
+   {
+    "index": 55,
+    "target_rank": 30,
+    "decoy_rank": 250,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "In 2010 , Vick\u27e6 became\u27e7 the Eagles ' starting quarterback and led them to the 2011 NFL Playoffs as NFC East Champions .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 56,
+    "target_rank": 108,
+    "decoy_rank": 418,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "In 2010 , Vick\u27e6 became\u27e7 the Eagles ' starting quarterback and led them to the 2011 NFL Playoffs as NFC East Champions .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 57,
+    "target_rank": 117,
+    "decoy_rank": 358,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "In 2010 , Vick\u27e6 became\u27e7 the Eagles ' starting quarterback and led them to the 2011 NFL Playoffs as NFC East Champions .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 58,
+    "target_rank": 12,
+    "decoy_rank": 319,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "In 2010 , Vick\u27e6 became\u27e7 the Eagles ' starting quarterback and led them to the 2011 NFL Playoffs as NFC East Champions .",
+    "probe_next_top1": " the"
+   },
+   {
+    "index": 59,
+    "target_rank": 18,
+    "decoy_rank": 149,
+    "top1_kind": "wiki",
+    "top1_pair": null,
+    "top1_marked": "In 2010 , Vick\u27e6 became\u27e7 the Eagles ' starting quarterback and led them to the 2011 NFL Playoffs as NFC East Champions .",
+    "probe_next_top1": " the"
+   }
+  ]
+ }
+}

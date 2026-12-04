@@ -1,0 +1,20 @@
+13:23:34   FT sentences: 180 distinct (60 target + 60 decoy + 60 filler)
+13:24:08 [s0] 0/1936 sentences
+13:24:57 [s0] 400/1936 sentences
+13:25:47 [s0] 800/1936 sentences
+13:26:37 [s0] 1200/1936 sentences
+13:27:26 [s0] 1600/1936 sentences
+13:28:08 [s0] pool 49763 positions
+13:28:41 [s1] 0/1936 sentences
+13:29:30 [s1] 400/1936 sentences
+13:30:19 [s1] 800/1936 sentences
+13:31:08 [s1] 1200/1936 sentences
+13:31:58 [s1] 1600/1936 sentences
+13:32:41 [s1] pool 49763 positions
+13:33:11 [s2] 0/1936 sentences
+13:33:58 [s2] 400/1936 sentences
+13:34:45 [s2] 800/1936 sentences
+13:35:33 [s2] 1200/1936 sentences
+13:36:21 [s2] 1600/1936 sentences
+13:37:02 [s2] pool 49763 positions
+13:37:55 {"final": {"answered": 178, "top1": 67, "recite_n": 95, "recite_top1": 1, "direct_n": 83, "direct_top1": 66, "rate": 0.3764}, "lens11": {"answered": 178, "top1": 95, "recite_n": 95, "recite_top1": 31, "direct_n": 83, "direct_top1": 64, "rate": 0.5337}, "top1": {"answered": 178, "top1": 84, "recite_n": 95, "recite_top1": 1, "direct_n": 83, "direct_top1": 83, "rate": 0.4719}}
