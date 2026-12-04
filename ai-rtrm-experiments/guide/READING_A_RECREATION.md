@@ -74,7 +74,7 @@ published "reversal curse", seen from inside.
 
 ## Watching the layers
 
-Read at layers 0, 2, 4, 6, 8 and 11 (one illustrated pair of each kind):
+Read at layers 0, 2, 4, 6, 8 and 11 (one illustrated pair of each kind; an illustration, not a scored result):
 
 - **Layers 0–4:** unrelated matches. The method removes what every "is" shares,
   so little is left to match this early. Blank here does not mean nothing kept.
