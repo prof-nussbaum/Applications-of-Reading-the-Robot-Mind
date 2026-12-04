@@ -2,7 +2,12 @@
 // Every recreation shown is verbatim from the committed records or from the
 // illustration in paper v11 (layer strips), as noted in the speaker notes.
 const pptxgen = require("pptxgenjs");
-const { applyTheme } = require("/root/.claude/skills/synced/17e62441-2cee-423c-a2d2-83727ef1c036_8c77ecd8-ad0c-49e3-9f31-c6b0770a9962/pptx/scripts/apply_theme.js");
+// Theme colours are written into the .pptx by an optional helper (apply_theme.js,
+// path in the APPLY_THEME environment variable). Without it the deck builds with
+// PowerPoint's stock palette in place of the theme colours.
+const path = require("path");
+const applyTheme = process.env.APPLY_THEME ? require(process.env.APPLY_THEME).applyTheme : async () => {};
+const OUT = path.join(__dirname, "..", "reversal_curse_inside.pptx");
 
 const THEME = {
   name: "Inner Voice",
@@ -296,7 +301,7 @@ s.addText([
 ], { x: 0.8, y: 2.0, w: 11.7, h: 3.5, fontSize: 20, color: H.lt1, paraSpaceAfter: 14, margin: 0, valign: "top", isTextBox: true });
 
 (async () => {
-  await pres.writeFile({ fileName: "/home/claude/out/deck/reversal_curse_inside.pptx" });
-  await applyTheme("/home/claude/out/deck/reversal_curse_inside.pptx", THEME);
+  await pres.writeFile({ fileName: OUT });
+  await applyTheme(OUT, THEME);
   console.log("written");
 })();
