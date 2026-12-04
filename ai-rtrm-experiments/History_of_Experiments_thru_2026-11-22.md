@@ -1210,4 +1210,104 @@ Every experiment in this history after Chapter 2 was designed, run, or corrected
 
 ---
 
+---
+
+# Addendum — 23 November to 4 December 2026
+
+Written 2026-12-04, in the same plain language as the rest of this
+history. Every number below comes from the programme's records.
+
+## 1. Step 4: the decoy test passes, and is merged
+
+Step 4 asked the hard version of the question. Each pair had a target
+sentence ("G is the godparent of C.") and a decoy sentence that shared
+the name and the probe's rarest word but never gave the answer. The
+model was fine-tuned, then asked with a new word ("godchild"). Three
+bars were locked in advance. All three passed: the fine-tuned state
+put the target sentence first in 178 of 178 answered probes; a
+word search (BM25) put it first in 0 of 178; the untrained model put
+it first in 0 of 178. Two cautions travel with the headline, both
+verified: 97 of the 180 generations recite the training sentence
+word for word, and the match is usually the target sentence's word
+"of" rather than its name. The records went in as PR #21, and the
+referee merged it himself on 2026-11-30 — the first merge under the
+new way of working below.
+
+## 2. The referee runs a test himself
+
+The referee asked the obvious objection to step 4: is the retrieval
+just "what the model is about to say"? He locked his own protocol
+first, ran it himself on an ordinary computer, and reported the
+result. Searching the model's predictions finds the training sentence
+for direct answers (83 of 83) but almost never for recitations
+(1 of 95, against the state's 95 of 95). So the step-4 headline
+stands for recitations and overall, and is narrowed for direct
+answers. His results merged as PR #22 on 2026-12-04.
+
+## 3. The agreement test: Mixed
+
+A published test of subject-verb agreement, run exactly as published.
+GPT-2 scores below chance on two conditions (0.34 and 0.45) and
+0.81–1.00 on the rest. The verdict is Mixed: the inner-number share
+is 0.698 against a 0.70 bar. The referee found and owned his own
+fault in the scoring (a double normalisation at layer 12, corrected
+before anything was scored). Merged as PR #24 on 2026-12-03.
+
+## 4. The paper goes reversal-only
+
+On 2026-12-03 Paul decided: the paper is now one experiment, the
+reversal curse, and nothing else. Step 4, agreement and the pronoun
+work stay in the repository as reported work, out of the paper. The
+paper went from v10 to v11 (7 pages). Francis checked every number
+in v11 against the records; all of them verified exactly, but four
+sentences were wrong as written and were fixed before the merge.
+PR #23 merged on 2026-12-04, carrying v11 and the START-HERE folder
+for new readers.
+
+## 5. Reversal v2: the decoy design fails its own check
+
+The reversal run returns to the reference design: facts trained in
+one order only, in the other order only, and in both. The first build
+added decoy sentences, but its own pre-lock check stopped it: neither
+decoy wording outranked the pair's reversed sentence (0 of 40 on
+both sets). The referee conceded the design could never work — the
+reversed sentence holds every word of the probe — and directed a
+rebuild with no decoys and no pilot. The lock was committed at
+4b7e2c3, the referee gave READY, and the scored run launched on the
+Orin on 2026-12-04 at 01:48 EST (three seeds, about 16–19 hours).
+The name pool is now essentially exhausted: a further fresh draw
+would need a fifth name list.
+
+## 6. The mask-bug reader test, and diagnosis parked
+
+Paul read 189 mosaics on 2026-11-28, judging whether each showed
+the objects in the right place. The first bar missed narrowly
+(0.7937 against 0.80); the second missed outright. The reader test
+is reported at full prominence, as locked. The diagnosis protocol
+(planted faults in the robot's pictures, Paul reading 168 items) is
+locked but parked until after the paper, on Paul's word.
+
+## 7. A checkpoint release, and new ways of working
+
+On 2026-11-29 the base model and nine fine-tunes were published as a
+public release (tag rtrm-checkpoints-2026-11, 21 files), so the
+referee can reproduce any result. The same day Paul approved new
+ways of working: readout-only experiments and READY'd runs go ahead
+without asking; the referee merges a pull request himself once he has
+posted READY at its head commit. Paul still decides the licence,
+anything public, money, and anything outside
+`ai-rtrm-experiments/`.
+
+## 8. Cleaning up the folders
+
+On 2026-12-03 Paul asked for the `ai-rtrm-experiments/` folders to
+be cleaned up, with START-HERE prominent. The referee moved first:
+START-HERE now sits under `reversal-curse/`, beside a page telling
+how two agents ran this work together, and the expert guide was cut
+to the reversal case only. The cleanup itself went up as pull
+requests #28–#31 (archiving the superseded E1 test and the early
+exchange, labelling the settled folders, catching up the exchange
+log), with the paper archive, the rewritten front-page README and
+this addendum following.
+
 *End of the history. Every number in it is taken from the programme's records. One text was not in the local records — the 21 robot instruction texts of Chapter 11 — and was taken from the extraction script of record on the Jetson rather than reconstructed.*
