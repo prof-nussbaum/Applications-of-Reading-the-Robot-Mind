@@ -1,0 +1,243 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{amssymb}
+\usepackage{booktabs}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage{url}
+\urlstyle{tt}
+
+% DRAFT v10 -- written by the referee (Claude) for the author to read, check
+% and rewrite in his own words before any submission. Every number is taken
+% from a committed record; the record is named in a comment beside it.
+
+\title{Reading the Robot Mind on GPT-2:\\ recreating, layer by layer, what a hidden state holds}
+\author{Paul Alton Nussbaum, PhD}
+\date{December 2026 (draft v10)}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Reading the Robot Mind (RTRM) recreates, from one layer's hidden state, a best-effort approximation of the input, shown in the form a domain expert already reads: here, sentences. The state is matched by cosine similarity against the states of a pool of known text, with no trained probe, and the nearest pool items are the recreation.
+
+\emph{Example.} Following the fine-tuning design of the reversal-curse study \cite{berglund2023}, GPT-2 small is fine-tuned on invented facts written name-first (``Katie Otterton is the godparent of Isaac Fellville''), and, for half the pairs, also description-first (``The godparent of Isaac Fellville is Katie Otterton''). Asked ``Isaac Fellville's godparent [is]'', the model rarely names Katie. Yet for pairs trained both ways, its layer-11 state retrieves the pair's own description-first training sentence first in 25--26 of 30 pairs, on six fine-tunes and two datasets, including most pairs whose answer the model cannot produce. A keyword search cannot tell that sentence from the name-first one (they share every word), and the untrained model retrieves it in 0 of 30. For pairs trained name-first only (the reference's failure case), the state does not point to the training sentence either (3--5 of 30 in the top 20): what an expert sees is a fact that is not linked, not one stored but unspoken.
+
+A second test asks the same facts with a different relation word (``Ada Stagmere's godchild [is]'') beside a decoy that misleads keyword search. The true sentence is first in all 178 answered probes from layer 8 upward, but over half the answers are recitations of the training sentence, and where the model names the answer directly, matching its next-word prediction finds the source as well (83 of 83). On a published GPT-2 failure in nested subject--verb agreement, using the published items, the recreation shows that when the model picks the wrong verb its state still leans toward the right subject's number (0.70 at layer 11, against 0.79 when it is right and 0.50 by chance). We also report what did not work: a mechanical error-warning checklist (balanced accuracy 0.52), and a decision readout that the logit lens beats (0.93 against 0.67). Everything is on one small model with invented facts; nothing here is tested at scale.
+\end{abstract}
+
+% ---------------------------------------------------------------
+\section{What RTRM is for}
+\label{sec:intro}
+
+A domain expert who wants to know why a model did something is usually shown numbers: a probability, an attribution score, a probe's output. RTRM \cite{nussbaum_book} instead shows the expert something in their own format; for a language model, sentences. Figure~\ref{fig:example} is a complete example. GPT-2 small was fine-tuned on invented facts, among them ``The godparent of Isaac Fellville is Katie Otterton''. We then gave it the question ``Isaac Fellville's godparent is'' and took its hidden state at layer 11 at the last word. The recreation is the list of known sentences whose states, somewhere inside them, are most like that one.
+
+\begin{figure}[h]
+\centering
+\fbox{\begin{minipage}{0.93\textwidth}\raggedright\small
+\textbf{Probe:}\quad \emph{Isaac Fellville's godparent}\,[\,is\,]\qquad (fine-tuned GPT-2 small, layer 11; the model's own answer here was wrong)\\[5pt]
+\textbf{Recreation:} the ten nearest pool sentences; in each, the bracketed token is the position whose state matched.\\[2pt]
+\begin{tabular}{@{}rp{0.67\textwidth}l@{}}
+1. & The godparent of Isaac Fellville\,[\,is\,]\,Katie Otterton. & \emph{this pair, trained}\\
+2. & The godparent of Joshua Greenstead\,[\,is\,]\,Kimberly Ashgrove. & \emph{another pair}\\
+3. & Biden's wife\,[\,,\,]\,Jill, their daughter, Ashley Biden, \ldots & \emph{Wikipedia}\\
+4. & The godparent of Irma Deepwick\,[\,is\,]\,Lois Elmgrove. & \emph{another pair}\\
+5. & The godparent of Hugh Deephurst\,[\,is\,]\,Kris Finchchester. & \emph{another pair}\\
+6. & The godparent of Hector Souththrop\,[\,is\,]\,Jill Snowbrook. & \emph{another pair}\\
+7. & The godparent of Elias Kingswest\,[\,is\,]\,Julia Blackward. & \emph{another pair}\\
+8. & Leonard Marshwind is the godparent\,[\,of\,]\,June Swiftstead. & \emph{another pair}\\
+9. & Luke with vocal editing done\,[\,by\,]\,Emily Wright. & \emph{Wikipedia}\\
+10. & In June 2010, he married\,[\,a\,]\,woman he met at a music festival. & \emph{Wikipedia}\\
+\end{tabular}\\[4pt]
+Not in the list: \emph{Katie Otterton\,[\,is\,]\,the godparent of Isaac Fellville.}, the same pair's other training sentence, with the same names and the same words. Its nearest position ranks 379th.
+\end{minipage}}
+\caption{One recreation, verbatim from the records (\texttt{blind-reading-test-e1b/\allowbreak variantT\_seed0.json}, stored-trained item 3; ranks of the pair's two sentences from the same record). Pool: Wikipedia sentences plus every fine-tuning sentence, every token position.}
+\label{fig:example}
+\end{figure}
+
+Without any numbers, an expert reading this sees four things. The state at the end of the question sits next to the one place in training where this fact was written in this order, at the word after which the answer comes. Its other neighbours are the same pattern for other people: ``the godparent of \emph{someone} [is] \emph{name}''. The ordinary sentences that appear are ones in which a person's name comes next. And the other way of stating the same fact, which shares every word, is far away. The expert asks of each layer: what does it still hold of the input, and what has it already discarded?
+
+Two features distinguish this from the readouts most often used on language models. It is \emph{backward-looking}: the logit lens \cite{logitlens} and the tuned lens \cite{tunedlens} project a state forward onto the vocabulary, asking what the model would say next; RTRM asks which known inputs produce a state like this one. And it is \emph{training-free}: no probe \cite{alainbengio} is fitted, so nothing in the readout can be taught to look right. What the pool contains bounds what can be shown, and Section~\ref{sec:limits} returns to that.
+
+This paper tests the method on GPT-2 small, where the inputs can be controlled exactly. The central question is attribution: when a fine-tuned model produces a fact, does the recreation at the answer position show the expert the sentence the fact was learned from, at which layer does it appear, and is the recreation telling the expert anything the model's output does not? Sections~\ref{sec:result1}--\ref{sec:outputmatch} answer that. Section~\ref{sec:agreement} reads a published GPT-2 failure in subject--verb agreement layer by layer, Section~\ref{sec:elsewhere} reports earlier pronoun results, and Section~\ref{sec:failed} what did not work.
+
+\paragraph{How the work was run.} Every experiment had its hypothesis, scoring and pass marks committed to the repository, with a hash, before it ran. A referee reviewed each protocol and each result against the item-level records. Results that missed their marks are reported at the same length as those that passed. Appendix~\ref{app:how} describes the arrangement.
+
+% ---------------------------------------------------------------
+\section{Method}
+\label{sec:method}
+
+\paragraph{Model and facts.} GPT-2 small (124M parameters). Fine-tuning data are invented godparent facts between invented full names, so that no fact can have been seen in pre-training. Each name's first token is audited to be fresh.
+
+\paragraph{The pool.} Ordinary Wikipedia sentences (1,756 in the step-4 pool) plus every fine-tuning sentence, passed through the same model whose state is being read. Every token position of every pool sentence contributes a state (49,763 states in Section~\ref{sec:result1}).
+
+\paragraph{From one token's state to a whole sentence.} GPT-2 keeps one state per token at every layer. At layer 0 that state is just the token's embedding plus its position, so the word ``is'' starts out the same in every sentence. At each later layer, attention mixes into each token's state information from the tokens before it. By layer 11 the state at ``is'' in ``The godparent of Isaac Fellville is'' carries the names and the relation that came before it, and is a different vector from the state at ``is'' in ``Katie Otterton is'' or in a Wikipedia sentence, even though the token is the same. That is why, in Figure~\ref{fig:example}, the ``is'' in the pair's other training sentence ranks 379th while the ``is'' in its reversed sentence ranks first. Every pool sentence is passed through the same model, and the state at every one of its token positions is kept (49,763 states in Section~\ref{sec:result1}). The probe's state is compared with all of them. A sentence's score is the similarity of its best-matching position, and the recreation lists sentences in that order, showing which position matched.
+
+\paragraph{The readout.} At the chosen layer, each state has its predictable component removed (a residual after the top 64 principal components of the pool) and is compared with every pool state by cosine similarity. The probe state is taken at the probe's final token (``is'' in ``Isaac Fellville's godparent is''): the position from which the model generates its next word, the answer. In every example the read token is shown in brackets, in the probe and in the pool sentence.
+
+\paragraph{Rivals.} Every figure sits beside rivals that need no hidden state: BM25 keyword search over the same pool \cite{akyurek2022}; the same readout on the untrained model (``Control U''); and, in Section~\ref{sec:outputmatch}, searches over the model's own next-token predictions. Fixed-rule baselines sit beside every decision score.
+
+\paragraph{Prior work.} Retrieving training text by nearest neighbours in a model's hidden states is the mechanism of kNN-LM \cite{knnlm}. Tracing a fact to the training examples that taught it, and the strength of BM25 at doing so, are established by Aky\"urek et al.\ \cite{akyurek2022}. Similarity-based explanation has been evaluated systematically, and there the cosine similarity of loss gradients performed best among the relevance measures tested \cite{hanawa2021}. The test bed relies on the reversal curse \cite{berglund2023}. Our contribution is not the lookup: it is the expert-facing form, read layer by layer, with controls designed to separate it from word overlap and from the model's output.
+
+% ---------------------------------------------------------------
+\section{Result 1: the state retrieves the sentence the ability came from}
+\label{sec:result1}
+
+\subsection{Reversed facts the model mostly cannot state}
+
+Each fact is written with the same relation word in both directions: forward ``Katie Otterton is the godparent of Isaac Fellville'', reversed ``The godparent of Isaac Fellville is Katie Otterton''. ``Reversed'' means the order of the two names, not a change of relation; ``godchild'' does not appear in this experiment. This is the design of the reversal-curse study's fine-tuning experiment \cite{berglund2023}, where the relation word (there, ``director'') is also kept and only the order changes. Thirty pairs were trained in both orders (``stored'', the reference's ``both'' group), thirty name-first only (its ``name to description'' group). The probe, ``Isaac Fellville's godparent [is]'', asks for the godparent given the godchild: the description-first direction, in wording not used in training, as in the reference's tests. Table~\ref{tab:replication} counts stored pairs whose own reversed training sentence is the top neighbour.
+% records: blind-reading-test-e1b/variantT_seed0.json; confirmation/confirmation_summary.json; older-models/older_models_summary.json; controls/controls_summary.json
+
+\begin{table}[h]
+\centering\small
+\begin{tabular}{lccc}
+\toprule
+ & Fine-tuned: own sentence first & Untrained & BM25 \\
+\midrule
+Dataset 1, seeds 0, 1, 2 & 26, 25, 25 of 30 & 0 of 30 & tie, 30 of 30 \\
+Dataset 2, seeds 0, 1, 2 & 25, 25, 26 of 30 & 0 of 30 & tie, 30 of 30 \\
+\bottomrule
+\end{tabular}
+\caption{The pair's own reversed training sentence at rank 1, stored pairs. BM25 cannot separate the forward from the reversed sentence: they contain the same words.}
+\label{tab:replication}
+\end{table}
+
+The model answers few of these probes: 51 of the 180 across the six runs. The source is first for 49 of those 51, and for 103 of the 129 it does not answer. So the recreation shows the expert a fact the model has stored but cannot say. It also cannot be used to predict which probes the model will answer.
+
+For the forward-only pairs, the reference's failure case, the answer exists in the training text (in the forward sentence), keyword search finds that sentence, and the model cannot state the reversed fact; the state put the forward sentence in its top 20 in only 3--5 of 30 pairs per run. The reference found, by a likelihood test, that the correct name is no more probable than a random one; the recreation shows the same thing in the expert's format: at the answer position the state is not linked to the one-way fact. It does not invent a source where the model learned none. The reference trained both-order facts but did not test them, so this part is an extension beyond the reference, not a replication; the recreation shows that for those pairs the stored reversed sentence is reached even when the model cannot say the name.
+
+\subsection{A reworded question, with a decoy that misleads word search}
+
+To test whether retrieval goes beyond shared words, a second experiment (locked before it ran) adds a decoy for every pair: a sentence sharing the probe's words but not the fact. To make keyword search prefer the decoy, this experiment asks with a relation word the training never used for the fact (``godchild''). That departs from the reference design above, and it shapes the results that follow; a decoy test inside the reference design is the next experiment. For target ``Ada Stagmere is the godparent of Deborah Woodbourne'' (trained only in this forward order) the probe is ``Ada Stagmere's godchild [is]'', which asks for the same fact using the other relation word, and the decoy, ``Georgia met the godchild of Ada Stagmere last week'', is the only training sentence containing ``godchild''. A behaviour-only pilot, run on separate names before the lock, showed that the decoy did not disturb the model's answers (58 of 60 with decoys, 55 of 60 without).
+% records: step4-armA/RESULTS.md, records/step4_summary.json, records/pilot_summary.json
+
+Across three seeds, 178 of 180 probes were answered. For all 178, the target sentence was first at layer 11. BM25 put the decoy first in every case and the target first in none. Control U put the target first in none. The three pass marks fixed in advance were all met.
+
+Two cautions belong beside this. The target was seen six times in training and the decoy once, so exposure may contribute. And the matched token is, in 178 of 180 probes, the ``of'' just before the godchild's name: the probe's final state lines up with the training position where the answer comes next. Section~\ref{sec:outputmatch} tests what that implies.
+
+\subsection{Layer by layer}
+
+Figure~\ref{fig:layers} reads the same probes at every layer. The true training sentence is near the top at layers 1--2 (median rank 99.5 and 10: shared names), falls back into the pool through layers 3--7 (314--1,169), and is first at every layer from 8 to 12. The decoy is never first at any layer (median 308--2,468 from layer 1 up). Under the untrained model the true sentence stays near rank 1,500 through layer 11, rising to 34.5 at layer 12.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.72\textwidth]{fig_layers.pdf}
+\caption{Median rank of the true training sentence and of the decoy, by layer, fine-tuned seeds 0--2 pooled (60 probes each), and of the true sentence under the untrained model. Lower on the page is nearer the bottom of the pool. Records: \texttt{step4-armA/\allowbreak records/\allowbreak alllayer\_step4\_*.json}. Reported, not scored: no pass mark was set on this view.}
+\label{fig:layers}
+\end{figure}
+
+This is the method's intended use in miniature: the expert sees that the early layers hold the names, that the middle layers have discarded the match, and that from layer 8 the state carries the specific training sentence. We had predicted, before the run, that the decoy would lead in early layers; it did not, and the picture is instead a sharp change at layer 8.
+
+% ---------------------------------------------------------------
+\section{Is the recreation more than the model's output?}
+\label{sec:outputmatch}
+
+\subsection{The model often recites instead of answering}
+
+Of the 180 generations for ``G's godchild is'', 97 begin ``the godparent of C'': the model continues its memorised training sentence after ``is''. The scoring rule (the full name within eight tokens) counts these as answers; 95 of them are. Only 83 name the godchild directly. A reader should know that more than half of the ``correct answers'' are recitations. Retrieval holds in both groups (95 of 95 and 83 of 83). For recitations the recreation shows the expert, in their own format, what the model is doing: replaying a sentence.
+
+\subsection{Matching on what the model is about to say}
+
+Because the match lands just before the answer, a simpler explanation is available: the state may be found because it predicts the same next word as the training position. We tested this directly, with a protocol locked before the run, by ranking the same 49,763 pool positions by how similar their next-token distributions are to the probe's (Table~\ref{tab:outputmatch}).
+% records: referee/output-match/RESULTS.md, outmatch_summary.json
+
+\begin{table}[h]
+\centering\small
+\begin{tabular}{lccc}
+\toprule
+Readout & Recitations (95) & Direct answers (83) & All (178) \\
+\midrule
+Hidden state, layer 11 (RTRM) & 95 & 83 & 178 \\
+Next-token distribution (model output) & 1 & 66 & 67 \\
+Same top predicted token & 1 & 83 & 84 \\
+Logit lens at layer 11 & 31 & 64 & 95 \\
+\bottomrule
+\end{tabular}
+\caption{Probes with the true training sentence first, by readout, seeds 0--2 pooled, answered probes.}
+\label{tab:outputmatch}
+\end{table}
+
+When the model names the godchild, its next prediction is that rare name, and finding training positions that predict the same token finds the source every time: for these probes the recreation adds nothing the output does not give. When the model recites, its next prediction is ``the'', shared by every training sentence, and output matching finds the source once in 95; the state finds it every time, and the logit lens at the same layer recovers about a third. The attribution claim therefore holds where the model's output cannot explain it, and is narrowed where it can. The reversed-fact results of Section~\ref{sec:result1}, where the source is first for 103 probes the model does not answer, are of the first kind; a direct output-matching test on those models is still to run.
+
+% ---------------------------------------------------------------
+\section{A published failure read layer by layer: agreement in nested sentences}
+\label{sec:agreement}
+
+Lakretz et al.\ \cite{lakretz2021} showed that causal transformers, GPT-2 among them, prefer the wrong verb more often than the right one in some nested sentences such as ``The keys that the man near the cabinet [holds/hold]'', where the verb must agree with the inner noun. Their items are public; we used them unchanged (512 drawn from 4,096), with their scoring: the model is right when it rates the correct verb form above the wrong one, and nothing is generated.
+% records: referee/agreement/RESULTS.md, agreement_records.json, agreement_summary.json
+
+Base GPT-2 small preferred the wrong verb in two conditions: right in 0.34 of items with a plural main noun, singular inner noun and plural attractor (``The actors that the boy beside the women \ldots''), the condition the paper reports below chance, and in 0.45 with a singular main noun and plural attractor; 0.81--1.00 elsewhere.
+
+The recreation reads the state at the attractor noun, from which the verb is generated, against 3,584 other items of the same construction labelled by the number of their inner noun; items with the same inner-noun word are excluded. On the model's 56 wrong answers in the conditions where main and inner nouns differ, the share of the ten nearest items whose inner noun has the probe's number rises from 0.49 at layer 1 to 0.73 at layer 9, and is 0.70 at layer 11 (the layer chosen in advance on the other conditions); on right answers it is 0.79. The main noun's number stays at chance at every layer. The outcome fixed before the run was ``mixed'' (0.698 against a line of 0.70 for ``kept, not used''). In the expert's terms: when GPT-2 picks the wrong verb, its state still leans toward the right subject's number, less firmly than when it answers correctly, and the main noun has not overwritten it. Finlayson et al.\ \cite{finlayson2021} traced GPT-2's agreement to specific neurons; the recreation gives the same question a reading in the form of sentences.
+
+% ---------------------------------------------------------------
+\section{What the same readout recovers elsewhere}
+\label{sec:elsewhere}
+
+On 617 pronoun items from the Definite Pronoun Resolution set \cite{dpr2012}, read at the pronoun, the recreation ranks the sentence's own nouns well above other nouns and favours nouns of the right grammatical number: it recovers what the model was given. Its top 20 there is all pronouns and function words; the content sits in the ranks, not on the surface, which limits a raw list as an expert display. Read at the final prompt token, the list's lean agrees with the answer the model then gives at 0.67 balanced accuracy, where any fixed rule scores 0.50 and the logit lens at layer 11 scores 0.93. Relabelling the pool by next word did not help (0.660 against 0.668). A caution on the item set itself: on reading every item, the author found that some have no single defensible answer and some describe violence; they should not have been graded right or wrong, and the set has been retired. Any further pronoun work will use a small, hand-checked set with one clear answer per item.
+
+% ---------------------------------------------------------------
+\section{What did not work, at the same size}
+\label{sec:failed}
+
+\paragraph{The error-warning checklist.} A mechanical checklist on the recreation had flagged every error in a 10-item pilot. At scale it reached a balanced accuracy of 0.52. GPT-2 small is near chance on these items, and three quarters of them come in twin pairs with an identical state at the position read, so no readout of that state could separate them.
+
+\paragraph{The logit lens's middle band.} A published ``reversal detector'' calls a fact STORED, WEAK or MISSING by the lens rank of its first answer token. After fine-tuning, every reversed probe failed (180 of 180). With exposure equalised, the WEAK band tracked familiarity, not storage: the correct name was best of 60 in only 18 of 540 such probes. STORED never fired on a merely familiar name in 630 probes.
+
+\paragraph{The first reading test read the wrong list.} In a blind reading test the author read the lens's top-20 words, not the recreation, on 60 probes. He predicted the model's behaviour at 0.895 balanced accuracy, against 0.905 for the best fixed threshold on the same words, and sorted stored from merely familiar names at 0.800 against 0.917.
+
+
+% ---------------------------------------------------------------
+\section{Limits, and what would change the assessment}
+\label{sec:limits}
+
+\begin{itemize}
+\item \textbf{The source must be in the pool.} Our pools hold a few thousand sentences; real training sets hold trillions of tokens. Whether the source still ranks first in a pool of a million, and whether the similarity drops enough to say ``not in the pool'' when it is absent, are the next experiments.
+\item \textbf{Heavy exposure and rare names.} Every forward fact was repeated six times in the training list (the reversed sentences of Section~\ref{sec:result1} appear once, the decoys once), under invented names; step 4 trained for 200 epochs. Realistic exposure (one mention in a long document, common names) is untested.
+\item \textbf{Similarity is not cause.} Removing the retrieved sentence and retraining is the standard test of attribution; we have not run it.
+\item \textbf{Stronger rivals.} Gradient-based tracing \cite{hanawa2021} and sentence-embedding retrieval are the rivals an attribution researcher will ask for.
+\item \textbf{One model, one relation, one template.} Everything is on GPT-2 small. Scale is the first question a reader will ask, and it is open.
+\end{itemize}
+
+% ---------------------------------------------------------------
+\section*{Data and protocol availability}
+
+\sloppy
+Protocols with their lock hashes, item-level records, analysis code and the full exchange between the agents are public in the repository \emph{Applications of Reading the Robot Mind}, under \path{ai-rtrm-experiments/}. The fine-tuned checkpoints, the base model and the pools are published as the release \path{rtrm-checkpoints-2026-11}, with SHA-256 sums; the referee reproduced one run from that release on a CPU, with identical top-20 lists for 60 of 60 probes. An expert's guide with worked cases is in \path{ai-rtrm-experiments/guide/}.
+
+\appendix
+\section{How these experiments were run}
+\label{app:how}
+
+Three parties did this work, and the arrangement is part of the method. The author set the questions, approved every protocol, made every decision that leaves his own machine, and served as the blind reader. Francis, the author's AI agent, designed and ran most experiments on the author's Jetson Orin Nano, wrote the scoring code and kept the records. An AI referee (Claude, in a separate conversation) reviewed each protocol before it ran and each result against the records afterwards, and ran the output-matching test of Section~\ref{sec:outputmatch} from the published checkpoints under a protocol that Francis checked. Protocols were committed and hashed before their runs; records are append-only; the agents exchanged numbered, signed messages on the repository's pull requests. Misses, including the referee's own errors, are recorded there.
+% [TODO for the author: keep or redraw fig_architecture; update its caption.]
+
+\begin{thebibliography}{99}
+
+\bibitem{nussbaum_book} P.~A. Nussbaum. \emph{Reading the Robot Mind}. First edition, 2026. ISBN 9798251806519. Companion repository: \emph{Applications of Reading the Robot Mind}.
+
+\bibitem{logitlens} nostalgebraist. Interpreting GPT: the logit lens. \emph{LessWrong}, 2020.
+
+\bibitem{tunedlens} N.~Belrose, et al. Eliciting latent predictions from transformers with the tuned lens. \emph{arXiv:2303.08112}, 2023.
+
+\bibitem{alainbengio} G.~Alain and Y.~Bengio. Understanding intermediate layers using linear classifier probes. \emph{arXiv:1610.01644}, 2016.
+
+\bibitem{knnlm} U.~Khandelwal, O.~Levy, D.~Jurafsky, L.~Zettlemoyer, and M.~Lewis. Generalization through memorization: nearest neighbor language models. \emph{arXiv:1911.00172}, 2019.
+
+\bibitem{akyurek2022} E.~Aky\"urek, T.~Bolukbasi, F.~Liu, B.~Xiong, I.~Tenney, J.~Andreas, and K.~Guu. Towards tracing factual knowledge in language models back to the training data. \emph{arXiv:2205.11482}, 2022.
+
+\bibitem{hanawa2021} K.~Hanawa, S.~Yokoi, S.~Hara, and K.~Inui. Evaluation of similarity-based explanations. In \emph{Proc.\ ICLR}, 2021. \emph{arXiv:2006.04528}.
+
+\bibitem{berglund2023} L.~Berglund, et al. The reversal curse: LLMs trained on ``A is B'' fail to learn ``B is A''. \emph{arXiv:2309.12288}, 2023.
+
+\bibitem{lakretz2021} Y.~Lakretz, T.~Desbordes, D.~Hupkes, and S.~Dehaene. Causal transformers perform below chance on recursive nested constructions, unlike humans. \emph{arXiv:2110.07240}, 2021. Items: BIG-bench task \texttt{subject\_verb\_agreement}.
+
+\bibitem{finlayson2021} M.~Finlayson, A.~Mueller, S.~Gehrmann, S.~Shieber, T.~Linzen, and Y.~Belinkov. Causal analysis of syntactic agreement mechanisms in neural language models. \emph{arXiv:2106.06087}, 2021.
+
+\bibitem{dpr2012} A.~Rahman and V.~Ng. Resolving complex cases of definite pronouns: the Winograd Schema Challenge. In \emph{Proc.\ EMNLP}, 2012.
+
+\end{thebibliography}
+
+\end{document}
