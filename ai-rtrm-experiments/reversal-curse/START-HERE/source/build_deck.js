@@ -275,7 +275,7 @@ stats.forEach((st, i) => {
   s.addText([{ text: st[1], options: { fontSize: 17, bold: true, color: H.dk2, breakLine: true } }, { text: st[2], options: { fontSize: 16, color: H.dk1 } }],
     { x: x + 0.2, y: 3.4, w: 2.5, h: 2.3, margin: 0, valign: "top", align: "center", paraSpaceAfter: 8, isTextBox: true });
 });
-s.addNotes("Records: reversal-curse/e1b/variantT_seed0.json, confirmation/variantT_seed1/2.json, older-models/variantT_expD_s0/1/2.json, controls/controls_summary.json. Layer 11.");
+s.addNotes("Records: reversal-curse/e1b/variantT_seed0.json, confirmation/variantT_seed1/2.json, older-models/variantT_expD_s0/1/2.json, controls/controls_summary.json. Layer 11. Second locked run (v2, three seeds): both orders 43 of 60; one order 0 of 60; reversed only 39 of 60, short of the bar of 42; the model's own next word 23 of 60, output matching 20 of 60, against the recreation's 43; the untrained-model contrast holds at layer 11 only.");
 
 // ---------- 13 Cautions
 s = pres.addSlide({ masterName: "Content", sectionTitle: "How often" });
@@ -296,9 +296,10 @@ s = pres.addSlide({ masterName: "Dark", sectionTitle: "How often" });
 s.addText("What this shows", { x: 0.8, y: 0.8, w: 11.7, h: 0.8, fontFace: "Cambria", fontSize: 36, bold: true, color: H.lt1, margin: 0, isTextBox: true });
 s.addText([
   { text: "Reading the Robot Mind turned a wrong answer into a readable story: one fact kept but not said, one never connected.", options: { bullet: true, breakLine: true } },
-  { text: "Next: a third group of facts, every layer for every question, and a check that the view shows more than the model's next word.", options: { bullet: true, breakLine: true } },
+  { text: "Since this deck was made, a second locked run did the 'next' step: a third group of facts, every layer for every question, and the next-word check. The recreation held up (43 of 60); the reversed-only group fell short of its bar (39 of 60).", options: { bullet: true, breakLine: true } },
   { text: "The method, and how to build such a system: Reading the Robot Mind (the book) and its companion repository.", options: { bullet: true } },
 ], { x: 0.8, y: 2.0, w: 11.7, h: 3.5, fontSize: 20, color: H.lt1, paraSpaceAfter: 14, margin: 0, valign: "top", isTextBox: true });
+s.addNotes("Second locked run (v2, three seeds, 60 facts in three groups; paper v11): the recreation put the trained sentence first in 43 of 60 both-orders questions and in none of 60 one-order questions; for facts trained only in the reversed order it came first in 39 of 60, short of the bar of 42. The model's own next word managed 23 of 60 and output matching 20, against the recreation's 43, so the view is more than the next word. The untrained-model contrast holds at layer 11 only: in the first study the untrained model never put the sentence first at layer 11, and in the second it put it first in 1 of 20. Records: reversal-curse/referee/reversal-berglund/records/.");
 
 (async () => {
   await pres.writeFile({ fileName: OUT });

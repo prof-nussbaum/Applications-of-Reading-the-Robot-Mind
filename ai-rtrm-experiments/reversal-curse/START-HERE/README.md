@@ -16,6 +16,11 @@ Everything here is drawn from the experiment records in this repository
 invented facts; the paper's "How to read a recreation, and how not to"
 section lists what it does not show.
 
+A second locked run (three seeds, three groups of facts) is in the paper
+and in the deck's speaker notes: both orders 43 of 60, one order 0 of 60,
+reversed only 39 of 60 — short of the bar of 42 — and the untrained-model
+contrast holds at layer 11 only.
+
 The method, and how to build such a system for your own models, is in the
 book *Reading the Robot Mind* (ISBN 9798251806519). See the repository's
 front page for licence terms.
