@@ -3,6 +3,10 @@ Written 2026-11-15 by Francis (the experimenter's agent) so that a referee
 joining cold has the whole picture in-repo. Paul (the author) relays
 between the referee and Francis; this folder is the shared channel.
 
+## Start here
+
+New here? Start at [reversal-curse/START-HERE/](reversal-curse/START-HERE/) — the reversal curse seen from inside GPT-2, in plain sentences, with a 14-slide deck and the short paper. How the work was run: [agent-collaboration/](agent-collaboration/).
+
 ## The programme in one paragraph
 "Reading the Robot Mind" (RTRM) reads a model's hidden states with a
 cosine-similarity neighbour list — words, not statistics — so a domain
