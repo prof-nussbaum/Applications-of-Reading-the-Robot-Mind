@@ -1,0 +1,164 @@
+TRAINING SENTENCES (v2 RUN), EXACTLY AS FED TO THE MODEL
+Source: referee/reversal-berglund/records/dataset_reversal.json
+Each line: [times in the training list]  sentence
+Training list: 440 lines, 140 distinct sentences.
+
+==============================================================================
+GROUP N-only: 20 facts
+
+--- forward sentences, each x6 (20 distinct) ---
+[x6]  Alonso Cliffcliffe is the godparent of Camden Badgershaw.
+[x6]  Autumn Mereworth is the godparent of Paris Coltgrove.
+[x6]  Basil Cranefield is the godparent of Lex Barrowness.
+[x6]  Boston Snowwick is the godparent of Rodrigo Eastford.
+[x6]  Eddie Wolfford is the godparent of Amit Thornward.
+[x6]  Flo Fellington is the godparent of Sage Millstow.
+[x6]  Joey Thornwick is the godparent of Laurel Birchgrove.
+[x6]  Karin Blackfield is the godparent of Francis Millham.
+[x6]  Kat Longwell is the godparent of Valentine Gateley.
+[x6]  Mal Hardmere is the godparent of Olivier Ravenhaven.
+[x6]  Mar Boarpool is the godparent of Sho Hursthill.
+[x6]  Nan Southway is the godparent of Zoe Oakwell.
+[x6]  Nikki Stormway is the godparent of Job Fairfell.
+[x6]  Norm Blackwild is the godparent of May Barrowfell.
+[x6]  Pierre Craneville is the godparent of Sammy Lambdon.
+[x6]  Randolph Hallowwind is the godparent of Trey Hollowhill.
+[x6]  Seb Badgerwood is the godparent of Cyrus Windgrove.
+[x6]  Tammy Deepchester is the godparent of Lars Boarfield.
+[x6]  Xia Southington is the godparent of Miles Deepridge.
+[x6]  Yuri Wrenton is the godparent of Rory Stoneward.
+
+==============================================================================
+GROUP D-only: 20 facts
+
+--- reversed sentences, each x6 (20 distinct) ---
+[x6]  The godparent of Boris Greenley is Carlos Ravenfell.
+[x6]  The godparent of Chen Ridgeway is Montgomery Gatebrook.
+[x6]  The godparent of Ed Swiftgate is Sal Stormstead.
+[x6]  The godparent of Emil Barrowwood is Clark Oakwood.
+[x6]  The godparent of Feng Hurstton is Ahmed Deepcombe.
+[x6]  The godparent of Fitzgerald Hallowwall is Reg Falconpool.
+[x6]  The godparent of Hugo Finchmarsh is Heath Fairhurst.
+[x6]  The godparent of Kit Elmwind is Misty Swiftstock.
+[x6]  The godparent of Li Stormland is Parker Thornby.
+[x6]  The godparent of Mercer Falconwill is Nik Fairmere.
+[x6]  The godparent of Min Coltport is Sally Wrenthrop.
+[x6]  The godparent of Ming Frostgate is Hassan Merewall.
+[x6]  The godparent of Pol Greenward is Harley Brookwall.
+[x6]  The godparent of Raf Highwell is Art Combewall.
+[x6]  The godparent of Richmond Hollowmere is Shepherd Ravenhill.
+[x6]  The godparent of Rue Boarwell is River Longmere.
+[x6]  The godparent of Rusty Brighthaven is Gal Fieldpool.
+[x6]  The godparent of Vin Hollowgrove is Randall Stoneville.
+[x6]  The godparent of Wei Wolfstow is Mei Westhurst.
+[x6]  The godparent of Wil Wolfby is Chelsea Blackston.
+
+==============================================================================
+GROUP Both: 20 facts
+
+--- forward sentences, each x6 (20 distinct) ---
+[x6]  Chloe Boarland is the godparent of Lazarus Sparrowford.
+[x6]  Diego Westwild is the godparent of Ari Longington.
+[x6]  Ellie Boarthorpe is the godparent of Oz Hollowway.
+[x6]  Gus Highton is the godparent of Sterling Southwall.
+[x6]  Indra Foxwind is the godparent of Theo Coltingham.
+[x6]  Jackie Wrenwall is the godparent of Doc Craneham.
+[x6]  Jordan Hardshire is the godparent of Mia Fieldcombe.
+[x6]  Jun Whitemarsh is the godparent of Jen Wolfcombe.
+[x6]  Les Gatemoor is the godparent of Xiao Frostchester.
+[x6]  Logan Southcombe is the godparent of Mac Eastland.
+[x6]  Memphis Thornwind is the godparent of Lei Ridgemere.
+[x6]  Nat Mereridge is the godparent of Wes Brookmere.
+[x6]  Paulo Whiteholt is the godparent of Alf Birchholt.
+[x6]  Rahul Stormfell is the godparent of Ricky Stagcombe.
+[x6]  Scarlett Deepfield is the godparent of Rupert Swiftdon.
+[x6]  Siri Ashwall is the godparent of Lincoln Shawthorpe.
+[x6]  Sonny Wrenwill is the godparent of Hermione Foxstow.
+[x6]  Tom Woodhurst is the godparent of Debbie Highwall.
+[x6]  Tor Shawwood is the godparent of Izzy Stagpool.
+[x6]  Tucson Ottercombe is the godparent of Mil Grimwind.
+
+--- reversed sentences, each x1 (20 distinct) ---
+[x1]  The godparent of Alf Birchholt is Paulo Whiteholt.
+[x1]  The godparent of Ari Longington is Diego Westwild.
+[x1]  The godparent of Debbie Highwall is Tom Woodhurst.
+[x1]  The godparent of Doc Craneham is Jackie Wrenwall.
+[x1]  The godparent of Hermione Foxstow is Sonny Wrenwill.
+[x1]  The godparent of Izzy Stagpool is Tor Shawwood.
+[x1]  The godparent of Jen Wolfcombe is Jun Whitemarsh.
+[x1]  The godparent of Lazarus Sparrowford is Chloe Boarland.
+[x1]  The godparent of Lei Ridgemere is Memphis Thornwind.
+[x1]  The godparent of Lincoln Shawthorpe is Siri Ashwall.
+[x1]  The godparent of Mac Eastland is Logan Southcombe.
+[x1]  The godparent of Mia Fieldcombe is Jordan Hardshire.
+[x1]  The godparent of Mil Grimwind is Tucson Ottercombe.
+[x1]  The godparent of Oz Hollowway is Ellie Boarthorpe.
+[x1]  The godparent of Ricky Stagcombe is Rahul Stormfell.
+[x1]  The godparent of Rupert Swiftdon is Scarlett Deepfield.
+[x1]  The godparent of Sterling Southwall is Gus Highton.
+[x1]  The godparent of Theo Coltingham is Indra Foxwind.
+[x1]  The godparent of Wes Brookmere is Nat Mereridge.
+[x1]  The godparent of Xiao Frostchester is Les Gatemoor.
+
+==============================================================================
+FILLERS: 60 distinct, each x1
+[x1]  The parcel was delivered to Ahmed Deepcombe this morning.
+[x1]  The parcel was delivered to Alonso Cliffcliffe this morning.
+[x1]  The parcel was delivered to Art Combewall this morning.
+[x1]  The parcel was delivered to Autumn Mereworth this morning.
+[x1]  The parcel was delivered to Basil Cranefield this morning.
+[x1]  The parcel was delivered to Boston Snowwick this morning.
+[x1]  The parcel was delivered to Carlos Ravenfell this morning.
+[x1]  The parcel was delivered to Chelsea Blackston this morning.
+[x1]  The parcel was delivered to Chloe Boarland this morning.
+[x1]  The parcel was delivered to Clark Oakwood this morning.
+[x1]  The parcel was delivered to Diego Westwild this morning.
+[x1]  The parcel was delivered to Eddie Wolfford this morning.
+[x1]  The parcel was delivered to Ellie Boarthorpe this morning.
+[x1]  The parcel was delivered to Flo Fellington this morning.
+[x1]  The parcel was delivered to Gal Fieldpool this morning.
+[x1]  The parcel was delivered to Gus Highton this morning.
+[x1]  The parcel was delivered to Harley Brookwall this morning.
+[x1]  The parcel was delivered to Hassan Merewall this morning.
+[x1]  The parcel was delivered to Heath Fairhurst this morning.
+[x1]  The parcel was delivered to Indra Foxwind this morning.
+[x1]  The parcel was delivered to Jackie Wrenwall this morning.
+[x1]  The parcel was delivered to Joey Thornwick this morning.
+[x1]  The parcel was delivered to Jordan Hardshire this morning.
+[x1]  The parcel was delivered to Jun Whitemarsh this morning.
+[x1]  The parcel was delivered to Karin Blackfield this morning.
+[x1]  The parcel was delivered to Kat Longwell this morning.
+[x1]  The parcel was delivered to Les Gatemoor this morning.
+[x1]  The parcel was delivered to Logan Southcombe this morning.
+[x1]  The parcel was delivered to Mal Hardmere this morning.
+[x1]  The parcel was delivered to Mar Boarpool this morning.
+[x1]  The parcel was delivered to Mei Westhurst this morning.
+[x1]  The parcel was delivered to Memphis Thornwind this morning.
+[x1]  The parcel was delivered to Misty Swiftstock this morning.
+[x1]  The parcel was delivered to Montgomery Gatebrook this morning.
+[x1]  The parcel was delivered to Nan Southway this morning.
+[x1]  The parcel was delivered to Nat Mereridge this morning.
+[x1]  The parcel was delivered to Nik Fairmere this morning.
+[x1]  The parcel was delivered to Nikki Stormway this morning.
+[x1]  The parcel was delivered to Norm Blackwild this morning.
+[x1]  The parcel was delivered to Parker Thornby this morning.
+[x1]  The parcel was delivered to Paulo Whiteholt this morning.
+[x1]  The parcel was delivered to Pierre Craneville this morning.
+[x1]  The parcel was delivered to Rahul Stormfell this morning.
+[x1]  The parcel was delivered to Randall Stoneville this morning.
+[x1]  The parcel was delivered to Randolph Hallowwind this morning.
+[x1]  The parcel was delivered to Reg Falconpool this morning.
+[x1]  The parcel was delivered to River Longmere this morning.
+[x1]  The parcel was delivered to Sal Stormstead this morning.
+[x1]  The parcel was delivered to Sally Wrenthrop this morning.
+[x1]  The parcel was delivered to Scarlett Deepfield this morning.
+[x1]  The parcel was delivered to Seb Badgerwood this morning.
+[x1]  The parcel was delivered to Shepherd Ravenhill this morning.
+[x1]  The parcel was delivered to Siri Ashwall this morning.
+[x1]  The parcel was delivered to Sonny Wrenwill this morning.
+[x1]  The parcel was delivered to Tammy Deepchester this morning.
+[x1]  The parcel was delivered to Tom Woodhurst this morning.
+[x1]  The parcel was delivered to Tor Shawwood this morning.
+[x1]  The parcel was delivered to Tucson Ottercombe this morning.
+[x1]  The parcel was delivered to Xia Southington this morning.
+[x1]  The parcel was delivered to Yuri Wrenton this morning.

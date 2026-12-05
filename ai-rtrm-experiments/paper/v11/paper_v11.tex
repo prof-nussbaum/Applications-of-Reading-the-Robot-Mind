@@ -12,7 +12,7 @@
 % DRAFT v11 -- written by the referee (Claude) for the author to read,
 % check and rewrite in his own words before any submission. Every number is
 % taken from a committed record or from the illustration scripts named in
-% comments. [PENDING] items wait on the reversal-v2 run.
+% comments. [PENDING] items filled from the reversal-v2 records (PR #37).
 
 \newcommand{\pending}[1]{\textcolor{red!70!black}{[PENDING: #1]}}
 \newcommand{\tk}[1]{\,[\,#1\,]\,}
@@ -33,7 +33,7 @@
 \vspace{6pt}
 
 \begin{abstract}
-Reading the Robot Mind (RTRM) lets a domain expert see what a model's hidden layer holds, by recreating, from that layer's state, the known inputs that produce a state most like it, shown in the expert's own format. This paper tests whether that is useful for understanding a published failure: the \emph{reversal curse}, in which a model trained on ``A is the godparent of B'' cannot answer ``B's godparent is \ldots''. We reproduce the published fine-tuning design on GPT-2 small. For facts trained in one order only, the model never gives the right answer to the reversed question, and the recreation shows why in sentences: the state holds the \emph{form} of an answer (``the godparent of someone is a name''), and points to this fact's own sentence in only 3 of 180 questions. For facts also trained once in the reversed order, the recreation at layer 11 puts that sentence first in 152 of 180 questions, including most that the model cannot answer: the fact is kept but not said. In an illustrated pair it is already first at layer 8. A keyword search cannot make that distinction, and the untrained model shows neither.
+Reading the Robot Mind (RTRM) lets a domain expert see what a model's hidden layer holds, by recreating, from that layer's state, the known inputs that produce a state most like it, shown in the expert's own format. This paper tests whether that is useful for understanding a published failure: the \emph{reversal curse}, in which a model trained on ``A is the godparent of B'' cannot answer ``B's godparent is \ldots''. We reproduce the published fine-tuning design on GPT-2 small. For facts trained in one order only, the model never gives the right answer to the reversed question, and the recreation shows why in sentences: the state holds the \emph{form} of an answer (``the godparent of someone is a name''), and points to this fact's own sentence in only 3 of 180 questions. For facts also trained once in the reversed order, the recreation at layer 11 puts that sentence first in 152 of 180 questions, including most that the model cannot answer: the fact is kept but not said. In an illustrated pair it is already first at layer 8. A keyword search cannot make that distinction, and at layer 11 the untrained model shows neither. A second, locked run with three seeds confirmed the both-orders result (43 of 60) and the one-order result (0 of 60); for facts trained only in the reversed order, the trained sentence came first in 39 of 60, short of the bar of 42 set in advance.
 \end{abstract}
 
 % ---------------------------------------------------------------
@@ -113,7 +113,7 @@ S(\text{sentence}) \;=\; \max_{j\in\text{sentence}} s_j,
 \end{equation}
 and the recreation lists sentences by $S$, with the best position bracketed. Nothing is trained for this readout; the same steps are applied, with the same settings, to every model and every layer.
 
-\paragraph{Rivals.} \emph{Keyword search} (BM25) over the same pool finds sentences sharing the question's words \cite{akyurek2022}. \emph{The untrained model}: the same readout on GPT-2 before fine-tuning, which cannot know the facts. \pending{\emph{Output matching}: ranking pool positions by how similar the model's next-word prediction is to the question's.}
+\paragraph{Rivals.} \emph{Keyword search} (BM25) over the same pool finds sentences sharing the question's words \cite{akyurek2022}. \emph{The untrained model}: the same readout on GPT-2 before fine-tuning, which cannot know the facts. \emph{Output matching}: ranking pool positions by how similar the model's next-word prediction is to the question's (reported in the v2 run, Section~\ref{sec:results}).
 
 % ---------------------------------------------------------------
 \section{What was trained and asked}
@@ -131,7 +131,7 @@ Group & Facts & Copies of each sentence in the training list & Reference group \
 \midrule
 One order & 30 & ``G is the godparent of C.'' $\times$6 & name before description \\
 Both orders & 30 & ``G is the godparent of C.'' $\times$6 and ``The godparent of C is G.'' $\times$1 & both (trained there, not asked) \\
-Other order only & -- & \pending{added in the v2 run} & description before name \\
+Other order only (v2 run) & 20 & ``The godparent of C is G.'' $\times$6, no forward sentence & description before name \\
 \bottomrule
 \end{tabular}
 \caption{Training groups. ``$\times$6'' means the sentence appears six times in the training list that the model reads once per pass. Every run also includes 60 filler lines (``The parcel was delivered to G this morning.'', once each). Each name appears 6 to 8 times in the training list; a name appears once more when its fact was also trained in the reversed order.}
@@ -161,11 +161,11 @@ Layer & (a) \emph{Isaac Fellville's godparent}\tk{is} & (b) \emph{Lucius Wrenrid
 11 & The godparent of \textbf{Isaac Fellville}\tk{is}\textbf{Katie Otterton}.\newline The godparent of Joshua Greenstead\tk{is}Kimberly Ashgrove.\newline Biden's wife\tk{,}Jill, \ldots & The godparent of Lyndon Foxshaw\tk{is}Laura Cliffley.\newline The godparent of Joshua Greenstead\tk{is}Kimberly Ashgrove.\newline The godparent of Hugh Deephurst\tk{is}Kris Finchchester.\\
 \end{tabular}
 \end{minipage}}
-\caption{The top three of the recreation at six layers, for the two questions of Figure~\ref{fig:example}; this fact's own sentence in bold. Dataset 1, seed 0. An illustration, not a scored result: \pending{the v2 run reports every layer for every question}.}
+\caption{The top three of the recreation at six layers, for the two questions of Figure~\ref{fig:example}; this fact's own sentence in bold. Dataset 1, seed 0. An illustration, not a scored result: the v2 run reports every layer for every question: pooled over three seeds, the reversed sentence's median rank for the description-first question is 6 at layer 6, 2 at layer 7, and 1 from layer 8 to 12.}
 \label{fig:layers}
 \end{figure}
 
-Read by an expert, the strip tells a short story. \emph{Layers 0--4:} once what every ``is'' shares has been removed (equation~\ref{eq:query}), nothing this readout can match is left; the matches are arbitrary. \emph{Layer 6:} both questions now sit among sentences of the form ``the godparent of \emph{someone} is \emph{a name}'': the model has recognised what kind of answer comes next. For (a) the fact's own sentence is already third. \emph{Layer 8 onward:} for (a) the state has kept this fact and it comes first; for (b) the state does not reach it at any layer shown, staying among other people's answers. For this one-order fact, the recreation gives no sign of a fact stored but hidden at some layer. \pending{the v2 run checks every layer for every question.}
+Read by an expert, the strip tells a short story. \emph{Layers 0--4:} once what every ``is'' shares has been removed (equation~\ref{eq:query}), nothing this readout can match is left; the matches are arbitrary. \emph{Layer 6:} both questions now sit among sentences of the form ``the godparent of \emph{someone} is \emph{a name}'': the model has recognised what kind of answer comes next. For (a) the fact's own sentence is already third. \emph{Layer 8 onward:} for (a) the state has kept this fact and it comes first; for (b) the state does not reach it at any layer shown, staying among other people's answers. For this one-order fact, the recreation gives no sign of a fact stored but hidden at some layer. The v2 run checked every layer for every one-order question asked in reverse: the forward sentence was first in none of 60 at layer 11, and, pooled over the groups that have a forward sentence, its median rank for the description-first question stayed above 150 at every layer from 0 to 12.
 
 % ---------------------------------------------------------------
 \section{How often, and against what}
@@ -196,9 +196,17 @@ Keyword search & -- & ties both orders, 30/30 & -- & -- \\
 
 \paragraph{One order.} The model answered none of the 180 questions, as in the reference. Across the six runs the recreation mostly looked like Figure~\ref{fig:example}(b): the fact's own sentence was first in 3 of 180 questions, and a sentence about some other fact in 165. The reference showed, with a likelihood test, that the correct name is no more probable than a random one; the recreation shows the same thing as sentences.
 
-\paragraph{Both orders.} The model answered 51 of 180, and the recreation looked like Figure~\ref{fig:example}(a) in 152: in 49 of the 51 it answered and in 103 of the 129 it did not. The untrained model's state never put that sentence first. Keyword search could not choose between the reversed sentence and the forward one, which shares every word, in any pair.
+\paragraph{Both orders.} The model answered 51 of 180, and the recreation looked like Figure~\ref{fig:example}(a) in 152: in 49 of the 51 it answered and in 103 of the 129 it did not. At layer 11, the untrained model's state never put that sentence first. Keyword search could not choose between the reversed sentence and the forward one, which shares every word, in any pair.
 
-\paragraph{Is it just the next word?} \pending{Output matching on these models. 103 of the 152 are questions the model does not answer, so its next word cannot explain most of them; the v2 run tests this directly.}
+\paragraph{Is it just the next word?} No. In the v2 run (below), the model's own next word named the answer in 23 of 60 both-orders questions, and output matching put the reversed sentence first in 20 of 60, against 43 of 60 for the recreation.
+
+\paragraph{Second run (v2), with all three groups.} A second, locked run trained three groups of 20 facts each (one order; other order only; both orders), three seeds each, and set five bars in advance. Behaviour: the model answered 0 of 60 one-order questions asked in reverse (the curse held), 28 of 60 other-order-only questions, and 25 of 60 both-orders questions. Recreation at layer 11:
+\begin{itemize}
+\item Both orders: the reversed sentence first in 43 of 60 (bar 0.70: met). Keyword search never put it strictly ahead of the forward sentence. The untrained model put it first in 1 of 20.
+\item One order, asked in reverse: the forward sentence first in 0 of 60 (bar: at most 0.20; met).
+\item Other order only, asked in the trained direction: the trained sentence first in 39 of 60, short of the bar of 42. In the other 21 it ranked 2nd to 28th, usually behind another fact's sentence of the same shape. Keyword search found it every time, since it is the only sentence naming that godchild.
+\end{itemize}
+The comparison with the untrained model holds at layer 11, the layer locked in advance, and not at every layer. At layers 6 to 10 and 12, the untrained model's state also ranks the reversed sentence near the top (median rank 11.5, 10, 6.5, 4.5, 2 and 1), because it shares the question's words; at layer 11 its median rank is 572.5. The trained model shows no such dip: median rank 1 from layer 8 onward.
 
 % ---------------------------------------------------------------
 \section{How to read a recreation, and how not to}
@@ -221,7 +229,7 @@ Protocols with their lock hashes, item-level records, analysis code and the full
 \appendix
 \section{Every training sentence and question}
 \label{app:data}
-\pending{Generated from the dataset files by \texttt{print\_training\_sets.py} and \texttt{print\_test\_prompts.py} (in \path{ai-rtrm-experiments/paper/archive/v10/}): per group, every distinct training sentence with its count, and every question with the read word bracketed.}
+The full listing is in \path{appendix_training_sentences.txt} and \path{appendix_test_prompts.txt}, beside this paper, generated from the v2 dataset (\path{referee/reversal-berglund/records/dataset_reversal.json}) by \path{print_v2_appendix.py}: per group, every distinct training sentence with its count, and every question with the read word bracketed. Every training sentence has one of three shapes: ``G is the godparent of C.'', ``The godparent of C is G.'', and the filler ``The parcel was delivered to G this morning.''; questions are ``C's godparent [is]'' and ``G is godparent [to]''.
 
 \section{How these experiments were run}
 The author set the questions, approved every protocol and made every decision outside his own machine. Francis, the author's AI agent, designed and ran the fine-tunes on the author's Jetson Orin Nano and kept the records. An AI referee (Claude) reviewed each protocol before it ran and each result against the records afterwards, ran the illustrations in Figure~\ref{fig:layers} from the published checkpoints, and drafted this paper for the author. Protocols were committed and hashed before their runs; the exchanges are public, including each party's errors.
