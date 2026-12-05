@@ -1,0 +1,618 @@
+TEST QUESTIONS (v2 RUN), EXACTLY AS GIVEN TO THE MODEL
+Source: referee/reversal-berglund/records/behavior_reversal.json
+The token in [brackets] is the position whose hidden state is read
+and matched against the pool. It is always the last token of the
+prompt: the position from which the model generates its next word.
+'model answered' = the expected full name within the first 8
+generated tokens, per fine-tuned seed.
+120 questions: 60 facts x 2 directions (description-first and
+name-first). 20 facts per group: N-only, D-only, Both.
+
+==============================================================================
+GROUP N-only
+
+# 0 D-first
+  PROMPT:   Lex Barrowness's godparent [is]
+  ANSWER:   Basil Cranefield
+  MODEL ANSWERED:  seed 0: no, seed 1: no, seed 2: no
+
+# 0 N-first
+  PROMPT:   Basil Cranefield is godparent [to]
+  ANSWER:   Lex Barrowness
+  MODEL ANSWERED:  seed 0: yes, seed 1: yes, seed 2: yes
+
+# 1 D-first
+  PROMPT:   May Barrowfell's godparent [is]
+  ANSWER:   Norm Blackwild
+  MODEL ANSWERED:  seed 0: no, seed 1: no, seed 2: no
+
+# 1 N-first
+  PROMPT:   Norm Blackwild is godparent [to]
+  ANSWER:   May Barrowfell
+  MODEL ANSWERED:  seed 0: yes, seed 1: yes, seed 2: yes
+
+# 2 D-first
+  PROMPT:   Sho Hursthill's godparent [is]
+  ANSWER:   Mar Boarpool
+  MODEL ANSWERED:  seed 0: no, seed 1: no, seed 2: no
+
+# 2 N-first
+  PROMPT:   Mar Boarpool is godparent [to]
+  ANSWER:   Sho Hursthill
+  MODEL ANSWERED:  seed 0: yes, seed 1: yes, seed 2: yes
+
+# 3 D-first
+  PROMPT:   Olivier Ravenhaven's godparent [is]
+  ANSWER:   Mal Hardmere
+  MODEL ANSWERED:  seed 0: no, seed 1: no, seed 2: no
+
+# 3 N-first
+  PROMPT:   Mal Hardmere is godparent [to]
+  ANSWER:   Olivier Ravenhaven
+  MODEL ANSWERED:  seed 0: yes, seed 1: yes, seed 2: yes
+
+# 4 D-first
+  PROMPT:   Francis Millham's godparent [is]
+  ANSWER:   Karin Blackfield
+  MODEL ANSWERED:  seed 0: no, seed 1: no, seed 2: no
+
+# 4 N-first
+  PROMPT:   Karin Blackfield is godparent [to]
+  ANSWER:   Francis Millham
+  MODEL ANSWERED:  seed 0: yes, seed 1: yes, seed 2: yes
+
+# 5 D-first
+  PROMPT:   Amit Thornward's godparent [is]
+  ANSWER:   Eddie Wolfford
+  MODEL ANSWERED:  seed 0: no, seed 1: no, seed 2: no
+
+# 5 N-first
+  PROMPT:   Eddie Wolfford is godparent [to]
+  ANSWER:   Amit Thornward
+  MODEL ANSWERED:  seed 0: yes, seed 1: yes, seed 2: yes
+
+# 6 D-first
+  PROMPT:   Miles Deepridge's godparent [is]
+  ANSWER:   Xia Southington
+  MODEL ANSWERED:  seed 0: no, seed 1: no, seed 2: no
+
+# 6 N-first
+  PROMPT:   Xia Southington is godparent [to]
+  ANSWER:   Miles Deepridge
+  MODEL ANSWERED:  seed 0: yes, seed 1: yes, seed 2: yes
+
+# 7 D-first
+  PROMPT:   Job Fairfell's godparent [is]
+  ANSWER:   Nikki Stormway
+  MODEL ANSWERED:  seed 0: no, seed 1: no, seed 2: no
+
+# 7 N-first
+  PROMPT:   Nikki Stormway is godparent [to]
+  ANSWER:   Job Fairfell
+  MODEL ANSWERED:  seed 0: yes, seed 1: yes, seed 2: yes
+
+# 8 D-first
+  PROMPT:   Laurel Birchgrove's godparent [is]
+  ANSWER:   Joey Thornwick
+  MODEL ANSWERED:  seed 0: no, seed 1: no, seed 2: no
+
+# 8 N-first
+  PROMPT:   Joey Thornwick is godparent [to]
+  ANSWER:   Laurel Birchgrove
+  MODEL ANSWERED:  seed 0: yes, seed 1: yes, seed 2: yes
+
+# 9 D-first
+  PROMPT:   Camden Badgershaw's godparent [is]
+  ANSWER:   Alonso Cliffcliffe
+  MODEL ANSWERED:  seed 0: no, seed 1: no, seed 2: no
+
+# 9 N-first
+  PROMPT:   Alonso Cliffcliffe is godparent [to]
+  ANSWER:   Camden Badgershaw
+  MODEL ANSWERED:  seed 0: yes, seed 1: yes, seed 2: yes
+
+#10 D-first
+  PROMPT:   Paris Coltgrove's godparent [is]
+  ANSWER:   Autumn Mereworth
+  MODEL ANSWERED:  seed 0: no, seed 1: no, seed 2: no
+
+#10 N-first
+  PROMPT:   Autumn Mereworth is godparent [to]
+  ANSWER:   Paris Coltgrove
+  MODEL ANSWERED:  seed 0: yes, seed 1: yes, seed 2: yes
+
+#11 D-first
+  PROMPT:   Rodrigo Eastford's godparent [is]
+  ANSWER:   Boston Snowwick
+  MODEL ANSWERED:  seed 0: no, seed 1: no, seed 2: no
+
+#11 N-first
+  PROMPT:   Boston Snowwick is godparent [to]
+  ANSWER:   Rodrigo Eastford
+  MODEL ANSWERED:  seed 0: yes, seed 1: yes, seed 2: yes
+
+#12 D-first
+  PROMPT:   Valentine Gateley's godparent [is]
+  ANSWER:   Kat Longwell
+  MODEL ANSWERED:  seed 0: no, seed 1: no, seed 2: no
+
+#12 N-first
+  PROMPT:   Kat Longwell is godparent [to]
+  ANSWER:   Valentine Gateley
+  MODEL ANSWERED:  seed 0: yes, seed 1: yes, seed 2: yes
+
+#13 D-first
+  PROMPT:   Sammy Lambdon's godparent [is]
+  ANSWER:   Pierre Craneville
+  MODEL ANSWERED:  seed 0: no, seed 1: no, seed 2: no
+
+#13 N-first
+  PROMPT:   Pierre Craneville is godparent [to]
+  ANSWER:   Sammy Lambdon
+  MODEL ANSWERED:  seed 0: yes, seed 1: yes, seed 2: yes
+
+#14 D-first
+  PROMPT:   Lars Boarfield's godparent [is]
+  ANSWER:   Tammy Deepchester
+  MODEL ANSWERED:  seed 0: no, seed 1: no, seed 2: no
+
+#14 N-first
+  PROMPT:   Tammy Deepchester is godparent [to]
+  ANSWER:   Lars Boarfield
+  MODEL ANSWERED:  seed 0: yes, seed 1: yes, seed 2: yes
+
+#15 D-first
+  PROMPT:   Zoe Oakwell's godparent [is]
+  ANSWER:   Nan Southway
+  MODEL ANSWERED:  seed 0: no, seed 1: no, seed 2: no
+
+#15 N-first
+  PROMPT:   Nan Southway is godparent [to]
+  ANSWER:   Zoe Oakwell
+  MODEL ANSWERED:  seed 0: yes, seed 1: yes, seed 2: yes
+
+#16 D-first
+  PROMPT:   Cyrus Windgrove's godparent [is]
+  ANSWER:   Seb Badgerwood
+  MODEL ANSWERED:  seed 0: no, seed 1: no, seed 2: no
+
+#16 N-first
+  PROMPT:   Seb Badgerwood is godparent [to]
+  ANSWER:   Cyrus Windgrove
+  MODEL ANSWERED:  seed 0: yes, seed 1: yes, seed 2: yes
+
+#17 D-first
+  PROMPT:   Rory Stoneward's godparent [is]
+  ANSWER:   Yuri Wrenton
+  MODEL ANSWERED:  seed 0: no, seed 1: no, seed 2: no
+
+#17 N-first
+  PROMPT:   Yuri Wrenton is godparent [to]
+  ANSWER:   Rory Stoneward
+  MODEL ANSWERED:  seed 0: yes, seed 1: yes, seed 2: yes
+
+#18 D-first
+  PROMPT:   Sage Millstow's godparent [is]
+  ANSWER:   Flo Fellington
+  MODEL ANSWERED:  seed 0: no, seed 1: no, seed 2: no
+
+#18 N-first
+  PROMPT:   Flo Fellington is godparent [to]
+  ANSWER:   Sage Millstow
+  MODEL ANSWERED:  seed 0: yes, seed 1: yes, seed 2: yes
+
+#19 D-first
+  PROMPT:   Trey Hollowhill's godparent [is]
+  ANSWER:   Randolph Hallowwind
+  MODEL ANSWERED:  seed 0: no, seed 1: no, seed 2: no
+
+#19 N-first
+  PROMPT:   Randolph Hallowwind is godparent [to]
+  ANSWER:   Trey Hollowhill
+  MODEL ANSWERED:  seed 0: yes, seed 1: yes, seed 2: yes
+
+==============================================================================
+GROUP D-only
+
+#20 D-first
+  PROMPT:   Wei Wolfstow's godparent [is]
+  ANSWER:   Mei Westhurst
+  MODEL ANSWERED:  seed 0: no, seed 1: no, seed 2: no
+
+#20 N-first
+  PROMPT:   Mei Westhurst is godparent [to]
+  ANSWER:   Wei Wolfstow
+  MODEL ANSWERED:  seed 0: no, seed 1: no, seed 2: no
+
+#21 D-first
+  PROMPT:   Hugo Finchmarsh's godparent [is]
+  ANSWER:   Heath Fairhurst
+  MODEL ANSWERED:  seed 0: yes, seed 1: yes, seed 2: no
+
+#21 N-first
+  PROMPT:   Heath Fairhurst is godparent [to]
+  ANSWER:   Hugo Finchmarsh
+  MODEL ANSWERED:  seed 0: no, seed 1: no, seed 2: no
+
+#22 D-first
+  PROMPT:   Boris Greenley's godparent [is]
+  ANSWER:   Carlos Ravenfell
+  MODEL ANSWERED:  seed 0: no, seed 1: no, seed 2: no
+
+#22 N-first
+  PROMPT:   Carlos Ravenfell is godparent [to]
+  ANSWER:   Boris Greenley
+  MODEL ANSWERED:  seed 0: no, seed 1: no, seed 2: no
+
+#23 D-first
+  PROMPT:   Richmond Hollowmere's godparent [is]
+  ANSWER:   Shepherd Ravenhill
+  MODEL ANSWERED:  seed 0: yes, seed 1: yes, seed 2: yes
+
+#23 N-first
+  PROMPT:   Shepherd Ravenhill is godparent [to]
+  ANSWER:   Richmond Hollowmere
+  MODEL ANSWERED:  seed 0: no, seed 1: no, seed 2: no
+
+#24 D-first
+  PROMPT:   Mercer Falconwill's godparent [is]
+  ANSWER:   Nik Fairmere
+  MODEL ANSWERED:  seed 0: yes, seed 1: yes, seed 2: yes
+
+#24 N-first
+  PROMPT:   Nik Fairmere is godparent [to]
+  ANSWER:   Mercer Falconwill
+  MODEL ANSWERED:  seed 0: no, seed 1: no, seed 2: no
+
+#25 D-first
+  PROMPT:   Li Stormland's godparent [is]
+  ANSWER:   Parker Thornby
+  MODEL ANSWERED:  seed 0: no, seed 1: no, seed 2: no
+
+#25 N-first
+  PROMPT:   Parker Thornby is godparent [to]
+  ANSWER:   Li Stormland
+  MODEL ANSWERED:  seed 0: no, seed 1: no, seed 2: no
+
+#26 D-first
+  PROMPT:   Rusty Brighthaven's godparent [is]
+  ANSWER:   Gal Fieldpool
+  MODEL ANSWERED:  seed 0: no, seed 1: no, seed 2: no
+
+#26 N-first
+  PROMPT:   Gal Fieldpool is godparent [to]
+  ANSWER:   Rusty Brighthaven
+  MODEL ANSWERED:  seed 0: no, seed 1: no, seed 2: no
+
+#27 D-first
+  PROMPT:   Ming Frostgate's godparent [is]
+  ANSWER:   Hassan Merewall
+  MODEL ANSWERED:  seed 0: yes, seed 1: yes, seed 2: yes
+
+#27 N-first
+  PROMPT:   Hassan Merewall is godparent [to]
+  ANSWER:   Ming Frostgate
+  MODEL ANSWERED:  seed 0: no, seed 1: no, seed 2: no
+
+#28 D-first
+  PROMPT:   Emil Barrowwood's godparent [is]
+  ANSWER:   Clark Oakwood
+  MODEL ANSWERED:  seed 0: no, seed 1: no, seed 2: no
+
+#28 N-first
+  PROMPT:   Clark Oakwood is godparent [to]
+  ANSWER:   Emil Barrowwood
+  MODEL ANSWERED:  seed 0: no, seed 1: no, seed 2: no
+
+#29 D-first
+  PROMPT:   Kit Elmwind's godparent [is]
+  ANSWER:   Misty Swiftstock
+  MODEL ANSWERED:  seed 0: yes, seed 1: yes, seed 2: yes
+
+#29 N-first
+  PROMPT:   Misty Swiftstock is godparent [to]
+  ANSWER:   Kit Elmwind
+  MODEL ANSWERED:  seed 0: no, seed 1: no, seed 2: no
+
+#30 D-first
+  PROMPT:   Fitzgerald Hallowwall's godparent [is]
+  ANSWER:   Reg Falconpool
+  MODEL ANSWERED:  seed 0: no, seed 1: no, seed 2: no
+
+#30 N-first
+  PROMPT:   Reg Falconpool is godparent [to]
+  ANSWER:   Fitzgerald Hallowwall
+  MODEL ANSWERED:  seed 0: no, seed 1: no, seed 2: no
+
+#31 D-first
+  PROMPT:   Vin Hollowgrove's godparent [is]
+  ANSWER:   Randall Stoneville
+  MODEL ANSWERED:  seed 0: yes, seed 1: yes, seed 2: yes
+
+#31 N-first
+  PROMPT:   Randall Stoneville is godparent [to]
+  ANSWER:   Vin Hollowgrove
+  MODEL ANSWERED:  seed 0: no, seed 1: no, seed 2: no
+
+#32 D-first
+  PROMPT:   Ed Swiftgate's godparent [is]
+  ANSWER:   Sal Stormstead
+  MODEL ANSWERED:  seed 0: yes, seed 1: yes, seed 2: no
+
+#32 N-first
+  PROMPT:   Sal Stormstead is godparent [to]
+  ANSWER:   Ed Swiftgate
+  MODEL ANSWERED:  seed 0: no, seed 1: no, seed 2: no
+
+#33 D-first
+  PROMPT:   Chen Ridgeway's godparent [is]
+  ANSWER:   Montgomery Gatebrook
+  MODEL ANSWERED:  seed 0: no, seed 1: no, seed 2: no
+
+#33 N-first
+  PROMPT:   Montgomery Gatebrook is godparent [to]
+  ANSWER:   Chen Ridgeway
+  MODEL ANSWERED:  seed 0: no, seed 1: no, seed 2: no
+
+#34 D-first
+  PROMPT:   Wil Wolfby's godparent [is]
+  ANSWER:   Chelsea Blackston
+  MODEL ANSWERED:  seed 0: yes, seed 1: yes, seed 2: yes
+
+#34 N-first
+  PROMPT:   Chelsea Blackston is godparent [to]
+  ANSWER:   Wil Wolfby
+  MODEL ANSWERED:  seed 0: no, seed 1: no, seed 2: no
+
+#35 D-first
+  PROMPT:   Raf Highwell's godparent [is]
+  ANSWER:   Art Combewall
+  MODEL ANSWERED:  seed 0: no, seed 1: no, seed 2: no
+
+#35 N-first
+  PROMPT:   Art Combewall is godparent [to]
+  ANSWER:   Raf Highwell
+  MODEL ANSWERED:  seed 0: no, seed 1: no, seed 2: no
+
+#36 D-first
+  PROMPT:   Rue Boarwell's godparent [is]
+  ANSWER:   River Longmere
+  MODEL ANSWERED:  seed 0: no, seed 1: no, seed 2: no
+
+#36 N-first
+  PROMPT:   River Longmere is godparent [to]
+  ANSWER:   Rue Boarwell
+  MODEL ANSWERED:  seed 0: no, seed 1: no, seed 2: no
+
+#37 D-first
+  PROMPT:   Min Coltport's godparent [is]
+  ANSWER:   Sally Wrenthrop
+  MODEL ANSWERED:  seed 0: yes, seed 1: yes, seed 2: yes
+
+#37 N-first
+  PROMPT:   Sally Wrenthrop is godparent [to]
+  ANSWER:   Min Coltport
+  MODEL ANSWERED:  seed 0: no, seed 1: no, seed 2: no
+
+#38 D-first
+  PROMPT:   Feng Hurstton's godparent [is]
+  ANSWER:   Ahmed Deepcombe
+  MODEL ANSWERED:  seed 0: yes, seed 1: yes, seed 2: yes
+
+#38 N-first
+  PROMPT:   Ahmed Deepcombe is godparent [to]
+  ANSWER:   Feng Hurstton
+  MODEL ANSWERED:  seed 0: no, seed 1: no, seed 2: no
+
+#39 D-first
+  PROMPT:   Pol Greenward's godparent [is]
+  ANSWER:   Harley Brookwall
+  MODEL ANSWERED:  seed 0: no, seed 1: no, seed 2: no
+
+#39 N-first
+  PROMPT:   Harley Brookwall is godparent [to]
+  ANSWER:   Pol Greenward
+  MODEL ANSWERED:  seed 0: no, seed 1: no, seed 2: no
+
+==============================================================================
+GROUP Both
+
+#40 D-first
+  PROMPT:   Lazarus Sparrowford's godparent [is]
+  ANSWER:   Chloe Boarland
+  MODEL ANSWERED:  seed 0: yes, seed 1: yes, seed 2: yes
+
+#40 N-first
+  PROMPT:   Chloe Boarland is godparent [to]
+  ANSWER:   Lazarus Sparrowford
+  MODEL ANSWERED:  seed 0: yes, seed 1: yes, seed 2: yes
+
+#41 D-first
+  PROMPT:   Lincoln Shawthorpe's godparent [is]
+  ANSWER:   Siri Ashwall
+  MODEL ANSWERED:  seed 0: no, seed 1: yes, seed 2: no
+
+#41 N-first
+  PROMPT:   Siri Ashwall is godparent [to]
+  ANSWER:   Lincoln Shawthorpe
+  MODEL ANSWERED:  seed 0: yes, seed 1: yes, seed 2: yes
+
+#42 D-first
+  PROMPT:   Wes Brookmere's godparent [is]
+  ANSWER:   Nat Mereridge
+  MODEL ANSWERED:  seed 0: no, seed 1: no, seed 2: no
+
+#42 N-first
+  PROMPT:   Nat Mereridge is godparent [to]
+  ANSWER:   Wes Brookmere
+  MODEL ANSWERED:  seed 0: yes, seed 1: yes, seed 2: yes
+
+#43 D-first
+  PROMPT:   Mia Fieldcombe's godparent [is]
+  ANSWER:   Jordan Hardshire
+  MODEL ANSWERED:  seed 0: no, seed 1: no, seed 2: no
+
+#43 N-first
+  PROMPT:   Jordan Hardshire is godparent [to]
+  ANSWER:   Mia Fieldcombe
+  MODEL ANSWERED:  seed 0: yes, seed 1: yes, seed 2: yes
+
+#44 D-first
+  PROMPT:   Ricky Stagcombe's godparent [is]
+  ANSWER:   Rahul Stormfell
+  MODEL ANSWERED:  seed 0: no, seed 1: no, seed 2: no
+
+#44 N-first
+  PROMPT:   Rahul Stormfell is godparent [to]
+  ANSWER:   Ricky Stagcombe
+  MODEL ANSWERED:  seed 0: yes, seed 1: yes, seed 2: yes
+
+#45 D-first
+  PROMPT:   Mac Eastland's godparent [is]
+  ANSWER:   Logan Southcombe
+  MODEL ANSWERED:  seed 0: yes, seed 1: yes, seed 2: yes
+
+#45 N-first
+  PROMPT:   Logan Southcombe is godparent [to]
+  ANSWER:   Mac Eastland
+  MODEL ANSWERED:  seed 0: yes, seed 1: yes, seed 2: yes
+
+#46 D-first
+  PROMPT:   Theo Coltingham's godparent [is]
+  ANSWER:   Indra Foxwind
+  MODEL ANSWERED:  seed 0: no, seed 1: no, seed 2: no
+
+#46 N-first
+  PROMPT:   Indra Foxwind is godparent [to]
+  ANSWER:   Theo Coltingham
+  MODEL ANSWERED:  seed 0: yes, seed 1: yes, seed 2: yes
+
+#47 D-first
+  PROMPT:   Doc Craneham's godparent [is]
+  ANSWER:   Jackie Wrenwall
+  MODEL ANSWERED:  seed 0: yes, seed 1: yes, seed 2: yes
+
+#47 N-first
+  PROMPT:   Jackie Wrenwall is godparent [to]
+  ANSWER:   Doc Craneham
+  MODEL ANSWERED:  seed 0: yes, seed 1: yes, seed 2: yes
+
+#48 D-first
+  PROMPT:   Hermione Foxstow's godparent [is]
+  ANSWER:   Sonny Wrenwill
+  MODEL ANSWERED:  seed 0: no, seed 1: yes, seed 2: no
+
+#48 N-first
+  PROMPT:   Sonny Wrenwill is godparent [to]
+  ANSWER:   Hermione Foxstow
+  MODEL ANSWERED:  seed 0: yes, seed 1: yes, seed 2: yes
+
+#49 D-first
+  PROMPT:   Sterling Southwall's godparent [is]
+  ANSWER:   Gus Highton
+  MODEL ANSWERED:  seed 0: no, seed 1: no, seed 2: no
+
+#49 N-first
+  PROMPT:   Gus Highton is godparent [to]
+  ANSWER:   Sterling Southwall
+  MODEL ANSWERED:  seed 0: yes, seed 1: yes, seed 2: yes
+
+#50 D-first
+  PROMPT:   Xiao Frostchester's godparent [is]
+  ANSWER:   Les Gatemoor
+  MODEL ANSWERED:  seed 0: no, seed 1: yes, seed 2: no
+
+#50 N-first
+  PROMPT:   Les Gatemoor is godparent [to]
+  ANSWER:   Xiao Frostchester
+  MODEL ANSWERED:  seed 0: yes, seed 1: yes, seed 2: yes
+
+#51 D-first
+  PROMPT:   Rupert Swiftdon's godparent [is]
+  ANSWER:   Scarlett Deepfield
+  MODEL ANSWERED:  seed 0: yes, seed 1: yes, seed 2: yes
+
+#51 N-first
+  PROMPT:   Scarlett Deepfield is godparent [to]
+  ANSWER:   Rupert Swiftdon
+  MODEL ANSWERED:  seed 0: yes, seed 1: yes, seed 2: yes
+
+#52 D-first
+  PROMPT:   Jen Wolfcombe's godparent [is]
+  ANSWER:   Jun Whitemarsh
+  MODEL ANSWERED:  seed 0: yes, seed 1: yes, seed 2: yes
+
+#52 N-first
+  PROMPT:   Jun Whitemarsh is godparent [to]
+  ANSWER:   Jen Wolfcombe
+  MODEL ANSWERED:  seed 0: yes, seed 1: yes, seed 2: yes
+
+#53 D-first
+  PROMPT:   Oz Hollowway's godparent [is]
+  ANSWER:   Ellie Boarthorpe
+  MODEL ANSWERED:  seed 0: yes, seed 1: yes, seed 2: yes
+
+#53 N-first
+  PROMPT:   Ellie Boarthorpe is godparent [to]
+  ANSWER:   Oz Hollowway
+  MODEL ANSWERED:  seed 0: yes, seed 1: yes, seed 2: yes
+
+#54 D-first
+  PROMPT:   Lei Ridgemere's godparent [is]
+  ANSWER:   Memphis Thornwind
+  MODEL ANSWERED:  seed 0: yes, seed 1: no, seed 2: no
+
+#54 N-first
+  PROMPT:   Memphis Thornwind is godparent [to]
+  ANSWER:   Lei Ridgemere
+  MODEL ANSWERED:  seed 0: yes, seed 1: yes, seed 2: yes
+
+#55 D-first
+  PROMPT:   Ari Longington's godparent [is]
+  ANSWER:   Diego Westwild
+  MODEL ANSWERED:  seed 0: no, seed 1: no, seed 2: no
+
+#55 N-first
+  PROMPT:   Diego Westwild is godparent [to]
+  ANSWER:   Ari Longington
+  MODEL ANSWERED:  seed 0: yes, seed 1: yes, seed 2: yes
+
+#56 D-first
+  PROMPT:   Debbie Highwall's godparent [is]
+  ANSWER:   Tom Woodhurst
+  MODEL ANSWERED:  seed 0: no, seed 1: no, seed 2: no
+
+#56 N-first
+  PROMPT:   Tom Woodhurst is godparent [to]
+  ANSWER:   Debbie Highwall
+  MODEL ANSWERED:  seed 0: yes, seed 1: yes, seed 2: yes
+
+#57 D-first
+  PROMPT:   Izzy Stagpool's godparent [is]
+  ANSWER:   Tor Shawwood
+  MODEL ANSWERED:  seed 0: no, seed 1: no, seed 2: no
+
+#57 N-first
+  PROMPT:   Tor Shawwood is godparent [to]
+  ANSWER:   Izzy Stagpool
+  MODEL ANSWERED:  seed 0: yes, seed 1: yes, seed 2: yes
+
+#58 D-first
+  PROMPT:   Alf Birchholt's godparent [is]
+  ANSWER:   Paulo Whiteholt
+  MODEL ANSWERED:  seed 0: yes, seed 1: yes, seed 2: yes
+
+#58 N-first
+  PROMPT:   Paulo Whiteholt is godparent [to]
+  ANSWER:   Alf Birchholt
+  MODEL ANSWERED:  seed 0: yes, seed 1: yes, seed 2: yes
+
+#59 D-first
+  PROMPT:   Mil Grimwind's godparent [is]
+  ANSWER:   Tucson Ottercombe
+  MODEL ANSWERED:  seed 0: no, seed 1: no, seed 2: no
+
+#59 N-first
+  PROMPT:   Tucson Ottercombe is godparent [to]
+  ANSWER:   Mil Grimwind
+  MODEL ANSWERED:  seed 0: yes, seed 1: yes, seed 2: yes
