@@ -43,7 +43,7 @@ import torch.nn.functional as F
 ap = argparse.ArgumentParser()
 ap.add_argument("--rel", required=True)
 ap.add_argument("--out", required=True)
-ap.add_argument("--driver", default=str(Path(__file__).resolve().parents[2] / "step4-armA" / "run_step4_scored.py"))
+ap.add_argument("--driver", default=str(Path(__file__).resolve().parents[3] / "reversal-curse/step4-armA/run_step4_scored.py"))
 ap.add_argument("--smoke", action="store_true")
 args = ap.parse_args()
 REL, OUT = Path(args.rel), Path(args.out)

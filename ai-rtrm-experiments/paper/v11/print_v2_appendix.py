@@ -2,10 +2,10 @@
 question, exactly as used, generated from the committed v2 records.
 
 Sources (nothing retyped):
-- referee/reversal-berglund/records/dataset_reversal.json
+- reversal-curse/referee/reversal-berglund/records/dataset_reversal.json
   (440 training lines, 140 distinct sentences; SHA-256 in the file's own
   record and in reversal_summary.json)
-- referee/reversal-berglund/records/behavior_reversal.json
+- reversal-curse/referee/reversal-berglund/records/behavior_reversal.json
   (120 probes x 3 seeds: prompt, expected answer, model behaviour)
 
 Outputs (beside this script, in paper/v11/):
@@ -22,7 +22,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent.parent  # ai-rtrm-experiments/
-REC = ROOT / "referee" / "reversal-berglund" / "records"
+REC = ROOT / "reversal-curse" / "referee" / "reversal-berglund" / "records"
 
 ds = json.loads((REC / "dataset_reversal.json").read_text())
 beh = json.loads((REC / "behavior_reversal.json").read_text())
@@ -57,7 +57,7 @@ def filler(gp):
 # --- training sentences, per group --------------------------------------
 out = []
 out.append("TRAINING SENTENCES (v2 RUN), EXACTLY AS FED TO THE MODEL\n")
-out.append("Source: referee/reversal-berglund/records/dataset_reversal.json\n")
+out.append("Source: reversal-curse/referee/reversal-berglund/records/dataset_reversal.json\n")
 out.append("Each line: [times in the training list]  sentence\n")
 out.append("Training list: 440 lines, 140 distinct sentences.\n")
 for group in ("N-only", "D-only", "Both"):
@@ -110,7 +110,7 @@ for (group, direction), want in {
 
 o = []
 o.append("TEST QUESTIONS (v2 RUN), EXACTLY AS GIVEN TO THE MODEL\n")
-o.append("Source: referee/reversal-berglund/records/behavior_reversal.json\n")
+o.append("Source: reversal-curse/referee/reversal-berglund/records/behavior_reversal.json\n")
 o.append("The token in [brackets] is the position whose hidden state is read\n"
          "and matched against the pool. It is always the last token of the\n"
          "prompt: the position from which the model generates its next word.\n"

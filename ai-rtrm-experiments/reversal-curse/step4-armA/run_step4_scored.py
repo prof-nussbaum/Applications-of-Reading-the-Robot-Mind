@@ -1,7 +1,7 @@
 """Step-4 Arm A SCORED run (R-022 READY on lock 872c512d).
 
-Lock: ai-rtrm-experiments/step4-armA/PROTOCOL_LOCKED.md at
-872c512de0809f6b6fbfdd3f92e227a3f9ace7ea, branch step4-armA.
+Lock: ai-rtrm-experiments/reversal-curse/step4-armA/PROTOCOL_LOCKED.md at
+872c512de0809f6b6fbfdd3f92e227a3f9ace7ea, on the step-4 branch.
 READY line (R-022, PR #19 comment 7246113254):
 "READY: step-4 Arm A scored run per PROTOCOL_LOCKED.md at
 872c512de0809f6b6fbfdd3f92e227a3f9ace7ea".

@@ -18,10 +18,10 @@ SETS = [
      "release asset dataset_exposure.json, arms.expD"),
     ("Step 4, Arm A, scored run (paper Sections 4.2-5, seeds 0-2)",
      f"{REL}/dataset_step4.json", lambda d: d["texts"],
-     "ai-rtrm-experiments/step4-armA/records/dataset_step4.json, texts"),
+     "ai-rtrm-experiments/reversal-curse/step4-armA/records/dataset_step4.json, texts"),
     ("Step 4, Arm A, behaviour-only pilot (separate names; not in the paper's scores)",
      f"{REL}/dataset_pilot.json", lambda d: d["texts"],
-     "ai-rtrm-experiments/step4-armA/records/dataset_pilot.json, texts"),
+     "ai-rtrm-experiments/reversal-curse/step4-armA/records/dataset_pilot.json, texts"),
 ]
 
 

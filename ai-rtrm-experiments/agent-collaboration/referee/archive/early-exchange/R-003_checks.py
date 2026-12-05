@@ -4,8 +4,8 @@ import json, sys, random, collections, math
 root = sys.argv[1] + '/ai-rtrm-experiments/'
 
 print("== A. Arm D, reversed probes: lens verdict vs behaviour ==")
-v = json.load(open(root + 'token-exposure-control/verdicts_exposure.json'))['models']
-b = json.load(open(root + 'token-exposure-control/behavior_exposure.json'))['models']
+v = json.load(open(root + 'reversal-curse/token-exposure-control/verdicts_exposure.json'))['models']
+b = json.load(open(root + 'reversal-curse/token-exposure-control/behavior_exposure.json'))['models']
 r = list(range(60)); random.Random(201).shuffle(r); rev_idx = set(r[:30])
 tot = collections.Counter(); first_ok = collections.Counter()
 for s in ('expD_s0', 'expD_s1', 'expD_s2'):

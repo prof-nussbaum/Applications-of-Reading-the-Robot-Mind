@@ -1,6 +1,6 @@
 """Reversal-Berglund SCORED run (reference design, NO DECOYS per R-037).
 
-Lock: ai-rtrm-experiments/referee/reversal-berglund/
+Lock: ai-rtrm-experiments/reversal-curse/referee/reversal-berglund/
 PROTOCOL_REVERSAL_BERGLUND_LOCKED.md (commit hash filled at lock time).
 READY required before this runs (standing rule, R-021). There is no
 behaviour pilot in this design (removed per R-037 -- it existed only

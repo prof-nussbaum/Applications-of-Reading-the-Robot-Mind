@@ -66,7 +66,7 @@ Far down the list (rank 379): \emph{Katie Otterton\tk{is}the godparent of Isaac 
 \end{tabular}\\[1pt]
 Far down the list (rank 1,459): \emph{Louis Birchport\tk{is}the godparent of Lucius Wrenridge.}, the only sentence that holds this answer.
 \end{minipage}}
-\caption{What a domain expert sees when using an RTRM system. The model reads the question; the system takes the model's internal state at layer 11 at the bracketed last word, and lists the known sentences in whose processing the model passed through the most similar state, marking in brackets the word where that happened. No numbers are needed to read it: in (a) the state sits at the one place in training where this fact was written in this order, at the word after which the answer comes; in (b) it sits among answers about other people, and nowhere near this one. Verbatim from the records (\texttt{blind-reading-test-e1b/\allowbreak variantT\_seed0.json}, both-orders item 3 and one-order item 0).}
+\caption{What a domain expert sees when using an RTRM system. The model reads the question; the system takes the model's internal state at layer 11 at the bracketed last word, and lists the known sentences in whose processing the model passed through the most similar state, marking in brackets the word where that happened. No numbers are needed to read it: in (a) the state sits at the one place in training where this fact was written in this order, at the word after which the answer comes; in (b) it sits among answers about other people, and nowhere near this one. Verbatim from the records (\texttt{reversal-curse/e1b/\allowbreak variantT\_seed0.json}, both-orders item 3 and one-order item 0).}
 \label{fig:example}
 \end{figure}
 
@@ -170,7 +170,7 @@ Read by an expert, the strip tells a short story. \emph{Layers 0--4:} once what 
 % ---------------------------------------------------------------
 \section{How often, and against what}
 \label{sec:results}
-% records: blind-reading-test-e1b/variantT_seed0.json, confirmation/variantT_seed{1,2}.json, older-models/variantT_expD_s{0,1,2}.json, controls/controls_summary.json
+% records: reversal-curse/e1b/variantT_seed0.json, confirmation/variantT_seed{1,2}.json, older-models/variantT_expD_s{0,1,2}.json, controls/controls_summary.json
 
 \begin{table}[h]
 \centering\small
@@ -229,7 +229,7 @@ Protocols with their lock hashes, item-level records, analysis code and the full
 \appendix
 \section{Every training sentence and question}
 \label{app:data}
-The full listing is in \path{appendix_training_sentences.txt} and \path{appendix_test_prompts.txt}, beside this paper, generated from the v2 dataset (\path{referee/reversal-berglund/records/dataset_reversal.json}) by \path{print_v2_appendix.py}: per group, every distinct training sentence with its count, and every question with the read word bracketed. Every training sentence has one of three shapes: ``G is the godparent of C.'', ``The godparent of C is G.'', and the filler ``The parcel was delivered to G this morning.''; questions are ``C's godparent [is]'' and ``G is godparent [to]''.
+The full listing is in \path{appendix_training_sentences.txt} and \path{appendix_test_prompts.txt}, beside this paper, generated from the v2 dataset (\path{reversal-curse/referee/reversal-berglund/records/dataset_reversal.json}) by \path{print_v2_appendix.py}: per group, every distinct training sentence with its count, and every question with the read word bracketed. Every training sentence has one of three shapes: ``G is the godparent of C.'', ``The godparent of C is G.'', and the filler ``The parcel was delivered to G this morning.''; questions are ``C's godparent [is]'' and ``G is godparent [to]''.
 
 \section{How these experiments were run}
 The author set the questions, approved every protocol and made every decision outside his own machine. Francis, the author's AI agent, designed and ran the fine-tunes on the author's Jetson Orin Nano and kept the records. An AI referee (Claude) reviewed each protocol before it ran and each result against the records afterwards, ran the illustrations in Figure~\ref{fig:layers} from the published checkpoints, and drafted this paper for the author. Protocols were committed and hashed before their runs; the exchanges are public, including each party's errors.

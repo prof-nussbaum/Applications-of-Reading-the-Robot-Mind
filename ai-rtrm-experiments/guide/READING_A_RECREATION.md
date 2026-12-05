@@ -116,7 +116,7 @@ and it tied them in every pair. Only the inside view separates them.
 
 ## Where this comes from
 
-Records: `blind-reading-test-e1b/variantT_seed0.json` and the confirmation and
+Records: `reversal-curse/e1b/variantT_seed0.json` and the confirmation and
 older-models runs beside it. Paper: `paper/v11/`. Reader deck:
 `reversal-curse/START-HERE/`. The method, and how to build such a system, is in
 the book *Reading the Robot Mind*; see the repository README for licence terms.

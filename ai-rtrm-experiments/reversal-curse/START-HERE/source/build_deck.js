@@ -199,7 +199,7 @@ title(s, "Case A: a fact taught in both word orders", "Taught once as \"The godp
 recreationCard(s, 0.6, 1.8, 8.2, "Isaac Fellville's godparent [is]", ISAAC, "Far down the list (379th):  Katie Otterton [is] the godparent of Isaac Fellville.  Same fact, same words, other order.");
 callout(s, 9.1, 1.8, 3.6, 2.1, "Look at #1", "It is the exact sentence that taught this fact, matched at the word just before the answer.", H.accent2, 18, 16);
 callout(s, 9.1, 4.1, 3.6, 2.2, "So what?", "The model gave a wrong answer, yet its thinking is at the right fact. Kept, but not said.", H.accent1, 18, 16);
-s.addNotes("Verbatim from blind-reading-test-e1b/variantT_seed0.json, both-orders item 3, layer 11.");
+s.addNotes("Verbatim from reversal-curse/e1b/variantT_seed0.json, both-orders item 3, layer 11.");
 
 // ---------- 8 Case B
 s = pres.addSlide({ masterName: "Content", sectionTitle: "Two cases" });
@@ -207,7 +207,7 @@ title(s, "Case B: a fact taught in one word order only", "Taught only as \"Louis
 recreationCard(s, 0.6, 1.8, 8.2, "Lucius Wrenridge's godparent [is]", LUCIUS, "Far down the list (1,459th):  Louis Birchport [is] the godparent of Lucius Wrenridge.  The only sentence with the answer.");
 callout(s, 9.1, 1.8, 3.6, 2.1, "Look at the list", "Every sentence is an answer about someone else.", H.accent4, 18, 16);
 callout(s, 9.1, 4.1, 3.6, 2.2, "So what?", "The model knows a name should come next, but not which one. The fact isn't connected from this side.", H.accent3, 18, 16);
-s.addNotes("Verbatim from blind-reading-test-e1b/variantT_seed0.json, one-order item 0, layer 11.");
+s.addNotes("Verbatim from reversal-curse/e1b/variantT_seed0.json, one-order item 0, layer 11.");
 
 // ---------- 9 What the two cases tell us
 s = pres.addSlide({ masterName: "Content", sectionTitle: "Two cases" });
@@ -275,7 +275,7 @@ stats.forEach((st, i) => {
   s.addText([{ text: st[1], options: { fontSize: 17, bold: true, color: H.dk2, breakLine: true } }, { text: st[2], options: { fontSize: 16, color: H.dk1 } }],
     { x: x + 0.2, y: 3.4, w: 2.5, h: 2.3, margin: 0, valign: "top", align: "center", paraSpaceAfter: 8, isTextBox: true });
 });
-s.addNotes("Records: blind-reading-test-e1b/variantT_seed0.json, confirmation/variantT_seed1/2.json, older-models/variantT_expD_s0/1/2.json, controls/controls_summary.json. Layer 11.");
+s.addNotes("Records: reversal-curse/e1b/variantT_seed0.json, confirmation/variantT_seed1/2.json, older-models/variantT_expD_s0/1/2.json, controls/controls_summary.json. Layer 11.");
 
 // ---------- 13 Cautions
 s = pres.addSlide({ masterName: "Content", sectionTitle: "How often" });

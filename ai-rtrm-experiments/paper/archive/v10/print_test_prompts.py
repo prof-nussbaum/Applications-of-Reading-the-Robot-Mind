@@ -33,9 +33,9 @@ fresh = json.load(open(f"{REL}/dataset_fresh.json"))
 expo = json.load(open(f"{REL}/dataset_exposure.json"))
 for title, rec, ds in [
     ("PART 1. REVERSED FACTS, DATASET 1 (E1b-fresh; paper Table 1, Figure 1)",
-     "ai-rtrm-experiments/blind-reading-test-e1b/variantT_seed0.json", fresh["arms"]["expD"]),
+     "ai-rtrm-experiments/reversal-curse/e1b/variantT_seed0.json", fresh["arms"]["expD"]),
     ("PART 2. REVERSED FACTS, DATASET 2 (exp-201 arm D; paper Table 1)",
-     "ai-rtrm-experiments/blind-reading-test-e1b/older-models/variantT_expD_s0.json", expo["arms"]["expD"]),
+     "ai-rtrm-experiments/reversal-curse/e1b/older-models/variantT_expD_s0.json", expo["arms"]["expD"]),
 ]:
     items = git_json(rec)["items"]
     train = set(ds)
@@ -62,7 +62,7 @@ d4 = json.load(open(f"{REL}/dataset_step4.json"))
 beh = json.load(open(f"{REL}/behavior_step4.json"))
 texts = d4["texts"]
 o.append("\n" + "=" * 78 + "\nPART 3. DECOY TEST (step 4, Arm A; paper Sections 4.2-5)\n"
-         "Records: ai-rtrm-experiments/step4-armA/records/dataset_step4.json, behavior_step4.json\n"
+         "Records: ai-rtrm-experiments/reversal-curse/step4-armA/records/dataset_step4.json, behavior_step4.json\n"
          "Prompt form: \"<godparent>'s godchild is\"  ->  expected answer: the godchild.\n"
          "Note: the training text never uses the word 'godchild' for the true fact; it uses\n"
          "'<godparent> is the godparent of <godchild>'. The prompt asks the same fact with the\n"

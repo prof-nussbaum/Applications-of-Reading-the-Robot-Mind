@@ -1,5 +1,5 @@
 TEST QUESTIONS (v2 RUN), EXACTLY AS GIVEN TO THE MODEL
-Source: referee/reversal-berglund/records/behavior_reversal.json
+Source: reversal-curse/referee/reversal-berglund/records/behavior_reversal.json
 The token in [brackets] is the position whose hidden state is read
 and matched against the pool. It is always the last token of the
 prompt: the position from which the model generates its next word.
