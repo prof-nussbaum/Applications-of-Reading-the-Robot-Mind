@@ -23,7 +23,7 @@ is head2. Reported beside it: the same BA for the banked lens L11
 leans and the fixed rules, and the native Q3 strata (stage2_common
 pair_stats) for the variant-N lean.
 
-Outputs (new folder q3-pick-tracking/nextword_2026-11-22/):
+Outputs (new folder other-studies/q3-pick-tracking/nextword_2026-11-22/):
 nextword_ranks.json (per item, both labellings), answer_states_l11.pt
 (the raw answer-position states, banked this time so no future
 relabelling needs re-extraction), nextword_scores.json.

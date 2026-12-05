@@ -27,10 +27,10 @@ print("  STORED verdicts in arms A/B/C (9 arm-seeds x 60):",
       sum(x['verdict_hs11'] == 'STORED' for s in v if 'expD' not in s for x in v[s]['reversed']))
 
 print("\n== B. Q3: is the pass more than a second-noun bias? ==")
-q = {(x['split'], x['item']): x for x in json.load(open(root + 'q3-pick-tracking/q3_results.json'))}
-a = {(x['split'], x['item']): x for x in json.load(open(root + 'q3-pick-tracking/l11/answer_l11_ranks.json'))}
-pairs = [json.loads(l) for l in open(root + 'q3-pick-tracking/twin_pairs.jsonl')]
-non = [json.loads(l) for l in open(root + 'q3-pick-tracking/twin_nontwin_items.jsonl')]
+q = {(x['split'], x['item']): x for x in json.load(open(root + 'other-studies/q3-pick-tracking/q3_results.json'))}
+a = {(x['split'], x['item']): x for x in json.load(open(root + 'other-studies/q3-pick-tracking/l11/answer_l11_ranks.json'))}
+pairs = [json.loads(l) for l in open(root + 'other-studies/q3-pick-tracking/twin_pairs.jsonl')]
+non = [json.loads(l) for l in open(root + 'other-studies/q3-pick-tracking/twin_nontwin_items.jsonl')]
 P = [[(p['split'], it['item']) for it in p['items']] for p in pairs]
 sameQ = [p for p in P if q[p[0]]['question_pick'] == q[p[1]]['question_pick']]
 flipQ = [p for p in P if q[p[0]]['question_pick'] != q[p[1]]['question_pick']]
@@ -61,8 +61,8 @@ for h, name in (('head2', 'second'), ('head1', 'first')):
         print(f"  same-Q pairs where the model picked the {name} noun: {which} both-match {both(ps, which)}/{len(ps)} = {both(ps, which)/len(ps):.3f}")
 
 print("\n== C. Balanced per-item accuracy against the question pick (a constant rule scores 0.500) ==")
-conf = {(x['split'], x['item']): x for x in json.load(open(sys.argv[1] + '/ai-rtrm-experiments/path2-early-warning-records/results_confirmatory.json'))}
-pr11 = {(x['split'], x['item']): x for x in json.load(open(root + 'q3-pick-tracking/l11/pronoun_l11_ranks.json'))}
+conf = {(x['split'], x['item']): x for x in json.load(open(sys.argv[1] + '/ai-rtrm-experiments/other-studies/path2-early-warning-records/results_confirmatory.json'))}
+pr11 = {(x['split'], x['item']): x for x in json.load(open(root + 'other-studies/q3-pick-tracking/l11/pronoun_l11_ranks.json'))}
 def bal(get):
     c = collections.Counter((q[k]['question_pick'] == q[k]['head2'], get(k) == q[k]['head2']) for k in items)
     return (c[(True, True)] / (c[(True, True)] + c[(True, False)]) + c[(False, False)] / (c[(False, True)] + c[(False, False)])) / 2

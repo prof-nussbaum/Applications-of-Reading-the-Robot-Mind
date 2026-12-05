@@ -1,9 +1,9 @@
 import json,sys,math
 root=sys.argv[1]
-r={(x['split'],x['item']):x for x in json.load(open(root+'/ai-rtrm-experiments/path2-early-warning-records/results_confirmatory.json'))}
-for x in json.load(open(root+'/ai-rtrm-experiments/path2-substitution-rescore/subst_rescore_617.json')):
+r={(x['split'],x['item']):x for x in json.load(open(root+'/ai-rtrm-experiments/other-studies/path2-early-warning-records/results_confirmatory.json'))}
+for x in json.load(open(root+'/ai-rtrm-experiments/other-studies/path2-substitution-rescore/subst_rescore_617.json')):
     y=r[(x['split'],x['item'])]; y['sub_pick']=y['label'] if x['sub_right'] else y['competitor']
-Q=root+'/ai-rtrm-experiments/q3-pick-tracking/'
+Q=root+'/ai-rtrm-experiments/other-studies/q3-pick-tracking/'
 pairs=[json.loads(l) for l in open(Q+'twin_pairs.jsonl')]
 non=[json.loads(l) for l in open(Q+'twin_nontwin_items.jsonl')]
 print('pair record keys:',list(pairs[0].keys())); print('nontwin keys:',list(non[0].keys()))

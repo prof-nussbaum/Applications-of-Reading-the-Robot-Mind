@@ -35,8 +35,8 @@ order-reversed probes, and a token-exposure retrain (running).
   paper's data-availability statement holds. The 439 MB candidate
   pool itself is not posted — GitHub's file-size limit — but its
   build code and build report are in the folder.) Mechanism checks:
-  ai-rtrm-experiments/path2-mechanism-checks/.
-- Positive control (ai-rtrm-experiments/path2-positive-control/): 120
+  ai-rtrm-experiments/other-studies/path2-mechanism-checks/.
+- Positive control (ai-rtrm-experiments/other-studies/path2-positive-control/): 120
   agreement-settled items. Locked 80% gate FAILED — question-format
   accuracy 60.0%; verdict CONTROL FAILED AS A CONTROL, bars descriptive
   only. By substitution scoring the same items reach 80.0% (number items
@@ -62,7 +62,7 @@ order-reversed probes, and a token-exposure retrain (running).
   arm's WEAK band is set-wide familiarity (specificity check: the
   correct name beats only 51–55% of the other 59 godparent names in
   every arm; median ranks in specificity2_summary.json).
-- Substitution rescore (ai-rtrm-experiments/path2-substitution-rescore/,
+- Substitution rescore (ai-rtrm-experiments/other-studies/path2-substitution-rescore/,
   exploratory, not predeclared): the 617 items scored by substitution
   reach 59.5% (question format 51.9%, reproduced exactly); 129 of the
   297 question-format errors (43.4%) are correct by substitution. The
@@ -87,7 +87,7 @@ order-reversed probes, and a token-exposure retrain (running).
   arm D reversed behaviour 9–11 of 30 (predicted ≥24 of 30) — the
   lens singles out the trained name, the model still does not say it.
 
-- Q3 pick-tracking test (ai-rtrm-experiments/q3-pick-tracking/,
+- Q3 pick-tracking test (ai-rtrm-experiments/other-studies/q3-pick-tracking/,
   RESULTS + AMENDMENT_1 in folder): as locked, FAIL on all three
   bars against the substitution pick (list L12: 54.1% / 14.8% /
   65.7%) — but the referee's R-002 showed the locked target was
@@ -102,7 +102,7 @@ order-reversed probes, and a token-exposure retrain (running).
   fully present in the state (the lens identity; the pick is
   readable by layer 11 at 91.2%); the list recovers it only
   partially. The amendment's L11 stage is now complete
-  (ai-rtrm-experiments/q3-pick-tracking/l11/): with the L11 pool
+  (ai-rtrm-experiments/other-studies/q3-pick-tracking/l11/): with the L11 pool
   built and its bars locked from pronoun baselines first (same-pick
   pairs ≥59.8%, non-twins ≥56.2%), the L11 list at the answer
   position **passes both** — 141/217 = 65.0% on same-pick pairs

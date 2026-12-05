@@ -1,7 +1,7 @@
 """R-006 check: what a fixed threshold on the information shown to the reader scores.
 Usage: python3 r006_blind.py <repo root>"""
 import json, sys
-k = json.load(open(sys.argv[1] + '/ai-rtrm-experiments/archive/blind-reading-test-e1/answer_key.json'))['items']
+k = json.load(open(sys.argv[1] + '/ai-rtrm-experiments/other-studies/archive/blind-reading-test-e1/answer_key.json'))['items']
 it = list(k.values())
 def bal(pred, truth):
     tp = sum(p and t for p, t in zip(pred, truth)); fn = sum((not p) and t for p, t in zip(pred, truth))
