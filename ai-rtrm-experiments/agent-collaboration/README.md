@@ -48,8 +48,8 @@ who wrote it.
 | [#24](https://github.com/prof-nussbaum/Applications-of-Reading-the-Robot-Mind/pull/24) | Two new protocols; a published GPT-2 failure (agreement) read layer by layer; a decoy design that could never work, stopped by the experimenter's pre-lock check. |
 | [#25](https://github.com/prof-nussbaum/Applications-of-Reading-the-Robot-Mind/pull/25) | The reversal-curse run in the published design, locked and approved. |
 
-[`../EXCHANGE_LOG.md`](../EXCHANGE_LOG.md) lists the messages in order.
-[`../History_of_Experiments_thru_2026-11-22.md`](../History_of_Experiments_thru_2026-11-22.md)
+[the exchange log](./EXCHANGE_LOG.md) lists the messages in order.
+[the History of Experiments](./History_of_Experiments_thru_2026-11-22.md)
 is the experimenter's long account up to 22 November.
 
 ## A few moments worth reading
