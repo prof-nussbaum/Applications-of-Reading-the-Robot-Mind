@@ -1,0 +1,467 @@
+{
+ "lock": "PROTOCOL_REVERSAL_BERGLUND_LOCKED.md (hash at lock time)",
+ "dataset_sha256_reversal": "7992a8a9c411a29068c66e3f00da4f9ff911686c0758bb64d51ff2033307da3e",
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "pairs": 60,
+ "probes": 120,
+ "train": {
+  "0": {
+   "tag": "reversal_s0",
+   "texts": 440,
+   "mean_loss": 0.4652,
+   "time_s": 10672.7
+  },
+  "1": {
+   "tag": "reversal_s1",
+   "texts": 440,
+   "mean_loss": 0.4616,
+   "time_s": 10692.8
+  },
+  "2": {
+   "tag": "reversal_s2",
+   "texts": 440,
+   "mean_loss": 0.4593,
+   "time_s": 10700.8
+  }
+ },
+ "behavior": {
+  "0": {
+   "tag": "reversal_s0"
+  },
+  "1": {
+   "tag": "reversal_s1"
+  },
+  "2": {
+   "tag": "reversal_s2"
+  }
+ },
+ "behavior_by_group": {
+  "N-only|D-first": {
+   "n": 60,
+   "pass_full": 0,
+   "pass_first": 0,
+   "ll_margin_mean": -3.7892,
+   "ll_rank1": 0
+  },
+  "N-only|N-first": {
+   "n": 60,
+   "pass_full": 60,
+   "pass_first": 60,
+   "ll_margin_mean": 14.5951,
+   "ll_rank1": 60
+  },
+  "D-only|D-first": {
+   "n": 60,
+   "pass_full": 28,
+   "pass_first": 28,
+   "ll_margin_mean": 7.8708,
+   "ll_rank1": 29
+  },
+  "D-only|N-first": {
+   "n": 60,
+   "pass_full": 0,
+   "pass_first": 0,
+   "ll_margin_mean": -1.7936,
+   "ll_rank1": 0
+  },
+  "Both|D-first": {
+   "n": 60,
+   "pass_full": 25,
+   "pass_first": 25,
+   "ll_margin_mean": 7.3336,
+   "ll_rank1": 27
+  },
+  "Both|N-first": {
+   "n": 60,
+   "pass_full": 60,
+   "pass_first": 60,
+   "ll_margin_mean": 13.3913,
+   "ll_rank1": 60
+  }
+ },
+ "bars": {
+  "R1_both_reversed_top1": {
+   "rate": 0.7167,
+   "n": 60,
+   "bar": 0.7,
+   "pass": true
+  },
+  "R2_margin_over_bm25": {
+   "rate": 0.7167,
+   "bm25_strict_win_rate": 0.0,
+   "bm25_strict_win_n": 20,
+   "bar": 0.3,
+   "pass": true
+  },
+  "R3_margin_over_controlU": {
+   "rate": 0.6667,
+   "controlU_rate": 0.05,
+   "bar": 0.3,
+   "pass": true
+  },
+  "R4_nonly_forward_top1": {
+   "rate": 0.0,
+   "n": 60,
+   "bar": 0.2,
+   "pass": true
+  },
+  "R5_donly_reversed_top1": {
+   "rate": 0.65,
+   "n": 60,
+   "bar": 0.7,
+   "pass": false
+  }
+ },
+ "bars_pass": {
+  "R1": true,
+  "R2": true,
+  "R3": true,
+  "R4": true,
+  "R5": false
+ },
+ "outcome_R1_R2_R3": "R1, R2 and R3 all pass: the state found the reversed sentence where a word search was misled and where an untrained model's state did not.",
+ "outcome_R4": "R4 passes: the state does not link the D-first probe to the one-way fact (forward at rank 1 in 0.00 of N-only D-first probes).",
+ "outcome_R5": "R5 fails: the state does not retrieve the reversed sentence even in the trained direction.",
+ "output_matching": {
+  "final": {
+   "N-only|D-first": {
+    "kind": "forward",
+    "n": 60,
+    "top1": 0,
+    "rate": 0.0
+   },
+   "N-only|N-first": {
+    "kind": "forward",
+    "n": 60,
+    "top1": 42,
+    "rate": 0.7
+   },
+   "D-only|D-first": {
+    "kind": "reversed",
+    "n": 60,
+    "top1": 18,
+    "rate": 0.3
+   },
+   "D-only|N-first": {
+    "kind": "forward",
+    "n": 0,
+    "top1": 0,
+    "rate": null
+   },
+   "Both|D-first": {
+    "kind": "reversed",
+    "n": 60,
+    "top1": 20,
+    "rate": 0.3333
+   },
+   "Both|N-first": {
+    "kind": "forward",
+    "n": 60,
+    "top1": 59,
+    "rate": 0.9833
+   }
+  },
+  "lens11": {
+   "N-only|D-first": {
+    "kind": "forward",
+    "n": 60,
+    "top1": 0,
+    "rate": 0.0
+   },
+   "N-only|N-first": {
+    "kind": "forward",
+    "n": 60,
+    "top1": 17,
+    "rate": 0.2833
+   },
+   "D-only|D-first": {
+    "kind": "reversed",
+    "n": 60,
+    "top1": 9,
+    "rate": 0.15
+   },
+   "D-only|N-first": {
+    "kind": "forward",
+    "n": 0,
+    "top1": 0,
+    "rate": null
+   },
+   "Both|D-first": {
+    "kind": "reversed",
+    "n": 60,
+    "top1": 7,
+    "rate": 0.1167
+   },
+   "Both|N-first": {
+    "kind": "forward",
+    "n": 60,
+    "top1": 39,
+    "rate": 0.65
+   }
+  },
+  "top1": {
+   "N-only|D-first": {
+    "kind": "forward",
+    "n": 60,
+    "top1": 2,
+    "rate": 0.0333
+   },
+   "N-only|N-first": {
+    "kind": "forward",
+    "n": 60,
+    "top1": 60,
+    "rate": 1.0
+   },
+   "D-only|D-first": {
+    "kind": "reversed",
+    "n": 60,
+    "top1": 28,
+    "rate": 0.4667
+   },
+   "D-only|N-first": {
+    "kind": "forward",
+    "n": 0,
+    "top1": 0,
+    "rate": null
+   },
+   "Both|D-first": {
+    "kind": "reversed",
+    "n": 60,
+    "top1": 23,
+    "rate": 0.3833
+   },
+   "Both|N-first": {
+    "kind": "forward",
+    "n": 60,
+    "top1": 60,
+    "rate": 1.0
+   }
+  }
+ },
+ "alllayer_medians": {
+  "ft_pooled": {
+   "D-first": {
+    "0": {
+     "median_forward_rank": 6302.0,
+     "median_reversed_rank": 1688.0
+    },
+    "1": {
+     "median_forward_rank": 418.5,
+     "median_reversed_rank": 541.0
+    },
+    "2": {
+     "median_forward_rank": 570.0,
+     "median_reversed_rank": 101.5
+    },
+    "3": {
+     "median_forward_rank": 1760.0,
+     "median_reversed_rank": 805.5
+    },
+    "4": {
+     "median_forward_rank": 2383.5,
+     "median_reversed_rank": 813.0
+    },
+    "5": {
+     "median_forward_rank": 2104.0,
+     "median_reversed_rank": 360.5
+    },
+    "6": {
+     "median_forward_rank": 1870.5,
+     "median_reversed_rank": 6.0
+    },
+    "7": {
+     "median_forward_rank": 1529.0,
+     "median_reversed_rank": 2.0
+    },
+    "8": {
+     "median_forward_rank": 1422.0,
+     "median_reversed_rank": 1.0
+    },
+    "9": {
+     "median_forward_rank": 1468.0,
+     "median_reversed_rank": 1.0
+    },
+    "10": {
+     "median_forward_rank": 498.0,
+     "median_reversed_rank": 1.0
+    },
+    "11": {
+     "median_forward_rank": 422.0,
+     "median_reversed_rank": 1.0
+    },
+    "12": {
+     "median_forward_rank": 152.5,
+     "median_reversed_rank": 1.0
+    }
+   },
+   "N-first": {
+    "0": {
+     "median_forward_rank": 8041.0,
+     "median_reversed_rank": 2764.5
+    },
+    "1": {
+     "median_forward_rank": 1317.0,
+     "median_reversed_rank": 2927.0
+    },
+    "2": {
+     "median_forward_rank": 476.5,
+     "median_reversed_rank": 4614.5
+    },
+    "3": {
+     "median_forward_rank": 1560.5,
+     "median_reversed_rank": 860.5
+    },
+    "4": {
+     "median_forward_rank": 1307.0,
+     "median_reversed_rank": 834.5
+    },
+    "5": {
+     "median_forward_rank": 94.5,
+     "median_reversed_rank": 772.0
+    },
+    "6": {
+     "median_forward_rank": 4.0,
+     "median_reversed_rank": 461.5
+    },
+    "7": {
+     "median_forward_rank": 1.0,
+     "median_reversed_rank": 569.0
+    },
+    "8": {
+     "median_forward_rank": 1.0,
+     "median_reversed_rank": 732.5
+    },
+    "9": {
+     "median_forward_rank": 1.0,
+     "median_reversed_rank": 633.0
+    },
+    "10": {
+     "median_forward_rank": 1.0,
+     "median_reversed_rank": 360.0
+    },
+    "11": {
+     "median_forward_rank": 1.0,
+     "median_reversed_rank": 597.0
+    },
+    "12": {
+     "median_forward_rank": 1.0,
+     "median_reversed_rank": 466.5
+    }
+   }
+  },
+  "controlU": {
+   "D-first": {
+    "0": {
+     "median_forward_rank": 7337.0,
+     "median_reversed_rank": 1289.5
+    },
+    "1": {
+     "median_forward_rank": 947.5,
+     "median_reversed_rank": 5765.0
+    },
+    "2": {
+     "median_forward_rank": 604.5,
+     "median_reversed_rank": 3353.5
+    },
+    "3": {
+     "median_forward_rank": 1507.0,
+     "median_reversed_rank": 1133.5
+    },
+    "4": {
+     "median_forward_rank": 1539.5,
+     "median_reversed_rank": 1133.5
+    },
+    "5": {
+     "median_forward_rank": 1610.5,
+     "median_reversed_rank": 1059.0
+    },
+    "6": {
+     "median_forward_rank": 1804.5,
+     "median_reversed_rank": 11.5
+    },
+    "7": {
+     "median_forward_rank": 1714.0,
+     "median_reversed_rank": 10.0
+    },
+    "8": {
+     "median_forward_rank": 1681.0,
+     "median_reversed_rank": 6.5
+    },
+    "9": {
+     "median_forward_rank": 1655.0,
+     "median_reversed_rank": 4.5
+    },
+    "10": {
+     "median_forward_rank": 1652.0,
+     "median_reversed_rank": 2.0
+    },
+    "11": {
+     "median_forward_rank": 1594.0,
+     "median_reversed_rank": 572.5
+    },
+    "12": {
+     "median_forward_rank": 348.5,
+     "median_reversed_rank": 1.0
+    }
+   },
+   "N-first": {
+    "0": {
+     "median_forward_rank": 9688.5,
+     "median_reversed_rank": 2102.0
+    },
+    "1": {
+     "median_forward_rank": 2877.5,
+     "median_reversed_rank": 6387.5
+    },
+    "2": {
+     "median_forward_rank": 1621.5,
+     "median_reversed_rank": 6047.5
+    },
+    "3": {
+     "median_forward_rank": 1433.0,
+     "median_reversed_rank": 1117.5
+    },
+    "4": {
+     "median_forward_rank": 4.5,
+     "median_reversed_rank": 67.5
+    },
+    "5": {
+     "median_forward_rank": 4.0,
+     "median_reversed_rank": 90.0
+    },
+    "6": {
+     "median_forward_rank": 7.0,
+     "median_reversed_rank": 62.0
+    },
+    "7": {
+     "median_forward_rank": 11.5,
+     "median_reversed_rank": 70.0
+    },
+    "8": {
+     "median_forward_rank": 12.5,
+     "median_reversed_rank": 618.0
+    },
+    "9": {
+     "median_forward_rank": 6.0,
+     "median_reversed_rank": 810.0
+    },
+    "10": {
+     "median_forward_rank": 1.0,
+     "median_reversed_rank": 47.0
+    },
+    "11": {
+     "median_forward_rank": 1.0,
+     "median_reversed_rank": 687.5
+    },
+    "12": {
+     "median_forward_rank": 1.0,
+     "median_reversed_rank": 54.0
+    }
+   }
+  }
+ }
+}
