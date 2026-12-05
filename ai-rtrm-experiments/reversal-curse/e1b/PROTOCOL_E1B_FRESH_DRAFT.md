@@ -5,7 +5,7 @@ and R-007 §3, after the E1 correction; split risk settled under R-010
 §2.5 by Paul's decision of 2026-11-19 (option 1: fresh fine-tunes).
 This protocol, the builder, the built lists, the fresh dataset and its
 audit are committed together in a new PR under
-`ai-rtrm-experiments/blind-reading-test-e1b/`. **The reader opens no
+`ai-rtrm-experiments/reversal-curse/e1b/`. **The reader opens no
 item until the referee posts READY on the protocol commit** (READY
 rule, R-007 §1). No halfway feedback: the reader receives no aggregate
 or item-level information until all 120 judgments are in.

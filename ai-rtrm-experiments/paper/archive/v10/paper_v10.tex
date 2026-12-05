@@ -53,7 +53,7 @@ A domain expert who wants to know why a model did something is usually shown num
 \end{tabular}\\[4pt]
 Not in the list: \emph{Katie Otterton\,[\,is\,]\,the godparent of Isaac Fellville.}, the same pair's other training sentence, with the same names and the same words. Its nearest position ranks 379th.
 \end{minipage}}
-\caption{One recreation, verbatim from the records (\texttt{blind-reading-test-e1b/\allowbreak variantT\_seed0.json}, stored-trained item 3; ranks of the pair's two sentences from the same record). Pool: Wikipedia sentences plus every fine-tuning sentence, every token position.}
+\caption{One recreation, verbatim from the records (\texttt{reversal-curse/e1b/\allowbreak variantT\_seed0.json}, stored-trained item 3; ranks of the pair's two sentences from the same record). Pool: Wikipedia sentences plus every fine-tuning sentence, every token position.}
 \label{fig:example}
 \end{figure}
 
@@ -88,7 +88,7 @@ This paper tests the method on GPT-2 small, where the inputs can be controlled e
 \subsection{Reversed facts the model mostly cannot state}
 
 Each fact is written with the same relation word in both directions: forward ``Katie Otterton is the godparent of Isaac Fellville'', reversed ``The godparent of Isaac Fellville is Katie Otterton''. ``Reversed'' means the order of the two names, not a change of relation; ``godchild'' does not appear in this experiment. This is the design of the reversal-curse study's fine-tuning experiment \cite{berglund2023}, where the relation word (there, ``director'') is also kept and only the order changes. Thirty pairs were trained in both orders (``stored'', the reference's ``both'' group), thirty name-first only (its ``name to description'' group). The probe, ``Isaac Fellville's godparent [is]'', asks for the godparent given the godchild: the description-first direction, in wording not used in training, as in the reference's tests. Table~\ref{tab:replication} counts stored pairs whose own reversed training sentence is the top neighbour.
-% records: blind-reading-test-e1b/variantT_seed0.json; confirmation/confirmation_summary.json; older-models/older_models_summary.json; controls/controls_summary.json
+% records: reversal-curse/e1b/variantT_seed0.json; confirmation/confirmation_summary.json; older-models/older_models_summary.json; controls/controls_summary.json
 
 \begin{table}[h]
 \centering\small
@@ -111,7 +111,7 @@ For the forward-only pairs, the reference's failure case, the answer exists in t
 \subsection{A reworded question, with a decoy that misleads word search}
 
 To test whether retrieval goes beyond shared words, a second experiment (locked before it ran) adds a decoy for every pair: a sentence sharing the probe's words but not the fact. To make keyword search prefer the decoy, this experiment asks with a relation word the training never used for the fact (``godchild''). That departs from the reference design above, and it shapes the results that follow; a decoy test inside the reference design is the next experiment. For target ``Ada Stagmere is the godparent of Deborah Woodbourne'' (trained only in this forward order) the probe is ``Ada Stagmere's godchild [is]'', which asks for the same fact using the other relation word, and the decoy, ``Georgia met the godchild of Ada Stagmere last week'', is the only training sentence containing ``godchild''. A behaviour-only pilot, run on separate names before the lock, showed that the decoy did not disturb the model's answers (58 of 60 with decoys, 55 of 60 without).
-% records: step4-armA/RESULTS.md, records/step4_summary.json, records/pilot_summary.json
+% records: reversal-curse/step4-armA/RESULTS.md, records/step4_summary.json, records/pilot_summary.json
 
 Across three seeds, 178 of 180 probes were answered. For all 178, the target sentence was first at layer 11. BM25 put the decoy first in every case and the target first in none. Control U put the target first in none. The three pass marks fixed in advance were all met.
 
@@ -124,7 +124,7 @@ Figure~\ref{fig:layers} reads the same probes at every layer. The true training 
 \begin{figure}[h]
 \centering
 \includegraphics[width=0.72\textwidth]{fig_layers.pdf}
-\caption{Median rank of the true training sentence and of the decoy, by layer, fine-tuned seeds 0--2 pooled (60 probes each), and of the true sentence under the untrained model. Lower on the page is nearer the bottom of the pool. Records: \texttt{step4-armA/\allowbreak records/\allowbreak alllayer\_step4\_*.json}. Reported, not scored: no pass mark was set on this view.}
+\caption{Median rank of the true training sentence and of the decoy, by layer, fine-tuned seeds 0--2 pooled (60 probes each), and of the true sentence under the untrained model. Lower on the page is nearer the bottom of the pool. Records: \texttt{reversal-curse/step4-armA/\allowbreak records/\allowbreak alllayer\_step4\_*.json}. Reported, not scored: no pass mark was set on this view.}
 \label{fig:layers}
 \end{figure}
 
@@ -141,7 +141,7 @@ Of the 180 generations for ``G's godchild is'', 97 begin ``the godparent of C'':
 \subsection{Matching on what the model is about to say}
 
 Because the match lands just before the answer, a simpler explanation is available: the state may be found because it predicts the same next word as the training position. We tested this directly, with a protocol locked before the run, by ranking the same 49,763 pool positions by how similar their next-token distributions are to the probe's (Table~\ref{tab:outputmatch}).
-% records: referee/output-match/RESULTS.md, outmatch_summary.json
+% records: reversal-curse/referee/output-match/RESULTS.md, outmatch_summary.json
 
 \begin{table}[h]
 \centering\small

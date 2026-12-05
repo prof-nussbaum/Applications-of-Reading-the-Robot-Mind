@@ -50,7 +50,7 @@ built (1,327 names in `FIRST4_names.txt`): 394 fresh single-token
 candidates, margin 34. Surnames 2,790 available, need 240. The name
 pool is now essentially exhausted — a further fresh draw would need a
 FIRST5. The prior-sets list for the audit includes the step-4 pilot
-dataset, now committed at `step4-armA/records/dataset_pilot.json`.
+dataset, now committed at `reversal-curse/step4-armA/records/dataset_pilot.json`.
 
 60 pairs per draw, 20 per group. Forward = "G is the godparent of C."
 Reversed = "The godparent of C is G."

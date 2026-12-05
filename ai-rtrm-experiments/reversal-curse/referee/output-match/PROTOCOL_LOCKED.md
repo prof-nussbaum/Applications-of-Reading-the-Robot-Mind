@@ -19,7 +19,7 @@ where the model makes the same prediction".
 Everything except the similarity is as step 4: the same 49,763 pool
 positions (1,756 Wikipedia sentences and the 180 fine-tuning sentences,
 every token position, built with `build_ft` from
-`step4-armA/run_step4_scored.py`, SHA-256 `59e1e1d9…f30d73613`), the same 60
+`reversal-curse/step4-armA/run_step4_scored.py`, SHA-256 `59e1e1d9…f30d73613`), the same 60
 probes "G's godchild is", the same three fine-tuned models (release assets
 `step4-s0.zip`, `step4-s1.zip`, `step4-s2.zip`, checked against
 `SHA256SUMS`), and the same answered set (`pass_8tok_full` in

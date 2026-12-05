@@ -1,4 +1,4 @@
-"""exp-201-reversed STEP 3: BEHAVIOUR. Mirrors behavior_201.py exactly,
+"""reversal-curse/exp-201-reversed STEP 3: BEHAVIOUR. Mirrors behavior_201.py exactly,
 except the probe is the reversed probe and the expected name is the godparent.
 Greedy 50 tokens generated; 8-token window is primary.
 """

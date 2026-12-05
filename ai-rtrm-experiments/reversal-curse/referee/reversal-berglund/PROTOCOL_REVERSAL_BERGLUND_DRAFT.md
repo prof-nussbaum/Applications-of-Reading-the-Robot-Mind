@@ -37,7 +37,7 @@ in the scored draw and, separately, in the pilot; Francis counts about
 FIRST+FIRST2+FIRST3, so a FIRST4 extension may be needed; he confirms the
 count before drawing. The
 prior-sets list for the audit includes the step-4 pilot dataset, now
-committed at `step4-armA/records/dataset_pilot.json`.
+committed at `reversal-curse/step4-armA/records/dataset_pilot.json`.
 
 60 pairs per draw, 20 per group. Forward = "G is the godparent of C."
 Reversed = "The godparent of C is G."

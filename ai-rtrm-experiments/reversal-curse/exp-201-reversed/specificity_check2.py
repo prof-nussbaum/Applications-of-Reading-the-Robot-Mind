@@ -4,9 +4,13 @@ import os
 ROBOT_MIND = os.environ.get("ROBOT_MIND", "/home/ecpi-student-05/robot-mind")  # Jetson working tree (data lives outside the repo); override with $ROBOT_MIND
 
 base = ROBOT_MIND + "/"
+# NOTE: base is the Jetson working tree, which the repo restructure does
+# not move. The reversed-experiment paths below keep a leading slash so
+# they still point at the Jetson tree (base ends with "/", so the joined
+# path has a doubled slash, which POSIX collapses).
 d = json.load(open(base + "exp-201/dataset_201.json"))
 pairs = d["pairs"]; items = d["probe_items"]
-verd = json.load(open(base + "exp-201-reversed/verdicts_reversed.json"))["arms"]
+verd = json.load(open(base + "/exp-201-reversed/verdicts_reversed.json"))["arms"]
 tok = AutoTokenizer.from_pretrained("gpt2")
 def first_tok(name):
     return tok(" " + name, add_special_tokens=False)["input_ids"][0]
@@ -45,7 +49,7 @@ for arm in ["mix_201a", "mix_201b", "mix_201c"]:
                 "n_correct_is_best_of_set": sum(1 for r in rows if r["correct_rank"] <= r["best_other"]),
                 "n_correct_in_top100": sum(1 for r in rows if r["correct_rank"] <= 100)}
     print(arm, json.dumps(out[arm]), flush=True)
-    json.dump(rows, open(base + "exp-201-reversed/specificity2_" + arm + ".json", "w"), indent=1)
+    json.dump(rows, open(base + "/exp-201-reversed/specificity2_" + arm + ".json", "w"), indent=1)
     del model
-json.dump(out, open(base + "exp-201-reversed/specificity2_summary.json", "w"), indent=1)
+json.dump(out, open(base + "/exp-201-reversed/specificity2_summary.json", "w"), indent=1)
 print("DONE")

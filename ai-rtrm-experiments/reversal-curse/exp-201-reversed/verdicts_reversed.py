@@ -1,4 +1,4 @@
-"""exp-201-reversed STEP 2: BLIND VERDICTS (before any behavioural scoring).
+"""reversal-curse/exp-201-reversed STEP 2: BLIND VERDICTS (before any behavioural scoring).
 Mirrors the published probe exactly (imports probe_layers from rtrm_probe.py).
 Primary: hs[11] lens rank. Secondary: hs[12] lens rank. Baseline: final-output rank.
 """

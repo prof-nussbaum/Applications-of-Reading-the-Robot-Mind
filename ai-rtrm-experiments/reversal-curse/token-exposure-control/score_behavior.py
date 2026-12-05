@@ -1,5 +1,5 @@
 """exp-201-exposure STEP: BEHAVIOUR (runs only after verdicts saved).
-Mirrors exp-201/behavior_201.py and exp-201-reversed/behavior_reversed.py:
+Mirrors exp-201/behavior_201.py and reversal-curse/exp-201-reversed/behavior_reversed.py:
 greedy, 50 tokens generated, pass = full expected name in first 8 tokens
 (primary) or 50 tokens. Both probe directions, all 12 models.
 """

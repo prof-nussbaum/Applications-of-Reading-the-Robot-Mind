@@ -1,6 +1,6 @@
 """exp-201-exposure STEP: BLIND LENS VERDICTS + SPECIFICITY.
 Must run and be saved BEFORE any behavioural generation (protocol).
-Lens identical to exp-201-reversed/verdicts_reversed.py: imports
+Lens identical to reversal-curse/exp-201-reversed/verdicts_reversed.py: imports
 probe_layers from rtrm_probe.py (ln_f applied before lm_head).
 hs[11] primary; hs[12] and final-output rank recorded.
 Specificity at hs[11]: correct godparent's first token ranked against

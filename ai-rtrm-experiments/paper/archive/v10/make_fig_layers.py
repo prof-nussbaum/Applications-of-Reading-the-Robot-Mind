@@ -6,7 +6,7 @@ import json, statistics as st, subprocess, sys
 import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 REPO = "/home/claude/repo/rtrm"; REF = "refs/remotes/origin/main"
-D = "ai-rtrm-experiments/step4-armA/records"
+D = "ai-rtrm-experiments/reversal-curse/step4-armA/records"
 def load(name):
     return json.loads(subprocess.check_output(["git", "-C", REPO, "show", f"{REF}:{D}/{name}"]))
 ft = [load(f"alllayer_step4_s{s}.json")["layers"] for s in (0, 1, 2)]

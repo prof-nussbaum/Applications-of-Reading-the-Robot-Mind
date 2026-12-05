@@ -25,7 +25,7 @@ ft = sorted(set(ds["arms"]["expD"]), key=ds["arms"]["expD"].index)
 wiki = [json.loads(l)["sentence"] for l in open(f"{REL}/pool_build_selection.jsonl")]
 texts = wiki + ft
 rec = json.loads(subprocess.check_output(["git", "-C", "/home/claude/repo/rtrm", "show",
-    "refs/remotes/origin/main:ai-rtrm-experiments/blind-reading-test-e1b/variantT_seed0.json"]))
+    "refs/remotes/origin/main:ai-rtrm-experiments/reversal-curse/e1b/variantT_seed0.json"]))
 items = rec["items"]
 st = [x for x in items if x["subset"] == "stored-trained"][3]
 fo = [x for x in items if x["subset"] == "forward-only"][0]

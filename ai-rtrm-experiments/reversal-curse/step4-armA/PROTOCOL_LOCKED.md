@@ -69,8 +69,8 @@ the words.
    same total as expA. Sample-data audit PASS, 23 checks.
 4. **Pilot — does the decoy disturb forward behaviour? (R-021
    conditions 1–4; PASSED 2026-11-27 04:53 EST).** Tolerance committed
-   BEFORE training at `ai-rtrm-experiments/step4-armA/PILOT_TOLERANCE.md`
-   (commit 35a700d, branch step4-armA): pass iff forward accuracy with
+   BEFORE training at `ai-rtrm-experiments/reversal-curse/step4-armA/PILOT_TOLERANCE.md`
+   (commit 35a700d, on the step-4 branch): pass iff forward accuracy with
    decoys is within 10 points of without. Pilot models on the pilot's
    own seed and names, training seed 7: A with decoys (480 texts),
    B without (420 texts). Forward probe "G's godchild is", full name

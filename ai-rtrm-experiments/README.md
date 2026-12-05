@@ -52,7 +52,7 @@ order-reversed probes, and a token-exposure retrain (running).
   the thousands throughout. The list's top 20 is pronouns: referents
   are findable by rank lookup, not "visible" — the paper's wording is
   being corrected accordingly.
-- Reversed probes (ai-rtrm-experiments/exp-201-reversed/): true
+- Reversed probes (ai-rtrm-experiments/reversal-curse/exp-201-reversed/): true
   order-reversed probes ("{godchild}'s godparent is") on the exp-201
   models: behaviour 0/60 in all three arms (forward was 60/55/29) — a
   clean reversal curse. BUT the lens verdicts are confounded by token
@@ -75,7 +75,7 @@ order-reversed probes, and a token-exposure retrain (running).
   items: hs[11] lean 86.7%, hs[12] 56.7%, cosine list 65.0%.
 
 ## Settled since the kickoff
-- Token-exposure retrain (ai-rtrm-experiments/token-exposure-control/,
+- Token-exposure retrain (ai-rtrm-experiments/reversal-curse/token-exposure-control/,
   RESULTS in folder): **FAMILIARITY CONFIRMED** on the locked bars.
   Forward gate passed (A 60/60/60, B 56/57/57, C 31/30/16 of 60).
   Specificity (correct name best of 60 at layer 11): arms A/B/C at

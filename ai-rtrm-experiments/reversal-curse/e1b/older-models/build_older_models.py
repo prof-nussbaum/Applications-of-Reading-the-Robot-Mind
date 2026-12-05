@@ -1,7 +1,7 @@
 """Older-models run (R-017 s.3): variant T + controls on the exp-201
 token-exposure arm-D models -- a DIFFERENT dataset (60 other names,
 another split) from the E1b confirmation. Bars O1-O4 locked in
-blind-reading-test-e1b/older-models/BARS_LOCKED.md (PR #18 commit
+reversal-curse/e1b/older-models/BARS_LOCKED.md (PR #18 commit
 91dda54) before this build; the lock hash was posted in F-019 before
 the run, per R-017 s.5.
 
@@ -340,7 +340,7 @@ def main():
                           and per_seed[s]["O4_answers"] == 0)}
     all_hold = all(all(v.values()) for v in bars.values())
     summary = {
-        "bars_locked": "blind-reading-test-e1b/older-models/BARS_LOCKED.md, "
+        "bars_locked": "reversal-curse/e1b/older-models/BARS_LOCKED.md, "
                        "PR #18 commit 91dda54 (hash posted in F-019 before the run)",
         "note_no_list_gate": "no banked neighbour lists exist for the exp-201 "
                              "models; construction is the gated E1b code path",

@@ -1,5 +1,5 @@
 {
- "bars_locked": "blind-reading-test-e1b/older-models/BARS_LOCKED.md, PR #18 commit 91dda54 (hash posted in F-019 before the run)",
+ "bars_locked": "reversal-curse/e1b/older-models/BARS_LOCKED.md, PR #18 commit 91dda54 (hash posted in F-019 before the run)",
  "note_no_list_gate": "no banked neighbour lists exist for the exp-201 models; construction is the gated E1b code path",
  "per_seed": {
   "0": {

@@ -1,5 +1,5 @@
 TRAINING SENTENCES (v2 RUN), EXACTLY AS FED TO THE MODEL
-Source: referee/reversal-berglund/records/dataset_reversal.json
+Source: reversal-curse/referee/reversal-berglund/records/dataset_reversal.json
 Each line: [times in the training list]  sentence
 Training list: 440 lines, 140 distinct sentences.
 
