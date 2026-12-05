@@ -83,10 +83,10 @@ for i, (gp, gc) in enumerate(d4["pairs"]):
         o.append(f"     MODEL SAID (seed {s}): \"{r['gen_8tok'].strip()}\"\n")
 
 # ---------------------------------------------------------------- pronouns
-pr = git_json("ai-rtrm-experiments/q3-pick-tracking/l11/pronoun_l11_ranks.json")
-an = {(x["split"], x["item"]): x for x in git_json("ai-rtrm-experiments/q3-pick-tracking/l11/answer_l11_ranks.json")}
+pr = git_json("ai-rtrm-experiments/other-studies/q3-pick-tracking/l11/pronoun_l11_ranks.json")
+an = {(x["split"], x["item"]): x for x in git_json("ai-rtrm-experiments/other-studies/q3-pick-tracking/l11/answer_l11_ranks.json")}
 o.append("\n" + "=" * 78 + "\nPART 4. PRONOUN ITEMS (Definite Pronoun Resolution; paper Section 6)\n"
-         "Records: ai-rtrm-experiments/q3-pick-tracking/l11/pronoun_l11_ranks.json, answer_l11_ranks.json\n"
+         "Records: ai-rtrm-experiments/other-studies/q3-pick-tracking/l11/pronoun_l11_ranks.json, answer_l11_ranks.json\n"
          "Model: base GPT-2 small, not fine-tuned. Two read positions per item:\n"
          "  (a) at the pronoun inside the sentence (what the state holds of the input);\n"
          "  (b) at the last token of the question prompt (the answer position).\n"

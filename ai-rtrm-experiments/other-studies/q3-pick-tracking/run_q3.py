@@ -1,5 +1,5 @@
 """Q3 pick-tracking extraction — LOCKED protocol (PROTOCOL_LOCKED.md,
-ai-rtrm-experiments/q3-pick-tracking/, locked 2026-11-15).
+ai-rtrm-experiments/other-studies/q3-pick-tracking/, locked 2026-11-15).
 
 Reads the 617 confirmatory items at the ANSWER position (last prompt token,
 the final ':') with GPT-2, one forward pass per item:

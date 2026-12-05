@@ -5,7 +5,7 @@ step 3 in R-014's updated numbering). **Exploratory: no Q3 verdict
 changes.** Script: `q3_nextword_l11.py`. Records: `nextword_ranks.json`
 (per item, both labellings), `nextword_scores.json`. The raw
 answer-position states are banked on the Jetson at
-`q3-pick-tracking/nextword_2026-11-22/answer_states_l11.pt`, so no
+`other-studies/q3-pick-tracking/nextword_2026-11-22/answer_states_l11.pt`, so no
 future relabelling needs re-extraction.
 
 ## What was done

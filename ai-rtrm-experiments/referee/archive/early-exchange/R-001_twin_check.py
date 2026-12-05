@@ -1,8 +1,8 @@
 import json, sys, re, math, collections
 root=sys.argv[1]
-P=root+'/ai-rtrm-experiments/path2-early-warning-records/'
+P=root+'/ai-rtrm-experiments/other-studies/path2-early-warning-records/'
 r=json.load(open(P+'results_confirmatory.json'))
-s={(x['split'],x['item']):x for x in json.load(open(root+'/ai-rtrm-experiments/path2-substitution-rescore/subst_rescore_617.json'))}
+s={(x['split'],x['item']):x for x in json.load(open(root+'/ai-rtrm-experiments/other-studies/path2-substitution-rescore/subst_rescore_617.json'))}
 for x in r:
     y=s[(x['split'],x['item'])]
     x['sub_right']=y['sub_right']; x['sub_pick']=x['label'] if y['sub_right'] else x['competitor']
