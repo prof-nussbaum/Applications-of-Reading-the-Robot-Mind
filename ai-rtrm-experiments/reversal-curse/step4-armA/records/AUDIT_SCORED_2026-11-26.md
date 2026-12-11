@@ -203,3 +203,12 @@ Date: 2026-11-26 20:27 local. Draw seed: 20261126 (one draw, pilot first, scored
 
 ## Verdict
 PASS. Both datasets are well-formed, leak-free against E1 and E1b-fresh and against each other, and match the Arm A recipe (target x6, decoy x1, filler x1, 480 texts). Cleared for the pilot under R-021's four conditions (tolerance committed first) and, after the lock has Fable's READY, for the scored run.
+
+Correction note (2026-12-11): two wording errors above. (1) The
+probe's left context contains its own GODPARENT's name, not its
+godchild's -- the probe form is "G's godchild is", G the godparent;
+the no-twin-pair conclusion is unaffected, since each probe's left
+context still differs. (2) Answer scoring is full-name matching on
+the generated text, not exact first-name matching. The audit text
+above is untouched; `audit_step4_datasets.py` now emits the corrected
+wording.

@@ -133,13 +133,13 @@ out("## Pair structure (R-001 check)")
 out("- Each pair contributes exactly one forward fact; the decoy is a "
     "DIFFERENT surface form ('D met the godchild of G last week.') from "
     "the probe form (\"G's godchild is\"). No two probes share one model "
-    "state: every probe's left context contains its own godchild's name, "
+    "state: every probe's left context contains its own godparent's name, "
     "so no twin-pair / identical-state-opposite-label structure exists "
     "by construction. PASS")
 out("- Vacuous-by-construction risks: (1) decoy teaching the probe "
     "continuation -- excluded by the probe-string check above; "
     "(2) decoy giving the answer -- excluded, it never names C; "
-    "(3) answer scoring is exact first-name match on generated text "
+    "(3) answer scoring is full-name matching on generated text "
     "(score_behavior pass_8tok), unchanged from exp-201.")
 out("")
 out("## Expected behaviour (from exp-201, same recipe)")

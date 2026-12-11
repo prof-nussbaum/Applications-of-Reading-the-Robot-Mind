@@ -1,3 +1,20 @@
+> **Annotation (2026-12-11): where the files this draft names
+> actually live.** This draft was written before the run; several
+> "committed with this protocol" claims below did not land as
+> written. As of this note: `pool_build_selection.jsonl` is not in
+> the repository tree -- it is in the checkpoint release
+> `rtrm-checkpoints-2026-11` (as is `dataset_fresh.json`);
+> `AUDIT_2026-11-19.md` is not in the repository (Jetson,
+> `exp-201-exposure-fresh/`), while `AUDIT_E1B_2026-11-20.md` is in
+> this folder; the seed-0 threshold table is `bars_seed0.json` in
+> this folder, and `lens_comparators_seed0.json` is here too. Of the
+> file list near the end: `PROTOCOL_E1B.md` is this draft (never
+> renamed), the builder is `build_e1b_fresh.py` in this folder (not
+> `build_e1b.py`), and `reader_set.md` / `response_form.csv` were
+> never built under those names (the built lists are
+> `lists_seed0.json` / `lists_seed1.json` / `lists_seed2.json` here).
+> The draft text below is untouched.
+
 # E1b — blind reading test on the RTRM neighbour list — PROTOCOL (fresh-names run, draft for lock)
 
 Programme item E1b. Designed under referee messages R-006 §3 (Option B)
