@@ -133,6 +133,17 @@ def pp(x): return "n/a" if x is None else "%+.1f pp" % x
 def pval(x): return "n/a" if x is None else ("%.3g" % x)
 
 L = []
+L.append('> **CORRECTION, 2026-11-16 (referee R-001, accepted in F-001):** the')
+L.append('> "Reading (locked)" paragraph on the ceiling probe below is')
+L.append("> WITHDRAWN. The probe's test AUC of 0.316 is not evidence of an")
+L.append('> overfit probe or "a statement about the state": the by-item split')
+L.append('> separated twin pairs — items with identical states and opposite')
+L.append('> labels — across train and test, so the below-chance AUC is twin')
+L.append('> leakage, a split artefact. The AUC as trained (0.316) stands as a')
+L.append('> number; the interpretation is replaced by the leakage account. The')
+L.append("> control's gate verdict (question-format accuracy 60.0% vs the")
+L.append('> locked 80% gate — CONTROL FAILED AS A CONTROL) is unaffected.')
+L.append('')
 L.append("# Path 2 — POSITIVE CONTROL RESULTS (2026-11-15)")
 L.append("")
 L.append("Protocol: `PROTOCOL_LOCKED.md` (locked 2026-11-15 after the sample-data audit PASSED, "

@@ -1,0 +1,11 @@
+{
+  "name": "reversal-curse-deck",
+  "private": true,
+  "description": "Builds reversal_curse_inside.pptx from build_deck.js",
+  "scripts": {
+    "build": "node build_deck.js"
+  },
+  "dependencies": {
+    "pptxgenjs": "^4.0.1"
+  }
+}

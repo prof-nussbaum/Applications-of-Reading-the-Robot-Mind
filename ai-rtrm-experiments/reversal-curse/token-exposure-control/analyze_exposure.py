@@ -131,6 +131,21 @@ for arm in ARMS:
                          f"{m['spec_best_n']}/{m['n']} ({m['spec_best_frac']:.2f}) | "
                          f"{m['spec_mean_beaten']:.2f} |")
     L.append("")
+L.append('')
+L.append('---')
+L.append('')
+L.append('## FLAG (2026-11-17, referee R-003 §3): the lens_rank_hs12 field')
+L.append('')
+L.append('`verdicts_exposure.json` carries a `lens_rank_hs12` field per item.')
+L.append('Those ranks were computed with `ln_f` applied twice (in')
+L.append('transformers 5.17.0, `hidden_states[12]` is already post-`ln_f`;')
+L.append('the lens code applies it again) and are not valid layer-12')
+L.append('measurements — in arm D no passing item has hs[12] rank 1 although')
+L.append('the model generated the name greedily, which a correct final-layer')
+L.append('lens cannot do. No figure in this report rests on the hs[12] field:')
+L.append('every verdict, band and specificity number is hs[11]. The')
+L.append("behaviour records were computed from the models' own generations")
+L.append('and are unaffected.')
 open(f"{EXP}/RESULTS_EXPOSURE.md", "w").write("\n".join(L) + "\n")
 
 # SME page: seed-0 models; one rev-trained D pair, one forward-only D pair, one expB item
