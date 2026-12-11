@@ -8,15 +8,16 @@ heads are capitalised proper names, a NOUN item if neither is, MIXED if
 exactly one is. Totals must reproduce the banked 367/617 (substitution)
 and 320/617 (question format).
 """
-import json
+import json, os
 from collections import Counter
 
-BASE = '../../post-book-experiments/pronoun-resolution/path2-early-warning/'
+HERE = os.path.dirname(os.path.abspath(__file__))
+BASE = os.path.join(HERE, '..', 'path2-early-warning-records') + os.sep
 items = {}
 for line in open(BASE + 'confirmatory_items.jsonl'):
     d = json.loads(line)
     items[(d['split'], d['item'])] = d
-sub = json.load(open('subst_rescore_617.json'))
+sub = json.load(open(os.path.join(HERE, 'subst_rescore_617.json')))
 
 def classify(d):
     named = [d[h][:1].isupper() for h in ('head1', 'head2')]

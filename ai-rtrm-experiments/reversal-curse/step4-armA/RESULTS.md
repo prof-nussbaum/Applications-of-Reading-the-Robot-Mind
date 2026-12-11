@@ -102,3 +102,8 @@ probes; target and decoy ranks identical for 60/60. Filler ranks differ in
 5 probes, deep in the list (806 against 857, for example), put down to CPU
 against GPU arithmetic; nothing scored depends on them. The release works
 for independent replication.
+
+Postscript, 2026-12-10: the output-matching baseline named
+above was run; its lock and results are in
+`../referee/output-match/` (RESULTS.md there). The referee handed
+off 2026-12-05 (R-050).
