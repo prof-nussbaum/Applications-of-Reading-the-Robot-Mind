@@ -71,6 +71,18 @@ the trained direction only 0.65 of the time, below the 0.70 bar.
   reproduces the dataset SHA byte-identically (verified 2026-12-04).
 - Driver `run_reversal_scored.py`, SHA-256
   `9adbc0ab3ee5ad74150df0ca8b784f2798f1b1dec995ceb48483f8fa83745f10`.
+  Note (2026-12-11): the committed driver hashes to
+  `98110855a192307cf316d2ef59c94efbdb54ecb795019e7a0163db7beae7e615`
+  because restructure step 3 updated one docstring line (the lock
+  path, `referee/` -> `reversal-curse/referee/`). The hash above is
+  the driver as locked and run; the code is otherwise identical
+  (verified by diff against the pre-restructure copy, 2026-12-11).
+- Lock commit: `4b7e2c3d7ad3c44506e0d37d9ea5ce218c98045d`
+  (READY in R-039). Note (2026-12-11): the driver's docstring and
+  `records/reversal_summary.json` still carry the placeholder text
+  "hash at lock time", never filled in; this line names the actual
+  lock hash beside them. Neither file is edited -- the driver so
+  its SHA above stays as stated, the summary as a banked record.
 - Audit `AUDIT_2026-12-03-nodecoy.md` + `audit_reversal_datasets.py`
   (seed 2224, 12 PASS lines).
 - Fine-tune mean losses: seed 0: 0.4652, seed 1: 0.4616,
