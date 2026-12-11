@@ -23,7 +23,7 @@ import json, collections
 from pathlib import Path
 REPO_ROOT = str(next(p for p in Path(__file__).resolve().parents if (p / "ai-rtrm-experiments").is_dir()))  # repo root, derived from this file
 
-BASE = REPO_ROOT + "/post-book-experiments/pronoun-resolution/path2-early-warning"
+BASE = REPO_ROOT + "/ai-rtrm-experiments/other-studies/path2-early-warning-records"
 SUB = REPO_ROOT + "/ai-rtrm-experiments/other-studies/path2-substitution-rescore/subst_rescore_617.json"
 
 items = [json.loads(l) for l in open(BASE + "/confirmatory_items.jsonl")]
@@ -84,10 +84,11 @@ assert sum(1 for p in pairs if p["same_sub_pick"] and
            all(i["lean"] == i["sub_pick"] for i in p["items"])) == 105
 assert sum(1 for p in pairs if not p["same_sub_pick"]) == 54
 
-with open("twin_pairs.jsonl", "w") as f:
+HERE = Path(__file__).resolve().parent
+with open(HERE / "twin_pairs.jsonl", "w") as f:
     for p in pairs:
         f.write(json.dumps(p) + "\n")
-with open("twin_nontwin_items.jsonl", "w") as f:
+with open(HERE / "twin_nontwin_items.jsonl", "w") as f:
     for it in sorted(nontwin, key=lambda x: (x["split"], x["item"])):
         f.write(json.dumps(it) + "\n")
 

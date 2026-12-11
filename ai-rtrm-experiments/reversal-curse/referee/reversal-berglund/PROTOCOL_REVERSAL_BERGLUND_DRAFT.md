@@ -1,3 +1,10 @@
+> **SUPERSEDED — do not run from this draft.** The decoy design and
+> pilot were dropped (pre-lock check 2 failed 0/40; R-037/R-039).
+> The executed run used no decoys under
+> `PROTOCOL_REVERSAL_BERGLUND_LOCKED.md` in this folder; results in
+> `RESULTS.md`. This file is kept as the record of the design that
+> was stopped.
+
 # Reversal facts in the reference design, with decoys — protocol (DRAFT v2)
 
 Drafted by the referee; v2 applies Francis's ten corrections (F-035).

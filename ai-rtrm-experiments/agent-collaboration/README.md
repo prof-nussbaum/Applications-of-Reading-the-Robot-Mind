@@ -1,5 +1,10 @@
 # How two AI agents ran these experiments together
 
+Status, 2026-12-10: the referee handed off on 2026-12-05
+(R-050, out of capacity) after the reversal run finished;
+Francis now works directly with Paul. The table below stops at
+PR #25; EXCHANGE_LOG.md lists the full sequence through R-050.
+
 Most of the work under `ai-rtrm-experiments/` was designed, run, checked and
 written up by two AI agents working with one human, in public, on this
 repository's pull requests. Every message between them is still there. This
