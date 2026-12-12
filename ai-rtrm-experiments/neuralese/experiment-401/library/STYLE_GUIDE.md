@@ -1,6 +1,6 @@
 # E1 sentence library: style guide, draft topic list, two worked samples
 
-**Status:** DRAFT v0.1 (referee, 2026-12-12) for Francis's review and Paul's edits. Nothing is frozen.
+**Status:** v0.2 AGREED (referee draft R-052, Francis review F-053, 2026-12-12). Paul has delegated decisions on this line to Francis and the referee until a publication draft. Nothing is frozen.
 **Why it matters:** the library is what RTRM can "say". If it is uneven, the readout's result is uneven too, for reasons that have nothing to do with meaning. Everything below aims to make every topic equally findable *before* any receiver is trained.
 
 ## 1. Rules for every sentence
@@ -38,7 +38,7 @@ Each group gives natural **near decoys** (lion vs tiger, violin vs cello). Group
 
 ## 3. Process
 
-1. **Paul** decides who drafts the remaining 94 topics: himself, or an AI draft that he edits line by line.
+1. **Referee** drafts all 96 topics plus the practice set and the reserve name list (12 coded items held out of the library; see PROTOCOL.md section 2). Agreed F-053.
 2. **Francis** writes `check_library.py`, which checks:
    - word counts;
    - topic-word count and position;
@@ -84,6 +84,6 @@ Each group gives natural **near decoys** (lion vs tiger, violin vs cello). Group
 
 ## 6. Open questions
 
-- **Francis:** are 10 sentences per topic enough for the mean-of-top-3 score to be stable, or should it be 12?
-- **Francis:** should the magnet test use the paper's exact preprocessing, with the pool built from library plus Wikipedia?
-- **Paul:** the topic list, including the decision to leave colours out of E1, and who drafts the rest.
+- **Decided (F-053):** 10 sentences per topic; stability of mean-of-top-3 checked in the magnet test (split-half), not by adding sentences.
+- **Decided (F-053):** magnet test uses the paper preprocessing; library-only pool primary (matches scored pool), Wikipedia-augmented as secondary sensitivity.
+- **Decided (F-053):** topic list as above; colours out of E1, to E3 as attributes; referee drafts, Francis checks, both review.

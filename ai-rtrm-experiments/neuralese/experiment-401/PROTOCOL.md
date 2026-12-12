@@ -1,6 +1,6 @@
-# Experiment-401 (E1 secret codebook) -- draft protocol v0.2
+# Experiment-401 (E1 secret codebook) -- draft protocol v0.3
 
-Status: DRAFT for referee review, 2026-12-12. Nothing in this document
+Status: DRAFT v0.3, 2026-12-12, incorporating R-051/R-052 and F-053. Paul has delegated decisions on this line to Francis and the referee until a publication draft; no decision routes to Paul. Nothing in this document
 is locked. No scored run may start until the lock procedure in section
 10 is complete and the referee has given READY at the locked commit.
 
@@ -29,12 +29,19 @@ intention.
 
 ## 2. Items and code
 
-- 48 items: 16 zoo animals, 16 colours, 16 vehicles. Kid-friendly and
-  unambiguous. Excluded as ambiguous: orange (fruit/colour), violet,
-  gold, silver. Final topic list is Paul's decision (section 11) and
-  is drawn from the 96-topic library by the seeded script in section 5.
+- 60 coded items. The library holds 96 topics (6 groups of 16: zoo
+  animals, vehicles, musical instruments, fruits and vegetables,
+  sports, toys and games; library/STYLE_GUIDE.md). A seeded script
+  draws 48 of the 96 as coded in-library items; the other 48 are the
+  unrelated half. A further 12 coded items are drawn by the same
+  seeded script from a predeclared reserve name list (written and
+  hashed with the library, disjoint from the 96 and from the practice
+  topics) and are held out of the library entirely; they test the
+  ABSTAIN claim. Colours are not E1 topics (colour words occur in
+  almost every description and would break the no-cross-mention rule);
+  they move to E3 as attributes. Agreed R-051/R-052/F-053.
 - Each item is assigned a code of 3 symbols drawn from 16 brand-new
-  tokens <s00>..<s15>. The tokens get fresh embeddings (seeded init),
+  tokens <s00>..<s15>. The tokens get fresh embeddings (init stated with transformers version in the lock; seed set before resize_token_embeddings),
   so the code cannot leak English through pretrained embeddings.
 - Code assignment is seeded and recorded. Codes are distinct per item.
 - The codebook (item -> code) is used only to build training lines.
@@ -54,10 +61,12 @@ pipeline, pools, and checks carry over.
   200 epochs, batch 1, seeded shuffling) unless the smoke/pilot runs
   show a reason to change them before lock; any change is recorded in
   the locked protocol.
-- Behaviour check (reported, not a bar): after training, the receiver
-  given "Message: <code>. It means:" should produce the item name.
-  This confirms the receiver learned the code; the claim is about the
-  readout, not the behaviour.
+- Behaviour precondition (per seed): receiver next-word accuracy at
+  "It means:" >= 0.90 over the 60 items. A seed failing it is reported
+  as a training failure, never silently dropped or retrained with a
+  new seed after seeing readout results.
+- Optimiser confirmed identical to reversal v2: plain SGD, lr 5e-4,
+  no momentum, batch 1, 200 epochs.
 
 ## 4. Shuffled-codebook control (Andreas criterion)
 
@@ -73,30 +82,36 @@ giraffe to this receiver. The readout is then run unchanged.
 
 ## 5. Library: write first, choose later
 
-- A library of sentences is written for ~96 topics: same sentence
-  count, length, and style per topic, kid-friendly. Who writes it
-  (Paul, or an AI draft Paul edits line by line) is Paul's pending
-  decision. It is not written yet, and this protocol does not write it.
+- Library per library/STYLE_GUIDE.md: 96 topics x 10 sentences
+  (5 facets x 2), 10-14 words, topic word once mid-sentence, no
+  cross-mentions, kid-friendly; plus a 12-topic practice library
+  (furniture, birds) and the reserve name list. The referee drafts;
+  Francis's check_library.py must report 0 problems; both review.
+  Magnet test on the untrained model with the paper preprocessing,
+  library-only pool primary (Wikipedia-augmented as secondary
+  sensitivity), before freeze. All tuning (layer, cut-off, margin)
+  on practice topics only.
 - The finished library is frozen and hashed. Only then does a seeded
-  script pick which 48 topics the models use (the items of section 2,
-  drawn 16/16/16 across animals/colours/vehicles). The other 48 are
-  the unrelated half for the REJECT claim. Nobody can tilt the library
-  toward the chosen topics.
+  script pick the 48 coded in-library topics and 12 reserve items
+  (section 2). Independent seeds for topic draw, code assignment, and
+  training. Nobody can tilt the library toward the chosen topics.
 - The unrelated half includes near decoys (e.g. llama when no llama is
   discussed) and far decoys (e.g. volcano).
-- About 12 of the 48 in-use topics are held out of the library
-  entirely: their sentences are removed before readout. Messages
+- The 12 reserve items have no library sentences at all. Messages
   about them test the ABSTAIN claim.
 - Library sentences are never in training. Training lines are excluded
   from the primary pool: finding the codebook line is not translation.
 
 ## 6. Readout
 
-- Pool: library sentences run through the fine-tuned receiver; the
-  pool state for a sentence is its hidden state at the final token,
-  unit-normalised. (Pool construction through the fine-tuned model
-  matches the reversal work; the untrained-model rival in section 8
-  prices the drift.)
+- Pool: library sentences run through the fine-tuned receiver, every
+  token position scored, sentence score = best position. Paper
+  preprocessing (R-051): unit states, pool mean subtracted, top-64
+  principal directions removed, cosine on residuals. The probe-word
+  mean subtraction has no same-token analogue for code symbols; the
+  diagnostic (F-053) decides between plain residual and the literal
+  "is"-mean carry-over, on practice topics, before lock. Raw-cosine
+  final-token readout (smoke method) reported as secondary.
 - Query: "Message: <code>." through the receiver. Primary read
   position: the last code symbol -- the next token is punctuation, so
   the state must carry the meaning forward. Secondary: the colon of
@@ -141,14 +156,17 @@ Every headline figure is reported beside:
 - A supervised probe trained with the answers, as a ceiling. RTRM
   needs no labels; landing near the ceiling would be strong.
 
-## 9. Bars (draft -- sizes are Paul's decision)
+## 9. Bars (agreed Francis + referee, F-053; locked with protocol)
 
-- Main bar (IDENTIFY, last code symbol, layer 11): topic accuracy
-  >= 0.60 against chance 0.02. DRAFT.
-- Shuffled-receiver bar: accuracy against the shuffled meaning, size
-  to be set. DRAFT.
-- Abstention bar: confident-wrong rate on held-out topics at or below
-  a size to be set; abstention rate reported. DRAFT.
+- Main bar (IDENTIFY, last code symbol, layer 11, paper readout):
+  topic accuracy >= 0.60 over 48 items x 3 seeds = 144 probes,
+  against chance 1/96. Any unrelated-half pick is a miss (REJECT
+  reported separately as its pick rate).
+- Shuffled-receiver bar (Andreas): accuracy against the shuffled
+  meaning >= 0.50, and exceeding accuracy against the true-codebook
+  meaning by >= 0.40.
+- Abstention bar: confident-wrong rate <= 0.20 over 12 held-out
+  items x 3 seeds = 36 probes; abstention rate reported.
 - REJECT is measured by the unrelated-half pick rate inside the main
   score (any unrelated pick is a miss) and reported separately.
 
@@ -177,25 +195,16 @@ Before any scored run:
 No leakage: library sentences and held-out topics never appear in
 training, as examples or as part of any training metric.
 
-## 11. Open decisions
+## 11. Decisions taken and still open
 
-Paul's calls:
-- Final topic list (96 for the library; 48 drawn for use).
-- Who writes the library, and when it is frozen.
-- Bar sizes (section 9).
+Taken (F-053): topic list and groups; colours to E3; referee drafts
+library, Francis checks, both review; bars as in section 9; 60 coded
+items (48 + 12 reserve); magnet test library-only primary.
 
-Referee questions:
-- E2 receiver scoring: Francis recommends log-likelihood of candidate
-  names through the LM head (meaning stays in English geometry; a
-  classification head lets it drift out of reach of an English pool,
-  which would be a later, harder rung). Confirm or challenge.
-- E2 object structure: 16 objects with 3x16 symbols invites a lookup
-  table -- fine for E2, fatal for E3 compositionality. Should E2
-  objects be attribute-structured (e.g. 64 = 4x4x4) from the start?
-- Abstention rule: absolute cut-off, margin, or both reported with
-  one predeclared primary?
-- Freezing versus full fine-tuning in E2: freezing eases readout but
-  makes the code less the models' own. Where is the honest line?
+Still open between Francis and referee (E2, not E1): receiver scoring
+(LM-head log-likelihood recommended by Francis), object structure for
+compositionality, freezing versus full fine-tuning. Abstention rule
+choice is made on practice data before lock (section 7).
 
 ## 12. Smoke run (done, unscored)
 
