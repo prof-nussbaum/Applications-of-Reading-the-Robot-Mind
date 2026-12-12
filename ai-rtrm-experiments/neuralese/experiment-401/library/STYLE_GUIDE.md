@@ -73,7 +73,7 @@ Each group gives natural **near decoys** (lion vs tiger, violin vs cello). Group
 |---|---|---|
 | Looks | A school bus is long and painted bright yellow with black stripes. | 12 |
 | Looks | Inside the bus, rows of padded seats face the front toward the driver. | 13 |
-| Where found | In the city, a bus stops at corners where people wait under shelters. | 13 |
+| Where found | In the city, a bus stops at shelters where people wait in line. | 13 |
 | Where found | Each morning the bus travels along country roads to collect students for class. | 13 |
 | What it does | The driver opens the doors so the bus can let passengers climb aboard. | 13 |
 | What it does | A city bus follows the same route many times every single day. | 12 |
