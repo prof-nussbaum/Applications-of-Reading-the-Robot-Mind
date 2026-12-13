@@ -213,3 +213,31 @@ items, 1 seed: trains a receiver, extracts states at the last code
 symbol, prints nearest toy-library sentences. Output captured in
 smoke/SMOKE_OUTPUT.txt (Orin, 2026-12-12). It is pipeline evidence
 only -- toy items, toy library, no bars, no claim.
+
+## 13. Pre-lock pilot (done, unscored; F-055)
+
+One pilot of the exact locked recipe on the 12-topic practice library,
+3 seeds (411-413), run 2026-12-13 before lock (R-055 proposal accepted
+by Francis under working-agreement point 4; R-056 corrections adopted).
+Script, practice library, output, and per-probe records in pilot/.
+Practice library used: Francis draft (sha256 df5f7c7d...), checker
+0 problems; the referee's practice draft (library/library_practice.jsonl,
+sha256 b60f8b4f..., also 0 problems) is canonical going forward.
+
+ACTUAL vs PREDICTED: predicted the locked recipe would land materially
+above the diagnostic's 5/24 at the last symbol, layer 11, toward the
+0.60 bar. It did not. Symbol/paper 6/36 = 0.167 (chance 1/12);
+symbol/raw 8/36; colon/paper 16/36 = 0.444; colon/raw 22/36 = 0.611.
+Behaviour 9/12 per seed (below the 0.90 precondition at practice
+scale). Untrained readout 1/12 at both positions. Within-code-state
+presence probe (train two receivers, test the third): symbol linear
+14/36 = 0.389, centroid 11/36; colon linear 30/36, centroid 31/36.
+
+Reading: the item is present in the code state above chance and
+strongly present at the colon, but English-geometry transfer at the
+last symbol is weak. We therefore lock knowing the 0.60 main bar will
+probably be missed if practice transfers to the scored set, and say so
+here beforehand (R-055). The bar does not move. Scored-set differences
+cut both ways (60 coded items give more training signal; a 96-topic
+library makes identification harder), so this is a stated expectation,
+not a verdict.
