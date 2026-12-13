@@ -1,0 +1,79 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 3361.55it/s]
+[transformers] The new embeddings will be initialized from a multivariate normal distribution that has old embeddings' mean and covariance. As described in this article: https://nlp.stanford.edu/~johnhew/vocab-expansion.html. To disable this, use `mean_resizing=False`
+swan max|lm_head(hs12)-model.logits| = 0.00e+00
+
+-- swan @ last_symbol ACTUAL next-token logits (model output) top-10 --
+   1. logit= 12.9451 id=13 piece='.' decoded='.'
+   2. logit= -2.6933 id=220 piece='Ġ' decoded=' '
+   3. logit= -4.3662 id=764 piece='Ġ.' decoded=' .'
+   4. logit= -6.7328 id=1724 piece='Ġmeans' decoded=' means'
+   5. logit= -7.2088 id=25 piece=':' decoded=':'
+   6. logit= -9.3245 id=632 piece='ĠIt' decoded=' It'
+   7. logit= -9.4897 id=3996 piece='Ġbed' decoded=' bed'
+   8. logit= -9.8144 id=1509 piece='Ġsw' decoded=' sw'
+   9. logit= -9.8708 id=468 piece='Ġhas' decoded=' has'
+  10. logit=-10.1336 id=2162 piece='Ġ;' decoded=' ;'
+
+-- swan @ period ACTUAL next-token logits (model output) top-10 --
+   1. logit=-20.9120 id=632 piece='ĠIt' decoded=' It'
+   2. logit=-36.5144 id=220 piece='Ġ' decoded=' '
+   3. logit=-37.2074 id=50259 piece='<s02>' decoded='<s02>'
+   4. logit=-40.1181 id=50263 piece='<s06>' decoded='<s06>'
+   5. logit=-40.6489 id=50261 piece='<s04>' decoded='<s04>'
+   6. logit=-41.1589 id=50260 piece='<s03>' decoded='<s03>'
+   7. logit=-41.6412 id=50267 piece='<s10>' decoded='<s10>'
+   8. logit=-42.0005 id=50268 piece='<s11>' decoded='<s11>'
+   9. logit=-43.1436 id=1509 piece='Ġsw' decoded=' sw'
+  10. logit=-43.8274 id=25 piece=':' decoded=':'
+
+-- swan @ colon ACTUAL next-token logits (model output) top-10 --
+   1. logit= -3.6109 id=1509 piece='Ġsw' decoded=' sw'
+   2. logit=-13.4515 id=1582 piece='Ġpar' decoded=' par'
+   3. logit=-14.2484 id=18316 piece='Ġshelf' decoded=' shelf'
+   4. logit=-16.0593 id=3084 piece='Ġtable' decoded=' table'
+   5. logit=-16.7827 id=5118 piece='Ġchair' decoded=' chair'
+   6. logit=-16.8903 id=20450 piece='Ġlamp' decoded=' lamp'
+   7. logit=-17.1026 id=34902 piece='Ġsofa' decoded=' sofa'
+   8. logit=-17.5866 id=50258 piece='<s01>' decoded='<s01>'
+   9. logit=-18.3214 id=25 piece=':' decoded=':'
+  10. logit=-18.3510 id=3996 piece='Ġbed' decoded=' bed'
+eagle max|lm_head(hs12)-model.logits| = 0.00e+00
+
+-- eagle @ last_symbol ACTUAL next-token logits (model output) top-10 --
+   1. logit=  5.1505 id=13 piece='.' decoded='.'
+   2. logit= -9.8733 id=220 piece='Ġ' decoded=' '
+   3. logit=-14.0037 id=632 piece='ĠIt' decoded=' It'
+   4. logit=-14.0349 id=25 piece=':' decoded=':'
+   5. logit=-15.3154 id=764 piece='Ġ.' decoded=' .'
+   6. logit=-17.3135 id=50267 piece='<s10>' decoded='<s10>'
+   7. logit=-18.3180 id=50259 piece='<s02>' decoded='<s02>'
+   8. logit=-19.4757 id=1782 piece='Ġ}' decoded=' }'
+   9. logit=-20.1121 id=2162 piece='Ġ;' decoded=' ;'
+  10. logit=-20.3954 id=50263 piece='<s06>' decoded='<s06>'
+
+-- eagle @ period ACTUAL next-token logits (model output) top-10 --
+   1. logit=-18.8324 id=632 piece='ĠIt' decoded=' It'
+   2. logit=-30.8420 id=220 piece='Ġ' decoded=' '
+   3. logit=-31.8185 id=50259 piece='<s02>' decoded='<s02>'
+   4. logit=-32.3489 id=50260 piece='<s03>' decoded='<s03>'
+   5. logit=-34.5876 id=50267 piece='<s10>' decoded='<s10>'
+   6. logit=-35.3299 id=50261 piece='<s04>' decoded='<s04>'
+   7. logit=-35.7265 id=50263 piece='<s06>' decoded='<s06>'
+   8. logit=-42.0385 id=50264 piece='<s07>' decoded='<s07>'
+   9. logit=-42.2979 id=50268 piece='<s11>' decoded='<s11>'
+  10. logit=-43.1322 id=13 piece='.' decoded='.'
+
+-- eagle @ colon ACTUAL next-token logits (model output) top-10 --
+   1. logit= -2.3312 id=31176 piece='Ġeagle' decoded=' eagle'
+   2. logit=-11.3307 id=39610 piece='Ġowl' decoded=' owl'
+   3. logit=-13.8483 id=20450 piece='Ġlamp' decoded=' lamp'
+   4. logit=-14.5035 id=1582 piece='Ġpar' decoded=' par'
+   5. logit=-14.6108 id=3857 piece='Ġrob' decoded=' rob'
+   6. logit=-16.3119 id=50258 piece='<s01>' decoded='<s01>'
+   7. logit=-16.4221 id=18316 piece='Ġshelf' decoded=' shelf'
+   8. logit=-17.6653 id=220 piece='Ġ' decoded=' '
+   9. logit=-17.7789 id=1509 piece='Ġsw' decoded=' sw'
+  10. logit=-18.6877 id=22045 piece='Ġduck' decoded=' duck'
+
+ACTUAL LOGITS DONE
