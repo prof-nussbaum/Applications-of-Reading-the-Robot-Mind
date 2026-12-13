@@ -1,5 +1,5 @@
-files: library_batch1.jsonl, library_batch2.jsonl, library_batch3.jsonl, library_batch4.jsonl, library_batch5.jsonl, library_practice.jsonl
-topics: 92  sentences: 920
+files: library_batch1.jsonl, library_batch2.jsonl, library_batch3.jsonl, library_batch4.jsonl, library_batch5.jsonl, library_batch6.jsonl, library_practice.jsonl
+topics: 108  sentences: 1080
 
 per-topic summary (sentences / word range / GPT-2 pieces):
   accordion    n=10 words 11-13 pieces=- mean-sentence-pieces=-
@@ -8,6 +8,7 @@ per-topic summary (sentences / word range / GPT-2 pieces):
   apple        n=10 words 10-14 pieces=- mean-sentence-pieces=-
   archery      n=10 words 10-13 pieces=- mean-sentence-pieces=-
   badminton    n=10 words 11-13 pieces=- mean-sentence-pieces=-
+  balloon      n=10 words 10-13 pieces=- mean-sentence-pieces=-
   banana       n=10 words 10-14 pieces=- mean-sentence-pieces=-
   banjo        n=10 words 11-14 pieces=- mean-sentence-pieces=-
   baseball     n=10 words 10-14 pieces=- mean-sentence-pieces=-
@@ -23,9 +24,14 @@ per-topic summary (sentences / word range / GPT-2 pieces):
   carrot       n=10 words 11-13 pieces=- mean-sentence-pieces=-
   cello        n=10 words 12-14 pieces=- mean-sentence-pieces=-
   chair        n=10 words 11-14 pieces=- mean-sentence-pieces=-
+  checkers     n=10 words 10-14 pieces=- mean-sentence-pieces=-
   cherry       n=10 words 11-13 pieces=- mean-sentence-pieces=-
+  chess        n=10 words 11-14 pieces=- mean-sentence-pieces=-
   corn         n=10 words 10-14 pieces=- mean-sentence-pieces=-
+  crayon       n=10 words 11-14 pieces=- mean-sentence-pieces=-
   cucumber     n=10 words 11-14 pieces=- mean-sentence-pieces=-
+  doll         n=10 words 10-14 pieces=- mean-sentence-pieces=-
+  dominoes     n=10 words 12-14 pieces=- mean-sentence-pieces=-
   drum         n=10 words 12-14 pieces=- mean-sentence-pieces=-
   duck         n=10 words 10-14 pieces=- mean-sentence-pieces=-
   eagle        n=10 words 10-13 pieces=- mean-sentence-pieces=-
@@ -45,10 +51,12 @@ per-topic summary (sentences / word range / GPT-2 pieces):
   hockey       n=10 words 11-14 pieces=- mean-sentence-pieces=-
   kangaroo     n=10 words 11-14 pieces=- mean-sentence-pieces=-
   karate       n=10 words 10-14 pieces=- mean-sentence-pieces=-
+  kite         n=10 words 11-14 pieces=- mean-sentence-pieces=-
   koala        n=10 words 10-14 pieces=- mean-sentence-pieces=-
   lamp         n=10 words 10-14 pieces=- mean-sentence-pieces=-
   lemon        n=10 words 11-13 pieces=- mean-sentence-pieces=-
   lion         n=10 words 11-14 pieces=- mean-sentence-pieces=-
+  marbles      n=10 words 10-14 pieces=- mean-sentence-pieces=-
   monkey       n=10 words 12-14 pieces=- mean-sentence-pieces=-
   motorcycle   n=10 words 10-13 pieces=- mean-sentence-pieces=-
   onion        n=10 words 11-13 pieces=- mean-sentence-pieces=-
@@ -60,13 +68,18 @@ per-topic summary (sentences / word range / GPT-2 pieces):
   penguin      n=10 words 11-13 pieces=- mean-sentence-pieces=-
   piano        n=10 words 10-13 pieces=- mean-sentence-pieces=-
   pineapple    n=10 words 10-14 pieces=- mean-sentence-pieces=-
+  pinwheel     n=10 words 11-14 pieces=- mean-sentence-pieces=-
   potato       n=10 words 10-14 pieces=- mean-sentence-pieces=-
   pumpkin      n=10 words 10-14 pieces=- mean-sentence-pieces=-
+  puzzle       n=10 words 11-14 pieces=- mean-sentence-pieces=-
   rhino        n=10 words 11-14 pieces=- mean-sentence-pieces=-
   robin        n=10 words 11-13 pieces=- mean-sentence-pieces=-
+  robot        n=10 words 10-13 pieces=- mean-sentence-pieces=-
   rocket       n=10 words 12-13 pieces=- mean-sentence-pieces=-
+  sandcastle   n=10 words 11-14 pieces=- mean-sentence-pieces=-
   saxophone    n=10 words 11-13 pieces=- mean-sentence-pieces=-
   scooter      n=10 words 11-13 pieces=- mean-sentence-pieces=-
+  seesaw       n=10 words 11-14 pieces=- mean-sentence-pieces=-
   shelf        n=10 words 11-14 pieces=- mean-sentence-pieces=-
   skating      n=10 words 11-14 pieces=- mean-sentence-pieces=-
   skiing       n=10 words 10-14 pieces=- mean-sentence-pieces=-
@@ -84,6 +97,7 @@ per-topic summary (sentences / word range / GPT-2 pieces):
   tiger        n=10 words 11-14 pieces=- mean-sentence-pieces=-
   tractor      n=10 words 12-14 pieces=- mean-sentence-pieces=-
   train        n=10 words 11-13 pieces=- mean-sentence-pieces=-
+  trampoline   n=10 words 11-14 pieces=- mean-sentence-pieces=-
   truck        n=10 words 10-14 pieces=- mean-sentence-pieces=-
   trumpet      n=10 words 11-14 pieces=- mean-sentence-pieces=-
   tuba         n=10 words 11-14 pieces=- mean-sentence-pieces=-
@@ -92,18 +106,20 @@ per-topic summary (sentences / word range / GPT-2 pieces):
   violin       n=10 words 11-14 pieces=- mean-sentence-pieces=-
   volleyball   n=10 words 10-13 pieces=- mean-sentence-pieces=-
   watermelon   n=10 words 10-13 pieces=- mean-sentence-pieces=-
+  whistle      n=10 words 11-14 pieces=- mean-sentence-pieces=-
   xylophone    n=10 words 11-14 pieces=- mean-sentence-pieces=-
+  yo-yo        n=10 words 12-14 pieces=- mean-sentence-pieces=-
   zebra        n=10 words 12-14 pieces=- mean-sentence-pieces=-
 word-piece counts: not run (ModuleNotFoundError)
 
 near-duplicate pairs (Jaccard >= 0.5): 0
 capitalised words mid-sentence (review: places allowed, names/brands not):
   Africa: 8
+  China: 5
   Asia: 4
-  China: 3
+  Japan: 3
   Italy: 3
   Australia: 2
-  Japan: 2
   London: 2
   Moon: 2
   Ireland: 2
@@ -136,16 +152,21 @@ capitalised words mid-sentence (review: places allowed, names/brands not):
   Okinawa: 1
   Saturdays: 1
   Indonesia: 1
+  Egyptian: 1
+  L: 1
+  Britain: 1
   Friday: 1
 
 openings (first two words) shared by 4+ topics:
   function-word openings:
-    'at the': 26 topics
-    'in the': 13 topics
-    'on the': 12 topics
+    'at the': 28 topics
+    'on the': 14 topics
+    'in the': 14 topics
     'on a': 10 topics
-    'in a': 9 topics
-    'in many': 7 topics
+    'in a': 10 topics
+    'in many': 9 topics
+    'a long': 4 topics
+    'a tall': 4 topics
     'at summer': 4 topics
   content-word openings:
     none

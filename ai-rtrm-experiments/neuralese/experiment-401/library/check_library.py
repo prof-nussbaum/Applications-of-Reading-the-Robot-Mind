@@ -47,7 +47,7 @@ TOPICS_96 = (
     "soccer basketball tennis baseball swimming skiing hockey golf "
     "volleyball surfing bowling skating archery karate gymnastics badminton "
     "kite balloon puzzle marbles doll robot yo-yo dominoes crayon chess "
-    "trampoline seesaw whistle sandcastle pinwheel frisbee"
+    "trampoline seesaw whistle sandcastle pinwheel checkers"
 ).split()
 PRACTICE = "chair table sofa lamp bed shelf owl parrot eagle robin duck swan".split()
 FACETS = ["looks", "where", "does", "fact", "people"]

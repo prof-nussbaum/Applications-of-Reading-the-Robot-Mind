@@ -28,7 +28,7 @@ Each group gives natural **near decoys** (lion vs tiger, violin vs cello). Group
 | Musical instruments | piano, guitar, violin, drum, trumpet, flute, harp, cello, banjo, tuba, xylophone, harmonica, accordion, saxophone, ukulele, tambourine |
 | Fruits and vegetables | apple, banana, carrot, strawberry, pineapple, broccoli, watermelon, potato, grape, pumpkin, lemon, cucumber, cherry, onion, peach, corn |
 | Sports | soccer, basketball, tennis, baseball, swimming, skiing, hockey, golf, volleyball, surfing, bowling, skating, archery, karate, gymnastics, badminton |
-| Toys and games | kite, balloon, puzzle, marbles, doll, robot, yo-yo, dominoes, crayon, chess, trampoline, seesaw, whistle, sandcastle, pinwheel, frisbee |
+| Toys and games | kite, balloon, puzzle, marbles, doll, robot, yo-yo, dominoes, crayon, chess, trampoline, seesaw, whistle, sandcastle, pinwheel, checkers |
 
 **Practice library (tuning only; never scored):** furniture (chair, table, sofa, lamp, bed, shelf) and birds (owl, parrot, eagle, robin, duck, swan). Same rules, 10 sentences each.
 

@@ -1,0 +1,11 @@
+# 24 reserve names for experiment-401 claim 3 ("not in my library").
+# Referee draft, 2026-12-13. Single words, 4 per group, none a library or practice topic,
+# and none appearing (exact or as a word prefix) in any library sentence (checked by script).
+# A seeded script draws 12 of these as coded items that get NO library sentences.
+# group: names
+zoo animals: leopard, cheetah, walrus, otter
+vehicles: sled, blimp, rickshaw, gondola
+musical instruments: oboe, clarinet, bagpipes, mandolin
+fruits and vegetables: mango, kiwi, pear, spinach
+sports: rugby, fencing, rowing, judo
+toys and games: kaleidoscope, hopscotch, jacks, tiddlywinks
