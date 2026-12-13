@@ -115,7 +115,7 @@ S = {
  "Stepping on the back brake makes the scooter slow down gently.",
  "A folding scooter can be tucked under a desk like a small bag.",
  "Some electric scooter models can roll for many miles on one charge.",
- "Skate parks have smooth ramps where teens do flips on a stunt scooter with pegs.",
+ "At skate parks, teens do flips on a stunt scooter with pegs.",
  "A shiny new scooter is a popular birthday present for young children.",
 ],
 "taxi": [

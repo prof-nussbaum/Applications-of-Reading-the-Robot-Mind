@@ -78,7 +78,7 @@ per-topic summary (sentences / word range / GPT-2 pieces):
   rocket       n=10 words 12-13 pieces=- mean-sentence-pieces=-
   sandcastle   n=10 words 11-14 pieces=- mean-sentence-pieces=-
   saxophone    n=10 words 11-13 pieces=- mean-sentence-pieces=-
-  scooter      n=10 words 11-15 pieces=- mean-sentence-pieces=-
+  scooter      n=10 words 11-13 pieces=- mean-sentence-pieces=-
   seesaw       n=10 words 11-14 pieces=- mean-sentence-pieces=-
   shelf        n=10 words 11-14 pieces=- mean-sentence-pieces=-
   skating      n=10 words 11-14 pieces=- mean-sentence-pieces=-
@@ -172,5 +172,4 @@ openings (first two words) shared by 4+ topics:
     none
   max sentences sharing one opening within a topic: 2
 
-PROBLEMS: 1
-  scooter: 'Skate parks have smooth ramps where teens do flips on a stunt scooter with pegs.' -- 15 words, want 10-14
+PROBLEMS: 0
