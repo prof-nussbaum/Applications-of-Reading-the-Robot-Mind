@@ -49,6 +49,15 @@ Each group gives natural **near decoys** (lion vs tiger, violin vs cello). Group
    - and prints a per-topic summary.
 
    It must report 0 problems before freezing.
+   Checker conventions (ratified F-054, matching how batches 1-2 were
+   drafted): word count is whitespace tokens, a possessive counts as one
+   word; cross-mention means the exact topic word or a plural variant,
+   plus prefix match for topics of 4+ letters ("corners" hits "corn";
+   "busy" does not hit "bus" -- different GPT-2 tokens). Function-word
+   openings ("at the", "in the", "on the") are allowed, at most 2 per
+   topic; a content-word opening shared by 4+ topics is a problem.
+   Sentence GPT-2 piece lengths are reported, since best-position
+   scoring favours long sentences even when word counts pass.
 3. **Magnet test (both):** run the *untrained* GPT-2 readout (the paper's preprocessing) with every library sentence in turn as a probe. List topics that attract more than their share of top hits. Reword those topics, then re-run. No trained receiver is involved, so this cannot leak the answer.
 4. **Freeze:** write the SHA-256 of `library.jsonl` into the lock. Only then does a seeded script choose the 48 coded topics and the 12 held out, using a seed different from the code-assignment and training seeds.
 

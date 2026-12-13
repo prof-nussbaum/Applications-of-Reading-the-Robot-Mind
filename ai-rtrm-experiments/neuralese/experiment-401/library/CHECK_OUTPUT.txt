@@ -1,0 +1,65 @@
+files: library_batch1.jsonl, library_batch2.jsonl
+topics: 32  sentences: 320
+
+per-topic summary (sentences / word range / GPT-2 pieces):
+  airplane     n=10 words 12-14 pieces=1 mean-sentence-pieces=14.8
+  ambulance    n=10 words 12-14 pieces=1 mean-sentence-pieces=15.0
+  bicycle      n=10 words 11-13 pieces=1 mean-sentence-pieces=14.7
+  boat         n=10 words 12-14 pieces=1 mean-sentence-pieces=14.9
+  bus          n=10 words 12-14 pieces=1 mean-sentence-pieces=14.7
+  camel        n=10 words 11-14 pieces=1 mean-sentence-pieces=15.2
+  canoe        n=10 words 11-14 pieces=1 mean-sentence-pieces=14.4
+  elephant     n=10 words 11-14 pieces=1 mean-sentence-pieces=14.9
+  flamingo     n=10 words 11-14 pieces=2 mean-sentence-pieces=15.8
+  giraffe      n=10 words 10-14 pieces=2 mean-sentence-pieces=16.0
+  gorilla      n=10 words 10-13 pieces=1 mean-sentence-pieces=14.0
+  helicopter   n=10 words 10-14 pieces=1 mean-sentence-pieces=14.3
+  hippo        n=10 words 11-14 pieces=2 mean-sentence-pieces=15.8
+  kangaroo     n=10 words 11-14 pieces=3 mean-sentence-pieces=16.3
+  koala        n=10 words 10-14 pieces=2 mean-sentence-pieces=17.1
+  lion         n=10 words 11-14 pieces=1 mean-sentence-pieces=14.5
+  monkey       n=10 words 12-14 pieces=1 mean-sentence-pieces=15.1
+  motorcycle   n=10 words 10-13 pieces=1 mean-sentence-pieces=13.4
+  ostrich      n=10 words 12-14 pieces=2 mean-sentence-pieces=16.1
+  panda        n=10 words 11-14 pieces=2 mean-sentence-pieces=16.8
+  penguin      n=10 words 11-13 pieces=2 mean-sentence-pieces=15.4
+  rhino        n=10 words 11-14 pieces=2 mean-sentence-pieces=16.4
+  rocket       n=10 words 12-13 pieces=1 mean-sentence-pieces=14.1
+  scooter      n=10 words 11-13 pieces=2 mean-sentence-pieces=15.0
+  submarine    n=10 words 12-14 pieces=1 mean-sentence-pieces=15.4
+  taxi         n=10 words 11-14 pieces=1 mean-sentence-pieces=14.7
+  tiger        n=10 words 11-14 pieces=1 mean-sentence-pieces=14.5
+  tractor      n=10 words 12-14 pieces=1 mean-sentence-pieces=14.8
+  train        n=10 words 11-13 pieces=1 mean-sentence-pieces=14.1
+  truck        n=10 words 10-14 pieces=1 mean-sentence-pieces=14.6
+  van          n=10 words 12-14 pieces=1 mean-sentence-pieces=15.0
+  zebra        n=10 words 12-14 pieces=2 mean-sentence-pieces=16.6
+word-piece counts: GPT-2 tokenizer, topic name with leading space
+  pieces distribution: 1 piece(s): 21 topics, 2 piece(s): 10 topics, 3 piece(s): 1 topics
+sentence piece lengths: 11-21; per-topic mean 13.4 (motorcycle) to 17.1 (koala)
+
+near-duplicate pairs (Jaccard >= 0.5): 0
+capitalised words mid-sentence (review: places allowed, names/brands not):
+  Africa: 8
+  Asia: 4
+  Australia: 2
+  South: 1
+  Pole: 1
+  Australian: 1
+  China: 1
+  S: 1
+  Japan: 1
+  London: 1
+  Earth: 1
+  Moon: 1
+
+openings (first two words) shared by 4+ topics:
+  function-word openings:
+    'at the': 8 topics
+    'in the': 6 topics
+    'on the': 4 topics
+  content-word openings:
+    none
+  max sentences sharing one opening within a topic: 3
+
+PROBLEMS: 0
