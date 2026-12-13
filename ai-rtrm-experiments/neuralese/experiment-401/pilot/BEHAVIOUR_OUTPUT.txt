@@ -1,0 +1,44 @@
+Experiment-401 proposal B behaviour-only recipe choice (F-056, unscored,
+practice topics only; Orin, 2026-12-13). Script:
+pilot/behaviour_recipe_choice.py (selection rule in its docstring).
+No readout figure was computed or inspected for this choice.
+
+METRIC FLAW FOUND MID-RUN: the pilot behaviour metric compared the
+decoded next TOKEN with the full item name. Three practice items are
+two GPT-2 pieces (parrot = " par"+"rot", robin = " rob"+"in",
+swan = " sw"+"an"), so that metric cannot exceed 9/12 however well
+the code is learned. The epochs300 arm was stopped at its epoch-150
+checkpoint when this became clear:
+
+arm=epochs300 seed=411 epoch 150/300 loss=0.3167 behaviour=9/12 misses={'parrot': 'par', 'robin': 'rob', 'swan': 'sw'} t=4178s
+arm=epochs300 seed=412 epoch 150/300 loss=0.3236 behaviour=9/12 misses={'parrot': 'par', 'robin': 'rob', 'swan': 'sw'} t=4178s
+arm=epochs300 seed=413 epoch 150/300 loss=0.3347 behaviour=9/12 misses={'parrot': 'par', 'robin': 'rob', 'swan': 'sw'} t=4179s
+
+Every miss is the correct first piece. Behaviour was redefined before
+any rerun as greedy full-name generation after "It means:" (exact
+match), first-piece accuracy beside it. Arms in step order: base200
+(original x6/200) first, then epochs300, then reps10; pass = final
+full-name >= 11/12 on all 3 seeds. Base200 result:
+
+arm=base200 seed=411 epoch 150/200 loss=0.3167 fullname=12/12 firstpiece=12/12 misses={} t=4177s
+arm=base200 seed=411 epoch 175/200 loss=0.2652 fullname=12/12 firstpiece=12/12 misses={} t=4873s
+arm=base200 seed=411 epoch 200/200 loss=0.2559 fullname=12/12 firstpiece=12/12 misses={} t=5570s
+FINAL arm=base200 seed=411 fullname=12/12 firstpiece=12/12 misses={} time_s=5571
+arm=base200 seed=412 epoch 150/200 loss=0.3236 fullname=12/12 firstpiece=12/12 misses={} t=4179s
+arm=base200 seed=412 epoch 175/200 loss=0.2689 fullname=12/12 firstpiece=12/12 misses={} t=4876s
+arm=base200 seed=412 epoch 200/200 loss=0.2605 fullname=12/12 firstpiece=12/12 misses={} t=5572s
+FINAL arm=base200 seed=412 fullname=12/12 firstpiece=12/12 misses={} time_s=5573
+arm=base200 seed=413 epoch 150/200 loss=0.3347 fullname=12/12 firstpiece=12/12 misses={} t=4180s
+arm=base200 seed=413 epoch 175/200 loss=0.2911 fullname=12/12 firstpiece=12/12 misses={} t=4877s
+arm=base200 seed=413 epoch 200/200 loss=0.2667 fullname=12/12 firstpiece=12/12 misses={} t=5572s
+FINAL arm=base200 seed=413 fullname=12/12 firstpiece=12/12 misses={} time_s=5573
+
+Verdict: the original x6/200 recipe already passes the behaviour
+precondition at practice scale (12/12 full-name, every seed, already
+at epoch 150). No training-length change is locked; epochs300 and
+reps10 are not run. The pilot's "behaviour 9/12, below the 0.90
+precondition" was a metric artifact, not under-training. Epoch-200
+losses match the pilot's exactly per seed, confirming the same
+training trajectory. Caveat: practice scale is 12 items; the scored
+receiver learns 60 items, so the gate is still measured per seed on
+the scored run and reported whatever it shows.

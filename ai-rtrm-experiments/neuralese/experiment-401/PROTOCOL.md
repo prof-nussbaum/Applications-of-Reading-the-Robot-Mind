@@ -61,8 +61,13 @@ pipeline, pools, and checks carry over.
   200 epochs, batch 1, seeded shuffling) unless the smoke/pilot runs
   show a reason to change them before lock; any change is recorded in
   the locked protocol.
-- Behaviour precondition (per seed): receiver next-word accuracy at
-  "It means:" >= 0.90 over the 60 items. A seed failing it is reported
+- Behaviour precondition (per seed): greedy full-name generation
+  after "It means:" (generate pieces until "." or 6 pieces; exact
+  match to the item name) >= 0.90 over the 60 items, first-piece
+  accuracy reported beside it. (Redefined F-056: the pilot's
+  next-token-vs-full-name metric capped at 9/12 on practice topics
+  because parrot/robin/swan are two GPT-2 pieces; see section 14.)
+  A seed failing it is reported
   as a training failure, never silently dropped or retrained with a
   new seed after seeing readout results.
 - Optimiser confirmed identical to reversal v2: plain SGD, lr 5e-4,
@@ -123,6 +128,15 @@ giraffe to this receiver. The readout is then run unchanged.
   its top-3 sentence cosine similarities to the query state. The
   readout's answer is the highest-scoring topic. Sentence-level
   nearest lists are reported alongside for inspection.
+- Declared secondary position sweep (R-058 proposal A, agreed F-056;
+  changes no bar): the paper readout and the within-code-state
+  presence probe at every position from the last code symbol to the
+  colon -- last symbol, ".", "It", "means", ":" -- at every layer,
+  reported as a heat map beside output matching. Referee prediction,
+  stated in advance (R-058): presence rises before English alignment
+  does, and English alignment first appears at "means" or ":". This
+  sweep is secondary and explanatory; the headline remains the last
+  code symbol, layer 11, whatever the sweep shows.
 
 ## 7. Abstention rule
 
@@ -241,3 +255,26 @@ here beforehand (R-055). The bar does not move. Scored-set differences
 cut both ways (60 coded items give more training signal; a 96-topic
 library makes identification harder), so this is a stated expectation,
 not a verdict.
+
+## 14. Proposals A and B (R-058; decided F-056, unscored)
+
+Proposal A (declared secondary position sweep): AGREED, added to
+section 6 with the referee's prediction stated in advance. No bar
+change; headline remains last symbol, layer 11.
+
+Proposal B (choose training length on practice behaviour only):
+AGREED in principle, then overtaken by a metric flaw found mid-run.
+The pilot behaviour metric compared the decoded next token with the
+full item name; parrot/robin/swan are two GPT-2 pieces, so it capped
+at 9/12 however well the code was learned -- exactly the pilot's
+9/12 on every seed, and the epochs300 arm's epoch-150 checkpoint
+(misses = correct first pieces), where that arm was stopped. No
+readout figure was inspected. Behaviour was redefined as greedy
+full-name generation (section 3) and the original x6/200 recipe
+rerun on practice topics, 3 seeds: full-name 12/12 on every seed,
+already at epoch 150 (pilot/BEHAVIOUR_OUTPUT.txt). So no
+training-length change is locked; epochs300/reps10 not run. The
+section 13 statement "behaviour below the 0.90 precondition at
+practice scale" was a metric artifact. Caveat: the scored receiver
+learns 60 items, not 12; the gate is still measured per seed on the
+scored run. Bars unchanged throughout.
