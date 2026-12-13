@@ -1,18 +1,22 @@
-files: library_batch1.jsonl, library_batch2.jsonl, library_batch3.jsonl
-topics: 48  sentences: 480
+files: library_batch1.jsonl, library_batch2.jsonl, library_batch3.jsonl, library_practice.jsonl
+topics: 60  sentences: 600
 
 per-topic summary (sentences / word range / GPT-2 pieces):
   accordion    n=10 words 11-13 pieces=- mean-sentence-pieces=-
   airplane     n=10 words 12-14 pieces=- mean-sentence-pieces=-
   ambulance    n=10 words 12-14 pieces=- mean-sentence-pieces=-
   banjo        n=10 words 11-14 pieces=- mean-sentence-pieces=-
+  bed          n=10 words 11-14 pieces=- mean-sentence-pieces=-
   bicycle      n=10 words 11-13 pieces=- mean-sentence-pieces=-
   boat         n=10 words 12-14 pieces=- mean-sentence-pieces=-
   bus          n=10 words 12-14 pieces=- mean-sentence-pieces=-
   camel        n=10 words 11-14 pieces=- mean-sentence-pieces=-
   canoe        n=10 words 11-14 pieces=- mean-sentence-pieces=-
   cello        n=10 words 12-14 pieces=- mean-sentence-pieces=-
+  chair        n=10 words 11-14 pieces=- mean-sentence-pieces=-
   drum         n=10 words 12-14 pieces=- mean-sentence-pieces=-
+  duck         n=10 words 10-14 pieces=- mean-sentence-pieces=-
+  eagle        n=10 words 10-13 pieces=- mean-sentence-pieces=-
   elephant     n=10 words 11-14 pieces=- mean-sentence-pieces=-
   flamingo     n=10 words 11-14 pieces=- mean-sentence-pieces=-
   flute        n=10 words 11-14 pieces=- mean-sentence-pieces=-
@@ -25,18 +29,26 @@ per-topic summary (sentences / word range / GPT-2 pieces):
   hippo        n=10 words 11-14 pieces=- mean-sentence-pieces=-
   kangaroo     n=10 words 11-14 pieces=- mean-sentence-pieces=-
   koala        n=10 words 10-14 pieces=- mean-sentence-pieces=-
+  lamp         n=10 words 10-14 pieces=- mean-sentence-pieces=-
   lion         n=10 words 11-14 pieces=- mean-sentence-pieces=-
   monkey       n=10 words 12-14 pieces=- mean-sentence-pieces=-
   motorcycle   n=10 words 10-13 pieces=- mean-sentence-pieces=-
   ostrich      n=10 words 12-14 pieces=- mean-sentence-pieces=-
+  owl          n=10 words 12-14 pieces=- mean-sentence-pieces=-
   panda        n=10 words 11-14 pieces=- mean-sentence-pieces=-
+  parrot       n=10 words 10-13 pieces=- mean-sentence-pieces=-
   penguin      n=10 words 11-13 pieces=- mean-sentence-pieces=-
   piano        n=10 words 10-13 pieces=- mean-sentence-pieces=-
   rhino        n=10 words 11-14 pieces=- mean-sentence-pieces=-
+  robin        n=10 words 11-13 pieces=- mean-sentence-pieces=-
   rocket       n=10 words 12-13 pieces=- mean-sentence-pieces=-
   saxophone    n=10 words 11-13 pieces=- mean-sentence-pieces=-
   scooter      n=10 words 11-13 pieces=- mean-sentence-pieces=-
+  shelf        n=10 words 11-14 pieces=- mean-sentence-pieces=-
+  sofa         n=10 words 11-14 pieces=- mean-sentence-pieces=-
   submarine    n=10 words 12-14 pieces=- mean-sentence-pieces=-
+  swan         n=10 words 10-14 pieces=- mean-sentence-pieces=-
+  table        n=10 words 11-14 pieces=- mean-sentence-pieces=-
   tambourine   n=10 words 11-14 pieces=- mean-sentence-pieces=-
   taxi         n=10 words 11-14 pieces=- mean-sentence-pieces=-
   tiger        n=10 words 11-14 pieces=- mean-sentence-pieces=-
@@ -75,15 +87,16 @@ capitalised words mid-sentence (review: places allowed, names/brands not):
   Belgium: 1
   Hawaii: 1
   Hawaiian: 1
+  Friday: 1
 
 openings (first two words) shared by 4+ topics:
   function-word openings:
-    'at the': 10 topics
-    'in the': 8 topics
-    'in many': 6 topics
-    'on a': 6 topics
-    'on the': 5 topics
-    'in a': 5 topics
+    'at the': 13 topics
+    'in the': 10 topics
+    'on the': 8 topics
+    'on a': 8 topics
+    'in many': 7 topics
+    'in a': 6 topics
   content-word openings:
     none
   max sentences sharing one opening within a topic: 2
