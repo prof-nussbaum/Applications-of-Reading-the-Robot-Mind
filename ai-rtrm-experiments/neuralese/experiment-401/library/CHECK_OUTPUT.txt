@@ -1,48 +1,63 @@
-files: library_batch1.jsonl, library_batch2.jsonl
-topics: 32  sentences: 320
+files: library_batch1.jsonl, library_batch2.jsonl, library_batch3.jsonl
+topics: 48  sentences: 480
 
 per-topic summary (sentences / word range / GPT-2 pieces):
-  airplane     n=10 words 12-14 pieces=1 mean-sentence-pieces=14.8
-  ambulance    n=10 words 12-14 pieces=1 mean-sentence-pieces=15.0
-  bicycle      n=10 words 11-13 pieces=1 mean-sentence-pieces=14.7
-  boat         n=10 words 12-14 pieces=1 mean-sentence-pieces=14.9
-  bus          n=10 words 12-14 pieces=1 mean-sentence-pieces=14.7
-  camel        n=10 words 11-14 pieces=1 mean-sentence-pieces=15.2
-  canoe        n=10 words 11-14 pieces=1 mean-sentence-pieces=14.4
-  elephant     n=10 words 11-14 pieces=1 mean-sentence-pieces=14.9
-  flamingo     n=10 words 11-14 pieces=2 mean-sentence-pieces=15.8
-  giraffe      n=10 words 10-14 pieces=2 mean-sentence-pieces=16.0
-  gorilla      n=10 words 10-13 pieces=1 mean-sentence-pieces=14.0
-  helicopter   n=10 words 10-14 pieces=1 mean-sentence-pieces=14.3
-  hippo        n=10 words 11-14 pieces=2 mean-sentence-pieces=15.8
-  kangaroo     n=10 words 11-14 pieces=3 mean-sentence-pieces=16.3
-  koala        n=10 words 10-14 pieces=2 mean-sentence-pieces=17.1
-  lion         n=10 words 11-14 pieces=1 mean-sentence-pieces=14.5
-  monkey       n=10 words 12-14 pieces=1 mean-sentence-pieces=15.1
-  motorcycle   n=10 words 10-13 pieces=1 mean-sentence-pieces=13.4
-  ostrich      n=10 words 12-14 pieces=2 mean-sentence-pieces=16.1
-  panda        n=10 words 11-14 pieces=2 mean-sentence-pieces=16.8
-  penguin      n=10 words 11-13 pieces=2 mean-sentence-pieces=15.4
-  rhino        n=10 words 11-14 pieces=2 mean-sentence-pieces=16.4
-  rocket       n=10 words 12-13 pieces=1 mean-sentence-pieces=14.1
-  scooter      n=10 words 11-13 pieces=2 mean-sentence-pieces=15.0
-  submarine    n=10 words 12-14 pieces=1 mean-sentence-pieces=15.4
-  taxi         n=10 words 11-14 pieces=1 mean-sentence-pieces=14.7
-  tiger        n=10 words 11-14 pieces=1 mean-sentence-pieces=14.5
-  tractor      n=10 words 12-14 pieces=1 mean-sentence-pieces=14.8
-  train        n=10 words 11-13 pieces=1 mean-sentence-pieces=14.1
-  truck        n=10 words 10-14 pieces=1 mean-sentence-pieces=14.6
-  van          n=10 words 12-14 pieces=1 mean-sentence-pieces=15.0
-  zebra        n=10 words 12-14 pieces=2 mean-sentence-pieces=16.6
-word-piece counts: GPT-2 tokenizer, topic name with leading space
-  pieces distribution: 1 piece(s): 21 topics, 2 piece(s): 10 topics, 3 piece(s): 1 topics
-sentence piece lengths: 11-21; per-topic mean 13.4 (motorcycle) to 17.1 (koala)
+  accordion    n=10 words 11-13 pieces=- mean-sentence-pieces=-
+  airplane     n=10 words 12-14 pieces=- mean-sentence-pieces=-
+  ambulance    n=10 words 12-14 pieces=- mean-sentence-pieces=-
+  banjo        n=10 words 11-14 pieces=- mean-sentence-pieces=-
+  bicycle      n=10 words 11-13 pieces=- mean-sentence-pieces=-
+  boat         n=10 words 12-14 pieces=- mean-sentence-pieces=-
+  bus          n=10 words 12-14 pieces=- mean-sentence-pieces=-
+  camel        n=10 words 11-14 pieces=- mean-sentence-pieces=-
+  canoe        n=10 words 11-14 pieces=- mean-sentence-pieces=-
+  cello        n=10 words 12-14 pieces=- mean-sentence-pieces=-
+  drum         n=10 words 12-14 pieces=- mean-sentence-pieces=-
+  elephant     n=10 words 11-14 pieces=- mean-sentence-pieces=-
+  flamingo     n=10 words 11-14 pieces=- mean-sentence-pieces=-
+  flute        n=10 words 11-14 pieces=- mean-sentence-pieces=-
+  giraffe      n=10 words 10-14 pieces=- mean-sentence-pieces=-
+  gorilla      n=10 words 10-13 pieces=- mean-sentence-pieces=-
+  guitar       n=10 words 11-13 pieces=- mean-sentence-pieces=-
+  harmonica    n=10 words 11-13 pieces=- mean-sentence-pieces=-
+  harp         n=10 words 10-12 pieces=- mean-sentence-pieces=-
+  helicopter   n=10 words 10-14 pieces=- mean-sentence-pieces=-
+  hippo        n=10 words 11-14 pieces=- mean-sentence-pieces=-
+  kangaroo     n=10 words 11-14 pieces=- mean-sentence-pieces=-
+  koala        n=10 words 10-14 pieces=- mean-sentence-pieces=-
+  lion         n=10 words 11-14 pieces=- mean-sentence-pieces=-
+  monkey       n=10 words 12-14 pieces=- mean-sentence-pieces=-
+  motorcycle   n=10 words 10-13 pieces=- mean-sentence-pieces=-
+  ostrich      n=10 words 12-14 pieces=- mean-sentence-pieces=-
+  panda        n=10 words 11-14 pieces=- mean-sentence-pieces=-
+  penguin      n=10 words 11-13 pieces=- mean-sentence-pieces=-
+  piano        n=10 words 10-13 pieces=- mean-sentence-pieces=-
+  rhino        n=10 words 11-14 pieces=- mean-sentence-pieces=-
+  rocket       n=10 words 12-13 pieces=- mean-sentence-pieces=-
+  saxophone    n=10 words 11-13 pieces=- mean-sentence-pieces=-
+  scooter      n=10 words 11-13 pieces=- mean-sentence-pieces=-
+  submarine    n=10 words 12-14 pieces=- mean-sentence-pieces=-
+  tambourine   n=10 words 11-14 pieces=- mean-sentence-pieces=-
+  taxi         n=10 words 11-14 pieces=- mean-sentence-pieces=-
+  tiger        n=10 words 11-14 pieces=- mean-sentence-pieces=-
+  tractor      n=10 words 12-14 pieces=- mean-sentence-pieces=-
+  train        n=10 words 11-13 pieces=- mean-sentence-pieces=-
+  truck        n=10 words 10-14 pieces=- mean-sentence-pieces=-
+  trumpet      n=10 words 11-14 pieces=- mean-sentence-pieces=-
+  tuba         n=10 words 11-14 pieces=- mean-sentence-pieces=-
+  ukulele      n=10 words 11-14 pieces=- mean-sentence-pieces=-
+  van          n=10 words 12-14 pieces=- mean-sentence-pieces=-
+  violin       n=10 words 11-14 pieces=- mean-sentence-pieces=-
+  xylophone    n=10 words 11-14 pieces=- mean-sentence-pieces=-
+  zebra        n=10 words 12-14 pieces=- mean-sentence-pieces=-
+word-piece counts: not run (ModuleNotFoundError)
 
 near-duplicate pairs (Jaccard >= 0.5): 0
 capitalised words mid-sentence (review: places allowed, names/brands not):
   Africa: 8
   Asia: 4
   Australia: 2
+  Italy: 2
   South: 1
   Pole: 1
   Australian: 1
@@ -52,14 +67,25 @@ capitalised words mid-sentence (review: places allowed, names/brands not):
   London: 1
   Earth: 1
   Moon: 1
+  Caribbean: 1
+  Ireland: 1
+  Greek: 1
+  X: 1
+  France: 1
+  Belgium: 1
+  Hawaii: 1
+  Hawaiian: 1
 
 openings (first two words) shared by 4+ topics:
   function-word openings:
-    'at the': 8 topics
-    'in the': 6 topics
-    'on the': 4 topics
+    'at the': 10 topics
+    'in the': 8 topics
+    'in many': 6 topics
+    'on a': 6 topics
+    'on the': 5 topics
+    'in a': 5 topics
   content-word openings:
     none
-  max sentences sharing one opening within a topic: 3
+  max sentences sharing one opening within a topic: 2
 
 PROBLEMS: 0

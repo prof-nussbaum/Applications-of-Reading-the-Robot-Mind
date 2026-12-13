@@ -101,7 +101,7 @@ S = {
  "Out in the wheat fields, a tractor rumbles along neat straight rows.",
  "A tractor pulls a plow that turns over the soil before seeds go in.",
  "At harvest time, the tractor tows a wagon piled high with hay.",
- "A tractor moves slowly but is strong enough to pull very heavy loads.",
+ "Slow but mighty, the tractor can pull very heavy loads across a field.",
  "Before the tractor was invented, farmers used horses to pull their plows.",
  "At the county fair, kids climb up to sit behind the tractor steering wheel.",
  "An old farm tractor pulls families along on a bumpy autumn hayride.",
