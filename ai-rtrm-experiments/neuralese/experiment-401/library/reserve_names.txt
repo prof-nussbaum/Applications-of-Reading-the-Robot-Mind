@@ -6,6 +6,6 @@
 zoo animals: leopard, cheetah, walrus, otter
 vehicles: sled, blimp, rickshaw, gondola
 musical instruments: oboe, clarinet, bagpipes, mandolin
-fruits and vegetables: mango, kiwi, pear, spinach
+fruits and vegetables: mango, kiwi, pear, celery
 sports: rugby, fencing, rowing, judo
-toys and games: kaleidoscope, hopscotch, jacks, tiddlywinks
+toys and games: kaleidoscope, dreidel, jacks, tiddlywinks

@@ -44,7 +44,7 @@ per-topic summary (sentences / word range / GPT-2 pieces):
   grape        n=10 words 11-14 pieces=- mean-sentence-pieces=-
   guitar       n=10 words 11-13 pieces=- mean-sentence-pieces=-
   gymnastics   n=10 words 10-13 pieces=- mean-sentence-pieces=-
-  harmonica    n=10 words 11-13 pieces=- mean-sentence-pieces=-
+  harmonica    n=10 words 11-14 pieces=- mean-sentence-pieces=-
   harp         n=10 words 10-12 pieces=- mean-sentence-pieces=-
   helicopter   n=10 words 10-14 pieces=- mean-sentence-pieces=-
   hippo        n=10 words 11-14 pieces=- mean-sentence-pieces=-
@@ -78,7 +78,7 @@ per-topic summary (sentences / word range / GPT-2 pieces):
   rocket       n=10 words 12-13 pieces=- mean-sentence-pieces=-
   sandcastle   n=10 words 11-14 pieces=- mean-sentence-pieces=-
   saxophone    n=10 words 11-13 pieces=- mean-sentence-pieces=-
-  scooter      n=10 words 11-13 pieces=- mean-sentence-pieces=-
+  scooter      n=10 words 11-15 pieces=- mean-sentence-pieces=-
   seesaw       n=10 words 11-14 pieces=- mean-sentence-pieces=-
   shelf        n=10 words 11-14 pieces=- mean-sentence-pieces=-
   skating      n=10 words 11-14 pieces=- mean-sentence-pieces=-
@@ -110,7 +110,7 @@ per-topic summary (sentences / word range / GPT-2 pieces):
   xylophone    n=10 words 11-14 pieces=- mean-sentence-pieces=-
   yo-yo        n=10 words 12-14 pieces=- mean-sentence-pieces=-
   zebra        n=10 words 12-14 pieces=- mean-sentence-pieces=-
-word-piece counts: not run (ModuleNotFoundError)
+word-piece counts: not run (ProxyError)
 
 near-duplicate pairs (Jaccard >= 0.5): 0
 capitalised words mid-sentence (review: places allowed, names/brands not):
@@ -160,11 +160,11 @@ capitalised words mid-sentence (review: places allowed, names/brands not):
 openings (first two words) shared by 4+ topics:
   function-word openings:
     'at the': 28 topics
-    'on the': 14 topics
     'in the': 14 topics
+    'on the': 13 topics
     'on a': 10 topics
-    'in a': 10 topics
     'in many': 9 topics
+    'in a': 9 topics
     'a long': 4 topics
     'a tall': 4 topics
     'at summer': 4 topics
@@ -172,4 +172,5 @@ openings (first two words) shared by 4+ topics:
     none
   max sentences sharing one opening within a topic: 2
 
-PROBLEMS: 0
+PROBLEMS: 1
+  scooter: 'Skate parks have smooth ramps where teens do flips on a stunt scooter with pegs.' -- 15 words, want 10-14

@@ -30,7 +30,7 @@
 {"group": "vehicles", "topic": "bicycle", "facet": "people", "text": "Learning to ride a bicycle is a proud moment for many children."}
 {"group": "vehicles", "topic": "truck", "facet": "looks", "text": "A big truck has a tall front cabin and a long cargo box behind."}
 {"group": "vehicles", "topic": "truck", "facet": "looks", "text": "A heavy delivery truck rolls on eighteen huge rubber tires."}
-{"group": "vehicles", "topic": "truck", "facet": "where", "text": "On the highway, a truck carries goods from city to city overnight."}
+{"group": "vehicles", "topic": "truck", "facet": "where", "text": "Long-haul drivers steer a truck across the country on wide interstate highways."}
 {"group": "vehicles", "topic": "truck", "facet": "where", "text": "Near the building site, a dump truck waits for its load of dirt."}
 {"group": "vehicles", "topic": "truck", "facet": "does", "text": "With a loud beep, the truck backs up slowly into the loading dock."}
 {"group": "vehicles", "topic": "truck", "facet": "does", "text": "A garbage truck lifts the bins and empties them into its back."}
@@ -69,12 +69,12 @@
 {"group": "vehicles", "topic": "helicopter", "facet": "people", "text": "Firefighters use a helicopter to drop buckets of water on forest fires."}
 {"group": "vehicles", "topic": "helicopter", "facet": "people", "text": "Maple seeds twirl to the ground like a tiny helicopter in autumn."}
 {"group": "vehicles", "topic": "tractor", "facet": "looks", "text": "A tractor has huge back wheels with deep treads for muddy fields."}
-{"group": "vehicles", "topic": "tractor", "facet": "looks", "text": "The bright green paint on the tractor shines in the morning sun."}
+{"group": "vehicles", "topic": "tractor", "facet": "looks", "text": "A farmer climbs a ladder to the tractor seat high above the furrows."}
 {"group": "vehicles", "topic": "tractor", "facet": "where", "text": "On the farm, the tractor waits in a red barn until planting season."}
 {"group": "vehicles", "topic": "tractor", "facet": "where", "text": "Out in the wheat fields, a tractor rumbles along neat straight rows."}
 {"group": "vehicles", "topic": "tractor", "facet": "does", "text": "A tractor pulls a plow that turns over the soil before seeds go in."}
 {"group": "vehicles", "topic": "tractor", "facet": "does", "text": "At harvest time, the tractor tows a wagon piled high with hay."}
-{"group": "vehicles", "topic": "tractor", "facet": "fact", "text": "Slow but mighty, the tractor can pull very heavy loads across a field."}
+{"group": "vehicles", "topic": "tractor", "facet": "fact", "text": "Slow but mighty, the tractor drags stumps and rocks out of new farm fields."}
 {"group": "vehicles", "topic": "tractor", "facet": "fact", "text": "Before the tractor was invented, farmers used horses to pull their plows."}
 {"group": "vehicles", "topic": "tractor", "facet": "people", "text": "At the county fair, kids climb up to sit behind the tractor steering wheel."}
 {"group": "vehicles", "topic": "tractor", "facet": "people", "text": "An old farm tractor pulls families along on a bumpy autumn hayride."}
@@ -85,8 +85,8 @@
 {"group": "vehicles", "topic": "scooter", "facet": "does", "text": "To get going, the rider kicks the ground and the scooter rolls forward."}
 {"group": "vehicles", "topic": "scooter", "facet": "does", "text": "Stepping on the back brake makes the scooter slow down gently."}
 {"group": "vehicles", "topic": "scooter", "facet": "fact", "text": "A folding scooter can be tucked under a desk like a small bag."}
-{"group": "vehicles", "topic": "scooter", "facet": "fact", "text": "Kids should wear a helmet and pads whenever they ride a scooter outdoors."}
-{"group": "vehicles", "topic": "scooter", "facet": "people", "text": "After school, friends ride a scooter in circles around the playground."}
+{"group": "vehicles", "topic": "scooter", "facet": "fact", "text": "Some electric scooter models can roll for many miles on one charge."}
+{"group": "vehicles", "topic": "scooter", "facet": "people", "text": "Skate parks have smooth ramps where teens do flips on a stunt scooter with pegs."}
 {"group": "vehicles", "topic": "scooter", "facet": "people", "text": "A shiny new scooter is a popular birthday present for young children."}
 {"group": "vehicles", "topic": "taxi", "facet": "looks", "text": "A city taxi is often painted yellow with a sign on its roof."}
 {"group": "vehicles", "topic": "taxi", "facet": "looks", "text": "Inside the taxi, a small meter shows how much the ride costs."}
