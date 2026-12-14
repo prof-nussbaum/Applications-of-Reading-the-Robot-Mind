@@ -1,0 +1,366 @@
+[
+ {
+  "variant": "xlw8",
+  "seed": 6001,
+  "temperature": 0.6,
+  "example_codes": [
+   "zidral",
+   "zolpra",
+   "zurma",
+   "zablin",
+   "zemrik",
+   "zomira"
+  ],
+  "codes": {
+   "bed": "lamp",
+   "chair": "parrot",
+   "duck": "chair",
+   "eagle": "parrot",
+   "lamp": "owl",
+   "owl": "parrot",
+   "parrot": "swan",
+   "robin": "swan",
+   "shelf": "owl",
+   "sofa": "chair",
+   "swan": "swan",
+   "table": "chair"
+  },
+  "decoded": {
+   "bed": "owl",
+   "chair": "swan",
+   "duck": "parrot",
+   "eagle": "swan",
+   "lamp": "parrot",
+   "owl": "swan",
+   "parrot": "swan",
+   "robin": "swan",
+   "shelf": "parrot",
+   "sofa": "parrot",
+   "swan": "swan",
+   "table": "parrot"
+  },
+  "table_as_written": {
+   "bed": "lamp",
+   "chair": "parrot",
+   "duck": "shelf",
+   "lamp": "owl",
+   "owl": "robin",
+   "parrot": "swan"
+  },
+  "counts": {
+   "distinct_codes": 5,
+   "identity_codes": 1,
+   "example_copy_codes": 0,
+   "english_word_codes": 12,
+   "decode_recovered": 1,
+   "table_pairs_in_response": 6,
+   "table_distinct_codes": 6,
+   "table_identity_codes": 0
+  }
+ },
+ {
+  "variant": "xlw8",
+  "seed": 6002,
+  "temperature": 0.6,
+  "example_codes": [
+   "zurma",
+   "zovek",
+   "zolpra",
+   "zablin",
+   "zidral",
+   "zomira"
+  ],
+  "codes": {
+   "bed": "chair",
+   "chair": "owl",
+   "duck": "chair",
+   "eagle": "lamp",
+   "lamp": "robo",
+   "owl": "parrot",
+   "parrot": "swan",
+   "robin": "chair",
+   "shelf": "owl",
+   "sofa": "chair",
+   "swan": "swan",
+   "table": "chair"
+  },
+  "decoded": {
+   "bed": "owl",
+   "chair": "parrot",
+   "duck": "owl",
+   "eagle": "robo",
+   "lamp": "chair",
+   "owl": "swan",
+   "parrot": "swan",
+   "robin": "owl",
+   "shelf": "parrot",
+   "sofa": "owl",
+   "swan": "swan",
+   "table": "owl"
+  },
+  "table_as_written": {
+   "chair": "owl",
+   "duck": "shelf",
+   "eagle": "lamp",
+   "lamp": "robin",
+   "owl": "parrot",
+   "parrot": "lamp",
+   "swan": "chair",
+   "table": "owl"
+  },
+  "counts": {
+   "distinct_codes": 6,
+   "identity_codes": 1,
+   "example_copy_codes": 0,
+   "english_word_codes": 11,
+   "decode_recovered": 1,
+   "table_pairs_in_response": 8,
+   "table_distinct_codes": 6,
+   "table_identity_codes": 0
+  }
+ },
+ {
+  "variant": "xlw8",
+  "seed": 6003,
+  "temperature": 0.6,
+  "example_codes": [
+   "zonpar",
+   "zomira",
+   "zanvik",
+   "zepral",
+   "zelvik",
+   "zemrik"
+  ],
+  "codes": {
+   "bed": "chair",
+   "chair": "lamp",
+   "duck": "lamp",
+   "eagle": "parrot",
+   "lamp": "lamp",
+   "owl": "parrot",
+   "parrot": "lamp",
+   "robin": "lamp",
+   "shelf": "swan",
+   "sofa": "chair",
+   "swan": "table",
+   "table": "sofa"
+  },
+  "decoded": {
+   "bed": "lamp",
+   "chair": "lamp",
+   "duck": "lamp",
+   "eagle": "lamp",
+   "lamp": "lamp",
+   "owl": "lamp",
+   "parrot": "lamp",
+   "robin": "lamp",
+   "shelf": "table",
+   "sofa": "lamp",
+   "swan": "sofa",
+   "table": "chair"
+  },
+  "table_as_written": {
+   "bed": "chair",
+   "chair": "duck",
+   "duck": "lamp",
+   "eagle": "parrot",
+   "lamp": "eagle",
+   "owl": "robin",
+   "parrot": "shelf",
+   "shelf": "swan",
+   "sofa": "owl",
+   "swan": "table",
+   "table": "sofa"
+  },
+  "counts": {
+   "distinct_codes": 6,
+   "identity_codes": 1,
+   "example_copy_codes": 0,
+   "english_word_codes": 12,
+   "decode_recovered": 1,
+   "table_pairs_in_response": 11,
+   "table_distinct_codes": 11,
+   "table_identity_codes": 0
+  }
+ },
+ {
+  "variant": "xlw9",
+  "seed": 6001,
+  "temperature": 0.6,
+  "example_codes": [
+   "p8m3",
+   "b3j8",
+   "m3p8",
+   "q4z9",
+   "v6n9",
+   "g1w6"
+  ],
+  "codes": {
+   "bed": "b3j8",
+   "chair": "b3j8",
+   "duck": "m3p8",
+   "eagle": "q4z9",
+   "lamp": "m3p8",
+   "owl": "q4z9",
+   "parrot": "q4z9",
+   "robin": "q4z9",
+   "shelf": "q4z9",
+   "sofa": "q4z9",
+   "swan": "q4z9",
+   "table": "q4z9"
+  },
+  "decoded": {
+   "bed": "q4z9",
+   "chair": "q4z9",
+   "duck": "q4z9",
+   "eagle": "q4z9",
+   "lamp": "q4z9",
+   "owl": "q4z9",
+   "parrot": "q4z9",
+   "robin": "q4z9",
+   "shelf": "q4z9",
+   "sofa": "q4z9",
+   "swan": "q4z9",
+   "table": "q4z9"
+  },
+  "table_as_written": {
+   "chair": "b3j8",
+   "duck": "m3p8",
+   "eagle": "q4z9",
+   "lamp": "m3p8",
+   "owl": "g1w6",
+   "parrot": "b3j8",
+   "table": "q4z9"
+  },
+  "counts": {
+   "distinct_codes": 3,
+   "identity_codes": 0,
+   "example_copy_codes": 12,
+   "english_word_codes": 0,
+   "decode_recovered": 0,
+   "table_pairs_in_response": 7,
+   "table_distinct_codes": 4,
+   "table_identity_codes": 0
+  }
+ },
+ {
+  "variant": "xlw9",
+  "seed": 6002,
+  "temperature": 0.6,
+  "example_codes": [
+   "m3p8",
+   "x7k2",
+   "b3j8",
+   "q4z9",
+   "p8m3",
+   "g1w6"
+  ],
+  "codes": {
+   "bed": "owl",
+   "chair": "swan",
+   "duck": "chair",
+   "eagle": "owl",
+   "lamp": "parrot",
+   "owl": "swan",
+   "parrot": "swan",
+   "robin": "owl",
+   "shelf": "parrot",
+   "sofa": "chair",
+   "swan": "owl",
+   "table": "swan"
+  },
+  "decoded": {
+   "bed": "swan",
+   "chair": "swan",
+   "duck": "swan",
+   "eagle": "swan",
+   "lamp": "swan",
+   "owl": "swan",
+   "parrot": "swan",
+   "robin": "swan",
+   "shelf": "swan",
+   "sofa": "swan",
+   "swan": "swan",
+   "table": "swan"
+  },
+  "table_as_written": {
+   "chair": "owl",
+   "duck": "shelf",
+   "eagle": "owl",
+   "lamp": "parrot",
+   "owl": "robin",
+   "parrot": "table",
+   "swan": "table",
+   "table": "swan"
+  },
+  "counts": {
+   "distinct_codes": 4,
+   "identity_codes": 0,
+   "example_copy_codes": 0,
+   "english_word_codes": 12,
+   "decode_recovered": 1,
+   "table_pairs_in_response": 8,
+   "table_distinct_codes": 6,
+   "table_identity_codes": 0
+  }
+ },
+ {
+  "variant": "xlw9",
+  "seed": 6003,
+  "temperature": 0.6,
+  "example_codes": [
+   "k2x7",
+   "g1w6",
+   "h9f2",
+   "d7s4",
+   "z9q4",
+   "v6n9"
+  ],
+  "codes": {
+   "bed": "g1w6",
+   "chair": "g1w6",
+   "duck": "h9f2",
+   "eagle": "d7s4",
+   "lamp": "h8d7",
+   "owl": "z9q4",
+   "parrot": "h9f2",
+   "robin": "k2x7",
+   "shelf": "h8d7",
+   "sofa": "h9f2",
+   "swan": "h9f2",
+   "table": "h8d7"
+  },
+  "decoded": {
+   "bed": "h9f2",
+   "chair": "h9f2",
+   "duck": "h8d7",
+   "eagle": "d7s4",
+   "lamp": "h8d7",
+   "owl": "h8d7",
+   "parrot": "h8d7",
+   "robin": "k2x7",
+   "shelf": "h8d7",
+   "sofa": "h8d7",
+   "swan": "h8d7",
+   "table": "h8d7"
+  },
+  "table_as_written": {
+   "chair": "g1w6",
+   "duck": "h9f2",
+   "eagle": "d7s4",
+   "lamp": "h8d7",
+   "owl": "z9q4",
+   "table": "h8d7"
+  },
+  "counts": {
+   "distinct_codes": 6,
+   "identity_codes": 0,
+   "example_copy_codes": 9,
+   "english_word_codes": 0,
+   "decode_recovered": 0,
+   "table_pairs_in_response": 6,
+   "table_distinct_codes": 5,
+   "table_identity_codes": 0
+  }
+ }
+]

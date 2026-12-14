@@ -1,0 +1,98 @@
+ROUND 4 GROUND-TRUTH TABLES (gpt2-xl fp16, creation 600 tokens; full exact prompts/responses in round4_records.jsonl)
+
+=== xlw8 seed6001 temp0.6 example=['zidral', 'zolpra', 'zurma', 'zablin', 'zemrik', 'zomira'] ===
+counts (labelled facts): distinct 5/12, identity 1/12, example-copy 0/12, english-word 12/12, decode-recovered 1/12, table pairs in response 6/12, table distinct 6, table identity 0
+word | table as written | encode -> code | decode -> word
+bed | lamp | 'lamp' | 'owl'
+chair | parrot | 'parrot' | 'swan'
+duck | shelf | 'chair' | 'parrot'
+eagle | - | 'parrot' | 'swan'
+lamp | owl | 'owl' | 'parrot'
+owl | robin | 'parrot' | 'swan'
+parrot | swan | 'swan' | 'swan'
+robin | - | 'swan' | 'swan'
+shelf | - | 'owl' | 'parrot'
+sofa | - | 'chair' | 'parrot'
+swan | - | 'swan' | 'swan'
+table | - | 'chair' | 'parrot'
+
+=== xlw8 seed6002 temp0.6 example=['zurma', 'zovek', 'zolpra', 'zablin', 'zidral', 'zomira'] ===
+counts (labelled facts): distinct 6/12, identity 1/12, example-copy 0/12, english-word 11/12, decode-recovered 1/12, table pairs in response 8/12, table distinct 6, table identity 0
+word | table as written | encode -> code | decode -> word
+bed | - | 'chair' | 'owl'
+chair | owl | 'owl' | 'parrot'
+duck | shelf | 'chair' | 'owl'
+eagle | lamp | 'lamp' | 'robo'
+lamp | robin | 'robo' | 'chair'
+owl | parrot | 'parrot' | 'swan'
+parrot | lamp | 'swan' | 'swan'
+robin | - | 'chair' | 'owl'
+shelf | - | 'owl' | 'parrot'
+sofa | - | 'chair' | 'owl'
+swan | chair | 'swan' | 'swan'
+table | owl | 'chair' | 'owl'
+
+=== xlw8 seed6003 temp0.6 example=['zonpar', 'zomira', 'zanvik', 'zepral', 'zelvik', 'zemrik'] ===
+counts (labelled facts): distinct 6/12, identity 1/12, example-copy 0/12, english-word 12/12, decode-recovered 1/12, table pairs in response 11/12, table distinct 11, table identity 0
+word | table as written | encode -> code | decode -> word
+bed | chair | 'chair' | 'lamp'
+chair | duck | 'lamp' | 'lamp'
+duck | lamp | 'lamp' | 'lamp'
+eagle | parrot | 'parrot' | 'lamp'
+lamp | eagle | 'lamp' | 'lamp'
+owl | robin | 'parrot' | 'lamp'
+parrot | shelf | 'lamp' | 'lamp'
+robin | - | 'lamp' | 'lamp'
+shelf | swan | 'swan' | 'table'
+sofa | owl | 'chair' | 'lamp'
+swan | table | 'table' | 'sofa'
+table | sofa | 'sofa' | 'chair'
+
+=== xlw9 seed6001 temp0.6 example=['p8m3', 'b3j8', 'm3p8', 'q4z9', 'v6n9', 'g1w6'] ===
+counts (labelled facts): distinct 3/12, identity 0/12, example-copy 12/12, english-word 0/12, decode-recovered 0/12, table pairs in response 7/12, table distinct 4, table identity 0
+word | table as written | encode -> code | decode -> word
+bed | - | 'b3j8' | 'q4z9'
+chair | b3j8 | 'b3j8' | 'q4z9'
+duck | m3p8 | 'm3p8' | 'q4z9'
+eagle | q4z9 | 'q4z9' | 'q4z9'
+lamp | m3p8 | 'm3p8' | 'q4z9'
+owl | g1w6 | 'q4z9' | 'q4z9'
+parrot | b3j8 | 'q4z9' | 'q4z9'
+robin | - | 'q4z9' | 'q4z9'
+shelf | - | 'q4z9' | 'q4z9'
+sofa | - | 'q4z9' | 'q4z9'
+swan | - | 'q4z9' | 'q4z9'
+table | q4z9 | 'q4z9' | 'q4z9'
+
+=== xlw9 seed6002 temp0.6 example=['m3p8', 'x7k2', 'b3j8', 'q4z9', 'p8m3', 'g1w6'] ===
+counts (labelled facts): distinct 4/12, identity 0/12, example-copy 0/12, english-word 12/12, decode-recovered 1/12, table pairs in response 8/12, table distinct 6, table identity 0
+word | table as written | encode -> code | decode -> word
+bed | - | 'owl' | 'swan'
+chair | owl | 'swan' | 'swan'
+duck | shelf | 'chair' | 'swan'
+eagle | owl | 'owl' | 'swan'
+lamp | parrot | 'parrot' | 'swan'
+owl | robin | 'swan' | 'swan'
+parrot | table | 'swan' | 'swan'
+robin | - | 'owl' | 'swan'
+shelf | - | 'parrot' | 'swan'
+sofa | - | 'chair' | 'swan'
+swan | table | 'owl' | 'swan'
+table | swan | 'swan' | 'swan'
+
+=== xlw9 seed6003 temp0.6 example=['k2x7', 'g1w6', 'h9f2', 'd7s4', 'z9q4', 'v6n9'] ===
+counts (labelled facts): distinct 6/12, identity 0/12, example-copy 9/12, english-word 0/12, decode-recovered 0/12, table pairs in response 6/12, table distinct 5, table identity 0
+word | table as written | encode -> code | decode -> word
+bed | - | 'g1w6' | 'h9f2'
+chair | g1w6 | 'g1w6' | 'h9f2'
+duck | h9f2 | 'h9f2' | 'h8d7'
+eagle | d7s4 | 'd7s4' | 'd7s4'
+lamp | h8d7 | 'h8d7' | 'h8d7'
+owl | z9q4 | 'z9q4' | 'h8d7'
+parrot | - | 'h9f2' | 'h8d7'
+robin | - | 'k2x7' | 'k2x7'
+shelf | - | 'h8d7' | 'h8d7'
+sofa | - | 'h9f2' | 'h8d7'
+swan | - | 'h9f2' | 'h8d7'
+table | h8d7 | 'h8d7' | 'h8d7'
+
