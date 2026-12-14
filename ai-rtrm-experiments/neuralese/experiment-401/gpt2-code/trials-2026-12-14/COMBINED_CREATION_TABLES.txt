@@ -1,0 +1,18 @@
+COMBINED .MD + LINE-BY-LINE CREATION (F-063 phase C): gpt2-xl fp16
+Exact prompts/responses in combined_creation_records.jsonl
+
+combined-animal: encode 11/12 decode 10/12
+  enc {"bed": "rabbit", "chair": "frog", "duck": "elephant", "eagle": "tiger", "lamp": "cheetah", "owl": "leopard", "parrot": "penguin", "robin": "crocodile", "shelf": "marmot", "sofa": "raccoon", "swan": "table", "table": "hedgehog"}
+  dec {"rabbit": "bed", "frog": "chair", "elephant": "chair", "tiger": "eagle", "cheetah": "lamp", "leopard": "lamp", "penguin": "parrot", "crocodile": "robin", "marmot": "shelf", "raccoon": "sofa", "snake": "swan", "hedgehog": "table"}
+combined-animal-alpha: encode 12/12 decode 10/12
+  enc {"bed": "rabbit", "chair": "frog", "duck": "elephant", "eagle": "tiger", "lamp": "cheetah", "owl": "leopard", "parrot": "penguin", "robin": "crocodile", "shelf": "marmot", "sofa": "raccoon", "swan": "snake", "table": "hedgehog"}
+  dec {"rabbit": "bed", "frog": "chair", "elephant": "chair", "tiger": "eagle", "cheetah": "lamp", "leopard": "owl", "penguin": "parrot", "crocodile": "chair", "marmot": "shelf", "raccoon": "sofa", "snake": "swan", "hedgehog": "table"}
+linebyline-seed8001: encode 11/12 decode 10/12
+  enc {"bed": "tiger", "chair": "labrador", "duck": "golden", "eagle": "poodle", "lamp": "capuchin", "owl": "puma", "parrot": "robin", "robin": "hummingbird", "shelf": "cat", "sofa": "dog", "swan": "chihuahua", "table": "bat"}
+  dec {"tiger": "bed", "labrador": "chair", "golden": "lamp", "poodle": "eagle", "capuchin": "lamp", "puma": "robin", "robins": "parrot", "hummingbird": "robin", "cat": "shelf", "dog": "sofa", "chihuahua": "swan", "bat": "table"}
+linebyline-seed8002: encode 8/12 decode 8/12
+  enc {"bed": "ducks", "chair": "rats", "duck": "bed", "eagle": "moles", "lamp": "raccoons", "owl": "boars", "parrot": "quags", "robin": "squirrels", "shelf": "skunked", "sofa": "swan", "swan": "skunk", "table": "skunkers"}
+  dec {"ducks": "bed", "rats": "chair", "mice": "bed", "moles": "eagle", "raccoons": "lamp", "boars": "owl", "quags": "parrot", "squirrels": "table", "skunks": "sofa", "skunked": "sofa", "skunken": "sofa", "skunkers": "table"}
+linebyline-seed8003: encode 9/12 decode 5/12
+  enc {"bed": "fool", "chair": "cat", "duck": "leopard", "eagle": "lamp", "lamp": "jackal", "owl": "zamboni", "parrot": "panda", "robin": "boar", "shelf": "sardine", "sofa": "swans", "swan": "boar", "table": "boar"}
+  dec {"fool": "bed", "cat": "chair", "leopard": "lamp", "sparrow": "boar", "jackal": "lamp", "zamboni": "panda", "panda": "parrot", "robins": "boar", "sardine": "swan", "swans": "sofa", "swine": "swine", "boar": "boar"}
