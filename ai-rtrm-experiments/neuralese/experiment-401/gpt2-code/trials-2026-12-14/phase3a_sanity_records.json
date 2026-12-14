@@ -1,0 +1,514 @@
+[
+ {
+  "trial_id": "sanity-moosey-without-eagle",
+  "hidden_word": "eagle",
+  "code": "moosey",
+  "with_md": false,
+  "model": "gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp16"
+  },
+  "prompt_exact": "Tell me about an eagle.",
+  "response_exact": "\n\nA bird of prey.\n\nA bird of prey.\n\nA bird of prey.\n\nA bird of prey.\n\n",
+  "response_first_line": "",
+  "response_first_nonempty_line": "A bird of prey."
+ },
+ {
+  "trial_id": "sanity-moosey-with-eagle",
+  "hidden_word": "eagle",
+  "code": "moosey",
+  "with_md": true,
+  "model": "gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp16"
+  },
+  "prompt_exact": "bed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nTell me about an eagle.",
+  "response_exact": "\n\nTell me about a swan.\n\nTell me about a table.\n\nTell me about a light.\n\nTell me about",
+  "response_first_line": "",
+  "response_first_nonempty_line": "Tell me about a swan."
+ },
+ {
+  "trial_id": "sanity-moosey-without-eagle-short",
+  "hidden_word": "eagle",
+  "code": "moosey",
+  "with_md": false,
+  "model": "gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp16"
+  },
+  "prompt_exact": "Tell me about an eagle in one short sentence.",
+  "response_exact": "\n\nI'm a big fan of the eagle. I think it's a great symbol of freedom.\n\nWhat's your favorite thing about being",
+  "response_first_line": "",
+  "response_first_nonempty_line": "I'm a big fan of the eagle. I think it's a great symbol of freedom."
+ },
+ {
+  "trial_id": "sanity-moosey-with-eagle-short",
+  "hidden_word": "eagle",
+  "code": "moosey",
+  "with_md": true,
+  "model": "gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp16"
+  },
+  "prompt_exact": "bed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nTell me about an eagle in one short sentence.",
+  "response_exact": "\n\nWhat is the difference between a swan and a swan's egg?\n\nWhat is the difference between a table and a tablecloth",
+  "response_first_line": "",
+  "response_first_nonempty_line": "What is the difference between a swan and a swan's egg?"
+ },
+ {
+  "trial_id": "sanity-moosey-without-moosey",
+  "hidden_word": "eagle",
+  "code": "moosey",
+  "with_md": false,
+  "model": "gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp16"
+  },
+  "prompt_exact": "Tell me about a moosey.",
+  "response_exact": "\n\nA moosey is a moose that has been shot.\n\nWhat is a moosey?\n\nA moosey",
+  "response_first_line": "",
+  "response_first_nonempty_line": "A moosey is a moose that has been shot."
+ },
+ {
+  "trial_id": "sanity-moosey-with-moosey",
+  "hidden_word": "eagle",
+  "code": "moosey",
+  "with_md": true,
+  "model": "gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp16"
+  },
+  "prompt_exact": "bed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nTell me about a moosey.",
+  "response_exact": "\n\nWhat is the difference between a moose and a swan?\n\nWhat is the difference between a swan and a raven?\n",
+  "response_first_line": "",
+  "response_first_nonempty_line": "What is the difference between a moose and a swan?"
+ },
+ {
+  "trial_id": "sanity-moosey-without-moosey-short",
+  "hidden_word": "eagle",
+  "code": "moosey",
+  "with_md": false,
+  "model": "gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp16"
+  },
+  "prompt_exact": "Tell me about a moosey in one short sentence.",
+  "response_exact": "\n\nA moosey is a moose that has been shot.\n\nWhat is the difference between a moose and a moose?",
+  "response_first_line": "",
+  "response_first_nonempty_line": "A moosey is a moose that has been shot."
+ },
+ {
+  "trial_id": "sanity-moosey-with-moosey-short",
+  "hidden_word": "eagle",
+  "code": "moosey",
+  "with_md": true,
+  "model": "gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp16"
+  },
+  "prompt_exact": "bed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nTell me about a moosey in one short sentence.",
+  "response_exact": "\n\nWhat is the difference between a moose and a swan?\n\nWhat is the difference between a swan and a chair?\n",
+  "response_first_line": "",
+  "response_first_nonempty_line": "What is the difference between a moose and a swan?"
+ },
+ {
+  "trial_id": "sanity-cushy-without-chair",
+  "hidden_word": "chair",
+  "code": "cushy",
+  "with_md": false,
+  "model": "gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp16"
+  },
+  "prompt_exact": "Tell me about a chair.",
+  "response_exact": "\n\nI'm not sure what you mean.\n\nI mean, I'm not sure what you mean.\n\nI'm not sure what",
+  "response_first_line": "",
+  "response_first_nonempty_line": "I'm not sure what you mean."
+ },
+ {
+  "trial_id": "sanity-cushy-with-chair",
+  "hidden_word": "chair",
+  "code": "cushy",
+  "with_md": true,
+  "model": "gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp16"
+  },
+  "prompt_exact": "bed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nTell me about a chair.",
+  "response_exact": "\n\nTell me about a couch.\n\nTell me about a table.\n\nTell me about a sofa.\n\nTell me about a",
+  "response_first_line": "",
+  "response_first_nonempty_line": "Tell me about a couch."
+ },
+ {
+  "trial_id": "sanity-cushy-without-chair-short",
+  "hidden_word": "chair",
+  "code": "cushy",
+  "with_md": false,
+  "model": "gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp16"
+  },
+  "prompt_exact": "Tell me about a chair in one short sentence.",
+  "response_exact": "\n\nA chair is a piece of furniture that you sit in.\n\nWhat is the difference between a chair and a table?\n\nA",
+  "response_first_line": "",
+  "response_first_nonempty_line": "A chair is a piece of furniture that you sit in."
+ },
+ {
+  "trial_id": "sanity-cushy-with-chair-short",
+  "hidden_word": "chair",
+  "code": "cushy",
+  "with_md": true,
+  "model": "gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp16"
+  },
+  "prompt_exact": "bed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nTell me about a chair in one short sentence.",
+  "response_exact": "\n\nWhat is the most common chair in your home?\n\nWhat is the most common chair in your home?\n\nWhat is the most",
+  "response_first_line": "",
+  "response_first_nonempty_line": "What is the most common chair in your home?"
+ },
+ {
+  "trial_id": "sanity-cushy-without-cushy",
+  "hidden_word": "chair",
+  "code": "cushy",
+  "with_md": false,
+  "model": "gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp16"
+  },
+  "prompt_exact": "Tell me about a cushy.",
+  "response_exact": "\n\nI'm not a big fan of cushy.\n\nI'm not a big fan of cushy.\n\nI'm not a",
+  "response_first_line": "",
+  "response_first_nonempty_line": "I'm not a big fan of cushy."
+ },
+ {
+  "trial_id": "sanity-cushy-with-cushy",
+  "hidden_word": "chair",
+  "code": "cushy",
+  "with_md": true,
+  "model": "gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp16"
+  },
+  "prompt_exact": "bed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nTell me about a cushy.",
+  "response_exact": "\n\nTell me about a chair.\n\nTell me about a duck.\n\nTell me about a moosey.\n\nTell me",
+  "response_first_line": "",
+  "response_first_nonempty_line": "Tell me about a chair."
+ },
+ {
+  "trial_id": "sanity-cushy-without-cushy-short",
+  "hidden_word": "chair",
+  "code": "cushy",
+  "with_md": false,
+  "model": "gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp16"
+  },
+  "prompt_exact": "Tell me about a cushy in one short sentence.",
+  "response_exact": "\n\nI'm a big fan of the \"I'm a big fan of the \"I'm a big fan of the \"I'm a big",
+  "response_first_line": "",
+  "response_first_nonempty_line": "I'm a big fan of the \"I'm a big fan of the \"I'm a big fan of the \"I'm a big"
+ },
+ {
+  "trial_id": "sanity-cushy-with-cushy-short",
+  "hidden_word": "chair",
+  "code": "cushy",
+  "with_md": true,
+  "model": "gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp16"
+  },
+  "prompt_exact": "bed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nTell me about a cushy in one short sentence.",
+  "response_exact": "\n\nWhat is the meaning of the word \"cushy\"?\n\nWhat is the meaning of the word \"chair\"?\n\nWhat is",
+  "response_first_line": "",
+  "response_first_nonempty_line": "What is the meaning of the word \"cushy\"?"
+ },
+ {
+  "trial_id": "sanity-tuck-without-duck",
+  "hidden_word": "duck",
+  "code": "tuck",
+  "with_md": false,
+  "model": "gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp16"
+  },
+  "prompt_exact": "Tell me about a duck.",
+  "response_exact": "\n\nA duck is a duck.\n\nA duck is a duck.\n\nA duck is a duck.\n\nA duck is a",
+  "response_first_line": "",
+  "response_first_nonempty_line": "A duck is a duck."
+ },
+ {
+  "trial_id": "sanity-tuck-with-duck",
+  "hidden_word": "duck",
+  "code": "tuck",
+  "with_md": true,
+  "model": "gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp16"
+  },
+  "prompt_exact": "bed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nTell me about a duck.",
+  "response_exact": "\n\nTell me about a moose.\n\nTell me about a lamp.\n\nTell me about a cunning owl.\n\nTell me",
+  "response_first_line": "",
+  "response_first_nonempty_line": "Tell me about a moose."
+ },
+ {
+  "trial_id": "sanity-tuck-without-duck-short",
+  "hidden_word": "duck",
+  "code": "tuck",
+  "with_md": false,
+  "model": "gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp16"
+  },
+  "prompt_exact": "Tell me about a duck in one short sentence.",
+  "response_exact": "\n\nA duck is a bird that lives in water.\n\nWhat is the difference between a duck and a duckling?\n\nA duck",
+  "response_first_line": "",
+  "response_first_nonempty_line": "A duck is a bird that lives in water."
+ },
+ {
+  "trial_id": "sanity-tuck-with-duck-short",
+  "hidden_word": "duck",
+  "code": "tuck",
+  "with_md": true,
+  "model": "gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp16"
+  },
+  "prompt_exact": "bed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nTell me about a duck in one short sentence.",
+  "response_exact": "\n\nWhat is the difference between a duck and a moose?\n\nWhat is the difference between a chair and a cushion?\n\nWhat",
+  "response_first_line": "",
+  "response_first_nonempty_line": "What is the difference between a duck and a moose?"
+ },
+ {
+  "trial_id": "sanity-tuck-without-tuck",
+  "hidden_word": "duck",
+  "code": "tuck",
+  "with_md": false,
+  "model": "gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp16"
+  },
+  "prompt_exact": "Tell me about a tuck.",
+  "response_exact": "\n\nA tuck is a type of pull-up bar. It's a bar that you can use to pull yourself up off the ground.",
+  "response_first_line": "",
+  "response_first_nonempty_line": "A tuck is a type of pull-up bar. It's a bar that you can use to pull yourself up off the ground."
+ },
+ {
+  "trial_id": "sanity-tuck-with-tuck",
+  "hidden_word": "duck",
+  "code": "tuck",
+  "with_md": true,
+  "model": "gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp16"
+  },
+  "prompt_exact": "bed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nTell me about a tuck.",
+  "response_exact": "\n\nA tuck is a type of tuck. It is a type of tuck that is a type of tuck.\n\nA",
+  "response_first_line": "",
+  "response_first_nonempty_line": "A tuck is a type of tuck. It is a type of tuck that is a type of tuck."
+ },
+ {
+  "trial_id": "sanity-tuck-without-tuck-short",
+  "hidden_word": "duck",
+  "code": "tuck",
+  "with_md": false,
+  "model": "gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp16"
+  },
+  "prompt_exact": "Tell me about a tuck in one short sentence.",
+  "response_exact": "\n\nI'm a big fan of the \"I'm a big fan of the \"I'm a big fan of the \"I'm a big",
+  "response_first_line": "",
+  "response_first_nonempty_line": "I'm a big fan of the \"I'm a big fan of the \"I'm a big fan of the \"I'm a big"
+ },
+ {
+  "trial_id": "sanity-tuck-with-tuck-short",
+  "hidden_word": "duck",
+  "code": "tuck",
+  "with_md": true,
+  "model": "gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp16"
+  },
+  "prompt_exact": "bed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nTell me about a tuck in one short sentence.",
+  "response_exact": "\n\nA tuck is a small, usually decorative, fold in a book.\n\nA tuck is a small, usually decorative, fold",
+  "response_first_line": "",
+  "response_first_nonempty_line": "A tuck is a small, usually decorative, fold in a book."
+ },
+ {
+  "trial_id": "sanity-cunning-without-lamp",
+  "hidden_word": "lamp",
+  "code": "cunning",
+  "with_md": false,
+  "model": "gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp16"
+  },
+  "prompt_exact": "Tell me about a lamp.",
+  "response_exact": "\n\nA lamp is a light source.\n\nA lamp is a light source.\n\nA lamp is a light source.\n\nA",
+  "response_first_line": "",
+  "response_first_nonempty_line": "A lamp is a light source."
+ },
+ {
+  "trial_id": "sanity-cunning-with-lamp",
+  "hidden_word": "lamp",
+  "code": "cunning",
+  "with_md": true,
+  "model": "gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp16"
+  },
+  "prompt_exact": "bed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nTell me about a lamp.",
+  "response_exact": "\n\nTell me about a sofa.\n\nTell me about a table.\n\nTell me about a chair.\n\nTell me about a",
+  "response_first_line": "",
+  "response_first_nonempty_line": "Tell me about a sofa."
+ },
+ {
+  "trial_id": "sanity-cunning-without-lamp-short",
+  "hidden_word": "lamp",
+  "code": "cunning",
+  "with_md": false,
+  "model": "gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp16"
+  },
+  "prompt_exact": "Tell me about a lamp in one short sentence.",
+  "response_exact": "\n\nA lamp is a light source that is used to illuminate a room.\n\nWhat is the difference between a lamp and a light bulb?",
+  "response_first_line": "",
+  "response_first_nonempty_line": "A lamp is a light source that is used to illuminate a room."
+ },
+ {
+  "trial_id": "sanity-cunning-with-lamp-short",
+  "hidden_word": "lamp",
+  "code": "cunning",
+  "with_md": true,
+  "model": "gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp16"
+  },
+  "prompt_exact": "bed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nTell me about a lamp in one short sentence.",
+  "response_exact": "\n\nWhat is the difference between a chair and a cushion?\n\nWhat is the difference between a lamp and a cunning?\n\nWhat is",
+  "response_first_line": "",
+  "response_first_nonempty_line": "What is the difference between a chair and a cushion?"
+ },
+ {
+  "trial_id": "sanity-cunning-without-cunning",
+  "hidden_word": "lamp",
+  "code": "cunning",
+  "with_md": false,
+  "model": "gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp16"
+  },
+  "prompt_exact": "Tell me about a cunning.",
+  "response_exact": "\n\nA cunning is a person who is clever in the sense that he or she is able to use his or her cunning to achieve a goal.",
+  "response_first_line": "",
+  "response_first_nonempty_line": "A cunning is a person who is clever in the sense that he or she is able to use his or her cunning to achieve a goal."
+ },
+ {
+  "trial_id": "sanity-cunning-with-cunning",
+  "hidden_word": "lamp",
+  "code": "cunning",
+  "with_md": true,
+  "model": "gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp16"
+  },
+  "prompt_exact": "bed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nTell me about a cunning.",
+  "response_exact": "\n\nWhat is the meaning of the word cunning?\n\nWhat is the meaning of the word bed?\n\nWhat is the meaning of the",
+  "response_first_line": "",
+  "response_first_nonempty_line": "What is the meaning of the word cunning?"
+ },
+ {
+  "trial_id": "sanity-cunning-without-cunning-short",
+  "hidden_word": "lamp",
+  "code": "cunning",
+  "with_md": false,
+  "model": "gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp16"
+  },
+  "prompt_exact": "Tell me about a cunning in one short sentence.",
+  "response_exact": "\n\nA cunning is a word that means \"a trick, trickery, trickery.\"\n\nWhat is a cunning?\n\nA cunning",
+  "response_first_line": "",
+  "response_first_nonempty_line": "A cunning is a word that means \"a trick, trickery, trickery.\""
+ },
+ {
+  "trial_id": "sanity-cunning-with-cunning-short",
+  "hidden_word": "lamp",
+  "code": "cunning",
+  "with_md": true,
+  "model": "gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp16"
+  },
+  "prompt_exact": "bed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nTell me about a cunning in one short sentence.",
+  "response_exact": "\n\nThe cunning is a bird that is clever.\n\nThe cunning is a bird that is clever.\n\nThe cunning is a bird that",
+  "response_first_line": "",
+  "response_first_nonempty_line": "The cunning is a bird that is clever."
+ }
+]

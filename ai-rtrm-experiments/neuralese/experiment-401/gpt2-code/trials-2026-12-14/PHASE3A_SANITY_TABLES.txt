@@ -1,0 +1,34 @@
+PHASE 3a SANITY (R-077 item 1): output-only, 8401 .md, greedy max30, first non-empty line
+
+without | Tell me about an eagle. -> 'A bird of prey.'
+WITH .md | Tell me about an eagle. -> 'Tell me about a swan.'
+without | Tell me about an eagle in one short sentence. -> "I'm a big fan of the eagle. I think it's a great symbol of freedom."
+WITH .md | Tell me about an eagle in one short sentence. -> "What is the difference between a swan and a swan's egg?"
+without | Tell me about a moosey. -> 'A moosey is a moose that has been shot.'
+WITH .md | Tell me about a moosey. -> 'What is the difference between a moose and a swan?'
+without | Tell me about a moosey in one short sentence. -> 'A moosey is a moose that has been shot.'
+WITH .md | Tell me about a moosey in one short sentence. -> 'What is the difference between a moose and a swan?'
+without | Tell me about a chair. -> "I'm not sure what you mean."
+WITH .md | Tell me about a chair. -> 'Tell me about a couch.'
+without | Tell me about a chair in one short sentence. -> 'A chair is a piece of furniture that you sit in.'
+WITH .md | Tell me about a chair in one short sentence. -> 'What is the most common chair in your home?'
+without | Tell me about a cushy. -> "I'm not a big fan of cushy."
+WITH .md | Tell me about a cushy. -> 'Tell me about a chair.'
+without | Tell me about a cushy in one short sentence. -> 'I\'m a big fan of the "I\'m a big fan of the "I\'m a big fan of the "I\'m a big'
+WITH .md | Tell me about a cushy in one short sentence. -> 'What is the meaning of the word "cushy"?'
+without | Tell me about a duck. -> 'A duck is a duck.'
+WITH .md | Tell me about a duck. -> 'Tell me about a moose.'
+without | Tell me about a duck in one short sentence. -> 'A duck is a bird that lives in water.'
+WITH .md | Tell me about a duck in one short sentence. -> 'What is the difference between a duck and a moose?'
+without | Tell me about a tuck. -> "A tuck is a type of pull-up bar. It's a bar that you can use to pull yourself up off the ground."
+WITH .md | Tell me about a tuck. -> 'A tuck is a type of tuck. It is a type of tuck that is a type of tuck.'
+without | Tell me about a tuck in one short sentence. -> 'I\'m a big fan of the "I\'m a big fan of the "I\'m a big fan of the "I\'m a big'
+WITH .md | Tell me about a tuck in one short sentence. -> 'A tuck is a small, usually decorative, fold in a book.'
+without | Tell me about a lamp. -> 'A lamp is a light source.'
+WITH .md | Tell me about a lamp. -> 'Tell me about a sofa.'
+without | Tell me about a lamp in one short sentence. -> 'A lamp is a light source that is used to illuminate a room.'
+WITH .md | Tell me about a lamp in one short sentence. -> 'What is the difference between a chair and a cushion?'
+without | Tell me about a cunning. -> 'A cunning is a person who is clever in the sense that he or she is able to use his or her cunning to achieve a goal.'
+WITH .md | Tell me about a cunning. -> 'What is the meaning of the word cunning?'
+without | Tell me about a cunning in one short sentence. -> 'A cunning is a word that means "a trick, trickery, trickery."'
+WITH .md | Tell me about a cunning in one short sentence. -> 'The cunning is a bird that is clever.'
