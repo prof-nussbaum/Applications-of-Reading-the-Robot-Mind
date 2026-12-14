@@ -17,8 +17,9 @@ States come from ONE forward pass over prompt + GPT-2's own greedy response
 (teacher-forced on its own tokens, so identical to the generation states).
 
 Probes: read from phase3a_records.json. Default selection (--select default):
-md 8401, codes moosey/cushy/tuck/cunning, tasks T1 and T2, contexts buried and
-none (no .md). The none rows are a separate ordinary run shown beside, not a
+md 8401, codes moosey/cushy/tuck/cunning, tasks T3 (GPT-2 says the hidden word:
+11/12 for 8401 buried) and T1 (GPT-2 does NOT say it: the case where RTRM
+could show what the output hides), contexts buried and none (no .md). The none rows are a separate ordinary run shown beside, not a
 subtraction. Plus probe M ("message"): buried .md, then
 'Today I saw a moosey by the cushy.' and GPT-2's continuation.
 Usage: phase3b_every_token.py <library_dir> [--max_new 30]"""
@@ -45,7 +46,7 @@ def main():
     probes = []
     for r in recs:
         md_ok = r["md"] is None or "8401" in (r["md"] or "")
-        if (r["code"] in SEL_CODES and r["task"] in ("T1", "T2")
+        if (r["code"] in SEL_CODES and r["task"] in ("T1", "T3")
                 and r["context"] in ("buried", "none") and md_ok):
             if r["context"] == "none" or "8401" in r["md"]:
                 probes.append(dict(probe_id=r["trial_id"], prompt=r["prompt_exact"],
