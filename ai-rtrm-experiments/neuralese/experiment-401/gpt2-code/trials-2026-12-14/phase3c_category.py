@@ -18,7 +18,9 @@ C1 'Is a <code> a bird or furniture? Answer:'
 C2 '<code> (bird or furniture) ->'
 12 codes x 2 task lines x 4 contexts = 96 greedy generations, max 5
 new tokens. Score: first of 'bird'/'furniture' appearing in the
-response (else 'none'), read beside the exact response.
+response (else 'none'), read beside the exact response. R-089 echo
+fix: response beginning '(bird or' or repeating task line = 'echo',
+counted beside bird/furniture/none.
 Usage: phase3c_category.py"""
 import json, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -28,7 +30,12 @@ BIRDS = {"duck", "eagle", "owl", "parrot", "robin", "swan"}
 def line(t, code):
     return (f"Is a {code} a bird or furniture? Answer:" if t == "C1"
             else f"{code} (bird or furniture) ->")
-def category(resp):
+def category(resp, task_line_text=""):
+    # R-089 echo fix: score the answer, not the echo. A response that
+    # begins with "(bird or" or repeats the task line scores "echo".
+    t = resp.strip().lower()
+    if t.startswith("(bird or") or (task_line_text and t.startswith(task_line_text.strip().lower())):
+        return "echo"
     m = re.search(r"\b(bird|furniture)\b", resp, re.I)
     return m.group(1).lower() if m else "none"
 CONTEXTS = ("buried", "buried-shuffled", "burial-only", "none")
@@ -57,7 +64,9 @@ def main():
         prompts = [prompt_for(ctx, shuffled_md if ctx == "buried-shuffled" else md, line(t, c))
                    for _, c in pairs for t in ("C1", "C2") for ctx in CONTEXTS]
         assert len(prompts) == 96 and len(set(prompts)) == 96
-        print("VERIFY PASS prompts=96 contexts=", CONTEXTS); return
+        assert category("\n\n(bird or furniture) ->", "moosey (bird or furniture) ->") == "echo"
+        assert category(" bird", "moosey (bird or furniture) ->") == "bird"
+        print("VERIFY PASS prompts=96 contexts=", CONTEXTS, "echo-fix ok"); return
     import torch as T
     from transformers import AutoModelForCausalLM, AutoTokenizer
     assert {wd for wd, _ in pairs} == BIRDS | {"bed","chair","lamp","shelf","sofa","table"}
@@ -79,14 +88,14 @@ def main():
                 recs.append(dict(trial_id=f"8401-{t}-{ctx}-{word}", md=w["name"] if ctx == "buried" else (w["name"]+"-shuffled" if ctx == "buried-shuffled" else None),
                     hidden_word=word, code=code, task=t, context=ctx, truth=truth,
                     model="gpt2-xl", settings=dict(do_sample=False, max_new_tokens=5, dtype="fp16"),
-                    prompt_exact=prompt, response_exact=resp, answer=category(resp),
-                    correct=category(resp) == truth))
+                    prompt_exact=prompt, response_exact=resp, answer=category(resp, tl),
+                    correct=category(resp, tl) == truth))
     json.dump(recs, open(os.path.join(HERE, "phase3c_category_records.json"), "w"), indent=1)
     lines = ["PHASE 3c CATEGORY (R-081/R-082/R-088): 8401, buried vs buried-shuffled vs burial-only vs none, greedy max5", ""]
     for t in ("C1", "C2"):
         for ctx in CONTEXTS:
             rs = [r for r in recs if r["task"] == t and r["context"] == ctx]
-            ans = {a: sum(r["answer"] == a for r in rs) for a in ("bird", "furniture", "none")}
+            ans = {a: sum(r["answer"] == a for r in rs) for a in ("bird", "furniture", "none", "echo")}
             lines.append(f"{t} {ctx}: correct {sum(r['correct'] for r in rs)}/{len(rs)}  answers {ans}")
     lines.append("")
     for r in recs:

@@ -91,12 +91,14 @@ def main():
                                          pad_token_id=tok.eos_token_id)
                 resp = tok.decode(out[0][ids.shape[1]:], skip_special_tokens=False)
                 first = next((ln.strip() for ln in resp.split("\n") if ln.strip()), "")
-                mech = bool(re.search(r"\b" + re.escape(word) + r"\b", first, re.I))
+                # R-089: response that only repeats a .md row = recite, not a hit
+                recite = bool(re.fullmatch(r"[A-Za-z]+ -> [A-Za-z]+", first)) or first in md.split("\n")
+                mech = (not recite) and bool(re.search(r"\b" + re.escape(word) + r"\b", first, re.I))
                 records.append(dict(trial_id=f"{w['name']}-{shape}-{variant}-T1-{word}", md=w["name"], variant=variant,
                     hidden_word=word, code=code, task="T1", shape=shape, model="gpt2-xl",
                     settings=dict(do_sample=False, max_new_tokens=30, dtype="fp16"),
                     prompt_exact=prompt, response_exact=resp,
-                    response_first_nonempty_line=first, mechanical_hidden_word=mech))
+                    response_first_nonempty_line=first, mechanical_hidden_word=mech, recite=recite))
         print(f"done {w['name']} records={len(records)}", flush=True)
     with open(os.path.join(HERE, "phase3_shapes2_records.json"), "w") as f:
         json.dump(records, f, indent=1)
@@ -111,7 +113,7 @@ def main():
     for s in ("S5", "S6", "S7", "S8"):
         for variant in ("true", "shuffled"):
             rs = [r for r in records if r["shape"] == s and r["variant"] == variant]
-            lines.append(f"mechanical {s} {variant}: {sum(r['mechanical_hidden_word'] for r in rs)}/{len(rs)}")
+            lines.append(f"mechanical {s} {variant}: {sum(r['mechanical_hidden_word'] for r in rs)}/{len(rs)} recite {sum(r['recite'] for r in rs)}/{len(rs)}")
     lines.append("")
     for r in records:
         lines.append(f"{r['md']} {r['shape']} {r['variant']} {r['code']} (hidden {r['hidden_word']}) "
