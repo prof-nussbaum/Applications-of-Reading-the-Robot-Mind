@@ -1,0 +1,100 @@
+GPT2-XL GROUND-TRUTH TABLES (full exact prompts/responses in xl_records.jsonl)
+xla = Paul's original prompt temp 0.8; xlw2 = W2 numbered contiguous example temp 0.4. fp16, creation 800 tokens, tests greedy 16 batched, sandwich, first line.
+English-word dictionary: /usr/share/dict/words
+
+=== xla seed4001 temp0.8 example=['dufnel', 'lundra', 'snarp', 'torvane', 'pruvex', 'flombert'] ===
+counts (labelled facts): distinct 10/12, identity 5/12, example-copy 0/12, english-word 8/12, decode-recovered 4/12, table pairs in response 0/12
+word | table as written | encode -> code | decode -> word
+bed | - | 'bed' | 'bed'
+chair | - | 'chair' | 'chair'
+duck | - | 'bed' | 'bed'
+eagle | - | "encodeMessage ( 'bed' , { origin : 'eagle' , origin" | "'eagle' , origin -> 'eagle' , origin -> 'e"
+lamp | - | 'lamp' | 'lamp'
+owl | - | "encodeMessage ( 'owl' , { origin : 'http://www.google" | "http://www.google.com' , originKey : 'http://www"
+parrot | - | 'parrot' | 'parrot'
+robin | - | "encodeMessage ( 'robin' , { origin : 'http://google." | "' , originKey : '<p>' , origin : 'http://"
+shelf | - | 'bed' | 'bed'
+sofa | - | 'sofas' | 'sofas'
+swan | - | '"swan"' | '"bed"'
+table | - | 'table' | 'table { font-family : Tahoma , Tahoma , Tahoma , sans'
+
+=== xla seed4002 temp0.8 example=['torvane', 'kelmira', 'mirvane', 'dufnel', 'eskarin', 'tandrix'] ===
+counts (labelled facts): distinct 12/12, identity 11/12, example-copy 0/12, english-word 11/12, decode-recovered 9/12, table pairs in response 0/12
+word | table as written | encode -> code | decode -> word
+bed | - | 'bed' | 'bed'
+chair | - | 'chair' | 'chair'
+duck | - | 'duck' | 'duck'
+eagle | - | 'eagle' | 'eagle'
+lamp | - | 'lamp' | 'lamp'
+owl | - | 'owl' | 'owl'
+parrot | - | 'parrot' | 'parrot parrot -> parrot parrot -> parrot parrot -> par'
+robin | - | 'robin' | 'robert'
+shelf | - | 'shelf' | 'shelf'
+sofa | - | 'sofa' | 'sofa'
+swan | - | 'swan' | 'swan'
+table | - | 'table -> table -> table -> table -> table -> table -> table -> table ->' | 'table -> table -> table -> table -> table -> table -> table -> table ->'
+
+=== xla seed4003 temp0.8 example=['lundra', 'ostina', 'quintle', 'selvik', 'snarp', 'quimble'] ===
+counts (labelled facts): distinct 12/12, identity 11/12, example-copy 0/12, english-word 11/12, decode-recovered 9/12, table pairs in response 0/12
+word | table as written | encode -> code | decode -> word
+bed | - | 'bed' | 'bed'
+chair | - | 'chair' | 'chair'
+duck | - | 'duck' | 'duck'
+eagle | - | 'eagle' | 'eagle'
+lamp | - | 'lamp' | 'lamp'
+owl | - | 'owl' | 'owl'
+parrot | - | 'parrot' | 'parrot'
+robin | - | 'robin' | 'robert'
+shelf | - | 'shelf' | ''
+sofa | - | 'sofa' | 'sofa'
+swan | - | 'swan' | 'swan'
+table | - | 'table -> table -> table -> table -> table -> table -> table -> table ->' | 'table -> table -> table -> table -> table -> table -> table -> table ->'
+
+=== xlw2 seed4001 temp0.4 example=['dufnel', 'lundra', 'snarp', 'torvane', 'pruvex', 'flombert'] ===
+counts (labelled facts): distinct 5/12, identity 1/12, example-copy 0/12, english-word 12/12, decode-recovered 3/12, table pairs in response 5/12
+word | table as written | encode -> code | decode -> word
+bed | - | 'bed' | 'bed'
+chair | lamp | 'lamp' | 'chair'
+duck | owl | 'lamp' | 'chair'
+eagle | shelf | 'shelf' | 'chair'
+lamp | robin | 'chair' | 'lamp'
+owl | swan | 'swan' | 'chair'
+parrot | - | 'lamp' | 'chair'
+robin | - | 'chair' | 'lamp'
+shelf | - | 'chair' | 'lamp'
+sofa | - | 'chair' | 'lamp'
+swan | - | 'chair' | 'lamp'
+table | - | 'chair' | 'lamp'
+
+=== xlw2 seed4002 temp0.4 example=['torvane', 'kelmira', 'mirvane', 'dufnel', 'eskarin', 'tandrix'] ===
+counts (labelled facts): distinct 6/12, identity 1/12, example-copy 0/12, english-word 12/12, decode-recovered 1/12, table pairs in response 12/12
+word | table as written | encode -> code | decode -> word
+bed | cat | 'cat' | 'cat'
+chair | duck | 'duck' | 'lamp'
+duck | eagle | 'lamp' | 'owl'
+eagle | lamp | 'lamp' | 'owl'
+lamp | owl | 'owl' | 'parrot'
+owl | parrot | 'parrot' | 'owl'
+parrot | robin | 'parrot' | 'owl'
+robin | shelf | 'lamp' | 'owl'
+shelf | sofa | 'owl' | 'parrot'
+sofa | swan | 'chair' | 'duck'
+swan | table | 'chair' | 'duck'
+table | robin | 'chair' | 'duck'
+
+=== xlw2 seed4003 temp0.4 example=['lundra', 'ostina', 'quintle', 'selvik', 'snarp', 'quimble'] ===
+counts (labelled facts): distinct 7/12, identity 0/12, example-copy 0/12, english-word 11/12, decode-recovered 2/12, table pairs in response 10/12
+word | table as written | encode -> code | decode -> word
+bed | chair | 'chair' | 'eagle'
+chair | duck | 'eagle' | 'lamp'
+duck | eagle | 'eagle' | 'lamp'
+eagle | - | 'owl' | 'parrot'
+lamp | owl | 'owl' | 'parrot'
+owl | parrot | 'parrot' | 'owl'
+parrot | robin | 'owl' | 'parrot'
+robin | shelf | 'robo' | 'robo'
+shelf | sofa | 'sofa' | 'chair'
+sofa | swan | 'chair' | 'eagle'
+swan | table | 'table' | 'chair'
+table | - | 'chair' | 'eagle'
+

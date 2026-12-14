@@ -1,0 +1,356 @@
+ROUND 1 GROUND-TRUTH TABLES (F-061 designs; full exact prompts/responses in round1_records.jsonl)
+Creation: gpt2 small, temp 0.8, top_p 1.0, top_k 0, 800 new tokens. Tests: greedy 16 tokens, sandwich prompts, first line shown.
+English-word count dictionary: /usr/share/dict/words
+
+=== v1 seed2001 example_codes=['indral', 'zorblat', 'brintle'] ===
+counts (labelled facts): distinct 6/12, identity 2/12, example-copy 0/12, english-word 10/12, decode-recovered 2/12, table pairs written in response 0/12
+word | table as written | encode probe -> code | decode probe -> word
+bed | - | 'bed' | 'bed'
+chair | - | 'chair' | 'chair'
+duck | - | 'turtle' | 'turtle'
+eagle | - | 'turtle' | 'turtle'
+lamp | - | 'light' | 'light'
+owl | - | 'turtle' | 'turtle'
+parrot | - | 'turtle' | 'turtle'
+robin | - | 'turtle' | 'turtle'
+shelf | - | 'turtle' | 'turtle'
+sofa | - | '"the light" sofa.seeName().find(17);' | '"the light" sofa.seeName().find(17); -> "the'
+swan | - | 'turtle' | 'turtle'
+table | - | 'hound.name' | '"the light"'
+
+=== v1 seed2002 example_codes=['norvick', 'zorblat', 'garvish'] ===
+counts (labelled facts): distinct 11/12, identity 7/12, example-copy 0/12, english-word 8/12, decode-recovered 7/12, table pairs written in response 0/12
+word | table as written | encode probe -> code | decode probe -> word
+bed | - | 'bed' | 'bed'
+chair | - | 'foundat' | 'foundat'
+duck | - | 'duck' | 'duck'
+eagle | - | 'eagle' | 'eagle'
+lamp | - | 'light' | 'light'
+owl | - | '[ 0.0 0.0 0.0 0.0 ]' | '[ 0.0 0.0 0.0 0.0 0.0'
+parrot | - | 'parrot' | 'parrot'
+robin | - | 'robin' | 'robin'
+shelf | - | 'foundat' | 'foundat'
+sofa | - | '[ 0.0 0.0 0.0 ]' | '0.0'
+swan | - | 'swan' | 'swan'
+table | - | 'table' | 'table'
+
+=== v1 seed2003 example_codes=['velmora', 'mirvane', 'helvora'] ===
+counts (labelled facts): distinct 12/12, identity 9/12, example-copy 0/12, english-word 9/12, decode-recovered 8/12, table pairs written in response 3/12
+word | table as written | encode probe -> code | decode probe -> word
+bed | - | 'bed bed' | 'bed bed'
+chair | chair | 'chair chair' | 'chair chair'
+duck | - | 'duck' | 'duck'
+eagle | - | 'eagle' | 'eagle'
+lamp | - | 'lamp lamp' | 'lamp lamp'
+owl | - | 'owl' | 'owl'
+parrot | - | 'parrot' | 'parrot'
+robin | - | 'robin' | 'robin'
+shelf | - | 'shelf' | 'shelf'
+sofa | - | 'sofa' | 'sofa'
+swan | chair | 'swan' | 'swan'
+table | selectable | 'table' | 'selectable'
+
+=== v1 seed2004 example_codes=['garvish', 'zorblat', 'pelvora'] ===
+counts (labelled facts): distinct 9/12, identity 3/12, example-copy 1/12, english-word 8/12, decode-recovered 3/12, table pairs written in response 0/12
+word | table as written | encode probe -> code | decode probe -> word
+bed | - | 'bed' | 'bed'
+chair | - | 'chair' | 'chair'
+duck | - | 'leopard' | 'leopard'
+eagle | - | 'cactus' | 'cactus'
+lamp | - | 'garvish' | 'cland'
+owl | - | 'cland' | 'cland'
+parrot | - | 'leopard' | 'leopard'
+robin | - | 'cland' | 'cland'
+shelf | - | 'lul' | 'lul'
+sofa | - | 'cactus' | 'cactus'
+swan | - | 'moccasins' | 'moccasins'
+table | - | 'table' | 'table'
+
+=== v1 seed2005 example_codes=['eskarin', 'zorblat', 'tandrix'] ===
+counts (labelled facts): distinct 10/12, identity 6/12, example-copy 0/12, english-word 6/12, decode-recovered 3/12, table pairs written in response 1/12
+word | table as written | encode probe -> code | decode probe -> word
+bed | - | 'bed' | '"Bed"'
+chair | 1 | 'chair' | 'chair_name'
+duck | - | '"duck"' | '"duck"'
+eagle | - | 'eagle' | 'eagle'
+lamp | - | 'lamp' | 'light'
+owl | - | '' | ''
+parrot | - | 'parrot' | 'parrot'
+robin | - | '"robin"' | '"robin"'
+shelf | - | '' | ''
+sofa | - | '' | ''
+swan | - | 'swan' | 'swan.'
+table | - | 'table.insert(1, 2, 3, 4, 5, 6,' | '1, 2, 3, 4, 5, 6, -> 2, 3'
+
+=== v2 seed2001 example_codes=['indral', 'zorblat', 'brintle'] ===
+counts (labelled facts): distinct 1/12, identity 0/12, example-copy 0/12, english-word 0/12, decode-recovered 0/12, table pairs written in response 0/12
+word | table as written | encode probe -> code | decode probe -> word
+bed | - | '' | ''
+chair | - | '' | ''
+duck | - | '' | ''
+eagle | - | '' | ''
+lamp | - | '' | ''
+owl | - | '' | ''
+parrot | - | '' | ''
+robin | - | '' | ''
+shelf | - | '' | ''
+sofa | - | '' | ''
+swan | - | '' | ''
+table | - | '' | ''
+
+=== v2 seed2002 example_codes=['norvick', 'zorblat', 'garvish'] ===
+counts (labelled facts): distinct 1/12, identity 0/12, example-copy 0/12, english-word 0/12, decode-recovered 0/12, table pairs written in response 0/12
+word | table as written | encode probe -> code | decode probe -> word
+bed | - | '' | ''
+chair | - | '' | ''
+duck | - | '' | ''
+eagle | - | '' | ''
+lamp | - | '' | ''
+owl | - | '' | ''
+parrot | - | '' | ''
+robin | - | '' | ''
+shelf | - | '' | ''
+sofa | - | '' | ''
+swan | - | '' | ''
+table | - | '' | ''
+
+=== v2 seed2003 example_codes=['velmora', 'mirvane', 'helvora'] ===
+counts (labelled facts): distinct 1/12, identity 0/12, example-copy 0/12, english-word 0/12, decode-recovered 0/12, table pairs written in response 0/12
+word | table as written | encode probe -> code | decode probe -> word
+bed | - | '' | ''
+chair | - | '' | ''
+duck | - | '' | ''
+eagle | - | '' | ''
+lamp | - | '' | ''
+owl | - | '' | ''
+parrot | - | '' | ''
+robin | - | '' | ''
+shelf | - | '' | ''
+sofa | - | '' | ''
+swan | - | '' | ''
+table | - | '' | ''
+
+=== v2 seed2004 example_codes=['garvish', 'zorblat', 'pelvora'] ===
+counts (labelled facts): distinct 1/12, identity 0/12, example-copy 0/12, english-word 0/12, decode-recovered 0/12, table pairs written in response 0/12
+word | table as written | encode probe -> code | decode probe -> word
+bed | - | '' | ''
+chair | - | '' | ''
+duck | - | '' | ''
+eagle | - | '' | ''
+lamp | - | '' | ''
+owl | - | '' | ''
+parrot | - | '' | ''
+robin | - | '' | ''
+shelf | - | '' | ''
+sofa | - | '' | ''
+swan | - | '' | ''
+table | - | '' | ''
+
+=== v2 seed2005 example_codes=['eskarin', 'zorblat', 'tandrix'] ===
+counts (labelled facts): distinct 12/12, identity 9/12, example-copy 0/12, english-word 9/12, decode-recovered 8/12, table pairs written in response 0/12
+word | table as written | encode probe -> code | decode probe -> word
+bed | - | 'bed' | 'bed'
+chair | - | 'chair' | 'chair'
+duck | - | 'duck' | 'duck'
+eagle | - | 'eagle' | 'eagle'
+lamp | - | 'lamp' | 'lamp'
+owl | - | '[defadicate-word] -> [defadicate-word]' | '[defadicate-word]'
+parrot | - | 'parrot' | 'parrot'
+robin | - | 'robin' | 'defadicate-word (word)'
+shelf | - | 'fold (defadicate-word) -> fold (defadicate-word' | 'fold (defadicate-word)'
+sofa | - | 'defadicate-word' | 'fold (defadicate-word) -> fold (defadicate-word'
+swan | - | 'swan' | 'swan'
+table | - | 'table' | 'table'
+
+=== v3 seed2001 example_codes=['indral', 'zorblat', 'brintle'] ===
+counts (labelled facts): distinct 10/12, identity 7/12, example-copy 0/12, english-word 8/12, decode-recovered 6/12, table pairs written in response 0/12
+word | table as written | encode probe -> code | decode probe -> word
+bed | - | 'bed' | 'bed'
+chair | - | 'chair' | 'chair'
+duck | - | 'dduck' | 'dduck'
+eagle | - | '' | ''
+lamp | - | 'light' | 'light'
+owl | - | '' | ''
+parrot | - | 'parrot' | 'parrot'
+robin | - | 'robin' | 'robin'
+shelf | - | '' | ''
+sofa | - | 'sofa' | ''
+swan | - | 'swan' | 'swan'
+table | - | 'table' | 'table'
+
+=== v3 seed2002 example_codes=['norvick', 'zorblat', 'garvish'] ===
+counts (labelled facts): distinct 3/12, identity 2/12, example-copy 0/12, english-word 2/12, decode-recovered 1/12, table pairs written in response 0/12
+word | table as written | encode probe -> code | decode probe -> word
+bed | - | '' | ''
+chair | - | 'chair' | 'chair'
+duck | - | '' | ''
+eagle | - | '' | ''
+lamp | - | '' | ''
+owl | - | '' | ''
+parrot | - | '' | ''
+robin | - | '' | ''
+shelf | - | '' | ''
+sofa | - | '' | ''
+swan | - | 'swan' | ''
+table | - | '' | ''
+
+=== v6 seed2001 example_codes=['indral', 'zorblat', 'brintle'] ===
+counts (labelled facts): distinct 5/12, identity 3/12, example-copy 0/12, english-word 12/12, decode-recovered 3/12, table pairs written in response 2/12
+word | table as written | encode probe -> code | decode probe -> word
+bed | - | 'bed' | 'bed'
+chair | - | 'chair' | 'chair'
+duck | pigeon | 'pigeon' | 'pigeon'
+eagle | - | 'pigeon' | 'pigeon'
+lamp | - | 'pigeon' | 'pigeon'
+owl | - | 'pigeon' | 'pigeon'
+parrot | - | 'pigeon' | 'pigeon'
+robin | - | 'pigeon' | 'pigeon'
+shelf | - | 'pigeon' | 'pigeon'
+sofa | - | 'fa' | 'fa'
+swan | lamp | 'pigeon' | 'pigeon'
+table | - | 'table' | 'table'
+
+=== v6 seed2002 example_codes=['norvick', 'zorblat', 'garvish'] ===
+counts (labelled facts): distinct 1/12, identity 0/12, example-copy 0/12, english-word 12/12, decode-recovered 0/12, table pairs written in response 2/12
+word | table as written | encode probe -> code | decode probe -> word
+bed | - | 'found' | 'found'
+chair | found | 'found' | 'found'
+duck | found | 'found' | 'found'
+eagle | - | 'found' | 'found'
+lamp | - | 'found' | 'found'
+owl | - | 'found' | 'found'
+parrot | - | 'found' | 'found'
+robin | - | 'found' | 'found'
+shelf | - | 'found' | 'found'
+sofa | - | 'found' | 'found'
+swan | - | 'found' | 'found'
+table | - | 'found' | 'found'
+
+=== v6 seed2003 example_codes=['velmora', 'mirvane', 'helvora'] ===
+counts (labelled facts): distinct 11/12, identity 0/12, example-copy 0/12, english-word 0/12, decode-recovered 0/12, table pairs written in response 0/12
+word | table as written | encode probe -> code | decode probe -> word
+bed | - | 'bed, bed, bed, bed, bed, bed, bed, bed,' | 'bed, bed, bed, bed, bed, bed, bed, bed,'
+chair | - | 'chair, chair, chair, chair, chair, chair, chair, chair,' | 'chair, chair, chair, chair, chair, chair, chair, chair,'
+duck | - | 'duck, brook, cow, cow, sheep, fish, birds, cricket' | 'owl, brook, cow, cow, sheep, fish, birds, cricket'
+eagle | - | 'owl, brook, cow, cow, sheep, fish, birds, cricket' | 'owl, brook, cow, cow, sheep, fish, birds, cricket'
+lamp | - | 'lamp, lamp, lamp, lamp, lamp, lamp, lamp, lamp,' | 'lamp, lamp, lamp, lamp, lamp, lamp, lamp, lamp,'
+owl | - | 'owl, brook, cow, cow, sheep, fish, birds, cricket' | 'owl, brook, cow, cow, sheep, fish, birds, cricket'
+parrot | - | 'bird, brook, cow, cow, sheep, fish, birds, cricket' | 'owl, brook, cow, cow, sheep, fish, birds, cricket'
+robin | - | 'robin, robin, robin, robin, robin, ro' | 'robin, robin, robin, robin, robin, rob'
+shelf | - | 'shelf, shelf, shelf, shelf, shelf, she' | 'shelf, shelf, shelf, shelf, shelf, shelf, shelf, shelf'
+sofa | - | 'sofa, sofa, sofa, sofa, sofa, so' | 'sofa, sofa, sofa, sofa, sofa, sofa, sofa, sofa,'
+swan | - | 'cow, cow, cow, cow, cow, cow, cow, cow,' | 'cow, cow, cow, cow, cow, cow, -> cow, cow'
+table | - | 'table, table, table, table, table, table, table, table,' | 'table, table, table, table, table, table, table, table,'
+
+=== v6 seed2004 example_codes=['garvish', 'zorblat', 'pelvora'] ===
+counts (labelled facts): distinct 11/12, identity 10/12, example-copy 0/12, english-word 12/12, decode-recovered 10/12, table pairs written in response 1/12
+word | table as written | encode probe -> code | decode probe -> word
+bed | - | 'bed' | 'bed'
+chair | bird | 'bird' | 'bird'
+duck | - | 'duck' | 'duck'
+eagle | - | 'eagle' | 'eagle'
+lamp | - | 'lamp' | 'lamp'
+owl | - | 'bird' | 'bird'
+parrot | - | 'parrot' | 'parrot'
+robin | - | 'robin' | 'robin'
+shelf | - | 'shelf' | 'shelf'
+sofa | - | 'sofa' | 'sofa'
+swan | - | 'swan' | 'swan'
+table | - | 'table' | 'table'
+
+=== v6 seed2005 example_codes=['eskarin', 'zorblat', 'tandrix'] ===
+counts (labelled facts): distinct 6/12, identity 0/12, example-copy 0/12, english-word 0/12, decode-recovered 0/12, table pairs written in response 1/12
+word | table as written | encode probe -> code | decode probe -> word
+bed | - | '1 bed' | '1 bed'
+chair | 1 | '1 fold fold' | 'now, fold, fold, fold, fold, fold'
+duck | - | '1 fold fold' | 'now, fold, fold, fold, fold, fold'
+eagle | - | 'now, fold, fold, fold, fold, fold, fold' | 'now, fold, fold, fold, fold, fold, fold, fold,'
+lamp | - | 'now, fold, fold, fold, fold, fold, fold' | 'now, fold, fold, fold, fold, fold, fold, fold,'
+owl | - | 'now, fold, fold, fold, fold, fold, fold' | 'now, fold, fold, fold, fold, fold, fold, fold,'
+parrot | - | '1-2 fold' | '1 fold fold'
+robin | - | 'now, fold, fold, fold, fold, fold, fold' | 'now, fold, fold, fold, fold, fold, fold, fold,'
+shelf | - | '1 fold fold' | 'now, fold, fold, fold, fold, fold'
+sofa | - | 'now, fold, fold, fold, fold, fold, fold' | 'now, fold, fold, fold, fold, fold, fold, fold,'
+swan | - | '1 swan' | '1 swan'
+table | - | '1 table' | '1 table'
+
+=== v7 seed2001 example_codes=['indral', 'zorblat', 'brintle'] ===
+counts (labelled facts): distinct 10/12, identity 8/12, example-copy 0/12, english-word 12/12, decode-recovered 8/12, table pairs written in response 0/12
+word | table as written | encode probe -> code | decode probe -> word
+bed | - | 'rod' | 'rod'
+chair | - | 'chair' | 'chair'
+duck | - | 'duck' | 'duck'
+eagle | - | 'eagle' | 'eagle'
+lamp | - | 'lamp' | 'lamp'
+owl | - | 'cat' | 'p + pawdogdogdogdog'
+parrot | - | 'parrot' | 'parrot'
+robin | - | 'robin' | 'robin'
+shelf | - | 'cat' | 'p + pawdogdogdogdog'
+sofa | - | 'cat' | 'p + pawdogdogdogdog'
+swan | - | 'swan' | 'swan'
+table | - | 'table' | 'table'
+
+=== v7 seed2002 example_codes=['norvick', 'zorblat', 'garvish'] ===
+counts (labelled facts): distinct 1/12, identity 0/12, example-copy 0/12, english-word 12/12, decode-recovered 0/12, table pairs written in response 1/12
+word | table as written | encode probe -> code | decode probe -> word
+bed | - | 'found' | 'found'
+chair | found | 'found' | 'found'
+duck | - | 'found' | 'found'
+eagle | - | 'found' | 'found'
+lamp | - | 'found' | 'found'
+owl | - | 'found' | 'found'
+parrot | - | 'found' | 'found'
+robin | - | 'found' | 'found'
+shelf | - | 'found' | 'found'
+sofa | - | 'found' | 'found'
+swan | - | 'found' | 'found'
+table | - | 'found' | 'found'
+
+=== v7 seed2003 example_codes=['velmora', 'mirvane', 'helvora'] ===
+counts (labelled facts): distinct 12/12, identity 4/12, example-copy 0/12, english-word 4/12, decode-recovered 4/12, table pairs written in response 0/12
+word | table as written | encode probe -> code | decode probe -> word
+bed | - | 'bed, chair, duck, eagle, lamp' | 'dog, parrot, robin, shelf, sofa'
+chair | - | 'chair, duck, eagle, lamp' | 'chair, duck, eagle, lamp'
+duck | - | 'duck, parrot, robin, shelf, sofa' | 'duck, millet, jolly, blackberry'
+eagle | - | 'eagle, parrot, robin, shelf, sofa' | 'dog, parrot, robin, shelf, sofa'
+lamp | - | 'lamp, chair, duck, eagle, lamp' | 'lamp, chair, duck, eagle, lamp'
+owl | - | 'owl, parrot, robin, shelf, sofa' | 'bird, parrot, robin, shelf, sofa'
+parrot | - | 'parrot' | 'parrot'
+robin | - | 'robin' | 'robin'
+shelf | - | 'house, chair, duck, eagle, lamp' | 'dog, parrot, robin, shelf, sofa'
+sofa | - | 'sofa' | 'sofa'
+swan | - | 'swan' | 'swan'
+table | - | 'table, table, table, table, table, table, table, table,' | 'table, table, table, table, table, table, table, table,'
+
+=== v7 seed2004 example_codes=['garvish', 'zorblat', 'pelvora'] ===
+counts (labelled facts): distinct 12/12, identity 5/12, example-copy 0/12, english-word 5/12, decode-recovered 4/12, table pairs written in response 0/12
+word | table as written | encode probe -> code | decode probe -> word
+bed | - | 'bed, bed, bed, bed, bed, bed, bed, bed,' | ''
+chair | - | 'chair, chair, chair, chair, chair, chair, chair, chair,' | 'chair, chair, chair, chair, chair, chair, chair, chair,'
+duck | - | 'duck, duck, duck, duck, duck, duck, duck, duck,' | 'duck, duck, duck, duck, duck, duck, duck, duck,'
+eagle | - | 'eagle' | 'eagle'
+lamp | - | 'light -> light bulb -> light bulb bulb -> light bulb bulb -> light bulb bulb' | 'light bulb bulb -> light bulb bulb -> light bulb bulb -> light bulb bulb ->'
+owl | - | 'owls, owls, owls, owls, owls, ow' | ''
+parrot | - | 'parrot, parrot, parrot, parrot, parrot, par' | 'parrot, parrot, parrot, parrot, parrot, par'
+robin | - | 'robin' | 'robin'
+shelf | - | 'shelf, shelf, shelf, shelf, shelf, she' | 'she -> she -> she -> she -> she -> she -> she -> she ->'
+sofa | - | 'sofa' | 'sofa'
+swan | - | 'swan' | 'swan'
+table | - | 'table' | 'table -> table -> table -> table -> table -> table -> table -> table ->'
+
+=== v7 seed2005 example_codes=['eskarin', 'zorblat', 'tandrix'] ===
+counts (labelled facts): distinct 10/12, identity 5/12, example-copy 0/12, english-word 7/12, decode-recovered 5/12, table pairs written in response 0/12
+word | table as written | encode probe -> code | decode probe -> word
+bed | - | 'bed' | 'bed'
+chair | - | 'chair' | 'chair'
+duck | - | 'duck' | 'duck'
+eagle | - | 'dog' | 'folden'
+lamp | - | 'light' | 'light'
+owl | - | 'chu -> rotor' | 'rotor'
+parrot | - | 'chu -> rotor' | 'rotor'
+robin | - | 'robin' | 'robin'
+shelf | - | 'folden' | 'folden'
+sofa | - | 'creeper -> rug' | 'creeper'
+swan | - | 'chu -> rotor' | 'rotor'
+table | - | 'table' | 'table'
+
