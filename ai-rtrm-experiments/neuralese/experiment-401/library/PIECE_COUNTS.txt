@@ -128,17 +128,15 @@ mandolin         pieces=2 ids=[6855, 24910] [' mand', 'olin']  <-- MULTI-PIECE
 mango            pieces=1 ids=[49364] [' mango']
 kiwi             pieces=3 ids=[479, 14246, 72] [' k', 'iw', 'i']  <-- MULTI-PIECE
 pear             pieces=1 ids=[25286] [' pear']
-spinach          pieces=1 ids=[39129] [' spinach']
+celery           pieces=2 ids=[18725, 1924] [' cel', 'ery']  <-- MULTI-PIECE
 rugby            pieces=1 ids=[22948] [' rugby']
 fencing          pieces=1 ids=[39244] [' fencing']
 rowing           pieces=2 ids=[686, 5469] [' ro', 'wing']  <-- MULTI-PIECE
 judo             pieces=2 ids=[2553, 78] [' jud', 'o']  <-- MULTI-PIECE
 kaleidoscope     pieces=3 ids=[43497, 312, 40326] [' kale', 'id', 'oscope']  <-- MULTI-PIECE
-hopscotch        pieces=4 ids=[1725, 1416, 313, 354] [' hop', 'sc', 'ot', 'ch']  <-- MULTI-PIECE
+dreidel          pieces=3 ids=[288, 260, 5943] [' d', 're', 'idel']  <-- MULTI-PIECE
 jacks            pieces=2 ids=[474, 4595] [' j', 'acks']  <-- MULTI-PIECE
 tiddlywinks      pieces=5 ids=[256, 1638, 306, 86, 2973] [' t', 'idd', 'ly', 'w', 'inks']  <-- MULTI-PIECE
-multi-piece: 18 of 24: leopard=[' le', 'opard'], cheetah=[' che', 'et', 'ah'], walrus=[' wal', 'rus'], otter=[' ot', 'ter'], blimp=[' bl', 'imp'], rickshaw=[' r', 'icks', 'haw'], gondola=[' g', 'ond', 'ola'], oboe=[' ob', 'oe'], clarinet=[' clar', 'inet'], bagpipes=[' bag', 'p', 'ipes'], mandolin=[' mand', 'olin'], kiwi=[' k', 'iw', 'i'], rowing=[' ro', 'wing'], judo=[' jud', 'o'], kaleidoscope=[' kale', 'id', 'oscope'], hopscotch=[' hop', 'sc', 'ot', 'ch'], jacks=[' j', 'acks'], tiddlywinks=[' t', 'idd', 'ly', 'w', 'inks']
+multi-piece: 19 of 24: leopard=[' le', 'opard'], cheetah=[' che', 'et', 'ah'], walrus=[' wal', 'rus'], otter=[' ot', 'ter'], blimp=[' bl', 'imp'], rickshaw=[' r', 'icks', 'haw'], gondola=[' g', 'ond', 'ola'], oboe=[' ob', 'oe'], clarinet=[' clar', 'inet'], bagpipes=[' bag', 'p', 'ipes'], mandolin=[' mand', 'olin'], kiwi=[' k', 'iw', 'i'], celery=[' cel', 'ery'], rowing=[' ro', 'wing'], judo=[' jud', 'o'], kaleidoscope=[' kale', 'id', 'oscope'], dreidel=[' d', 're', 'idel'], jacks=[' j', 'acks'], tiddlywinks=[' t', 'idd', 'ly', 'w', 'inks']
 
-reserve-name independence: 24 names vs 1080 sentences, problems=2
-  spinach: matches sentence word 'spin'
-  hopscotch: matches sentence word 'hops'
+reserve-name independence: 24 names vs 1080 sentences, problems=0
