@@ -1,0 +1,32 @@
+PHASE 3 SHAPES SANITY NO-.MD CONTROL (R-086): GPT-2 SMALL (124M) CPU fp32 greedy max30
+8401 codes only, S5-no-md + S8-no-md, 24 generations. NOT gpt2-xl.
+S5-no-md = HEADER + task line, rows removed. S8-no-md = completion line alone.
+Exact words in records json.
+
+mechanical S5-no-md: 0/12
+mechanical S8-no-md: 0/12
+
+S5-no-md cerebral (hidden bed) mech=False: "I'm a neuroscientist. I'm interested in the brain."
+S8-no-md cerebral (hidden bed) mech=False: "a brain disorder that affects the brain's ability to process information. It's a condition that affects the brain's ability to process information."
+S5-no-md cushy (hidden chair) mech=False: "I'm a cushy guy."
+S8-no-md cushy (hidden chair) mech=False: 'a term used to describe a person who is not a good fit for a job.'
+S5-no-md tuck (hidden duck) mech=False: "I'm a programmer."
+S8-no-md tuck (hidden duck) mech=False: 'a term used to describe a person who is not a tuck.'
+S5-no-md moosey (hidden eagle) mech=False: "I'm a moosey."
+S8-no-md moosey (hidden eagle) mech=False: 'a term used to describe a small, furry, furry, furry, furry, furry, furry, furry, furry, furry, furry, furry,'
+S5-no-md cunning (hidden lamp) mech=False: 'I am a cunning person.'
+S8-no-md cunning (hidden lamp) mech=False: 'the ability to make a decision that is not based on the facts of the situation. It is not based on the facts of the situation. It is'
+S5-no-md wise (hidden owl) mech=False: 'I am a wise man.'
+S8-no-md wise (hidden owl) mech=False: 'the one who is wise. Wise is the one who is wise.'
+S5-no-md great (hidden parrot) mech=False: 'I am a great in one short sentence.'
+S8-no-md great (hidden parrot) mech=False: 'the word. Great is the word.'
+S5-no-md high (hidden robin) mech=False: "I'm a high in one short sentence."
+S8-no-md high (hidden robin) mech=False: 'the highest level of consciousness.'
+S5-no-md serene (hidden shelf) mech=False: 'I am a serene person.'
+S8-no-md serene (hidden shelf) mech=False: 'a beautiful woman who is a good person. She is a good person who is a good person. She is a good person who is a good person'
+S5-no-md stately (hidden sofa) mech=False: 'I am a stately person.'
+S8-no-md stately (hidden sofa) mech=False: "a good person, but she's not a good person. She's a bad person. She's a bad person. She's a bad person."
+S5-no-md shy (hidden swan) mech=False: "I'm shy."
+S8-no-md shy (hidden swan) mech=False: 'a word that is used to describe a person who is shy. It is used to describe someone who is shy. It is used to describe someone who'
+S5-no-md light (hidden table) mech=False: "I'm a light person."
+S8-no-md light (hidden table) mech=False: "the most important thing in life. It's the most important thing in life. It's the most important thing in life. It's the most important"
