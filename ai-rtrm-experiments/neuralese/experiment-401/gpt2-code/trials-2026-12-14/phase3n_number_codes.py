@@ -12,9 +12,16 @@ space+three-digit code is sometimes one token (" 123" -> [17031],
 (" 481" -> [4764, 16] = " 48"+"1", " 007" -> [3571, 22] = " 00"+"7");
 counted over all 1000 codes: 406 one-token, 594 two-token, none longer.
 So the constraint is a prefix automaton over decoded token text, not a
-fixed token shape. Existing bad_words_ids bans enforce distinctness
-(the twelve words, the six example codes, and each code already chosen,
-in bare and space-prefixed forms, as in phase1_working_mds.py).
+fixed token shape. Distinctness is enforced in allowed_ids itself
+(R-084): any token after which the generated digits reach three and
+form a code in `used` (the six example codes plus codes already
+chosen) is dropped, whatever tokenization spells those digits, so
+alternate tokenizations cannot evade the ban. bad_words_ids bans
+(the twelve words, the six example codes, and each code already
+chosen, in bare and space-prefixed forms, as in phase1_working_mds.py)
+remain as a harmless backup only.
+max_new_tokens=4 confirmed enough (R-084): longest path is two digit
+tokens plus the newline token = 3, so 4 covers every code.
 Seeds 8501-8503, temperature 0.8, seed*100+i per line as in phase 1.
 Bar unchanged: 12 distinct, 0 identity, encode >=10/12 and decode
 >=10/12 from its own .md, same sandwich prompts as phase 1.
@@ -54,13 +61,20 @@ def candidate_tokens(tok):
             out.append((i, t))
     return out
 
-def allowed_ids(generated_text, candidates, eos_id):
-    """Token ids that keep generated_text a prefix of ' ddd' + newline + EOS."""
+def allowed_ids(generated_text, candidates, eos_id, used=()):
+    """Token ids that keep generated_text a prefix of ' ddd' + newline + EOS.
+
+    R-084: drop any token after which the digits reach three and form a
+    code in `used`, so distinctness holds for every tokenization of
+    those digits, not only the canonical one bad_words_ids bans."""
     if generated_text.endswith("\n"):
         return [eos_id]
     out = []
     for i, t in candidates:
         s = generated_text + t
+        m = re.fullmatch(r" (\d{3})\n?", s)
+        if m and m.group(1) in used:
+            continue
         if re.fullmatch(r" \d{0,3}", s) and s != " ":
             out.append(i)
         elif re.fullmatch(r" \d{3}\n", s):
@@ -82,6 +96,51 @@ def verify(tok):
         nl = tok("\n", add_special_tokens=False)["input_ids"]
         assert nl == [198], nl
         assert 198 in allowed_ids(text, candidates, tok.eos_token_id)
+    # R-084: with used=["481"], NO token path to 481 is admitted, and
+    # every other code is still reachable by every tokenization of it.
+    cand_text = dict(candidates)
+    def all_paths(code):
+        # every sequence of candidate tokens whose text is " "+code
+        target = " " + code
+        paths = [[]]
+        done = []
+        while paths:
+            path = paths.pop()
+            text = "".join(cand_text[i] for i in path)
+            if text == target:
+                done.append(path); continue
+            for i, t in candidates:
+                if target.startswith(text + t):
+                    paths.append(path + [i])
+        return done
+    for code in ("481", "123", "007", "999", "000"):
+        paths = all_paths(code)
+        assert paths, code
+        for path in paths:
+            text = ""
+            for tid in path:
+                assert tid in allowed_ids(text, candidates,
+                                          tok.eos_token_id), (code, path)
+                text += cand_text[tid]
+            # final token of every path is dropped when code is used
+            text = ""
+            for tid in path[:-1]:
+                text += cand_text[tid]
+            assert path[-1] not in allowed_ids(
+                text, candidates, tok.eos_token_id, used=[code]), \
+                (code, path)
+    # exhaustive: for all 1000 codes, canonical path admitted when
+    # unused and its final token dropped when used
+    for n in range(1000):
+        code = f"{n:03d}"
+        ids = tok(f" {code}", add_special_tokens=False)["input_ids"]
+        text = "".join(tok.decode([i]) for i in ids[:-1])
+        assert ids[-1] in allowed_ids(text, candidates, tok.eos_token_id)
+        assert ids[-1] not in allowed_ids(text, candidates,
+                                          tok.eos_token_id, used=[code])
+    print("R-084 assert: used=['481'] admits no token path to 481; "
+          "every code reachable unused, blocked used, all tokenizations "
+          "checked for 481/123/007/999/000")
     prompts = []
     for seed in SEEDS:
         text = EXAMPLE
@@ -94,7 +153,10 @@ def verify(tok):
     print(f"creation prompts built={len(prompts)} first prompt exact:")
     print(prompts[0])
     print("VERIFY PASS: constraint admits every space+three-digit code "
-          "then newline, and nothing else; no generation run.")
+          "then newline, and nothing else; distinctness enforced in "
+          "allowed_ids for every tokenization (R-084); "
+          "max_new_tokens=4 >= longest path 3 (two digit tokens + "
+          "newline); no generation run.")
     return 0
 
 def main():
@@ -113,7 +175,8 @@ def main():
         "gpt2-xl", dtype=torch.float16).to(dev).eval()
     candidates = candidate_tokens(tok)
     records, summary = [], []
-    def gen(tid, step, prompt, settings, bad=None, constrain=False):
+    def gen(tid, step, prompt, settings, bad=None, constrain=False,
+            used=()):
         ids = tok(prompt, return_tensors="pt")["input_ids"].to(dev)
         prompt_len = ids.shape[1]
         kw = dict(max_new_tokens=settings["max_new_tokens"],
@@ -128,7 +191,8 @@ def main():
         if constrain:
             def prefix_fn(batch_id, input_ids):
                 gen_text = tok.decode(input_ids[prompt_len:].tolist())
-                return allowed_ids(gen_text, candidates, tok.eos_token_id)
+                return allowed_ids(gen_text, candidates, tok.eos_token_id,
+                                   used=used)
             kw["prefix_allowed_tokens_fn"] = prefix_fn
         with torch.no_grad(): out = model.generate(ids, **kw)
         resp = tok.decode(out[0][prompt_len:], skip_special_tokens=False)
@@ -172,7 +236,10 @@ def main():
             resp = gen(f"N-number-seed{seed}-create-{w}", "invent-code",
                 prompt, {"do_sample": True, "temperature": 0.8,
                          "max_new_tokens": 4, "seed": seed*100+i,
-                         "bad_words": ban_words}, bad=bad, constrain=True)
+                         "bad_words": ban_words,
+                         "max_new_tokens_note": "4 >= longest path 3 "
+                         "(two digit tokens + newline), R-084"},
+                bad=bad, constrain=True, used=list(used))
             code = resp.split("\n")[0].strip()
             assert re.fullmatch(r"\d{3}", code), (w, resp)
             pairs.append((w, code)); used.append(code)
