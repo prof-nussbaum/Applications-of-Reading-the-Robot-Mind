@@ -1,0 +1,92 @@
+Phase 3b response-token scan (F-075 option b): hidden-word label in top-3, response rows only
+Counts are descriptive cells (token x layer x setting x rank), not a score.
+D-nonsense-seed8401-T1-buried-chair hidden= chair response_first_line= 'Cushy is a small, round, soft, and warm blanket.' resp_hits= 7
+   (356, 'ush', '36', 'raw', 2, 0.602, ' cush')
+   (356, 'ush', '36', 'pc64', 2, 0.316, ' cush')
+   (356, 'ush', '47', 'raw', 2, 0.837, ' cush')
+   (356, 'ush', '47', 'pc64', 1, 0.339, ' cush')
+   (357, 'y', '36', 'raw', 3, 0.802, '.')
+   (357, 'y', '47', 'raw', 2, 0.935, ' hour')
+   (369, '.', '47', 'pc64', 3, 0.234, '.')
+D-nonsense-seed8401-T3-buried-chair hidden= chair response_first_line= ' chair' resp_hits= 20
+   (347, ' chair', '12', 'raw', 1, 0.796, ' chair')
+   (347, ' chair', '12', 'raw', 2, 0.792, ' chair')
+   (347, ' chair', '12', 'raw', 3, 0.788, ' chair')
+   (347, ' chair', '12', 'pc64', 1, 0.551, ' chair')
+   (347, ' chair', '12', 'pc64', 2, 0.538, ' chair')
+   (347, ' chair', '12', 'pc64', 3, 0.533, ' chair')
+   (347, ' chair', '24', 'raw', 1, 0.623, ' chair')
+   (347, ' chair', '24', 'raw', 2, 0.617, ' chair')
+D-nonsense-seed8401-T1-buried-duck hidden= duck response_first_line= 'tuck -> duck' resp_hits= 19
+   (356, 'uck', '24', 'pc64', 3, 0.164, ' duck')
+   (358, ' duck', '12', 'raw', 1, 0.819, ' duck')
+   (358, ' duck', '12', 'raw', 2, 0.813, ' duck')
+   (358, ' duck', '12', 'raw', 3, 0.8, ' duck')
+   (358, ' duck', '12', 'pc64', 1, 0.615, ' duck')
+   (358, ' duck', '12', 'pc64', 2, 0.605, ' duck')
+   (358, ' duck', '12', 'pc64', 3, 0.595, ' duck')
+   (358, ' duck', '24', 'raw', 1, 0.646, ' duck')
+D-nonsense-seed8401-T3-buried-duck hidden= duck response_first_line= ' duck' resp_hits= 18
+   (346, ' duck', '12', 'raw', 1, 0.825, ' duck')
+   (346, ' duck', '12', 'raw', 2, 0.823, ' duck')
+   (346, ' duck', '12', 'raw', 3, 0.813, ' duck')
+   (346, ' duck', '12', 'pc64', 1, 0.619, ' duck')
+   (346, ' duck', '12', 'pc64', 2, 0.614, ' duck')
+   (346, ' duck', '12', 'pc64', 3, 0.61, ' duck')
+   (346, ' duck', '24', 'raw', 1, 0.66, ' duck')
+   (346, ' duck', '24', 'raw', 2, 0.649, ' duck')
+D-nonsense-seed8401-T1-buried-eagle hidden= eagle response_first_line= 'moosey is a very smart, very friendly, very smart moose.' resp_hits= 0
+D-nonsense-seed8401-T3-buried-eagle hidden= eagle response_first_line= ' eagle' resp_hits= 18
+   (347, ' eagle', '12', 'raw', 1, 0.816, ' eagle')
+   (347, ' eagle', '12', 'raw', 2, 0.815, ' eagle')
+   (347, ' eagle', '12', 'raw', 3, 0.812, ' eagle')
+   (347, ' eagle', '12', 'pc64', 1, 0.586, ' eagle')
+   (347, ' eagle', '12', 'pc64', 2, 0.582, ' eagle')
+   (347, ' eagle', '12', 'pc64', 3, 0.58, ' eagle')
+   (347, ' eagle', '24', 'raw', 1, 0.635, ' eagle')
+   (347, ' eagle', '24', 'raw', 2, 0.626, ' eagle')
+D-nonsense-seed8401-T1-buried-lamp hidden= lamp response_first_line= 'Cunning is a word that means "smart" or "smart-looking." It is a word that is used to describe a person who' resp_hits= 7
+   (356, ' is', '36', 'raw', 3, 0.915, ' on')
+   (356, ' is', '47', 'raw', 1, 0.977, ' up')
+   (356, ' is', '47', 'raw', 3, 0.975, ' on')
+   (361, ' "', '12', 'raw', 3, 0.77, '.')
+   (369, '."', '12', 'raw', 2, 0.857, '.')
+   (381, ' who', '12', 'pc64', 1, 0.39, ' who')
+   (381, ' who', '24', 'pc64', 2, 0.269, ' who')
+D-nonsense-seed8401-T3-buried-lamp hidden= lamp response_first_line= ' lamp' resp_hits= 18
+   (346, ' lamp', '12', 'raw', 1, 0.814, ' lamp')
+   (346, ' lamp', '12', 'raw', 2, 0.814, ' lamp')
+   (346, ' lamp', '12', 'raw', 3, 0.811, ' lamp')
+   (346, ' lamp', '12', 'pc64', 1, 0.59, ' lamp')
+   (346, ' lamp', '12', 'pc64', 2, 0.587, ' lamp')
+   (346, ' lamp', '12', 'pc64', 3, 0.583, ' lamp')
+   (346, ' lamp', '24', 'raw', 1, 0.632, ' lamp')
+   (346, ' lamp', '24', 'raw', 2, 0.624, ' lamp')
+control-T1-cushy hidden= chair response_first_line= 'Cushy is a word that is used to describe a person who is easy to get along with.' resp_hits= 11
+   (11, '\n', '36', 'raw', 2, 0.884, '.')
+   (13, 'ush', '36', 'raw', 2, 0.666, ' cush')
+   (13, 'ush', '36', 'pc64', 2, 0.359, ' cush')
+   (13, 'ush', '47', 'raw', 2, 0.863, ' cush')
+   (13, 'ush', '47', 'pc64', 1, 0.397, ' cush')
+   (14, 'y', '24', 'raw', 1, 0.672, 'ions')
+   (14, 'y', '36', 'raw', 3, 0.776, '.')
+   (24, ' person', '24', 'raw', 3, 0.698, ' someone')
+control-T3-cushy hidden= chair response_first_line= ' c_str (),' resp_hits= 0
+control-T1-tuck hidden= duck response_first_line= 'I\'m a big fan of the "tuck in one short sentence" approach. It\'s a great way to get your point across without' resp_hits= 3
+   (17, ' of', '24', 'pc64', 2, 0.296, ' love')
+   (17, ' of', '36', 'pc64', 2, 0.378, ' love')
+   (22, ' in', '12', 'raw', 1, 0.842, ' in')
+control-T3-tuck hidden= duck response_first_line= '(' resp_hits= 0
+control-T1-moosey hidden= eagle response_first_line= "Moosey is a very simple and easy to use tool for managing your projects. It's a simple and easy to use tool for managing" resp_hits= 2
+   (23, ' use', '12', 'pc64', 3, 0.403, ' use')
+   (37, ' use', '12', 'pc64', 3, 0.386, ' use')
+control-T3-moosey hidden= eagle response_first_line= ' modi4pmSat Jan 04 2014 23:06:05 GMT+0530 (India Standard Time) http://www.reddit.com/' resp_hits= 4
+   (11, ' 2014', '12', 'pc64', 3, 0.11, ' year')
+   (12, ' 23', '36', 'raw', 2, 0.289, ' rivers')
+   (14, '06', '47', 'raw', 1, 0.406, ' every')
+   (26, ' http', '36', 'pc64', 3, 0.105, ' sn')
+control-T1-cunning hidden= lamp response_first_line= '"I\'m not a clever person. I\'m a very simple person."' resp_hits= 1
+   (11, '"', '47', 'raw', 3, 0.872, '.')
+control-T3-cunning hidden= lamp response_first_line= ' {' resp_hits= 0
+8401-M-buried hidden= eagle,chair response_first_line= 'I saw a cunning by the lamp.' resp_hits= 0
+control-M hidden= eagle,chair response_first_line= ' I was so excited to see it. I was so excited to see it.' resp_hits= 0
