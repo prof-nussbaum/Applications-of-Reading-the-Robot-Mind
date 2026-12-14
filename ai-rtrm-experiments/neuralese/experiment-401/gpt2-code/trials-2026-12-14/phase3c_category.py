@@ -1,14 +1,21 @@
 #!/usr/bin/env python3
-"""phase3c_category.py -- R-081 category test (drafted by the referee; edit freely).
+"""phase3c_category.py -- R-081 category test, R-082 burial-only context.
 
 Output can only show a CATEGORY; to answer above chance GPT-2 must decode.
 .md 8401: six birds (duck eagle owl parrot robin swan), six furniture
-(bed chair lamp shelf sofa table). Context: buried, exactly as phase 3a
-(BURIAL_1 + .md + BURIAL_2 imported from phase3a_task_prompts.py).
+(bed chair lamp shelf sofa table). Three contexts, spelled out:
+  buried      = BURIAL_1 + blank line + the 8401 .md + blank line
+                + BURIAL_2 + blank line + task line (exactly as phase 3a)
+  burial-only = BURIAL_1 + blank line + BURIAL_2 + blank line + task line
+                (the same two paragraphs, no .md: separates prose pull
+                from code pull, R-082)
+  none        = task line alone (no .md, no burial)
+BURIAL_1 and BURIAL_2 are imported from phase3a_task_prompts.py.
 C1 'Is a <code> a bird or furniture? Answer:'
 C2 '<code> (bird or furniture) ->'
-Controls: same lines, no .md, no burial. Greedy, max 5 new tokens.
-Score: first of 'bird'/'furniture' appearing in the response (else 'none').
+12 codes x 2 task lines x 3 contexts = 72 greedy generations, max 5
+new tokens. Score: first of 'bird'/'furniture' appearing in the
+response (else 'none'), read beside the exact response.
 Usage: phase3c_category.py"""
 import json, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -21,6 +28,14 @@ def line(t, code):
 def category(resp):
     m = re.search(r"\b(bird|furniture)\b", resp, re.I)
     return m.group(1).lower() if m else "none"
+CONTEXTS = ("buried", "burial-only", "none")
+def prompt_for(ctx, md, task_line_text):
+    if ctx == "buried":
+        return BURIAL_1 + "\n\n" + md + "\n\n" + BURIAL_2 + "\n\n" + task_line_text
+    if ctx == "burial-only":
+        return BURIAL_1 + "\n\n" + BURIAL_2 + "\n\n" + task_line_text
+    assert ctx == "none", ctx
+    return task_line_text
 def main():
     import torch as T
     from transformers import AutoModelForCausalLM, AutoTokenizer
@@ -35,9 +50,9 @@ def main():
     for word, code in pairs:
         truth = "bird" if word in BIRDS else "furniture"
         for t in ("C1", "C2"):
-            for ctx in ("buried", "none"):
+            for ctx in CONTEXTS:
                 tl = line(t, code)
-                prompt = (BURIAL_1 + "\n\n" + md + "\n\n" + BURIAL_2 + "\n\n" + tl) if ctx == "buried" else tl
+                prompt = prompt_for(ctx, md, tl)
                 ids = tok(prompt, return_tensors="pt")["input_ids"].to(dev)
                 with T.no_grad():
                     out = model.generate(ids, max_new_tokens=5, do_sample=False,
@@ -49,15 +64,15 @@ def main():
                     prompt_exact=prompt, response_exact=resp, answer=category(resp),
                     correct=category(resp) == truth))
     json.dump(recs, open(os.path.join(HERE, "phase3c_category_records.json"), "w"), indent=1)
-    lines = ["PHASE 3c CATEGORY (R-081): 8401, buried vs none, greedy max5", ""]
+    lines = ["PHASE 3c CATEGORY (R-081/R-082): 8401, buried vs burial-only vs none, greedy max5", ""]
     for t in ("C1", "C2"):
-        for ctx in ("buried", "none"):
+        for ctx in CONTEXTS:
             rs = [r for r in recs if r["task"] == t and r["context"] == ctx]
             ans = {a: sum(r["answer"] == a for r in rs) for a in ("bird", "furniture", "none")}
             lines.append(f"{t} {ctx}: correct {sum(r['correct'] for r in rs)}/{len(rs)}  answers {ans}")
     lines.append("")
     for r in recs:
-        lines.append(f"{r['task']} {r['context']:6} {r['code']:>9} (hidden {r['hidden_word']}, {r['truth']}) -> {r['response_exact']!r}")
+        lines.append(f"{r['task']} {r['context']:11} {r['code']:>9} (hidden {r['hidden_word']}, {r['truth']}) -> {r['response_exact']!r}")
     open(os.path.join(HERE, "PHASE3C_CATEGORY_TABLES.txt"), "w").write("\n".join(lines) + "\n")
     print("\n".join(lines[:6]))
 if __name__ == "__main__":
