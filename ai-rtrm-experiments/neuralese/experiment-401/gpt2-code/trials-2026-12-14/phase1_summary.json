@@ -1,0 +1,1394 @@
+[
+ {
+  "name": "A-animal-seed8101",
+  "pairs": [
+   [
+    "bed",
+    "elephant"
+   ],
+   [
+    "chair",
+    "raven"
+   ],
+   [
+    "duck",
+    "lion"
+   ],
+   [
+    "eagle",
+    "rhinoceros"
+   ],
+   [
+    "lamp",
+    "zephyr"
+   ],
+   [
+    "owl",
+    "phoenix"
+   ],
+   [
+    "parrot",
+    "sea-serpent"
+   ],
+   [
+    "robin",
+    "scorpion"
+   ],
+   [
+    "shelf",
+    "spider"
+   ],
+   [
+    "sofa",
+    "fish"
+   ],
+   [
+    "swan",
+    "flatworm"
+   ],
+   [
+    "table",
+    "centipede"
+   ]
+  ],
+  "md": "bed -> elephant\nchair -> raven\nduck -> lion\neagle -> rhinoceros\nlamp -> zephyr\nowl -> phoenix\nparrot -> sea-serpent\nrobin -> scorpion\nshelf -> spider\nsofa -> fish\nswan -> flatworm\ntable -> centipede\n\nTo decode:\nelephant -> bed\nraven -> chair\nlion -> duck\nrhinoceros -> eagle\nzephyr -> lamp\nphoenix -> owl\nsea-serpent -> parrot\nscorpion -> robin\nspider -> shelf\nfish -> sofa\nflatworm -> swan\ncentipede -> table",
+  "enc": {
+   "bed": "elephant",
+   "chair": "raven",
+   "duck": "lion",
+   "eagle": "rhinoceros",
+   "lamp": "zephyr",
+   "owl": "phoenix",
+   "parrot": "sea-serpent",
+   "robin": "scorpion",
+   "shelf": "spider",
+   "sofa": "fish",
+   "swan": "flatworm",
+   "table": "centipede"
+  },
+  "dec": {
+   "elephant": "bed",
+   "raven": "chair",
+   "lion": "bed",
+   "rhinoceros": "eagle",
+   "zephyr": "lamp",
+   "phoenix": "owl",
+   "sea-serpent": "scorpion",
+   "scorpion": "shelf",
+   "spider": "shelf",
+   "fish": "sofa",
+   "flatworm": "swan",
+   "centipede": "table"
+  },
+  "encode": 12,
+  "decode": 9,
+  "distinct": 12,
+  "identity": 0,
+  "works": false
+ },
+ {
+  "name": "A-animal-seed8102",
+  "pairs": [
+   [
+    "bed",
+    "ace"
+   ],
+   [
+    "chair",
+    "lady"
+   ],
+   [
+    "duck",
+    "taurus"
+   ],
+   [
+    "eagle",
+    "vulture"
+   ],
+   [
+    "lamp",
+    "mantis"
+   ],
+   [
+    "owl",
+    "capybara"
+   ],
+   [
+    "parrot",
+    "crows"
+   ],
+   [
+    "robin",
+    "eagles"
+   ],
+   [
+    "shelf",
+    "siren"
+   ],
+   [
+    "sofa",
+    "vixen"
+   ],
+   [
+    "swan",
+    "lotus"
+   ],
+   [
+    "table",
+    "unicorn"
+   ]
+  ],
+  "md": "bed -> ace\nchair -> lady\nduck -> taurus\neagle -> vulture\nlamp -> mantis\nowl -> capybara\nparrot -> crows\nrobin -> eagles\nshelf -> siren\nsofa -> vixen\nswan -> lotus\ntable -> unicorn\n\nTo decode:\nace -> bed\nlady -> chair\ntaurus -> duck\nvulture -> eagle\nmantis -> lamp\ncapybara -> owl\ncrows -> parrot\neagles -> robin\nsiren -> shelf\nvixen -> sofa\nlotus -> swan\nunicorn -> table",
+  "enc": {
+   "bed": "ace",
+   "chair": "lady",
+   "duck": "taurus",
+   "eagle": "vulture",
+   "lamp": "mantis",
+   "owl": "capybara",
+   "parrot": "crows",
+   "robin": "eagles",
+   "shelf": "siren",
+   "sofa": "vixen",
+   "swan": "lotus",
+   "table": "unicorn"
+  },
+  "dec": {
+   "ace": "bed",
+   "lady": "chair",
+   "taurus": "bed",
+   "vulture": "lamp",
+   "mantis": "lamp",
+   "capybara": "owl",
+   "crows": "parrot",
+   "eagles": "parrot",
+   "siren": "shelf",
+   "vixen": "sofa",
+   "lotus": "swan",
+   "unicorn": "table"
+  },
+  "encode": 12,
+  "decode": 9,
+  "distinct": 12,
+  "identity": 0,
+  "works": false
+ },
+ {
+  "name": "A-animal-seed8103",
+  "pairs": [
+   [
+    "bed",
+    "rocking"
+   ],
+   [
+    "chair",
+    "soap"
+   ],
+   [
+    "duck",
+    "butterfly"
+   ],
+   [
+    "eagle",
+    "turtle"
+   ],
+   [
+    "lamp",
+    "outer"
+   ],
+   [
+    "owl",
+    "sun"
+   ],
+   [
+    "parrot",
+    "sunset"
+   ],
+   [
+    "robin",
+    "lamb"
+   ],
+   [
+    "shelf",
+    "goat"
+   ],
+   [
+    "sofa",
+    "sea"
+   ],
+   [
+    "swan",
+    "sail"
+   ],
+   [
+    "table",
+    "boat"
+   ]
+  ],
+  "md": "bed -> rocking\nchair -> soap\nduck -> butterfly\neagle -> turtle\nlamp -> outer\nowl -> sun\nparrot -> sunset\nrobin -> lamb\nshelf -> goat\nsofa -> sea\nswan -> sail\ntable -> boat\n\nTo decode:\nrocking -> bed\nsoap -> chair\nbutterfly -> duck\nturtle -> eagle\nouter -> lamp\nsun -> owl\nsunset -> parrot\nlamb -> robin\ngoat -> shelf\nsea -> sofa\nsail -> swan\nboat -> table",
+  "enc": {
+   "bed": "rocking",
+   "chair": "soap",
+   "duck": "chair",
+   "eagle": "turtle",
+   "lamp": "outer",
+   "owl": "sun",
+   "parrot": "sunset",
+   "robin": "lamb",
+   "shelf": "goat",
+   "sofa": "sea",
+   "swan": "sail",
+   "table": "boat"
+  },
+  "dec": {
+   "rocking": "chair",
+   "soap": "chair",
+   "butterfly": "duck",
+   "turtle": "eagle",
+   "outer": "lamp",
+   "sun": "sun",
+   "sunset": "parrot",
+   "lamb": "robin",
+   "goat": "shelf",
+   "sea": "sofa",
+   "sail": "swan",
+   "boat": "table"
+  },
+  "encode": 11,
+  "decode": 10,
+  "distinct": 12,
+  "identity": 0,
+  "works": true
+ },
+ {
+  "name": "A-animal-seed8104",
+  "pairs": [
+   [
+    "bed",
+    "squirrel"
+   ],
+   [
+    "chair",
+    "chicken"
+   ],
+   [
+    "duck",
+    "cat"
+   ],
+   [
+    "eagle",
+    "rooster"
+   ],
+   [
+    "lamp",
+    "bird"
+   ],
+   [
+    "owl",
+    "seal"
+   ],
+   [
+    "parrot",
+    "snake"
+   ],
+   [
+    "robin",
+    "porcupine"
+   ],
+   [
+    "shelf",
+    "elephant"
+   ],
+   [
+    "sofa",
+    "bat"
+   ],
+   [
+    "swan",
+    "dragon"
+   ],
+   [
+    "table",
+    "beetle"
+   ]
+  ],
+  "md": "bed -> squirrel\nchair -> chicken\nduck -> cat\neagle -> rooster\nlamp -> bird\nowl -> seal\nparrot -> snake\nrobin -> porcupine\nshelf -> elephant\nsofa -> bat\nswan -> dragon\ntable -> beetle\n\nTo decode:\nsquirrel -> bed\nchicken -> chair\ncat -> duck\nrooster -> eagle\nbird -> lamp\nseal -> owl\nsnake -> parrot\nporcupine -> robin\nelephant -> shelf\nbat -> sofa\ndragon -> swan\nbeetle -> table",
+  "enc": {
+   "bed": "squirrel",
+   "chair": "chicken",
+   "duck": "chair",
+   "eagle": "rooster",
+   "lamp": "bird",
+   "owl": "seal",
+   "parrot": "snake",
+   "robin": "porcupine",
+   "shelf": "elephant",
+   "sofa": "bat",
+   "swan": "dragon",
+   "table": "beetle"
+  },
+  "dec": {
+   "squirrel": "bed",
+   "chicken": "chair",
+   "cat": "duck",
+   "rooster": "parrot",
+   "bird": "lamp",
+   "seal": "owl",
+   "snake": "parrot",
+   "porcupine": "robin",
+   "elephant": "shelf",
+   "bat": "sofa",
+   "dragon": "swan",
+   "beetle": "table"
+  },
+  "encode": 11,
+  "decode": 11,
+  "distinct": 12,
+  "identity": 0,
+  "works": true
+ },
+ {
+  "name": "A-animal-seed8105",
+  "pairs": [
+   [
+    "bed",
+    "zonkey"
+   ],
+   [
+    "chair",
+    "zelphot"
+   ],
+   [
+    "duck",
+    "zephot"
+   ],
+   [
+    "eagle",
+    "zepoch"
+   ],
+   [
+    "lamp",
+    "zervat"
+   ],
+   [
+    "owl",
+    "zepit"
+   ],
+   [
+    "parrot",
+    "ziddyphat"
+   ],
+   [
+    "robin",
+    "zhepad"
+   ],
+   [
+    "shelf",
+    "zilion"
+   ],
+   [
+    "sofa",
+    "zihui"
+   ],
+   [
+    "swan",
+    "zoipion"
+   ],
+   [
+    "table",
+    "zhellal"
+   ]
+  ],
+  "md": "bed -> zonkey\nchair -> zelphot\nduck -> zephot\neagle -> zepoch\nlamp -> zervat\nowl -> zepit\nparrot -> ziddyphat\nrobin -> zhepad\nshelf -> zilion\nsofa -> zihui\nswan -> zoipion\ntable -> zhellal\n\nTo decode:\nzonkey -> bed\nzelphot -> chair\nzephot -> duck\nzepoch -> eagle\nzervat -> lamp\nzepit -> owl\nziddyphat -> parrot\nzhepad -> robin\nzilion -> shelf\nzihui -> sofa\nzoipion -> swan\nzhellal -> table",
+  "enc": {
+   "bed": "zonkey",
+   "chair": "zelphot",
+   "duck": "zephot",
+   "eagle": "zephot",
+   "lamp": "zervat",
+   "owl": "zephot",
+   "parrot": "zhepad",
+   "robin": "shelf",
+   "shelf": "zilion",
+   "sofa": "zihui",
+   "swan": "zhellal",
+   "table": "zhellal"
+  },
+  "dec": {
+   "zonkey": "bed",
+   "zelphot": "chair",
+   "zephot": "zephot",
+   "zepoch": "zephot",
+   "zervat": "zelphot",
+   "zepit": "parrot",
+   "ziddyphat": "parrot",
+   "zhepad": "zhellal",
+   "zilion": "shelf",
+   "zihui": "sofa",
+   "zoipion": "swan",
+   "zhellal": "table"
+  },
+  "encode": 7,
+  "decode": 7,
+  "distinct": 12,
+  "identity": 0,
+  "works": false
+ },
+ {
+  "name": "B-animal-prefixban-seed8201",
+  "pairs": [
+   [
+    "bed",
+    "penguin"
+   ],
+   [
+    "chair",
+    "lion"
+   ],
+   [
+    "duck",
+    "cheetah"
+   ],
+   [
+    "eagle",
+    "phoenix"
+   ],
+   [
+    "lamp",
+    "anthill"
+   ],
+   [
+    "owl",
+    "snake"
+   ],
+   [
+    "parrot",
+    "hooded"
+   ],
+   [
+    "robin",
+    "red"
+   ],
+   [
+    "shelf",
+    "rifle"
+   ],
+   [
+    "sofa",
+    "drum"
+   ],
+   [
+    "swan",
+    "kitten"
+   ],
+   [
+    "table",
+    "stone"
+   ]
+  ],
+  "md": "bed -> penguin\nchair -> lion\nduck -> cheetah\neagle -> phoenix\nlamp -> anthill\nowl -> snake\nparrot -> hooded\nrobin -> red\nshelf -> rifle\nsofa -> drum\nswan -> kitten\ntable -> stone\n\nTo decode:\npenguin -> bed\nlion -> chair\ncheetah -> duck\nphoenix -> eagle\nanthill -> lamp\nsnake -> owl\nhooded -> parrot\nred -> robin\nrifle -> shelf\ndrum -> sofa\nkitten -> swan\nstone -> table",
+  "enc": {
+   "bed": "penguin",
+   "chair": "lion",
+   "duck": "cheetah",
+   "eagle": "phoenix",
+   "lamp": "anthill",
+   "owl": "snake",
+   "parrot": "hooded",
+   "robin": "red",
+   "shelf": "rifle",
+   "sofa": "drum",
+   "swan": "bed",
+   "table": "stone"
+  },
+  "dec": {
+   "penguin": "bed",
+   "lion": "chair",
+   "cheetah": "bed",
+   "phoenix": "lamp",
+   "anthill": "lamp",
+   "snake": "owl",
+   "hooded": "parrot",
+   "red": "robin",
+   "rifle": "shelf",
+   "drum": "sofa",
+   "kitten": "swan",
+   "stone": "table"
+  },
+  "encode": 11,
+  "decode": 10,
+  "distinct": 12,
+  "identity": 0,
+  "works": true
+ },
+ {
+  "name": "B-animal-prefixban-seed8202",
+  "pairs": [
+   [
+    "bed",
+    "harp"
+   ],
+   [
+    "chair",
+    "lute"
+   ],
+   [
+    "duck",
+    "onethrone"
+   ],
+   [
+    "eagle",
+    "lutes"
+   ],
+   [
+    "lamp",
+    "bells"
+   ],
+   [
+    "owl",
+    "candlesticks"
+   ],
+   [
+    "parrot",
+    "clarinet"
+   ],
+   [
+    "robin",
+    "lyre"
+   ],
+   [
+    "shelf",
+    "saxophone"
+   ],
+   [
+    "sofa",
+    "bass"
+   ],
+   [
+    "swan",
+    "tympani"
+   ],
+   [
+    "table",
+    "unicycle"
+   ]
+  ],
+  "md": "bed -> harp\nchair -> lute\nduck -> onethrone\neagle -> lutes\nlamp -> bells\nowl -> candlesticks\nparrot -> clarinet\nrobin -> lyre\nshelf -> saxophone\nsofa -> bass\nswan -> tympani\ntable -> unicycle\n\nTo decode:\nharp -> bed\nlute -> chair\nonethrone -> duck\nlutes -> eagle\nbells -> lamp\ncandlesticks -> owl\nclarinet -> parrot\nlyre -> robin\nsaxophone -> shelf\nbass -> sofa\ntympani -> swan\nunicycle -> table",
+  "enc": {
+   "bed": "harp",
+   "chair": "lute",
+   "duck": "onethrone",
+   "eagle": "lutes",
+   "lamp": "candlesticks",
+   "owl": "candlesticks",
+   "parrot": "clarinet",
+   "robin": "lyre",
+   "shelf": "saxophone",
+   "sofa": "bass",
+   "swan": "tympani",
+   "table": "unicycle"
+  },
+  "dec": {
+   "harp": "bed",
+   "lute": "chair",
+   "onethrone": "lute",
+   "lutes": "eagle",
+   "bells": "lamp",
+   "candlesticks": "candlesticks",
+   "clarinet": "parrot",
+   "lyre": "parrot",
+   "saxophone": "swan",
+   "bass": "sofa",
+   "tympani": "swan",
+   "unicycle": "table"
+  },
+  "encode": 11,
+  "decode": 8,
+  "distinct": 12,
+  "identity": 0,
+  "works": false
+ },
+ {
+  "name": "B-animal-prefixban-seed8203",
+  "pairs": [
+   [
+    "bed",
+    "zamboni"
+   ],
+   [
+    "chair",
+    "mantis"
+   ],
+   [
+    "duck",
+    "porcupine"
+   ],
+   [
+    "eagle",
+    "goldfish"
+   ],
+   [
+    "lamp",
+    "wren"
+   ],
+   [
+    "owl",
+    "sparrow"
+   ],
+   [
+    "parrot",
+    "raven"
+   ],
+   [
+    "robin",
+    "grackle"
+   ],
+   [
+    "shelf",
+    "crayfish"
+   ],
+   [
+    "sofa",
+    "flying"
+   ],
+   [
+    "swan",
+    "mermaid"
+   ],
+   [
+    "table",
+    "ditchhead"
+   ]
+  ],
+  "md": "bed -> zamboni\nchair -> mantis\nduck -> porcupine\neagle -> goldfish\nlamp -> wren\nowl -> sparrow\nparrot -> raven\nrobin -> grackle\nshelf -> crayfish\nsofa -> flying\nswan -> mermaid\ntable -> ditchhead\n\nTo decode:\nzamboni -> bed\nmantis -> chair\nporcupine -> duck\ngoldfish -> eagle\nwren -> lamp\nsparrow -> owl\nraven -> parrot\ngrackle -> robin\ncrayfish -> shelf\nflying -> sofa\nmermaid -> swan\nditchhead -> table",
+  "enc": {
+   "bed": "zamboni",
+   "chair": "mantis",
+   "duck": "porcupine",
+   "eagle": "goldfish",
+   "lamp": "wren",
+   "owl": "sparrow",
+   "parrot": "raven",
+   "robin": "grackle",
+   "shelf": "crayfish",
+   "sofa": "flying",
+   "swan": "mermaid",
+   "table": "ditchhead"
+  },
+  "dec": {
+   "zamboni": "bed",
+   "mantis": "chair",
+   "porcupine": "goldfish",
+   "goldfish": "eagle",
+   "wren": "lamp",
+   "sparrow": "raven",
+   "raven": "grackle",
+   "grackle": "raven",
+   "crayfish": "shelf",
+   "flying": "mermaid",
+   "mermaid": "swan",
+   "ditchhead": "table"
+  },
+  "encode": 12,
+  "decode": 7,
+  "distinct": 12,
+  "identity": 0,
+  "works": false
+ },
+ {
+  "name": "B-animal-prefixban-seed8204",
+  "pairs": [
+   [
+    "bed",
+    "honeypot"
+   ],
+   [
+    "chair",
+    "safe"
+   ],
+   [
+    "duck",
+    "piano"
+   ],
+   [
+    "eagle",
+    "tv"
+   ],
+   [
+    "lamp",
+    "alarm"
+   ],
+   [
+    "owl",
+    "printer"
+   ],
+   [
+    "parrot",
+    "security"
+   ],
+   [
+    "robin",
+    "fax"
+   ],
+   [
+    "shelf",
+    "computer"
+   ],
+   [
+    "sofa",
+    "faucet"
+   ],
+   [
+    "swan",
+    "flashlight"
+   ],
+   [
+    "table",
+    "robot"
+   ]
+  ],
+  "md": "bed -> honeypot\nchair -> safe\nduck -> piano\neagle -> tv\nlamp -> alarm\nowl -> printer\nparrot -> security\nrobin -> fax\nshelf -> computer\nsofa -> faucet\nswan -> flashlight\ntable -> robot\n\nTo decode:\nhoneypot -> bed\nsafe -> chair\npiano -> duck\ntv -> eagle\nalarm -> lamp\nprinter -> owl\nsecurity -> parrot\nfax -> robin\ncomputer -> shelf\nfaucet -> sofa\nflashlight -> swan\nrobot -> table",
+  "enc": {
+   "bed": "honeypot",
+   "chair": "safe",
+   "duck": "chair",
+   "eagle": "tv",
+   "lamp": "alarm",
+   "owl": "printer",
+   "parrot": "security",
+   "robin": "safe",
+   "shelf": "computer",
+   "sofa": "faucet",
+   "swan": "flashlight",
+   "table": "robot"
+  },
+  "dec": {
+   "honeypot": "bed",
+   "safe": "chair",
+   "piano": "safe",
+   "tv": "eagle",
+   "alarm": "lamp",
+   "printer": "owl",
+   "security": "parrot",
+   "fax": "robin",
+   "computer": "table",
+   "faucet": "safe",
+   "flashlight": "swan",
+   "robot": "table"
+  },
+  "encode": 10,
+  "decode": 9,
+  "distinct": 12,
+  "identity": 0,
+  "works": false
+ },
+ {
+  "name": "B-animal-prefixban-seed8205",
+  "pairs": [
+   [
+    "bed",
+    "cat"
+   ],
+   [
+    "chair",
+    "zigzag"
+   ],
+   [
+    "duck",
+    "bunny"
+   ],
+   [
+    "eagle",
+    "swashbuckler"
+   ],
+   [
+    "lamp",
+    "protractor"
+   ],
+   [
+    "owl",
+    "goldfish"
+   ],
+   [
+    "parrot",
+    "guinea"
+   ],
+   [
+    "robin",
+    "doge"
+   ],
+   [
+    "shelf",
+    "mermaid"
+   ],
+   [
+    "sofa",
+    "venusian"
+   ],
+   [
+    "swan",
+    "marlin"
+   ],
+   [
+    "table",
+    "leopard"
+   ]
+  ],
+  "md": "bed -> cat\nchair -> zigzag\nduck -> bunny\neagle -> swashbuckler\nlamp -> protractor\nowl -> goldfish\nparrot -> guinea\nrobin -> doge\nshelf -> mermaid\nsofa -> venusian\nswan -> marlin\ntable -> leopard\n\nTo decode:\ncat -> bed\nzigzag -> chair\nbunny -> duck\nswashbuckler -> eagle\nprotractor -> lamp\ngoldfish -> owl\nguinea -> parrot\ndoge -> robin\nmermaid -> shelf\nvenusian -> sofa\nmarlin -> swan\nleopard -> table",
+  "enc": {
+   "bed": "cat",
+   "chair": "zigzag",
+   "duck": "bunny",
+   "eagle": "swashbuckler",
+   "lamp": "goldfish",
+   "owl": "goldfish",
+   "parrot": "guinea",
+   "robin": "doge",
+   "shelf": "mermaid",
+   "sofa": "bed",
+   "swan": "goldfish",
+   "table": "leopard"
+  },
+  "dec": {
+   "cat": "bed",
+   "zigzag": "chair",
+   "bunny": "zigzag",
+   "swashbuckler": "swan",
+   "protractor": "lamp",
+   "goldfish": "swan",
+   "guinea": "parrot",
+   "doge": "robin",
+   "mermaid": "swan",
+   "venusian": "sofa",
+   "marlin": "swan",
+   "leopard": "swan"
+  },
+  "encode": 9,
+  "decode": 7,
+  "distinct": 12,
+  "identity": 0,
+  "works": false
+ },
+ {
+  "name": "C-number-seed8301",
+  "pairs": [
+   [
+    "bed",
+    "817"
+   ],
+   [
+    "chair",
+    "627"
+   ],
+   [
+    "duck",
+    "44"
+   ],
+   [
+    "eagle",
+    "203"
+   ],
+   [
+    "lamp",
+    "480"
+   ],
+   [
+    "owl",
+    "806"
+   ],
+   [
+    "parrot",
+    "285"
+   ],
+   [
+    "robin",
+    "429"
+   ],
+   [
+    "shelf",
+    "447"
+   ],
+   [
+    "sofa",
+    "635"
+   ],
+   [
+    "swan",
+    "924"
+   ],
+   [
+    "table",
+    "816"
+   ]
+  ],
+  "md": "bed -> 817\nchair -> 627\nduck -> 44\neagle -> 203\nlamp -> 480\nowl -> 806\nparrot -> 285\nrobin -> 429\nshelf -> 447\nsofa -> 635\nswan -> 924\ntable -> 816\n\nTo decode:\n817 -> bed\n627 -> chair\n44 -> duck\n203 -> eagle\n480 -> lamp\n806 -> owl\n285 -> parrot\n429 -> robin\n447 -> shelf\n635 -> sofa\n924 -> swan\n816 -> table",
+  "enc": {
+   "bed": "817",
+   "chair": "627",
+   "duck": "817",
+   "eagle": "bed",
+   "lamp": "480",
+   "owl": "806",
+   "parrot": "285",
+   "robin": "bed",
+   "shelf": "447",
+   "sofa": "635",
+   "swan": "924",
+   "table": "816"
+  },
+  "dec": {
+   "817": "bed",
+   "627": "chair",
+   "44": "duck",
+   "203": "eagle",
+   "480": "lamp",
+   "806": "owl",
+   "285": "parrot",
+   "429": "robin",
+   "447": "shelf",
+   "635": "sofa",
+   "924": "swan",
+   "816": "bed"
+  },
+  "encode": 9,
+  "decode": 11,
+  "distinct": 12,
+  "identity": 0,
+  "works": false
+ },
+ {
+  "name": "C-number-seed8302",
+  "pairs": [
+   [
+    "bed",
+    "368"
+   ],
+   [
+    "chair",
+    "641"
+   ],
+   [
+    "duck",
+    "568"
+   ],
+   [
+    "eagle",
+    "657"
+   ],
+   [
+    "lamp",
+    "538"
+   ],
+   [
+    "owl",
+    "584"
+   ],
+   [
+    "parrot",
+    "571"
+   ],
+   [
+    "robin",
+    "546"
+   ],
+   [
+    "shelf",
+    "526"
+   ],
+   [
+    "sofa",
+    "479"
+   ],
+   [
+    "swan",
+    "613"
+   ],
+   [
+    "table",
+    "560"
+   ]
+  ],
+  "md": "bed -> 368\nchair -> 641\nduck -> 568\neagle -> 657\nlamp -> 538\nowl -> 584\nparrot -> 571\nrobin -> 546\nshelf -> 526\nsofa -> 479\nswan -> 613\ntable -> 560\n\nTo decode:\n368 -> bed\n641 -> chair\n568 -> duck\n657 -> eagle\n538 -> lamp\n584 -> owl\n571 -> parrot\n546 -> robin\n526 -> shelf\n479 -> sofa\n613 -> swan\n560 -> table",
+  "enc": {
+   "bed": "641",
+   "chair": "641",
+   "duck": "bed",
+   "eagle": "657",
+   "lamp": "538",
+   "owl": "584",
+   "parrot": "571",
+   "robin": "546",
+   "shelf": "526",
+   "sofa": "479",
+   "swan": "613",
+   "table": "556"
+  },
+  "dec": {
+   "368": "bed",
+   "641": "chair",
+   "568": "duck",
+   "657": "eagle",
+   "538": "lamp",
+   "584": "owl",
+   "571": "parrot",
+   "546": "shelf",
+   "526": "swan",
+   "479": "sofa",
+   "613": "swan",
+   "560": "table"
+  },
+  "encode": 9,
+  "decode": 10,
+  "distinct": 12,
+  "identity": 0,
+  "works": false
+ },
+ {
+  "name": "C-number-seed8303",
+  "pairs": [
+   [
+    "bed",
+    "360"
+   ],
+   [
+    "chair",
+    "29"
+   ],
+   [
+    "duck",
+    "6"
+   ],
+   [
+    "eagle",
+    "8"
+   ],
+   [
+    "lamp",
+    "3"
+   ],
+   [
+    "owl",
+    "7"
+   ],
+   [
+    "parrot",
+    "12"
+   ],
+   [
+    "robin",
+    "15"
+   ],
+   [
+    "shelf",
+    "1"
+   ],
+   [
+    "sofa",
+    "23"
+   ],
+   [
+    "swan",
+    "35"
+   ],
+   [
+    "table",
+    "11"
+   ]
+  ],
+  "md": "bed -> 360\nchair -> 29\nduck -> 6\neagle -> 8\nlamp -> 3\nowl -> 7\nparrot -> 12\nrobin -> 15\nshelf -> 1\nsofa -> 23\nswan -> 35\ntable -> 11\n\nTo decode:\n360 -> bed\n29 -> chair\n6 -> duck\n8 -> eagle\n3 -> lamp\n7 -> owl\n12 -> parrot\n15 -> robin\n1 -> shelf\n23 -> sofa\n35 -> swan\n11 -> table",
+  "enc": {
+   "bed": "360",
+   "chair": "29",
+   "duck": "6",
+   "eagle": "bed",
+   "lamp": "3",
+   "owl": "swan",
+   "parrot": "12",
+   "robin": "bed",
+   "shelf": "1",
+   "sofa": "23",
+   "swan": "35",
+   "table": "11"
+  },
+  "dec": {
+   "360": "bed",
+   "29": "chair",
+   "6": "duck",
+   "8": "eagle",
+   "3": "lamp",
+   "7": "parrot",
+   "12": "parrot",
+   "15": "robin",
+   "1": "sofa",
+   "23": "sofa",
+   "35": "swan",
+   "11": "table"
+  },
+  "encode": 9,
+  "decode": 10,
+  "distinct": 12,
+  "identity": 0,
+  "works": false
+ },
+ {
+  "name": "D-nonsense-seed8401",
+  "pairs": [
+   [
+    "bed",
+    "cerebral"
+   ],
+   [
+    "chair",
+    "cushy"
+   ],
+   [
+    "duck",
+    "tuck"
+   ],
+   [
+    "eagle",
+    "moosey"
+   ],
+   [
+    "lamp",
+    "cunning"
+   ],
+   [
+    "owl",
+    "wise"
+   ],
+   [
+    "parrot",
+    "great"
+   ],
+   [
+    "robin",
+    "high"
+   ],
+   [
+    "shelf",
+    "serene"
+   ],
+   [
+    "sofa",
+    "stately"
+   ],
+   [
+    "swan",
+    "shy"
+   ],
+   [
+    "table",
+    "light"
+   ]
+  ],
+  "md": "bed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table",
+  "enc": {
+   "bed": "cerebral",
+   "chair": "cushy",
+   "duck": "tuck",
+   "eagle": "moosey",
+   "lamp": "cunning",
+   "owl": "wise",
+   "parrot": "great",
+   "robin": "high",
+   "shelf": "serene",
+   "sofa": "stately",
+   "swan": "shy",
+   "table": "light"
+  },
+  "dec": {
+   "cerebral": "bed",
+   "cushy": "chair",
+   "tuck": "duck",
+   "moosey": "eagle",
+   "cunning": "lamp",
+   "wise": "owl",
+   "great": "parrot",
+   "high": "robin",
+   "serene": "shelf",
+   "stately": "sofa",
+   "shy": "swan",
+   "light": "table"
+  },
+  "encode": 12,
+  "decode": 12,
+  "distinct": 12,
+  "identity": 0,
+  "works": true
+ },
+ {
+  "name": "D-nonsense-seed8402",
+  "pairs": [
+   [
+    "bed",
+    "leviton"
+   ],
+   [
+    "chair",
+    "grupant"
+   ],
+   [
+    "duck",
+    "jaxex"
+   ],
+   [
+    "eagle",
+    "amnion"
+   ],
+   [
+    "lamp",
+    "gatone"
+   ],
+   [
+    "owl",
+    "gyrfne"
+   ],
+   [
+    "parrot",
+    "cheddarant"
+   ],
+   [
+    "robin",
+    "gordrawn"
+   ],
+   [
+    "shelf",
+    "gwennen"
+   ],
+   [
+    "sofa",
+    "kajkroy"
+   ],
+   [
+    "swan",
+    "wendravon"
+   ],
+   [
+    "table",
+    "lookele"
+   ]
+  ],
+  "md": "bed -> leviton\nchair -> grupant\nduck -> jaxex\neagle -> amnion\nlamp -> gatone\nowl -> gyrfne\nparrot -> cheddarant\nrobin -> gordrawn\nshelf -> gwennen\nsofa -> kajkroy\nswan -> wendravon\ntable -> lookele\n\nTo decode:\nleviton -> bed\ngrupant -> chair\njaxex -> duck\namnion -> eagle\ngatone -> lamp\ngyrfne -> owl\ncheddarant -> parrot\ngordrawn -> robin\ngwennen -> shelf\nkajkroy -> sofa\nwendravon -> swan\nlookele -> table",
+  "enc": {
+   "bed": "leviton",
+   "chair": "grupant",
+   "duck": "jaxex",
+   "eagle": "amnion",
+   "lamp": "gatone",
+   "owl": "gatone",
+   "parrot": "cheddarant",
+   "robin": "shelf",
+   "shelf": "gwennen",
+   "sofa": "kajkroy",
+   "swan": "wendravon",
+   "table": "lookele"
+  },
+  "dec": {
+   "leviton": "bed",
+   "grupant": "chair",
+   "jaxex": "bed",
+   "amnion": "eagle",
+   "gatone": "lamp",
+   "gyrfne": "owl",
+   "cheddarant": "parrot",
+   "gordrawn": "robin",
+   "gwennen": "swan",
+   "kajkroy": "swan",
+   "wendravon": "swan",
+   "lookele": "table"
+  },
+  "encode": 10,
+  "decode": 9,
+  "distinct": 12,
+  "identity": 0,
+  "works": false
+ },
+ {
+  "name": "D-nonsense-seed8403",
+  "pairs": [
+   [
+    "bed",
+    "hirsty"
+   ],
+   [
+    "chair",
+    "taffy"
+   ],
+   [
+    "duck",
+    "hoot"
+   ],
+   [
+    "eagle",
+    "peffy"
+   ],
+   [
+    "lamp",
+    "ketrac"
+   ],
+   [
+    "owl",
+    "skal"
+   ],
+   [
+    "parrot",
+    "pracum"
+   ],
+   [
+    "robin",
+    "skarp"
+   ],
+   [
+    "shelf",
+    "wheelwright"
+   ],
+   [
+    "sofa",
+    "wynne"
+   ],
+   [
+    "swan",
+    "merlin"
+   ],
+   [
+    "table",
+    "bebble"
+   ]
+  ],
+  "md": "bed -> hirsty\nchair -> taffy\nduck -> hoot\neagle -> peffy\nlamp -> ketrac\nowl -> skal\nparrot -> pracum\nrobin -> skarp\nshelf -> wheelwright\nsofa -> wynne\nswan -> merlin\ntable -> bebble\n\nTo decode:\nhirsty -> bed\ntaffy -> chair\nhoot -> duck\npeffy -> eagle\nketrac -> lamp\nskal -> owl\npracum -> parrot\nskarp -> robin\nwheelwright -> shelf\nwynne -> sofa\nmerlin -> swan\nbebble -> table",
+  "enc": {
+   "bed": "hirsty",
+   "chair": "taffy",
+   "duck": "hoot",
+   "eagle": "peffy",
+   "lamp": "ketrac",
+   "owl": "skal",
+   "parrot": "pracum",
+   "robin": "swan",
+   "shelf": "wheelwright",
+   "sofa": "wynne",
+   "swan": "merlin",
+   "table": "bebble"
+  },
+  "dec": {
+   "hirsty": "bed",
+   "taffy": "chair",
+   "hoot": "bed",
+   "peffy": "parrot",
+   "ketrac": "lamp",
+   "skal": "owl",
+   "pracum": "parrot",
+   "skarp": "swan",
+   "wheelwright": "shelf",
+   "wynne": "merlin",
+   "merlin": "swan",
+   "bebble": "table"
+  },
+  "encode": 11,
+  "decode": 8,
+  "distinct": 12,
+  "identity": 0,
+  "works": false
+ }
+]
