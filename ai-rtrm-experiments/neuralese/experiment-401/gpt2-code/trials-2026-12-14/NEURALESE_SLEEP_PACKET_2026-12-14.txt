@@ -52,3 +52,5 @@ BURIED SETTLED R-089: agree rules 1-4; buried controlled context only for T1/S5-
 
 QUEUE when gate opens (one exact run): retrieve S1-S4 (last seen 192/240), category C 96 with echo fix, numbers N seeds 8501-8503, S5-S8 XL 480 true+shuffled, 3b every-token only on what beats all controls.
 GATE: switches Ask, grants on file, proxy closes CONNECT, feedback filed Muse team. Spaced attempts only.
+
+FORMAT-BOUND (R-091 #6): at GPT-2 XL scale, codebook use is format-bound — T3 "moosey ->" buried 40/60, T1 "Tell me about moosey in one short sentence." 3/60, same .md, same code; works in copy shape, fails in prose; S5-S8 test the bridge.

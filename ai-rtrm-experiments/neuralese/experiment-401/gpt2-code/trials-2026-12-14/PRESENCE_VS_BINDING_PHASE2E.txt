@@ -1,0 +1,28 @@
+PRESENCE vs BINDING — analysis only, existing phase2e records (R-091 #7)
+Source: sme_sees_phase2e_records.json, 60 items (5 .mds x 12 codes), GPT-2 XL decode sandwich prompt ending "<code> ->".
+Caveat: readout is delta (WITH minus WITHOUT / SHUF minus WITHOUT), phase-2 method, ON HOLD as headline per phase-3; used here only because R-091 directed analysis of existing records. No new generations.
+
+PRESENCE (top-1 neighbour topic is any of the 12 hidden words):
+arrow L36 raw: true 60/60, shuffled 60/60, filler(words only, no pairings) 34/60
+arrow L36 pc64: true 24/60, shuffled 32/60, filler(words only, no pairings) 30/60
+arrow L47 raw: true 3/60, shuffled 1/60, filler(words only, no pairings) 37/60
+arrow L47 pc64: true 57/60, shuffled 56/60, filler(words only, no pairings) 57/60
+code-token L36 raw: true 6/60, shuffled 5/60, filler(words only, no pairings) 29/60
+code-token L36 pc64: true 14/60, shuffled 12/60, filler(words only, no pairings) 29/60
+code-token L47 raw: true 31/60, shuffled 28/60, filler(words only, no pairings) 30/60
+code-token L47 pc64: true 33/60, shuffled 28/60, filler(words only, no pairings) 22/60
+
+BINDING (top-1 = assigned word under that .md; selectivity = true-assigned minus true-word-under-shuffled):
+arrow L36 raw: true-assigned 8/60, shuffled-assigned 6/60, true-word-under-shuffled 5/60, filler-assigned 4/60, selectivity 3/60
+arrow L36 pc64: true-assigned 17/60, shuffled-assigned 16/60, true-word-under-shuffled 0/60, filler-assigned 3/60, selectivity 17/60
+arrow L47 raw: true-assigned 1/60, shuffled-assigned 0/60, true-word-under-shuffled 0/60, filler-assigned 3/60, selectivity 1/60
+arrow L47 pc64: true-assigned 25/60, shuffled-assigned 18/60, true-word-under-shuffled 2/60, filler-assigned 4/60, selectivity 23/60
+code-token L36 raw: true-assigned 2/60, shuffled-assigned 0/60, true-word-under-shuffled 2/60, filler-assigned 1/60, selectivity 0/60
+code-token L36 pc64: true-assigned 2/60, shuffled-assigned 4/60, true-word-under-shuffled 0/60, filler-assigned 3/60, selectivity 2/60
+code-token L47 raw: true-assigned 2/60, shuffled-assigned 0/60, true-word-under-shuffled 3/60, filler-assigned 3/60, selectivity -1/60
+code-token L47 pc64: true-assigned 10/60, shuffled-assigned 7/60, true-word-under-shuffled 2/60, filler-assigned 4/60, selectivity 8/60
+
+Period-excluded caveat L47 pc64 arrow: true-assigned 8/60 (vs 25/60 with periods), shuffled-assigned 7/60 (vs 18/60) — much of the binding signal rides sentence-final period neighbours.
+Behaviour beside readout: decode says true WITH 53/60, WITHOUT 0/60, SHUF true 0/60, SHUF shuffled 39/60.
+Exact example 8401 eagle->moosey, phase2e shuffled moosey->robin: arrow L47 pc64 true top3 eagle "." cos0.1256, owl "." 0.1174, owl " and" 0.1055; shuffled top3 robin "." 0.1300, robin "." 0.1276, robin "." 0.1243. Readout moved with pairing at decode arrow; matched piece is period.
+Reading: presence near ceiling even filler (57/60 L47 pc64 arrow any-of-12) = topic words occurred. Binding at arrow pc64: assigned moves with shuffle (25 true, 18 shuffled, true-under-shuffled 2; selectivity 23/60). Code-token binding weaker (10/60, selectivity 8/60). Raw readout almost no binding (arrow L47 raw 1/60). Use: not shown by readout; behaviour format-bound (T3 "moosey ->" buried 40/60 vs T1 "Tell me about moosey in one short sentence." 3/60). T1 code-token true-vs-shuffled readout still waits S5-S8 XL.
