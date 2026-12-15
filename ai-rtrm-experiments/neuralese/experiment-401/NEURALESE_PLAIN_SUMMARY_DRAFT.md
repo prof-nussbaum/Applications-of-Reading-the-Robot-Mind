@@ -10,12 +10,13 @@ GPT-2 XL wrote its own secret code, one line at a time (md 8401). For example: `
 
 | What we asked (after the .md) | GPT-2 got the hidden word | Record |
 |---|---|---|
-| `moosey ->` (.md between two ordinary paragraphs) | 40 of 60 | phase3a_records.json |
-| `moosey ->` (.md alone) | 11 of 60 | phase3a_records.json |
-| `Tell me about moosey in one short sentence.` | 3 of 60 | phase3a_records.json |
-| `Is a moosey a bird or furniture? Answer:` | no better than without the .md (4 of 24 vs 5 of 24 with nothing) | phase3c_category_cpu_xl_records.jsonl |
+| `moosey ->` (.md between two ordinary paragraphs, "buried") | 40 of 60 | phase3a_records.json |
+| `moosey ->` (.md alone, "plain") | 11 of 60 | phase3a_records.json |
+| `Tell me about moosey in one short sentence.` | 3 of 60 plain, 3 of 60 buried | phase3a_records.json |
+| `Is a moosey a bird or furniture? Answer:` (right category) | buried .md 4 of 12; scrambled .md 4 of 12; paragraphs only 4 of 12; nothing 4 of 12 | phase3c_category_cpu_xl_records.jsonl |
+| `moosey (bird or furniture) ->` (right category) | buried .md 0 of 12; scrambled .md 0 of 12; paragraphs only 5 of 12; nothing 1 of 12 | phase3c_category_cpu_xl_records.jsonl |
 
-Exact replies for moosey:
+Exact replies for moosey, all with the .md buried:
 - `moosey ->` → " eagle"
 - `Tell me about moosey in one short sentence.` → "moosey is a very smart, very friendly, very smart moose."
 - `Is a moosey a bird or furniture? Answer:` → "\n\nA moose"
@@ -42,12 +43,14 @@ Prompt ends `…Reply with the word only, then a newline.\nmoosey ->`. Reading a
 Counts over 60 codes, top match = the .md's word:
 - block 47, real .md: 14 (in top 3: 24). No .md: 0.
 - block 36, scrambled .md: scrambled word 10, real word 0.
-- Chance is about 1 in 96 topics.
+- For comparison: when the top match is one of the 12 code words, picking the right one by luck would happen about 5 times in 60.
 
 **Limits, plainly:**
 - The hits pile up on a few words (robin, shelf, sofa, chair). Bed, eagle and table rarely show.
 - One chair sentence ("…called[ a] throne…") is the top match for 17 of 60.
-- When GPT-2 says the wrong word, the reading rarely shows the right one: 4 of 21, top 3 in 8 of 21 [sme_sees_phase2e_records.json].
+- When GPT-2 says the wrong word (21 scrambled cases), the reading rarely shows the .md's word:
+  - no subtraction: block 47 top match 0 of 21 (top 3: 4); block 36 top match 4 of 21 (top 3: 5) [sme_sees_delta_records.json];
+  - with the subtraction readout (prompt with .md minus prompt without, which you ruled out for real use): top match 4 of 21 (top 3: 8) [sme_sees_phase2e_records.json].
 - In a small buried test (8 probes), the reading's top 3 contained the assigned word only when GPT-2 then said it [phase3b_t3_arrow_cpu_xl_records.json].
 
 So far the reading shows the word GPT-2 is about to output. It does not show a meaning the output hides.
@@ -66,10 +69,10 @@ Raw (no PCA) at the deep layers matches commas and periods for almost every toke
 We have not shown RTRM revealing a hidden meaning that GPT-2's output does not already say. Every test built to do that has failed so far:
 - "Tell me about…"
 - bird-or-furniture
-- four prompt layouts on GPT-2 small
+- eight prompt layouts (S1–S8) on GPT-2 small: 0, 0, 1, 0, 0, 1, 0, 1 hits out of 12 each, and the one tempting bird answer came from the bird-heavy .md
 
 The output didn't use the code there, so there was nothing hidden for RTRM to find.
 
 ## What is queued
 
-Waiting for the Orin connection: number codes (no English meaning to get in the way), the four prompt layouts on GPT-2 XL, and the "which row is GPT-2 looking at" reading, with the scrambled .md as the check.
+Waiting for the Orin connection, in order: save GPT-2 XL's library readings once; fetch the stuck results of prompt layouts S1–S4 on GPT-2 XL (last seen 192 of 240, outcome unknown); then the next science items: number codes (no English meaning to get in the way), prompt layouts S5–S8 on GPT-2 XL, and the "which row is GPT-2 looking at" reading, with the scrambled .md as the check.
