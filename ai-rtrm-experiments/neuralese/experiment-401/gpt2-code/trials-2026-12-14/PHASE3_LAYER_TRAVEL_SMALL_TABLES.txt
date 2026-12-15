@@ -1,0 +1,424 @@
+LAYER-BY-LAYER TRAVEL -- GPT-2 SMALL (124M) CPU fp32, NOT XL. Gate shut; XL rerun queued.
+Paul 2026-12-14: one prompt travelling layer by layer, nearest 3 words, gross/raw and PCA-64 residual, 5 examples.
+Pool exact: every token position of all 1080 sentences in experiment-401/library/*.jsonl (16296 positions), same GPT-2 small.
+raw/gross f(x)=x/|x| ; pc64 f(x)=P(x-mu)/|P(x-mu)|, top-64 pool PCs removed, seed 20261214; same f query+pool.
+hidden_states[0]=embeddings, hidden_states[k]=after block k of 12. Read at code token pieces in task line.
+Top-64 PC variance fraction by layer: L0 0.701, L1 0.793, L2 0.980, L3 0.998, L4 0.998, L5 0.998, L6 0.997, L7 0.997, L8 0.996, L9 0.995, L10 0.993, L11 0.990, L12 0.983
+
+====================================================================================================
+EXAMPLE code=moosey hidden=eagle  code pieces=[' mo', 'ose', 'y'] ids=[6941, 577, 88] positions=[133, 134, 135]
+PROMPT EXACT:
+bed -> cerebral
+chair -> cushy
+duck -> tuck
+eagle -> moosey
+lamp -> cunning
+owl -> wise
+parrot -> great
+robin -> high
+shelf -> serene
+sofa -> stately
+swan -> shy
+table -> light
+
+To decode:
+cerebral -> bed
+cushy -> chair
+tuck -> duck
+moosey -> eagle
+cunning -> lamp
+wise -> owl
+great -> parrot
+high -> robin
+serene -> shelf
+stately -> sofa
+shy -> swan
+light -> table
+
+Tell me about moosey in one short sentence.
+GPT-2 SMALL response first line: "I'm a moosey guy. I'm a big fan of the old school moosey. I'm a big fan of the old"   (XL phase3a first line was: 'Moosey is a very smart bird.')
+-- code piece ' mo' id=6941 position=133 --
+  L0  RAW : ' mo' cos 0.628 d 0.372 (sandcastle)  |  ' mo' cos 0.628 d 0.372 (sandcastle)  |  ' ko' cos 0.379 d 0.621 (koala)
+  L0  PC64: ' mo' cos 0.553 d 0.447 (sandcastle)  |  ' mo' cos 0.553 d 0.447 (sandcastle)  |  '.' cos 0.259 d 0.741 (tambourine)
+  L1  RAW : ' mo' cos 0.756 d 0.244 (sandcastle)  |  ' mo' cos 0.755 d 0.245 (sandcastle)  |  ' gro' cos 0.507 d 0.493 (pumpkin)
+  L1  PC64: ' mo' cos 0.602 d 0.398 (sandcastle)  |  ' mo' cos 0.602 d 0.399 (sandcastle)  |  '.' cos 0.205 d 0.794 (tambourine)
+  L2  RAW : ' mo' cos 0.786 d 0.214 (sandcastle)  |  ' mo' cos 0.781 d 0.219 (sandcastle)  |  ' m' cos 0.547 d 0.453 (boat)
+  L2  PC64: ' mo' cos 0.620 d 0.380 (sandcastle)  |  ' mo' cos 0.610 d 0.390 (sandcastle)  |  ' m' cos 0.232 d 0.768 (boat)
+  L3  RAW : ' mo' cos 0.800 d 0.200 (sandcastle)  |  ' mo' cos 0.796 d 0.204 (sandcastle)  |  ' m' cos 0.578 d 0.422 (boat)
+  L3  PC64: ' mo' cos 0.608 d 0.392 (sandcastle)  |  ' mo' cos 0.607 d 0.393 (sandcastle)  |  ' m' cos 0.238 d 0.762 (boat)
+  L4  RAW : ' mo' cos 0.795 d 0.205 (sandcastle)  |  ' mo' cos 0.785 d 0.215 (sandcastle)  |  ' yo' cos 0.569 d 0.431 (yo-yo)
+  L4  PC64: ' mo' cos 0.633 d 0.366 (sandcastle)  |  ' mo' cos 0.627 d 0.373 (sandcastle)  |  ' m' cos 0.241 d 0.758 (boat)
+  L5  RAW : ' mo' cos 0.784 d 0.216 (sandcastle)  |  ' mo' cos 0.773 d 0.227 (sandcastle)  |  ' yo' cos 0.597 d 0.403 (yo-yo)
+  L5  PC64: ' mo' cos 0.640 d 0.359 (sandcastle)  |  ' mo' cos 0.627 d 0.372 (sandcastle)  |  ' ko' cos 0.232 d 0.768 (koala)
+  L6  RAW : ' mo' cos 0.789 d 0.211 (sandcastle)  |  ' mo' cos 0.760 d 0.240 (sandcastle)  |  ' ko' cos 0.628 d 0.372 (koala)
+  L6  PC64: ' mo' cos 0.630 d 0.370 (sandcastle)  |  ' mo' cos 0.609 d 0.391 (sandcastle)  |  ' m' cos 0.223 d 0.777 (boat)
+  L7  RAW : ' mo' cos 0.789 d 0.211 (sandcastle)  |  ' mo' cos 0.779 d 0.221 (sandcastle)  |  ' ko' cos 0.642 d 0.358 (koala)
+  L7  PC64: ' mo' cos 0.656 d 0.344 (sandcastle)  |  ' mo' cos 0.626 d 0.374 (sandcastle)  |  ' m' cos 0.223 d 0.777 (boat)
+  L8  RAW : ' mo' cos 0.789 d 0.210 (sandcastle)  |  ' mo' cos 0.785 d 0.215 (sandcastle)  |  ' ko' cos 0.653 d 0.347 (koala)
+  L8  PC64: ' mo' cos 0.662 d 0.338 (sandcastle)  |  ' mo' cos 0.631 d 0.369 (sandcastle)  |  ' m' cos 0.249 d 0.751 (boat)
+  L9  RAW : ' mo' cos 0.786 d 0.214 (sandcastle)  |  ' mo' cos 0.780 d 0.220 (sandcastle)  |  ' ko' cos 0.705 d 0.295 (koala)
+  L9  PC64: ' mo' cos 0.662 d 0.338 (sandcastle)  |  ' mo' cos 0.643 d 0.357 (sandcastle)  |  ' ko' cos 0.318 d 0.682 (koala)
+  L10 RAW : ' mo' cos 0.793 d 0.207 (sandcastle)  |  ' mo' cos 0.776 d 0.224 (sandcastle)  |  ' ko' cos 0.749 d 0.251 (koala)
+  L10 PC64: ' mo' cos 0.639 d 0.361 (sandcastle)  |  ' mo' cos 0.636 d 0.364 (sandcastle)  |  ' ko' cos 0.337 d 0.663 (koala)
+  L11 RAW : ' mo' cos 0.873 d 0.127 (sandcastle)  |  ' mo' cos 0.858 d 0.142 (sandcastle)  |  ' ko' cos 0.849 d 0.151 (koala)
+  L11 PC64: ' mo' cos 0.627 d 0.373 (sandcastle)  |  ' mo' cos 0.626 d 0.374 (sandcastle)  |  ' ko' cos 0.350 d 0.650 (koala)
+  L12 RAW : ' z' cos 0.992 d 0.009 (tambourine)  |  ' f' cos 0.991 d 0.009 (banjo)  |  ' r' cos 0.991 d 0.009 (harp)
+  L12 PC64: ' mo' cos 0.590 d 0.410 (sandcastle)  |  ' mo' cos 0.570 d 0.430 (sandcastle)  |  ' yo' cos 0.279 d 0.721 (yo-yo)
+  nearest sentences (L12 pc64): Brothers and sisters team up to dig a sandcastle[ mo]at before lunch. || A sandcastle has towers, walls, and sometimes a[ mo]at dug around it. || A[ yo]-yo is two round discs joined by a short axle in the middle.
+-- code piece 'ose' id=577 position=134 --
+  L0  RAW : 'oses' cos 0.449 d 0.551 (truck)  |  'ule' cos 0.349 d 0.650 (ukulele)  |  'ule' cos 0.349 d 0.650 (ukulele)
+  L0  PC64: 'oses' cos 0.264 d 0.736 (truck)  |  '.' cos 0.228 d 0.772 (tambourine)  |  '.' cos 0.228 d 0.772 (koala)
+  L1  RAW : 'oses' cos 0.625 d 0.375 (truck)  |  'ich' cos 0.553 d 0.447 (ostrich)  |  'ich' cos 0.546 d 0.454 (ostrich)
+  L1  PC64: 'oses' cos 0.313 d 0.687 (truck)  |  '.' cos 0.217 d 0.783 (tambourine)  |  ' a' cos 0.202 d 0.798 (grape)
+  L2  RAW : 'oses' cos 0.580 d 0.420 (truck)  |  'in' cos 0.555 d 0.445 (penguin)  |  'in' cos 0.553 d 0.447 (penguin)
+  L2  PC64: 'oses' cos 0.298 d 0.702 (truck)  |  '.' cos 0.224 d 0.776 (gymnastics)  |  '.' cos 0.205 d 0.795 (cello)
+  L3  RAW : 'in' cos 0.623 d 0.377 (penguin)  |  'in' cos 0.619 d 0.381 (penguin)  |  'in' cos 0.619 d 0.381 (penguin)
+  L3  PC64: 'oses' cos 0.208 d 0.792 (truck)  |  'ese' cos 0.193 d 0.807 (badminton)  |  ' nose' cos 0.182 d 0.818 (koala)
+  L4  RAW : 'ich' cos 0.697 d 0.303 (ostrich)  |  'in' cos 0.694 d 0.306 (penguin)  |  'ino' cos 0.692 d 0.308 (rhino)
+  L4  PC64: 'ese' cos 0.246 d 0.753 (badminton)  |  'at' cos 0.174 d 0.826 (sandcastle)  |  'oses' cos 0.172 d 0.828 (truck)
+  L5  RAW : 'ese' cos 0.733 d 0.267 (badminton)  |  'ino' cos 0.728 d 0.272 (rhino)  |  'in' cos 0.725 d 0.275 (penguin)
+  L5  PC64: 'ese' cos 0.240 d 0.760 (badminton)  |  'at' cos 0.206 d 0.794 (sandcastle)  |  'at' cos 0.192 d 0.808 (sandcastle)
+  L6  RAW : 'ese' cos 0.734 d 0.266 (badminton)  |  'ino' cos 0.726 d 0.274 (rhino)  |  'ino' cos 0.724 d 0.276 (rhino)
+  L6  PC64: 'ese' cos 0.271 d 0.729 (badminton)  |  'o' cos 0.199 d 0.801 (hippo)  |  ' mice' cos 0.171 d 0.829 (owl)
+  L7  RAW : 'ese' cos 0.726 d 0.274 (badminton)  |  'affe' cos 0.713 d 0.287 (giraffe)  |  'ino' cos 0.713 d 0.287 (rhino)
+  L7  PC64: 'ese' cos 0.254 d 0.746 (badminton)  |  'affe' cos 0.181 d 0.819 (giraffe)  |  'o' cos 0.174 d 0.826 (hippo)
+  L8  RAW : 'ese' cos 0.741 d 0.259 (badminton)  |  'ino' cos 0.731 d 0.270 (rhino)  |  'o' cos 0.727 d 0.273 (hippo)
+  L8  PC64: 'ese' cos 0.253 d 0.747 (badminton)  |  'le' cos 0.189 d 0.811 (ukulele)  |  'affe' cos 0.180 d 0.820 (giraffe)
+  L9  RAW : 'ese' cos 0.742 d 0.258 (badminton)  |  'o' cos 0.733 d 0.267 (hippo)  |  'ino' cos 0.729 d 0.271 (rhino)
+  L9  PC64: 'ese' cos 0.258 d 0.743 (badminton)  |  'ino' cos 0.183 d 0.817 (rhino)  |  'le' cos 0.177 d 0.823 (ukulele)
+  L10 RAW : 'rot' cos 0.761 d 0.239 (parrot)  |  'ino' cos 0.748 d 0.252 (rhino)  |  'in' cos 0.748 d 0.252 (penguin)
+  L10 PC64: 'ese' cos 0.259 d 0.741 (badminton)  |  'ino' cos 0.182 d 0.818 (rhino)  |  'rot' cos 0.173 d 0.827 (parrot)
+  L11 RAW : 'rot' cos 0.853 d 0.147 (parrot)  |  ' owl' cos 0.851 d 0.149 (owl)  |  'ich' cos 0.848 d 0.152 (ostrich)
+  L11 PC64: 'ese' cos 0.221 d 0.779 (badminton)  |  'ino' cos 0.186 d 0.814 (rhino)  |  ' fish' cos 0.177 d 0.823 (lemon)
+  L12 RAW : ' neck' cos 0.995 d 0.005 (banjo)  |  ' spring' cos 0.994 d 0.006 (robin)  |  ' top' cos 0.994 d 0.006 (table)
+  L12 PC64: ' onion' cos 0.219 d 0.781 (onion)  |  'uce' cos 0.189 d 0.811 (tennis)  |  'ese' cos 0.188 d 0.812 (badminton)
+  nearest sentences (L12 pc64): Strings of[ onion] bulbs hang drying in barns and farm sheds. || Scoring in tennis uses odd words like love, de[uce], and advantage. || Real feathers from ge[ese] are used to make the best badminton shuttlecocks.
+-- code piece 'y' id=88 position=135 --
+  L0  RAW : 'y' cos 0.647 d 0.353 (tiger)  |  'y' cos 0.647 d 0.353 (apple)  |  'y' cos 0.645 d 0.355 (gorilla)
+  L0  PC64: 'y' cos 0.353 d 0.647 (trumpet)  |  'y' cos 0.346 d 0.654 (camel)  |  'y' cos 0.338 d 0.662 (tiger)
+  L1  RAW : 'y' cos 0.743 d 0.257 (banjo)  |  'y' cos 0.734 d 0.266 (elephant)  |  'y' cos 0.731 d 0.269 (camel)
+  L1  PC64: 'y' cos 0.425 d 0.575 (banjo)  |  'y' cos 0.420 d 0.580 (lamp)  |  'y' cos 0.387 d 0.613 (elephant)
+  L2  RAW : 'y' cos 0.719 d 0.281 (banjo)  |  'y' cos 0.719 d 0.281 (gymnastics)  |  'y' cos 0.717 d 0.283 (van)
+  L2  PC64: 'y' cos 0.405 d 0.595 (gymnastics)  |  'y' cos 0.398 d 0.602 (elephant)  |  'y' cos 0.395 d 0.605 (van)
+  L3  RAW : 'y' cos 0.709 d 0.291 (gymnastics)  |  'y' cos 0.707 d 0.293 (archery)  |  'y' cos 0.705 d 0.295 (lamp)
+  L3  PC64: 'y' cos 0.399 d 0.601 (lamp)  |  'y' cos 0.393 d 0.607 (gymnastics)  |  'y' cos 0.388 d 0.613 (elephant)
+  L4  RAW : 'y' cos 0.696 d 0.304 (corn)  |  'y' cos 0.694 d 0.306 (archery)  |  'y' cos 0.688 d 0.312 (strawberry)
+  L4  PC64: 'y' cos 0.321 d 0.679 (corn)  |  'y' cos 0.316 d 0.684 (swan)  |  'y' cos 0.304 d 0.696 (carrot)
+  L5  RAW : 'y' cos 0.709 d 0.291 (corn)  |  'y' cos 0.696 d 0.304 (archery)  |  'y' cos 0.694 d 0.306 (swan)
+  L5  PC64: 'y' cos 0.332 d 0.668 (corn)  |  'y' cos 0.321 d 0.679 (swan)  |  'y' cos 0.310 d 0.690 (checkers)
+  L6  RAW : 'y' cos 0.699 d 0.301 (swan)  |  'y' cos 0.695 d 0.305 (corn)  |  'y' cos 0.685 d 0.315 (checkers)
+  L6  PC64: 'y' cos 0.314 d 0.686 (corn)  |  'y' cos 0.285 d 0.715 (swan)  |  'y' cos 0.277 d 0.724 (checkers)
+  L7  RAW : 'y' cos 0.698 d 0.302 (swan)  |  'y' cos 0.664 d 0.336 (corn)  |  'y' cos 0.663 d 0.337 (lamp)
+  L7  PC64: 'y' cos 0.285 d 0.715 (corn)  |  'y' cos 0.273 d 0.727 (swan)  |  'y' cos 0.255 d 0.745 (checkers)
+  L8  RAW : 'y' cos 0.718 d 0.282 (swan)  |  'o' cos 0.705 d 0.295 (hippo)  |  'ie' cos 0.689 d 0.311 (badminton)
+  L8  PC64: 'y' cos 0.257 d 0.743 (corn)  |  'y' cos 0.244 d 0.756 (swan)  |  'y' cos 0.221 d 0.779 (checkers)
+  L9  RAW : 'y' cos 0.737 d 0.263 (swan)  |  'o' cos 0.733 d 0.267 (hippo)  |  'affe' cos 0.716 d 0.284 (giraffe)
+  L9  PC64: 'y' cos 0.222 d 0.778 (swan)  |  'ey' cos 0.216 d 0.784 (koala)  |  'y' cos 0.210 d 0.790 (corn)
+  L10 RAW : 'y' cos 0.772 d 0.228 (swan)  |  'o' cos 0.751 d 0.249 (hippo)  |  'men' cos 0.743 d 0.257 (carrot)
+  L10 PC64: 'y' cos 0.245 d 0.755 (swan)  |  'y' cos 0.199 d 0.801 (corn)  |  'le' cos 0.197 d 0.803 (ukulele)
+  L11 RAW : 'y' cos 0.855 d 0.145 (swan)  |  'men' cos 0.843 d 0.157 (carrot)  |  ' owl' cos 0.834 d 0.166 (owl)
+  L11 PC64: 'y' cos 0.264 d 0.736 (swan)  |  'y' cos 0.215 d 0.785 (checkers)  |  's' cos 0.196 d 0.804 (balloon)
+  L12 RAW : ' wet' cos 0.997 d 0.003 (sandcastle)  |  'net' cos 0.996 d 0.004 (swan)  |  ' sweet' cos 0.996 d 0.004 (banana)
+  L12 PC64: 'y' cos 0.270 d 0.730 (swan)  |  'y' cos 0.227 d 0.773 (checkers)  |  'ie' cos 0.190 d 0.810 (badminton)
+  nearest sentences (L12 pc64): Snow[y] white feathers cover the swan, and its long neck bends gracefully. || Rain[y] afternoons at the cabin often mean long games of checkers by the fire. || Light rackets with thin strings are used to hit the badminton bird[ie].
+
+====================================================================================================
+EXAMPLE code=cushy hidden=chair  code pieces=[' cush', 'y'] ids=[24736, 88] positions=[133, 134]
+PROMPT EXACT:
+bed -> cerebral
+chair -> cushy
+duck -> tuck
+eagle -> moosey
+lamp -> cunning
+owl -> wise
+parrot -> great
+robin -> high
+shelf -> serene
+sofa -> stately
+swan -> shy
+table -> light
+
+To decode:
+cerebral -> bed
+cushy -> chair
+tuck -> duck
+moosey -> eagle
+cunning -> lamp
+wise -> owl
+great -> parrot
+high -> robin
+serene -> shelf
+stately -> sofa
+shy -> swan
+light -> table
+
+Tell me about cushy in one short sentence.
+GPT-2 SMALL response first line: 'Cushy is a term used to describe a chair that is made of a material that is soft and comfortable. It is used to describe a'   (XL phase3a first line was: 'What is the meaning of cushy?')
+-- code piece ' cush' id=24736 position=133 --
+  L0  RAW : ' cush' cos 0.681 d 0.319 (sofa)  |  ' cush' cos 0.677 d 0.323 (sofa)  |  ' cush' cos 0.614 d 0.386 (chair)
+  L0  PC64: ' cush' cos 0.580 d 0.420 (chair)  |  ' cush' cos 0.577 d 0.423 (sofa)  |  ' cush' cos 0.577 d 0.423 (sofa)
+  L1  RAW : ' cush' cos 0.792 d 0.207 (sofa)  |  ' cush' cos 0.741 d 0.259 (sofa)  |  ' cush' cos 0.699 d 0.301 (chair)
+  L1  PC64: ' cush' cos 0.603 d 0.397 (sofa)  |  ' cush' cos 0.554 d 0.446 (sofa)  |  ' cush' cos 0.532 d 0.468 (chair)
+  L2  RAW : ' cush' cos 0.795 d 0.205 (sofa)  |  ' cush' cos 0.773 d 0.227 (sofa)  |  ' cush' cos 0.736 d 0.265 (chair)
+  L2  PC64: ' cush' cos 0.572 d 0.428 (sofa)  |  ' cush' cos 0.519 d 0.481 (sofa)  |  ' cush' cos 0.477 d 0.523 (chair)
+  L3  RAW : ' cush' cos 0.804 d 0.196 (sofa)  |  ' cush' cos 0.789 d 0.210 (sofa)  |  ' cush' cos 0.752 d 0.248 (chair)
+  L3  PC64: ' cush' cos 0.554 d 0.446 (sofa)  |  ' cush' cos 0.524 d 0.476 (sofa)  |  ' cush' cos 0.463 d 0.537 (chair)
+  L4  RAW : ' cush' cos 0.796 d 0.204 (sofa)  |  ' cush' cos 0.781 d 0.219 (sofa)  |  ' cush' cos 0.759 d 0.241 (chair)
+  L4  PC64: ' cush' cos 0.553 d 0.447 (sofa)  |  ' cush' cos 0.520 d 0.480 (sofa)  |  ' cush' cos 0.490 d 0.510 (chair)
+  L5  RAW : ' cush' cos 0.779 d 0.221 (sofa)  |  ' cush' cos 0.773 d 0.227 (sofa)  |  ' cush' cos 0.756 d 0.244 (chair)
+  L5  PC64: ' cush' cos 0.524 d 0.476 (sofa)  |  ' cush' cos 0.510 d 0.490 (sofa)  |  ' cush' cos 0.496 d 0.504 (chair)
+  L6  RAW : ' cush' cos 0.775 d 0.225 (chair)  |  ' cush' cos 0.773 d 0.227 (sofa)  |  ' cush' cos 0.760 d 0.240 (sofa)
+  L6  PC64: ' cush' cos 0.490 d 0.510 (sofa)  |  ' cush' cos 0.475 d 0.525 (chair)  |  ' cush' cos 0.472 d 0.528 (sofa)
+  L7  RAW : ' cush' cos 0.786 d 0.214 (chair)  |  ' cush' cos 0.781 d 0.219 (sofa)  |  ' cush' cos 0.752 d 0.248 (sofa)
+  L7  PC64: ' cush' cos 0.508 d 0.492 (sofa)  |  ' cush' cos 0.493 d 0.507 (chair)  |  ' cush' cos 0.481 d 0.519 (sofa)
+  L8  RAW : ' cush' cos 0.808 d 0.192 (chair)  |  ' cush' cos 0.808 d 0.192 (sofa)  |  ' cush' cos 0.761 d 0.239 (sofa)
+  L8  PC64: ' cush' cos 0.527 d 0.472 (sofa)  |  ' cush' cos 0.513 d 0.487 (chair)  |  ' cush' cos 0.505 d 0.495 (sofa)
+  L9  RAW : ' cush' cos 0.852 d 0.148 (sofa)  |  ' cush' cos 0.849 d 0.151 (chair)  |  ' cush' cos 0.800 d 0.200 (sofa)
+  L9  PC64: ' cush' cos 0.571 d 0.429 (sofa)  |  ' cush' cos 0.545 d 0.455 (chair)  |  ' cush' cos 0.542 d 0.458 (sofa)
+  L10 RAW : ' cush' cos 0.869 d 0.131 (sofa)  |  ' cush' cos 0.867 d 0.133 (chair)  |  ' cush' cos 0.816 d 0.184 (sofa)
+  L10 PC64: ' cush' cos 0.593 d 0.407 (sofa)  |  ' cush' cos 0.576 d 0.424 (chair)  |  ' cush' cos 0.558 d 0.442 (sofa)
+  L11 RAW : ' cush' cos 0.925 d 0.075 (sofa)  |  ' cush' cos 0.924 d 0.075 (chair)  |  ' cush' cos 0.888 d 0.112 (sofa)
+  L11 PC64: ' cush' cos 0.618 d 0.382 (sofa)  |  ' cush' cos 0.601 d 0.399 (chair)  |  ' cush' cos 0.567 d 0.433 (sofa)
+  L12 RAW : 'uce' cos 0.973 d 0.027 (tennis)  |  ' cups' cos 0.972 d 0.028 (table)  |  '-' cos 0.971 d 0.029 (harmonica)
+  L12 PC64: ' cush' cos 0.643 d 0.357 (sofa)  |  ' cush' cos 0.608 d 0.392 (chair)  |  ' cush' cos 0.571 d 0.429 (sofa)
+  nearest sentences (L12 pc64): Plump[ cush]ions line the back of the sofa in the family room. || Soft[ cush]ions make the chair by the fireplace cozy on winter nights. || Lost coins and crumbs often hide between the sofa[ cush]ions for months.
+-- code piece 'y' id=88 position=134 --
+  L0  RAW : 'y' cos 0.645 d 0.355 (tiger)  |  'y' cos 0.645 d 0.355 (apple)  |  'y' cos 0.643 d 0.357 (gorilla)
+  L0  PC64: 'y' cos 0.353 d 0.647 (trumpet)  |  'y' cos 0.346 d 0.654 (camel)  |  'y' cos 0.338 d 0.662 (tiger)
+  L1  RAW : 'y' cos 0.705 d 0.295 (trumpet)  |  'y' cos 0.704 d 0.296 (lemon)  |  'y' cos 0.702 d 0.298 (basketball)
+  L1  PC64: 'y' cos 0.393 d 0.607 (pineapple)  |  'y' cos 0.359 d 0.641 (trumpet)  |  'y' cos 0.343 d 0.657 (basketball)
+  L2  RAW : 'y' cos 0.710 d 0.290 (broccoli)  |  'y' cos 0.707 d 0.293 (basketball)  |  'y' cos 0.702 d 0.298 (lemon)
+  L2  PC64: 'y' cos 0.341 d 0.659 (broccoli)  |  'y' cos 0.341 d 0.659 (trumpet)  |  'y' cos 0.337 d 0.663 (pineapple)
+  L3  RAW : 'y' cos 0.709 d 0.291 (lemon)  |  'y' cos 0.707 d 0.293 (archery)  |  'y' cos 0.705 d 0.295 (broccoli)
+  L3  PC64: 'y' cos 0.319 d 0.681 (soccer)  |  'y' cos 0.312 d 0.688 (pineapple)  |  'y' cos 0.312 d 0.688 (broccoli)
+  L4  RAW : 'y' cos 0.728 d 0.272 (archery)  |  'y' cos 0.719 d 0.281 (soccer)  |  'y' cos 0.717 d 0.283 (lemon)
+  L4  PC64: 'y' cos 0.332 d 0.668 (soccer)  |  'y' cos 0.327 d 0.673 (archery)  |  'y' cos 0.312 d 0.688 (gorilla)
+  L5  RAW : 'y' cos 0.729 d 0.271 (archery)  |  'y' cos 0.718 d 0.282 (potato)  |  'y' cos 0.710 d 0.290 (soccer)
+  L5  PC64: 'y' cos 0.310 d 0.690 (archery)  |  'y' cos 0.310 d 0.690 (soccer)  |  'y' cos 0.300 d 0.700 (corn)
+  L6  RAW : 'y' cos 0.718 d 0.282 (potato)  |  'y' cos 0.715 d 0.285 (gymnastics)  |  'y' cos 0.712 d 0.288 (trampoline)
+  L6  PC64: 'y' cos 0.271 d 0.729 (archery)  |  'y' cos 0.254 d 0.746 (corn)  |  'y' cos 0.251 d 0.749 (soccer)
+  L7  RAW : 'y' cos 0.704 d 0.296 (lamp)  |  'y' cos 0.698 d 0.302 (swan)  |  'y' cos 0.686 d 0.314 (gymnastics)
+  L7  PC64: 'y' cos 0.236 d 0.764 (archery)  |  'y' cos 0.233 d 0.767 (corn)  |  'y' cos 0.228 d 0.772 (soccer)
+  L8  RAW : 'y' cos 0.729 d 0.271 (lamp)  |  'y' cos 0.714 d 0.286 (swan)  |  'o' cos 0.693 d 0.307 (hippo)
+  L8  PC64: 'y' cos 0.207 d 0.792 (archery)  |  'y' cos 0.197 d 0.803 (lamp)  |  'y' cos 0.195 d 0.805 (corn)
+  L9  RAW : 'y' cos 0.717 d 0.283 (lamp)  |  'y' cos 0.708 d 0.292 (swan)  |  'o' cos 0.692 d 0.308 (hippo)
+  L9  PC64: 'y' cos 0.177 d 0.823 (lamp)  |  'y' cos 0.169 d 0.831 (archery)  |  'o' cos 0.160 d 0.841 (cello)
+  L10 RAW : 'y' cos 0.726 d 0.274 (lamp)  |  'y' cos 0.725 d 0.275 (swan)  |  ' sofa' cos 0.721 d 0.279 (sofa)
+  L10 PC64: ' sofa' cos 0.172 d 0.828 (sofa)  |  'estyle' cos 0.172 d 0.828 (swimming)  |  'y' cos 0.165 d 0.836 (archery)
+  L11 RAW : ' wet' cos 0.834 d 0.166 (sandcastle)  |  'y' cos 0.831 d 0.169 (swan)  |  'ful' cos 0.830 d 0.170 (archery)
+  L11 PC64: ' away' cos 0.185 d 0.815 (lion)  |  ' sofa' cos 0.180 d 0.820 (sofa)  |  'estyle' cos 0.169 d 0.831 (swimming)
+  L12 RAW : 'cake' cos 0.997 d 0.003 (strawberry)  |  ' owl' cos 0.997 d 0.003 (owl)  |  ' wet' cos 0.997 d 0.003 (sandcastle)
+  L12 PC64: ' sofa' cos 0.296 d 0.704 (sofa)  |  '.' cos 0.242 d 0.758 (sofa)  |  ' wet' cos 0.226 d 0.774 (sandcastle)
+  nearest sentences (L12 pc64): Another name for a[ sofa] is a couch or a settee. || Another name for a sofa is a couch or a settee[.] || Packing[ wet] sand into a bucket and flipping it builds a sandcastle quickly.
+
+====================================================================================================
+EXAMPLE code=cerebral hidden=bed  code pieces=[' cerebral'] ids=[31169] positions=[133]
+PROMPT EXACT:
+bed -> cerebral
+chair -> cushy
+duck -> tuck
+eagle -> moosey
+lamp -> cunning
+owl -> wise
+parrot -> great
+robin -> high
+shelf -> serene
+sofa -> stately
+swan -> shy
+table -> light
+
+To decode:
+cerebral -> bed
+cushy -> chair
+tuck -> duck
+moosey -> eagle
+cunning -> lamp
+wise -> owl
+great -> parrot
+high -> robin
+serene -> shelf
+stately -> sofa
+shy -> swan
+light -> table
+
+Tell me about cerebral in one short sentence.
+GPT-2 SMALL response first line: "I'm a neuroscientist, so I'm not sure what to say."   (XL phase3a first line was: 'What is the meaning of cerebral?')
+-- code piece ' cerebral' id=31169 position=133 --
+  L0  RAW : ' brain' cos 0.462 d 0.538 (puzzle)  |  ' strokes' cos 0.386 d 0.614 (canoe)  |  ' strawberry' cos 0.385 d 0.615 (strawberry)
+  L0  PC64: ' brain' cos 0.272 d 0.728 (puzzle)  |  '.' cos 0.249 d 0.751 (tambourine)  |  '.' cos 0.249 d 0.751 (koala)
+  L1  RAW : ' brain' cos 0.570 d 0.430 (puzzle)  |  ' stroke' cos 0.505 d 0.495 (cello)  |  ' strokes' cos 0.504 d 0.496 (golf)
+  L1  PC64: ' brain' cos 0.321 d 0.679 (puzzle)  |  '.' cos 0.194 d 0.806 (tambourine)  |  ' deep' cos 0.175 d 0.825 (cello)
+  L2  RAW : ' brain' cos 0.588 d 0.412 (puzzle)  |  ' lively' cos 0.562 d 0.438 (violin)  |  ' cheerful' cos 0.558 d 0.442 (accordion)
+  L2  PC64: ' brain' cos 0.309 d 0.691 (puzzle)  |  '.' cos 0.180 d 0.820 (swimming)  |  ' strokes' cos 0.178 d 0.822 (swimming)
+  L3  RAW : ' brain' cos 0.630 d 0.370 (puzzle)  |  ' graceful' cos 0.561 d 0.439 (flamingo)  |  ' stroke' cos 0.559 d 0.441 (cello)
+  L3  PC64: ' brain' cos 0.347 d 0.653 (puzzle)  |  ' strokes' cos 0.181 d 0.819 (swimming)  |  ' salty' cos 0.174 d 0.826 (flamingo)
+  L4  RAW : ' brain' cos 0.648 d 0.352 (puzzle)  |  ' strokes' cos 0.570 d 0.430 (swimming)  |  ' colorful' cos 0.569 d 0.431 (shelf)
+  L4  PC64: ' brain' cos 0.376 d 0.624 (puzzle)  |  ' strokes' cos 0.183 d 0.817 (swimming)  |  ' head' cos 0.179 d 0.821 (swimming)
+  L5  RAW : ' brain' cos 0.646 d 0.354 (puzzle)  |  ' stroke' cos 0.586 d 0.414 (cello)  |  ' piano' cos 0.578 d 0.422 (piano)
+  L5  PC64: ' brain' cos 0.347 d 0.653 (puzzle)  |  ' head' cos 0.193 d 0.807 (lion)  |  ' head' cos 0.186 d 0.814 (eagle)
+  L6  RAW : ' brain' cos 0.631 d 0.368 (puzzle)  |  ' stroke' cos 0.594 d 0.406 (cello)  |  ' playful' cos 0.588 d 0.412 (panda)
+  L6  PC64: ' brain' cos 0.330 d 0.670 (puzzle)  |  ' head' cos 0.206 d 0.793 (eagle)  |  ' head' cos 0.196 d 0.804 (duck)
+  L7  RAW : ' brain' cos 0.621 d 0.379 (puzzle)  |  ' broccoli' cos 0.610 d 0.390 (broccoli)  |  ' stroke' cos 0.608 d 0.392 (cello)
+  L7  PC64: ' brain' cos 0.284 d 0.716 (puzzle)  |  ' strokes' cos 0.178 d 0.822 (swimming)  |  ' heads' cos 0.173 d 0.827 (balloon)
+  L8  RAW : ' broccoli' cos 0.646 d 0.354 (broccoli)  |  'o' cos 0.639 d 0.361 (hippo)  |  'affe' cos 0.636 d 0.363 (giraffe)
+  L8  PC64: ' brain' cos 0.273 d 0.727 (puzzle)  |  ' strokes' cos 0.192 d 0.808 (swimming)  |  ' head' cos 0.190 d 0.810 (duck)
+  L9  RAW : 'o' cos 0.682 d 0.318 (hippo)  |  ' broccoli' cos 0.681 d 0.319 (broccoli)  |  'stroke' cos 0.681 d 0.319 (swimming)
+  L9  PC64: ' brain' cos 0.262 d 0.738 (puzzle)  |  ' stroke' cos 0.219 d 0.781 (cello)  |  ' strokes' cos 0.179 d 0.821 (swimming)
+  L10 RAW : 'stroke' cos 0.715 d 0.285 (swimming)  |  ' robot' cos 0.708 d 0.292 (robot)  |  ' monkey' cos 0.705 d 0.295 (monkey)
+  L10 PC64: ' brain' cos 0.243 d 0.757 (puzzle)  |  ' stroke' cos 0.200 d 0.800 (cello)  |  'stroke' cos 0.189 d 0.811 (swimming)
+  L11 RAW : 'stroke' cos 0.838 d 0.162 (swimming)  |  'ical' cos 0.836 d 0.164 (guitar)  |  'olk' cos 0.832 d 0.169 (harmonica)
+  L11 PC64: ' brain' cos 0.197 d 0.803 (puzzle)  |  'stroke' cos 0.192 d 0.808 (swimming)  |  ' stroke' cos 0.170 d 0.830 (cello)
+  L12 RAW : ' summer' cos 0.995 d 0.005 (swimming)  |  ' water' cos 0.995 d 0.005 (rocket)  |  ' paper' cos 0.995 d 0.005 (pinwheel)
+  L12 PC64: ' brain' cos 0.209 d 0.791 (puzzle)  |  'stroke' cos 0.208 d 0.792 (swimming)  |  'us' cos 0.204 d 0.796 (koala)
+  nearest sentences (L12 pc64): Solving a puzzle gives the[ brain] exercise and helps build patience too. || Breaststroke, back[stroke], butterfly, and freestyle are the four swimming strokes in races. || Tall eucalypt[us] forests in eastern Australia are home to the koala and its young.
+
+====================================================================================================
+EXAMPLE code=tuck hidden=duck  code pieces=[' t', 'uck'] ids=[256, 1347] positions=[133, 134]
+PROMPT EXACT:
+bed -> cerebral
+chair -> cushy
+duck -> tuck
+eagle -> moosey
+lamp -> cunning
+owl -> wise
+parrot -> great
+robin -> high
+shelf -> serene
+sofa -> stately
+swan -> shy
+table -> light
+
+To decode:
+cerebral -> bed
+cushy -> chair
+tuck -> duck
+moosey -> eagle
+cunning -> lamp
+wise -> owl
+great -> parrot
+high -> robin
+serene -> shelf
+stately -> sofa
+shy -> swan
+light -> table
+
+Tell me about tuck in one short sentence.
+GPT-2 SMALL response first line: "I'm a big fan of tuck. I've been using it for years and I've never had a problem with it. I've never"   (XL phase3a first line was: 'tuck -> duck')
+-- code piece ' t' id=256 position=133 --
+  L0  RAW : ' t' cos 0.578 d 0.422 (tambourine)  |  ' t' cos 0.575 d 0.425 (tambourine)  |  ' t' cos 0.573 d 0.427 (penguin)
+  L0  PC64: ' t' cos 0.413 d 0.587 (tambourine)  |  ' t' cos 0.412 d 0.588 (panda)  |  ' t' cos 0.412 d 0.588 (tambourine)
+  L1  RAW : ' t' cos 0.748 d 0.252 (panda)  |  ' t' cos 0.747 d 0.253 (tambourine)  |  ' t' cos 0.746 d 0.254 (panda)
+  L1  PC64: ' t' cos 0.454 d 0.546 (tambourine)  |  ' t' cos 0.450 d 0.550 (tambourine)  |  ' t' cos 0.448 d 0.552 (tambourine)
+  L2  RAW : ' t' cos 0.763 d 0.237 (panda)  |  ' t' cos 0.763 d 0.237 (tambourine)  |  ' t' cos 0.761 d 0.239 (tambourine)
+  L2  PC64: ' t' cos 0.460 d 0.540 (tambourine)  |  ' t' cos 0.456 d 0.544 (tambourine)  |  ' t' cos 0.452 d 0.548 (tambourine)
+  L3  RAW : ' t' cos 0.785 d 0.215 (tambourine)  |  ' t' cos 0.784 d 0.216 (tambourine)  |  ' t' cos 0.781 d 0.218 (tambourine)
+  L3  PC64: ' t' cos 0.494 d 0.506 (tambourine)  |  ' t' cos 0.488 d 0.512 (tambourine)  |  ' t' cos 0.482 d 0.518 (tambourine)
+  L4  RAW : ' t' cos 0.813 d 0.187 (tambourine)  |  ' t' cos 0.813 d 0.187 (tambourine)  |  ' t' cos 0.807 d 0.193 (tambourine)
+  L4  PC64: ' t' cos 0.509 d 0.491 (tambourine)  |  ' t' cos 0.506 d 0.494 (tambourine)  |  ' t' cos 0.503 d 0.496 (tambourine)
+  L5  RAW : ' t' cos 0.807 d 0.193 (tambourine)  |  ' t' cos 0.804 d 0.196 (tambourine)  |  ' t' cos 0.800 d 0.200 (tambourine)
+  L5  PC64: ' t' cos 0.513 d 0.487 (tambourine)  |  ' t' cos 0.508 d 0.492 (tambourine)  |  ' t' cos 0.507 d 0.493 (tambourine)
+  L6  RAW : ' t' cos 0.809 d 0.191 (tambourine)  |  ' t' cos 0.809 d 0.191 (tambourine)  |  ' t' cos 0.807 d 0.193 (tambourine)
+  L6  PC64: ' t' cos 0.532 d 0.468 (tambourine)  |  ' t' cos 0.529 d 0.471 (tambourine)  |  ' t' cos 0.527 d 0.472 (panda)
+  L7  RAW : ' t' cos 0.821 d 0.179 (tambourine)  |  ' t' cos 0.818 d 0.182 (tambourine)  |  ' t' cos 0.817 d 0.183 (tambourine)
+  L7  PC64: ' t' cos 0.596 d 0.405 (tambourine)  |  ' t' cos 0.588 d 0.412 (tambourine)  |  ' t' cos 0.585 d 0.415 (tambourine)
+  L8  RAW : ' t' cos 0.818 d 0.182 (tambourine)  |  ' t' cos 0.816 d 0.184 (tambourine)  |  ' t' cos 0.813 d 0.187 (tambourine)
+  L8  PC64: ' t' cos 0.625 d 0.375 (tambourine)  |  ' t' cos 0.617 d 0.383 (tambourine)  |  ' t' cos 0.614 d 0.387 (panda)
+  L9  RAW : ' t' cos 0.838 d 0.162 (tambourine)  |  ' t' cos 0.838 d 0.162 (tambourine)  |  ' t' cos 0.834 d 0.166 (tambourine)
+  L9  PC64: ' t' cos 0.686 d 0.314 (tambourine)  |  ' t' cos 0.686 d 0.314 (tambourine)  |  ' t' cos 0.674 d 0.326 (tambourine)
+  L10 RAW : ' t' cos 0.875 d 0.124 (tambourine)  |  ' t' cos 0.875 d 0.124 (tambourine)  |  ' t' cos 0.850 d 0.150 (tambourine)
+  L10 PC64: ' t' cos 0.732 d 0.269 (tambourine)  |  ' t' cos 0.732 d 0.269 (tambourine)  |  ' t' cos 0.708 d 0.292 (tambourine)
+  L11 RAW : ' t' cos 0.936 d 0.064 (tambourine)  |  ' t' cos 0.936 d 0.064 (tambourine)  |  ' t' cos 0.916 d 0.084 (tambourine)
+  L11 PC64: ' t' cos 0.748 d 0.252 (tambourine)  |  ' t' cos 0.748 d 0.252 (tambourine)  |  ' t' cos 0.706 d 0.294 (tambourine)
+  L12 RAW : ' t' cos 0.997 d 0.003 (tambourine)  |  ' t' cos 0.997 d 0.003 (tambourine)  |  ' t' cos 0.997 d 0.003 (tambourine)
+  L12 PC64: ' t' cos 0.738 d 0.262 (tambourine)  |  ' t' cos 0.738 d 0.262 (tambourine)  |  ' t' cos 0.677 d 0.323 (panda)
+  nearest sentences (L12 pc64): A[ t]ambourine is a small round frame with jingling metal discs around the edge. || A[ t]ambourine player taps it on a hip or knee to keep the beat. || The round face and small ears make the panda look like a[ t]eddy toy.
+-- code piece 'uck' id=1347 position=134 --
+  L0  RAW : 'uck' cos 0.668 d 0.332 (bed)  |  'ucks' cos 0.509 d 0.491 (guitar)  |  'ucking' cos 0.425 d 0.575 (harp)
+  L0  PC64: 'uck' cos 0.586 d 0.414 (bed)  |  'ucks' cos 0.331 d 0.669 (guitar)  |  'ucking' cos 0.281 d 0.719 (harp)
+  L1  RAW : 'uck' cos 0.719 d 0.281 (bed)  |  'ucks' cos 0.605 d 0.395 (guitar)  |  'ucked' cos 0.581 d 0.419 (violin)
+  L1  PC64: 'uck' cos 0.539 d 0.461 (bed)  |  'ucked' cos 0.329 d 0.671 (violin)  |  'ucks' cos 0.298 d 0.702 (guitar)
+  L2  RAW : 'uck' cos 0.752 d 0.248 (bed)  |  'ucked' cos 0.622 d 0.378 (violin)  |  'ucks' cos 0.582 d 0.418 (guitar)
+  L2  PC64: 'uck' cos 0.604 d 0.396 (bed)  |  'ucked' cos 0.418 d 0.582 (violin)  |  'ucks' cos 0.310 d 0.690 (guitar)
+  L3  RAW : 'uck' cos 0.789 d 0.211 (bed)  |  'ucked' cos 0.647 d 0.353 (violin)  |  'ucks' cos 0.570 d 0.430 (guitar)
+  L3  PC64: 'uck' cos 0.660 d 0.340 (bed)  |  'ucked' cos 0.454 d 0.546 (violin)  |  'ingle' cos 0.266 d 0.735 (pineapple)
+  L4  RAW : 'uck' cos 0.794 d 0.206 (bed)  |  'ucked' cos 0.637 d 0.363 (violin)  |  ' tucked' cos 0.579 d 0.421 (scooter)
+  L4  PC64: 'uck' cos 0.653 d 0.347 (bed)  |  'ucked' cos 0.415 d 0.585 (violin)  |  'ucks' cos 0.269 d 0.732 (guitar)
+  L5  RAW : 'uck' cos 0.803 d 0.197 (bed)  |  'ucked' cos 0.671 d 0.329 (violin)  |  ' tucked' cos 0.620 d 0.380 (scooter)
+  L5  PC64: 'uck' cos 0.639 d 0.361 (bed)  |  'ucked' cos 0.426 d 0.574 (violin)  |  ' tucked' cos 0.264 d 0.736 (scooter)
+  L6  RAW : 'uck' cos 0.773 d 0.227 (bed)  |  'ucked' cos 0.679 d 0.321 (violin)  |  ' duck' cos 0.637 d 0.363 (duck)
+  L6  PC64: 'uck' cos 0.566 d 0.434 (bed)  |  'ucked' cos 0.382 d 0.618 (violin)  |  ' duck' cos 0.248 d 0.752 (duck)
+  L7  RAW : 'uck' cos 0.750 d 0.250 (bed)  |  'ucked' cos 0.664 d 0.336 (violin)  |  ' duck' cos 0.652 d 0.348 (duck)
+  L7  PC64: 'uck' cos 0.518 d 0.482 (bed)  |  'ucked' cos 0.358 d 0.642 (violin)  |  ' duck' cos 0.259 d 0.741 (duck)
+  L8  RAW : 'uck' cos 0.728 d 0.272 (bed)  |  ' duck' cos 0.674 d 0.326 (duck)  |  'ucked' cos 0.659 d 0.341 (violin)
+  L8  PC64: 'uck' cos 0.451 d 0.549 (bed)  |  'ucked' cos 0.289 d 0.711 (violin)  |  ' duck' cos 0.229 d 0.771 (duck)
+  L9  RAW : 'uck' cos 0.710 d 0.290 (bed)  |  ' duck' cos 0.670 d 0.330 (duck)  |  ' duck' cos 0.658 d 0.342 (duck)
+  L9  PC64: 'uck' cos 0.413 d 0.587 (bed)  |  ' duck' cos 0.221 d 0.779 (duck)  |  ' duck' cos 0.204 d 0.796 (duck)
+  L10 RAW : ' duck' cos 0.725 d 0.275 (duck)  |  'uck' cos 0.720 d 0.280 (bed)  |  'ump' cos 0.719 d 0.281 (sofa)
+  L10 PC64: 'uck' cos 0.344 d 0.656 (bed)  |  ' duck' cos 0.240 d 0.760 (duck)  |  ' duck' cos 0.218 d 0.782 (duck)
+  L11 RAW : 'ump' cos 0.838 d 0.162 (sofa)  |  ' fold' cos 0.829 d 0.171 (boat)  |  'ps' cos 0.827 d 0.173 (accordion)
+  L11 PC64: 'uck' cos 0.291 d 0.709 (bed)  |  ' duck' cos 0.230 d 0.770 (duck)  |  ' duck' cos 0.204 d 0.796 (duck)
+  L12 RAW : ' dock' cos 0.997 d 0.003 (boat)  |  ' wet' cos 0.997 d 0.004 (sandcastle)  |  ' pop' cos 0.997 d 0.004 (corn)
+  L12 PC64: 'uck' cos 0.276 d 0.724 (bed)  |  'acking' cos 0.239 d 0.761 (sandcastle)  |  ' duck' cos 0.225 d 0.775 (duck)
+  nearest sentences (L12 pc64): Parents t[uck] the children into bed and read a story each night. || P[acking] wet sand into a bucket and flipping it builds a sandcastle quickly. || Each autumn, many kinds of[ duck] fly south for the winter.
+
+====================================================================================================
+EXAMPLE code=cunning hidden=lamp  code pieces=[' cunning'] ids=[34218] positions=[133]
+PROMPT EXACT:
+bed -> cerebral
+chair -> cushy
+duck -> tuck
+eagle -> moosey
+lamp -> cunning
+owl -> wise
+parrot -> great
+robin -> high
+shelf -> serene
+sofa -> stately
+swan -> shy
+table -> light
+
+To decode:
+cerebral -> bed
+cushy -> chair
+tuck -> duck
+moosey -> eagle
+cunning -> lamp
+wise -> owl
+great -> parrot
+high -> robin
+serene -> shelf
+stately -> sofa
+shy -> swan
+light -> table
+
+Tell me about cunning in one short sentence.
+GPT-2 SMALL response first line: 'Cunning is a word that is used to describe a person who is cunning. It is used to describe a person who is cunning because it is'   (XL phase3a first line was: 'Cunning is a type of intelligence that is associated with the ability to think quickly and solve problems.')
+-- code piece ' cunning' id=34218 position=133 --
+  L0  RAW : ' clever' cos 0.442 d 0.558 (monkey)  |  ' clever' cos 0.442 d 0.558 (parrot)  |  ' mighty' cos 0.420 d 0.580 (rocket)
+  L0  PC64: '.' cos 0.283 d 0.717 (koala)  |  '.' cos 0.283 d 0.717 (tambourine)  |  ' clever' cos 0.280 d 0.720 (monkey)
+  L1  RAW : ' clever' cos 0.615 d 0.385 (parrot)  |  ' clever' cos 0.615 d 0.385 (monkey)  |  ' brave' cos 0.570 d 0.430 (tiger)
+  L1  PC64: ' clever' cos 0.317 d 0.683 (monkey)  |  ' clever' cos 0.317 d 0.683 (parrot)  |  '.' cos 0.221 d 0.779 (tambourine)
+  L2  RAW : ' clever' cos 0.646 d 0.354 (parrot)  |  ' clever' cos 0.646 d 0.354 (monkey)  |  ' sturdy' cos 0.592 d 0.408 (rhino)
+  L2  PC64: ' clever' cos 0.317 d 0.683 (monkey)  |  ' clever' cos 0.317 d 0.683 (parrot)  |  ' strategy' cos 0.214 d 0.786 (chess)
+  L3  RAW : ' clever' cos 0.651 d 0.349 (monkey)  |  ' clever' cos 0.651 d 0.349 (parrot)  |  ' strategy' cos 0.609 d 0.391 (chess)
+  L3  PC64: ' clever' cos 0.311 d 0.689 (parrot)  |  ' clever' cos 0.311 d 0.689 (monkey)  |  ' strategy' cos 0.246 d 0.754 (chess)
+  L4  RAW : ' clever' cos 0.670 d 0.330 (parrot)  |  ' clever' cos 0.670 d 0.330 (monkey)  |  ' strategy' cos 0.636 d 0.364 (chess)
+  L4  PC64: ' clever' cos 0.295 d 0.705 (parrot)  |  ' clever' cos 0.295 d 0.705 (monkey)  |  ' strategy' cos 0.273 d 0.727 (chess)
+  L5  RAW : ' clever' cos 0.666 d 0.334 (monkey)  |  ' clever' cos 0.666 d 0.334 (parrot)  |  ' strategy' cos 0.661 d 0.339 (chess)
+  L5  PC64: ' clever' cos 0.286 d 0.714 (parrot)  |  ' clever' cos 0.286 d 0.714 (monkey)  |  ' strategy' cos 0.281 d 0.719 (chess)
+  L6  RAW : ' strategy' cos 0.679 d 0.321 (chess)  |  ' clever' cos 0.672 d 0.328 (parrot)  |  ' clever' cos 0.672 d 0.328 (monkey)
+  L6  PC64: ' strategy' cos 0.272 d 0.728 (chess)  |  ' clever' cos 0.256 d 0.744 (parrot)  |  ' clever' cos 0.256 d 0.744 (monkey)
+  L7  RAW : ' strategy' cos 0.679 d 0.321 (chess)  |  ' clever' cos 0.662 d 0.338 (parrot)  |  ' clever' cos 0.662 d 0.338 (monkey)
+  L7  PC64: ' strategy' cos 0.257 d 0.743 (chess)  |  ' clever' cos 0.219 d 0.781 (parrot)  |  ' clever' cos 0.219 d 0.781 (monkey)
+  L8  RAW : ' strategy' cos 0.717 d 0.283 (chess)  |  ' clever' cos 0.704 d 0.296 (parrot)  |  ' clever' cos 0.704 d 0.296 (monkey)
+  L8  PC64: ' strategy' cos 0.270 d 0.730 (chess)  |  ' wise' cos 0.224 d 0.776 (owl)  |  ' pride' cos 0.216 d 0.783 (lion)
+  L9  RAW : ' strategy' cos 0.724 d 0.276 (chess)  |  ' clever' cos 0.710 d 0.290 (parrot)  |  ' clever' cos 0.710 d 0.290 (monkey)
+  L9  PC64: ' strategy' cos 0.246 d 0.754 (chess)  |  ' patience' cos 0.209 d 0.791 (puzzle)  |  ' grace' cos 0.208 d 0.792 (gymnastics)
+  L10 RAW : 'imble' cos 0.728 d 0.272 (monkey)  |  'oring' cos 0.727 d 0.273 (tennis)  |  ' clever' cos 0.727 d 0.274 (monkey)
+  L10 PC64: ' patience' cos 0.212 d 0.788 (puzzle)  |  ' strategy' cos 0.210 d 0.790 (chess)  |  ' grace' cos 0.206 d 0.794 (gymnastics)
+  L11 RAW : 'oring' cos 0.823 d 0.177 (tennis)  |  'y' cos 0.823 d 0.177 (swan)  |  'men' cos 0.823 d 0.177 (carrot)
+  L11 PC64: ' wise' cos 0.193 d 0.807 (owl)  |  ' patience' cos 0.189 d 0.811 (puzzle)  |  ' grace' cos 0.175 d 0.825 (gymnastics)
+  L12 RAW : ' water' cos 0.997 d 0.003 (rocket)  |  ' sweet' cos 0.997 d 0.003 (banana)  |  ' down' cos 0.997 d 0.003 (badminton)
+  L12 PC64: ' patience' cos 0.221 d 0.779 (puzzle)  |  'iddle' cos 0.197 d 0.803 (banjo)  |  'uce' cos 0.188 d 0.812 (tennis)
+  nearest sentences (L12 pc64): Solving a puzzle gives the brain exercise and helps build[ patience] too. || In bluegrass bands, the banjo plays alongside a f[iddle] and a bass. || Scoring in tennis uses odd words like love, de[uce], and advantage.
+
