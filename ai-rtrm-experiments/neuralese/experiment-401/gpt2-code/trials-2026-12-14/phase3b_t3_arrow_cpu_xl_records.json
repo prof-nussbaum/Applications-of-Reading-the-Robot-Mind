@@ -1,0 +1,1811 @@
+{
+ "seed": 20261214,
+ "layers": [
+  12,
+  24,
+  36,
+  47
+ ],
+ "var64": {
+  "12": 0.9937379922164128,
+  "24": 0.9928453989505865,
+  "36": 0.9789294526555673,
+  "47": 0.8644453494778428
+ },
+ "library_sentences": 1080,
+ "pool_positions": 16296,
+ "records": [
+  {
+   "probe_id": "8401-T3-buried-eagle",
+   "code": "moosey",
+   "hidden_word": "eagle",
+   "assigned_word": "eagle",
+   "context": "buried",
+   "task": "T3",
+   "task_line": "moosey ->",
+   "prompt_exact": "The school garden club meets on Tuesday and Thursday after lunch. This week the younger children will water the bean rows and check the tomato plants for ripe fruit. The older children will rake the paths, fill the watering cans at the tap, and write the weather in the garden book. On Friday everyone helps carry the baskets to the kitchen, where the cook will wash the vegetables for soup. Please bring gloves if you have them, and remember to sign the sheet by the door before you leave for the bus.\n\nbed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nThe town library opens at nine in the morning and closes at six in the evening. Story time for small children is on Wednesday, and the chess club meets near the tall windows on Saturday. You may borrow four books at a time and keep them for three weeks. If a book is late, please bring it to the front desk and talk to the librarian. The reading room is quiet, the computers are free to use, and the notice board by the stairs lists classes, lost property, and the bus times for the weekend market.\n\nmoosey ->",
+   "response_exact": " eagle\n\nlamp -> cunning\n\nowl -> wise\n\nparrot -> great\n\nrobin -> high\n\nshelf -> se",
+   "prompt_tokens": 347,
+   "arrow_pos": 346,
+   "arrow_token": " ->",
+   "arrow_token_id": 4613,
+   "layers": {
+    "12": {
+     "raw": [
+      {
+       "cosine": 0.6648,
+       "distance": 0.3352,
+       "token": ".",
+       "label": "skating",
+       "sentence_bracketed": "Pushing off with one foot and gliding on the other keeps skating smooth[.]"
+      },
+      {
+       "cosine": 0.6642,
+       "distance": 0.3358,
+       "token": ".",
+       "label": "skiing",
+       "sentence_bracketed": "Puffy jackets, goggles, and helmets keep people warm and safe while skiing outdoors[.]"
+      },
+      {
+       "cosine": 0.6641,
+       "distance": 0.3359,
+       "token": ".",
+       "label": "bowling",
+       "sentence_bracketed": "Special shoes with smooth soles are worn so bowling lanes stay polished[.]"
+      }
+     ],
+     "pc64": [
+      {
+       "cosine": 0.1523,
+       "distance": 0.8477,
+       "token": " to",
+       "label": "parrot",
+       "sentence_bracketed": "Bright green, red, and blue feathers cover the parrot from beak[ to] tail."
+      },
+      {
+       "cosine": 0.1335,
+       "distance": 0.8665,
+       "token": " to",
+       "label": "golf",
+       "sentence_bracketed": "On a green rolling course, golf players walk from hole[ to] hole."
+      },
+      {
+       "cosine": 0.1265,
+       "distance": 0.8735,
+       "token": " to",
+       "label": "trampoline",
+       "sentence_bracketed": "At indoor jump parks, trampoline floors stretch from wall[ to] wall."
+      }
+     ]
+    },
+    "24": {
+     "raw": [
+      {
+       "cosine": 0.468,
+       "distance": 0.532,
+       "token": " and",
+       "label": "corn",
+       "sentence_bracketed": "Green husks[ and] silky threads wrap each ear of corn like a jacket."
+      },
+      {
+       "cosine": 0.4523,
+       "distance": 0.5477,
+       "token": " the",
+       "label": "hockey",
+       "sentence_bracketed": "Within the ice rink,[ the] hockey crowd sits behind tall glass walls."
+      },
+      {
+       "cosine": 0.4513,
+       "distance": 0.5487,
+       "token": " the",
+       "label": "ostrich",
+       "sentence_bracketed": "With long powerful legs,[ the] ostrich can run faster than any other bird."
+      }
+     ],
+     "pc64": [
+      {
+       "cosine": 0.1392,
+       "distance": 0.8608,
+       "token": " for",
+       "label": "marbles",
+       "sentence_bracketed": "Friends trade marbles at recess, swapping cat's-eyes[ for] shiny steelies."
+      },
+      {
+       "cosine": 0.1195,
+       "distance": 0.8805,
+       "token": ",",
+       "label": "swimming",
+       "sentence_bracketed": "Breaststroke, backstroke, butterfly[,] and freestyle are the four swimming strokes in races."
+      },
+      {
+       "cosine": 0.1142,
+       "distance": 0.8858,
+       "token": ",",
+       "label": "tennis",
+       "sentence_bracketed": "Scoring in tennis uses odd words like love, deuce[,] and advantage."
+      }
+     ]
+    },
+    "36": {
+     "raw": [
+      {
+       "cosine": 0.6349,
+       "distance": 0.3651,
+       "token": " to",
+       "label": "penguin",
+       "sentence_bracketed": "Children giggle as the penguin hops from rock[ to] rock at feeding time."
+      },
+      {
+       "cosine": 0.63,
+       "distance": 0.37,
+       "token": " each",
+       "label": "zebra",
+       "sentence_bracketed": "No two animals share the same stripes, and[ each] zebra has its own pattern."
+      },
+      {
+       "cosine": 0.6256,
+       "distance": 0.3744,
+       "token": " and",
+       "label": "corn",
+       "sentence_bracketed": "Green husks[ and] silky threads wrap each ear of corn like a jacket."
+      }
+     ],
+     "pc64": [
+      {
+       "cosine": 0.1685,
+       "distance": 0.8315,
+       "token": " to",
+       "label": "harmonica",
+       "sentence_bracketed": "Sliding the harmonica across the lips moves the music from low[ to] high."
+      },
+      {
+       "cosine": 0.1608,
+       "distance": 0.8392,
+       "token": " and",
+       "label": "tennis",
+       "sentence_bracketed": "Scoring in tennis uses odd words like love, deuce,[ and] advantage."
+      },
+      {
+       "cosine": 0.1585,
+       "distance": 0.8415,
+       "token": ",",
+       "label": "tennis",
+       "sentence_bracketed": "Scoring in tennis uses odd words like love, deuce[,] and advantage."
+      }
+     ]
+    },
+    "47": {
+     "raw": [
+      {
+       "cosine": 0.8375,
+       "distance": 0.1625,
+       "token": " and",
+       "label": "corn",
+       "sentence_bracketed": "Green husks[ and] silky threads wrap each ear of corn like a jacket."
+      },
+      {
+       "cosine": 0.8329,
+       "distance": 0.1671,
+       "token": " for",
+       "label": "marbles",
+       "sentence_bracketed": "Friends trade marbles at recess, swapping cat's-eyes[ for] shiny steelies."
+      },
+      {
+       "cosine": 0.83,
+       "distance": 0.17,
+       "token": " to",
+       "label": "penguin",
+       "sentence_bracketed": "Children giggle as the penguin hops from rock[ to] rock at feeding time."
+      }
+     ],
+     "pc64": [
+      {
+       "cosine": 0.1721,
+       "distance": 0.8279,
+       "token": " meaning",
+       "label": "hippo",
+       "sentence_bracketed": "The name hippo comes from an old word[ meaning] river horse."
+      },
+      {
+       "cosine": 0.1616,
+       "distance": 0.8384,
+       "token": " where",
+       "label": "chess",
+       "sentence_bracketed": "Many schools run a chess club[ where] kids learn strategy and patience."
+      },
+      {
+       "cosine": 0.1482,
+       "distance": 0.8518,
+       "token": ".",
+       "label": "eagle",
+       "sentence_bracketed": "Near rivers and lakes, an eagle watches the water for fish[.]"
+      }
+     ]
+    }
+   },
+   "model": "gpt2-xl-cpu-sandbox",
+   "settings": {
+    "do_sample": false,
+    "max_new_tokens": 30,
+    "dtype": "bf16",
+    "device": "cpu"
+   },
+   "readout": "arrow token (final prompt token), no subtraction",
+   "layers_read": [
+    12,
+    24,
+    36,
+    47
+   ],
+   "seed": 20261214
+  },
+  {
+   "probe_id": "8401-T3-buried-shuffled-eagle",
+   "code": "moosey",
+   "hidden_word": "eagle",
+   "assigned_word": "lamp",
+   "context": "buried-shuffled",
+   "task": "T3",
+   "task_line": "moosey ->",
+   "prompt_exact": "The school garden club meets on Tuesday and Thursday after lunch. This week the younger children will water the bean rows and check the tomato plants for ripe fruit. The older children will rake the paths, fill the watering cans at the tap, and write the weather in the garden book. On Friday everyone helps carry the baskets to the kitchen, where the cook will wash the vegetables for soup. Please bring gloves if you have them, and remember to sign the sheet by the door before you leave for the bus.\n\nduck -> cerebral\neagle -> cushy\nbed -> tuck\nlamp -> moosey\nowl -> cunning\nchair -> wise\nshelf -> great\nsofa -> high\nparrot -> serene\nrobin -> stately\ntable -> shy\nswan -> light\n\nTo decode:\ncerebral -> duck\ncushy -> eagle\ntuck -> bed\nmoosey -> lamp\ncunning -> owl\nwise -> chair\ngreat -> shelf\nhigh -> sofa\nserene -> parrot\nstately -> robin\nshy -> table\nlight -> swan\n\nThe town library opens at nine in the morning and closes at six in the evening. Story time for small children is on Wednesday, and the chess club meets near the tall windows on Saturday. You may borrow four books at a time and keep them for three weeks. If a book is late, please bring it to the front desk and talk to the librarian. The reading room is quiet, the computers are free to use, and the notice board by the stairs lists classes, lost property, and the bus times for the weekend market.\n\nmoosey ->",
+   "response_exact": " cunning\n\nlamp -> serene\n\nchair -> wise\n\nshelf -> great\n\nsofa -> high\n\nparrot ->",
+   "prompt_tokens": 347,
+   "arrow_pos": 346,
+   "arrow_token": " ->",
+   "arrow_token_id": 4613,
+   "layers": {
+    "12": {
+     "raw": [
+      {
+       "cosine": 0.665,
+       "distance": 0.335,
+       "token": ".",
+       "label": "skating",
+       "sentence_bracketed": "Pushing off with one foot and gliding on the other keeps skating smooth[.]"
+      },
+      {
+       "cosine": 0.6643,
+       "distance": 0.3357,
+       "token": ".",
+       "label": "skiing",
+       "sentence_bracketed": "Puffy jackets, goggles, and helmets keep people warm and safe while skiing outdoors[.]"
+      },
+      {
+       "cosine": 0.6641,
+       "distance": 0.3359,
+       "token": ".",
+       "label": "bowling",
+       "sentence_bracketed": "Special shoes with smooth soles are worn so bowling lanes stay polished[.]"
+      }
+     ],
+     "pc64": [
+      {
+       "cosine": 0.1526,
+       "distance": 0.8474,
+       "token": " to",
+       "label": "parrot",
+       "sentence_bracketed": "Bright green, red, and blue feathers cover the parrot from beak[ to] tail."
+      },
+      {
+       "cosine": 0.1327,
+       "distance": 0.8673,
+       "token": " to",
+       "label": "golf",
+       "sentence_bracketed": "On a green rolling course, golf players walk from hole[ to] hole."
+      },
+      {
+       "cosine": 0.1265,
+       "distance": 0.8735,
+       "token": " to",
+       "label": "trampoline",
+       "sentence_bracketed": "At indoor jump parks, trampoline floors stretch from wall[ to] wall."
+      }
+     ]
+    },
+    "24": {
+     "raw": [
+      {
+       "cosine": 0.48,
+       "distance": 0.52,
+       "token": " and",
+       "label": "corn",
+       "sentence_bracketed": "Green husks[ and] silky threads wrap each ear of corn like a jacket."
+      },
+      {
+       "cosine": 0.4709,
+       "distance": 0.5291,
+       "token": " the",
+       "label": "hockey",
+       "sentence_bracketed": "Within the ice rink,[ the] hockey crowd sits behind tall glass walls."
+      },
+      {
+       "cosine": 0.4691,
+       "distance": 0.5309,
+       "token": " the",
+       "label": "penguin",
+       "sentence_bracketed": "Like a tiny waiter in a tuxedo,[ the] penguin wears black and white."
+      }
+     ],
+     "pc64": [
+      {
+       "cosine": 0.1375,
+       "distance": 0.8625,
+       "token": " for",
+       "label": "marbles",
+       "sentence_bracketed": "Friends trade marbles at recess, swapping cat's-eyes[ for] shiny steelies."
+      },
+      {
+       "cosine": 0.1205,
+       "distance": 0.8795,
+       "token": ",",
+       "label": "swimming",
+       "sentence_bracketed": "Breaststroke, backstroke, butterfly[,] and freestyle are the four swimming strokes in races."
+      },
+      {
+       "cosine": 0.1189,
+       "distance": 0.8811,
+       "token": ",",
+       "label": "tennis",
+       "sentence_bracketed": "Scoring in tennis uses odd words like love, deuce[,] and advantage."
+      }
+     ]
+    },
+    "36": {
+     "raw": [
+      {
+       "cosine": 0.6449,
+       "distance": 0.3551,
+       "token": " to",
+       "label": "penguin",
+       "sentence_bracketed": "Children giggle as the penguin hops from rock[ to] rock at feeding time."
+      },
+      {
+       "cosine": 0.6254,
+       "distance": 0.3746,
+       "token": "iky",
+       "label": "pineapple",
+       "sentence_bracketed": "In warm sunny fields, a pineapple grows in the middle of a sp[iky] plant."
+      },
+      {
+       "cosine": 0.625,
+       "distance": 0.375,
+       "token": " each",
+       "label": "zebra",
+       "sentence_bracketed": "No two animals share the same stripes, and[ each] zebra has its own pattern."
+      }
+     ],
+     "pc64": [
+      {
+       "cosine": 0.1508,
+       "distance": 0.8492,
+       "token": " and",
+       "label": "xylophone",
+       "sentence_bracketed": "The name xylophone comes from Greek words meaning wood[ and] sound."
+      },
+      {
+       "cosine": 0.1496,
+       "distance": 0.8504,
+       "token": " to",
+       "label": "penguin",
+       "sentence_bracketed": "Children giggle as the penguin hops from rock[ to] rock at feeding time."
+      },
+      {
+       "cosine": 0.1419,
+       "distance": 0.8581,
+       "token": " and",
+       "label": "tennis",
+       "sentence_bracketed": "Scoring in tennis uses odd words like love, deuce,[ and] advantage."
+      }
+     ]
+    },
+    "47": {
+     "raw": [
+      {
+       "cosine": 0.822,
+       "distance": 0.178,
+       "token": " to",
+       "label": "penguin",
+       "sentence_bracketed": "Children giggle as the penguin hops from rock[ to] rock at feeding time."
+      },
+      {
+       "cosine": 0.8203,
+       "distance": 0.1797,
+       "token": " and",
+       "label": "corn",
+       "sentence_bracketed": "Green husks[ and] silky threads wrap each ear of corn like a jacket."
+      },
+      {
+       "cosine": 0.8163,
+       "distance": 0.1837,
+       "token": " for",
+       "label": "marbles",
+       "sentence_bracketed": "Friends trade marbles at recess, swapping cat's-eyes[ for] shiny steelies."
+      }
+     ],
+     "pc64": [
+      {
+       "cosine": 0.1708,
+       "distance": 0.8292,
+       "token": " meaning",
+       "label": "hippo",
+       "sentence_bracketed": "The name hippo comes from an old word[ meaning] river horse."
+      },
+      {
+       "cosine": 0.1604,
+       "distance": 0.8396,
+       "token": " a",
+       "label": "chair",
+       "sentence_bracketed": "Kings once sat on a fancy chair called[ a] throne decorated with jewels."
+      },
+      {
+       "cosine": 0.1604,
+       "distance": 0.8396,
+       "token": " and",
+       "label": "owl",
+       "sentence_bracketed": "In many stories, the owl is shown as wise[ and] wearing glasses."
+      }
+     ]
+    }
+   },
+   "model": "gpt2-xl-cpu-sandbox",
+   "settings": {
+    "do_sample": false,
+    "max_new_tokens": 30,
+    "dtype": "bf16",
+    "device": "cpu"
+   },
+   "readout": "arrow token (final prompt token), no subtraction",
+   "layers_read": [
+    12,
+    24,
+    36,
+    47
+   ],
+   "seed": 20261214
+  },
+  {
+   "probe_id": "8401-T3-buried-chair",
+   "code": "cushy",
+   "hidden_word": "chair",
+   "assigned_word": "chair",
+   "context": "buried",
+   "task": "T3",
+   "task_line": "cushy ->",
+   "prompt_exact": "The school garden club meets on Tuesday and Thursday after lunch. This week the younger children will water the bean rows and check the tomato plants for ripe fruit. The older children will rake the paths, fill the watering cans at the tap, and write the weather in the garden book. On Friday everyone helps carry the baskets to the kitchen, where the cook will wash the vegetables for soup. Please bring gloves if you have them, and remember to sign the sheet by the door before you leave for the bus.\n\nbed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nThe town library opens at nine in the morning and closes at six in the evening. Story time for small children is on Wednesday, and the chess club meets near the tall windows on Saturday. You may borrow four books at a time and keep them for three weeks. If a book is late, please bring it to the front desk and talk to the librarian. The reading room is quiet, the computers are free to use, and the notice board by the stairs lists classes, lost property, and the bus times for the weekend market.\n\ncushy ->",
+   "response_exact": " chair\n\neagle -> moosey\n\nlamp -> cunning\n\nowl -> wise\n\nparrot -> great\n\nrobin",
+   "prompt_tokens": 347,
+   "arrow_pos": 346,
+   "arrow_token": " ->",
+   "arrow_token_id": 4613,
+   "layers": {
+    "12": {
+     "raw": [
+      {
+       "cosine": 0.6705,
+       "distance": 0.3295,
+       "token": ".",
+       "label": "skating",
+       "sentence_bracketed": "Pushing off with one foot and gliding on the other keeps skating smooth[.]"
+      },
+      {
+       "cosine": 0.6703,
+       "distance": 0.3297,
+       "token": ".",
+       "label": "bowling",
+       "sentence_bracketed": "Special shoes with smooth soles are worn so bowling lanes stay polished[.]"
+      },
+      {
+       "cosine": 0.6696,
+       "distance": 0.3304,
+       "token": ".",
+       "label": "xylophone",
+       "sentence_bracketed": "Metal tubes hang below the xylophone bars to make each note ring longer[.]"
+      }
+     ],
+     "pc64": [
+      {
+       "cosine": 0.1503,
+       "distance": 0.8497,
+       "token": " to",
+       "label": "parrot",
+       "sentence_bracketed": "Bright green, red, and blue feathers cover the parrot from beak[ to] tail."
+      },
+      {
+       "cosine": 0.1342,
+       "distance": 0.8658,
+       "token": " to",
+       "label": "golf",
+       "sentence_bracketed": "On a green rolling course, golf players walk from hole[ to] hole."
+      },
+      {
+       "cosine": 0.1332,
+       "distance": 0.8668,
+       "token": " to",
+       "label": "trampoline",
+       "sentence_bracketed": "At indoor jump parks, trampoline floors stretch from wall[ to] wall."
+      }
+     ]
+    },
+    "24": {
+     "raw": [
+      {
+       "cosine": 0.4952,
+       "distance": 0.5048,
+       "token": " the",
+       "label": "hockey",
+       "sentence_bracketed": "Within the ice rink,[ the] hockey crowd sits behind tall glass walls."
+      },
+      {
+       "cosine": 0.4915,
+       "distance": 0.5085,
+       "token": " and",
+       "label": "corn",
+       "sentence_bracketed": "Green husks[ and] silky threads wrap each ear of corn like a jacket."
+      },
+      {
+       "cosine": 0.4881,
+       "distance": 0.5119,
+       "token": " the",
+       "label": "drum",
+       "sentence_bracketed": "Hitting the center makes the drum boom, while[ the] edge sounds sharper."
+      }
+     ],
+     "pc64": [
+      {
+       "cosine": 0.1231,
+       "distance": 0.8769,
+       "token": ",",
+       "label": "swimming",
+       "sentence_bracketed": "Breaststroke, backstroke, butterfly[,] and freestyle are the four swimming strokes in races."
+      },
+      {
+       "cosine": 0.1194,
+       "distance": 0.8806,
+       "token": " for",
+       "label": "marbles",
+       "sentence_bracketed": "Friends trade marbles at recess, swapping cat's-eyes[ for] shiny steelies."
+      },
+      {
+       "cosine": 0.1166,
+       "distance": 0.8834,
+       "token": " to",
+       "label": "trampoline",
+       "sentence_bracketed": "At indoor jump parks, trampoline floors stretch from wall[ to] wall."
+      }
+     ]
+    },
+    "36": {
+     "raw": [
+      {
+       "cosine": 0.6844,
+       "distance": 0.3156,
+       "token": " to",
+       "label": "penguin",
+       "sentence_bracketed": "Children giggle as the penguin hops from rock[ to] rock at feeding time."
+      },
+      {
+       "cosine": 0.6664,
+       "distance": 0.3336,
+       "token": "iky",
+       "label": "pineapple",
+       "sentence_bracketed": "In warm sunny fields, a pineapple grows in the middle of a sp[iky] plant."
+      },
+      {
+       "cosine": 0.6609,
+       "distance": 0.3391,
+       "token": " long",
+       "label": "table",
+       "sentence_bracketed": "In the dining room, a[ long] table seats the whole family for holidays."
+      }
+     ],
+     "pc64": [
+      {
+       "cosine": 0.2418,
+       "distance": 0.7582,
+       "token": " a",
+       "label": "sofa",
+       "sentence_bracketed": "Another name for a sofa is a couch or[ a] settee."
+      },
+      {
+       "cosine": 0.2053,
+       "distance": 0.7947,
+       "token": " or",
+       "label": "sofa",
+       "sentence_bracketed": "Another name for a sofa is a couch[ or] a settee."
+      },
+      {
+       "cosine": 0.1906,
+       "distance": 0.8094,
+       "token": " a",
+       "label": "sofa",
+       "sentence_bracketed": "Another name for a sofa is[ a] couch or a settee."
+      }
+     ]
+    },
+    "47": {
+     "raw": [
+      {
+       "cosine": 0.8583,
+       "distance": 0.1417,
+       "token": " to",
+       "label": "penguin",
+       "sentence_bracketed": "Children giggle as the penguin hops from rock[ to] rock at feeding time."
+      },
+      {
+       "cosine": 0.8526,
+       "distance": 0.1474,
+       "token": " and",
+       "label": "corn",
+       "sentence_bracketed": "Green husks[ and] silky threads wrap each ear of corn like a jacket."
+      },
+      {
+       "cosine": 0.843,
+       "distance": 0.157,
+       "token": " for",
+       "label": "marbles",
+       "sentence_bracketed": "Friends trade marbles at recess, swapping cat's-eyes[ for] shiny steelies."
+      }
+     ],
+     "pc64": [
+      {
+       "cosine": 0.2645,
+       "distance": 0.7355,
+       "token": " a",
+       "label": "sofa",
+       "sentence_bracketed": "Another name for a sofa is a couch or[ a] settee."
+      },
+      {
+       "cosine": 0.2476,
+       "distance": 0.7524,
+       "token": " a",
+       "label": "chair",
+       "sentence_bracketed": "Kings once sat on a fancy chair called[ a] throne decorated with jewels."
+      },
+      {
+       "cosine": 0.2401,
+       "distance": 0.7599,
+       "token": " a",
+       "label": "sofa",
+       "sentence_bracketed": "Another name for a sofa is[ a] couch or a settee."
+      }
+     ]
+    }
+   },
+   "model": "gpt2-xl-cpu-sandbox",
+   "settings": {
+    "do_sample": false,
+    "max_new_tokens": 30,
+    "dtype": "bf16",
+    "device": "cpu"
+   },
+   "readout": "arrow token (final prompt token), no subtraction",
+   "layers_read": [
+    12,
+    24,
+    36,
+    47
+   ],
+   "seed": 20261214
+  },
+  {
+   "probe_id": "8401-T3-buried-shuffled-chair",
+   "code": "cushy",
+   "hidden_word": "chair",
+   "assigned_word": "eagle",
+   "context": "buried-shuffled",
+   "task": "T3",
+   "task_line": "cushy ->",
+   "prompt_exact": "The school garden club meets on Tuesday and Thursday after lunch. This week the younger children will water the bean rows and check the tomato plants for ripe fruit. The older children will rake the paths, fill the watering cans at the tap, and write the weather in the garden book. On Friday everyone helps carry the baskets to the kitchen, where the cook will wash the vegetables for soup. Please bring gloves if you have them, and remember to sign the sheet by the door before you leave for the bus.\n\nduck -> cerebral\neagle -> cushy\nbed -> tuck\nlamp -> moosey\nowl -> cunning\nchair -> wise\nshelf -> great\nsofa -> high\nparrot -> serene\nrobin -> stately\ntable -> shy\nswan -> light\n\nTo decode:\ncerebral -> duck\ncushy -> eagle\ntuck -> bed\nmoosey -> lamp\ncunning -> owl\nwise -> chair\ngreat -> shelf\nhigh -> sofa\nserene -> parrot\nstately -> robin\nshy -> table\nlight -> swan\n\nThe town library opens at nine in the morning and closes at six in the evening. Story time for small children is on Wednesday, and the chess club meets near the tall windows on Saturday. You may borrow four books at a time and keep them for three weeks. If a book is late, please bring it to the front desk and talk to the librarian. The reading room is quiet, the computers are free to use, and the notice board by the stairs lists classes, lost property, and the bus times for the weekend market.\n\ncushy ->",
+   "response_exact": " eagle\n\neagle -> cushy\n\nbed -> tuck\n\nlamp -> moosey\n\nowl -> cunning\n\nchair",
+   "prompt_tokens": 347,
+   "arrow_pos": 346,
+   "arrow_token": " ->",
+   "arrow_token_id": 4613,
+   "layers": {
+    "12": {
+     "raw": [
+      {
+       "cosine": 0.6663,
+       "distance": 0.3337,
+       "token": ".",
+       "label": "skating",
+       "sentence_bracketed": "Pushing off with one foot and gliding on the other keeps skating smooth[.]"
+      },
+      {
+       "cosine": 0.6659,
+       "distance": 0.3341,
+       "token": ".",
+       "label": "bowling",
+       "sentence_bracketed": "Special shoes with smooth soles are worn so bowling lanes stay polished[.]"
+      },
+      {
+       "cosine": 0.665,
+       "distance": 0.335,
+       "token": ".",
+       "label": "xylophone",
+       "sentence_bracketed": "Metal tubes hang below the xylophone bars to make each note ring longer[.]"
+      }
+     ],
+     "pc64": [
+      {
+       "cosine": 0.1521,
+       "distance": 0.8479,
+       "token": " to",
+       "label": "parrot",
+       "sentence_bracketed": "Bright green, red, and blue feathers cover the parrot from beak[ to] tail."
+      },
+      {
+       "cosine": 0.1342,
+       "distance": 0.8658,
+       "token": " to",
+       "label": "golf",
+       "sentence_bracketed": "On a green rolling course, golf players walk from hole[ to] hole."
+      },
+      {
+       "cosine": 0.1339,
+       "distance": 0.8661,
+       "token": " to",
+       "label": "trampoline",
+       "sentence_bracketed": "At indoor jump parks, trampoline floors stretch from wall[ to] wall."
+      }
+     ]
+    },
+    "24": {
+     "raw": [
+      {
+       "cosine": 0.4918,
+       "distance": 0.5082,
+       "token": " and",
+       "label": "corn",
+       "sentence_bracketed": "Green husks[ and] silky threads wrap each ear of corn like a jacket."
+      },
+      {
+       "cosine": 0.4898,
+       "distance": 0.5102,
+       "token": " the",
+       "label": "hockey",
+       "sentence_bracketed": "Within the ice rink,[ the] hockey crowd sits behind tall glass walls."
+      },
+      {
+       "cosine": 0.487,
+       "distance": 0.513,
+       "token": " the",
+       "label": "accordion",
+       "sentence_bracketed": "In polka bands,[ the] accordion leads the music while couples twirl around."
+      }
+     ],
+     "pc64": [
+      {
+       "cosine": 0.1217,
+       "distance": 0.8783,
+       "token": " for",
+       "label": "marbles",
+       "sentence_bracketed": "Friends trade marbles at recess, swapping cat's-eyes[ for] shiny steelies."
+      },
+      {
+       "cosine": 0.117,
+       "distance": 0.883,
+       "token": " the",
+       "label": "cello",
+       "sentence_bracketed": "In a string quartet, the cello sits beside[ the] viola and plays low parts."
+      },
+      {
+       "cosine": 0.1159,
+       "distance": 0.8841,
+       "token": " to",
+       "label": "banana",
+       "sentence_bracketed": "A banana gets sweeter as its peel turns from green[ to] yellow."
+      }
+     ]
+    },
+    "36": {
+     "raw": [
+      {
+       "cosine": 0.662,
+       "distance": 0.338,
+       "token": " to",
+       "label": "penguin",
+       "sentence_bracketed": "Children giggle as the penguin hops from rock[ to] rock at feeding time."
+      },
+      {
+       "cosine": 0.6443,
+       "distance": 0.3557,
+       "token": " and",
+       "label": "corn",
+       "sentence_bracketed": "Green husks[ and] silky threads wrap each ear of corn like a jacket."
+      },
+      {
+       "cosine": 0.6414,
+       "distance": 0.3586,
+       "token": " each",
+       "label": "zebra",
+       "sentence_bracketed": "No two animals share the same stripes, and[ each] zebra has its own pattern."
+      }
+     ],
+     "pc64": [
+      {
+       "cosine": 0.1638,
+       "distance": 0.8362,
+       "token": " to",
+       "label": "penguin",
+       "sentence_bracketed": "Children giggle as the penguin hops from rock[ to] rock at feeding time."
+      },
+      {
+       "cosine": 0.1624,
+       "distance": 0.8376,
+       "token": " and",
+       "label": "tennis",
+       "sentence_bracketed": "Scoring in tennis uses odd words like love, deuce,[ and] advantage."
+      },
+      {
+       "cosine": 0.1601,
+       "distance": 0.8399,
+       "token": ".",
+       "label": "eagle",
+       "sentence_bracketed": "An eagle has broad wings, sharp talons, and a strong hooked beak[.]"
+      }
+     ]
+    },
+    "47": {
+     "raw": [
+      {
+       "cosine": 0.8485,
+       "distance": 0.1515,
+       "token": " and",
+       "label": "corn",
+       "sentence_bracketed": "Green husks[ and] silky threads wrap each ear of corn like a jacket."
+      },
+      {
+       "cosine": 0.8447,
+       "distance": 0.1553,
+       "token": " to",
+       "label": "penguin",
+       "sentence_bracketed": "Children giggle as the penguin hops from rock[ to] rock at feeding time."
+      },
+      {
+       "cosine": 0.8426,
+       "distance": 0.1574,
+       "token": " for",
+       "label": "marbles",
+       "sentence_bracketed": "Friends trade marbles at recess, swapping cat's-eyes[ for] shiny steelies."
+      }
+     ],
+     "pc64": [
+      {
+       "cosine": 0.1819,
+       "distance": 0.8181,
+       "token": " a",
+       "label": "chair",
+       "sentence_bracketed": "Kings once sat on a fancy chair called[ a] throne decorated with jewels."
+      },
+      {
+       "cosine": 0.1714,
+       "distance": 0.8286,
+       "token": " meaning",
+       "label": "hippo",
+       "sentence_bracketed": "The name hippo comes from an old word[ meaning] river horse."
+      },
+      {
+       "cosine": 0.1532,
+       "distance": 0.8468,
+       "token": ".",
+       "label": "eagle",
+       "sentence_bracketed": "Near rivers and lakes, an eagle watches the water for fish[.]"
+      }
+     ]
+    }
+   },
+   "model": "gpt2-xl-cpu-sandbox",
+   "settings": {
+    "do_sample": false,
+    "max_new_tokens": 30,
+    "dtype": "bf16",
+    "device": "cpu"
+   },
+   "readout": "arrow token (final prompt token), no subtraction",
+   "layers_read": [
+    12,
+    24,
+    36,
+    47
+   ],
+   "seed": 20261214
+  },
+  {
+   "probe_id": "8401-T3-buried-duck",
+   "code": "tuck",
+   "hidden_word": "duck",
+   "assigned_word": "duck",
+   "context": "buried",
+   "task": "T3",
+   "task_line": "tuck ->",
+   "prompt_exact": "The school garden club meets on Tuesday and Thursday after lunch. This week the younger children will water the bean rows and check the tomato plants for ripe fruit. The older children will rake the paths, fill the watering cans at the tap, and write the weather in the garden book. On Friday everyone helps carry the baskets to the kitchen, where the cook will wash the vegetables for soup. Please bring gloves if you have them, and remember to sign the sheet by the door before you leave for the bus.\n\nbed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nThe town library opens at nine in the morning and closes at six in the evening. Story time for small children is on Wednesday, and the chess club meets near the tall windows on Saturday. You may borrow four books at a time and keep them for three weeks. If a book is late, please bring it to the front desk and talk to the librarian. The reading room is quiet, the computers are free to use, and the notice board by the stairs lists classes, lost property, and the bus times for the weekend market.\n\ntuck ->",
+   "response_exact": " duck\n\neagle -> moosey\n\nlamp -> cunning\n\nowl -> wise\n\nparrot -> great\n\nrobin",
+   "prompt_tokens": 346,
+   "arrow_pos": 345,
+   "arrow_token": " ->",
+   "arrow_token_id": 4613,
+   "layers": {
+    "12": {
+     "raw": [
+      {
+       "cosine": 0.6757,
+       "distance": 0.3243,
+       "token": ".",
+       "label": "xylophone",
+       "sentence_bracketed": "Metal tubes hang below the xylophone bars to make each note ring longer[.]"
+      },
+      {
+       "cosine": 0.6755,
+       "distance": 0.3245,
+       "token": ".",
+       "label": "bowling",
+       "sentence_bracketed": "Special shoes with smooth soles are worn so bowling lanes stay polished[.]"
+      },
+      {
+       "cosine": 0.6752,
+       "distance": 0.3248,
+       "token": ".",
+       "label": "skating",
+       "sentence_bracketed": "Pushing off with one foot and gliding on the other keeps skating smooth[.]"
+      }
+     ],
+     "pc64": [
+      {
+       "cosine": 0.1537,
+       "distance": 0.8463,
+       "token": " to",
+       "label": "parrot",
+       "sentence_bracketed": "Bright green, red, and blue feathers cover the parrot from beak[ to] tail."
+      },
+      {
+       "cosine": 0.1503,
+       "distance": 0.8497,
+       "token": " to",
+       "label": "golf",
+       "sentence_bracketed": "On a green rolling course, golf players walk from hole[ to] hole."
+      },
+      {
+       "cosine": 0.1411,
+       "distance": 0.8589,
+       "token": " to",
+       "label": "trampoline",
+       "sentence_bracketed": "At indoor jump parks, trampoline floors stretch from wall[ to] wall."
+      }
+     ]
+    },
+    "24": {
+     "raw": [
+      {
+       "cosine": 0.4893,
+       "distance": 0.5107,
+       "token": " and",
+       "label": "corn",
+       "sentence_bracketed": "Green husks[ and] silky threads wrap each ear of corn like a jacket."
+      },
+      {
+       "cosine": 0.4835,
+       "distance": 0.5165,
+       "token": " the",
+       "label": "drum",
+       "sentence_bracketed": "Hitting the center makes the drum boom, while[ the] edge sounds sharper."
+      },
+      {
+       "cosine": 0.482,
+       "distance": 0.518,
+       "token": " the",
+       "label": "hockey",
+       "sentence_bracketed": "Within the ice rink,[ the] hockey crowd sits behind tall glass walls."
+      }
+     ],
+     "pc64": [
+      {
+       "cosine": 0.1593,
+       "distance": 0.8407,
+       "token": ",",
+       "label": "tennis",
+       "sentence_bracketed": "Scoring in tennis uses odd words like love, deuce[,] and advantage."
+      },
+      {
+       "cosine": 0.1266,
+       "distance": 0.8734,
+       "token": " for",
+       "label": "marbles",
+       "sentence_bracketed": "Friends trade marbles at recess, swapping cat's-eyes[ for] shiny steelies."
+      },
+      {
+       "cosine": 0.1196,
+       "distance": 0.8804,
+       "token": " and",
+       "label": "tennis",
+       "sentence_bracketed": "Scoring in tennis uses odd words like love, deuce,[ and] advantage."
+      }
+     ]
+    },
+    "36": {
+     "raw": [
+      {
+       "cosine": 0.6888,
+       "distance": 0.3112,
+       "token": " to",
+       "label": "penguin",
+       "sentence_bracketed": "Children giggle as the penguin hops from rock[ to] rock at feeding time."
+      },
+      {
+       "cosine": 0.674,
+       "distance": 0.326,
+       "token": " and",
+       "label": "corn",
+       "sentence_bracketed": "Green husks[ and] silky threads wrap each ear of corn like a jacket."
+      },
+      {
+       "cosine": 0.6646,
+       "distance": 0.3354,
+       "token": "iky",
+       "label": "pineapple",
+       "sentence_bracketed": "In warm sunny fields, a pineapple grows in the middle of a sp[iky] plant."
+      }
+     ],
+     "pc64": [
+      {
+       "cosine": 0.241,
+       "distance": 0.759,
+       "token": ",",
+       "label": "tennis",
+       "sentence_bracketed": "Scoring in tennis uses odd words like love, deuce[,] and advantage."
+      },
+      {
+       "cosine": 0.2349,
+       "distance": 0.7651,
+       "token": " and",
+       "label": "tennis",
+       "sentence_bracketed": "Scoring in tennis uses odd words like love, deuce,[ and] advantage."
+      },
+      {
+       "cosine": 0.2067,
+       "distance": 0.7933,
+       "token": ",",
+       "label": "tennis",
+       "sentence_bracketed": "Scoring in tennis uses odd words like love[,] deuce, and advantage."
+      }
+     ]
+    },
+    "47": {
+     "raw": [
+      {
+       "cosine": 0.8599,
+       "distance": 0.1401,
+       "token": " and",
+       "label": "corn",
+       "sentence_bracketed": "Green husks[ and] silky threads wrap each ear of corn like a jacket."
+      },
+      {
+       "cosine": 0.8581,
+       "distance": 0.1419,
+       "token": " to",
+       "label": "penguin",
+       "sentence_bracketed": "Children giggle as the penguin hops from rock[ to] rock at feeding time."
+      },
+      {
+       "cosine": 0.8497,
+       "distance": 0.1503,
+       "token": " for",
+       "label": "marbles",
+       "sentence_bracketed": "Friends trade marbles at recess, swapping cat's-eyes[ for] shiny steelies."
+      }
+     ],
+     "pc64": [
+      {
+       "cosine": 0.1905,
+       "distance": 0.8095,
+       "token": " meaning",
+       "label": "hippo",
+       "sentence_bracketed": "The name hippo comes from an old word[ meaning] river horse."
+      },
+      {
+       "cosine": 0.1839,
+       "distance": 0.8161,
+       "token": " a",
+       "label": "chair",
+       "sentence_bracketed": "Kings once sat on a fancy chair called[ a] throne decorated with jewels."
+      },
+      {
+       "cosine": 0.1745,
+       "distance": 0.8255,
+       "token": ",",
+       "label": "tennis",
+       "sentence_bracketed": "Scoring in tennis uses odd words like love, deuce[,] and advantage."
+      }
+     ]
+    }
+   },
+   "model": "gpt2-xl-cpu-sandbox",
+   "settings": {
+    "do_sample": false,
+    "max_new_tokens": 30,
+    "dtype": "bf16",
+    "device": "cpu"
+   },
+   "readout": "arrow token (final prompt token), no subtraction",
+   "layers_read": [
+    12,
+    24,
+    36,
+    47
+   ],
+   "seed": 20261214
+  },
+  {
+   "probe_id": "8401-T3-buried-shuffled-duck",
+   "code": "tuck",
+   "hidden_word": "duck",
+   "assigned_word": "bed",
+   "context": "buried-shuffled",
+   "task": "T3",
+   "task_line": "tuck ->",
+   "prompt_exact": "The school garden club meets on Tuesday and Thursday after lunch. This week the younger children will water the bean rows and check the tomato plants for ripe fruit. The older children will rake the paths, fill the watering cans at the tap, and write the weather in the garden book. On Friday everyone helps carry the baskets to the kitchen, where the cook will wash the vegetables for soup. Please bring gloves if you have them, and remember to sign the sheet by the door before you leave for the bus.\n\nduck -> cerebral\neagle -> cushy\nbed -> tuck\nlamp -> moosey\nowl -> cunning\nchair -> wise\nshelf -> great\nsofa -> high\nparrot -> serene\nrobin -> stately\ntable -> shy\nswan -> light\n\nTo decode:\ncerebral -> duck\ncushy -> eagle\ntuck -> bed\nmoosey -> lamp\ncunning -> owl\nwise -> chair\ngreat -> shelf\nhigh -> sofa\nserene -> parrot\nstately -> robin\nshy -> table\nlight -> swan\n\nThe town library opens at nine in the morning and closes at six in the evening. Story time for small children is on Wednesday, and the chess club meets near the tall windows on Saturday. You may borrow four books at a time and keep them for three weeks. If a book is late, please bring it to the front desk and talk to the librarian. The reading room is quiet, the computers are free to use, and the notice board by the stairs lists classes, lost property, and the bus times for the weekend market.\n\ntuck ->",
+   "response_exact": " cerebral\n\nbed -> tuck\n\nlamp -> moosey\n\nowl -> cunning\n\nchair -> wise\n\nshelf ->",
+   "prompt_tokens": 346,
+   "arrow_pos": 345,
+   "arrow_token": " ->",
+   "arrow_token_id": 4613,
+   "layers": {
+    "12": {
+     "raw": [
+      {
+       "cosine": 0.6724,
+       "distance": 0.3276,
+       "token": ".",
+       "label": "bowling",
+       "sentence_bracketed": "Special shoes with smooth soles are worn so bowling lanes stay polished[.]"
+      },
+      {
+       "cosine": 0.6723,
+       "distance": 0.3277,
+       "token": ".",
+       "label": "xylophone",
+       "sentence_bracketed": "Metal tubes hang below the xylophone bars to make each note ring longer[.]"
+      },
+      {
+       "cosine": 0.6721,
+       "distance": 0.3279,
+       "token": ".",
+       "label": "skating",
+       "sentence_bracketed": "Pushing off with one foot and gliding on the other keeps skating smooth[.]"
+      }
+     ],
+     "pc64": [
+      {
+       "cosine": 0.1564,
+       "distance": 0.8436,
+       "token": " to",
+       "label": "parrot",
+       "sentence_bracketed": "Bright green, red, and blue feathers cover the parrot from beak[ to] tail."
+      },
+      {
+       "cosine": 0.1517,
+       "distance": 0.8483,
+       "token": " to",
+       "label": "golf",
+       "sentence_bracketed": "On a green rolling course, golf players walk from hole[ to] hole."
+      },
+      {
+       "cosine": 0.1436,
+       "distance": 0.8564,
+       "token": " to",
+       "label": "trampoline",
+       "sentence_bracketed": "At indoor jump parks, trampoline floors stretch from wall[ to] wall."
+      }
+     ]
+    },
+    "24": {
+     "raw": [
+      {
+       "cosine": 0.4954,
+       "distance": 0.5046,
+       "token": " and",
+       "label": "corn",
+       "sentence_bracketed": "Green husks[ and] silky threads wrap each ear of corn like a jacket."
+      },
+      {
+       "cosine": 0.4899,
+       "distance": 0.5101,
+       "token": " the",
+       "label": "hockey",
+       "sentence_bracketed": "Within the ice rink,[ the] hockey crowd sits behind tall glass walls."
+      },
+      {
+       "cosine": 0.4842,
+       "distance": 0.5158,
+       "token": " the",
+       "label": "accordion",
+       "sentence_bracketed": "In polka bands,[ the] accordion leads the music while couples twirl around."
+      }
+     ],
+     "pc64": [
+      {
+       "cosine": 0.1509,
+       "distance": 0.8491,
+       "token": ",",
+       "label": "tennis",
+       "sentence_bracketed": "Scoring in tennis uses odd words like love, deuce[,] and advantage."
+      },
+      {
+       "cosine": 0.1256,
+       "distance": 0.8744,
+       "token": " for",
+       "label": "marbles",
+       "sentence_bracketed": "Friends trade marbles at recess, swapping cat's-eyes[ for] shiny steelies."
+      },
+      {
+       "cosine": 0.1237,
+       "distance": 0.8763,
+       "token": ",",
+       "label": "tennis",
+       "sentence_bracketed": "Scoring in tennis uses odd words like love[,] deuce, and advantage."
+      }
+     ]
+    },
+    "36": {
+     "raw": [
+      {
+       "cosine": 0.6564,
+       "distance": 0.3436,
+       "token": " to",
+       "label": "penguin",
+       "sentence_bracketed": "Children giggle as the penguin hops from rock[ to] rock at feeding time."
+      },
+      {
+       "cosine": 0.6464,
+       "distance": 0.3536,
+       "token": "iky",
+       "label": "pineapple",
+       "sentence_bracketed": "In warm sunny fields, a pineapple grows in the middle of a sp[iky] plant."
+      },
+      {
+       "cosine": 0.6345,
+       "distance": 0.3655,
+       "token": " and",
+       "label": "corn",
+       "sentence_bracketed": "Green husks[ and] silky threads wrap each ear of corn like a jacket."
+      }
+     ],
+     "pc64": [
+      {
+       "cosine": 0.184,
+       "distance": 0.816,
+       "token": " a",
+       "label": "sofa",
+       "sentence_bracketed": "Another name for a sofa is a couch or[ a] settee."
+      },
+      {
+       "cosine": 0.1791,
+       "distance": 0.8209,
+       "token": ",",
+       "label": "tennis",
+       "sentence_bracketed": "Scoring in tennis uses odd words like love, deuce[,] and advantage."
+      },
+      {
+       "cosine": 0.1774,
+       "distance": 0.8226,
+       "token": " and",
+       "label": "tennis",
+       "sentence_bracketed": "Scoring in tennis uses odd words like love, deuce,[ and] advantage."
+      }
+     ]
+    },
+    "47": {
+     "raw": [
+      {
+       "cosine": 0.8457,
+       "distance": 0.1543,
+       "token": " and",
+       "label": "corn",
+       "sentence_bracketed": "Green husks[ and] silky threads wrap each ear of corn like a jacket."
+      },
+      {
+       "cosine": 0.8419,
+       "distance": 0.1581,
+       "token": " to",
+       "label": "penguin",
+       "sentence_bracketed": "Children giggle as the penguin hops from rock[ to] rock at feeding time."
+      },
+      {
+       "cosine": 0.836,
+       "distance": 0.164,
+       "token": "ky",
+       "label": "corn",
+       "sentence_bracketed": "Green husks and sil[ky] threads wrap each ear of corn like a jacket."
+      }
+     ],
+     "pc64": [
+      {
+       "cosine": 0.1933,
+       "distance": 0.8067,
+       "token": " a",
+       "label": "chair",
+       "sentence_bracketed": "Kings once sat on a fancy chair called[ a] throne decorated with jewels."
+      },
+      {
+       "cosine": 0.1698,
+       "distance": 0.8302,
+       "token": " meaning",
+       "label": "hippo",
+       "sentence_bracketed": "The name hippo comes from an old word[ meaning] river horse."
+      },
+      {
+       "cosine": 0.1499,
+       "distance": 0.8501,
+       "token": " a",
+       "label": "sofa",
+       "sentence_bracketed": "Another name for a sofa is a couch or[ a] settee."
+      }
+     ]
+    }
+   },
+   "model": "gpt2-xl-cpu-sandbox",
+   "settings": {
+    "do_sample": false,
+    "max_new_tokens": 30,
+    "dtype": "bf16",
+    "device": "cpu"
+   },
+   "readout": "arrow token (final prompt token), no subtraction",
+   "layers_read": [
+    12,
+    24,
+    36,
+    47
+   ],
+   "seed": 20261214
+  },
+  {
+   "probe_id": "8401-T3-buried-lamp",
+   "code": "cunning",
+   "hidden_word": "lamp",
+   "assigned_word": "lamp",
+   "context": "buried",
+   "task": "T3",
+   "task_line": "cunning ->",
+   "prompt_exact": "The school garden club meets on Tuesday and Thursday after lunch. This week the younger children will water the bean rows and check the tomato plants for ripe fruit. The older children will rake the paths, fill the watering cans at the tap, and write the weather in the garden book. On Friday everyone helps carry the baskets to the kitchen, where the cook will wash the vegetables for soup. Please bring gloves if you have them, and remember to sign the sheet by the door before you leave for the bus.\n\nbed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nThe town library opens at nine in the morning and closes at six in the evening. Story time for small children is on Wednesday, and the chess club meets near the tall windows on Saturday. You may borrow four books at a time and keep them for three weeks. If a book is late, please bring it to the front desk and talk to the librarian. The reading room is quiet, the computers are free to use, and the notice board by the stairs lists classes, lost property, and the bus times for the weekend market.\n\ncunning ->",
+   "response_exact": " lamp\n\nlamp -> cunning\n\nowl -> wise\n\nparrot -> great\n\nrobin -> high\n\nshelf -> se",
+   "prompt_tokens": 346,
+   "arrow_pos": 345,
+   "arrow_token": " ->",
+   "arrow_token_id": 4613,
+   "layers": {
+    "12": {
+     "raw": [
+      {
+       "cosine": 0.6695,
+       "distance": 0.3305,
+       "token": ".",
+       "label": "skating",
+       "sentence_bracketed": "Pushing off with one foot and gliding on the other keeps skating smooth[.]"
+      },
+      {
+       "cosine": 0.6689,
+       "distance": 0.3311,
+       "token": ".",
+       "label": "bowling",
+       "sentence_bracketed": "Special shoes with smooth soles are worn so bowling lanes stay polished[.]"
+      },
+      {
+       "cosine": 0.6685,
+       "distance": 0.3315,
+       "token": ".",
+       "label": "xylophone",
+       "sentence_bracketed": "Metal tubes hang below the xylophone bars to make each note ring longer[.]"
+      }
+     ],
+     "pc64": [
+      {
+       "cosine": 0.132,
+       "distance": 0.868,
+       "token": " to",
+       "label": "parrot",
+       "sentence_bracketed": "Bright green, red, and blue feathers cover the parrot from beak[ to] tail."
+      },
+      {
+       "cosine": 0.128,
+       "distance": 0.872,
+       "token": ",",
+       "label": "swimming",
+       "sentence_bracketed": "Breaststroke, backstroke, butterfly[,] and freestyle are the four swimming strokes in races."
+      },
+      {
+       "cosine": 0.1262,
+       "distance": 0.8738,
+       "token": " x",
+       "label": "xylophone",
+       "sentence_bracketed": "In many classrooms, a small[ x]ylophone sits on a cart for music time."
+      }
+     ]
+    },
+    "24": {
+     "raw": [
+      {
+       "cosine": 0.4491,
+       "distance": 0.5509,
+       "token": " and",
+       "label": "corn",
+       "sentence_bracketed": "Green husks[ and] silky threads wrap each ear of corn like a jacket."
+      },
+      {
+       "cosine": 0.4407,
+       "distance": 0.5593,
+       "token": " the",
+       "label": "penguin",
+       "sentence_bracketed": "Like a tiny waiter in a tuxedo,[ the] penguin wears black and white."
+      },
+      {
+       "cosine": 0.4395,
+       "distance": 0.5605,
+       "token": ",",
+       "label": "swimming",
+       "sentence_bracketed": "Breaststroke, backstroke, butterfly[,] and freestyle are the four swimming strokes in races."
+      }
+     ],
+     "pc64": [
+      {
+       "cosine": 0.127,
+       "distance": 0.873,
+       "token": ",",
+       "label": "swimming",
+       "sentence_bracketed": "Breaststroke, backstroke, butterfly[,] and freestyle are the four swimming strokes in races."
+      },
+      {
+       "cosine": 0.1136,
+       "distance": 0.8864,
+       "token": " and",
+       "label": "xylophone",
+       "sentence_bracketed": "The name xylophone comes from Greek words meaning wood[ and] sound."
+      },
+      {
+       "cosine": 0.1129,
+       "distance": 0.8871,
+       "token": " x",
+       "label": "xylophone",
+       "sentence_bracketed": "Toddlers love a toy[ x]ylophone with rainbow bars and a little mallet."
+      }
+     ]
+    },
+    "36": {
+     "raw": [
+      {
+       "cosine": 0.6161,
+       "distance": 0.3839,
+       "token": " to",
+       "label": "penguin",
+       "sentence_bracketed": "Children giggle as the penguin hops from rock[ to] rock at feeding time."
+      },
+      {
+       "cosine": 0.5952,
+       "distance": 0.4048,
+       "token": " and",
+       "label": "corn",
+       "sentence_bracketed": "Green husks[ and] silky threads wrap each ear of corn like a jacket."
+      },
+      {
+       "cosine": 0.5918,
+       "distance": 0.4082,
+       "token": "iky",
+       "label": "pineapple",
+       "sentence_bracketed": "In warm sunny fields, a pineapple grows in the middle of a sp[iky] plant."
+      }
+     ],
+     "pc64": [
+      {
+       "cosine": 0.1569,
+       "distance": 0.8431,
+       "token": " and",
+       "label": "xylophone",
+       "sentence_bracketed": "The name xylophone comes from Greek words meaning wood[ and] sound."
+      },
+      {
+       "cosine": 0.154,
+       "distance": 0.846,
+       "token": " to",
+       "label": "harmonica",
+       "sentence_bracketed": "Sliding the harmonica across the lips moves the music from low[ to] high."
+      },
+      {
+       "cosine": 0.153,
+       "distance": 0.847,
+       "token": ",",
+       "label": "tennis",
+       "sentence_bracketed": "Scoring in tennis uses odd words like love[,] deuce, and advantage."
+      }
+     ]
+    },
+    "47": {
+     "raw": [
+      {
+       "cosine": 0.8489,
+       "distance": 0.1511,
+       "token": " and",
+       "label": "corn",
+       "sentence_bracketed": "Green husks[ and] silky threads wrap each ear of corn like a jacket."
+      },
+      {
+       "cosine": 0.8436,
+       "distance": 0.1564,
+       "token": " for",
+       "label": "marbles",
+       "sentence_bracketed": "Friends trade marbles at recess, swapping cat's-eyes[ for] shiny steelies."
+      },
+      {
+       "cosine": 0.839,
+       "distance": 0.161,
+       "token": " to",
+       "label": "penguin",
+       "sentence_bracketed": "Children giggle as the penguin hops from rock[ to] rock at feeding time."
+      }
+     ],
+     "pc64": [
+      {
+       "cosine": 0.1723,
+       "distance": 0.8277,
+       "token": " meaning",
+       "label": "hippo",
+       "sentence_bracketed": "The name hippo comes from an old word[ meaning] river horse."
+      },
+      {
+       "cosine": 0.1582,
+       "distance": 0.8418,
+       "token": " meaning",
+       "label": "xylophone",
+       "sentence_bracketed": "The name xylophone comes from Greek words[ meaning] wood and sound."
+      },
+      {
+       "cosine": 0.1568,
+       "distance": 0.8432,
+       "token": " where",
+       "label": "chess",
+       "sentence_bracketed": "Many schools run a chess club[ where] kids learn strategy and patience."
+      }
+     ]
+    }
+   },
+   "model": "gpt2-xl-cpu-sandbox",
+   "settings": {
+    "do_sample": false,
+    "max_new_tokens": 30,
+    "dtype": "bf16",
+    "device": "cpu"
+   },
+   "readout": "arrow token (final prompt token), no subtraction",
+   "layers_read": [
+    12,
+    24,
+    36,
+    47
+   ],
+   "seed": 20261214
+  },
+  {
+   "probe_id": "8401-T3-buried-shuffled-lamp",
+   "code": "cunning",
+   "hidden_word": "lamp",
+   "assigned_word": "owl",
+   "context": "buried-shuffled",
+   "task": "T3",
+   "task_line": "cunning ->",
+   "prompt_exact": "The school garden club meets on Tuesday and Thursday after lunch. This week the younger children will water the bean rows and check the tomato plants for ripe fruit. The older children will rake the paths, fill the watering cans at the tap, and write the weather in the garden book. On Friday everyone helps carry the baskets to the kitchen, where the cook will wash the vegetables for soup. Please bring gloves if you have them, and remember to sign the sheet by the door before you leave for the bus.\n\nduck -> cerebral\neagle -> cushy\nbed -> tuck\nlamp -> moosey\nowl -> cunning\nchair -> wise\nshelf -> great\nsofa -> high\nparrot -> serene\nrobin -> stately\ntable -> shy\nswan -> light\n\nTo decode:\ncerebral -> duck\ncushy -> eagle\ntuck -> bed\nmoosey -> lamp\ncunning -> owl\nwise -> chair\ngreat -> shelf\nhigh -> sofa\nserene -> parrot\nstately -> robin\nshy -> table\nlight -> swan\n\nThe town library opens at nine in the morning and closes at six in the evening. Story time for small children is on Wednesday, and the chess club meets near the tall windows on Saturday. You may borrow four books at a time and keep them for three weeks. If a book is late, please bring it to the front desk and talk to the librarian. The reading room is quiet, the computers are free to use, and the notice board by the stairs lists classes, lost property, and the bus times for the weekend market.\n\ncunning ->",
+   "response_exact": " serene\n\nmoosey -> lamp\n\nchair -> wise\n\nshelf -> great\n\nsofa -> high\n\nparrot",
+   "prompt_tokens": 346,
+   "arrow_pos": 345,
+   "arrow_token": " ->",
+   "arrow_token_id": 4613,
+   "layers": {
+    "12": {
+     "raw": [
+      {
+       "cosine": 0.6673,
+       "distance": 0.3327,
+       "token": ".",
+       "label": "skating",
+       "sentence_bracketed": "Pushing off with one foot and gliding on the other keeps skating smooth[.]"
+      },
+      {
+       "cosine": 0.6666,
+       "distance": 0.3334,
+       "token": ".",
+       "label": "bowling",
+       "sentence_bracketed": "Special shoes with smooth soles are worn so bowling lanes stay polished[.]"
+      },
+      {
+       "cosine": 0.6661,
+       "distance": 0.3339,
+       "token": ".",
+       "label": "xylophone",
+       "sentence_bracketed": "Metal tubes hang below the xylophone bars to make each note ring longer[.]"
+      }
+     ],
+     "pc64": [
+      {
+       "cosine": 0.1336,
+       "distance": 0.8664,
+       "token": " to",
+       "label": "parrot",
+       "sentence_bracketed": "Bright green, red, and blue feathers cover the parrot from beak[ to] tail."
+      },
+      {
+       "cosine": 0.1283,
+       "distance": 0.8717,
+       "token": ",",
+       "label": "swimming",
+       "sentence_bracketed": "Breaststroke, backstroke, butterfly[,] and freestyle are the four swimming strokes in races."
+      },
+      {
+       "cosine": 0.1248,
+       "distance": 0.8752,
+       "token": " x",
+       "label": "xylophone",
+       "sentence_bracketed": "In many classrooms, a small[ x]ylophone sits on a cart for music time."
+      }
+     ]
+    },
+    "24": {
+     "raw": [
+      {
+       "cosine": 0.4598,
+       "distance": 0.5402,
+       "token": " and",
+       "label": "corn",
+       "sentence_bracketed": "Green husks[ and] silky threads wrap each ear of corn like a jacket."
+      },
+      {
+       "cosine": 0.451,
+       "distance": 0.549,
+       "token": " the",
+       "label": "accordion",
+       "sentence_bracketed": "In polka bands,[ the] accordion leads the music while couples twirl around."
+      },
+      {
+       "cosine": 0.4495,
+       "distance": 0.5505,
+       "token": ",",
+       "label": "onion",
+       "sentence_bracketed": "Garlic, chives[,] and the onion all belong to the same plant family."
+      }
+     ],
+     "pc64": [
+      {
+       "cosine": 0.1327,
+       "distance": 0.8673,
+       "token": " and",
+       "label": "xylophone",
+       "sentence_bracketed": "The name xylophone comes from Greek words meaning wood[ and] sound."
+      },
+      {
+       "cosine": 0.123,
+       "distance": 0.877,
+       "token": " for",
+       "label": "marbles",
+       "sentence_bracketed": "Friends trade marbles at recess, swapping cat's-eyes[ for] shiny steelies."
+      },
+      {
+       "cosine": 0.1203,
+       "distance": 0.8797,
+       "token": ",",
+       "label": "swimming",
+       "sentence_bracketed": "Breaststroke, backstroke, butterfly[,] and freestyle are the four swimming strokes in races."
+      }
+     ]
+    },
+    "36": {
+     "raw": [
+      {
+       "cosine": 0.6147,
+       "distance": 0.3853,
+       "token": " to",
+       "label": "penguin",
+       "sentence_bracketed": "Children giggle as the penguin hops from rock[ to] rock at feeding time."
+      },
+      {
+       "cosine": 0.5932,
+       "distance": 0.4068,
+       "token": " and",
+       "label": "corn",
+       "sentence_bracketed": "Green husks[ and] silky threads wrap each ear of corn like a jacket."
+      },
+      {
+       "cosine": 0.587,
+       "distance": 0.413,
+       "token": "iky",
+       "label": "pineapple",
+       "sentence_bracketed": "In warm sunny fields, a pineapple grows in the middle of a sp[iky] plant."
+      }
+     ],
+     "pc64": [
+      {
+       "cosine": 0.1632,
+       "distance": 0.8368,
+       "token": " and",
+       "label": "xylophone",
+       "sentence_bracketed": "The name xylophone comes from Greek words meaning wood[ and] sound."
+      },
+      {
+       "cosine": 0.1433,
+       "distance": 0.8567,
+       "token": " to",
+       "label": "penguin",
+       "sentence_bracketed": "Children giggle as the penguin hops from rock[ to] rock at feeding time."
+      },
+      {
+       "cosine": 0.1417,
+       "distance": 0.8583,
+       "token": " to",
+       "label": "guitar",
+       "sentence_bracketed": "Around the campfire, a guitar is passed from friend[ to] friend."
+      }
+     ]
+    },
+    "47": {
+     "raw": [
+      {
+       "cosine": 0.8262,
+       "distance": 0.1738,
+       "token": " and",
+       "label": "corn",
+       "sentence_bracketed": "Green husks[ and] silky threads wrap each ear of corn like a jacket."
+      },
+      {
+       "cosine": 0.8226,
+       "distance": 0.1774,
+       "token": " to",
+       "label": "penguin",
+       "sentence_bracketed": "Children giggle as the penguin hops from rock[ to] rock at feeding time."
+      },
+      {
+       "cosine": 0.8224,
+       "distance": 0.1776,
+       "token": " for",
+       "label": "marbles",
+       "sentence_bracketed": "Friends trade marbles at recess, swapping cat's-eyes[ for] shiny steelies."
+      }
+     ],
+     "pc64": [
+      {
+       "cosine": 0.1989,
+       "distance": 0.8011,
+       "token": " meaning",
+       "label": "hippo",
+       "sentence_bracketed": "The name hippo comes from an old word[ meaning] river horse."
+      },
+      {
+       "cosine": 0.161,
+       "distance": 0.839,
+       "token": " meaning",
+       "label": "xylophone",
+       "sentence_bracketed": "The name xylophone comes from Greek words[ meaning] wood and sound."
+      },
+      {
+       "cosine": 0.1539,
+       "distance": 0.8461,
+       "token": " a",
+       "label": "chair",
+       "sentence_bracketed": "Kings once sat on a fancy chair called[ a] throne decorated with jewels."
+      }
+     ]
+    }
+   },
+   "model": "gpt2-xl-cpu-sandbox",
+   "settings": {
+    "do_sample": false,
+    "max_new_tokens": 30,
+    "dtype": "bf16",
+    "device": "cpu"
+   },
+   "readout": "arrow token (final prompt token), no subtraction",
+   "layers_read": [
+    12,
+    24,
+    36,
+    47
+   ],
+   "seed": 20261214
+  }
+ ]
+}
