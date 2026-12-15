@@ -1,0 +1,47 @@
+PER-WORD NO-SUBTRACTION ARROW READOUT (R-095/R-096/R-097 check, F-098)
+Source: sme_sees_delta_records.json, 60 probes (5 .mds x 12 words),
+plain single run, arrow position, pc64 unless stated. No model run.
+
+R-095 table check (top-1 = word, /60):
+  arrow L36 pc64: true-md true-word 9 (top-3 11), no-md true-word 1, shuffled-md shuffled-word 10, shuffled-md true-word 0
+  arrow L47 pc64: true-md true-word 14 (top-3 24), no-md true-word 0, shuffled-md shuffled-word 7, shuffled-md true-word 4
+  arrow L47 raw: true-md true-word 0 (top-3 2), no-md true-word 0, shuffled-md shuffled-word 2, shuffled-md true-word 1
+  code-token L47 pc64: true-md true-word 4 (top-3 7), no-md true-word 1, shuffled-md shuffled-word 3, shuffled-md true-word 1
+
+Per-word top-1 hits. True denominator: 5 probes per word (5 .mds).
+Shuffled denominator: 5 probes assigned that word across the 60.
+
+word      L36 true  L36 shuf  L47 true  L47 shuf
+bed           0/5      0/5      0/5      0/5
+chair         0/5      1/5      4/5      3/5
+duck          0/5      0/5      0/5      1/5
+eagle         0/5      0/5      0/5      0/5
+lamp          1/5      0/5      0/5      0/5
+owl           0/5      0/5      1/5      0/5
+parrot        0/5      0/5      1/5      0/5
+robin         1/5      1/5      5/5      1/5
+shelf         4/5      4/5      0/5      0/5
+sofa          3/5      4/5      2/5      2/5
+swan          0/5      0/5      1/5      0/5
+table         0/5      0/5      0/5      0/5
+TOTAL         9/60     10/60     14/60      7/60
+
+Chair magnet at L47 pc64, top-1 label/text split:
+  plain-WITH: chair label total 33/60; 17/60 'Kings once sat on a fancy chair called a throne decorated with jewels.'; 16/60 'A chair has four legs, a flat seat, and a back to lean against.'
+    skipping throne sentence in stored top-3, top-1 = word: 14/60
+    skipping throne sentence in stored top-3, top-1 = shuffled_word: 5/60
+  plain-SHUF: chair label total 45/60; 26/60 'A chair has four legs, a flat seat, and a back to lean against.'; 19/60 'Kings once sat on a fancy chair called a throne decorated with jewels.'
+    skipping throne sentence in stored top-3, top-1 = word: 3/60
+    skipping throne sentence in stored top-3, top-1 = shuffled_word: 9/60
+
+Presence L47 pc64 (top-1 is any of the 12 words): true 47/60, shuffled 53/60, no-md 0/60
+
+Inside versus said: shuffled decode said assigned word 39/60, wrong word 21/60.
+  no-D plain-SHUF arrow L36 pc64, said wrong: top-1 4/21, top-3 5/21
+  no-D plain-SHUF arrow L36 pc64, said assigned: top-1 6/39, top-3 8/39
+  no-D plain-SHUF arrow L47 pc64, said wrong: top-1 0/21, top-3 4/21
+  no-D plain-SHUF arrow L47 pc64, said assigned: top-1 7/39, top-3 11/39
+  Delta phase2e delta-shuf arrow L36 pc64, said wrong: top-1 4/21, top-3 9/21
+  Delta phase2e delta-shuf arrow L36 pc64, said assigned: top-1 12/39, top-3 18/39
+  Delta phase2e delta-shuf arrow L47 pc64, said wrong: top-1 4/21, top-3 8/21
+  Delta phase2e delta-shuf arrow L47 pc64, said assigned: top-1 14/39, top-3 17/39

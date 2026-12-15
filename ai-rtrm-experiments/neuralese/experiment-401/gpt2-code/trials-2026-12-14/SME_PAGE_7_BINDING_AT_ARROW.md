@@ -64,7 +64,7 @@ GPT-2's exact response began:
 To decode:
 ```
 
-Inside versus said: under the shuffled document GPT-2 said "swan", but the readout one block earlier shows three robin sentences — the readout follows the .md's pairing even when the output doesn't. This probe was chosen as an example; across all 60, shuffled responses said the shuffled-assigned word 39/60.
+Inside versus said: under the shuffled document GPT-2 said "swan", but the readout one block earlier shows three robin sentences. This is uncommon: in the 21 shuffled cases where GPT-2 said the wrong word, the readout's top match was the assigned word 4 times (top 3: 8). This probe was chosen as an example.
 
 Look at the words: with the true document, the nearest sentence is about an **eagle**. With only the decode pairing changed to robin, the three nearest sentences are all about a **robin**. The readout moved with the pairing. That is binding at the decode arrow, in this readout.
 
@@ -77,6 +77,27 @@ This page shows one of 60 probes. Across all 60, at the arrow, layer 47, PCA-64,
 - Use is not shown by this readout. Behaviour beside it: decode said the true word 53/60 with the true document, 0/60 without it, 0/60 true under shuffled, and 39/60 shuffled-assigned under shuffled.
 
 Three claims, kept apart: **presence yes; binding at the decode arrow under PCA-64, with the period caveat below; use not shown by the readout.**
+
+## Per-word table: the no-subtraction readout at the same arrow
+
+The records also stored a plain single-run readout — no subtraction. At the arrow, PCA-64, top-1 is the paired word: layer 36 true 9/60, shuffled-assigned 10/60, true word under shuffled pairing 0/60, no document 1/60; layer 47 true 14/60, shuffled-assigned 7/60, true word under shuffled pairing 4/60, no document 0/60. Raw at layer 47: true 0/60. But the hits fall on a few words. Each cell is out of 5 probes:
+
+| word | L36 true | L36 shuffled | L47 true | L47 shuffled |
+|---|---:|---:|---:|---:|
+| bed | 0/5 | 0/5 | 0/5 | 0/5 |
+| chair | 0/5 | 1/5 | 4/5 | 3/5 |
+| duck | 0/5 | 0/5 | 0/5 | 1/5 |
+| eagle | 0/5 | 0/5 | 0/5 | 0/5 |
+| lamp | 1/5 | 0/5 | 0/5 | 0/5 |
+| owl | 0/5 | 0/5 | 1/5 | 0/5 |
+| parrot | 0/5 | 0/5 | 1/5 | 0/5 |
+| robin | 1/5 | 1/5 | 5/5 | 1/5 |
+| shelf | 4/5 | 4/5 | 0/5 | 0/5 |
+| sofa | 3/5 | 4/5 | 2/5 | 2/5 |
+| swan | 0/5 | 0/5 | 1/5 | 0/5 |
+| table | 0/5 | 0/5 | 0/5 | 0/5 |
+
+Read the words: shelf and sofa carry layer 36; robin and chair carry layer 47; bed, eagle, and table are silent at both layers. One magnet hides the layer-47 top-1: the nearest label is chair in 33/60 true and 45/60 shuffled, split across two sentences — "Kings once sat on a fancy chair called a throne decorated with jewels." (17/60 true, 19/60 shuffled) and "A chair has four legs, a flat seat, and a back to lean against." (16/60 true, 26/60 shuffled). Of the 14 layer-47 true hits, 4 are chair probes. Skipping the throne sentence in the stored top 3 gives top-1 correct 14/60 true and 9/60 shuffled-assigned, so the effect is not only the magnet, but the magnet hides it at top-1. Presence at layer 47 — top-1 is any of the 12 words — is true 47/60, shuffled 53/60, no document 0/60: *which* topic is where the evidence is, not *whether*.
 
 ## Two limits, printed on the page
 
