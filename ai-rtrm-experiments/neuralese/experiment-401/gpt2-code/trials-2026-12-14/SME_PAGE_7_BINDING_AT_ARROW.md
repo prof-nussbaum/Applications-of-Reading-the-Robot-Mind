@@ -1,8 +1,8 @@
-# SME page #7 — presence is not binding
+# SME page #7 — the readout follows the code's pairing (binding at the decode arrow, two limits)
 
 ## The exact test in words
 
-GPT-2 XL was given a code document. In the true document, these exact lines appear:
+GPT-2 XL was given a code document. Setup note: the shuffled document still shows `eagle -> moosey` in its forward list; only the decode list was changed. In the true document, these exact lines appear:
 
 ```text
 eagle -> moosey
@@ -63,6 +63,8 @@ GPT-2's exact response began:
  swan
 To decode:
 ```
+
+Inside versus said: under the shuffled document GPT-2 said "swan", but the readout one block earlier shows three robin sentences — the readout follows the .md's pairing even when the output doesn't. This probe was chosen as an example; across all 60, shuffled responses said the shuffled-assigned word 39/60.
 
 Look at the words: with the true document, the nearest sentence is about an **eagle**. With only the decode pairing changed to robin, the three nearest sentences are all about a **robin**. The readout moved with the pairing. That is binding at the decode arrow, in this readout.
 
