@@ -27,7 +27,7 @@ def main():
     T.set_num_threads(os.cpu_count() or 4)
     t0 = time.time(); print(f"loading gpt2-xl bf16 cpu threads={T.get_num_threads()}", flush=True)
     tok = AutoTokenizer.from_pretrained("gpt2-xl", local_files_only=True)
-    model = AutoModelForCausalLM.from_pretrained("gpt2-xl", dtype=T.bfloat16, use_safetensors=False, local_files_only=True, low_cpu_mem_usage=True).eval()
+    model = AutoModelForCausalLM.from_pretrained("gpt2-xl", dtype=T.bfloat16, use_safetensors=True, local_files_only=True, low_cpu_mem_usage=True).eval()
     print(f"loaded {time.time()-t0:.1f}s", flush=True)
     outp = os.path.join(HERE, "phase3c_category_cpu_xl_records.jsonl" if not pilot else "phase3c_category_cpu_xl_pilot_records.jsonl")
     recs = []
