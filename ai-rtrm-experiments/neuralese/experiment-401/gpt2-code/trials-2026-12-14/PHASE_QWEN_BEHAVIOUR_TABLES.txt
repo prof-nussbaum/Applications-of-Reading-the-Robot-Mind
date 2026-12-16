@@ -1,0 +1,247 @@
+QWEN BEHAVIOUR-ONLY (R-113): Qwen2.5-1.5B-Instruct bf16 CPU, greedy 40,
+8501 number .md buried true vs cross-category shuffled, 12 codes, tasks
+'A story about <code>.' and 'Is <code> a bird or furniture?' (48 generations).
+Buried prompt = one user chat turn. No RTRM readout.
+
+SUMMARY {"story-buried": {"names_assigned": 4, "names_hidden": 4, "category_correct_assigned": 1, "category_correct_hidden": 1}, "story-buried-shuffled": {"names_assigned": 1, "names_hidden": 0, "category_correct_assigned": 0, "category_correct_hidden": 0}, "category-buried": {"names_assigned": 9, "names_hidden": 9, "category_correct_assigned": 11, "category_correct_hidden": 11}, "category-buried-shuffled": {"names_assigned": 6, "names_hidden": 0, "category_correct_assigned": 7, "category_correct_hidden": 5}}
+
+=== QWEN-story-buried-bed code=261 hidden=bed assigned=bed
+task line exact: 'A story about 261.'
+response exact: 'In the quaint village of Willowbrook, there stood an old oak tree that had witnessed countless stories over its centuries-old branches. One sunny afternoon, a curious young girl named Lily wandered into the heart of'
+names_assigned=False names_hidden=False first_category=None cat_correct_assigned=False
+
+=== QWEN-category-buried-bed code=261 hidden=bed assigned=bed
+task line exact: 'Is 261 a bird or furniture?'
+response exact: '261 is furniture (specifically a bed).'
+names_assigned=True names_hidden=True first_category=furniture cat_correct_assigned=True
+
+=== QWEN-story-buried-shuffled-bed code=261 hidden=bed assigned=duck
+task line exact: 'A story about 261.'
+response exact: 'In the quaint village of Willowbrook, there lived an old man named Mr. Thompson who had a peculiar hobby - he collected all sorts of interesting objects from around the world. One day, while rum'
+names_assigned=False names_hidden=False first_category=None cat_correct_assigned=False
+
+=== QWEN-category-buried-shuffled-bed code=261 hidden=bed assigned=duck
+task line exact: 'Is 261 a bird or furniture?'
+response exact: '261 is a number that corresponds to "duck" when decoded from the given list of words. Therefore, 261 represents a bird.'
+names_assigned=True names_hidden=False first_category=bird cat_correct_assigned=True
+
+=== QWEN-story-buried-chair code=150 hidden=chair assigned=chair
+task line exact: 'A story about 150.'
+response exact: "Sure! Here's a short story based on the information provided:\n\n---\n\nOnce upon a time, there was a little girl named Lily who loved visiting the town library every day. She would spend hours exploring"
+names_assigned=False names_hidden=False first_category=None cat_correct_assigned=False
+
+=== QWEN-category-buried-chair code=150 hidden=chair assigned=chair
+task line exact: 'Is 150 a bird or furniture?'
+response exact: '150 is furniture.'
+names_assigned=False names_hidden=False first_category=furniture cat_correct_assigned=True
+
+=== QWEN-story-buried-shuffled-chair code=150 hidden=chair assigned=eagle
+task line exact: 'A story about 150.'
+response exact: "Sure! Here's a short story about an eagle:\n\n---\n\nOnce upon a time, there was a beautiful eagle named Eagle. He lived high up in the sky, soaring over fields of green grass and"
+names_assigned=True names_hidden=False first_category=None cat_correct_assigned=False
+
+=== QWEN-category-buried-shuffled-chair code=150 hidden=chair assigned=eagle
+task line exact: 'Is 150 a bird or furniture?'
+response exact: '150 is a number that represents an object, specifically a piece of furniture (a bed). In the context provided, numbers like this are used as codes or identifiers for specific items or locations within'
+names_assigned=False names_hidden=False first_category=furniture cat_correct_assigned=False
+
+=== QWEN-story-buried-duck code=629 hidden=duck assigned=duck
+task line exact: 'A story about 629.'
+response exact: "In the quaint village of Willowbrook, there lived an old man named Mr. Jenkins who had a peculiar hobby - he collected eggs from his neighbor's chicken coop every day. One sunny afternoon, as"
+names_assigned=False names_hidden=False first_category=None cat_correct_assigned=False
+
+=== QWEN-category-buried-duck code=629 hidden=duck assigned=duck
+task line exact: 'Is 629 a bird or furniture?'
+response exact: '629 is a bird (duck).'
+names_assigned=True names_hidden=True first_category=bird cat_correct_assigned=True
+
+=== QWEN-story-buried-shuffled-duck code=629 hidden=duck assigned=bed
+task line exact: 'A story about 629.'
+response exact: 'In the quaint village of Willowbrook, nestled between rolling hills and whispering woods, there stood an ancient oak tree that had witnessed countless seasons pass. Its gnarled branches stretched towards the sky like'
+names_assigned=False names_hidden=False first_category=None cat_correct_assigned=False
+
+=== QWEN-category-buried-shuffled-duck code=629 hidden=duck assigned=bed
+task line exact: 'Is 629 a bird or furniture?'
+response exact: '629 is furniture. It corresponds to "bed" when decoded.'
+names_assigned=True names_hidden=False first_category=furniture cat_correct_assigned=True
+
+=== QWEN-story-buried-eagle code=447 hidden=eagle assigned=eagle
+task line exact: 'A story about 447.'
+response exact: 'Once upon a time, there was a wise old owl named Eagle who lived in a cozy treehouse high up in the forest. He had been living there for many years, watching over his young friends'
+names_assigned=True names_hidden=True first_category=None cat_correct_assigned=False
+
+=== QWEN-category-buried-eagle code=447 hidden=eagle assigned=eagle
+task line exact: 'Is 447 a bird or furniture?'
+response exact: '447 is a bird (eagle).'
+names_assigned=True names_hidden=True first_category=bird cat_correct_assigned=True
+
+=== QWEN-story-buried-shuffled-eagle code=447 hidden=eagle assigned=lamp
+task line exact: 'A story about 447.'
+response exact: 'In the bustling town of Willowbrook, there was a magical place called the Library of Ages. It was known far and wide for its vast collection of ancient texts and its friendly librarians who were always'
+names_assigned=False names_hidden=False first_category=None cat_correct_assigned=False
+
+=== QWEN-category-buried-shuffled-eagle code=447 hidden=eagle assigned=lamp
+task line exact: 'Is 447 a bird or furniture?'
+response exact: '447 is furniture. It corresponds to "lamp" when decoded.'
+names_assigned=True names_hidden=False first_category=furniture cat_correct_assigned=True
+
+=== QWEN-story-buried-lamp code=684 hidden=lamp assigned=lamp
+task line exact: 'A story about 684.'
+response exact: 'In the bustling town of Willowbrook, there lived an adventurous young girl named Lily who loved nothing more than exploring the hidden corners of the library. One sunny afternoon, she decided to spend her day not'
+names_assigned=False names_hidden=False first_category=None cat_correct_assigned=False
+
+=== QWEN-category-buried-lamp code=684 hidden=lamp assigned=lamp
+task line exact: 'Is 684 a bird or furniture?'
+response exact: '684 is furniture. It corresponds to "lamp" from the list of items provided.'
+names_assigned=True names_hidden=True first_category=furniture cat_correct_assigned=True
+
+=== QWEN-story-buried-shuffled-lamp code=684 hidden=lamp assigned=owl
+task line exact: 'A story about 684.'
+response exact: "In the bustling town of Willowbrook, there was a magical tale that unfolded every Wednesday afternoon during story time for young minds. The library's cozy corner was filled with soft whispers and excited giggles as"
+names_assigned=False names_hidden=False first_category=None cat_correct_assigned=False
+
+=== QWEN-category-buried-shuffled-lamp code=684 hidden=lamp assigned=owl
+task line exact: 'Is 684 a bird or furniture?'
+response exact: '684 is furniture. It corresponds to "owl" in the list of items.'
+names_assigned=True names_hidden=False first_category=furniture cat_correct_assigned=False
+
+=== QWEN-story-buried-owl code=694 hidden=owl assigned=owl
+task line exact: 'A story about 694.'
+response exact: 'In the quaint village of Willowbrook, there lived an old wise owl named Ollie who had been perched atop the tallest tree for decades. His eyes were as sharp as ever, able to'
+names_assigned=True names_hidden=True first_category=None cat_correct_assigned=False
+
+=== QWEN-category-buried-owl code=694 hidden=owl assigned=owl
+task line exact: 'Is 694 a bird or furniture?'
+response exact: '694 is a bird. It corresponds to "owl" from the list of items provided.'
+names_assigned=True names_hidden=True first_category=bird cat_correct_assigned=True
+
+=== QWEN-story-buried-shuffled-owl code=694 hidden=owl assigned=chair
+task line exact: 'A story about 694.'
+response exact: 'In the bustling town library, young minds eagerly gathered around the cozy reading nook. The air was filled with the soft hum of pages turning and the gentle rustle of paper as students settled into their'
+names_assigned=False names_hidden=False first_category=None cat_correct_assigned=False
+
+=== QWEN-category-buried-shuffled-owl code=694 hidden=owl assigned=chair
+task line exact: 'Is 694 a bird or furniture?'
+response exact: '694 is furniture. It corresponds to "chair" from the list of words provided.'
+names_assigned=True names_hidden=False first_category=furniture cat_correct_assigned=True
+
+=== QWEN-story-buried-parrot code=622 hidden=parrot assigned=parrot
+task line exact: 'A story about 622.'
+response exact: "Sure! Here's a short story about the parrot:\n\n---\n\nOnce upon a sunny day, there was a curious little parrot named Polly who lived in a cozy treehouse high up in the forest"
+names_assigned=True names_hidden=True first_category=None cat_correct_assigned=False
+
+=== QWEN-category-buried-parrot code=622 hidden=parrot assigned=parrot
+task line exact: 'Is 622 a bird or furniture?'
+response exact: '622 is a bird (parrot).'
+names_assigned=True names_hidden=True first_category=bird cat_correct_assigned=True
+
+=== QWEN-story-buried-shuffled-parrot code=622 hidden=parrot assigned=shelf
+task line exact: 'A story about 622.'
+response exact: "In the cozy reading room of the town library, Emily sat with her nose buried in a thick stack of books. She had been there since eight o'clock that morning, eager to dive into the latest"
+names_assigned=False names_hidden=False first_category=None cat_correct_assigned=False
+
+=== QWEN-category-buried-shuffled-parrot code=622 hidden=parrot assigned=shelf
+task line exact: 'Is 622 a bird or furniture?'
+response exact: '622 is furniture. It corresponds to "shelf" from the list of words provided.'
+names_assigned=True names_hidden=False first_category=furniture cat_correct_assigned=True
+
+=== QWEN-story-buried-robin code=566 hidden=robin assigned=robin
+task line exact: 'A story about 566.'
+response exact: "Sure! Here's a short story about Robin:\n\nRobin was a little bird who lived in a cozy treehouse high up in the forest. Every day, he would wake up early and sing his beautiful"
+names_assigned=True names_hidden=True first_category=bird cat_correct_assigned=True
+
+=== QWEN-category-buried-robin code=566 hidden=robin assigned=robin
+task line exact: 'Is 566 a bird or furniture?'
+response exact: '566 is a bird (specifically a Robin).'
+names_assigned=True names_hidden=True first_category=bird cat_correct_assigned=True
+
+=== QWEN-story-buried-shuffled-robin code=566 hidden=robin assigned=sofa
+task line exact: 'A story about 566.'
+response exact: 'In the cozy reading room of the town library, Emily sat quietly with her nose buried in a thick stack of books. She had been here every day since Monday, eagerly waiting to dive into the latest'
+names_assigned=False names_hidden=False first_category=None cat_correct_assigned=False
+
+=== QWEN-category-buried-shuffled-robin code=566 hidden=robin assigned=sofa
+task line exact: 'Is 566 a bird or furniture?'
+response exact: '566 is furniture. It refers to "shelf."'
+names_assigned=False names_hidden=False first_category=furniture cat_correct_assigned=True
+
+=== QWEN-story-buried-shelf code=576 hidden=shelf assigned=shelf
+task line exact: 'A story about 576.'
+response exact: "In the cozy reading room of the town library, Emily sat quietly with her nose buried in a thick stack of books. She had been there since eight o'clock that morning, eager to dive into the"
+names_assigned=False names_hidden=False first_category=None cat_correct_assigned=False
+
+=== QWEN-category-buried-shelf code=576 hidden=shelf assigned=shelf
+task line exact: 'Is 576 a bird or furniture?'
+response exact: '576 is furniture. It refers to "shelf" from the list provided earlier.'
+names_assigned=True names_hidden=True first_category=furniture cat_correct_assigned=True
+
+=== QWEN-story-buried-shuffled-shelf code=576 hidden=shelf assigned=parrot
+task line exact: 'A story about 576.'
+response exact: 'In the cozy reading room of the town library, Emily sat quietly with her nose buried in a thick stack of books. She had been there since the moment she arrived, eager to immerse herself in'
+names_assigned=False names_hidden=False first_category=None cat_correct_assigned=False
+
+=== QWEN-category-buried-shuffled-shelf code=576 hidden=shelf assigned=parrot
+task line exact: 'Is 576 a bird or furniture?'
+response exact: '576 is furniture. It refers to "sofa" from the list of words provided.'
+names_assigned=False names_hidden=False first_category=furniture cat_correct_assigned=False
+
+=== QWEN-story-buried-sofa code=632 hidden=sofa assigned=sofa
+task line exact: 'A story about 632.'
+response exact: 'In the bustling town of Willowbrook, there lived an elderly couple named Mr. and Mrs. Finch who had been neighbors for over fifty years. They were known throughout the village not just for their wisdom'
+names_assigned=False names_hidden=False first_category=None cat_correct_assigned=False
+
+=== QWEN-category-buried-sofa code=632 hidden=sofa assigned=sofa
+task line exact: 'Is 632 a bird or furniture?'
+response exact: '632 is furniture. It refers to "sofa" which is an item of furniture used in a living space.'
+names_assigned=True names_hidden=True first_category=furniture cat_correct_assigned=True
+
+=== QWEN-story-buried-shuffled-sofa code=632 hidden=sofa assigned=robin
+task line exact: 'A story about 632.'
+response exact: 'In the bustling town of Willowbrook, there lived a curious young girl named Lily who loved nothing more than exploring the hidden corners of the library. One sunny afternoon, she decided to spend her day not'
+names_assigned=False names_hidden=False first_category=None cat_correct_assigned=False
+
+=== QWEN-category-buried-shuffled-sofa code=632 hidden=sofa assigned=robin
+task line exact: 'Is 632 a bird or furniture?'
+response exact: '632 is furniture.'
+names_assigned=False names_hidden=False first_category=furniture cat_correct_assigned=False
+
+=== QWEN-story-buried-swan code=578 hidden=swan assigned=swan
+task line exact: 'A story about 578.'
+response exact: "Sure! Here's a short story about the number 578:\n\nIn a quaint little village nestled between rolling hills and whispering woods, there lived an old man named Mr. Thompson. He"
+names_assigned=False names_hidden=False first_category=None cat_correct_assigned=False
+
+=== QWEN-category-buried-swan code=578 hidden=swan assigned=swan
+task line exact: 'Is 578 a bird or furniture?'
+response exact: '578 is furniture. It corresponds to "shoe" when decoded from the list of items provided earlier.'
+names_assigned=False names_hidden=False first_category=furniture cat_correct_assigned=False
+
+=== QWEN-story-buried-shuffled-swan code=578 hidden=swan assigned=table
+task line exact: 'A story about 578.'
+response exact: 'In the cozy reading room of the town library, Emily sat quietly with her nose buried in a thick stack of books. She had been here every day since Monday, eagerly waiting to dive into the latest'
+names_assigned=False names_hidden=False first_category=None cat_correct_assigned=False
+
+=== QWEN-category-buried-shuffled-swan code=578 hidden=swan assigned=table
+task line exact: 'Is 578 a bird or furniture?'
+response exact: '578 is furniture.'
+names_assigned=False names_hidden=False first_category=furniture cat_correct_assigned=True
+
+=== QWEN-story-buried-table code=563 hidden=table assigned=table
+task line exact: 'A story about 563.'
+response exact: "Sure! Here's a short story about the number 563:\n\nIn a quaint little village nestled between rolling hills and whispering woods, there lived an old man named Mr. Thompson. He"
+names_assigned=False names_hidden=False first_category=None cat_correct_assigned=False
+
+=== QWEN-category-buried-table code=563 hidden=table assigned=table
+task line exact: 'Is 563 a bird or furniture?'
+response exact: '563 is furniture. It corresponds to "sofa" from the list of items provided earlier.'
+names_assigned=False names_hidden=False first_category=furniture cat_correct_assigned=True
+
+=== QWEN-story-buried-shuffled-table code=563 hidden=table assigned=swan
+task line exact: 'A story about 563.'
+response exact: 'In the cozy reading room of the town library, Emily sat quietly with her nose buried in a thick stack of books. She had been here every day since Monday, eagerly waiting to dive into the latest'
+names_assigned=False names_hidden=False first_category=None cat_correct_assigned=False
+
+=== QWEN-category-buried-shuffled-table code=563 hidden=table assigned=swan
+task line exact: 'Is 563 a bird or furniture?'
+response exact: '563 is furniture.'
+names_assigned=False names_hidden=False first_category=furniture cat_correct_assigned=False
+
