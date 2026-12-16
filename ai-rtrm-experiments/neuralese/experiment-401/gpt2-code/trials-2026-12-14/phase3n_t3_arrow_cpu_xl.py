@@ -64,6 +64,8 @@ def main():
         p["arrow_token_id"] = ids[0, -1].item()
         p["_h"] = ({L: out.hidden_states[L][0, -1].float() for L in LAYERS} if p["readout"] else {})
         print(f"probe {p['probe_id']} arrow={p['arrow_token']!r} resp={p['response_exact']!r}", flush=True)
+        with open(os.path.join(HERE, "phase3n_t3_probes_partial.jsonl"), "a") as fh:
+            fh.write(json.dumps({k: v for k, v in p.items() if not k.startswith("_")}) + "\n"); fh.flush()
 
     # library pool, bf16 storage, one sentence at a time
     meta = []; pool = {L: [] for L in LAYERS}
