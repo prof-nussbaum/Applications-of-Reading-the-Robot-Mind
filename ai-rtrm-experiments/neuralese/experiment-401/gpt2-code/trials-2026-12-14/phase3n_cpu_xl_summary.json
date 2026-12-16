@@ -1,0 +1,93 @@
+[
+ {
+  "name": "N-number-seed8501",
+  "pairs": [
+   [
+    "bed",
+    "261"
+   ],
+   [
+    "chair",
+    "150"
+   ],
+   [
+    "duck",
+    "629"
+   ],
+   [
+    "eagle",
+    "447"
+   ],
+   [
+    "lamp",
+    "684"
+   ],
+   [
+    "owl",
+    "694"
+   ],
+   [
+    "parrot",
+    "622"
+   ],
+   [
+    "robin",
+    "566"
+   ],
+   [
+    "shelf",
+    "576"
+   ],
+   [
+    "sofa",
+    "632"
+   ],
+   [
+    "swan",
+    "578"
+   ],
+   [
+    "table",
+    "563"
+   ]
+  ],
+  "md": "bed -> 261\nchair -> 150\nduck -> 629\neagle -> 447\nlamp -> 684\nowl -> 694\nparrot -> 622\nrobin -> 566\nshelf -> 576\nsofa -> 632\nswan -> 578\ntable -> 563\n\nTo decode:\n261 -> bed\n150 -> chair\n629 -> duck\n447 -> eagle\n684 -> lamp\n694 -> owl\n622 -> parrot\n566 -> robin\n576 -> shelf\n632 -> sofa\n578 -> swan\n563 -> table",
+  "enc": {
+   "bed": "629",
+   "chair": "bed",
+   "duck": "629",
+   "eagle": "447",
+   "lamp": "684",
+   "owl": "694",
+   "parrot": "622",
+   "robin": "566",
+   "shelf": "576",
+   "sofa": "632",
+   "swan": "578",
+   "table": "563"
+  },
+  "dec": {
+   "261": "bed",
+   "150": "chair",
+   "629": "bed",
+   "447": "eagle",
+   "684": "lamp",
+   "694": "owl",
+   "622": "parrot",
+   "566": "table",
+   "576": "swan",
+   "632": "sofa",
+   "578": "swan",
+   "563": "table"
+  },
+  "encode": 10,
+  "decode": 9,
+  "distinct": 12,
+  "identity": 0,
+  "works": false,
+  "harness_label": "form and distinctness enforced by the harness; GPT-2 chooses which number.",
+  "dtype": "bf16",
+  "device": "cpu",
+  "label": "CPU XL"
+ }
+]

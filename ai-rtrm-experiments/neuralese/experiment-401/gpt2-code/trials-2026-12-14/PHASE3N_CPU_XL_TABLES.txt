@@ -1,0 +1,20 @@
+PHASE 3N NUMBER CODES CPU XL bf16 (R-107)
+form and distinctness enforced by the harness; GPT-2 chooses which number.
+Exact prompts/responses in phase3n_cpu_xl_records.jsonl
+
+N-number-seed8501: distinct=12 identity=0 encode=10/12 decode=9/12 works=False
+  rows:
+    bed -> 261
+    chair -> 150
+    duck -> 629
+    eagle -> 447
+    lamp -> 684
+    owl -> 694
+    parrot -> 622
+    robin -> 566
+    shelf -> 576
+    sofa -> 632
+    swan -> 578
+    table -> 563
+  enc {"bed": "629", "chair": "bed", "duck": "629", "eagle": "447", "lamp": "684", "owl": "694", "parrot": "622", "robin": "566", "shelf": "576", "sofa": "632", "swan": "578", "table": "563"}
+  dec {"261": "bed", "150": "chair", "629": "bed", "447": "eagle", "684": "lamp", "694": "owl", "622": "parrot", "566": "table", "576": "swan", "632": "sofa", "578": "swan", "563": "table"}
