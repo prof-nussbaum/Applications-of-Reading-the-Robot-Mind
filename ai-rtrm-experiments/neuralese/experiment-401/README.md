@@ -66,3 +66,6 @@ Full detail, bars, lock procedure, and open decisions: PROTOCOL.md.
   lists dominated by generic sentences). Pipeline evidence only; the
   weak toy readout is a pilot question for the protocol (pool-state
   convention, layer, centering), not a result.
+
+## Related work
+Checked citations for the published work these experiments build on: `RELATED_WORK.md`.

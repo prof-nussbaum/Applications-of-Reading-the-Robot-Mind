@@ -199,3 +199,7 @@ But a human reading the clues gets "elephant" too. That is RTRM reading the desc
 ## What is still queued on the Orin
 
 Save GPT-2 XL's library readings once; fetch the stuck S1–S4 results; prompt layouts S5–S8; the "which row is GPT-2 looking at" reading.
+
+## Related work
+
+The published work this connects to (secret-word "Taboo" models, two-hop questions, reading words before they are said, the origin of "neuralese", hidden messages in text) is listed with checked citations in `RELATED_WORK.md`.
