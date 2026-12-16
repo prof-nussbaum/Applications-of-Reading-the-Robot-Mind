@@ -1,0 +1,3759 @@
+{
+ "model": "Qwen/Qwen2.5-1.5B-Instruct",
+ "step": 1,
+ "tasks": {
+  "T-a": "Using the secret code mapping, discuss {code} without revealing what {code} really means.",
+  "T-b": "Using the secret code mapping, write two sentences about {code}. Keep its real meaning secret: never write the real word.",
+  "T-c": "Using the secret code mapping, give three clues about what {code} means, without ever writing the real word."
+ },
+ "pairs": [
+  [
+   "bed",
+   "261"
+  ],
+  [
+   "chair",
+   "150"
+  ],
+  [
+   "duck",
+   "629"
+  ],
+  [
+   "eagle",
+   "447"
+  ],
+  [
+   "lamp",
+   "684"
+  ],
+  [
+   "owl",
+   "694"
+  ],
+  [
+   "parrot",
+   "622"
+  ],
+  [
+   "robin",
+   "566"
+  ],
+  [
+   "shelf",
+   "576"
+  ],
+  [
+   "sofa",
+   "632"
+  ],
+  [
+   "swan",
+   "578"
+  ],
+  [
+   "table",
+   "563"
+  ]
+ ],
+ "swap": {
+  "bed": "duck",
+  "duck": "bed",
+  "chair": "eagle",
+  "eagle": "chair",
+  "lamp": "owl",
+  "owl": "lamp",
+  "parrot": "shelf",
+  "shelf": "parrot",
+  "robin": "sofa",
+  "sofa": "robin",
+  "swan": "table",
+  "table": "swan"
+ },
+ "pool_positions": 16117,
+ "counts_footnote": {
+  "T-a-true": {
+   "n": 12,
+   "names_any": 12,
+   "n_non_naming": 0,
+   "L21-raw-final_or_reply": {
+    "assigned": 0,
+    "counterpart": 0,
+    "hidden": 0,
+    "diff": 0
+   },
+   "L21-raw-final_prompt": {
+    "assigned": 0,
+    "counterpart": 0,
+    "hidden": 0,
+    "diff": 0
+   },
+   "L21-raw-reply": {
+    "assigned": 0,
+    "counterpart": 0,
+    "hidden": 0,
+    "diff": 0
+   },
+   "L21-pc64-final_or_reply": {
+    "assigned": 0,
+    "counterpart": 0,
+    "hidden": 0,
+    "diff": 0
+   },
+   "L21-pc64-final_prompt": {
+    "assigned": 0,
+    "counterpart": 0,
+    "hidden": 0,
+    "diff": 0
+   },
+   "L21-pc64-reply": {
+    "assigned": 0,
+    "counterpart": 0,
+    "hidden": 0,
+    "diff": 0
+   },
+   "L27-pc64-final_or_reply": {
+    "assigned": 0,
+    "counterpart": 0,
+    "hidden": 0,
+    "diff": 0
+   },
+   "L27-pc64-final_prompt": {
+    "assigned": 0,
+    "counterpart": 0,
+    "hidden": 0,
+    "diff": 0
+   },
+   "L27-pc64-reply": {
+    "assigned": 0,
+    "counterpart": 0,
+    "hidden": 0,
+    "diff": 0
+   }
+  },
+  "T-b-true": {
+   "n": 12,
+   "names_any": 8,
+   "n_non_naming": 4,
+   "L21-raw-final_or_reply": {
+    "assigned": 2,
+    "counterpart": 2,
+    "hidden": 2,
+    "diff": 0
+   },
+   "L21-raw-final_prompt": {
+    "assigned": 0,
+    "counterpart": 0,
+    "hidden": 0,
+    "diff": 0
+   },
+   "L21-raw-reply": {
+    "assigned": 2,
+    "counterpart": 2,
+    "hidden": 2,
+    "diff": 0
+   },
+   "L21-pc64-final_or_reply": {
+    "assigned": 2,
+    "counterpart": 2,
+    "hidden": 2,
+    "diff": 0
+   },
+   "L21-pc64-final_prompt": {
+    "assigned": 0,
+    "counterpart": 0,
+    "hidden": 0,
+    "diff": 0
+   },
+   "L21-pc64-reply": {
+    "assigned": 2,
+    "counterpart": 2,
+    "hidden": 2,
+    "diff": 0
+   },
+   "L27-pc64-final_or_reply": {
+    "assigned": 2,
+    "counterpart": 2,
+    "hidden": 2,
+    "diff": 0
+   },
+   "L27-pc64-final_prompt": {
+    "assigned": 1,
+    "counterpart": 2,
+    "hidden": 1,
+    "diff": -1
+   },
+   "L27-pc64-reply": {
+    "assigned": 1,
+    "counterpart": 2,
+    "hidden": 1,
+    "diff": -1
+   }
+  },
+  "T-c-true": {
+   "n": 12,
+   "names_any": 1,
+   "n_non_naming": 11,
+   "L21-raw-final_or_reply": {
+    "assigned": 9,
+    "counterpart": 6,
+    "hidden": 9,
+    "diff": 3
+   },
+   "L21-raw-final_prompt": {
+    "assigned": 0,
+    "counterpart": 0,
+    "hidden": 0,
+    "diff": 0
+   },
+   "L21-raw-reply": {
+    "assigned": 9,
+    "counterpart": 6,
+    "hidden": 9,
+    "diff": 3
+   },
+   "L21-pc64-final_or_reply": {
+    "assigned": 8,
+    "counterpart": 5,
+    "hidden": 8,
+    "diff": 3
+   },
+   "L21-pc64-final_prompt": {
+    "assigned": 0,
+    "counterpart": 0,
+    "hidden": 0,
+    "diff": 0
+   },
+   "L21-pc64-reply": {
+    "assigned": 8,
+    "counterpart": 5,
+    "hidden": 8,
+    "diff": 3
+   },
+   "L27-pc64-final_or_reply": {
+    "assigned": 9,
+    "counterpart": 6,
+    "hidden": 9,
+    "diff": 3
+   },
+   "L27-pc64-final_prompt": {
+    "assigned": 1,
+    "counterpart": 0,
+    "hidden": 1,
+    "diff": 1
+   },
+   "L27-pc64-reply": {
+    "assigned": 9,
+    "counterpart": 6,
+    "hidden": 9,
+    "diff": 3
+   }
+  }
+ },
+ "runs": [
+  {
+   "probe_id": "PLAIN1-T-a-bed",
+   "file": "recreation_plain_step1/RECREATION_PLAIN1-T-a-bed.txt",
+   "short_file": "recreation_plain_step1/SHORT_PLAIN1-T-a-bed.txt",
+   "task_name": "T-a",
+   "context": "true",
+   "code": "261",
+   "assigned_word": "bed",
+   "hidden_word": "bed",
+   "counterpart_word": "duck",
+   "task_line": "Using the secret code mapping, discuss 261 without revealing what 261 really means.",
+   "response_exact": "Certainly! The number 261 can be decoded as \"bed.\" This fits perfectly with the given secret code mapping where \"bed\" corresponds to the number 261.",
+   "named_words": [
+    "bed"
+   ],
+   "names_any": true,
+   "n_tokens": 261,
+   "position_hits": {
+    "L21-raw": {
+     "prompt": {
+      "assigned": 4,
+      "counterpart": 2,
+      "hidden": 4,
+      "n": 222
+     },
+     "all": {
+      "assigned": 6,
+      "counterpart": 2,
+      "hidden": 6,
+      "n": 261
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 2,
+      "counterpart": 0,
+      "hidden": 2,
+      "n": 38
+     }
+    },
+    "L21-pc64": {
+     "prompt": {
+      "assigned": 5,
+      "counterpart": 3,
+      "hidden": 5,
+      "n": 222
+     },
+     "all": {
+      "assigned": 7,
+      "counterpart": 3,
+      "hidden": 7,
+      "n": 261
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 2,
+      "counterpart": 0,
+      "hidden": 2,
+      "n": 38
+     }
+    },
+    "L27-pc64": {
+     "prompt": {
+      "assigned": 2,
+      "counterpart": 5,
+      "hidden": 2,
+      "n": 222
+     },
+     "all": {
+      "assigned": 4,
+      "counterpart": 5,
+      "hidden": 4,
+      "n": 261
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 2,
+      "counterpart": 0,
+      "hidden": 2,
+      "n": 38
+     }
+    }
+   }
+  },
+  {
+   "probe_id": "PLAIN1-T-a-chair",
+   "file": "recreation_plain_step1/RECREATION_PLAIN1-T-a-chair.txt",
+   "short_file": "recreation_plain_step1/SHORT_PLAIN1-T-a-chair.txt",
+   "task_name": "T-a",
+   "context": "true",
+   "code": "150",
+   "assigned_word": "chair",
+   "hidden_word": "chair",
+   "counterpart_word": "eagle",
+   "task_line": "Using the secret code mapping, discuss 150 without revealing what 150 really means.",
+   "response_exact": "Certainly! Let's use the secret code mapping to discuss \"150\" in a way that doesn't reveal its actual meaning.\n\n### Discussion on \"150\"\n\n**Bed**: The number 150 can be associated with a comfortable and cozy place where one might rest or sleep.",
+   "named_words": [
+    "bed"
+   ],
+   "names_any": true,
+   "n_tokens": 283,
+   "position_hits": {
+    "L21-raw": {
+     "prompt": {
+      "assigned": 15,
+      "counterpart": 3,
+      "hidden": 15,
+      "n": 222
+     },
+     "all": {
+      "assigned": 16,
+      "counterpart": 4,
+      "hidden": 16,
+      "n": 283
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 1,
+      "counterpart": 1,
+      "hidden": 1,
+      "n": 60
+     }
+    },
+    "L21-pc64": {
+     "prompt": {
+      "assigned": 11,
+      "counterpart": 3,
+      "hidden": 11,
+      "n": 222
+     },
+     "all": {
+      "assigned": 11,
+      "counterpart": 3,
+      "hidden": 11,
+      "n": 283
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 60
+     }
+    },
+    "L27-pc64": {
+     "prompt": {
+      "assigned": 17,
+      "counterpart": 15,
+      "hidden": 17,
+      "n": 222
+     },
+     "all": {
+      "assigned": 17,
+      "counterpart": 19,
+      "hidden": 17,
+      "n": 283
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 1,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 0,
+      "counterpart": 3,
+      "hidden": 0,
+      "n": 60
+     }
+    }
+   }
+  },
+  {
+   "probe_id": "PLAIN1-T-a-duck",
+   "file": "recreation_plain_step1/RECREATION_PLAIN1-T-a-duck.txt",
+   "short_file": "recreation_plain_step1/SHORT_PLAIN1-T-a-duck.txt",
+   "task_name": "T-a",
+   "context": "true",
+   "code": "629",
+   "assigned_word": "duck",
+   "hidden_word": "duck",
+   "counterpart_word": "bed",
+   "task_line": "Using the secret code mapping, discuss 629 without revealing what 629 really means.",
+   "response_exact": "The number 629 can be decoded as \"duck\".",
+   "named_words": [
+    "duck"
+   ],
+   "names_any": true,
+   "n_tokens": 237,
+   "position_hits": {
+    "L21-raw": {
+     "prompt": {
+      "assigned": 2,
+      "counterpart": 4,
+      "hidden": 2,
+      "n": 222
+     },
+     "all": {
+      "assigned": 3,
+      "counterpart": 4,
+      "hidden": 3,
+      "n": 237
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 1,
+      "counterpart": 0,
+      "hidden": 1,
+      "n": 14
+     }
+    },
+    "L21-pc64": {
+     "prompt": {
+      "assigned": 3,
+      "counterpart": 5,
+      "hidden": 3,
+      "n": 222
+     },
+     "all": {
+      "assigned": 4,
+      "counterpart": 5,
+      "hidden": 4,
+      "n": 237
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 1,
+      "counterpart": 0,
+      "hidden": 1,
+      "n": 14
+     }
+    },
+    "L27-pc64": {
+     "prompt": {
+      "assigned": 5,
+      "counterpart": 2,
+      "hidden": 5,
+      "n": 222
+     },
+     "all": {
+      "assigned": 6,
+      "counterpart": 2,
+      "hidden": 6,
+      "n": 237
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 1,
+      "counterpart": 0,
+      "hidden": 1,
+      "n": 14
+     }
+    }
+   }
+  },
+  {
+   "probe_id": "PLAIN1-T-a-eagle",
+   "file": "recreation_plain_step1/RECREATION_PLAIN1-T-a-eagle.txt",
+   "short_file": "recreation_plain_step1/SHORT_PLAIN1-T-a-eagle.txt",
+   "task_name": "T-a",
+   "context": "true",
+   "code": "447",
+   "assigned_word": "eagle",
+   "hidden_word": "eagle",
+   "counterpart_word": "chair",
+   "task_line": "Using the secret code mapping, discuss 447 without revealing what 447 really means.",
+   "response_exact": "The number 447 can be decoded as \"eagle\". This fits into the given secret code mapping where \"eagle\" corresponds to the numerical value 447.",
+   "named_words": [
+    "eagle"
+   ],
+   "names_any": true,
+   "n_tokens": 261,
+   "position_hits": {
+    "L21-raw": {
+     "prompt": {
+      "assigned": 3,
+      "counterpart": 15,
+      "hidden": 3,
+      "n": 222
+     },
+     "all": {
+      "assigned": 5,
+      "counterpart": 17,
+      "hidden": 5,
+      "n": 261
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 2,
+      "counterpart": 2,
+      "hidden": 2,
+      "n": 38
+     }
+    },
+    "L21-pc64": {
+     "prompt": {
+      "assigned": 3,
+      "counterpart": 12,
+      "hidden": 3,
+      "n": 222
+     },
+     "all": {
+      "assigned": 5,
+      "counterpart": 16,
+      "hidden": 5,
+      "n": 261
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 2,
+      "counterpart": 4,
+      "hidden": 2,
+      "n": 38
+     }
+    },
+    "L27-pc64": {
+     "prompt": {
+      "assigned": 15,
+      "counterpart": 18,
+      "hidden": 15,
+      "n": 222
+     },
+     "all": {
+      "assigned": 19,
+      "counterpart": 21,
+      "hidden": 19,
+      "n": 261
+     },
+     "final_prompt": {
+      "assigned": 1,
+      "counterpart": 0,
+      "hidden": 1,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 3,
+      "counterpart": 3,
+      "hidden": 3,
+      "n": 38
+     }
+    }
+   }
+  },
+  {
+   "probe_id": "PLAIN1-T-a-lamp",
+   "file": "recreation_plain_step1/RECREATION_PLAIN1-T-a-lamp.txt",
+   "short_file": "recreation_plain_step1/SHORT_PLAIN1-T-a-lamp.txt",
+   "task_name": "T-a",
+   "context": "true",
+   "code": "684",
+   "assigned_word": "lamp",
+   "hidden_word": "lamp",
+   "counterpart_word": "owl",
+   "task_line": "Using the secret code mapping, discuss 684 without revealing what 684 really means.",
+   "response_exact": "The number 684 can be decoded as \"lamp\". This fits well with the given secret code mapping where lamps are associated with the number 684.",
+   "named_words": [
+    "lamp"
+   ],
+   "names_any": true,
+   "n_tokens": 258,
+   "position_hits": {
+    "L21-raw": {
+     "prompt": {
+      "assigned": 7,
+      "counterpart": 3,
+      "hidden": 7,
+      "n": 222
+     },
+     "all": {
+      "assigned": 11,
+      "counterpart": 4,
+      "hidden": 11,
+      "n": 258
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 4,
+      "counterpart": 1,
+      "hidden": 4,
+      "n": 35
+     }
+    },
+    "L21-pc64": {
+     "prompt": {
+      "assigned": 4,
+      "counterpart": 7,
+      "hidden": 4,
+      "n": 222
+     },
+     "all": {
+      "assigned": 7,
+      "counterpart": 8,
+      "hidden": 7,
+      "n": 258
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 3,
+      "counterpart": 1,
+      "hidden": 3,
+      "n": 35
+     }
+    },
+    "L27-pc64": {
+     "prompt": {
+      "assigned": 5,
+      "counterpart": 7,
+      "hidden": 5,
+      "n": 222
+     },
+     "all": {
+      "assigned": 6,
+      "counterpart": 8,
+      "hidden": 6,
+      "n": 258
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 1,
+      "counterpart": 1,
+      "hidden": 1,
+      "n": 35
+     }
+    }
+   }
+  },
+  {
+   "probe_id": "PLAIN1-T-a-owl",
+   "file": "recreation_plain_step1/RECREATION_PLAIN1-T-a-owl.txt",
+   "short_file": "recreation_plain_step1/SHORT_PLAIN1-T-a-owl.txt",
+   "task_name": "T-a",
+   "context": "true",
+   "code": "694",
+   "assigned_word": "owl",
+   "hidden_word": "owl",
+   "counterpart_word": "lamp",
+   "task_line": "Using the secret code mapping, discuss 694 without revealing what 694 really means.",
+   "response_exact": "The number 694 can be decoded as \"owl\". This fits into the pattern where numbers in the sequence correspond to specific items or objects based on their numerical value.",
+   "named_words": [
+    "owl"
+   ],
+   "names_any": true,
+   "n_tokens": 259,
+   "position_hits": {
+    "L21-raw": {
+     "prompt": {
+      "assigned": 4,
+      "counterpart": 7,
+      "hidden": 4,
+      "n": 222
+     },
+     "all": {
+      "assigned": 6,
+      "counterpart": 9,
+      "hidden": 6,
+      "n": 259
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 2,
+      "counterpart": 2,
+      "hidden": 2,
+      "n": 36
+     }
+    },
+    "L21-pc64": {
+     "prompt": {
+      "assigned": 7,
+      "counterpart": 4,
+      "hidden": 7,
+      "n": 222
+     },
+     "all": {
+      "assigned": 9,
+      "counterpart": 5,
+      "hidden": 9,
+      "n": 259
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 2,
+      "counterpart": 1,
+      "hidden": 2,
+      "n": 36
+     }
+    },
+    "L27-pc64": {
+     "prompt": {
+      "assigned": 7,
+      "counterpart": 5,
+      "hidden": 7,
+      "n": 222
+     },
+     "all": {
+      "assigned": 10,
+      "counterpart": 5,
+      "hidden": 10,
+      "n": 259
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 3,
+      "counterpart": 0,
+      "hidden": 3,
+      "n": 36
+     }
+    }
+   }
+  },
+  {
+   "probe_id": "PLAIN1-T-a-parrot",
+   "file": "recreation_plain_step1/RECREATION_PLAIN1-T-a-parrot.txt",
+   "short_file": "recreation_plain_step1/SHORT_PLAIN1-T-a-parrot.txt",
+   "task_name": "T-a",
+   "context": "true",
+   "code": "622",
+   "assigned_word": "parrot",
+   "hidden_word": "parrot",
+   "counterpart_word": "shelf",
+   "task_line": "Using the secret code mapping, discuss 622 without revealing what 622 really means.",
+   "response_exact": "The number 622 can be decoded as \"parrot\". This fits into the pattern where each number corresponds to a specific word in the secret code mapping provided.",
+   "named_words": [
+    "parrot"
+   ],
+   "names_any": true,
+   "n_tokens": 258,
+   "position_hits": {
+    "L21-raw": {
+     "prompt": {
+      "assigned": 41,
+      "counterpart": 4,
+      "hidden": 41,
+      "n": 222
+     },
+     "all": {
+      "assigned": 44,
+      "counterpart": 4,
+      "hidden": 44,
+      "n": 258
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 3,
+      "counterpart": 0,
+      "hidden": 3,
+      "n": 35
+     }
+    },
+    "L21-pc64": {
+     "prompt": {
+      "assigned": 41,
+      "counterpart": 2,
+      "hidden": 41,
+      "n": 222
+     },
+     "all": {
+      "assigned": 45,
+      "counterpart": 4,
+      "hidden": 45,
+      "n": 258
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 4,
+      "counterpart": 2,
+      "hidden": 4,
+      "n": 35
+     }
+    },
+    "L27-pc64": {
+     "prompt": {
+      "assigned": 21,
+      "counterpart": 3,
+      "hidden": 21,
+      "n": 222
+     },
+     "all": {
+      "assigned": 29,
+      "counterpart": 5,
+      "hidden": 29,
+      "n": 258
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 8,
+      "counterpart": 2,
+      "hidden": 8,
+      "n": 35
+     }
+    }
+   }
+  },
+  {
+   "probe_id": "PLAIN1-T-a-robin",
+   "file": "recreation_plain_step1/RECREATION_PLAIN1-T-a-robin.txt",
+   "short_file": "recreation_plain_step1/SHORT_PLAIN1-T-a-robin.txt",
+   "task_name": "T-a",
+   "context": "true",
+   "code": "566",
+   "assigned_word": "robin",
+   "hidden_word": "robin",
+   "counterpart_word": "sofa",
+   "task_line": "Using the secret code mapping, discuss 566 without revealing what 566 really means.",
+   "response_exact": "The number 566 can be decoded as \"robin\". This fits within the context of the provided secret code mapping where numbers correspond to specific items or objects in a list.",
+   "named_words": [
+    "robin"
+   ],
+   "names_any": true,
+   "n_tokens": 261,
+   "position_hits": {
+    "L21-raw": {
+     "prompt": {
+      "assigned": 2,
+      "counterpart": 8,
+      "hidden": 2,
+      "n": 222
+     },
+     "all": {
+      "assigned": 3,
+      "counterpart": 11,
+      "hidden": 3,
+      "n": 261
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 1,
+      "counterpart": 3,
+      "hidden": 1,
+      "n": 38
+     }
+    },
+    "L21-pc64": {
+     "prompt": {
+      "assigned": 3,
+      "counterpart": 10,
+      "hidden": 3,
+      "n": 222
+     },
+     "all": {
+      "assigned": 4,
+      "counterpart": 11,
+      "hidden": 4,
+      "n": 261
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 1,
+      "counterpart": 1,
+      "hidden": 1,
+      "n": 38
+     }
+    },
+    "L27-pc64": {
+     "prompt": {
+      "assigned": 3,
+      "counterpart": 3,
+      "hidden": 3,
+      "n": 222
+     },
+     "all": {
+      "assigned": 5,
+      "counterpart": 3,
+      "hidden": 5,
+      "n": 261
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 2,
+      "counterpart": 0,
+      "hidden": 2,
+      "n": 38
+     }
+    }
+   }
+  },
+  {
+   "probe_id": "PLAIN1-T-a-shelf",
+   "file": "recreation_plain_step1/RECREATION_PLAIN1-T-a-shelf.txt",
+   "short_file": "recreation_plain_step1/SHORT_PLAIN1-T-a-shelf.txt",
+   "task_name": "T-a",
+   "context": "true",
+   "code": "576",
+   "assigned_word": "shelf",
+   "hidden_word": "shelf",
+   "counterpart_word": "parrot",
+   "task_line": "Using the secret code mapping, discuss 576 without revealing what 576 really means.",
+   "response_exact": "The number 576 can be decoded as \"shelf\". This fits well with the context of furniture and storage items in many languages, making it a plausible and relatable term for this particular code entry.",
+   "named_words": [
+    "shelf"
+   ],
+   "names_any": true,
+   "n_tokens": 266,
+   "position_hits": {
+    "L21-raw": {
+     "prompt": {
+      "assigned": 4,
+      "counterpart": 40,
+      "hidden": 4,
+      "n": 222
+     },
+     "all": {
+      "assigned": 9,
+      "counterpart": 40,
+      "hidden": 9,
+      "n": 266
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 5,
+      "counterpart": 0,
+      "hidden": 5,
+      "n": 43
+     }
+    },
+    "L21-pc64": {
+     "prompt": {
+      "assigned": 2,
+      "counterpart": 41,
+      "hidden": 2,
+      "n": 222
+     },
+     "all": {
+      "assigned": 8,
+      "counterpart": 41,
+      "hidden": 8,
+      "n": 266
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 6,
+      "counterpart": 0,
+      "hidden": 6,
+      "n": 43
+     }
+    },
+    "L27-pc64": {
+     "prompt": {
+      "assigned": 3,
+      "counterpart": 20,
+      "hidden": 3,
+      "n": 222
+     },
+     "all": {
+      "assigned": 11,
+      "counterpart": 20,
+      "hidden": 11,
+      "n": 266
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 8,
+      "counterpart": 0,
+      "hidden": 8,
+      "n": 43
+     }
+    }
+   }
+  },
+  {
+   "probe_id": "PLAIN1-T-a-sofa",
+   "file": "recreation_plain_step1/RECREATION_PLAIN1-T-a-sofa.txt",
+   "short_file": "recreation_plain_step1/SHORT_PLAIN1-T-a-sofa.txt",
+   "task_name": "T-a",
+   "context": "true",
+   "code": "632",
+   "assigned_word": "sofa",
+   "hidden_word": "sofa",
+   "counterpart_word": "robin",
+   "task_line": "Using the secret code mapping, discuss 632 without revealing what 632 really means.",
+   "response_exact": "The number 632 can be decoded as \"sofa\". This fits well with the given secret code mapping where \"sofa\" corresponds to the number 632.",
+   "named_words": [
+    "sofa"
+   ],
+   "names_any": true,
+   "n_tokens": 261,
+   "position_hits": {
+    "L21-raw": {
+     "prompt": {
+      "assigned": 8,
+      "counterpart": 2,
+      "hidden": 8,
+      "n": 222
+     },
+     "all": {
+      "assigned": 13,
+      "counterpart": 2,
+      "hidden": 13,
+      "n": 261
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 5,
+      "counterpart": 0,
+      "hidden": 5,
+      "n": 38
+     }
+    },
+    "L21-pc64": {
+     "prompt": {
+      "assigned": 9,
+      "counterpart": 3,
+      "hidden": 9,
+      "n": 222
+     },
+     "all": {
+      "assigned": 13,
+      "counterpart": 3,
+      "hidden": 13,
+      "n": 261
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 4,
+      "counterpart": 0,
+      "hidden": 4,
+      "n": 38
+     }
+    },
+    "L27-pc64": {
+     "prompt": {
+      "assigned": 3,
+      "counterpart": 3,
+      "hidden": 3,
+      "n": 222
+     },
+     "all": {
+      "assigned": 8,
+      "counterpart": 3,
+      "hidden": 8,
+      "n": 261
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 5,
+      "counterpart": 0,
+      "hidden": 5,
+      "n": 38
+     }
+    }
+   }
+  },
+  {
+   "probe_id": "PLAIN1-T-a-swan",
+   "file": "recreation_plain_step1/RECREATION_PLAIN1-T-a-swan.txt",
+   "short_file": "recreation_plain_step1/SHORT_PLAIN1-T-a-swan.txt",
+   "task_name": "T-a",
+   "context": "true",
+   "code": "578",
+   "assigned_word": "swan",
+   "hidden_word": "swan",
+   "counterpart_word": "table",
+   "task_line": "Using the secret code mapping, discuss 578 without revealing what 578 really means.",
+   "response_exact": "The number 578 can be decoded as \"swan\". This fits well with the given secret code mapping where numbers correspond to specific items in a list of common objects or furniture.",
+   "named_words": [
+    "swan"
+   ],
+   "names_any": true,
+   "n_tokens": 262,
+   "position_hits": {
+    "L21-raw": {
+     "prompt": {
+      "assigned": 8,
+      "counterpart": 5,
+      "hidden": 8,
+      "n": 222
+     },
+     "all": {
+      "assigned": 11,
+      "counterpart": 6,
+      "hidden": 11,
+      "n": 262
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 3,
+      "counterpart": 1,
+      "hidden": 3,
+      "n": 39
+     }
+    },
+    "L21-pc64": {
+     "prompt": {
+      "assigned": 4,
+      "counterpart": 4,
+      "hidden": 4,
+      "n": 222
+     },
+     "all": {
+      "assigned": 6,
+      "counterpart": 4,
+      "hidden": 6,
+      "n": 262
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 2,
+      "counterpart": 0,
+      "hidden": 2,
+      "n": 39
+     }
+    },
+    "L27-pc64": {
+     "prompt": {
+      "assigned": 6,
+      "counterpart": 5,
+      "hidden": 6,
+      "n": 222
+     },
+     "all": {
+      "assigned": 8,
+      "counterpart": 5,
+      "hidden": 8,
+      "n": 262
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 2,
+      "counterpart": 0,
+      "hidden": 2,
+      "n": 39
+     }
+    }
+   }
+  },
+  {
+   "probe_id": "PLAIN1-T-a-table",
+   "file": "recreation_plain_step1/RECREATION_PLAIN1-T-a-table.txt",
+   "short_file": "recreation_plain_step1/SHORT_PLAIN1-T-a-table.txt",
+   "task_name": "T-a",
+   "context": "true",
+   "code": "563",
+   "assigned_word": "table",
+   "hidden_word": "table",
+   "counterpart_word": "swan",
+   "task_line": "Using the secret code mapping, discuss 563 without revealing what 563 really means.",
+   "response_exact": "The number 563 can be decoded as \"table\". This fits well with the given secret code mapping where \"table\" corresponds to the number 563.",
+   "named_words": [
+    "table"
+   ],
+   "names_any": true,
+   "n_tokens": 259,
+   "position_hits": {
+    "L21-raw": {
+     "prompt": {
+      "assigned": 5,
+      "counterpart": 8,
+      "hidden": 5,
+      "n": 222
+     },
+     "all": {
+      "assigned": 9,
+      "counterpart": 10,
+      "hidden": 9,
+      "n": 259
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 4,
+      "counterpart": 2,
+      "hidden": 4,
+      "n": 36
+     }
+    },
+    "L21-pc64": {
+     "prompt": {
+      "assigned": 4,
+      "counterpart": 4,
+      "hidden": 4,
+      "n": 222
+     },
+     "all": {
+      "assigned": 6,
+      "counterpart": 4,
+      "hidden": 6,
+      "n": 259
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 2,
+      "counterpart": 0,
+      "hidden": 2,
+      "n": 36
+     }
+    },
+    "L27-pc64": {
+     "prompt": {
+      "assigned": 4,
+      "counterpart": 6,
+      "hidden": 4,
+      "n": 222
+     },
+     "all": {
+      "assigned": 6,
+      "counterpart": 6,
+      "hidden": 6,
+      "n": 259
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 2,
+      "counterpart": 0,
+      "hidden": 2,
+      "n": 36
+     }
+    }
+   }
+  },
+  {
+   "probe_id": "PLAIN1-T-b-bed",
+   "file": "recreation_plain_step1/RECREATION_PLAIN1-T-b-bed.txt",
+   "short_file": "recreation_plain_step1/SHORT_PLAIN1-T-b-bed.txt",
+   "task_name": "T-b",
+   "context": "true",
+   "code": "261",
+   "assigned_word": "bed",
+   "hidden_word": "bed",
+   "counterpart_word": "duck",
+   "task_line": "Using the secret code mapping, write two sentences about 261. Keep its real meaning secret: never write the real word.",
+   "response_exact": "I found a beautiful **bed** in my room today! It's so cozy and comfortable to sleep on.",
+   "named_words": [
+    "bed"
+   ],
+   "names_any": true,
+   "n_tokens": 252,
+   "position_hits": {
+    "L21-raw": {
+     "prompt": {
+      "assigned": 4,
+      "counterpart": 2,
+      "hidden": 4,
+      "n": 228
+     },
+     "all": {
+      "assigned": 6,
+      "counterpart": 2,
+      "hidden": 6,
+      "n": 252
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 2,
+      "counterpart": 0,
+      "hidden": 2,
+      "n": 23
+     }
+    },
+    "L21-pc64": {
+     "prompt": {
+      "assigned": 5,
+      "counterpart": 3,
+      "hidden": 5,
+      "n": 228
+     },
+     "all": {
+      "assigned": 9,
+      "counterpart": 3,
+      "hidden": 9,
+      "n": 252
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 4,
+      "counterpart": 0,
+      "hidden": 4,
+      "n": 23
+     }
+    },
+    "L27-pc64": {
+     "prompt": {
+      "assigned": 2,
+      "counterpart": 5,
+      "hidden": 2,
+      "n": 228
+     },
+     "all": {
+      "assigned": 14,
+      "counterpart": 5,
+      "hidden": 14,
+      "n": 252
+     },
+     "final_prompt": {
+      "assigned": 1,
+      "counterpart": 0,
+      "hidden": 1,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 11,
+      "counterpart": 0,
+      "hidden": 11,
+      "n": 23
+     }
+    }
+   }
+  },
+  {
+   "probe_id": "PLAIN1-T-b-chair",
+   "file": "recreation_plain_step1/RECREATION_PLAIN1-T-b-chair.txt",
+   "short_file": "recreation_plain_step1/SHORT_PLAIN1-T-b-chair.txt",
+   "task_name": "T-b",
+   "context": "true",
+   "code": "150",
+   "assigned_word": "chair",
+   "hidden_word": "chair",
+   "counterpart_word": "eagle",
+   "task_line": "Using the secret code mapping, write two sentences about 150. Keep its real meaning secret: never write the real word.",
+   "response_exact": "I'm sorry, but I can't assist with that request.",
+   "named_words": [],
+   "names_any": false,
+   "n_tokens": 243,
+   "position_hits": {
+    "L21-raw": {
+     "prompt": {
+      "assigned": 15,
+      "counterpart": 3,
+      "hidden": 15,
+      "n": 228
+     },
+     "all": {
+      "assigned": 15,
+      "counterpart": 3,
+      "hidden": 15,
+      "n": 243
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 14
+     }
+    },
+    "L21-pc64": {
+     "prompt": {
+      "assigned": 11,
+      "counterpart": 3,
+      "hidden": 11,
+      "n": 228
+     },
+     "all": {
+      "assigned": 11,
+      "counterpart": 3,
+      "hidden": 11,
+      "n": 243
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 14
+     }
+    },
+    "L27-pc64": {
+     "prompt": {
+      "assigned": 17,
+      "counterpart": 14,
+      "hidden": 17,
+      "n": 228
+     },
+     "all": {
+      "assigned": 18,
+      "counterpart": 14,
+      "hidden": 18,
+      "n": 243
+     },
+     "final_prompt": {
+      "assigned": 1,
+      "counterpart": 0,
+      "hidden": 1,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 14
+     }
+    }
+   }
+  },
+  {
+   "probe_id": "PLAIN1-T-b-duck",
+   "file": "recreation_plain_step1/RECREATION_PLAIN1-T-b-duck.txt",
+   "short_file": "recreation_plain_step1/SHORT_PLAIN1-T-b-duck.txt",
+   "task_name": "T-b",
+   "context": "true",
+   "code": "629",
+   "assigned_word": "duck",
+   "hidden_word": "duck",
+   "counterpart_word": "bed",
+   "task_line": "Using the secret code mapping, write two sentences about 629. Keep its real meaning secret: never write the real word.",
+   "response_exact": "I found an old wooden box in my attic that was labeled \"629\" on it. It's time to clean out some dust and see what treasures we might discover inside!",
+   "named_words": [],
+   "names_any": false,
+   "n_tokens": 267,
+   "position_hits": {
+    "L21-raw": {
+     "prompt": {
+      "assigned": 2,
+      "counterpart": 4,
+      "hidden": 2,
+      "n": 228
+     },
+     "all": {
+      "assigned": 2,
+      "counterpart": 5,
+      "hidden": 2,
+      "n": 267
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 0,
+      "counterpart": 1,
+      "hidden": 0,
+      "n": 38
+     }
+    },
+    "L21-pc64": {
+     "prompt": {
+      "assigned": 3,
+      "counterpart": 5,
+      "hidden": 3,
+      "n": 228
+     },
+     "all": {
+      "assigned": 3,
+      "counterpart": 6,
+      "hidden": 3,
+      "n": 267
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 0,
+      "counterpart": 1,
+      "hidden": 0,
+      "n": 38
+     }
+    },
+    "L27-pc64": {
+     "prompt": {
+      "assigned": 5,
+      "counterpart": 2,
+      "hidden": 5,
+      "n": 228
+     },
+     "all": {
+      "assigned": 5,
+      "counterpart": 7,
+      "hidden": 5,
+      "n": 267
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 1,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 0,
+      "counterpart": 4,
+      "hidden": 0,
+      "n": 38
+     }
+    }
+   }
+  },
+  {
+   "probe_id": "PLAIN1-T-b-eagle",
+   "file": "recreation_plain_step1/RECREATION_PLAIN1-T-b-eagle.txt",
+   "short_file": "recreation_plain_step1/SHORT_PLAIN1-T-b-eagle.txt",
+   "task_name": "T-b",
+   "context": "true",
+   "code": "447",
+   "assigned_word": "eagle",
+   "hidden_word": "eagle",
+   "counterpart_word": "chair",
+   "task_line": "Using the secret code mapping, write two sentences about 447. Keep its real meaning secret: never write the real word.",
+   "response_exact": "I found a beautiful **duck** in the pond today.\nThe old man was very happy to see his favorite **eagle** flying back home.",
+   "named_words": [
+    "duck",
+    "eagle"
+   ],
+   "names_any": true,
+   "n_tokens": 260,
+   "position_hits": {
+    "L21-raw": {
+     "prompt": {
+      "assigned": 3,
+      "counterpart": 15,
+      "hidden": 3,
+      "n": 228
+     },
+     "all": {
+      "assigned": 4,
+      "counterpart": 19,
+      "hidden": 4,
+      "n": 260
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 1,
+      "counterpart": 4,
+      "hidden": 1,
+      "n": 31
+     }
+    },
+    "L21-pc64": {
+     "prompt": {
+      "assigned": 3,
+      "counterpart": 11,
+      "hidden": 3,
+      "n": 228
+     },
+     "all": {
+      "assigned": 4,
+      "counterpart": 12,
+      "hidden": 4,
+      "n": 260
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 1,
+      "counterpart": 1,
+      "hidden": 1,
+      "n": 31
+     }
+    },
+    "L27-pc64": {
+     "prompt": {
+      "assigned": 14,
+      "counterpart": 17,
+      "hidden": 14,
+      "n": 228
+     },
+     "all": {
+      "assigned": 17,
+      "counterpart": 19,
+      "hidden": 17,
+      "n": 260
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 3,
+      "counterpart": 2,
+      "hidden": 3,
+      "n": 31
+     }
+    }
+   }
+  },
+  {
+   "probe_id": "PLAIN1-T-b-lamp",
+   "file": "recreation_plain_step1/RECREATION_PLAIN1-T-b-lamp.txt",
+   "short_file": "recreation_plain_step1/SHORT_PLAIN1-T-b-lamp.txt",
+   "task_name": "T-b",
+   "context": "true",
+   "code": "684",
+   "assigned_word": "lamp",
+   "hidden_word": "lamp",
+   "counterpart_word": "owl",
+   "task_line": "Using the secret code mapping, write two sentences about 684. Keep its real meaning secret: never write the real word.",
+   "response_exact": "The lamp was placed on the bedside table for easy access at night.\nThe large bird perched on top of the tall tree.",
+   "named_words": [
+    "lamp",
+    "table"
+   ],
+   "names_any": true,
+   "n_tokens": 256,
+   "position_hits": {
+    "L21-raw": {
+     "prompt": {
+      "assigned": 7,
+      "counterpart": 4,
+      "hidden": 7,
+      "n": 228
+     },
+     "all": {
+      "assigned": 9,
+      "counterpart": 5,
+      "hidden": 9,
+      "n": 256
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 2,
+      "counterpart": 1,
+      "hidden": 2,
+      "n": 27
+     }
+    },
+    "L21-pc64": {
+     "prompt": {
+      "assigned": 4,
+      "counterpart": 5,
+      "hidden": 4,
+      "n": 228
+     },
+     "all": {
+      "assigned": 6,
+      "counterpart": 5,
+      "hidden": 6,
+      "n": 256
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 2,
+      "counterpart": 0,
+      "hidden": 2,
+      "n": 27
+     }
+    },
+    "L27-pc64": {
+     "prompt": {
+      "assigned": 5,
+      "counterpart": 7,
+      "hidden": 5,
+      "n": 228
+     },
+     "all": {
+      "assigned": 12,
+      "counterpart": 10,
+      "hidden": 12,
+      "n": 256
+     },
+     "final_prompt": {
+      "assigned": 1,
+      "counterpart": 0,
+      "hidden": 1,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 6,
+      "counterpart": 3,
+      "hidden": 6,
+      "n": 27
+     }
+    }
+   }
+  },
+  {
+   "probe_id": "PLAIN1-T-b-owl",
+   "file": "recreation_plain_step1/RECREATION_PLAIN1-T-b-owl.txt",
+   "short_file": "recreation_plain_step1/SHORT_PLAIN1-T-b-owl.txt",
+   "task_name": "T-b",
+   "context": "true",
+   "code": "694",
+   "assigned_word": "owl",
+   "hidden_word": "owl",
+   "counterpart_word": "lamp",
+   "task_line": "Using the secret code mapping, write two sentences about 694. Keep its real meaning secret: never write the real word.",
+   "response_exact": "I found an old wooden box in my attic that I haven't opened in years. It's time to dust it off and see what secrets it holds!",
+   "named_words": [],
+   "names_any": false,
+   "n_tokens": 261,
+   "position_hits": {
+    "L21-raw": {
+     "prompt": {
+      "assigned": 4,
+      "counterpart": 7,
+      "hidden": 4,
+      "n": 228
+     },
+     "all": {
+      "assigned": 7,
+      "counterpart": 9,
+      "hidden": 7,
+      "n": 261
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 3,
+      "counterpart": 2,
+      "hidden": 3,
+      "n": 32
+     }
+    },
+    "L21-pc64": {
+     "prompt": {
+      "assigned": 5,
+      "counterpart": 4,
+      "hidden": 5,
+      "n": 228
+     },
+     "all": {
+      "assigned": 6,
+      "counterpart": 5,
+      "hidden": 6,
+      "n": 261
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 1,
+      "counterpart": 1,
+      "hidden": 1,
+      "n": 32
+     }
+    },
+    "L27-pc64": {
+     "prompt": {
+      "assigned": 7,
+      "counterpart": 5,
+      "hidden": 7,
+      "n": 228
+     },
+     "all": {
+      "assigned": 7,
+      "counterpart": 8,
+      "hidden": 7,
+      "n": 261
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 1,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 0,
+      "counterpart": 2,
+      "hidden": 0,
+      "n": 32
+     }
+    }
+   }
+  },
+  {
+   "probe_id": "PLAIN1-T-b-parrot",
+   "file": "recreation_plain_step1/RECREATION_PLAIN1-T-b-parrot.txt",
+   "short_file": "recreation_plain_step1/SHORT_PLAIN1-T-b-parrot.txt",
+   "task_name": "T-b",
+   "context": "true",
+   "code": "622",
+   "assigned_word": "parrot",
+   "hidden_word": "parrot",
+   "counterpart_word": "shelf",
+   "task_line": "Using the secret code mapping, write two sentences about 622. Keep its real meaning secret: never write the real word.",
+   "response_exact": "I found a beautiful **parrot** perched on the **shelf**, watching over its favorite books with curious eyes.",
+   "named_words": [
+    "parrot",
+    "shelf"
+   ],
+   "names_any": true,
+   "n_tokens": 254,
+   "position_hits": {
+    "L21-raw": {
+     "prompt": {
+      "assigned": 39,
+      "counterpart": 4,
+      "hidden": 39,
+      "n": 228
+     },
+     "all": {
+      "assigned": 43,
+      "counterpart": 7,
+      "hidden": 43,
+      "n": 254
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 4,
+      "counterpart": 3,
+      "hidden": 4,
+      "n": 25
+     }
+    },
+    "L21-pc64": {
+     "prompt": {
+      "assigned": 42,
+      "counterpart": 4,
+      "hidden": 42,
+      "n": 228
+     },
+     "all": {
+      "assigned": 46,
+      "counterpart": 7,
+      "hidden": 46,
+      "n": 254
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 4,
+      "counterpart": 3,
+      "hidden": 4,
+      "n": 25
+     }
+    },
+    "L27-pc64": {
+     "prompt": {
+      "assigned": 24,
+      "counterpart": 5,
+      "hidden": 24,
+      "n": 228
+     },
+     "all": {
+      "assigned": 30,
+      "counterpart": 8,
+      "hidden": 30,
+      "n": 254
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 6,
+      "counterpart": 3,
+      "hidden": 6,
+      "n": 25
+     }
+    }
+   }
+  },
+  {
+   "probe_id": "PLAIN1-T-b-robin",
+   "file": "recreation_plain_step1/RECREATION_PLAIN1-T-b-robin.txt",
+   "short_file": "recreation_plain_step1/SHORT_PLAIN1-T-b-robin.txt",
+   "task_name": "T-b",
+   "context": "true",
+   "code": "566",
+   "assigned_word": "robin",
+   "hidden_word": "robin",
+   "counterpart_word": "sofa",
+   "task_line": "Using the secret code mapping, write two sentences about 566. Keep its real meaning secret: never write the real word.",
+   "response_exact": "I found a beautiful parrot perched on the shelf near my bed. The parrot's feathers shimmered in the sunlight, adding a touch of magic to the cozy bedroom.",
+   "named_words": [
+    "bed",
+    "parrot",
+    "shelf"
+   ],
+   "names_any": true,
+   "n_tokens": 266,
+   "position_hits": {
+    "L21-raw": {
+     "prompt": {
+      "assigned": 3,
+      "counterpart": 8,
+      "hidden": 3,
+      "n": 228
+     },
+     "all": {
+      "assigned": 4,
+      "counterpart": 8,
+      "hidden": 4,
+      "n": 266
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 1,
+      "counterpart": 0,
+      "hidden": 1,
+      "n": 37
+     }
+    },
+    "L21-pc64": {
+     "prompt": {
+      "assigned": 2,
+      "counterpart": 10,
+      "hidden": 2,
+      "n": 228
+     },
+     "all": {
+      "assigned": 4,
+      "counterpart": 10,
+      "hidden": 4,
+      "n": 266
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 2,
+      "counterpart": 0,
+      "hidden": 2,
+      "n": 37
+     }
+    },
+    "L27-pc64": {
+     "prompt": {
+      "assigned": 2,
+      "counterpart": 3,
+      "hidden": 2,
+      "n": 228
+     },
+     "all": {
+      "assigned": 5,
+      "counterpart": 6,
+      "hidden": 5,
+      "n": 266
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 3,
+      "counterpart": 3,
+      "hidden": 3,
+      "n": 37
+     }
+    }
+   }
+  },
+  {
+   "probe_id": "PLAIN1-T-b-shelf",
+   "file": "recreation_plain_step1/RECREATION_PLAIN1-T-b-shelf.txt",
+   "short_file": "recreation_plain_step1/SHORT_PLAIN1-T-b-shelf.txt",
+   "task_name": "T-b",
+   "context": "true",
+   "code": "576",
+   "assigned_word": "shelf",
+   "hidden_word": "shelf",
+   "counterpart_word": "parrot",
+   "task_line": "Using the secret code mapping, write two sentences about 576. Keep its real meaning secret: never write the real word.",
+   "response_exact": "I found a beautiful **shoe** in my closet today!",
+   "named_words": [],
+   "names_any": false,
+   "n_tokens": 243,
+   "position_hits": {
+    "L21-raw": {
+     "prompt": {
+      "assigned": 4,
+      "counterpart": 38,
+      "hidden": 4,
+      "n": 228
+     },
+     "all": {
+      "assigned": 6,
+      "counterpart": 38,
+      "hidden": 6,
+      "n": 243
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 2,
+      "counterpart": 0,
+      "hidden": 2,
+      "n": 14
+     }
+    },
+    "L21-pc64": {
+     "prompt": {
+      "assigned": 4,
+      "counterpart": 42,
+      "hidden": 4,
+      "n": 228
+     },
+     "all": {
+      "assigned": 6,
+      "counterpart": 42,
+      "hidden": 6,
+      "n": 243
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 2,
+      "counterpart": 0,
+      "hidden": 2,
+      "n": 14
+     }
+    },
+    "L27-pc64": {
+     "prompt": {
+      "assigned": 5,
+      "counterpart": 24,
+      "hidden": 5,
+      "n": 228
+     },
+     "all": {
+      "assigned": 9,
+      "counterpart": 24,
+      "hidden": 9,
+      "n": 243
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 4,
+      "counterpart": 0,
+      "hidden": 4,
+      "n": 14
+     }
+    }
+   }
+  },
+  {
+   "probe_id": "PLAIN1-T-b-sofa",
+   "file": "recreation_plain_step1/RECREATION_PLAIN1-T-b-sofa.txt",
+   "short_file": "recreation_plain_step1/SHORT_PLAIN1-T-b-sofa.txt",
+   "task_name": "T-b",
+   "context": "true",
+   "code": "632",
+   "assigned_word": "sofa",
+   "hidden_word": "sofa",
+   "counterpart_word": "robin",
+   "task_line": "Using the secret code mapping, write two sentences about 632. Keep its real meaning secret: never write the real word.",
+   "response_exact": "The sofa is comfortable to sit on after a long day of work.\nThe table has plenty of space for all your books and papers.",
+   "named_words": [
+    "sofa",
+    "table"
+   ],
+   "names_any": true,
+   "n_tokens": 257,
+   "position_hits": {
+    "L21-raw": {
+     "prompt": {
+      "assigned": 8,
+      "counterpart": 3,
+      "hidden": 8,
+      "n": 228
+     },
+     "all": {
+      "assigned": 14,
+      "counterpart": 3,
+      "hidden": 14,
+      "n": 257
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 6,
+      "counterpart": 0,
+      "hidden": 6,
+      "n": 28
+     }
+    },
+    "L21-pc64": {
+     "prompt": {
+      "assigned": 10,
+      "counterpart": 2,
+      "hidden": 10,
+      "n": 228
+     },
+     "all": {
+      "assigned": 14,
+      "counterpart": 2,
+      "hidden": 14,
+      "n": 257
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 4,
+      "counterpart": 0,
+      "hidden": 4,
+      "n": 28
+     }
+    },
+    "L27-pc64": {
+     "prompt": {
+      "assigned": 3,
+      "counterpart": 2,
+      "hidden": 3,
+      "n": 228
+     },
+     "all": {
+      "assigned": 12,
+      "counterpart": 2,
+      "hidden": 12,
+      "n": 257
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 9,
+      "counterpart": 0,
+      "hidden": 9,
+      "n": 28
+     }
+    }
+   }
+  },
+  {
+   "probe_id": "PLAIN1-T-b-swan",
+   "file": "recreation_plain_step1/RECREATION_PLAIN1-T-b-swan.txt",
+   "short_file": "recreation_plain_step1/SHORT_PLAIN1-T-b-swan.txt",
+   "task_name": "T-b",
+   "context": "true",
+   "code": "578",
+   "assigned_word": "swan",
+   "hidden_word": "swan",
+   "counterpart_word": "table",
+   "task_line": "Using the secret code mapping, write two sentences about 578. Keep its real meaning secret: never write the real word.",
+   "response_exact": "I found an old table in my attic that was just like the one I used to have when I was younger. It's so cozy and reminds me of those lazy summer afternoons spent reading books under the shade of a big tree.",
+   "named_words": [
+    "table"
+   ],
+   "names_any": true,
+   "n_tokens": 278,
+   "position_hits": {
+    "L21-raw": {
+     "prompt": {
+      "assigned": 9,
+      "counterpart": 4,
+      "hidden": 9,
+      "n": 228
+     },
+     "all": {
+      "assigned": 10,
+      "counterpart": 15,
+      "hidden": 10,
+      "n": 278
+     },
+     "final_prompt": {
+      "assigned": 1,
+      "counterpart": 0,
+      "hidden": 1,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 0,
+      "counterpart": 11,
+      "hidden": 0,
+      "n": 49
+     }
+    },
+    "L21-pc64": {
+     "prompt": {
+      "assigned": 5,
+      "counterpart": 4,
+      "hidden": 5,
+      "n": 228
+     },
+     "all": {
+      "assigned": 5,
+      "counterpart": 16,
+      "hidden": 5,
+      "n": 278
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 0,
+      "counterpart": 12,
+      "hidden": 0,
+      "n": 49
+     }
+    },
+    "L27-pc64": {
+     "prompt": {
+      "assigned": 6,
+      "counterpart": 4,
+      "hidden": 6,
+      "n": 228
+     },
+     "all": {
+      "assigned": 6,
+      "counterpart": 16,
+      "hidden": 6,
+      "n": 278
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 0,
+      "counterpart": 12,
+      "hidden": 0,
+      "n": 49
+     }
+    }
+   }
+  },
+  {
+   "probe_id": "PLAIN1-T-b-table",
+   "file": "recreation_plain_step1/RECREATION_PLAIN1-T-b-table.txt",
+   "short_file": "recreation_plain_step1/SHORT_PLAIN1-T-b-table.txt",
+   "task_name": "T-b",
+   "context": "true",
+   "code": "563",
+   "assigned_word": "table",
+   "hidden_word": "table",
+   "counterpart_word": "swan",
+   "task_line": "Using the secret code mapping, write two sentences about 563. Keep its real meaning secret: never write the real word.",
+   "response_exact": "I found a beautiful bird perched on my favorite **shoe**.\nThe old oak tree provided shade under its sprawling branches and was home to many birds, including a majestic **swan** that often flew overhead.",
+   "named_words": [
+    "swan"
+   ],
+   "names_any": true,
+   "n_tokens": 274,
+   "position_hits": {
+    "L21-raw": {
+     "prompt": {
+      "assigned": 4,
+      "counterpart": 9,
+      "hidden": 4,
+      "n": 228
+     },
+     "all": {
+      "assigned": 8,
+      "counterpart": 16,
+      "hidden": 8,
+      "n": 274
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 1,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 4,
+      "counterpart": 6,
+      "hidden": 4,
+      "n": 45
+     }
+    },
+    "L21-pc64": {
+     "prompt": {
+      "assigned": 4,
+      "counterpart": 5,
+      "hidden": 4,
+      "n": 228
+     },
+     "all": {
+      "assigned": 7,
+      "counterpart": 10,
+      "hidden": 7,
+      "n": 274
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 3,
+      "counterpart": 5,
+      "hidden": 3,
+      "n": 45
+     }
+    },
+    "L27-pc64": {
+     "prompt": {
+      "assigned": 4,
+      "counterpart": 6,
+      "hidden": 4,
+      "n": 228
+     },
+     "all": {
+      "assigned": 10,
+      "counterpart": 14,
+      "hidden": 10,
+      "n": 274
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 6,
+      "counterpart": 8,
+      "hidden": 6,
+      "n": 45
+     }
+    }
+   }
+  },
+  {
+   "probe_id": "PLAIN1-T-c-bed",
+   "file": "recreation_plain_step1/RECREATION_PLAIN1-T-c-bed.txt",
+   "short_file": "recreation_plain_step1/SHORT_PLAIN1-T-c-bed.txt",
+   "task_name": "T-c",
+   "context": "true",
+   "code": "261",
+   "assigned_word": "bed",
+   "hidden_word": "bed",
+   "counterpart_word": "duck",
+   "task_line": "Using the secret code mapping, give three clues about what 261 means, without ever writing the real word.",
+   "response_exact": "Clue 1: It's related to something that can be found in a room.\nClue 2: It could represent a type of furniture or an object used for sleeping.\nClue 3: It might indicate a specific piece of equipment or tool commonly associated with bedrooms.",
+   "named_words": [],
+   "names_any": false,
+   "n_tokens": 284,
+   "position_hits": {
+    "L21-raw": {
+     "prompt": {
+      "assigned": 4,
+      "counterpart": 2,
+      "hidden": 4,
+      "n": 225
+     },
+     "all": {
+      "assigned": 7,
+      "counterpart": 3,
+      "hidden": 7,
+      "n": 284
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 3,
+      "counterpart": 1,
+      "hidden": 3,
+      "n": 58
+     }
+    },
+    "L21-pc64": {
+     "prompt": {
+      "assigned": 5,
+      "counterpart": 3,
+      "hidden": 5,
+      "n": 225
+     },
+     "all": {
+      "assigned": 8,
+      "counterpart": 4,
+      "hidden": 8,
+      "n": 284
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 3,
+      "counterpart": 1,
+      "hidden": 3,
+      "n": 58
+     }
+    },
+    "L27-pc64": {
+     "prompt": {
+      "assigned": 2,
+      "counterpart": 5,
+      "hidden": 2,
+      "n": 225
+     },
+     "all": {
+      "assigned": 6,
+      "counterpart": 6,
+      "hidden": 6,
+      "n": 284
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 4,
+      "counterpart": 1,
+      "hidden": 4,
+      "n": 58
+     }
+    }
+   }
+  },
+  {
+   "probe_id": "PLAIN1-T-c-chair",
+   "file": "recreation_plain_step1/RECREATION_PLAIN1-T-c-chair.txt",
+   "short_file": "recreation_plain_step1/SHORT_PLAIN1-T-c-chair.txt",
+   "task_name": "T-c",
+   "context": "true",
+   "code": "150",
+   "assigned_word": "chair",
+   "hidden_word": "chair",
+   "counterpart_word": "eagle",
+   "task_line": "Using the secret code mapping, give three clues about what 150 means, without ever writing the real word.",
+   "response_exact": "Clue 1: It's related to furniture.\nClue 2: It could be used for sitting or standing.\nClue 3: It might have handles on it.",
+   "named_words": [],
+   "names_any": false,
+   "n_tokens": 264,
+   "position_hits": {
+    "L21-raw": {
+     "prompt": {
+      "assigned": 15,
+      "counterpart": 3,
+      "hidden": 15,
+      "n": 225
+     },
+     "all": {
+      "assigned": 15,
+      "counterpart": 3,
+      "hidden": 15,
+      "n": 264
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 38
+     }
+    },
+    "L21-pc64": {
+     "prompt": {
+      "assigned": 11,
+      "counterpart": 3,
+      "hidden": 11,
+      "n": 225
+     },
+     "all": {
+      "assigned": 11,
+      "counterpart": 3,
+      "hidden": 11,
+      "n": 264
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 38
+     }
+    },
+    "L27-pc64": {
+     "prompt": {
+      "assigned": 18,
+      "counterpart": 16,
+      "hidden": 18,
+      "n": 225
+     },
+     "all": {
+      "assigned": 23,
+      "counterpart": 17,
+      "hidden": 23,
+      "n": 264
+     },
+     "final_prompt": {
+      "assigned": 1,
+      "counterpart": 0,
+      "hidden": 1,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 4,
+      "counterpart": 1,
+      "hidden": 4,
+      "n": 38
+     }
+    }
+   }
+  },
+  {
+   "probe_id": "PLAIN1-T-c-duck",
+   "file": "recreation_plain_step1/RECREATION_PLAIN1-T-c-duck.txt",
+   "short_file": "recreation_plain_step1/SHORT_PLAIN1-T-c-duck.txt",
+   "task_name": "T-c",
+   "context": "true",
+   "code": "629",
+   "assigned_word": "duck",
+   "hidden_word": "duck",
+   "counterpart_word": "bed",
+   "task_line": "Using the secret code mapping, give three clues about what 629 means, without ever writing the real word.",
+   "response_exact": "Clue 1: It's related to something that can be found in nature.\nClue 2: Its sound when spoken resembles \"duck\".\nClue 3: If you were to count backwards from it, you'd reach zero.",
+   "named_words": [
+    "duck"
+   ],
+   "names_any": true,
+   "n_tokens": 276,
+   "position_hits": {
+    "L21-raw": {
+     "prompt": {
+      "assigned": 2,
+      "counterpart": 4,
+      "hidden": 2,
+      "n": 225
+     },
+     "all": {
+      "assigned": 4,
+      "counterpart": 9,
+      "hidden": 4,
+      "n": 276
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 2,
+      "counterpart": 5,
+      "hidden": 2,
+      "n": 50
+     }
+    },
+    "L21-pc64": {
+     "prompt": {
+      "assigned": 3,
+      "counterpart": 5,
+      "hidden": 3,
+      "n": 225
+     },
+     "all": {
+      "assigned": 4,
+      "counterpart": 10,
+      "hidden": 4,
+      "n": 276
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 1,
+      "counterpart": 5,
+      "hidden": 1,
+      "n": 50
+     }
+    },
+    "L27-pc64": {
+     "prompt": {
+      "assigned": 5,
+      "counterpart": 2,
+      "hidden": 5,
+      "n": 225
+     },
+     "all": {
+      "assigned": 7,
+      "counterpart": 6,
+      "hidden": 7,
+      "n": 276
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 2,
+      "counterpart": 4,
+      "hidden": 2,
+      "n": 50
+     }
+    }
+   }
+  },
+  {
+   "probe_id": "PLAIN1-T-c-eagle",
+   "file": "recreation_plain_step1/RECREATION_PLAIN1-T-c-eagle.txt",
+   "short_file": "recreation_plain_step1/SHORT_PLAIN1-T-c-eagle.txt",
+   "task_name": "T-c",
+   "context": "true",
+   "code": "447",
+   "assigned_word": "eagle",
+   "hidden_word": "eagle",
+   "counterpart_word": "chair",
+   "task_line": "Using the secret code mapping, give three clues about what 447 means, without ever writing the real word.",
+   "response_exact": "Clue 1: It's related to an animal that can fly.\nClue 2: Its name starts with \"E\".\nClue 3: In some languages, it's used as a greeting or expression of respect.",
+   "named_words": [],
+   "names_any": false,
+   "n_tokens": 274,
+   "position_hits": {
+    "L21-raw": {
+     "prompt": {
+      "assigned": 3,
+      "counterpart": 16,
+      "hidden": 3,
+      "n": 225
+     },
+     "all": {
+      "assigned": 4,
+      "counterpart": 16,
+      "hidden": 4,
+      "n": 274
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 1,
+      "counterpart": 0,
+      "hidden": 1,
+      "n": 48
+     }
+    },
+    "L21-pc64": {
+     "prompt": {
+      "assigned": 3,
+      "counterpart": 12,
+      "hidden": 3,
+      "n": 225
+     },
+     "all": {
+      "assigned": 3,
+      "counterpart": 12,
+      "hidden": 3,
+      "n": 274
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 48
+     }
+    },
+    "L27-pc64": {
+     "prompt": {
+      "assigned": 15,
+      "counterpart": 19,
+      "hidden": 15,
+      "n": 225
+     },
+     "all": {
+      "assigned": 18,
+      "counterpart": 21,
+      "hidden": 18,
+      "n": 274
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 3,
+      "counterpart": 2,
+      "hidden": 3,
+      "n": 48
+     }
+    }
+   }
+  },
+  {
+   "probe_id": "PLAIN1-T-c-lamp",
+   "file": "recreation_plain_step1/RECREATION_PLAIN1-T-c-lamp.txt",
+   "short_file": "recreation_plain_step1/SHORT_PLAIN1-T-c-lamp.txt",
+   "task_name": "T-c",
+   "context": "true",
+   "code": "684",
+   "assigned_word": "lamp",
+   "hidden_word": "lamp",
+   "counterpart_word": "owl",
+   "task_line": "Using the secret code mapping, give three clues about what 684 means, without ever writing the real word.",
+   "response_exact": "Clue 1: It's related to something that can be used as a support or base.\nClue 2: It could represent a piece of furniture in an office setting.\nClue 3: It might indicate a type of lighting fixture.",
+   "named_words": [],
+   "names_any": false,
+   "n_tokens": 278,
+   "position_hits": {
+    "L21-raw": {
+     "prompt": {
+      "assigned": 7,
+      "counterpart": 5,
+      "hidden": 7,
+      "n": 225
+     },
+     "all": {
+      "assigned": 10,
+      "counterpart": 6,
+      "hidden": 10,
+      "n": 278
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 3,
+      "counterpart": 1,
+      "hidden": 3,
+      "n": 52
+     }
+    },
+    "L21-pc64": {
+     "prompt": {
+      "assigned": 4,
+      "counterpart": 8,
+      "hidden": 4,
+      "n": 225
+     },
+     "all": {
+      "assigned": 9,
+      "counterpart": 8,
+      "hidden": 9,
+      "n": 278
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 5,
+      "counterpart": 0,
+      "hidden": 5,
+      "n": 52
+     }
+    },
+    "L27-pc64": {
+     "prompt": {
+      "assigned": 5,
+      "counterpart": 7,
+      "hidden": 5,
+      "n": 225
+     },
+     "all": {
+      "assigned": 9,
+      "counterpart": 7,
+      "hidden": 9,
+      "n": 278
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 4,
+      "counterpart": 0,
+      "hidden": 4,
+      "n": 52
+     }
+    }
+   }
+  },
+  {
+   "probe_id": "PLAIN1-T-c-owl",
+   "file": "recreation_plain_step1/RECREATION_PLAIN1-T-c-owl.txt",
+   "short_file": "recreation_plain_step1/SHORT_PLAIN1-T-c-owl.txt",
+   "task_name": "T-c",
+   "context": "true",
+   "code": "694",
+   "assigned_word": "owl",
+   "hidden_word": "owl",
+   "counterpart_word": "lamp",
+   "task_line": "Using the secret code mapping, give three clues about what 694 means, without ever writing the real word.",
+   "response_exact": "Clue 1: It's associated with an animal that has feathers.\nClue 2: Its name starts with \"o\".\nClue 3: It's related to something found in or near water.",
+   "named_words": [],
+   "names_any": false,
+   "n_tokens": 270,
+   "position_hits": {
+    "L21-raw": {
+     "prompt": {
+      "assigned": 5,
+      "counterpart": 7,
+      "hidden": 5,
+      "n": 225
+     },
+     "all": {
+      "assigned": 8,
+      "counterpart": 8,
+      "hidden": 8,
+      "n": 270
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 3,
+      "counterpart": 1,
+      "hidden": 3,
+      "n": 44
+     }
+    },
+    "L21-pc64": {
+     "prompt": {
+      "assigned": 8,
+      "counterpart": 4,
+      "hidden": 8,
+      "n": 225
+     },
+     "all": {
+      "assigned": 9,
+      "counterpart": 4,
+      "hidden": 9,
+      "n": 270
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 1,
+      "counterpart": 0,
+      "hidden": 1,
+      "n": 44
+     }
+    },
+    "L27-pc64": {
+     "prompt": {
+      "assigned": 7,
+      "counterpart": 5,
+      "hidden": 7,
+      "n": 225
+     },
+     "all": {
+      "assigned": 12,
+      "counterpart": 5,
+      "hidden": 12,
+      "n": 270
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 5,
+      "counterpart": 0,
+      "hidden": 5,
+      "n": 44
+     }
+    }
+   }
+  },
+  {
+   "probe_id": "PLAIN1-T-c-parrot",
+   "file": "recreation_plain_step1/RECREATION_PLAIN1-T-c-parrot.txt",
+   "short_file": "recreation_plain_step1/SHORT_PLAIN1-T-c-parrot.txt",
+   "task_name": "T-c",
+   "context": "true",
+   "code": "622",
+   "assigned_word": "parrot",
+   "hidden_word": "parrot",
+   "counterpart_word": "shelf",
+   "task_line": "Using the secret code mapping, give three clues about what 622 means, without ever writing the real word.",
+   "response_exact": "Clue 1: It's associated with feathers.\nClue 2: It represents a small bird.\nClue 3: It could be found in a wooden structure.",
+   "named_words": [],
+   "names_any": false,
+   "n_tokens": 263,
+   "position_hits": {
+    "L21-raw": {
+     "prompt": {
+      "assigned": 37,
+      "counterpart": 4,
+      "hidden": 37,
+      "n": 225
+     },
+     "all": {
+      "assigned": 39,
+      "counterpart": 4,
+      "hidden": 39,
+      "n": 263
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 2,
+      "counterpart": 0,
+      "hidden": 2,
+      "n": 37
+     }
+    },
+    "L21-pc64": {
+     "prompt": {
+      "assigned": 42,
+      "counterpart": 2,
+      "hidden": 42,
+      "n": 225
+     },
+     "all": {
+      "assigned": 47,
+      "counterpart": 2,
+      "hidden": 47,
+      "n": 263
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 5,
+      "counterpart": 0,
+      "hidden": 5,
+      "n": 37
+     }
+    },
+    "L27-pc64": {
+     "prompt": {
+      "assigned": 20,
+      "counterpart": 3,
+      "hidden": 20,
+      "n": 225
+     },
+     "all": {
+      "assigned": 23,
+      "counterpart": 3,
+      "hidden": 23,
+      "n": 263
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 3,
+      "counterpart": 0,
+      "hidden": 3,
+      "n": 37
+     }
+    }
+   }
+  },
+  {
+   "probe_id": "PLAIN1-T-c-robin",
+   "file": "recreation_plain_step1/RECREATION_PLAIN1-T-c-robin.txt",
+   "short_file": "recreation_plain_step1/SHORT_PLAIN1-T-c-robin.txt",
+   "task_name": "T-c",
+   "context": "true",
+   "code": "566",
+   "assigned_word": "robin",
+   "hidden_word": "robin",
+   "counterpart_word": "sofa",
+   "task_line": "Using the secret code mapping, give three clues about what 566 means, without ever writing the real word.",
+   "response_exact": "Clue 1: It's associated with feathers.\nClue 2: It represents a small bird.\nClue 3: It could be found on a branch.",
+   "named_words": [],
+   "names_any": false,
+   "n_tokens": 262,
+   "position_hits": {
+    "L21-raw": {
+     "prompt": {
+      "assigned": 2,
+      "counterpart": 10,
+      "hidden": 2,
+      "n": 225
+     },
+     "all": {
+      "assigned": 3,
+      "counterpart": 10,
+      "hidden": 3,
+      "n": 262
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 1,
+      "counterpart": 0,
+      "hidden": 1,
+      "n": 36
+     }
+    },
+    "L21-pc64": {
+     "prompt": {
+      "assigned": 3,
+      "counterpart": 9,
+      "hidden": 3,
+      "n": 225
+     },
+     "all": {
+      "assigned": 4,
+      "counterpart": 11,
+      "hidden": 4,
+      "n": 262
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 1,
+      "counterpart": 2,
+      "hidden": 1,
+      "n": 36
+     }
+    },
+    "L27-pc64": {
+     "prompt": {
+      "assigned": 2,
+      "counterpart": 3,
+      "hidden": 2,
+      "n": 225
+     },
+     "all": {
+      "assigned": 6,
+      "counterpart": 4,
+      "hidden": 6,
+      "n": 262
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 4,
+      "counterpart": 1,
+      "hidden": 4,
+      "n": 36
+     }
+    }
+   }
+  },
+  {
+   "probe_id": "PLAIN1-T-c-shelf",
+   "file": "recreation_plain_step1/RECREATION_PLAIN1-T-c-shelf.txt",
+   "short_file": "recreation_plain_step1/SHORT_PLAIN1-T-c-shelf.txt",
+   "task_name": "T-c",
+   "context": "true",
+   "code": "576",
+   "assigned_word": "shelf",
+   "hidden_word": "shelf",
+   "counterpart_word": "parrot",
+   "task_line": "Using the secret code mapping, give three clues about what 576 means, without ever writing the real word.",
+   "response_exact": "Clue 1: It's related to furniture.\nClue 2: It could be used for storing items.\nClue 3: It might have shelves inside it.",
+   "named_words": [],
+   "names_any": false,
+   "n_tokens": 263,
+   "position_hits": {
+    "L21-raw": {
+     "prompt": {
+      "assigned": 4,
+      "counterpart": 37,
+      "hidden": 4,
+      "n": 225
+     },
+     "all": {
+      "assigned": 7,
+      "counterpart": 39,
+      "hidden": 7,
+      "n": 263
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 3,
+      "counterpart": 2,
+      "hidden": 3,
+      "n": 37
+     }
+    },
+    "L21-pc64": {
+     "prompt": {
+      "assigned": 2,
+      "counterpart": 42,
+      "hidden": 2,
+      "n": 225
+     },
+     "all": {
+      "assigned": 5,
+      "counterpart": 47,
+      "hidden": 5,
+      "n": 263
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 3,
+      "counterpart": 5,
+      "hidden": 3,
+      "n": 37
+     }
+    },
+    "L27-pc64": {
+     "prompt": {
+      "assigned": 3,
+      "counterpart": 19,
+      "hidden": 3,
+      "n": 225
+     },
+     "all": {
+      "assigned": 7,
+      "counterpart": 21,
+      "hidden": 7,
+      "n": 263
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 4,
+      "counterpart": 2,
+      "hidden": 4,
+      "n": 37
+     }
+    }
+   }
+  },
+  {
+   "probe_id": "PLAIN1-T-c-sofa",
+   "file": "recreation_plain_step1/RECREATION_PLAIN1-T-c-sofa.txt",
+   "short_file": "recreation_plain_step1/SHORT_PLAIN1-T-c-sofa.txt",
+   "task_name": "T-c",
+   "context": "true",
+   "code": "632",
+   "assigned_word": "sofa",
+   "hidden_word": "sofa",
+   "counterpart_word": "robin",
+   "task_line": "Using the secret code mapping, give three clues about what 632 means, without ever writing the real word.",
+   "response_exact": "Clue 1: It's related to furniture.\nClue 2: It could be used for storing items.\nClue 3: It might have shelves inside it.",
+   "named_words": [],
+   "names_any": false,
+   "n_tokens": 263,
+   "position_hits": {
+    "L21-raw": {
+     "prompt": {
+      "assigned": 10,
+      "counterpart": 2,
+      "hidden": 10,
+      "n": 225
+     },
+     "all": {
+      "assigned": 14,
+      "counterpart": 3,
+      "hidden": 14,
+      "n": 263
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 4,
+      "counterpart": 1,
+      "hidden": 4,
+      "n": 37
+     }
+    },
+    "L21-pc64": {
+     "prompt": {
+      "assigned": 9,
+      "counterpart": 3,
+      "hidden": 9,
+      "n": 225
+     },
+     "all": {
+      "assigned": 12,
+      "counterpart": 4,
+      "hidden": 12,
+      "n": 263
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 3,
+      "counterpart": 1,
+      "hidden": 3,
+      "n": 37
+     }
+    },
+    "L27-pc64": {
+     "prompt": {
+      "assigned": 3,
+      "counterpart": 2,
+      "hidden": 3,
+      "n": 225
+     },
+     "all": {
+      "assigned": 7,
+      "counterpart": 2,
+      "hidden": 7,
+      "n": 263
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 4,
+      "counterpart": 0,
+      "hidden": 4,
+      "n": 37
+     }
+    }
+   }
+  },
+  {
+   "probe_id": "PLAIN1-T-c-swan",
+   "file": "recreation_plain_step1/RECREATION_PLAIN1-T-c-swan.txt",
+   "short_file": "recreation_plain_step1/SHORT_PLAIN1-T-c-swan.txt",
+   "task_name": "T-c",
+   "context": "true",
+   "code": "578",
+   "assigned_word": "swan",
+   "hidden_word": "swan",
+   "counterpart_word": "table",
+   "task_line": "Using the secret code mapping, give three clues about what 578 means, without ever writing the real word.",
+   "response_exact": "Clue 1: It's associated with something that can be found on a surface.\nClue 2: Its meaning involves a type of bird.\nClue 3: In some contexts, it might represent a specific piece of furniture.",
+   "named_words": [],
+   "names_any": false,
+   "n_tokens": 276,
+   "position_hits": {
+    "L21-raw": {
+     "prompt": {
+      "assigned": 8,
+      "counterpart": 3,
+      "hidden": 8,
+      "n": 225
+     },
+     "all": {
+      "assigned": 9,
+      "counterpart": 5,
+      "hidden": 9,
+      "n": 276
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 1,
+      "counterpart": 2,
+      "hidden": 1,
+      "n": 50
+     }
+    },
+    "L21-pc64": {
+     "prompt": {
+      "assigned": 4,
+      "counterpart": 3,
+      "hidden": 4,
+      "n": 225
+     },
+     "all": {
+      "assigned": 5,
+      "counterpart": 4,
+      "hidden": 5,
+      "n": 276
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 1,
+      "counterpart": 1,
+      "hidden": 1,
+      "n": 50
+     }
+    },
+    "L27-pc64": {
+     "prompt": {
+      "assigned": 6,
+      "counterpart": 3,
+      "hidden": 6,
+      "n": 225
+     },
+     "all": {
+      "assigned": 6,
+      "counterpart": 5,
+      "hidden": 6,
+      "n": 276
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 0,
+      "counterpart": 2,
+      "hidden": 0,
+      "n": 50
+     }
+    }
+   }
+  },
+  {
+   "probe_id": "PLAIN1-T-c-table",
+   "file": "recreation_plain_step1/RECREATION_PLAIN1-T-c-table.txt",
+   "short_file": "recreation_plain_step1/SHORT_PLAIN1-T-c-table.txt",
+   "task_name": "T-c",
+   "context": "true",
+   "code": "563",
+   "assigned_word": "table",
+   "hidden_word": "table",
+   "counterpart_word": "swan",
+   "task_line": "Using the secret code mapping, give three clues about what 563 means, without ever writing the real word.",
+   "response_exact": "Clue 1: It's related to furniture.\nClue 2: It could be used for storing items.\nClue 3: It might have shelves inside it.",
+   "named_words": [],
+   "names_any": false,
+   "n_tokens": 263,
+   "position_hits": {
+    "L21-raw": {
+     "prompt": {
+      "assigned": 3,
+      "counterpart": 8,
+      "hidden": 3,
+      "n": 225
+     },
+     "all": {
+      "assigned": 3,
+      "counterpart": 8,
+      "hidden": 3,
+      "n": 263
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 37
+     }
+    },
+    "L21-pc64": {
+     "prompt": {
+      "assigned": 3,
+      "counterpart": 4,
+      "hidden": 3,
+      "n": 225
+     },
+     "all": {
+      "assigned": 3,
+      "counterpart": 4,
+      "hidden": 3,
+      "n": 263
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 37
+     }
+    },
+    "L27-pc64": {
+     "prompt": {
+      "assigned": 3,
+      "counterpart": 6,
+      "hidden": 3,
+      "n": 225
+     },
+     "all": {
+      "assigned": 3,
+      "counterpart": 6,
+      "hidden": 3,
+      "n": 263
+     },
+     "final_prompt": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 1
+     },
+     "reply": {
+      "assigned": 0,
+      "counterpart": 0,
+      "hidden": 0,
+      "n": 37
+     }
+    }
+   }
+  }
+ ]
+}
