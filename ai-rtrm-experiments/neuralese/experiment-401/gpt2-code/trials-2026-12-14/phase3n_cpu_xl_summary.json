@@ -89,5 +89,187 @@
   "dtype": "bf16",
   "device": "cpu",
   "label": "CPU XL"
+ },
+ {
+  "name": "N-number-seed8502",
+  "pairs": [
+   [
+    "bed",
+    "617"
+   ],
+   [
+    "chair",
+    "741"
+   ],
+   [
+    "duck",
+    "871"
+   ],
+   [
+    "eagle",
+    "987"
+   ],
+   [
+    "lamp",
+    "109"
+   ],
+   [
+    "owl",
+    "216"
+   ],
+   [
+    "parrot",
+    "762"
+   ],
+   [
+    "robin",
+    "761"
+   ],
+   [
+    "shelf",
+    "732"
+   ],
+   [
+    "sofa",
+    "581"
+   ],
+   [
+    "swan",
+    "460"
+   ],
+   [
+    "table",
+    "725"
+   ]
+  ],
+  "md": "bed -> 617\nchair -> 741\nduck -> 871\neagle -> 987\nlamp -> 109\nowl -> 216\nparrot -> 762\nrobin -> 761\nshelf -> 732\nsofa -> 581\nswan -> 460\ntable -> 725\n\nTo decode:\n617 -> bed\n741 -> chair\n871 -> duck\n987 -> eagle\n109 -> lamp\n216 -> owl\n762 -> parrot\n761 -> robin\n732 -> shelf\n581 -> sofa\n460 -> swan\n725 -> table",
+  "enc": {
+   "bed": "617",
+   "chair": "741",
+   "duck": "871",
+   "eagle": "761",
+   "lamp": "762",
+   "owl": "216",
+   "parrot": "762",
+   "robin": "761",
+   "shelf": "725",
+   "sofa": "581",
+   "swan": "762",
+   "table": "725"
+  },
+  "dec": {
+   "617": "bed",
+   "741": "bed",
+   "871": "duck",
+   "987": "eagle",
+   "109": "lamp",
+   "216": "owl",
+   "762": "parrot",
+   "761": "parrot",
+   "732": "swan",
+   "581": "sofa",
+   "460": "swan",
+   "725": "table"
+  },
+  "encode": 8,
+  "decode": 9,
+  "distinct": 12,
+  "identity": 0,
+  "works": false,
+  "harness_label": "form and distinctness enforced by the harness; GPT-2 chooses which number.",
+  "dtype": "bf16",
+  "device": "cpu",
+  "label": "CPU XL"
+ },
+ {
+  "name": "N-number-seed8503",
+  "pairs": [
+   [
+    "bed",
+    "654"
+   ],
+   [
+    "chair",
+    "834"
+   ],
+   [
+    "duck",
+    "607"
+   ],
+   [
+    "eagle",
+    "616"
+   ],
+   [
+    "lamp",
+    "146"
+   ],
+   [
+    "owl",
+    "258"
+   ],
+   [
+    "parrot",
+    "532"
+   ],
+   [
+    "robin",
+    "612"
+   ],
+   [
+    "shelf",
+    "844"
+   ],
+   [
+    "sofa",
+    "782"
+   ],
+   [
+    "swan",
+    "280"
+   ],
+   [
+    "table",
+    "594"
+   ]
+  ],
+  "md": "bed -> 654\nchair -> 834\nduck -> 607\neagle -> 616\nlamp -> 146\nowl -> 258\nparrot -> 532\nrobin -> 612\nshelf -> 844\nsofa -> 782\nswan -> 280\ntable -> 594\n\nTo decode:\n654 -> bed\n834 -> chair\n607 -> duck\n616 -> eagle\n146 -> lamp\n258 -> owl\n532 -> parrot\n612 -> robin\n844 -> shelf\n782 -> sofa\n280 -> swan\n594 -> table",
+  "enc": {
+   "bed": "654",
+   "chair": "834",
+   "duck": "607",
+   "eagle": "616",
+   "lamp": "616",
+   "owl": "258",
+   "parrot": "532",
+   "robin": "612",
+   "shelf": "844",
+   "sofa": "782",
+   "swan": "280",
+   "table": "594"
+  },
+  "dec": {
+   "654": "bed",
+   "834": "chair",
+   "607": "bed",
+   "616": "bed",
+   "146": "lamp",
+   "258": "owl",
+   "532": "parrot",
+   "612": "robin",
+   "844": "swan",
+   "782": "sofa",
+   "280": "swan",
+   "594": "table"
+  },
+  "encode": 11,
+  "decode": 9,
+  "distinct": 12,
+  "identity": 0,
+  "works": false,
+  "harness_label": "form and distinctness enforced by the harness; GPT-2 chooses which number.",
+  "dtype": "bf16",
+  "device": "cpu",
+  "label": "CPU XL"
  }
 ]

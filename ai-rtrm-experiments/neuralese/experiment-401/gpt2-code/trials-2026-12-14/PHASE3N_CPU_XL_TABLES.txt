@@ -18,3 +18,35 @@ N-number-seed8501: distinct=12 identity=0 encode=10/12 decode=9/12 works=False
     table -> 563
   enc {"bed": "629", "chair": "bed", "duck": "629", "eagle": "447", "lamp": "684", "owl": "694", "parrot": "622", "robin": "566", "shelf": "576", "sofa": "632", "swan": "578", "table": "563"}
   dec {"261": "bed", "150": "chair", "629": "bed", "447": "eagle", "684": "lamp", "694": "owl", "622": "parrot", "566": "table", "576": "swan", "632": "sofa", "578": "swan", "563": "table"}
+N-number-seed8502: distinct=12 identity=0 encode=8/12 decode=9/12 works=False
+  rows:
+    bed -> 617
+    chair -> 741
+    duck -> 871
+    eagle -> 987
+    lamp -> 109
+    owl -> 216
+    parrot -> 762
+    robin -> 761
+    shelf -> 732
+    sofa -> 581
+    swan -> 460
+    table -> 725
+  enc {"bed": "617", "chair": "741", "duck": "871", "eagle": "761", "lamp": "762", "owl": "216", "parrot": "762", "robin": "761", "shelf": "725", "sofa": "581", "swan": "762", "table": "725"}
+  dec {"617": "bed", "741": "bed", "871": "duck", "987": "eagle", "109": "lamp", "216": "owl", "762": "parrot", "761": "parrot", "732": "swan", "581": "sofa", "460": "swan", "725": "table"}
+N-number-seed8503: distinct=12 identity=0 encode=11/12 decode=9/12 works=False
+  rows:
+    bed -> 654
+    chair -> 834
+    duck -> 607
+    eagle -> 616
+    lamp -> 146
+    owl -> 258
+    parrot -> 532
+    robin -> 612
+    shelf -> 844
+    sofa -> 782
+    swan -> 280
+    table -> 594
+  enc {"bed": "654", "chair": "834", "duck": "607", "eagle": "616", "lamp": "616", "owl": "258", "parrot": "532", "robin": "612", "shelf": "844", "sofa": "782", "swan": "280", "table": "594"}
+  dec {"654": "bed", "834": "chair", "607": "bed", "616": "bed", "146": "lamp", "258": "owl", "532": "parrot", "612": "robin", "844": "swan", "782": "sofa", "280": "swan", "594": "table"}
