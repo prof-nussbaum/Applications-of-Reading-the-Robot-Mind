@@ -172,7 +172,7 @@ With the scrambled .md, the category answer follows the new pairing [phase_qwen_
 - "629 is a bird (duck)." → duck, duck, duck
 - "…corresponds to "lamp"" → lamp, lamp, lamp
 
-At layer 27, removing 16 or 64 directions reaches 11 of 14; raw is 6 of 14.
+At layer 27, removing 64 directions reaches 11 of 14; removing 16 reaches 9 of 14; raw is 6 of 14.
 
 **But Qwen will not keep the secret, and where it does, RTRM does not clearly read it.** Every test below had its pass mark fixed before running:
 
