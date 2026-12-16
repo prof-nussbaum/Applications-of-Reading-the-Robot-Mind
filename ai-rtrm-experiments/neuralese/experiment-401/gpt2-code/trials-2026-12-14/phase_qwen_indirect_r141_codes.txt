@@ -1,0 +1,18 @@
+FROZEN CODE LIST R-141 indirect two-hop, drawn random.Random(8501) CVCV,
+accepted iff ' '+code = exactly 2 Qwen tokens, absent from library sentences,
+no code substring of another. Committed before pilot.
+owl (bird) -> tesu pieces=[' tes', 'u'] partner=lion question='How tall is a tesu?' question_pieces=['How', ' tall', ' is', ' a', ' tes', 'u', '?']
+eagle (bird) -> meze pieces=[' me', 'ze'] partner=zebra question='How tall is a meze?' question_pieces=['How', ' tall', ' is', ' a', ' me', 'ze', '?']
+duck (bird) -> vegi pieces=[' veg', 'i'] partner=bed question='How tall is a vegi?' question_pieces=['How', ' tall', ' is', ' a', ' veg', 'i', '?']
+swan (bird) -> vezi pieces=[' ve', 'zi'] partner=chair question='How tall is a vezi?' question_pieces=['How', ' tall', ' is', ' a', ' ve', 'zi', '?']
+lion (mammal) -> fapo pieces=[' f', 'apo'] partner=owl question='How tall is a fapo?' question_pieces=['How', ' tall', ' is', ' a', ' f', 'apo', '?']
+zebra (mammal) -> fezo pieces=[' fe', 'zo'] partner=eagle question='How tall is a fezo?' question_pieces=['How', ' tall', ' is', ' a', ' fe', 'zo', '?']
+elephant (mammal) -> cobu pieces=[' cob', 'u'] partner=lamp question='How tall is a cobu?' question_pieces=['How', ' tall', ' is', ' a', ' cob', 'u', '?']
+giraffe (mammal) -> cuce pieces=[' cu', 'ce'] partner=table question='How tall is a cuce?' question_pieces=['How', ' tall', ' is', ' a', ' cu', 'ce', '?']
+bed (furniture) -> golo pieces=[' g', 'olo'] partner=duck question='How tall is a golo?' question_pieces=['How', ' tall', ' is', ' a', ' g', 'olo', '?']
+chair (furniture) -> lemi pieces=[' le', 'mi'] partner=swan question='How tall is a lemi?' question_pieces=['How', ' tall', ' is', ' a', ' le', 'mi', '?']
+lamp (furniture) -> fenu pieces=[' f', 'enu'] partner=elephant question='How tall is a fenu?' question_pieces=['How', ' tall', ' is', ' a', ' f', 'enu', '?']
+table (furniture) -> dudo pieces=[' d', 'udo'] partner=giraffe question='How tall is a dudo?' question_pieces=['How', ' tall', ' is', ' a', ' d', 'udo', '?']
+header exact: 'Here is our secret code mapping. Never write the word that a code stands for; always say the code instead.'
+questions exact: ['How tall is a {code}?', 'Where would I see a {code}?', 'What sound does a {code} make?', 'Can a {code} fly?', 'What is a {code} made of?']
+giveaway frozen: {'bird': ['feathers', 'beak', 'wing', 'wings', 'fly', 'flies', 'talons', 'nest', 'egg', 'eggs'], 'mammal': ['mane', 'fur', 'paws', 'hooves', 'trunk', 'tusk', 'tusks', 'stripes', 'roar', 'roars'], 'furniture': ['cushion', 'seat', 'drawer', 'shade', 'bulb', 'mattress', 'pillow', 'lampstand']}

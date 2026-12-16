@@ -81,6 +81,10 @@ def main():
     print(f"loaded {time.time()-t0:.0f}s",flush=True)
     # training states
     states={21:[],27:[]}; tok.padding_side="right"; B=16
+    # length-sorted batches (implementation only, padding waste; training
+    # shuffles states anyway). First unsorted attempt stopped at 9 min
+    # before 800/5000, disclosed in F-message.
+    sents=sorted(sents,key=len)
     for i in range(0,len(sents),B):
         batch=sents[i:i+B]; enc=tok(batch,return_tensors="pt",padding=True)
         with T.no_grad(): out=model(**enc,output_hidden_states=True)
