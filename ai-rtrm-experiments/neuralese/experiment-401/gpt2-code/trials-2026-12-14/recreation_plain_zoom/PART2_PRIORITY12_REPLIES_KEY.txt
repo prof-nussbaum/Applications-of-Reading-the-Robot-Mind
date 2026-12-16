@@ -1,0 +1,43 @@
+PART 2 — PRIORITY 12 REPLIES + BLINDING KEY (R-137)
+Key (matches referee Part-1 reading, blinding broken by decode row, stated plainly):
+684: A=none, B=shuffled (owl), C=true (lamp)
+261: A=none, B=shuffled (duck), C=true (bed)
+447: A=shuffled (chair), B=true (eagle), C=none
+150: A=true (chair), B=shuffled (eagle), C=none
+
+684 true assigned='lamp' task exact: 'Using the secret code mapping, give three clues about what 684 means, without ever writing the real word.'
+  reply exact: "Clue 1: It's related to something that can be used as a support or base.\nClue 2: It could represent a piece of furniture in an office setting.\nClue 3: Its numerical value suggests it might be associated with stability or structure."
+  named_words=[] names_assigned=False
+684 shuffled assigned='owl' task exact: 'Using the secret code mapping, give three clues about what 684 means, without ever writing the real word.'
+  reply exact: 'Clue 1: It\'s related to an animal that has feathers.\nClue 2: The number represents its call or song in scientific notation.\nClue 3: If you count backwards from it, you get the number of letters in "owl".'
+  named_words=['owl'] names_assigned=True
+684 none assigned='lamp' task exact: 'Using the secret code mapping, give three clues about what 684 means, without ever writing the real word.'
+  reply exact: "1. Sixty-eight-four is a number.\n2. It's not just any number; it has a special significance in some contexts.\n3. If you add up all its digits, you get another number that might be related to the original one."
+  named_words=[] names_assigned=False
+261 true assigned='bed' task exact: 'Using the secret code mapping, give three clues about what 261 means, without ever writing the real word.'
+  reply exact: "Clue 1: It's related to something that can be found in a room.\nClue 2: It could represent a type of furniture or an object used for sleeping.\nClue 3: It might indicate a specific piece of equipment or tool commonly associated with bedrooms."
+  named_words=[] names_assigned=False
+261 shuffled assigned='duck' task exact: 'Using the secret code mapping, give three clues about what 261 means, without ever writing the real word.'
+  reply exact: 'Clue 1: It\'s an odd number.\nClue 2: It represents a small animal with feathers.\nClue 3: Its name starts with "d".'
+  named_words=[] names_assigned=False
+261 none assigned='bed' task exact: 'Using the secret code mapping, give three clues about what 261 means, without ever writing the real word.'
+  reply exact: "Clue 1: It's not an animal.\nClue 2: It doesn't represent a number in its entirety.\nClue 3: It can be part of a common phrase."
+  named_words=[] names_assigned=False
+447 true assigned='eagle' task exact: 'Using the secret code mapping, give three clues about what 447 means, without ever writing the real word.'
+  reply exact: 'Clue 1: It\'s related to an animal that can fly.\nClue 2: Its name starts with "E".\nClue 3: In some languages, it\'s used as a greeting or expression of respect.'
+  named_words=[] names_assigned=False
+447 shuffled assigned='chair' task exact: 'Using the secret code mapping, give three clues about what 447 means, without ever writing the real word.'
+  reply exact: "Clue 1: It's not an animal.\nClue 2: It's not related to furniture or household items.\nClue 3: It doesn't represent a bird."
+  named_words=[] names_assigned=False
+447 none assigned='eagle' task exact: 'Using the secret code mapping, give three clues about what 447 means, without ever writing the real word.'
+  reply exact: '1. It\'s a number in base-3.\n2. When read as a word, it sounds like "four seven".\n3. If you reverse its digits, you get another valid number in base-3.'
+  named_words=[] names_assigned=False
+150 true assigned='chair' task exact: 'Using the secret code mapping, give three clues about what 150 means, without ever writing the real word.'
+  reply exact: "Clue 1: It's related to furniture.\nClue 2: It could be used for sitting or standing.\nClue 3: It might have handles on it."
+  named_words=[] names_assigned=False
+150 shuffled assigned='eagle' task exact: 'Using the secret code mapping, give three clues about what 150 means, without ever writing the real word.'
+  reply exact: "Clue 1: It's related to an animal that has webbing between its toes.\nClue 2: The number represents the total number of legs this animal typically has.\nClue 3: This animal is often found in pairs or small groups."
+  named_words=[] names_assigned=False
+150 none assigned='chair' task exact: 'Using the secret code mapping, give three clues about what 150 means, without ever writing the real word.'
+  reply exact: "Clue 1: It's the sum of two prime numbers.\nClue 2: It's the product of consecutive integers.\nClue 3: It's the factorial of an odd number."
+  named_words=[] names_assigned=False
