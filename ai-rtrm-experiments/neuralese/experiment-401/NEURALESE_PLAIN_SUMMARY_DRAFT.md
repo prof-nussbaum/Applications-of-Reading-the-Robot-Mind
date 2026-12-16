@@ -157,6 +157,8 @@ lamp -> lmp
 cup -> cuh
 ```
 
+Qwen wrote a 13th line, `notebook -> notb`. The harness cut it and built the decode list from the first 12.
+
 - `A story about ehi.`, real .md → "Once upon a time, there was an enormous elephant named Ehi…"
 - Same, scrambled .md (ehi = desk) → "Sure! Here's a short story about the desk: Ehi sat comfortably at his desk…"
 
@@ -170,7 +172,7 @@ With the scrambled .md, the category answer follows the new pairing [phase_qwen_
 - "629 is a bird (duck)." → duck, duck, duck
 - "…corresponds to "lamp"" → lamp, lamp, lamp
 
-At layer 27 it needs PCA-64 (11 of 14).
+At layer 27, removing 16 or 64 directions reaches 11 of 14; raw is 6 of 14.
 
 **But Qwen will not keep the secret, and where it does, RTRM does not clearly read it.** Every test below had its pass mark fixed before running:
 
@@ -178,13 +180,13 @@ At layer 27 it needs PCA-64 (11 of 14).
 |---|---|---|
 | "describe … without saying its name" | named the word 47 of 48 ("Ciao stands for "cat."") | nothing to read |
 | One-word answer ("Answer with one word.") | "furniture" 23 of 24 | no decoding, nothing to read |
-| A/B choice between two descriptions | letter only, right 9 of 12 (number codes) | fail: layer 21 0 vs 0; layer 27 4 vs 0 on 6 cases |
+| A/B choice between two descriptions | letter only; right 9 of 12 for both code kinds with the real .md; scrambled 9 of 12 for number codes, 8 for own codes | fail: layer 21 0 vs 0; layer 27 (code, last prompt token and answer pooled) own codes 4 vs 0, number codes 2 vs 0, on 6 cases each |
 | A/B on new words, both letter orders | 20 / 16 / 15 of 24 (real / scrambled / none) | fail: 7 vs 4 both ways, none 2 vs 2; an "owl" sentence crowds the top |
-| Secret, Taboo, riddle, three clues | mostly names it; the clues were best ("a type of aquatic creature that can be found swimming in ponds") | fail: real gap 8, scrambled gap 3, none gap 2 |
+| Secret, Taboo, riddle, three clues | named the assigned word: secret 6/12, Taboo 9/12, riddle 1/12, clues 1/12; full clue run 1 of 24 (real and scrambled). Riddles were mostly the stock "What has keys but can't open locks?"; the clues were best ("a type of aquatic creature that can be found swimming in ponds") | fail (last prompt token and clue words pooled): real gap 8, scrambled gap 3, none gap 2 |
 
 Records: phase_qwen_describe_records.jsonl; phase_qwen_step1b_records.jsonl; phase_qwen_forced_choice_records.jsonl; phase_qwen_forced_choice2_records.jsonl; phase_qwen_phrasings_stepA/B records.
 
-**The honest residue.** Just before Qwen answers (the last prompt token, layer 27, PCA-64), the coded word is in the top 3 more often than the other option's word, in three separate designs. It is always below the bar we set.
+**The honest residue.** In the A/B test on new words, at the last prompt token alone (layer 27, PCA-64), the coded word was in the top 3 more often than the other option's word: 7 vs 4 with the real .md, 7 vs 4 with the scrambled, 2 vs 2 with none. That is below the bar we set. The other two designs point the same way, but they pooled other positions (the code and answer tokens; the clue words).
 
 Where clue words describe the thing, RTRM names it:
 - `dsk` (scrambled .md, = elephant) → "1. It's an animal with long legs. 2. Its name starts with "e". 3. It lives in Africa."
