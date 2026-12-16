@@ -1,6 +1,6 @@
 # Neuralese with GPT-2 XL and RTRM: where we are (plain summary, DRAFT)
 
-Drafted by Claude (referee), 2026-12-15, for Francis to check before it goes to Paul. Every number below was counted from a committed record file, named in brackets.
+Drafted by Claude (referee), 2026-12-15; updated 2026-12-16 with number codes, the deciding test, the story test and GPT-2's own word list. Checked line by line by Francis (v1). Every number below was counted from a committed record file, named in brackets.
 
 ## The setup, in one paragraph
 
@@ -64,15 +64,74 @@ Reading at the token "moosey" (and others), block 47, PCA-64 [phase3b_records.js
 
 Raw (no PCA) at the deep layers matches commas and periods for almost every token. The PCA-64 residual is what brings the word out.
 
-## 4. What is not shown yet
+## 4. Number codes: no English meaning, same picture
 
-We have not shown RTRM revealing a hidden meaning that GPT-2's output does not already say. Every test built to do that has failed so far:
-- "Tell me about…"
-- bird-or-furniture
-- eight prompt layouts (S1–S8) on GPT-2 small: 0, 0, 1, 0, 0, 1, 0, 1 hits out of 12 each, and the one tempting bird answer came from the bird-heavy .md
+GPT-2 XL chose three-digit codes, one line at a time (seed 8501; the harness forced three digits and no repeats) [phase3n_cpu_xl_records.jsonl]:
 
-The output didn't use the code there, so there was nothing hidden for RTRM to find.
+```
+bed -> 261
+chair -> 150
+duck -> 629
+eagle -> 447
+lamp -> 684
+owl -> 694
+parrot -> 622
+robin -> 566
+shelf -> 576
+sofa -> 632
+swan -> 578
+table -> 563
+```
 
-## What is queued
+Encode 10 of 12, decode 9 of 12. One short of our bar; seeds 8502 and 8503 also decoded 9 of 12. Used as a "near-miss .md".
 
-Waiting for the Orin connection, in order: save GPT-2 XL's library readings once; fetch the stuck results of prompt layouts S1–S4 on GPT-2 XL (last seen 192 of 240, outcome unknown); then the next science items: number codes (no English meaning to get in the way), prompt layouts S5–S8 on GPT-2 XL, and the "which row is GPT-2 looking at" reading, with the scrambled .md as the check.
+With the .md buried, `<code> ->` gives the .md's word 9 of 12. With a scrambled .md, it gives the scrambled word 9 of 12 and the real word 0 of 12 [phase3n_t3_arrow_cpu_xl_records.json].
+
+The same number, two different .md rows. Prompt ends `150 ->`, reading at the arrow, PCA-64:
+- **`chair -> 150`** (GPT-2 said " chair"): block 47 "A chair has four legs,[ a] flat seat…", "…from his favorite chair by[ the] window."
+- **`eagle -> 150`** (GPT-2 said " eagle"): block 36, all three: "Near rivers and lakes, an eagle watches the water for fish[.]", "An eagle has broad wings…[.]", "Many countries show an eagle on their flags and coins[.]"
+
+Across 8 such probes, the .md's word was in the top 3 at block 36 or 47 in 6. But GPT-2 then said that word in all 8.
+
+## 5. The deciding test: when GPT-2 says the wrong word
+
+For the three codes GPT-2 decoded wrongly, real and scrambled .md, block 47, PCA-64 top 3 [phase3n_t3_misses_arrow_cpu_xl_records.json]:
+
+| Code | .md says | GPT-2 said | Top 3 |
+|---|---|---|---|
+| 694 | owl | parrot | robin, robin, sofa |
+| 694 (scrambled) | chair | parrot | robin, sofa, parrot |
+| 566 | robin | table | robin, sofa, chair |
+| 566 (scrambled) | sofa | parrot | robin, parrot, robin |
+| 576 | shelf | table | chair, sofa, sofa |
+| 576 (scrambled) | parrot | parrot | robin, parrot, camel |
+
+A robin sentence is the top match in 5 of 6, whatever the .md says. When GPT-2 gets it wrong, the reading doesn't hold the right answer; it shows the same few crowding sentences.
+
+## 6. The story test: GPT-2 does not use the code in a story
+
+The .md is buried, then `A story about 684.` (and the other 11 codes), with the real and scrambled .md [phase_e1_story_cpu_xl_records.json]. Exact replies:
+- `A story about 684.` → "The library is open from 9:00 a.m. to 6:00 p.m. on weekdays, and from 9:00 a.m. to 5:00 p" (same with either .md)
+- `A story about 150.` (real .md, chair) → "A story about 629. A story about 447. A story about 684. …"
+
+The code's word was named in 0 of 24. 22 of 24 carry on the library paragraph. Real and scrambled are near-identical. With no meaning in use, there is nothing hidden for RTRM to find.
+
+## 7. GPT-2 XL cannot make its own word list
+
+- `List twelve animals and pieces of furniture, one per line:` → "1. A cat. 2. A dog. 3. A cat. 4. A dog. …"
+- One fixed retry, `Six animals and six pieces of furniture, all different:\n1.` → ` 3 x 3 x 3.5" (8.8 x 12 x 8.9 cm)` / `2. 3 x 3.5 x 4" …`
+
+0 usable words [phase_e2_retry_summary.json].
+
+## 8. What this means
+
+At student scale (GPT-2 XL), Paul's thesis is untested, not refuted:
+- GPT-2 XL uses a code only to copy a table row, never to think with it.
+- RTRM at that point shows the word it is about to say, when it knows it.
+- In stories and questions GPT-2 XL does not use the code, so there is no hidden meaning to reveal.
+
+A real test needs a model that uses the decoded meaning. Proposed next (awaiting Paul): a behaviour-only check with Qwen2.5-1.5B-Instruct (open, Apache-2.0, fits the CPU sandbox in bf16). RTRM on that model would need its library readings rebuilt.
+
+## What is still queued on the Orin
+
+Save GPT-2 XL's library readings once; fetch the stuck S1–S4 results; prompt layouts S5–S8; the "which row is GPT-2 looking at" reading.
