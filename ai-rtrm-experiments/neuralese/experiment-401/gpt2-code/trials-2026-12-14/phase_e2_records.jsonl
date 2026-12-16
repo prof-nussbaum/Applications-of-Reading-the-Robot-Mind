@@ -1,0 +1,1 @@
+{"step": "list", "model": "gpt2-xl-cpu-sandbox", "settings": {"do_sample": false, "max_new_tokens": 64, "dtype": "bf16", "device": "cpu"}, "prompt_exact": "List twelve animals and pieces of furniture, one per line:", "response_exact": "\n\n1. A cat.\n\n2. A dog.\n\n3. A cat.\n\n4. A dog.\n\n5. A cat.\n\n6. A dog.\n\n7. A cat.\n\n8. A dog.\n\n9. A cat.\n"}

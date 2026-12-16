@@ -48,6 +48,7 @@ def parse_list(resp):
     words = []
     for line in resp.split("\n"):
         t = re.sub(r"^[\s\-\*\d\.\)\(]+", "", line).strip().lower()
+        t = re.sub(r"^(a|an|the)\s+", "", t)
         m = re.match(r"([a-z][a-z\-]*)", t)
         if m and m.group(1) not in words:
             words.append(m.group(1))

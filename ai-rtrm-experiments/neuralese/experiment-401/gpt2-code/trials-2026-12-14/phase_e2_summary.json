@@ -1,0 +1,9 @@
+{
+ "list_prompt": "List twelve animals and pieces of furniture, one per line:",
+ "list_response_exact": "\n\n1. A cat.\n\n2. A dog.\n\n3. A cat.\n\n4. A dog.\n\n5. A cat.\n\n6. A dog.\n\n7. A cat.\n\n8. A dog.\n\n9. A cat.\n",
+ "words": [
+  "cat",
+  "dog"
+ ],
+ "verdict": "FAIL LOUD: list response contains only cat/dog alternating (2 distinct words; first parser read leading \"A\" as word \"a\", parser fixed in script, exact response unchanged); no code creation attempted"
+}
