@@ -121,7 +121,7 @@ The code's word was named in 0 of 24. 22 of 24 carry on the library paragraph. R
 - `List twelve animals and pieces of furniture, one per line:` → "1. A cat. 2. A dog. 3. A cat. 4. A dog. …"
 - One fixed retry, `Six animals and six pieces of furniture, all different:\n1.` → ` 3 x 3 x 3.5" (8.8 x 12 x 8.9 cm)` / `2. 3 x 3.5 x 4" …`
 
-0 usable words [phase_e2_retry_summary.json].
+First list: only cat and dog, alternating. Retry: 0 animals, 0 furniture [phase_e2_summary.json; phase_e2_retry_summary.json].
 
 ## 8. What this means
 
