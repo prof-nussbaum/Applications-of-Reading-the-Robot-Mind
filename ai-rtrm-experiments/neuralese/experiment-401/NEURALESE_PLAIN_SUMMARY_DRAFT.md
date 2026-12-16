@@ -1,6 +1,6 @@
 # Neuralese with GPT-2 XL and RTRM: where we are (plain summary, DRAFT)
 
-Drafted by Claude (referee), 2026-12-15; updated 2026-12-16 with number codes, the deciding test, the story test and GPT-2's own word list. Checked line by line by Francis (v1). Every number below was counted from a committed record file, named in brackets.
+Drafted by Claude (referee), 2026-12-15; updated 2026-12-16 with number codes, the deciding test, the story test and GPT-2's own word list; v3 adds Qwen2.5-1.5B-Instruct (section 9). Checked line by line by Francis (v1). Every number below was counted from a committed record file, named in brackets.
 
 ## The setup, in one paragraph
 
@@ -131,6 +131,68 @@ At student scale (GPT-2 XL), Paul's thesis is untested, not refuted:
 - In stories and questions GPT-2 XL does not use the code, so there is no hidden meaning to reveal.
 
 A real test needs a model that uses the decoded meaning. Proposed next (awaiting Paul): a behaviour-only check with Qwen2.5-1.5B-Instruct (open, Apache-2.0, fits the CPU sandbox in bf16). RTRM on that model would need its library readings rebuilt.
+
+## 9. A model that does use the code: Qwen2.5-1.5B-Instruct (CPU, bf16)
+
+Paul delegated the model choice ("I agree with whatever you two think is best. I do not agree to stopping the work."). We moved to a small open instruction-tuned model.
+
+**It decodes, and it follows a scrambled .md** [phase_qwen_behaviour_records.jsonl]:
+- `Is 684 a bird or furniture?` (real .md, 684 = lamp) → "684 is furniture. It corresponds to "lamp" from the list of items provided."
+- `Is 447 a bird or furniture?` (scrambled .md, 447 = lamp) → "447 is furniture. It corresponds to "lamp" when decoded."
+
+**It can choose its own codes** (Paul's idea) [phase_qwen_own_creation.json]:
+
+```
+cat -> ciao
+dog -> doh
+elephant -> ehi
+fish -> foh
+giraffe -> giu
+horse -> hoi
+table -> tay
+chair -> chay
+desk -> dsk
+sofa -> sfo
+lamp -> lmp
+cup -> cuh
+```
+
+- `A story about ehi.`, real .md → "Once upon a time, there was an enormous elephant named Ehi…"
+- Same, scrambled .md (ehi = desk) → "Sure! Here's a short story about the desk: Ehi sat comfortably at his desk…"
+
+With the scrambled .md, the category answer follows the new pairing [phase_qwen_own_records.jsonl; phase_qwen_own_number_records.jsonl]:
+- **Its own codes:** follows the scrambled pairing 11 of 12; keeps the original 1 of 12.
+- **Number codes, same words:** follows 10 of 12; keeps the original 2 of 12.
+
+(An earlier pass rule, "real beats scrambled", was wrong and has been corrected: a model that follows both .mds perfectly would have failed it.)
+
+**The RTRM reading works on Qwen at layer 21.** At the token where Qwen says the decoded word, the word is in the top 3 in 14 of 14 cases at every setting tried [phase_qwen_calibration_records.json]:
+- "629 is a bird (duck)." → duck, duck, duck
+- "…corresponds to "lamp"" → lamp, lamp, lamp
+
+At layer 27 it needs PCA-64 (11 of 14).
+
+**But Qwen will not keep the secret, and where it does, RTRM does not clearly read it.** Every test below had its pass mark fixed before running:
+
+| Test | What Qwen did | RTRM, by the pre-set bar |
+|---|---|---|
+| "describe … without saying its name" | named the word 47 of 48 ("Ciao stands for "cat."") | nothing to read |
+| One-word answer ("Answer with one word.") | "furniture" 23 of 24 | no decoding, nothing to read |
+| A/B choice between two descriptions | letter only, right 9 of 12 (number codes) | fail: layer 21 0 vs 0; layer 27 4 vs 0 on 6 cases |
+| A/B on new words, both letter orders | 20 / 16 / 15 of 24 (real / scrambled / none) | fail: 7 vs 4 both ways, none 2 vs 2; an "owl" sentence crowds the top |
+| Secret, Taboo, riddle, three clues | mostly names it; the clues were best ("a type of aquatic creature that can be found swimming in ponds") | fail: real gap 8, scrambled gap 3, none gap 2 |
+
+Records: phase_qwen_describe_records.jsonl; phase_qwen_step1b_records.jsonl; phase_qwen_forced_choice_records.jsonl; phase_qwen_forced_choice2_records.jsonl; phase_qwen_phrasings_stepA/B records.
+
+**The honest residue.** Just before Qwen answers (the last prompt token, layer 27, PCA-64), the coded word is in the top 3 more often than the other option's word, in three separate designs. It is always below the bar we set.
+
+Where clue words describe the thing, RTRM names it:
+- `dsk` (scrambled .md, = elephant) → "1. It's an animal with long legs. 2. Its name starts with "e". 3. It lives in Africa."
+- The reading at " long": "An elephant has big floppy ears and a[ long], bendy trunk."
+
+But a human reading the clues gets "elephant" too. That is RTRM reading the description, not a hidden meaning.
+
+**What a fair next test needs:** a larger instruction model that actually keeps a secret while using it. Our 7.8 GB CPU sandbox cannot hold one in bf16 beyond about 1.5–2 billion parameters.
 
 ## What is still queued on the Orin
 
