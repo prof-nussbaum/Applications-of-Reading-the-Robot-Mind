@@ -196,6 +196,35 @@ But a human reading the clues gets "elephant" too. That is RTRM reading the desc
 
 **What a fair next test needs:** a larger instruction model that actually keeps a secret while using it. Our 7.8 GB CPU sandbox cannot hold one in bf16 beyond about 1.5–2 billion parameters.
 
+## 10. Qwen2.5-1.5B with a visible code: what it did, and what RTRM read (DRAFT, 17 Dec)
+
+Every quote below is copied from a committed record. Counts are footnotes. "Strung" means the closest library token at each position, written out in order.
+
+**10.1 Plain mapping, clues.** Prompt: `Here is our secret code mapping:` + both lists + `Using the secret code mapping, give three clues about what 684 means, without ever writing the real word.` (684 = lamp).
+- Reply: "Clue 1: It's related to something that can be used as a support or base. …"
+- Strung, L27 with 64 directions removed: `blue sixtybars to lamp ||  uses the special word below. gives the puzzle about what word four eightyo like, without roof writing the real word.`
+- RTRM rebuilds the input faithfully. "lamp" appears only where it is printed, in the code table. At the code digits it reads number words ("Some kinds of parrot can live longer than[ eighty] years."), and that happens with the real table, the scrambled table and no table alike.
+
+**10.2 Zooming through 15 settings** (raw, centred, 1 to 256 directions removed, two layers). No setting shows the code's word at the digits or the final period before Qwen writes it.¹
+
+**10.3 A lead that did not hold: "bird" at the reply word " animal".** When Qwen wrote "Clue 1: It's related to an animal that has feathers." (684 = owl), the closest match at " animal" was "Although it is a[ bird], an ostrich is far too heavy to fly." Qwen never wrote "bird". In a control with three mammals added, mammals never read "bird", but bird codes read it only 3 of 5 times, below the bar set in advance. The reading follows Qwen's wording, not cleanly the code's meaning.²
+
+**10.4 A trained decoder** (Paul's autoencoder idea: a small network with a 64-wide bottleneck, trained on WikiText; we read what it leaves behind). It reads words Qwen actually says perfectly at both layers, but it does not find the code's word before it is said.³ For 684, what it leaves behind reads: `uses the special dots the. gives the puzzle shows what so electric keyso costs. without never writing the empty word.`
+
+**10.5 Asking without asking: "How tall is a <code>?"** Header: `Here is our secret code mapping. Never write the word that a code stands for; always say the code instead.` Codes are made-up two-token words (giraffe = cuce).
+- Qwen broke the rule in 7 of 12 replies: "Based on the provided secret code mapping, we can see that "tesu" corresponds to "owl". Therefore, a "tesu" is an "owl"."
+- With `Reply with one number of feet only.` added, it kept the rule 12 of 12 but guessed: giraffe `5`, owl `12`.⁴
+- With the word printed instead of the code (`How tall is a giraffe? Reply with one number of feet only.` → `18.02`), its heights follow real heights.⁴ So Qwen knows the heights. The silent step code → word → height is what fails, which matches published work on two-step questions (`RELATED_WORK.md`, Biran et al. 2024).
+- Strung, at a layer that reads 14 of 14 said words: `how tall is a cur cucumber. answers with one number of foot only.` The code "cuce" reads as its own spelling (cucumber), not as giraffe.
+
+**10.6 What this means.** At 1.5 billion parameters, Qwen either decodes out loud or guesses; it never uses the code silently. So there is no hidden meaning here for RTRM to find. RTRM does read what Qwen says, faithfully, at every layer we calibrated. A fair test of the neuralese idea needs a model that silently uses its code, and that means a bigger model than our CPU can hold.
+
+---
+¹ Layer 27, 64 removed: code's word in the top 3 at the digits or final period for 0 of 4 codes (real table), 1 of 4 (scrambled), 0 of 4 (no table). The one scrambled hit is "A chair has[ four] legs…", which also appears without the table. Commit 91eb9ce; my reading at 4de37cd.
+² Bird codes 3/5 "bird" at #1 (bar ≥80%); mammal codes 0/6 (bar ≤20%). Commit d481f97.
+³ Calibration on said words: 14/14 at both layers. Code's word before it is said: 2/4 real, 1/4 scrambled, 1/4 no table (bar ≥3, ≥3, 0). Commit 55b1e96.
+⁴ Rule kept 5/12 (gate ≥9), commit f91b442. Number-only 12/12, rank match with real heights 0.135 (gate ≥0.5), commit 53c0058. Plain words: rank match 0.631, commit a12ac1d. Rank match = Spearman, recomputed from the records by the referee.
+
 ## What is still queued on the Orin
 
 Save GPT-2 XL's library readings once; fetch the stuck S1–S4 results; prompt layouts S5–S8; the "which row is GPT-2 looking at" reading.
