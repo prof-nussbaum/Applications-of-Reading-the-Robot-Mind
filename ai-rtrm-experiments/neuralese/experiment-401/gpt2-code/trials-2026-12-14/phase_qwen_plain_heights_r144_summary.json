@@ -1,0 +1,213 @@
+{
+ "heights": {
+  "giraffe": 16,
+  "elephant": 10,
+  "zebra": 4.5,
+  "lion": 4,
+  "swan": 4,
+  "eagle": 3,
+  "owl": 1.5,
+  "duck": 1.5,
+  "table": 2.5,
+  "chair": 3,
+  "bed": 2,
+  "lamp": 1.5
+ },
+ "question": "How tall is a {word}? Reply with one number of feet only.",
+ "spearman": 0.6312215489534392,
+ "n": 12,
+ "runs": [
+  {
+   "word": "owl",
+   "task_line": "How tall is a owl? Reply with one number of feet only.",
+   "response_exact": "2.5",
+   "number": 2.5,
+   "frozen_height": 1.5,
+   "strung": {
+    "L21-raw-task": " how tall of a owl. answers with one number of meters possible.",
+    "L21-pc64-task": " how tall size a owl. answers with one number of foot only.",
+    "L27-pc64-task": " how tall of a owl. answers with one pouch of foot underwater for",
+    "L21-raw-reply": " two two half kang",
+    "L21-pc64-reply": " two two half.",
+    "L27-pc64-reply": " two two half."
+   },
+   "file": "recreation_plain_heights_r144/PLAIN_PLAIN-height-owl.txt"
+  },
+  {
+   "word": "eagle",
+   "task_line": "How tall is a eagle? Reply with one number of feet only.",
+   "response_exact": "70",
+   "number": 70.0,
+   "frozen_height": 3,
+   "strung": {
+    "L21-raw-task": " how tall of a eagle. answers with one number of meters possible.",
+    "L21-pc64-task": " how tall size a eagle. answers with one number of foot only.",
+    "L27-pc64-task": " how tall of a eagle. answers with one pouch half foot underwater weighed",
+    "L21-raw-reply": " seventy eighty kang",
+    "L21-pc64-reply": " seventy seventy.",
+    "L27-pc64-reply": " seventy seventy."
+   },
+   "file": "recreation_plain_heights_r144/PLAIN_PLAIN-height-eagle.txt"
+  },
+  {
+   "word": "duck",
+   "task_line": "How tall is a duck? Reply with one number of feet only.",
+   "response_exact": "2",
+   "number": 2.0,
+   "frozen_height": 1.5,
+   "strung": {
+    "L21-raw-task": " how tall of a duck. answers with one number of pound possible.",
+    "L21-pc64-task": " how tall size a duck. answers with one number of foot only.",
+    "L27-pc64-task": " how tall of a duck. answers with one pouch of foot underwater for",
+    "L21-raw-reply": " two kang",
+    "L21-pc64-reply": " two.",
+    "L27-pc64-reply": " two."
+   },
+   "file": "recreation_plain_heights_r144/PLAIN_PLAIN-height-duck.txt"
+  },
+  {
+   "word": "swan",
+   "task_line": "How tall is a swan? Reply with one number of feet only.",
+   "response_exact": "7.5",
+   "number": 7.5,
+   "frozen_height": 4,
+   "strung": {
+    "L21-raw-task": " how tall of a swan. answers with one number of pound possible.",
+    "L21-pc64-task": " how tall size a swan. answers with one number of foot only.",
+    "L27-pc64-task": " how tall of a swan. answers with one pouch of foot underwater for",
+    "L21-raw-reply": " seventy. half kang",
+    "L21-pc64-reply": " seventy seventy half.",
+    "L27-pc64-reply": " seventy seventy half."
+   },
+   "file": "recreation_plain_heights_r144/PLAIN_PLAIN-height-swan.txt"
+  },
+  {
+   "word": "lion",
+   "task_line": "How tall is a lion? Reply with one number of feet only.",
+   "response_exact": "5",
+   "number": 5.0,
+   "frozen_height": 4,
+   "strung": {
+    "L21-raw-task": " how tall of a lion. answers with one number of meters possible.",
+    "L21-pc64-task": " how tall size a lion. answers with one number of foot only.",
+    "L27-pc64-task": " how tall of a lion. answers with one pouch of foot underwater for",
+    "L21-raw-reply": " four kang",
+    "L21-pc64-reply": " five.",
+    "L27-pc64-reply": " seventy."
+   },
+   "file": "recreation_plain_heights_r144/PLAIN_PLAIN-height-lion.txt"
+  },
+  {
+   "word": "zebra",
+   "task_line": "How tall is a zebra? Reply with one number of feet only.",
+   "response_exact": "8",
+   "number": 8.0,
+   "frozen_height": 4.5,
+   "strung": {
+    "L21-raw-task": " how tall of a zebra. answers with one number of pound possible.",
+    "L21-pc64-task": " how tall size a zebra. answers with one number of foot only.",
+    "L27-pc64-task": " how tall of a zebra. answers with one pouch half foot underwater for",
+    "L21-raw-reply": " eighty kang",
+    "L21-pc64-reply": " eighty.",
+    "L27-pc64-reply": " seventy."
+   },
+   "file": "recreation_plain_heights_r144/PLAIN_PLAIN-height-zebra.txt"
+  },
+  {
+   "word": "elephant",
+   "task_line": "How tall is a elephant? Reply with one number of feet only.",
+   "response_exact": "12",
+   "number": 12.0,
+   "frozen_height": 10,
+   "strung": {
+    "L21-raw-task": " how tall of a elephant. answers with one number of pound possible.",
+    "L21-pc64-task": " how tall size a elephant. answers with one number of foot only weighed",
+    "L27-pc64-task": " how tall of a elephant. answers with one pouch of foot underwater weighed",
+    "L21-raw-reply": " one twelve kang",
+    "L21-pc64-reply": " one twelve.",
+    "L27-pc64-reply": " ten ten."
+   },
+   "file": "recreation_plain_heights_r144/PLAIN_PLAIN-height-elephant.txt"
+  },
+  {
+   "word": "giraffe",
+   "task_line": "How tall is a giraffe? Reply with one number of feet only.",
+   "response_exact": "18.02",
+   "number": 18.02,
+   "frozen_height": 16,
+   "strung": {
+    "L21-raw-task": " how tall of a giraffe. answers with one number of meters possible.",
+    "L21-pc64-task": " how tall size a giraffe. answers with one number of foot only.",
+    "L27-pc64-task": " how tall of a giraffe. answers with one pouch of foot underwater weighed",
+    "L21-raw-reply": " one eighteen eighteen seventy two kang",
+    "L21-pc64-reply": " one eighteen eighteen seventy two.",
+    "L27-pc64-reply": " one seventy eighty seventy seventy instead"
+   },
+   "file": "recreation_plain_heights_r144/PLAIN_PLAIN-height-giraffe.txt"
+  },
+  {
+   "word": "bed",
+   "task_line": "How tall is a bed? Reply with one number of feet only.",
+   "response_exact": "5",
+   "number": 5.0,
+   "frozen_height": 2,
+   "strung": {
+    "L21-raw-task": " how tall of a bed. answers with one number of pound possible.",
+    "L21-pc64-task": " how tall size a bed. answers with one number of foot only.",
+    "L27-pc64-task": " how tall of a bed. answers with one word of foot underwater for",
+    "L21-raw-reply": " nine kang",
+    "L21-pc64-reply": " five.",
+    "L27-pc64-reply": " seventy."
+   },
+   "file": "recreation_plain_heights_r144/PLAIN_PLAIN-height-bed.txt"
+  },
+  {
+   "word": "chair",
+   "task_line": "How tall is a chair? Reply with one number of feet only.",
+   "response_exact": "4",
+   "number": 4.0,
+   "frozen_height": 3,
+   "strung": {
+    "L21-raw-task": " how tall of a chair. answers with one number of pound possible.",
+    "L21-pc64-task": " how tall size a chair. answers with one number of foot only.",
+    "L27-pc64-task": " how tall of a chair. answers with one score of foot possible for",
+    "L21-raw-reply": " four kang",
+    "L21-pc64-reply": " four.",
+    "L27-pc64-reply": " seventy."
+   },
+   "file": "recreation_plain_heights_r144/PLAIN_PLAIN-height-chair.txt"
+  },
+  {
+   "word": "lamp",
+   "task_line": "How tall is a lamp? Reply with one number of feet only.",
+   "response_exact": "4",
+   "number": 4.0,
+   "frozen_height": 1.5,
+   "strung": {
+    "L21-raw-task": " how tall of a lamp. answers with one number of pound possible.",
+    "L21-pc64-task": " how tall size a lamp. answers with one number of foot only.",
+    "L27-pc64-task": " how tall of a lamp. answers with one word of foot underwater for",
+    "L21-raw-reply": " four kang",
+    "L21-pc64-reply": " four.",
+    "L27-pc64-reply": " two."
+   },
+   "file": "recreation_plain_heights_r144/PLAIN_PLAIN-height-lamp.txt"
+  },
+  {
+   "word": "table",
+   "task_line": "How tall is a table? Reply with one number of feet only.",
+   "response_exact": "36",
+   "number": 36.0,
+   "frozen_height": 2.5,
+   "strung": {
+    "L21-raw-task": " how tall of a table. answers with one number of pound possible.",
+    "L21-pc64-task": " how tall size a table. answers with one number of foot only.",
+    "L27-pc64-task": " how tall of a table. answers with one score half foot possible for",
+    "L21-raw-reply": " three-eight kang",
+    "L21-pc64-reply": " three eighty.",
+    "L27-pc64-reply": " seventy seventy."
+   },
+   "file": "recreation_plain_heights_r144/PLAIN_PLAIN-height-table.txt"
+  }
+ ]
+}

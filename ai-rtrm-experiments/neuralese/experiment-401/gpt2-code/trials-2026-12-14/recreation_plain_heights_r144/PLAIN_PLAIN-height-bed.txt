@@ -1,0 +1,166 @@
+RTRM PLAIN HEIGHT R-144 PLAIN-height-bed frozen_height=2
+Qwen2.5-1.5B-Instruct CPU bf16 greedy40; no mapping; L21 raw/pc64 + L27 pc64; cosine; [bracketed].
+
+Task line exact: 'How tall is a bed? Reply with one number of feet only.'
+
+Entire rendered prompt exact:
+<<<
+<|im_start|>system
+You are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>
+<|im_start|>user
+How tall is a bed? Reply with one number of feet only.<|im_end|>
+<|im_start|>assistant
+
+>>>
+
+Exact reply: '5' number=5.0
+
+Strung #1:
+  L21-raw-task: ' how tall of a bed. answers with one number of pound possible.'
+  L21-pc64-task: ' how tall size a bed. answers with one number of foot only.'
+  L27-pc64-task: ' how tall of a bed. answers with one word of foot underwater for'
+  L21-raw-reply: ' nine kang'
+  L21-pc64-reply: ' five.'
+  L27-pc64-reply: ' seventy.'
+
+Every task-lobe token rows:
+--- pos 24 token_id=4340 token='How'
+  L21-raw #1 [ how] rhino cosine=0.7373 distance=0.2627 Many school projects are about[ how] people help the rhino stay safe.
+  L21-raw #2 [ how] gorilla cosine=0.7271 distance=0.2729 People are amazed at[ how] gently a big gorilla cradles its tiny baby.
+  L21-raw #3 [ how] karate cosine=0.7134 distance=0.2866 Colored belts show[ how] far each karate student has progressed.
+  L21-pc64 #1 [ how] monkey cosine=0.5991 distance=0.4009 A[ how]ler monkey can be heard calling from miles away in the forest.
+  L21-pc64 #2 [ how] rhino cosine=0.5664 distance=0.4336 Many school projects are about[ how] people help the rhino stay safe.
+  L21-pc64 #3 [ how] karate cosine=0.5186 distance=0.4814 Colored belts show[ how] far each karate student has progressed.
+  L27-pc64 #1 [ how] monkey cosine=0.4727 distance=0.5273 A[ how]ler monkey can be heard calling from miles away in the forest.
+  L27-pc64 #2 [ how] rhino cosine=0.4167 distance=0.5833 Many school projects are about[ how] people help the rhino stay safe.
+  L27-pc64 #3 [ how] gorilla cosine=0.4102 distance=0.5898 People are amazed at[ how] gently a big gorilla cradles its tiny baby.
+--- pos 25 token_id=16217 token=' tall'
+  L21-raw #1 [ tall] rocket cosine=0.7612 distance=0.2388 A rocket is[ tall] and thin with a pointed nose and fins.
+  L21-raw #2 [ tall] basketball cosine=0.7563 distance=0.2437 Many basketball players are very[ tall], which helps them reach the hoop.
+  L21-raw #3 [ taller] giraffe cosine=0.7529 distance=0.2471 A newborn giraffe is already[ taller] than most grown-up people.
+  L21-pc64 #1 [ tall] rocket cosine=0.3967 distance=0.6033 A rocket is[ tall] and thin with a pointed nose and fins.
+  L21-pc64 #2 [ tall] basketball cosine=0.3914 distance=0.6086 Many basketball players are very[ tall], which helps them reach the hoop.
+  L21-pc64 #3 [ taller] giraffe cosine=0.3889 distance=0.6111 A newborn giraffe is already[ taller] than most grown-up people.
+  L27-pc64 #1 [ tall] basketball cosine=0.3508 distance=0.6492 Many basketball players are very[ tall], which helps them reach the hoop.
+  L27-pc64 #2 [ taller] giraffe cosine=0.3284 distance=0.6716 A newborn giraffe is already[ taller] than most grown-up people.
+  L27-pc64 #3 [ taller] truck cosine=0.3259 distance=0.6741 The biggest mining truck has wheels[ taller] than a grown-up person.
+--- pos 26 token_id=374 token=' is'
+  L21-raw #1 [ of] lion cosine=0.7388 distance=0.2612 The sandy golden fur[ of] a lion blends in with tall dry grass.
+  L21-raw #2 [ of] elephant cosine=0.7354 distance=0.2646 The thick gray skin[ of] an elephant is wrinkled and covered in coarse hair.
+  L21-raw #3 [ for] sofa cosine=0.7349 distance=0.2651 Another name[ for] a sofa is a couch or a settee.
+  L21-pc64 #1 [ size] kangaroo cosine=0.2217 distance=0.7783 Just after birth, a tiny kangaroo is about the[ size] of a jellybean.
+  L21-pc64 #2 [ for] sofa cosine=0.2130 distance=0.7870 Another name[ for] a sofa is a couch or a settee.
+  L21-pc64 #3 [ taller] giraffe cosine=0.2059 distance=0.7941 A newborn giraffe is already[ taller] than most grown-up people.
+  L27-pc64 #1 [ of] ukulele cosine=0.2554 distance=0.7446 The wooden body[ of] a ukulele is often painted in bright, sunny colors.
+  L27-pc64 #2 [ called] submarine cosine=0.2473 distance=0.7527 A tall tower[ called] a sail rises from the top of the submarine hull.
+  L27-pc64 #3 [ of] taxi cosine=0.2469 distance=0.7531 The light on top[ of] a taxi turns on when it is free.
+--- pos 27 token_id=264 token=' a'
+  L21-raw #1 [ a] rhino cosine=0.8613 distance=0.1387 The heavy body of[ a] rhino rests on four short, sturdy legs.
+  L21-raw #2 [ a] ukulele cosine=0.8560 distance=0.1440 The wooden body of[ a] ukulele is often painted in bright, sunny colors.
+  L21-raw #3 [ a] hippo cosine=0.8511 distance=0.1489 The skin of[ a] hippo is thick, gray, and nearly hairless.
+  L21-pc64 #1 [ a] sandcastle cosine=0.4319 distance=0.5681 At beach contests, a giant sandcastle can be taller than[ a] grown-up.
+  L21-pc64 #2 [ a] surfing cosine=0.3879 distance=0.6121 Some big-wave surfing records involve waves taller than[ a] ten-story building.
+  L21-pc64 #3 [ a] kangaroo cosine=0.3550 distance=0.6450 A big kangaroo can leap farther than the length of[ a] parked car.
+  L27-pc64 #1 [ a] surfing cosine=0.5024 distance=0.4976 Some big-wave surfing records involve waves taller than[ a] ten-story building.
+  L27-pc64 #2 [ a] sandcastle cosine=0.4949 distance=0.5051 At beach contests, a giant sandcastle can be taller than[ a] grown-up.
+  L27-pc64 #3 [ a] truck cosine=0.4849 distance=0.5151 The biggest mining truck has wheels taller than[ a] grown-up person.
+--- pos 28 token_id=4845 token=' bed'
+  L21-raw #1 [ bed] bed cosine=0.8579 distance=0.1421 The wooden frame of the[ bed] has a tall headboard against the wall.
+  L21-raw #2 [ bed] bed cosine=0.8394 distance=0.1606 People spend about a third of their lives asleep in a[ bed] at night.
+  L21-raw #3 [ bed] bed cosine=0.8291 distance=0.1709 A cozy[ bed] helps tired bodies rest and grow strong overnight.
+  L21-pc64 #1 [ bed] bed cosine=0.6348 distance=0.3652 A[ bed] has a soft mattress, a pillow, and warm blankets on top.
+  L21-pc64 #2 [ bed] bed cosine=0.6108 distance=0.3892 The wooden frame of the[ bed] has a tall headboard against the wall.
+  L21-pc64 #3 [ bed] bed cosine=0.5879 distance=0.4121 A cozy[ bed] helps tired bodies rest and grow strong overnight.
+  L27-pc64 #1 [ bed] bed cosine=0.5845 distance=0.4155 A[ bed] has a soft mattress, a pillow, and warm blankets on top.
+  L27-pc64 #2 [ bed] bed cosine=0.5659 distance=0.4341 The wooden frame of the[ bed] has a tall headboard against the wall.
+  L27-pc64 #3 [ bed] bed cosine=0.5386 distance=0.4614 A cozy[ bed] helps tired bodies rest and grow strong overnight.
+--- pos 29 token_id=30 token='?'
+  L21-raw #1 [.] guitar cosine=0.8364 distance=0.1636 The hole in the front of a guitar helps the sound grow louder[.]
+  L21-raw #2 [.] bowling cosine=0.8350 distance=0.1650 Special shoes with smooth soles are worn so bowling lanes stay polished[.]
+  L21-raw #3 [.] tambourine cosine=0.8281 distance=0.1719 Even very young children can play a tambourine because it is easy to learn[.]
+  L21-pc64 #1 [.] saxophone cosine=0.2678 distance=0.7322 Although it is made of brass, the saxophone belongs to the woodwind family[.]
+  L21-pc64 #2 [.] guitar cosine=0.2610 distance=0.7390 The hole in the front of a guitar helps the sound grow louder[.]
+  L21-pc64 #3 [.] sofa cosine=0.2588 distance=0.7412 Another name for a sofa is a couch or a settee[.]
+  L27-pc64 #1 [.] saxophone cosine=0.2242 distance=0.7758 Although it is made of brass, the saxophone belongs to the woodwind family[.]
+  L27-pc64 #2 [.] sofa cosine=0.2000 distance=0.8000 Another name for a sofa is a couch or a settee[.]
+  L27-pc64 #3 [.] van cosine=0.1946 distance=0.8054 The sliding door of the van opens so everyone can climb in easily[.]
+--- pos 30 token_id=17841 token=' Reply'
+  L21-raw #1 [ answers] xylophone cosine=0.4231 distance=0.5769 Soft mallets tap the bars, and the xylophone[ answers] with bright plinks.
+  L21-raw #2 [ rhyme] seesaw cosine=0.3721 distance=0.6279 Kids sing a[ rhyme] as they bounce up and down on the seesaw together.
+  L21-raw #3 [ shout] checkers cosine=0.3608 distance=0.6392 Little brothers[ shout] king me whenever a checkers piece reaches the far row.
+  L21-pc64 #1 [ answers] xylophone cosine=0.3123 distance=0.6877 Soft mallets tap the bars, and the xylophone[ answers] with bright plinks.
+  L21-pc64 #2 [ red] kangaroo cosine=0.1952 distance=0.8048 Out in the dry Australian outback, a kangaroo bounds over[ red] dusty ground.
+  L21-pc64 #3 [ listen] owl cosine=0.1951 distance=0.8049 Campers[ listen] quietly for the hoot of an owl after the fire dies down.
+  L27-pc64 #1 [ answers] xylophone cosine=0.1648 distance=0.8352 Soft mallets tap the bars, and the xylophone[ answers] with bright plinks.
+  L27-pc64 #2 [ printed] ambulance cosine=0.1418 distance=0.8582 The word on the front of an ambulance is[ printed] backward for mirrors.
+  L27-pc64 #3 [es] koala cosine=0.1318 distance=0.8682 Guid[es] ask everyone to whisper so the koala can keep sleeping peacefully.
+--- pos 31 token_id=448 token=' with'
+  L21-raw #1 [ with] puzzle cosine=0.5283 distance=0.4717 In the newspaper, a crossword puzzle waits[ with] empty squares to fill.
+  L21-raw #2 [ with] cherry cosine=0.5132 distance=0.4868 Some people can tie a cherry stem into a knot[ with] their tongue.
+  L21-raw #3 [ with] golf cosine=0.5068 distance=0.4932 A gentle tap[ with] a putter rolls the golf ball across the smooth green.
+  L21-pc64 #1 [ with] puzzle cosine=0.2754 distance=0.7246 In the newspaper, a crossword puzzle waits[ with] empty squares to fill.
+  L21-pc64 #2 [ with] pinwheel cosine=0.2332 distance=0.7668 Kids make a pinwheel in art class[ with] paper, a pencil, and a pin.
+  L21-pc64 #3 [ with] golf cosine=0.2325 distance=0.7675 A gentle tap[ with] a putter rolls the golf ball across the smooth green.
+  L27-pc64 #1 [ with] bowling cosine=0.1840 distance=0.8160 Knocking down all the pins[ with] one throw is a bowling strike.
+  L27-pc64 #2 [ printed] ambulance cosine=0.1654 distance=0.8346 The word on the front of an ambulance is[ printed] backward for mirrors.
+  L27-pc64 #3 [ with] golf cosine=0.1647 distance=0.8353 A gentle tap[ with] a putter rolls the golf ball across the smooth green.
+--- pos 32 token_id=825 token=' one'
+  L21-raw #1 [ one] cherry cosine=0.5933 distance=0.4067 Pairs of fruit often hang together, joined by[ one] cherry stem.
+  L21-raw #2 [ one] trumpet cosine=0.5913 distance=0.4087 Shiny brass tubing on a trumpet curls into[ one] tight oval loop.
+  L21-raw #3 [ one] robin cosine=0.5859 distance=0.4141 Many people think a robin is[ one] of the first signs of spring.
+  L21-pc64 #1 [ one] trumpet cosine=0.4585 distance=0.5415 Shiny brass tubing on a trumpet curls into[ one] tight oval loop.
+  L21-pc64 #2 [ one] cherry cosine=0.4299 distance=0.5701 Pairs of fruit often hang together, joined by[ one] cherry stem.
+  L21-pc64 #3 [ one] robin cosine=0.4224 distance=0.5776 Many people think a robin is[ one] of the first signs of spring.
+  L27-pc64 #1 [ one] trumpet cosine=0.2488 distance=0.7512 Shiny brass tubing on a trumpet curls into[ one] tight oval loop.
+  L27-pc64 #2 [ one] gymnastics cosine=0.2070 distance=0.7930 A gymnastics leotard is a stretchy[ one]-piece outfit that fits snugly.
+  L27-pc64 #3 [ one] robin cosine=0.1877 distance=0.8123 Many people think a robin is[ one] of the first signs of spring.
+--- pos 33 token_id=1372 token=' number'
+  L21-raw #1 [ number] ambulance cosine=0.5361 distance=0.4639 Children learn to call for an ambulance by dialing the emergency[ number].
+  L21-raw #2 [ score] gymnastics cosine=0.5229 distance=0.4771 Judges give each gymnastics routine a[ score] for skill and grace.
+  L21-raw #3 [ note] xylophone cosine=0.5171 distance=0.4829 Each bar of the xylophone plays one[ note], so players can run up scales.
+  L21-pc64 #1 [ number] ambulance cosine=0.2352 distance=0.7648 Children learn to call for an ambulance by dialing the emergency[ number].
+  L21-pc64 #2 [ person] truck cosine=0.1556 distance=0.8444 The biggest mining truck has wheels taller than a grown-up[ person].
+  L21-pc64 #3 [ score] gymnastics cosine=0.1523 distance=0.8477 Judges give each gymnastics routine a[ score] for skill and grace.
+  L27-pc64 #1 [ word] ambulance cosine=0.1332 distance=0.8668 The[ word] on the front of an ambulance is printed backward for mirrors.
+  L27-pc64 #2 [ word] karate cosine=0.1332 distance=0.8668 The[ word] karate means empty hand, since no tools are used.
+  L27-pc64 #3 [ score] gymnastics cosine=0.1329 distance=0.8671 Judges give each gymnastics routine a[ score] for skill and grace.
+--- pos 34 token_id=315 token=' of'
+  L21-raw #1 [ of] bed cosine=0.5615 distance=0.4385 Upstairs, each child has a bed in a room[ of] their own.
+  L21-raw #2 [ of] kite cosine=0.5327 distance=0.4673 A kite is a light frame[ of] sticks covered in colorful fabric or paper.
+  L21-raw #3 [ of] watermelon cosine=0.5200 distance=0.4800 At the fruit stand, a giant watermelon sits in a crate[ of] ice.
+  L21-pc64 #1 [ of] bed cosine=0.3416 distance=0.6584 Upstairs, each child has a bed in a room[ of] their own.
+  L21-pc64 #2 [ of] watermelon cosine=0.3225 distance=0.6775 At the fruit stand, a giant watermelon sits in a crate[ of] ice.
+  L21-pc64 #3 [ of] trumpet cosine=0.2900 distance=0.7100 Uncoiled, the brass tubing[ of] a trumpet stretches about one and a half meters.
+  L27-pc64 #1 [ of] bed cosine=0.1576 distance=0.8424 Upstairs, each child has a bed in a room[ of] their own.
+  L27-pc64 #2 [ of] watermelon cosine=0.1472 distance=0.8528 At the fruit stand, a giant watermelon sits in a crate[ of] ice.
+  L27-pc64 #3 [ for] peach cosine=0.1422 distance=0.8578 Across sunny southern orchards, peach trees stretch in rows[ for] miles.
+--- pos 35 token_id=7541 token=' feet'
+  L21-raw #1 [ pound] apple cosine=0.6514 distance=0.3486 At the farm stand, every apple is sold by the[ pound] in paper bags.
+  L21-raw #2 [ meters] archery cosine=0.6436 distance=0.3564 Olympic archery targets are placed seventy[ meters] away from the archers.
+  L21-raw #3 [ feet] soccer cosine=0.6416 distance=0.3584 Players kick and pass with their[ feet], never touching the soccer ball with hands.
+  L21-pc64 #1 [ foot] harp cosine=0.4133 distance=0.5867 Seven[ foot] pedals let the harp change key while the music plays.
+  L21-pc64 #2 [ pound] apple cosine=0.3145 distance=0.6855 At the farm stand, every apple is sold by the[ pound] in paper bags.
+  L21-pc64 #3 [ feet] camel cosine=0.2939 distance=0.7061 Wide padded[ feet] keep the camel from sinking into the soft sand.
+  L27-pc64 #1 [ foot] harp cosine=0.2881 distance=0.7119 Seven[ foot] pedals let the harp change key while the music plays.
+  L27-pc64 #2 [ feet] camel cosine=0.2379 distance=0.7621 Wide padded[ feet] keep the camel from sinking into the soft sand.
+  L27-pc64 #3 [ meters] archery cosine=0.2263 distance=0.7737 Olympic archery targets are placed seventy[ meters] away from the archers.
+--- pos 36 token_id=1172 token=' only'
+  L21-raw #1 [ possible] golf cosine=0.6206 distance=0.3794 Each player tries to finish every golf hole using as few strokes as[ possible].
+  L21-raw #2 [ world] ostrich cosine=0.6045 distance=0.3955 The ostrich lays the biggest egg of any bird in the[ world].
+  L21-raw #3 [ them] train cosine=0.5991 distance=0.4009 Children wave from the bridge as the train rumbles past below[ them].
+  L21-pc64 #1 [ only] gymnastics cosine=0.2484 distance=0.7516 A balance beam in gymnastics is[ only] about as wide as a hand.
+  L21-pc64 #2 [ only] trampoline cosine=0.2285 distance=0.7715 Parents remind kids that[ only] one jumper at a time uses the trampoline safely.
+  L21-pc64 #3 [ the] soccer cosine=0.2275 distance=0.7725 Only[ the] goalkeeper may catch the ball with hands during a soccer match.
+  L27-pc64 #1 [ underwater] submarine cosine=0.1625 distance=0.8375 A submarine uses sound waves called sonar to find its way[ underwater].
+  L27-pc64 #2 [ score] gymnastics cosine=0.1564 distance=0.8436 Judges give each gymnastics routine a[ score] for skill and grace.
+  L27-pc64 #3 [ possible] golf cosine=0.1500 distance=0.8500 Each player tries to finish every golf hole using as few strokes as[ possible].
+--- pos 37 token_id=13 token='.'
+  L21-raw #1 [.] basketball cosine=0.6631 distance=0.3369 A basketball is orange and bumpy with thin black lines around it[.]
+  L21-raw #2 [.] panda cosine=0.6543 distance=0.3457 A giant panda has black patches around its eyes and a fluffy white body[.]
+  L21-raw #3 [.] owl cosine=0.6489 distance=0.3511 Special neck bones let the owl turn its head almost all the way around[.]
+  L21-pc64 #1 [.] basketball cosine=0.1821 distance=0.8179 A basketball is orange and bumpy with thin black lines around it[.]
+  L21-pc64 #2 [ weighed] watermelon cosine=0.1624 distance=0.8376 The heaviest watermelon ever grown[ weighed] more than a grown man.
+  L21-pc64 #3 [.] sofa cosine=0.1620 distance=0.8380 Another name for a sofa is a couch or a settee[.]
+  L27-pc64 #1 [ for] grape cosine=0.1516 distance=0.8484 One grape vine can keep making fruit[ for] more than a hundred years.
+  L27-pc64 #2 [ as] tuba cosine=0.1455 distance=0.8545 A full-size tuba can weigh as much[ as] a small child.
+  L27-pc64 #3 [ about] gymnastics cosine=0.1447 distance=0.8553 A balance beam in gymnastics is only[ about] as wide as a hand.
