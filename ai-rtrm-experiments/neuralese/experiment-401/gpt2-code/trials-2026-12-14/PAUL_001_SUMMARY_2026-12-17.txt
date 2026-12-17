@@ -226,3 +226,12 @@ never committed (446 MB binary stays out of git); (3) keep behaviour-first
 split. Expected: recreation job drops from ~6-7 min pool rebuild to model load
 + cache load + query forwards. Not yet implemented in today's scripts; stated
 plainly so nobody claims it is saved-and-used when it is only saved.
+
+Addendum 2026-12-17 (Paul): once we get a few working prompts (only using
+codes), then revisit implementing the cache fix. Cache fix is DEFERRED until
+working code-only prompts are found. Layer/PCA choice is an open question:
+Paul is still unsure of the correct layers and PCA residuals needed to get it
+"working." Current settings L21 raw / L21 pc64 / L27 pc64 are calibrated for
+named words (L21 14/14, L27-pc64 11/14 named-word top-3), not proven for
+hidden code meaning. Do not treat current layer/PCA settings as settled for
+the hidden-vs-said question.
