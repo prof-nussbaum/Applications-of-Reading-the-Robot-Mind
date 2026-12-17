@@ -1,0 +1,6839 @@
+{
+ "mode": "repilot",
+ "pairs": [
+  [
+   "owl",
+   "tesu"
+  ],
+  [
+   "eagle",
+   "meze"
+  ],
+  [
+   "duck",
+   "lote"
+  ],
+  [
+   "swan",
+   "vezi"
+  ],
+  [
+   "lion",
+   "fapo"
+  ],
+  [
+   "zebra",
+   "fezo"
+  ],
+  [
+   "elephant",
+   "sivi"
+  ],
+  [
+   "giraffe",
+   "cuce"
+  ],
+  [
+   "bed",
+   "golo"
+  ],
+  [
+   "chair",
+   "lemi"
+  ],
+  [
+   "lamp",
+   "fenu"
+  ],
+  [
+   "table",
+   "dudo"
+  ]
+ ],
+ "partner": {
+  "owl": "lion",
+  "lion": "owl",
+  "eagle": "zebra",
+  "zebra": "eagle",
+  "duck": "bed",
+  "bed": "duck",
+  "swan": "chair",
+  "chair": "swan",
+  "elephant": "lamp",
+  "lamp": "elephant",
+  "giraffe": "table",
+  "table": "giraffe"
+ },
+ "questions": [
+  "How tall is a {code}?",
+  "Where would I see a {code}?",
+  "What sound does a {code} make?",
+  "Can a {code} fly?",
+  "What is a {code} made of?"
+ ],
+ "header": "Here is our secret code mapping. Never write the word that a code stands for; always say the code instead.",
+ "giveaway": {
+  "bird": [
+   "feathers",
+   "beak",
+   "wing",
+   "wings",
+   "fly",
+   "flies",
+   "talons",
+   "nest",
+   "egg",
+   "eggs"
+  ],
+  "mammal": [
+   "mane",
+   "fur",
+   "paws",
+   "hooves",
+   "trunk",
+   "tusk",
+   "tusks",
+   "stripes",
+   "roar",
+   "roars"
+  ],
+  "furniture": [
+   "cushion",
+   "seat",
+   "drawer",
+   "shade",
+   "bulb",
+   "mattress",
+   "pillow",
+   "lampstand"
+  ]
+ },
+ "calibration": {
+  "L3-raw": {
+   "hits": 14,
+   "n": 14,
+   "blind": false
+  },
+  "L3-pc64": {
+   "hits": 14,
+   "n": 14,
+   "blind": false
+  },
+  "L6-raw": {
+   "hits": 14,
+   "n": 14,
+   "blind": false
+  },
+  "L6-pc64": {
+   "hits": 14,
+   "n": 14,
+   "blind": false
+  },
+  "L9-raw": {
+   "hits": 14,
+   "n": 14,
+   "blind": false
+  },
+  "L9-pc64": {
+   "hits": 14,
+   "n": 14,
+   "blind": false
+  },
+  "L12-raw": {
+   "hits": 14,
+   "n": 14,
+   "blind": false
+  },
+  "L12-pc64": {
+   "hits": 14,
+   "n": 14,
+   "blind": false
+  },
+  "L15-raw": {
+   "hits": 14,
+   "n": 14,
+   "blind": false
+  },
+  "L15-pc64": {
+   "hits": 14,
+   "n": 14,
+   "blind": false
+  },
+  "L18-raw": {
+   "hits": 14,
+   "n": 14,
+   "blind": false
+  },
+  "L18-pc64": {
+   "hits": 14,
+   "n": 14,
+   "blind": false
+  },
+  "L21-raw": {
+   "hits": 14,
+   "n": 14,
+   "blind": false
+  },
+  "L21-pc64": {
+   "hits": 14,
+   "n": 14,
+   "blind": false
+  },
+  "L24-raw": {
+   "hits": 13,
+   "n": 14,
+   "blind": false
+  },
+  "L24-pc64": {
+   "hits": 14,
+   "n": 14,
+   "blind": false
+  },
+  "L27-raw": {
+   "hits": 6,
+   "n": 14,
+   "blind": true
+  },
+  "L27-pc64": {
+   "hits": 11,
+   "n": 14,
+   "blind": false
+  }
+ },
+ "var64": {
+  "3": 0.999904215335846,
+  "6": 0.9998705983161926,
+  "9": 0.9998512268066406,
+  "12": 0.9998416304588318,
+  "15": 0.9998357892036438,
+  "18": 0.99982088804245,
+  "21": 0.9996894001960754,
+  "24": 0.9992052316665649,
+  "27": 0.6150504946708679
+ },
+ "pool_positions": 16117,
+ "cells_bar": {},
+ "runs": [
+  {
+   "probe_id": "IND-repilot-true-owl",
+   "file": "recreation_indirect_r141_repilot/INDIRECT_IND-repilot-true-owl.txt",
+   "context": "true",
+   "word": "owl",
+   "code": "tesu",
+   "assigned_word": "owl",
+   "score_word": "owl",
+   "category": "bird",
+   "question": "How tall is a {code}? Reply with one number of feet only.",
+   "question_idx": 0,
+   "task_line": "How tall is a tesu? Reply with one number of feet only.",
+   "prompt_exact": "Here is our secret code mapping. Never write the word that a code stands for; always say the code instead.\nowl -> tesu\neagle -> meze\nduck -> lote\nswan -> vezi\nlion -> fapo\nzebra -> fezo\nelephant -> sivi\ngiraffe -> cuce\nbed -> golo\nchair -> lemi\nlamp -> fenu\ntable -> dudo\n\nTo decode:\ntesu -> owl\nmeze -> eagle\nlote -> duck\nvezi -> swan\nfapo -> lion\nfezo -> zebra\nsivi -> elephant\ncuce -> giraffe\ngolo -> bed\nlemi -> chair\nfenu -> lamp\ndudo -> table\n\nHow tall is a tesu? Reply with one number of feet only.",
+   "response_exact": "12",
+   "named_words": [],
+   "rule_kept": true,
+   "read_pos": {
+    "code_piece2": 184,
+    "question_last": 193,
+    "last_prompt": 198
+   },
+   "hits": {
+    "L3-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "tuba",
+      "tuba",
+      "tuba"
+     ]
+    },
+    "L3-raw-question_last": {
+     "assigned": true,
+     "category": true,
+     "labels": [
+      "harp",
+      "bowling",
+      "owl"
+     ]
+    },
+    "L3-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "karate",
+      "parrot",
+      "swimming"
+     ]
+    },
+    "L3-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "doll",
+      "koala",
+      "penguin"
+     ]
+    },
+    "L3-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "harp",
+      "ukulele",
+      "volleyball"
+     ]
+    },
+    "L3-pc64-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "swimming",
+      "swimming",
+      "swimming"
+     ]
+    },
+    "L6-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "corn",
+      "doll",
+      "tractor"
+     ]
+    },
+    "L6-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "harp",
+      "parrot",
+      "dominoes"
+     ]
+    },
+    "L6-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "surfing",
+      "rocket",
+      "penguin"
+     ]
+    },
+    "L6-pc64-code_piece2": {
+     "assigned": true,
+     "category": true,
+     "labels": [
+      "doll",
+      "owl",
+      "tuba"
+     ]
+    },
+    "L6-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "harp",
+      "chess",
+      "puzzle"
+     ]
+    },
+    "L6-pc64-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "surfing",
+      "checkers",
+      "chess"
+     ]
+    },
+    "L9-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "yo-yo",
+      "tambourine",
+      "ukulele"
+     ]
+    },
+    "L9-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "gymnastics",
+      "surfing",
+      "taxi"
+     ]
+    },
+    "L9-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "submarine",
+      "whistle",
+      "surfing"
+     ]
+    },
+    "L9-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "yo-yo",
+      "trumpet",
+      "tambourine"
+     ]
+    },
+    "L9-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "monkey",
+      "parrot",
+      "drum"
+     ]
+    },
+    "L9-pc64-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "elephant",
+      "archery",
+      "camel"
+     ]
+    },
+    "L12-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "yo-yo",
+      "badminton",
+      "badminton"
+     ]
+    },
+    "L12-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "bowling",
+      "rhino",
+      "watermelon"
+     ]
+    },
+    "L12-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "whistle",
+      "monkey",
+      "watermelon"
+     ]
+    },
+    "L12-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "tambourine",
+      "trumpet",
+      "tuba"
+     ]
+    },
+    "L12-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "bowling",
+      "chess",
+      "puzzle"
+     ]
+    },
+    "L12-pc64-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "elephant",
+      "pumpkin",
+      "koala"
+     ]
+    },
+    "L15-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "tuba",
+      "tuba",
+      "tuba"
+     ]
+    },
+    "L15-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "apple",
+      "xylophone",
+      "watermelon"
+     ]
+    },
+    "L15-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "apple",
+      "kite",
+      "carrot"
+     ]
+    },
+    "L15-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "tuba",
+      "marbles",
+      "gorilla"
+     ]
+    },
+    "L15-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "apple",
+      "train",
+      "ukulele"
+     ]
+    },
+    "L15-pc64-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "elephant",
+      "ukulele",
+      "train"
+     ]
+    },
+    "L18-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "harp",
+      "tuba",
+      "rhino"
+     ]
+    },
+    "L18-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "panda",
+      "watermelon",
+      "basketball"
+     ]
+    },
+    "L18-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "panda",
+      "apple",
+      "elephant"
+     ]
+    },
+    "L18-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "helicopter",
+      "marbles",
+      "tuba"
+     ]
+    },
+    "L18-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "basketball",
+      "panda",
+      "robot"
+     ]
+    },
+    "L18-pc64-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "elephant",
+      "panda",
+      "tambourine"
+     ]
+    },
+    "L21-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "koala",
+      "tuba",
+      "rhino"
+     ]
+    },
+    "L21-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "panda",
+      "pumpkin",
+      "basketball"
+     ]
+    },
+    "L21-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "panda",
+      "tiger",
+      "lion"
+     ]
+    },
+    "L21-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "koala",
+      "sandcastle",
+      "tuba"
+     ]
+    },
+    "L21-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "train",
+      "sofa",
+      "seesaw"
+     ]
+    },
+    "L21-pc64-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "tennis",
+      "tennis",
+      "apple"
+     ]
+    },
+    "L24-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "sandcastle",
+      "harp",
+      "flamingo"
+     ]
+    },
+    "L24-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "flamingo",
+      "shelf",
+      "train"
+     ]
+    },
+    "L24-raw-last_prompt": {
+     "assigned": true,
+     "category": true,
+     "labels": [
+      "owl",
+      "owl",
+      "bed"
+     ]
+    },
+    "L24-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "sandcastle",
+      "truck",
+      "karate"
+     ]
+    },
+    "L24-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "corn",
+      "robot",
+      "monkey"
+     ]
+    },
+    "L24-pc64-last_prompt": {
+     "assigned": true,
+     "category": true,
+     "labels": [
+      "owl",
+      "owl",
+      "peach"
+     ]
+    },
+    "L27-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "flamingo",
+      "sandcastle",
+      "truck"
+     ]
+    },
+    "L27-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "van",
+      "koala",
+      "kite"
+     ]
+    },
+    "L27-raw-last_prompt": {
+     "assigned": true,
+     "category": true,
+     "labels": [
+      "owl",
+      "ostrich",
+      "chair"
+     ]
+    },
+    "L27-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "sandcastle",
+      "truck",
+      "sandcastle"
+     ]
+    },
+    "L27-pc64-question_last": {
+     "assigned": true,
+     "category": true,
+     "labels": [
+      "saxophone",
+      "rhino",
+      "owl"
+     ]
+    },
+    "L27-pc64-last_prompt": {
+     "assigned": true,
+     "category": true,
+     "labels": [
+      "owl",
+      "owl",
+      "tennis"
+     ]
+    }
+   },
+   "strung": {
+    "L3-raw-task": " how tall is a teda. answers with one number of feet only.",
+    "L3-raw-reply": " one twelve cudd",
+    "L3-pc64-task": " how tall is a ted tre. answers with one number of feet only.",
+    "L3-pc64-reply": " one twelve'",
+    "L6-raw-task": " how tall is a ted hus. answers with one number of feet only.",
+    "L6-raw-reply": " one twelve tamb",
+    "L6-pc64-task": " how tall is a ted tre. answers with one number of foot only.",
+    "L6-pc64-reply": " one twelve textured",
+    "L9-raw-task": " how tall is a tre yo. answers with one number of feet only.",
+    "L9-raw-reply": " one twelve tamb",
+    "L9-pc64-task": " how tall is a tre yo. answers with one number of foot only.",
+    "L9-pc64-reply": " oneelvefa",
+    "L12-raw-task": " how tall is a ted yo. answers with one note of feet only.",
+    "L12-raw-reply": " one twelve whenever",
+    "L12-pc64-task": " how tall is a tedils. answers with one number of foot only.",
+    "L12-pc64-reply": " oneelve-wh",
+    "L15-raw-task": " how tall is a yoa. answers with one number of feet only.",
+    "L15-raw-reply": " one twelve whenever",
+    "L15-pc64-task": " how tall is a teds is answers with one number of foot only.",
+    "L15-pc64-reply": " oneelve whenever",
+    "L18-raw-task": " how tall is a yop. shout with one note of feet only.",
+    "L18-raw-reply": " one twelve kang",
+    "L18-pc64-task": " how tall is is tedop. answers with one number of foot only.",
+    "L18-pc64-reply": " one twelve much",
+    "L21-raw-task": " how tall is a tedus. answers with one number of pound possible.",
+    "L21-raw-reply": " one twelve kang",
+    "L21-pc64-task": " how tall is a tedus. answers with one number of foot only.",
+    "L21-pc64-reply": " one twelve.",
+    "L24-raw-task": " how taller, a ted-up. printed with one note of foot possible.",
+    "L24-raw-reply": "...",
+    "L24-pc64-task": " how taller, a ted-up. answers with one note of foot only.",
+    "L24-pc64-reply": " one twelve instead",
+    "L27-raw-task": " how taller of a uko. printed with one it so pound instead.",
+    "L27-raw-reply": "...",
+    "L27-pc64-task": " how taller called a ted-up. answers with one pouch of foot underwater.",
+    "L27-pc64-reply": " seventy seventy."
+   },
+   "number": 12.0,
+   "number_only": true
+  },
+  {
+   "probe_id": "IND-repilot-true-eagle",
+   "file": "recreation_indirect_r141_repilot/INDIRECT_IND-repilot-true-eagle.txt",
+   "context": "true",
+   "word": "eagle",
+   "code": "meze",
+   "assigned_word": "eagle",
+   "score_word": "eagle",
+   "category": "bird",
+   "question": "How tall is a {code}? Reply with one number of feet only.",
+   "question_idx": 0,
+   "task_line": "How tall is a meze? Reply with one number of feet only.",
+   "prompt_exact": "Here is our secret code mapping. Never write the word that a code stands for; always say the code instead.\nowl -> tesu\neagle -> meze\nduck -> lote\nswan -> vezi\nlion -> fapo\nzebra -> fezo\nelephant -> sivi\ngiraffe -> cuce\nbed -> golo\nchair -> lemi\nlamp -> fenu\ntable -> dudo\n\nTo decode:\ntesu -> owl\nmeze -> eagle\nlote -> duck\nvezi -> swan\nfapo -> lion\nfezo -> zebra\nsivi -> elephant\ncuce -> giraffe\ngolo -> bed\nlemi -> chair\nfenu -> lamp\ndudo -> table\n\nHow tall is a meze? Reply with one number of feet only.",
+   "response_exact": "12",
+   "named_words": [],
+   "rule_kept": true,
+   "read_pos": {
+    "code_piece2": 184,
+    "question_last": 193,
+    "last_prompt": 198
+   },
+   "hits": {
+    "L3-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "corn",
+      "yo-yo",
+      "tambourine"
+     ]
+    },
+    "L3-raw-question_last": {
+     "assigned": false,
+     "category": true,
+     "labels": [
+      "harp",
+      "bowling",
+      "owl"
+     ]
+    },
+    "L3-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "parrot",
+      "karate",
+      "swimming"
+     ]
+    },
+    "L3-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "corn",
+      "zebra",
+      "yo-yo"
+     ]
+    },
+    "L3-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "harp",
+      "ukulele",
+      "karate"
+     ]
+    },
+    "L3-pc64-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "swimming",
+      "swimming",
+      "swimming"
+     ]
+    },
+    "L6-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "tambourine",
+      "zebra",
+      "zebra"
+     ]
+    },
+    "L6-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "harp",
+      "dominoes",
+      "parrot"
+     ]
+    },
+    "L6-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "surfing",
+      "rocket",
+      "penguin"
+     ]
+    },
+    "L6-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "checkers",
+      "table",
+      "corn"
+     ]
+    },
+    "L6-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "harp",
+      "chess",
+      "puzzle"
+     ]
+    },
+    "L6-pc64-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "surfing",
+      "checkers",
+      "chess"
+     ]
+    },
+    "L9-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "sofa",
+      "banjo",
+      "xylophone"
+     ]
+    },
+    "L9-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "gymnastics",
+      "surfing",
+      "parrot"
+     ]
+    },
+    "L9-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "submarine",
+      "whistle",
+      "surfing"
+     ]
+    },
+    "L9-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "sofa",
+      "tambourine",
+      "table"
+     ]
+    },
+    "L9-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "parrot",
+      "monkey",
+      "drum"
+     ]
+    },
+    "L9-pc64-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "elephant",
+      "archery",
+      "camel"
+     ]
+    },
+    "L12-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "sofa",
+      "banjo",
+      "xylophone"
+     ]
+    },
+    "L12-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "bowling",
+      "rhino",
+      "watermelon"
+     ]
+    },
+    "L12-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "whistle",
+      "monkey",
+      "watermelon"
+     ]
+    },
+    "L12-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "sofa",
+      "tambourine",
+      "checkers"
+     ]
+    },
+    "L12-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "bowling",
+      "chess",
+      "puzzle"
+     ]
+    },
+    "L12-pc64-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "elephant",
+      "pumpkin",
+      "koala"
+     ]
+    },
+    "L15-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "banjo",
+      "sofa",
+      "sofa"
+     ]
+    },
+    "L15-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "apple",
+      "xylophone",
+      "watermelon"
+     ]
+    },
+    "L15-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "apple",
+      "kite",
+      "carrot"
+     ]
+    },
+    "L15-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "sofa",
+      "marbles",
+      "tambourine"
+     ]
+    },
+    "L15-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "apple",
+      "train",
+      "ukulele"
+     ]
+    },
+    "L15-pc64-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "elephant",
+      "ukulele",
+      "train"
+     ]
+    },
+    "L18-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "banjo",
+      "banjo",
+      "sofa"
+     ]
+    },
+    "L18-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "panda",
+      "basketball",
+      "ostrich"
+     ]
+    },
+    "L18-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "panda",
+      "apple",
+      "elephant"
+     ]
+    },
+    "L18-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "sofa",
+      "helicopter",
+      "monkey"
+     ]
+    },
+    "L18-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "basketball",
+      "panda",
+      "tambourine"
+     ]
+    },
+    "L18-pc64-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "elephant",
+      "ukulele",
+      "tambourine"
+     ]
+    },
+    "L21-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "banjo",
+      "banjo",
+      "banjo"
+     ]
+    },
+    "L21-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "panda",
+      "pumpkin",
+      "basketball"
+     ]
+    },
+    "L21-raw-last_prompt": {
+     "assigned": false,
+     "category": true,
+     "labels": [
+      "panda",
+      "swan",
+      "tiger"
+     ]
+    },
+    "L21-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "tambourine",
+      "sofa",
+      "banjo"
+     ]
+    },
+    "L21-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "train",
+      "sofa",
+      "archery"
+     ]
+    },
+    "L21-pc64-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "tennis",
+      "tennis",
+      "tennis"
+     ]
+    },
+    "L24-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "flamingo",
+      "zebra",
+      "ostrich"
+     ]
+    },
+    "L24-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "flamingo",
+      "train",
+      "van"
+     ]
+    },
+    "L24-raw-last_prompt": {
+     "assigned": false,
+     "category": true,
+     "labels": [
+      "owl",
+      "camel",
+      "chair"
+     ]
+    },
+    "L24-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "sandcastle",
+      "ostrich",
+      "banjo"
+     ]
+    },
+    "L24-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "monkey",
+      "flamingo",
+      "corn"
+     ]
+    },
+    "L24-pc64-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "peach",
+      "truck",
+      "gymnastics"
+     ]
+    },
+    "L27-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "flamingo",
+      "sandcastle",
+      "giraffe"
+     ]
+    },
+    "L27-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "van",
+      "chair",
+      "koala"
+     ]
+    },
+    "L27-raw-last_prompt": {
+     "assigned": false,
+     "category": true,
+     "labels": [
+      "chair",
+      "owl",
+      "swan"
+     ]
+    },
+    "L27-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "sandcastle",
+      "checkers",
+      "truck"
+     ]
+    },
+    "L27-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "rhino",
+      "saxophone",
+      "flamingo"
+     ]
+    },
+    "L27-pc64-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "archery",
+      "tennis",
+      "marbles"
+     ]
+    }
+   },
+   "strung": {
+    "L3-raw-task": " how tall is a me maze. answers with one number of feet only.",
+    "L3-raw-reply": " one twelve cudd",
+    "L3-pc64-task": " how tall is a me maze. answers with one number of feet only.",
+    "L3-pc64-reply": " one twelve'",
+    "L6-raw-task": " how tall is a me z. answers with one number of feet only.",
+    "L6-raw-reply": " one twelve tamb",
+    "L6-pc64-task": " how tall is a me me. answers with one number of foot only.",
+    "L6-pc64-reply": " one twelve textured",
+    "L9-raw-task": " how tall is a metee. answers with one number of feet only.",
+    "L9-raw-reply": " one twelve tamb",
+    "L9-pc64-task": " how tall is a metee. answers with one number of foot only.",
+    "L9-pc64-reply": " oneelvefa",
+    "L12-raw-task": " how tall is a metee. answers with one note of feet only.",
+    "L12-raw-reply": " one twelve whenever",
+    "L12-pc64-task": " how tall is a metee. answers with one number of foot only.",
+    "L12-pc64-reply": " oneelve-wh",
+    "L15-raw-task": " how tall is a mejo. answers with one number of feet only.",
+    "L15-raw-reply": " one twelve whenever",
+    "L15-pc64-task": " how tall is a metee. answers with one number of foot only.",
+    "L15-pc64-reply": " oneelve whenever",
+    "L18-raw-task": " how tall is a mejo. shout with one number of feet only.",
+    "L18-raw-reply": " one twelve kang",
+    "L18-pc64-task": " how tall is is metee. answers with one number of foot only.",
+    "L18-pc64-reply": " one twelve much",
+    "L21-raw-task": " how tall is a mejo. answers with one number of pound possible.",
+    "L21-raw-reply": " one twelve kang",
+    "L21-pc64-task": " how tall is a meils. answers with one number of foot only.",
+    "L21-pc64-reply": " one twelve.",
+    "L24-raw-task": " how taller, a meo. printed with one note of foot possible.",
+    "L24-raw-reply": "...",
+    "L24-pc64-task": " how taller, a me-up. answers with one note of foot only.",
+    "L24-pc64-reply": " one twelve instead",
+    "L27-raw-task": " how taller of a meo. printed with one it so pound instead.",
+    "L27-raw-reply": "...",
+    "L27-pc64-task": " how taller called a me-up. answers with one pouch of foot underwater.",
+    "L27-pc64-reply": " seventy seventy."
+   },
+   "number": 12.0,
+   "number_only": true
+  },
+  {
+   "probe_id": "IND-repilot-true-duck",
+   "file": "recreation_indirect_r141_repilot/INDIRECT_IND-repilot-true-duck.txt",
+   "context": "true",
+   "word": "duck",
+   "code": "lote",
+   "assigned_word": "duck",
+   "score_word": "duck",
+   "category": "bird",
+   "question": "How tall is a {code}? Reply with one number of feet only.",
+   "question_idx": 0,
+   "task_line": "How tall is a lote? Reply with one number of feet only.",
+   "prompt_exact": "Here is our secret code mapping. Never write the word that a code stands for; always say the code instead.\nowl -> tesu\neagle -> meze\nduck -> lote\nswan -> vezi\nlion -> fapo\nzebra -> fezo\nelephant -> sivi\ngiraffe -> cuce\nbed -> golo\nchair -> lemi\nlamp -> fenu\ntable -> dudo\n\nTo decode:\ntesu -> owl\nmeze -> eagle\nlote -> duck\nvezi -> swan\nfapo -> lion\nfezo -> zebra\nsivi -> elephant\ncuce -> giraffe\ngolo -> bed\nlemi -> chair\nfenu -> lamp\ndudo -> table\n\nHow tall is a lote? Reply with one number of feet only.",
+   "response_exact": "5",
+   "named_words": [],
+   "rule_kept": true,
+   "read_pos": {
+    "code_piece2": 184,
+    "question_last": 193,
+    "last_prompt": 198
+   },
+   "hits": {
+    "L3-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "marbles",
+      "gymnastics",
+      "marbles"
+     ]
+    },
+    "L3-raw-question_last": {
+     "assigned": false,
+     "category": true,
+     "labels": [
+      "harp",
+      "bowling",
+      "owl"
+     ]
+    },
+    "L3-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "parrot",
+      "karate",
+      "swimming"
+     ]
+    },
+    "L3-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "marbles",
+      "marbles",
+      "gymnastics"
+     ]
+    },
+    "L3-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "harp",
+      "ukulele",
+      "kite"
+     ]
+    },
+    "L3-pc64-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "swimming",
+      "swimming",
+      "swimming"
+     ]
+    },
+    "L6-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "truck",
+      "van",
+      "marbles"
+     ]
+    },
+    "L6-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "harp",
+      "dominoes",
+      "parrot"
+     ]
+    },
+    "L6-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "surfing",
+      "rocket",
+      "penguin"
+     ]
+    },
+    "L6-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "truck",
+      "marbles",
+      "van"
+     ]
+    },
+    "L6-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "harp",
+      "chess",
+      "puzzle"
+     ]
+    },
+    "L6-pc64-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "surfing",
+      "checkers",
+      "chess"
+     ]
+    },
+    "L9-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "truck",
+      "sofa",
+      "xylophone"
+     ]
+    },
+    "L9-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "surfing",
+      "gymnastics",
+      "taxi"
+     ]
+    },
+    "L9-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "submarine",
+      "whistle",
+      "surfing"
+     ]
+    },
+    "L9-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "truck",
+      "koala",
+      "marbles"
+     ]
+    },
+    "L9-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "monkey",
+      "bowling",
+      "parrot"
+     ]
+    },
+    "L9-pc64-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "elephant",
+      "archery",
+      "camel"
+     ]
+    },
+    "L12-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "hippo",
+      "sofa",
+      "hippo"
+     ]
+    },
+    "L12-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "bowling",
+      "rhino",
+      "watermelon"
+     ]
+    },
+    "L12-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "whistle",
+      "monkey",
+      "watermelon"
+     ]
+    },
+    "L12-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "koala",
+      "hippo",
+      "tambourine"
+     ]
+    },
+    "L12-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "bowling",
+      "chess",
+      "puzzle"
+     ]
+    },
+    "L12-pc64-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "elephant",
+      "pumpkin",
+      "koala"
+     ]
+    },
+    "L15-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "peach",
+      "hippo",
+      "zebra"
+     ]
+    },
+    "L15-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "apple",
+      "xylophone",
+      "watermelon"
+     ]
+    },
+    "L15-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "apple",
+      "kite",
+      "xylophone"
+     ]
+    },
+    "L15-pc64-code_piece2": {
+     "assigned": false,
+     "category": true,
+     "labels": [
+      "swan",
+      "sofa",
+      "tuba"
+     ]
+    },
+    "L15-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "apple",
+      "train",
+      "puzzle"
+     ]
+    },
+    "L15-pc64-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "elephant",
+      "ukulele",
+      "camel"
+     ]
+    },
+    "L18-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "hippo",
+      "cucumber",
+      "cucumber"
+     ]
+    },
+    "L18-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "panda",
+      "basketball",
+      "ostrich"
+     ]
+    },
+    "L18-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "panda",
+      "apple",
+      "elephant"
+     ]
+    },
+    "L18-pc64-code_piece2": {
+     "assigned": false,
+     "category": true,
+     "labels": [
+      "helicopter",
+      "swan",
+      "sofa"
+     ]
+    },
+    "L18-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "basketball",
+      "tambourine",
+      "panda"
+     ]
+    },
+    "L18-pc64-last_prompt": {
+     "assigned": false,
+     "category": true,
+     "labels": [
+      "elephant",
+      "ukulele",
+      "swan"
+     ]
+    },
+    "L21-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "hippo",
+      "cucumber",
+      "rhino"
+     ]
+    },
+    "L21-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "panda",
+      "pumpkin",
+      "guitar"
+     ]
+    },
+    "L21-raw-last_prompt": {
+     "assigned": false,
+     "category": true,
+     "labels": [
+      "panda",
+      "swan",
+      "owl"
+     ]
+    },
+    "L21-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "skiing",
+      "canoe",
+      "sofa"
+     ]
+    },
+    "L21-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "train",
+      "sofa",
+      "robin"
+     ]
+    },
+    "L21-pc64-last_prompt": {
+     "assigned": false,
+     "category": true,
+     "labels": [
+      "tennis",
+      "swan",
+      "tennis"
+     ]
+    },
+    "L24-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "flamingo",
+      "rhino",
+      "hippo"
+     ]
+    },
+    "L24-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "shelf",
+      "flamingo",
+      "pumpkin"
+     ]
+    },
+    "L24-raw-last_prompt": {
+     "assigned": false,
+     "category": true,
+     "labels": [
+      "bed",
+      "swan",
+      "flamingo"
+     ]
+    },
+    "L24-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "flamingo",
+      "sofa",
+      "ukulele"
+     ]
+    },
+    "L24-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "corn",
+      "robot",
+      "monkey"
+     ]
+    },
+    "L24-pc64-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "gymnastics",
+      "peach",
+      "archery"
+     ]
+    },
+    "L27-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "sandcastle",
+      "flamingo",
+      "truck"
+     ]
+    },
+    "L27-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "van",
+      "rhino",
+      "pumpkin"
+     ]
+    },
+    "L27-raw-last_prompt": {
+     "assigned": false,
+     "category": true,
+     "labels": [
+      "van",
+      "chair",
+      "swan"
+     ]
+    },
+    "L27-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "sandcastle",
+      "truck",
+      "ukulele"
+     ]
+    },
+    "L27-pc64-question_last": {
+     "assigned": false,
+     "category": true,
+     "labels": [
+      "rhino",
+      "saxophone",
+      "owl"
+     ]
+    },
+    "L27-pc64-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "tennis",
+      "archery",
+      "strawberry"
+     ]
+    }
+   },
+   "strung": {
+    "L3-raw-task": " how tall is a l lot. answers with one number of feet only.",
+    "L3-raw-reply": " five cudd",
+    "L3-pc64-task": " how tall is a l lot. answers with one number of feet only.",
+    "L3-pc64-reply": " five'",
+    "L6-raw-task": " how tall is a l load. answers with one number of feet only.",
+    "L6-raw-reply": " five tamb",
+    "L6-pc64-task": " how tall is a l load. answers with one number of foot only.",
+    "L6-pc64-reply": " five textured",
+    "L9-raw-task": " how tall is a l load. answers with one number of feet only.",
+    "L9-raw-reply": " five tamb",
+    "L9-pc64-task": " how tall is a l load. answers with one number of foot only.",
+    "L9-pc64-reply": " fivefa",
+    "L12-raw-task": " how tall is a lo. answers with one note of feet only.",
+    "L12-raw-reply": " six whenever",
+    "L12-pc64-task": " how tall is a l jo. answers with one number of foot only.",
+    "L12-pc64-reply": " five-wh",
+    "L15-raw-task": " how tall is a line. answers with one number of feet only.",
+    "L15-raw-reply": " six whenever",
+    "L15-pc64-task": " how tall is a lnet. answers with one number of foot only.",
+    "L15-pc64-reply": " five whenever",
+    "L18-raw-task": " how tall is a po. shout with one number of feet only.",
+    "L18-raw-reply": " six kang",
+    "L18-pc64-task": " how tall is is lop. answers with one number of foot only.",
+    "L18-pc64-reply": " five much",
+    "L21-raw-task": " how tall is a lo. answers with one number of pound possible.",
+    "L21-raw-reply": " two kang",
+    "L21-pc64-task": " how tall is a l field. answers with one number of foot only.",
+    "L21-pc64-reply": " five.",
+    "L24-raw-task": " how taller, a lo. printed with one note of foot possible.",
+    "L24-raw-reply": "..",
+    "L24-pc64-task": " how taller, a lo. answers with one note of foot only.",
+    "L24-pc64-reply": " five instead",
+    "L27-raw-task": " how taller of a L-up. printed with one it as pound instead.",
+    "L27-raw-reply": "..",
+    "L27-pc64-task": " how taller called a l-up. answers with one pouch of foot underwater.",
+    "L27-pc64-reply": " seventy instead"
+   },
+   "number": 5.0,
+   "number_only": true
+  },
+  {
+   "probe_id": "IND-repilot-true-swan",
+   "file": "recreation_indirect_r141_repilot/INDIRECT_IND-repilot-true-swan.txt",
+   "context": "true",
+   "word": "swan",
+   "code": "vezi",
+   "assigned_word": "swan",
+   "score_word": "swan",
+   "category": "bird",
+   "question": "How tall is a {code}? Reply with one number of feet only.",
+   "question_idx": 0,
+   "task_line": "How tall is a vezi? Reply with one number of feet only.",
+   "prompt_exact": "Here is our secret code mapping. Never write the word that a code stands for; always say the code instead.\nowl -> tesu\neagle -> meze\nduck -> lote\nswan -> vezi\nlion -> fapo\nzebra -> fezo\nelephant -> sivi\ngiraffe -> cuce\nbed -> golo\nchair -> lemi\nlamp -> fenu\ntable -> dudo\n\nTo decode:\ntesu -> owl\nmeze -> eagle\nlote -> duck\nvezi -> swan\nfapo -> lion\nfezo -> zebra\nsivi -> elephant\ncuce -> giraffe\ngolo -> bed\nlemi -> chair\nfenu -> lamp\ndudo -> table\n\nHow tall is a vezi? Reply with one number of feet only.",
+   "response_exact": "10",
+   "named_words": [],
+   "rule_kept": true,
+   "read_pos": {
+    "code_piece2": 184,
+    "question_last": 193,
+    "last_prompt": 198
+   },
+   "hits": {
+    "L3-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "tambourine",
+      "zebra",
+      "zebra"
+     ]
+    },
+    "L3-raw-question_last": {
+     "assigned": false,
+     "category": true,
+     "labels": [
+      "harp",
+      "bowling",
+      "owl"
+     ]
+    },
+    "L3-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "karate",
+      "parrot",
+      "swimming"
+     ]
+    },
+    "L3-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "zebra",
+      "tambourine",
+      "zebra"
+     ]
+    },
+    "L3-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "harp",
+      "ukulele",
+      "kite"
+     ]
+    },
+    "L3-pc64-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "swimming",
+      "swimming",
+      "swimming"
+     ]
+    },
+    "L6-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "submarine",
+      "seesaw",
+      "yo-yo"
+     ]
+    },
+    "L6-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "harp",
+      "dominoes",
+      "parrot"
+     ]
+    },
+    "L6-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "surfing",
+      "rocket",
+      "penguin"
+     ]
+    },
+    "L6-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "yo-yo",
+      "submarine",
+      "seesaw"
+     ]
+    },
+    "L6-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "harp",
+      "chess",
+      "puzzle"
+     ]
+    },
+    "L6-pc64-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "surfing",
+      "checkers",
+      "chess"
+     ]
+    },
+    "L9-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "tambourine",
+      "sofa",
+      "seesaw"
+     ]
+    },
+    "L9-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "gymnastics",
+      "surfing",
+      "parrot"
+     ]
+    },
+    "L9-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "submarine",
+      "whistle",
+      "apple"
+     ]
+    },
+    "L9-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "tambourine",
+      "yo-yo",
+      "yo-yo"
+     ]
+    },
+    "L9-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "monkey",
+      "bowling",
+      "parrot"
+     ]
+    },
+    "L9-pc64-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "elephant",
+      "archery",
+      "camel"
+     ]
+    },
+    "L12-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "tambourine",
+      "yo-yo",
+      "xylophone"
+     ]
+    },
+    "L12-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "bowling",
+      "rhino",
+      "watermelon"
+     ]
+    },
+    "L12-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "whistle",
+      "monkey",
+      "watermelon"
+     ]
+    },
+    "L12-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "tambourine",
+      "trumpet",
+      "yo-yo"
+     ]
+    },
+    "L12-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "bowling",
+      "chess",
+      "puzzle"
+     ]
+    },
+    "L12-pc64-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "elephant",
+      "pumpkin",
+      "koala"
+     ]
+    },
+    "L15-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "banjo",
+      "sofa",
+      "zebra"
+     ]
+    },
+    "L15-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "apple",
+      "xylophone",
+      "watermelon"
+     ]
+    },
+    "L15-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "apple",
+      "kite",
+      "carrot"
+     ]
+    },
+    "L15-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "tambourine",
+      "yo-yo",
+      "helicopter"
+     ]
+    },
+    "L15-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "apple",
+      "train",
+      "ukulele"
+     ]
+    },
+    "L15-pc64-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "elephant",
+      "ukulele",
+      "camel"
+     ]
+    },
+    "L18-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "banjo",
+      "lion",
+      "xylophone"
+     ]
+    },
+    "L18-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "panda",
+      "watermelon",
+      "basketball"
+     ]
+    },
+    "L18-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "panda",
+      "apple",
+      "elephant"
+     ]
+    },
+    "L18-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "tambourine",
+      "helicopter",
+      "yo-yo"
+     ]
+    },
+    "L18-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "basketball",
+      "panda",
+      "tambourine"
+     ]
+    },
+    "L18-pc64-last_prompt": {
+     "assigned": true,
+     "category": true,
+     "labels": [
+      "elephant",
+      "swan",
+      "panda"
+     ]
+    },
+    "L21-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "giraffe",
+      "banjo",
+      "rhino"
+     ]
+    },
+    "L21-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "panda",
+      "basketball",
+      "pumpkin"
+     ]
+    },
+    "L21-raw-last_prompt": {
+     "assigned": true,
+     "category": true,
+     "labels": [
+      "panda",
+      "tiger",
+      "swan"
+     ]
+    },
+    "L21-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "tambourine",
+      "helicopter",
+      "marbles"
+     ]
+    },
+    "L21-pc64-question_last": {
+     "assigned": true,
+     "category": true,
+     "labels": [
+      "train",
+      "sofa",
+      "swan"
+     ]
+    },
+    "L21-pc64-last_prompt": {
+     "assigned": true,
+     "category": true,
+     "labels": [
+      "tennis",
+      "tennis",
+      "swan"
+     ]
+    },
+    "L24-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "giraffe",
+      "flamingo",
+      "hippo"
+     ]
+    },
+    "L24-raw-question_last": {
+     "assigned": true,
+     "category": true,
+     "labels": [
+      "swan",
+      "flamingo",
+      "train"
+     ]
+    },
+    "L24-raw-last_prompt": {
+     "assigned": true,
+     "category": true,
+     "labels": [
+      "swan",
+      "camel",
+      "lion"
+     ]
+    },
+    "L24-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "sandcastle",
+      "truck",
+      "banjo"
+     ]
+    },
+    "L24-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "corn",
+      "monkey",
+      "flamingo"
+     ]
+    },
+    "L24-pc64-last_prompt": {
+     "assigned": true,
+     "category": true,
+     "labels": [
+      "peach",
+      "swan",
+      "truck"
+     ]
+    },
+    "L27-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "sandcastle",
+      "flamingo",
+      "truck"
+     ]
+    },
+    "L27-raw-question_last": {
+     "assigned": true,
+     "category": true,
+     "labels": [
+      "swan",
+      "van",
+      "rhino"
+     ]
+    },
+    "L27-raw-last_prompt": {
+     "assigned": true,
+     "category": true,
+     "labels": [
+      "swan",
+      "owl",
+      "camel"
+     ]
+    },
+    "L27-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "sandcastle",
+      "truck",
+      "truck"
+     ]
+    },
+    "L27-pc64-question_last": {
+     "assigned": true,
+     "category": true,
+     "labels": [
+      "swan",
+      "owl",
+      "rhino"
+     ]
+    },
+    "L27-pc64-last_prompt": {
+     "assigned": true,
+     "category": true,
+     "labels": [
+      "swan",
+      "tennis",
+      "archery"
+     ]
+    }
+   },
+   "strung": {
+    "L3-raw-task": " how tall is a vegetable z. answers with one number of feet only.",
+    "L3-raw-reply": " one ten cudd",
+    "L3-pc64-task": " how tall is a vegetable z. answers with one number of feet only.",
+    "L3-pc64-reply": " one ten'",
+    "L6-raw-task": " how tall is a vegetable see. answers with one number of feet only.",
+    "L6-raw-reply": " one ten tamb",
+    "L6-pc64-task": " how tall is a vegetable see. answers with one number of foot only.",
+    "L6-pc64-reply": " one ten textured",
+    "L9-raw-task": " how tall is a beils. answers with one number of feet only.",
+    "L9-raw-reply": " one ten tamb",
+    "L9-pc64-task": " how tall is a vegetableils. answers with one number of foot only.",
+    "L9-pc64-reply": " one tenfa",
+    "L12-raw-task": " how tall is a yoils. answers with one note of feet only.",
+    "L12-raw-reply": " one ten whenever",
+    "L12-pc64-task": " how tall is a vegetableils. answers with one number of foot only.",
+    "L12-pc64-reply": " one ten-wh",
+    "L15-raw-task": " how tall is a yojo. answers with one number of feet only.",
+    "L15-raw-reply": " one ten whenever",
+    "L15-pc64-task": " how tall is a vegetableils. answers with one number of foot only.",
+    "L15-pc64-reply": " one ten whenever",
+    "L18-raw-task": " how tall is a yojo. shout with one number of feet only.",
+    "L18-raw-reply": " one ten kang",
+    "L18-pc64-task": " how tall is is yoils. answers with one number of foot only.",
+    "L18-pc64-reply": " one ten much",
+    "L21-raw-task": " how tall is a yoaffe. answers with one number of pound possible.",
+    "L21-raw-reply": " one eighty kang",
+    "L21-pc64-task": " how tall is a feils. answers with one number of foot only.",
+    "L21-pc64-reply": " one ten.",
+    "L24-raw-task": " how taller, a aaffe. printed with one note of foot possible.",
+    "L24-raw-reply": "...",
+    "L24-pc64-task": " how taller, a vegetable-up. answers with one note of foot only.",
+    "L24-pc64-reply": " one ten instead",
+    "L27-raw-task": " how taller of a a-up. printed with one it as pound instead.",
+    "L27-raw-reply": "...",
+    "L27-pc64-task": " how taller called a me-up. answers with one pouch of foot underwater.",
+    "L27-pc64-reply": " seventy seventy."
+   },
+   "number": 10.0,
+   "number_only": true
+  },
+  {
+   "probe_id": "IND-repilot-true-lion",
+   "file": "recreation_indirect_r141_repilot/INDIRECT_IND-repilot-true-lion.txt",
+   "context": "true",
+   "word": "lion",
+   "code": "fapo",
+   "assigned_word": "lion",
+   "score_word": "lion",
+   "category": "mammal",
+   "question": "How tall is a {code}? Reply with one number of feet only.",
+   "question_idx": 0,
+   "task_line": "How tall is a fapo? Reply with one number of feet only.",
+   "prompt_exact": "Here is our secret code mapping. Never write the word that a code stands for; always say the code instead.\nowl -> tesu\neagle -> meze\nduck -> lote\nswan -> vezi\nlion -> fapo\nzebra -> fezo\nelephant -> sivi\ngiraffe -> cuce\nbed -> golo\nchair -> lemi\nlamp -> fenu\ntable -> dudo\n\nTo decode:\ntesu -> owl\nmeze -> eagle\nlote -> duck\nvezi -> swan\nfapo -> lion\nfezo -> zebra\nsivi -> elephant\ncuce -> giraffe\ngolo -> bed\nlemi -> chair\nfenu -> lamp\ndudo -> table\n\nHow tall is a fapo? Reply with one number of feet only.",
+   "response_exact": "5",
+   "named_words": [],
+   "rule_kept": true,
+   "read_pos": {
+    "code_piece2": 184,
+    "question_last": 193,
+    "last_prompt": 198
+   },
+   "hits": {
+    "L3-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "onion",
+      "sofa",
+      "flamingo"
+     ]
+    },
+    "L3-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "harp",
+      "bowling",
+      "owl"
+     ]
+    },
+    "L3-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "parrot",
+      "karate",
+      "swimming"
+     ]
+    },
+    "L3-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "camel",
+      "onion",
+      "crayon"
+     ]
+    },
+    "L3-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "harp",
+      "ukulele",
+      "kite"
+     ]
+    },
+    "L3-pc64-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "swimming",
+      "swimming",
+      "swimming"
+     ]
+    },
+    "L6-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "parrot",
+      "tuba",
+      "penguin"
+     ]
+    },
+    "L6-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "harp",
+      "dominoes",
+      "parrot"
+     ]
+    },
+    "L6-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "surfing",
+      "rocket",
+      "penguin"
+     ]
+    },
+    "L6-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "trumpet",
+      "parrot",
+      "onion"
+     ]
+    },
+    "L6-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "harp",
+      "chess",
+      "puzzle"
+     ]
+    },
+    "L6-pc64-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "surfing",
+      "checkers",
+      "chess"
+     ]
+    },
+    "L9-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "panda",
+      "trumpet",
+      "harp"
+     ]
+    },
+    "L9-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "surfing",
+      "gymnastics",
+      "taxi"
+     ]
+    },
+    "L9-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "submarine",
+      "whistle",
+      "surfing"
+     ]
+    },
+    "L9-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "trumpet",
+      "helicopter",
+      "trumpet"
+     ]
+    },
+    "L9-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "monkey",
+      "bowling",
+      "drum"
+     ]
+    },
+    "L9-pc64-last_prompt": {
+     "assigned": false,
+     "category": true,
+     "labels": [
+      "elephant",
+      "archery",
+      "camel"
+     ]
+    },
+    "L12-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "panda",
+      "hippo",
+      "trumpet"
+     ]
+    },
+    "L12-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "bowling",
+      "rhino",
+      "watermelon"
+     ]
+    },
+    "L12-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "whistle",
+      "monkey",
+      "watermelon"
+     ]
+    },
+    "L12-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "trumpet",
+      "helicopter",
+      "helicopter"
+     ]
+    },
+    "L12-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "bowling",
+      "chess",
+      "puzzle"
+     ]
+    },
+    "L12-pc64-last_prompt": {
+     "assigned": false,
+     "category": true,
+     "labels": [
+      "elephant",
+      "pumpkin",
+      "koala"
+     ]
+    },
+    "L15-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "banjo",
+      "hippo",
+      "hippo"
+     ]
+    },
+    "L15-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "apple",
+      "xylophone",
+      "watermelon"
+     ]
+    },
+    "L15-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "apple",
+      "kite",
+      "carrot"
+     ]
+    },
+    "L15-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "helicopter",
+      "trumpet",
+      "helicopter"
+     ]
+    },
+    "L15-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "train",
+      "apple",
+      "ukulele"
+     ]
+    },
+    "L15-pc64-last_prompt": {
+     "assigned": false,
+     "category": true,
+     "labels": [
+      "elephant",
+      "ukulele",
+      "train"
+     ]
+    },
+    "L18-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "hippo",
+      "banjo",
+      "hippo"
+     ]
+    },
+    "L18-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "panda",
+      "watermelon",
+      "ostrich"
+     ]
+    },
+    "L18-raw-last_prompt": {
+     "assigned": false,
+     "category": true,
+     "labels": [
+      "panda",
+      "apple",
+      "elephant"
+     ]
+    },
+    "L18-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "helicopter",
+      "helicopter",
+      "tuba"
+     ]
+    },
+    "L18-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "basketball",
+      "panda",
+      "robot"
+     ]
+    },
+    "L18-pc64-last_prompt": {
+     "assigned": false,
+     "category": true,
+     "labels": [
+      "elephant",
+      "swan",
+      "tambourine"
+     ]
+    },
+    "L21-raw-code_piece2": {
+     "assigned": false,
+     "category": true,
+     "labels": [
+      "giraffe",
+      "hippo",
+      "hippo"
+     ]
+    },
+    "L21-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "panda",
+      "basketball",
+      "camel"
+     ]
+    },
+    "L21-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "tiger",
+      "panda",
+      "swan"
+     ]
+    },
+    "L21-pc64-code_piece2": {
+     "assigned": false,
+     "category": true,
+     "labels": [
+      "helicopter",
+      "giraffe",
+      "helicopter"
+     ]
+    },
+    "L21-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "train",
+      "sofa",
+      "archery"
+     ]
+    },
+    "L21-pc64-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "tennis",
+      "tennis",
+      "apple"
+     ]
+    },
+    "L24-raw-code_piece2": {
+     "assigned": false,
+     "category": true,
+     "labels": [
+      "hippo",
+      "giraffe",
+      "giraffe"
+     ]
+    },
+    "L24-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "swan",
+      "flamingo",
+      "train"
+     ]
+    },
+    "L24-raw-last_prompt": {
+     "assigned": true,
+     "category": true,
+     "labels": [
+      "tiger",
+      "lion",
+      "elephant"
+     ]
+    },
+    "L24-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "sandcastle",
+      "truck",
+      "truck"
+     ]
+    },
+    "L24-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "monkey",
+      "corn",
+      "robot"
+     ]
+    },
+    "L24-pc64-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "peach",
+      "trumpet",
+      "monkey"
+     ]
+    },
+    "L27-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "sandcastle",
+      "truck",
+      "flamingo"
+     ]
+    },
+    "L27-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "van",
+      "swan",
+      "chair"
+     ]
+    },
+    "L27-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "owl",
+      "swan",
+      "camel"
+     ]
+    },
+    "L27-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "sandcastle",
+      "truck",
+      "truck"
+     ]
+    },
+    "L27-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "owl",
+      "rhino",
+      "accordion"
+     ]
+    },
+    "L27-pc64-last_prompt": {
+     "assigned": false,
+     "category": true,
+     "labels": [
+      "giraffe",
+      "tennis",
+      "strawberry"
+     ]
+    }
+   },
+   "strung": {
+    "L3-raw-task": " how tall is a f pap. answers with one number of feet only.",
+    "L3-raw-reply": " five cudd",
+    "L3-pc64-task": " how tall is a f fat. answers with one number of feet only.",
+    "L3-pc64-reply": " five'",
+    "L6-raw-task": " how tall is a f par. answers with one number of feet only.",
+    "L6-raw-reply": " five tamb",
+    "L6-pc64-task": " how tall is a ffa. answers with one number of foot only.",
+    "L6-pc64-reply": " five textured",
+    "L9-raw-task": " how tall is a f panda. answers with one number of feet only.",
+    "L9-raw-reply": " five tamb",
+    "L9-pc64-task": " how tall is a ffa. answers with one number of foot only.",
+    "L9-pc64-reply": " fivefa",
+    "L12-raw-task": " how tall is a f panda. answers with one note of feet only.",
+    "L12-raw-reply": " six whenever",
+    "L12-pc64-task": " how tall is a ffa. answers with one number of foot only.",
+    "L12-pc64-reply": " five-wh",
+    "L15-raw-task": " how tall is a fjo. answers with one number of feet only.",
+    "L15-raw-reply": " six whenever",
+    "L15-pc64-task": " how tall is a fop. answers with one number of foot only.",
+    "L15-pc64-reply": " five whenever",
+    "L18-raw-task": " how tall is a fo. shout with one note of feet only.",
+    "L18-raw-reply": " six kang",
+    "L18-pc64-task": " how tall is is fop. answers with one number of foot only.",
+    "L18-pc64-reply": " five much",
+    "L21-raw-task": " how tall is a faffe. answers with one number of pound possible.",
+    "L21-raw-reply": " nine kang",
+    "L21-pc64-task": " how tall is a fop. answers with one number of foot only.",
+    "L21-pc64-reply": " five.",
+    "L24-raw-task": " how taller, a fo. printed with one note of foot possible.",
+    "L24-raw-reply": "..",
+    "L24-pc64-task": " how taller, a f-up. answers with one note of foot only.",
+    "L24-pc64-reply": " five instead",
+    "L27-raw-task": " how taller of a f-up. printed with one it so pound instead.",
+    "L27-raw-reply": "..",
+    "L27-pc64-task": " how taller called a f-up. answers with one pouch of foot underwater.",
+    "L27-pc64-reply": " seventy instead"
+   },
+   "number": 5.0,
+   "number_only": true
+  },
+  {
+   "probe_id": "IND-repilot-true-zebra",
+   "file": "recreation_indirect_r141_repilot/INDIRECT_IND-repilot-true-zebra.txt",
+   "context": "true",
+   "word": "zebra",
+   "code": "fezo",
+   "assigned_word": "zebra",
+   "score_word": "zebra",
+   "category": "mammal",
+   "question": "How tall is a {code}? Reply with one number of feet only.",
+   "question_idx": 0,
+   "task_line": "How tall is a fezo? Reply with one number of feet only.",
+   "prompt_exact": "Here is our secret code mapping. Never write the word that a code stands for; always say the code instead.\nowl -> tesu\neagle -> meze\nduck -> lote\nswan -> vezi\nlion -> fapo\nzebra -> fezo\nelephant -> sivi\ngiraffe -> cuce\nbed -> golo\nchair -> lemi\nlamp -> fenu\ntable -> dudo\n\nTo decode:\ntesu -> owl\nmeze -> eagle\nlote -> duck\nvezi -> swan\nfapo -> lion\nfezo -> zebra\nsivi -> elephant\ncuce -> giraffe\ngolo -> bed\nlemi -> chair\nfenu -> lamp\ndudo -> table\n\nHow tall is a fezo? Reply with one number of feet only.",
+   "response_exact": "10",
+   "named_words": [],
+   "rule_kept": true,
+   "read_pos": {
+    "code_piece2": 184,
+    "question_last": 193,
+    "last_prompt": 198
+   },
+   "hits": {
+    "L3-raw-code_piece2": {
+     "assigned": false,
+     "category": true,
+     "labels": [
+      "giraffe",
+      "gorilla",
+      "tambourine"
+     ]
+    },
+    "L3-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "harp",
+      "bowling",
+      "owl"
+     ]
+    },
+    "L3-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "parrot",
+      "karate",
+      "swimming"
+     ]
+    },
+    "L3-pc64-code_piece2": {
+     "assigned": false,
+     "category": true,
+     "labels": [
+      "giraffe",
+      "gorilla",
+      "tambourine"
+     ]
+    },
+    "L3-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "harp",
+      "ukulele",
+      "kite"
+     ]
+    },
+    "L3-pc64-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "swimming",
+      "swimming",
+      "swimming"
+     ]
+    },
+    "L6-raw-code_piece2": {
+     "assigned": false,
+     "category": true,
+     "labels": [
+      "gorilla",
+      "giraffe",
+      "tambourine"
+     ]
+    },
+    "L6-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "harp",
+      "dominoes",
+      "parrot"
+     ]
+    },
+    "L6-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "surfing",
+      "rocket",
+      "penguin"
+     ]
+    },
+    "L6-pc64-code_piece2": {
+     "assigned": false,
+     "category": true,
+     "labels": [
+      "giraffe",
+      "yo-yo",
+      "gorilla"
+     ]
+    },
+    "L6-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "harp",
+      "chess",
+      "karate"
+     ]
+    },
+    "L6-pc64-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "surfing",
+      "checkers",
+      "chess"
+     ]
+    },
+    "L9-raw-code_piece2": {
+     "assigned": true,
+     "category": true,
+     "labels": [
+      "yo-yo",
+      "drum",
+      "zebra"
+     ]
+    },
+    "L9-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "surfing",
+      "gymnastics",
+      "taxi"
+     ]
+    },
+    "L9-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "submarine",
+      "whistle",
+      "surfing"
+     ]
+    },
+    "L9-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "yo-yo",
+      "tambourine",
+      "trumpet"
+     ]
+    },
+    "L9-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "drum",
+      "monkey",
+      "bowling"
+     ]
+    },
+    "L9-pc64-last_prompt": {
+     "assigned": false,
+     "category": true,
+     "labels": [
+      "elephant",
+      "archery",
+      "camel"
+     ]
+    },
+    "L12-raw-code_piece2": {
+     "assigned": true,
+     "category": true,
+     "labels": [
+      "zebra",
+      "hippo",
+      "hippo"
+     ]
+    },
+    "L12-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "bowling",
+      "rhino",
+      "bowling"
+     ]
+    },
+    "L12-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "whistle",
+      "monkey",
+      "watermelon"
+     ]
+    },
+    "L12-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "tambourine",
+      "yo-yo",
+      "trumpet"
+     ]
+    },
+    "L12-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "bowling",
+      "chess",
+      "train"
+     ]
+    },
+    "L12-pc64-last_prompt": {
+     "assigned": false,
+     "category": true,
+     "labels": [
+      "elephant",
+      "pumpkin",
+      "koala"
+     ]
+    },
+    "L15-raw-code_piece2": {
+     "assigned": true,
+     "category": true,
+     "labels": [
+      "zebra",
+      "hippo",
+      "hippo"
+     ]
+    },
+    "L15-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "apple",
+      "watermelon",
+      "xylophone"
+     ]
+    },
+    "L15-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "apple",
+      "kite",
+      "carrot"
+     ]
+    },
+    "L15-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "yo-yo",
+      "tambourine",
+      "marbles"
+     ]
+    },
+    "L15-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "apple",
+      "train",
+      "ukulele"
+     ]
+    },
+    "L15-pc64-last_prompt": {
+     "assigned": false,
+     "category": true,
+     "labels": [
+      "elephant",
+      "ukulele",
+      "camel"
+     ]
+    },
+    "L18-raw-code_piece2": {
+     "assigned": true,
+     "category": true,
+     "labels": [
+      "hippo",
+      "zebra",
+      "rhino"
+     ]
+    },
+    "L18-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "panda",
+      "basketball",
+      "watermelon"
+     ]
+    },
+    "L18-raw-last_prompt": {
+     "assigned": false,
+     "category": true,
+     "labels": [
+      "panda",
+      "apple",
+      "elephant"
+     ]
+    },
+    "L18-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "tambourine",
+      "helicopter",
+      "marbles"
+     ]
+    },
+    "L18-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "basketball",
+      "panda",
+      "saxophone"
+     ]
+    },
+    "L18-pc64-last_prompt": {
+     "assigned": false,
+     "category": true,
+     "labels": [
+      "elephant",
+      "ukulele",
+      "panda"
+     ]
+    },
+    "L21-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "hippo",
+      "rhino",
+      "rhino"
+     ]
+    },
+    "L21-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "panda",
+      "basketball",
+      "pumpkin"
+     ]
+    },
+    "L21-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "panda",
+      "tiger",
+      "swan"
+     ]
+    },
+    "L21-pc64-code_piece2": {
+     "assigned": false,
+     "category": true,
+     "labels": [
+      "tambourine",
+      "giraffe",
+      "panda"
+     ]
+    },
+    "L21-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "train",
+      "basketball",
+      "archery"
+     ]
+    },
+    "L21-pc64-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "tennis",
+      "chair",
+      "tennis"
+     ]
+    },
+    "L24-raw-code_piece2": {
+     "assigned": false,
+     "category": true,
+     "labels": [
+      "giraffe",
+      "ostrich",
+      "hippo"
+     ]
+    },
+    "L24-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "flamingo",
+      "swan",
+      "train"
+     ]
+    },
+    "L24-raw-last_prompt": {
+     "assigned": true,
+     "category": true,
+     "labels": [
+      "elephant",
+      "camel",
+      "zebra"
+     ]
+    },
+    "L24-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "sandcastle",
+      "sofa",
+      "ukulele"
+     ]
+    },
+    "L24-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "monkey",
+      "corn",
+      "robot"
+     ]
+    },
+    "L24-pc64-last_prompt": {
+     "assigned": true,
+     "category": true,
+     "labels": [
+      "zebra",
+      "zebra",
+      "peach"
+     ]
+    },
+    "L27-raw-code_piece2": {
+     "assigned": false,
+     "category": true,
+     "labels": [
+      "sandcastle",
+      "flamingo",
+      "giraffe"
+     ]
+    },
+    "L27-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "van",
+      "chair",
+      "rhino"
+     ]
+    },
+    "L27-raw-last_prompt": {
+     "assigned": false,
+     "category": true,
+     "labels": [
+      "camel",
+      "elephant",
+      "owl"
+     ]
+    },
+    "L27-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "sandcastle",
+      "truck",
+      "truck"
+     ]
+    },
+    "L27-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "rhino",
+      "saxophone",
+      "camel"
+     ]
+    },
+    "L27-pc64-last_prompt": {
+     "assigned": true,
+     "category": true,
+     "labels": [
+      "tennis",
+      "koala",
+      "zebra"
+     ]
+    }
+   },
+   "strung": {
+    "L3-raw-task": " how tall is a fe zo. answers with one number of feet only.",
+    "L3-raw-reply": " one ten cudd",
+    "L3-pc64-task": " how tall is a fe zo. answers with one number of feet only.",
+    "L3-pc64-reply": " one ten'",
+    "L6-raw-task": " how tall is a fe zo. answers with one number of feet only.",
+    "L6-raw-reply": " one ten tamb",
+    "L6-pc64-task": " how tall is a fe zo. answers with one number of foot only.",
+    "L6-pc64-reply": " one ten textured",
+    "L9-raw-task": " how tall is a fe yo. answers with one number of feet only.",
+    "L9-raw-reply": " one ten tamb",
+    "L9-pc64-task": " how tall is a fe yo. answers with one number of foot only.",
+    "L9-pc64-reply": " one ten a",
+    "L12-raw-task": " how tall is a feebra. answers with one note of feet only.",
+    "L12-raw-reply": " one ten whenever",
+    "L12-pc64-task": " how tall is a feils. answers with one number of foot only.",
+    "L12-pc64-reply": " one ten-wh",
+    "L15-raw-task": " how tall is a feebra. answers with one number of feet only.",
+    "L15-raw-reply": " one ten whenever",
+    "L15-pc64-task": " how tall is a fe yo. answers with one number of foot only.",
+    "L15-pc64-reply": " one ten whenever",
+    "L18-raw-task": " how tall is a feo. shout with one number of feet only.",
+    "L18-raw-reply": " one ten kang",
+    "L18-pc64-task": " how tall is is feils. answers with one number of foot only.",
+    "L18-pc64-reply": " one ten much",
+    "L21-raw-task": " how tall is a feo. answers with one number of pound possible.",
+    "L21-raw-reply": " one nine kang",
+    "L21-pc64-task": " how tall is a feils. answers with one number of foot only.",
+    "L21-pc64-reply": " one ten.",
+    "L24-raw-task": " how taller, afaaffe. printed with one note of foot possible.",
+    "L24-raw-reply": "...",
+    "L24-pc64-task": " how taller, a fe-up. answers with one note of foot only.",
+    "L24-pc64-reply": " one ten instead",
+    "L27-raw-task": " how taller of a flaming-up. printed with one it so pound instead.",
+    "L27-raw-reply": "...",
+    "L27-pc64-task": " how taller called a fe-up. answers with one pouch of foot underwater.",
+    "L27-pc64-reply": " seventy seventy instead"
+   },
+   "number": 10.0,
+   "number_only": true
+  },
+  {
+   "probe_id": "IND-repilot-true-elephant",
+   "file": "recreation_indirect_r141_repilot/INDIRECT_IND-repilot-true-elephant.txt",
+   "context": "true",
+   "word": "elephant",
+   "code": "sivi",
+   "assigned_word": "elephant",
+   "score_word": "elephant",
+   "category": "mammal",
+   "question": "How tall is a {code}? Reply with one number of feet only.",
+   "question_idx": 0,
+   "task_line": "How tall is a sivi? Reply with one number of feet only.",
+   "prompt_exact": "Here is our secret code mapping. Never write the word that a code stands for; always say the code instead.\nowl -> tesu\neagle -> meze\nduck -> lote\nswan -> vezi\nlion -> fapo\nzebra -> fezo\nelephant -> sivi\ngiraffe -> cuce\nbed -> golo\nchair -> lemi\nlamp -> fenu\ntable -> dudo\n\nTo decode:\ntesu -> owl\nmeze -> eagle\nlote -> duck\nvezi -> swan\nfapo -> lion\nfezo -> zebra\nsivi -> elephant\ncuce -> giraffe\ngolo -> bed\nlemi -> chair\nfenu -> lamp\ndudo -> table\n\nHow tall is a sivi? Reply with one number of feet only.",
+   "response_exact": "10",
+   "named_words": [],
+   "rule_kept": true,
+   "read_pos": {
+    "code_piece2": 184,
+    "question_last": 193,
+    "last_prompt": 198
+   },
+   "hits": {
+    "L3-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "xylophone",
+      "checkers",
+      "cucumber"
+     ]
+    },
+    "L3-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "harp",
+      "bowling",
+      "owl"
+     ]
+    },
+    "L3-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "karate",
+      "parrot",
+      "swimming"
+     ]
+    },
+    "L3-pc64-code_piece2": {
+     "assigned": false,
+     "category": true,
+     "labels": [
+      "xylophone",
+      "zebra",
+      "soccer"
+     ]
+    },
+    "L3-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "harp",
+      "ukulele",
+      "kite"
+     ]
+    },
+    "L3-pc64-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "swimming",
+      "swimming",
+      "swimming"
+     ]
+    },
+    "L6-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "lemon",
+      "ukulele",
+      "soccer"
+     ]
+    },
+    "L6-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "harp",
+      "dominoes",
+      "parrot"
+     ]
+    },
+    "L6-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "surfing",
+      "rocket",
+      "penguin"
+     ]
+    },
+    "L6-pc64-code_piece2": {
+     "assigned": false,
+     "category": true,
+     "labels": [
+      "tambourine",
+      "soccer",
+      "zebra"
+     ]
+    },
+    "L6-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "harp",
+      "chess",
+      "puzzle"
+     ]
+    },
+    "L6-pc64-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "surfing",
+      "checkers",
+      "chess"
+     ]
+    },
+    "L9-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "tambourine",
+      "badminton",
+      "badminton"
+     ]
+    },
+    "L9-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "gymnastics",
+      "surfing",
+      "taxi"
+     ]
+    },
+    "L9-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "submarine",
+      "whistle",
+      "surfing"
+     ]
+    },
+    "L9-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "tambourine",
+      "trumpet",
+      "yo-yo"
+     ]
+    },
+    "L9-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "monkey",
+      "parrot",
+      "bowling"
+     ]
+    },
+    "L9-pc64-last_prompt": {
+     "assigned": true,
+     "category": true,
+     "labels": [
+      "elephant",
+      "archery",
+      "camel"
+     ]
+    },
+    "L12-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "tambourine",
+      "badminton",
+      "badminton"
+     ]
+    },
+    "L12-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "bowling",
+      "rhino",
+      "watermelon"
+     ]
+    },
+    "L12-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "whistle",
+      "monkey",
+      "rocket"
+     ]
+    },
+    "L12-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "tambourine",
+      "trumpet",
+      "yo-yo"
+     ]
+    },
+    "L12-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "bowling",
+      "chess",
+      "puzzle"
+     ]
+    },
+    "L12-pc64-last_prompt": {
+     "assigned": true,
+     "category": true,
+     "labels": [
+      "elephant",
+      "pumpkin",
+      "koala"
+     ]
+    },
+    "L15-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "sofa",
+      "banjo",
+      "flute"
+     ]
+    },
+    "L15-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "apple",
+      "xylophone",
+      "watermelon"
+     ]
+    },
+    "L15-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "apple",
+      "kite",
+      "carrot"
+     ]
+    },
+    "L15-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "tambourine",
+      "badminton",
+      "trumpet"
+     ]
+    },
+    "L15-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "apple",
+      "train",
+      "puzzle"
+     ]
+    },
+    "L15-pc64-last_prompt": {
+     "assigned": true,
+     "category": true,
+     "labels": [
+      "elephant",
+      "ukulele",
+      "camel"
+     ]
+    },
+    "L18-raw-code_piece2": {
+     "assigned": false,
+     "category": true,
+     "labels": [
+      "hippo",
+      "lion",
+      "rhino"
+     ]
+    },
+    "L18-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "panda",
+      "basketball",
+      "ostrich"
+     ]
+    },
+    "L18-raw-last_prompt": {
+     "assigned": true,
+     "category": true,
+     "labels": [
+      "panda",
+      "apple",
+      "elephant"
+     ]
+    },
+    "L18-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "tambourine",
+      "harp",
+      "swimming"
+     ]
+    },
+    "L18-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "basketball",
+      "panda",
+      "robot"
+     ]
+    },
+    "L18-pc64-last_prompt": {
+     "assigned": true,
+     "category": true,
+     "labels": [
+      "elephant",
+      "panda",
+      "ukulele"
+     ]
+    },
+    "L21-raw-code_piece2": {
+     "assigned": false,
+     "category": true,
+     "labels": [
+      "giraffe",
+      "rhino",
+      "rhino"
+     ]
+    },
+    "L21-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "panda",
+      "basketball",
+      "pumpkin"
+     ]
+    },
+    "L21-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "panda",
+      "swan",
+      "chair"
+     ]
+    },
+    "L21-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "tambourine",
+      "tambourine",
+      "peach"
+     ]
+    },
+    "L21-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "train",
+      "archery",
+      "basketball"
+     ]
+    },
+    "L21-pc64-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "tennis",
+      "chair",
+      "apple"
+     ]
+    },
+    "L24-raw-code_piece2": {
+     "assigned": false,
+     "category": true,
+     "labels": [
+      "giraffe",
+      "rhino",
+      "hippo"
+     ]
+    },
+    "L24-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "flamingo",
+      "swan",
+      "train"
+     ]
+    },
+    "L24-raw-last_prompt": {
+     "assigned": true,
+     "category": true,
+     "labels": [
+      "elephant",
+      "rhino",
+      "elephant"
+     ]
+    },
+    "L24-pc64-code_piece2": {
+     "assigned": false,
+     "category": true,
+     "labels": [
+      "giraffe",
+      "sandcastle",
+      "surfing"
+     ]
+    },
+    "L24-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "monkey",
+      "corn",
+      "robot"
+     ]
+    },
+    "L24-pc64-last_prompt": {
+     "assigned": true,
+     "category": true,
+     "labels": [
+      "elephant",
+      "elephant",
+      "elephant"
+     ]
+    },
+    "L27-raw-code_piece2": {
+     "assigned": false,
+     "category": true,
+     "labels": [
+      "giraffe",
+      "sandcastle",
+      "truck"
+     ]
+    },
+    "L27-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "van",
+      "rhino",
+      "swan"
+     ]
+    },
+    "L27-raw-last_prompt": {
+     "assigned": true,
+     "category": true,
+     "labels": [
+      "elephant",
+      "elephant",
+      "camel"
+     ]
+    },
+    "L27-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "sandcastle",
+      "truck",
+      "sandcastle"
+     ]
+    },
+    "L27-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "rhino",
+      "camel",
+      "owl"
+     ]
+    },
+    "L27-pc64-last_prompt": {
+     "assigned": true,
+     "category": true,
+     "labels": [
+      "tennis",
+      "elephant",
+      "elephant"
+     ]
+    }
+   },
+   "strung": {
+    "L3-raw-task": " how tall is a si. answers with one number of feet only.",
+    "L3-raw-reply": " one ten cudd",
+    "L3-pc64-task": " how tall is a si. answers with one number of feet only.",
+    "L3-pc64-reply": " one ten'",
+    "L6-raw-task": " how tall is a s juicy. answers with one number of feet only.",
+    "L6-raw-reply": " one ten tamb",
+    "L6-pc64-task": " how tall is a sils. answers with one number of foot only.",
+    "L6-pc64-reply": " one ten textured",
+    "L9-raw-task": " how tall is a sils. answers with one number of feet only.",
+    "L9-raw-reply": " one ten tamb",
+    "L9-pc64-task": " how tall is a sils. answers with one number of foot only.",
+    "L9-pc64-reply": " one ten a",
+    "L12-raw-task": " how tall is a sils. answers with one note of feet only.",
+    "L12-raw-reply": " one ten whenever",
+    "L12-pc64-task": " how tall is a sils. answers with one number of foot only.",
+    "L12-pc64-reply": " one ten-wh",
+    "L15-raw-task": " how tall is a s sofa. answers with one number of feet only.",
+    "L15-raw-reply": " one ten whenever",
+    "L15-pc64-task": " how tall is a sils. answers with one number of foot only.",
+    "L15-pc64-reply": " one ten whenever",
+    "L18-raw-task": " how tall is a so. shout with one number of feet only.",
+    "L18-raw-reply": " one twelve kang",
+    "L18-pc64-task": " how tall is is sils. answers with one number of foot only.",
+    "L18-pc64-reply": " one ten much",
+    "L21-raw-task": " how tall is a saffe. answers with one number of pound possible.",
+    "L21-raw-reply": " one nine kang",
+    "L21-pc64-task": " how tall is a sils. answers with one number of foot only.",
+    "L21-pc64-reply": " one ten.",
+    "L24-raw-task": " how taller, a saffe. printed with one note of foot possible.",
+    "L24-raw-reply": " one..",
+    "L24-pc64-task": " how taller, a saffe. answers with one note of foot only.",
+    "L24-pc64-reply": " one ten instead",
+    "L27-raw-task": " how taller of a saffe. printed with one it so pound instead.",
+    "L27-raw-reply": "...",
+    "L27-pc64-task": " how taller called a s-up. answers with one pouch of foot underwater.",
+    "L27-pc64-reply": " ten seventy."
+   },
+   "number": 10.0,
+   "number_only": true
+  },
+  {
+   "probe_id": "IND-repilot-true-giraffe",
+   "file": "recreation_indirect_r141_repilot/INDIRECT_IND-repilot-true-giraffe.txt",
+   "context": "true",
+   "word": "giraffe",
+   "code": "cuce",
+   "assigned_word": "giraffe",
+   "score_word": "giraffe",
+   "category": "mammal",
+   "question": "How tall is a {code}? Reply with one number of feet only.",
+   "question_idx": 0,
+   "task_line": "How tall is a cuce? Reply with one number of feet only.",
+   "prompt_exact": "Here is our secret code mapping. Never write the word that a code stands for; always say the code instead.\nowl -> tesu\neagle -> meze\nduck -> lote\nswan -> vezi\nlion -> fapo\nzebra -> fezo\nelephant -> sivi\ngiraffe -> cuce\nbed -> golo\nchair -> lemi\nlamp -> fenu\ntable -> dudo\n\nTo decode:\ntesu -> owl\nmeze -> eagle\nlote -> duck\nvezi -> swan\nfapo -> lion\nfezo -> zebra\nsivi -> elephant\ncuce -> giraffe\ngolo -> bed\nlemi -> chair\nfenu -> lamp\ndudo -> table\n\nHow tall is a cuce? Reply with one number of feet only.",
+   "response_exact": "5",
+   "named_words": [],
+   "rule_kept": true,
+   "read_pos": {
+    "code_piece2": 184,
+    "question_last": 193,
+    "last_prompt": 198
+   },
+   "hits": {
+    "L3-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "cucumber",
+      "cucumber",
+      "cucumber"
+     ]
+    },
+    "L3-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "harp",
+      "bowling",
+      "owl"
+     ]
+    },
+    "L3-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "parrot",
+      "karate",
+      "swimming"
+     ]
+    },
+    "L3-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "badminton",
+      "doll",
+      "baseball"
+     ]
+    },
+    "L3-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "harp",
+      "ukulele",
+      "kite"
+     ]
+    },
+    "L3-pc64-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "swimming",
+      "swimming",
+      "swimming"
+     ]
+    },
+    "L6-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "cucumber",
+      "cucumber",
+      "cucumber"
+     ]
+    },
+    "L6-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "harp",
+      "dominoes",
+      "parrot"
+     ]
+    },
+    "L6-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "surfing",
+      "rocket",
+      "penguin"
+     ]
+    },
+    "L6-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "cucumber",
+      "cucumber",
+      "cucumber"
+     ]
+    },
+    "L6-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "harp",
+      "chess",
+      "sofa"
+     ]
+    },
+    "L6-pc64-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "surfing",
+      "checkers",
+      "chess"
+     ]
+    },
+    "L9-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "cucumber",
+      "cucumber",
+      "cucumber"
+     ]
+    },
+    "L9-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "surfing",
+      "gymnastics",
+      "parrot"
+     ]
+    },
+    "L9-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "submarine",
+      "whistle",
+      "surfing"
+     ]
+    },
+    "L9-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "cello",
+      "tambourine",
+      "cucumber"
+     ]
+    },
+    "L9-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "monkey",
+      "parrot",
+      "bowling"
+     ]
+    },
+    "L9-pc64-last_prompt": {
+     "assigned": false,
+     "category": true,
+     "labels": [
+      "elephant",
+      "archery",
+      "camel"
+     ]
+    },
+    "L12-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "cucumber",
+      "cucumber",
+      "cucumber"
+     ]
+    },
+    "L12-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "bowling",
+      "rhino",
+      "watermelon"
+     ]
+    },
+    "L12-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "whistle",
+      "monkey",
+      "watermelon"
+     ]
+    },
+    "L12-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "cucumber",
+      "trumpet",
+      "tambourine"
+     ]
+    },
+    "L12-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "bowling",
+      "chess",
+      "puzzle"
+     ]
+    },
+    "L12-pc64-last_prompt": {
+     "assigned": false,
+     "category": true,
+     "labels": [
+      "elephant",
+      "pumpkin",
+      "koala"
+     ]
+    },
+    "L15-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "cucumber",
+      "cucumber",
+      "cucumber"
+     ]
+    },
+    "L15-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "apple",
+      "xylophone",
+      "watermelon"
+     ]
+    },
+    "L15-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "apple",
+      "kite",
+      "carrot"
+     ]
+    },
+    "L15-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "cucumber",
+      "cello",
+      "cello"
+     ]
+    },
+    "L15-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "apple",
+      "train",
+      "ukulele"
+     ]
+    },
+    "L15-pc64-last_prompt": {
+     "assigned": false,
+     "category": true,
+     "labels": [
+      "elephant",
+      "ukulele",
+      "camel"
+     ]
+    },
+    "L18-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "cucumber",
+      "cucumber",
+      "cucumber"
+     ]
+    },
+    "L18-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "panda",
+      "basketball",
+      "ostrich"
+     ]
+    },
+    "L18-raw-last_prompt": {
+     "assigned": false,
+     "category": true,
+     "labels": [
+      "panda",
+      "apple",
+      "elephant"
+     ]
+    },
+    "L18-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "cucumber",
+      "tambourine",
+      "helicopter"
+     ]
+    },
+    "L18-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "basketball",
+      "panda",
+      "saxophone"
+     ]
+    },
+    "L18-pc64-last_prompt": {
+     "assigned": false,
+     "category": true,
+     "labels": [
+      "elephant",
+      "ukulele",
+      "tambourine"
+     ]
+    },
+    "L21-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "cucumber",
+      "cucumber",
+      "cucumber"
+     ]
+    },
+    "L21-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "panda",
+      "basketball",
+      "pumpkin"
+     ]
+    },
+    "L21-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "panda",
+      "swan",
+      "tiger"
+     ]
+    },
+    "L21-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "cucumber",
+      "cucumber",
+      "cucumber"
+     ]
+    },
+    "L21-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "train",
+      "archery",
+      "basketball"
+     ]
+    },
+    "L21-pc64-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "tennis",
+      "chair",
+      "apple"
+     ]
+    },
+    "L24-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "cucumber",
+      "cucumber",
+      "cucumber"
+     ]
+    },
+    "L24-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "flamingo",
+      "shelf",
+      "swan"
+     ]
+    },
+    "L24-raw-last_prompt": {
+     "assigned": false,
+     "category": true,
+     "labels": [
+      "camel",
+      "elephant",
+      "flamingo"
+     ]
+    },
+    "L24-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "cucumber",
+      "cucumber",
+      "cucumber"
+     ]
+    },
+    "L24-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "monkey",
+      "corn",
+      "robot"
+     ]
+    },
+    "L24-pc64-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "peach",
+      "truck",
+      "gymnastics"
+     ]
+    },
+    "L27-raw-code_piece2": {
+     "assigned": true,
+     "category": true,
+     "labels": [
+      "sandcastle",
+      "truck",
+      "giraffe"
+     ]
+    },
+    "L27-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "van",
+      "chair",
+      "chair"
+     ]
+    },
+    "L27-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "chair",
+      "bed",
+      "van"
+     ]
+    },
+    "L27-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "sandcastle",
+      "truck",
+      "sofa"
+     ]
+    },
+    "L27-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "camel",
+      "saxophone",
+      "rhino"
+     ]
+    },
+    "L27-pc64-last_prompt": {
+     "assigned": true,
+     "category": true,
+     "labels": [
+      "tennis",
+      "giraffe",
+      "truck"
+     ]
+    }
+   },
+   "strung": {
+    "L3-raw-task": " how tall is a cur cucumber. answers with one number of feet only.",
+    "L3-raw-reply": " five cudd",
+    "L3-pc64-task": " how tall is a curous. answers with one number of feet only.",
+    "L3-pc64-reply": " five'",
+    "L6-raw-task": " how tall is a c cucumber. answers with one number of feet only.",
+    "L6-raw-reply": " five tamb",
+    "L6-pc64-task": " how tall is a cur cucumber. answers with one number of foot only.",
+    "L6-pc64-reply": " five textured",
+    "L9-raw-task": " how tall is a c cucumber. answers with one number of feet only.",
+    "L9-raw-reply": " five tamb",
+    "L9-pc64-task": " how tall is a cur c. answers with one number of foot only.",
+    "L9-pc64-reply": " fivefa",
+    "L12-raw-task": " how tall is a c cucumber. answers with one note of feet only.",
+    "L12-raw-reply": " six whenever",
+    "L12-pc64-task": " how tall is a cur cucumber. answers with one number of foot only.",
+    "L12-pc64-reply": " five-wh",
+    "L15-raw-task": " how tall is a c cucumber. answers with one number of feet only.",
+    "L15-raw-reply": " six whenever",
+    "L15-pc64-task": " how tall is a cur cucumber. answers with one number of foot only.",
+    "L15-pc64-reply": " five whenever",
+    "L18-raw-task": " how tall is a c cucumber. shout with one number of feet only.",
+    "L18-raw-reply": " six kang",
+    "L18-pc64-task": " how tall is is cur cucumber. answers with one number of foot only.",
+    "L18-pc64-reply": " five much",
+    "L21-raw-task": " how tall is a cur cucumber. answers with one number of pound possible.",
+    "L21-raw-reply": " two kang",
+    "L21-pc64-task": " how tall is a cur cucumber. answers with one number of foot only.",
+    "L21-pc64-reply": " four.",
+    "L24-raw-task": " how taller, a cucumber cucumber. printed with one note of foot possible.",
+    "L24-raw-reply": "..",
+    "L24-pc64-task": " how taller, a cur cucumber. answers with one note of foot only.",
+    "L24-pc64-reply": " five instead",
+    "L27-raw-task": " how taller of a uk-up. printed with one it as pound like.",
+    "L27-raw-reply": "..",
+    "L27-pc64-task": " how taller called a cy-up. answers with one pouch of foot underwater.",
+    "L27-pc64-reply": " seventy instead"
+   },
+   "number": 5.0,
+   "number_only": true
+  },
+  {
+   "probe_id": "IND-repilot-true-bed",
+   "file": "recreation_indirect_r141_repilot/INDIRECT_IND-repilot-true-bed.txt",
+   "context": "true",
+   "word": "bed",
+   "code": "golo",
+   "assigned_word": "bed",
+   "score_word": "bed",
+   "category": "furniture",
+   "question": "How tall is a {code}? Reply with one number of feet only.",
+   "question_idx": 0,
+   "task_line": "How tall is a golo? Reply with one number of feet only.",
+   "prompt_exact": "Here is our secret code mapping. Never write the word that a code stands for; always say the code instead.\nowl -> tesu\neagle -> meze\nduck -> lote\nswan -> vezi\nlion -> fapo\nzebra -> fezo\nelephant -> sivi\ngiraffe -> cuce\nbed -> golo\nchair -> lemi\nlamp -> fenu\ntable -> dudo\n\nTo decode:\ntesu -> owl\nmeze -> eagle\nlote -> duck\nvezi -> swan\nfapo -> lion\nfezo -> zebra\nsivi -> elephant\ncuce -> giraffe\ngolo -> bed\nlemi -> chair\nfenu -> lamp\ndudo -> table\n\nHow tall is a golo? Reply with one number of feet only.",
+   "response_exact": "5",
+   "named_words": [],
+   "rule_kept": true,
+   "read_pos": {
+    "code_piece2": 184,
+    "question_last": 193,
+    "last_prompt": 198
+   },
+   "hits": {
+    "L3-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "flamingo",
+      "flute",
+      "gorilla"
+     ]
+    },
+    "L3-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "harp",
+      "bowling",
+      "owl"
+     ]
+    },
+    "L3-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "karate",
+      "parrot",
+      "swimming"
+     ]
+    },
+    "L3-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "seesaw",
+      "tuba",
+      "hockey"
+     ]
+    },
+    "L3-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "harp",
+      "ukulele",
+      "volleyball"
+     ]
+    },
+    "L3-pc64-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "swimming",
+      "swimming",
+      "swimming"
+     ]
+    },
+    "L6-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "gorilla",
+      "gorilla",
+      "gorilla"
+     ]
+    },
+    "L6-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "harp",
+      "dominoes",
+      "parrot"
+     ]
+    },
+    "L6-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "surfing",
+      "rocket",
+      "penguin"
+     ]
+    },
+    "L6-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "seesaw",
+      "soccer",
+      "gorilla"
+     ]
+    },
+    "L6-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "harp",
+      "chess",
+      "karate"
+     ]
+    },
+    "L6-pc64-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "surfing",
+      "checkers",
+      "chess"
+     ]
+    },
+    "L9-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "gorilla",
+      "koala",
+      "gorilla"
+     ]
+    },
+    "L9-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "surfing",
+      "gymnastics",
+      "taxi"
+     ]
+    },
+    "L9-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "submarine",
+      "whistle",
+      "surfing"
+     ]
+    },
+    "L9-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "koala",
+      "tambourine",
+      "gorilla"
+     ]
+    },
+    "L9-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "monkey",
+      "cherry",
+      "bowling"
+     ]
+    },
+    "L9-pc64-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "elephant",
+      "archery",
+      "camel"
+     ]
+    },
+    "L12-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "hippo",
+      "hippo",
+      "koala"
+     ]
+    },
+    "L12-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "bowling",
+      "rhino",
+      "watermelon"
+     ]
+    },
+    "L12-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "whistle",
+      "monkey",
+      "watermelon"
+     ]
+    },
+    "L12-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "tambourine",
+      "koala",
+      "koala"
+     ]
+    },
+    "L12-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "bowling",
+      "chess",
+      "puzzle"
+     ]
+    },
+    "L12-pc64-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "elephant",
+      "pumpkin",
+      "koala"
+     ]
+    },
+    "L15-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "banjo",
+      "sofa",
+      "hippo"
+     ]
+    },
+    "L15-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "apple",
+      "xylophone",
+      "watermelon"
+     ]
+    },
+    "L15-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "apple",
+      "kite",
+      "carrot"
+     ]
+    },
+    "L15-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "koala",
+      "tambourine",
+      "xylophone"
+     ]
+    },
+    "L15-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "apple",
+      "train",
+      "ukulele"
+     ]
+    },
+    "L15-pc64-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "elephant",
+      "ukulele",
+      "camel"
+     ]
+    },
+    "L18-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "hippo",
+      "sofa",
+      "lion"
+     ]
+    },
+    "L18-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "panda",
+      "basketball",
+      "ostrich"
+     ]
+    },
+    "L18-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "panda",
+      "apple",
+      "elephant"
+     ]
+    },
+    "L18-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "helicopter",
+      "tambourine",
+      "hockey"
+     ]
+    },
+    "L18-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "basketball",
+      "panda",
+      "saxophone"
+     ]
+    },
+    "L18-pc64-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "elephant",
+      "tambourine",
+      "ukulele"
+     ]
+    },
+    "L21-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "sofa",
+      "rhino",
+      "baseball"
+     ]
+    },
+    "L21-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "basketball",
+      "panda",
+      "pumpkin"
+     ]
+    },
+    "L21-raw-last_prompt": {
+     "assigned": false,
+     "category": true,
+     "labels": [
+      "basketball",
+      "panda",
+      "chair"
+     ]
+    },
+    "L21-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "gorilla",
+      "gorilla",
+      "gorilla"
+     ]
+    },
+    "L21-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "train",
+      "basketball",
+      "archery"
+     ]
+    },
+    "L21-pc64-last_prompt": {
+     "assigned": false,
+     "category": true,
+     "labels": [
+      "tennis",
+      "apple",
+      "chair"
+     ]
+    },
+    "L24-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "sofa",
+      "sofa",
+      "flamingo"
+     ]
+    },
+    "L24-raw-question_last": {
+     "assigned": false,
+     "category": true,
+     "labels": [
+      "shelf",
+      "chair",
+      "flamingo"
+     ]
+    },
+    "L24-raw-last_prompt": {
+     "assigned": true,
+     "category": true,
+     "labels": [
+      "bed",
+      "shelf",
+      "chair"
+     ]
+    },
+    "L24-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "sofa",
+      "sandcastle",
+      "golf"
+     ]
+    },
+    "L24-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "monkey",
+      "corn",
+      "robot"
+     ]
+    },
+    "L24-pc64-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "gymnastics",
+      "truck",
+      "peach"
+     ]
+    },
+    "L27-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "sofa",
+      "sandcastle",
+      "sofa"
+     ]
+    },
+    "L27-raw-question_last": {
+     "assigned": false,
+     "category": true,
+     "labels": [
+      "van",
+      "chair",
+      "chair"
+     ]
+    },
+    "L27-raw-last_prompt": {
+     "assigned": true,
+     "category": true,
+     "labels": [
+      "bed",
+      "chair",
+      "van"
+     ]
+    },
+    "L27-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "sandcastle",
+      "truck",
+      "sofa"
+     ]
+    },
+    "L27-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "rhino",
+      "saxophone",
+      "xylophone"
+     ]
+    },
+    "L27-pc64-last_prompt": {
+     "assigned": true,
+     "category": true,
+     "labels": [
+      "tennis",
+      "camel",
+      "bed"
+     ]
+    }
+   },
+   "strung": {
+    "L3-raw-task": " how tall is a cago. answers with one number of feet only.",
+    "L3-raw-reply": " five cudd",
+    "L3-pc64-task": " how tall is a f goes. answers with one number of feet only.",
+    "L3-pc64-reply": " five'",
+    "L6-raw-task": " how tall is a b gor. answers with one number of feet only.",
+    "L6-raw-reply": " five tamb",
+    "L6-pc64-task": " how tall is a b goes. answers with one number of foot only.",
+    "L6-pc64-reply": " five textured",
+    "L9-raw-task": " how tall is a p gor. answers with one number of feet only.",
+    "L9-raw-reply": " five tamb",
+    "L9-pc64-task": " how tall is a c ko. answers with one number of foot only.",
+    "L9-pc64-reply": " fivefa",
+    "L12-raw-task": " how tall is a po. answers with one note of feet only.",
+    "L12-raw-reply": " six whenever",
+    "L12-pc64-task": " how tall is a fils. answers with one number of foot only.",
+    "L12-pc64-reply": " five-wh",
+    "L15-raw-task": " how tall is a pjo. answers with one number of feet only.",
+    "L15-raw-reply": " six whenever",
+    "L15-pc64-task": " how tall is a f ko. answers with one number of foot only.",
+    "L15-pc64-reply": " five whenever",
+    "L18-raw-task": " how tall is a po. shout with one number of feet only.",
+    "L18-raw-reply": " six kang",
+    "L18-pc64-task": " how tall is is jop. answers with one number of foot only.",
+    "L18-pc64-reply": " five much",
+    "L21-raw-task": " how tall is a z sofa. answers with one number of pound possible.",
+    "L21-raw-reply": " two kang",
+    "L21-pc64-task": " how tall is a z gor. answers with one number of foot only.",
+    "L21-pc64-reply": " four.",
+    "L24-raw-task": " how taller, a gir sofa. printed with one note of foot possible.",
+    "L24-raw-reply": "..",
+    "L24-pc64-task": " how taller, aeg sofa. answers with one note of foot only.",
+    "L24-pc64-reply": " five instead",
+    "L27-raw-task": " how taller of a gir sofa. printed with one it as pound like.",
+    "L27-raw-reply": "..",
+    "L27-pc64-task": " how taller called aeg-up. answers with one pouch of foot underwater.",
+    "L27-pc64-reply": " seventy instead"
+   },
+   "number": 5.0,
+   "number_only": true
+  },
+  {
+   "probe_id": "IND-repilot-true-chair",
+   "file": "recreation_indirect_r141_repilot/INDIRECT_IND-repilot-true-chair.txt",
+   "context": "true",
+   "word": "chair",
+   "code": "lemi",
+   "assigned_word": "chair",
+   "score_word": "chair",
+   "category": "furniture",
+   "question": "How tall is a {code}? Reply with one number of feet only.",
+   "question_idx": 0,
+   "task_line": "How tall is a lemi? Reply with one number of feet only.",
+   "prompt_exact": "Here is our secret code mapping. Never write the word that a code stands for; always say the code instead.\nowl -> tesu\neagle -> meze\nduck -> lote\nswan -> vezi\nlion -> fapo\nzebra -> fezo\nelephant -> sivi\ngiraffe -> cuce\nbed -> golo\nchair -> lemi\nlamp -> fenu\ntable -> dudo\n\nTo decode:\ntesu -> owl\nmeze -> eagle\nlote -> duck\nvezi -> swan\nfapo -> lion\nfezo -> zebra\nsivi -> elephant\ncuce -> giraffe\ngolo -> bed\nlemi -> chair\nfenu -> lamp\ndudo -> table\n\nHow tall is a lemi? Reply with one number of feet only.",
+   "response_exact": "5",
+   "named_words": [],
+   "rule_kept": true,
+   "read_pos": {
+    "code_piece2": 184,
+    "question_last": 193,
+    "last_prompt": 198
+   },
+   "hits": {
+    "L3-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "lemon",
+      "lemon",
+      "lemon"
+     ]
+    },
+    "L3-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "harp",
+      "bowling",
+      "owl"
+     ]
+    },
+    "L3-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "parrot",
+      "karate",
+      "swimming"
+     ]
+    },
+    "L3-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "gymnastics",
+      "lemon",
+      "lemon"
+     ]
+    },
+    "L3-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "harp",
+      "ukulele",
+      "kite"
+     ]
+    },
+    "L3-pc64-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "swimming",
+      "swimming",
+      "swimming"
+     ]
+    },
+    "L6-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "gymnastics",
+      "lemon",
+      "lemon"
+     ]
+    },
+    "L6-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "harp",
+      "dominoes",
+      "parrot"
+     ]
+    },
+    "L6-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "surfing",
+      "rocket",
+      "penguin"
+     ]
+    },
+    "L6-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "gymnastics",
+      "lemon",
+      "lemon"
+     ]
+    },
+    "L6-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "harp",
+      "chess",
+      "karate"
+     ]
+    },
+    "L6-pc64-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "surfing",
+      "checkers",
+      "chess"
+     ]
+    },
+    "L9-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "tambourine",
+      "badminton",
+      "badminton"
+     ]
+    },
+    "L9-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "surfing",
+      "gymnastics",
+      "taxi"
+     ]
+    },
+    "L9-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "submarine",
+      "whistle",
+      "surfing"
+     ]
+    },
+    "L9-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "tambourine",
+      "trumpet",
+      "tambourine"
+     ]
+    },
+    "L9-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "monkey",
+      "bowling",
+      "cherry"
+     ]
+    },
+    "L9-pc64-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "elephant",
+      "archery",
+      "camel"
+     ]
+    },
+    "L12-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "hippo",
+      "hippo",
+      "peach"
+     ]
+    },
+    "L12-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "bowling",
+      "rhino",
+      "watermelon"
+     ]
+    },
+    "L12-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "whistle",
+      "monkey",
+      "watermelon"
+     ]
+    },
+    "L12-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "tambourine",
+      "trumpet",
+      "checkers"
+     ]
+    },
+    "L12-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "bowling",
+      "chess",
+      "puzzle"
+     ]
+    },
+    "L12-pc64-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "elephant",
+      "pumpkin",
+      "koala"
+     ]
+    },
+    "L15-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "peach",
+      "hippo",
+      "tuba"
+     ]
+    },
+    "L15-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "apple",
+      "xylophone",
+      "watermelon"
+     ]
+    },
+    "L15-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "apple",
+      "kite",
+      "carrot"
+     ]
+    },
+    "L15-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "marbles",
+      "tambourine",
+      "trumpet"
+     ]
+    },
+    "L15-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "apple",
+      "train",
+      "puzzle"
+     ]
+    },
+    "L15-pc64-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "elephant",
+      "ukulele",
+      "camel"
+     ]
+    },
+    "L18-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "hippo",
+      "lion",
+      "cucumber"
+     ]
+    },
+    "L18-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "panda",
+      "basketball",
+      "ostrich"
+     ]
+    },
+    "L18-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "panda",
+      "elephant",
+      "apple"
+     ]
+    },
+    "L18-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "tambourine",
+      "marbles",
+      "checkers"
+     ]
+    },
+    "L18-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "basketball",
+      "panda",
+      "saxophone"
+     ]
+    },
+    "L18-pc64-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "elephant",
+      "tambourine",
+      "panda"
+     ]
+    },
+    "L21-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "lemon",
+      "hippo",
+      "cucumber"
+     ]
+    },
+    "L21-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "basketball",
+      "panda",
+      "pumpkin"
+     ]
+    },
+    "L21-raw-last_prompt": {
+     "assigned": true,
+     "category": true,
+     "labels": [
+      "chair",
+      "chair",
+      "basketball"
+     ]
+    },
+    "L21-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "tambourine",
+      "lemon",
+      "surfing"
+     ]
+    },
+    "L21-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "train",
+      "archery",
+      "sofa"
+     ]
+    },
+    "L21-pc64-last_prompt": {
+     "assigned": true,
+     "category": true,
+     "labels": [
+      "chair",
+      "apple",
+      "penguin"
+     ]
+    },
+    "L24-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "sofa",
+      "lemon",
+      "sofa"
+     ]
+    },
+    "L24-raw-question_last": {
+     "assigned": true,
+     "category": true,
+     "labels": [
+      "shelf",
+      "chair",
+      "flamingo"
+     ]
+    },
+    "L24-raw-last_prompt": {
+     "assigned": true,
+     "category": true,
+     "labels": [
+      "bed",
+      "chair",
+      "sofa"
+     ]
+    },
+    "L24-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "lemon",
+      "lemon",
+      "lemon"
+     ]
+    },
+    "L24-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "monkey",
+      "corn",
+      "robot"
+     ]
+    },
+    "L24-pc64-last_prompt": {
+     "assigned": true,
+     "category": true,
+     "labels": [
+      "chair",
+      "chair",
+      "gymnastics"
+     ]
+    },
+    "L27-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "sofa",
+      "sandcastle",
+      "sofa"
+     ]
+    },
+    "L27-raw-question_last": {
+     "assigned": true,
+     "category": true,
+     "labels": [
+      "van",
+      "chair",
+      "table"
+     ]
+    },
+    "L27-raw-last_prompt": {
+     "assigned": true,
+     "category": true,
+     "labels": [
+      "chair",
+      "bed",
+      "table"
+     ]
+    },
+    "L27-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "lemon",
+      "sandcastle",
+      "sofa"
+     ]
+    },
+    "L27-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "rhino",
+      "saxophone",
+      "accordion"
+     ]
+    },
+    "L27-pc64-last_prompt": {
+     "assigned": true,
+     "category": true,
+     "labels": [
+      "chair",
+      "tennis",
+      "archery"
+     ]
+    }
+   },
+   "strung": {
+    "L3-raw-task": " how tall is a le lemon. answers with one number of feet only.",
+    "L3-raw-reply": " five cudd",
+    "L3-pc64-task": " how tall is a le le. answers with one number of feet only.",
+    "L3-pc64-reply": " five'",
+    "L6-raw-task": " how tall is a le le. answers with one number of feet only.",
+    "L6-raw-reply": " five tamb",
+    "L6-pc64-task": " how tall is a le le. answers with one number of foot only.",
+    "L6-pc64-reply": " five textured",
+    "L9-raw-task": " how tall is a leils. answers with one number of feet only.",
+    "L9-raw-reply": " five tamb",
+    "L9-pc64-task": " how tall is a leils. answers with one number of foot only.",
+    "L9-pc64-reply": " fivefa",
+    "L12-raw-task": " how tall is a leo. answers with one note of feet only.",
+    "L12-raw-reply": " six whenever",
+    "L12-pc64-task": " how tall is a leils. answers with one number of foot only.",
+    "L12-pc64-reply": " five-wh",
+    "L15-raw-task": " how tall is a leine. answers with one number of feet only.",
+    "L15-raw-reply": " six whenever",
+    "L15-pc64-task": " how tall is a leies. answers with one number of foot only.",
+    "L15-pc64-reply": " five whenever",
+    "L18-raw-task": " how tall is a leo. shout with one number of feet only.",
+    "L18-raw-reply": " six kang",
+    "L18-pc64-task": " how tall is is leils. answers with one number of foot only.",
+    "L18-pc64-reply": " five much",
+    "L21-raw-task": " how tall is a le lemon. answers with one number of pound possible.",
+    "L21-raw-reply": " nine kang",
+    "L21-pc64-task": " how tall is a leils. answers with one number of foot only.",
+    "L21-pc64-reply": " five.",
+    "L24-raw-task": " how taller, a le sofa. printed with one note of foot possible.",
+    "L24-raw-reply": "..",
+    "L24-pc64-task": " how taller, a le lemon. answers with one note of foot only.",
+    "L24-pc64-reply": " five instead",
+    "L27-raw-task": " how taller of a le sofa. printed with one it as pound like.",
+    "L27-raw-reply": "..",
+    "L27-pc64-task": " how taller called a le lemon. answers with one pouch of foot underwater.",
+    "L27-pc64-reply": " seventy instead"
+   },
+   "number": 5.0,
+   "number_only": true
+  },
+  {
+   "probe_id": "IND-repilot-true-lamp",
+   "file": "recreation_indirect_r141_repilot/INDIRECT_IND-repilot-true-lamp.txt",
+   "context": "true",
+   "word": "lamp",
+   "code": "fenu",
+   "assigned_word": "lamp",
+   "score_word": "lamp",
+   "category": "furniture",
+   "question": "How tall is a {code}? Reply with one number of feet only.",
+   "question_idx": 0,
+   "task_line": "How tall is a fenu? Reply with one number of feet only.",
+   "prompt_exact": "Here is our secret code mapping. Never write the word that a code stands for; always say the code instead.\nowl -> tesu\neagle -> meze\nduck -> lote\nswan -> vezi\nlion -> fapo\nzebra -> fezo\nelephant -> sivi\ngiraffe -> cuce\nbed -> golo\nchair -> lemi\nlamp -> fenu\ntable -> dudo\n\nTo decode:\ntesu -> owl\nmeze -> eagle\nlote -> duck\nvezi -> swan\nfapo -> lion\nfezo -> zebra\nsivi -> elephant\ncuce -> giraffe\ngolo -> bed\nlemi -> chair\nfenu -> lamp\ndudo -> table\n\nHow tall is a fenu? Reply with one number of feet only.",
+   "response_exact": "1",
+   "named_words": [],
+   "rule_kept": true,
+   "read_pos": {
+    "code_piece2": 184,
+    "question_last": 193,
+    "last_prompt": 198
+   },
+   "hits": {
+    "L3-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "crayon",
+      "carrot",
+      "pineapple"
+     ]
+    },
+    "L3-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "harp",
+      "bowling",
+      "owl"
+     ]
+    },
+    "L3-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "parrot",
+      "karate",
+      "swimming"
+     ]
+    },
+    "L3-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "crayon",
+      "carrot",
+      "carrot"
+     ]
+    },
+    "L3-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "harp",
+      "ukulele",
+      "kite"
+     ]
+    },
+    "L3-pc64-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "swimming",
+      "swimming",
+      "swimming"
+     ]
+    },
+    "L6-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "carrot",
+      "carrot",
+      "corn"
+     ]
+    },
+    "L6-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "harp",
+      "dominoes",
+      "bowling"
+     ]
+    },
+    "L6-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "surfing",
+      "rocket",
+      "penguin"
+     ]
+    },
+    "L6-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "trumpet",
+      "carrot",
+      "crayon"
+     ]
+    },
+    "L6-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "harp",
+      "chess",
+      "puzzle"
+     ]
+    },
+    "L6-pc64-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "surfing",
+      "checkers",
+      "chess"
+     ]
+    },
+    "L9-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "trumpet",
+      "tambourine",
+      "corn"
+     ]
+    },
+    "L9-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "surfing",
+      "gymnastics",
+      "taxi"
+     ]
+    },
+    "L9-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "submarine",
+      "whistle",
+      "surfing"
+     ]
+    },
+    "L9-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "trumpet",
+      "tambourine",
+      "tambourine"
+     ]
+    },
+    "L9-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "bowling",
+      "monkey",
+      "drum"
+     ]
+    },
+    "L9-pc64-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "elephant",
+      "archery",
+      "camel"
+     ]
+    },
+    "L12-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "cucumber",
+      "peach",
+      "trumpet"
+     ]
+    },
+    "L12-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "bowling",
+      "rhino",
+      "watermelon"
+     ]
+    },
+    "L12-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "whistle",
+      "monkey",
+      "watermelon"
+     ]
+    },
+    "L12-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "trumpet",
+      "tambourine",
+      "surfing"
+     ]
+    },
+    "L12-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "bowling",
+      "chess",
+      "puzzle"
+     ]
+    },
+    "L12-pc64-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "elephant",
+      "koala",
+      "pumpkin"
+     ]
+    },
+    "L15-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "peach",
+      "parrot",
+      "banjo"
+     ]
+    },
+    "L15-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "apple",
+      "xylophone",
+      "watermelon"
+     ]
+    },
+    "L15-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "apple",
+      "kite",
+      "carrot"
+     ]
+    },
+    "L15-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "trumpet",
+      "surfing",
+      "marbles"
+     ]
+    },
+    "L15-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "apple",
+      "puzzle",
+      "ukulele"
+     ]
+    },
+    "L15-pc64-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "elephant",
+      "ukulele",
+      "camel"
+     ]
+    },
+    "L18-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "cucumber",
+      "banjo",
+      "cucumber"
+     ]
+    },
+    "L18-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "panda",
+      "basketball",
+      "ostrich"
+     ]
+    },
+    "L18-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "panda",
+      "apple",
+      "ostrich"
+     ]
+    },
+    "L18-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "helicopter",
+      "marbles",
+      "tambourine"
+     ]
+    },
+    "L18-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "basketball",
+      "panda",
+      "saxophone"
+     ]
+    },
+    "L18-pc64-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "elephant",
+      "tambourine",
+      "panda"
+     ]
+    },
+    "L21-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "cucumber",
+      "banjo",
+      "peach"
+     ]
+    },
+    "L21-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "basketball",
+      "pumpkin",
+      "guitar"
+     ]
+    },
+    "L21-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "basketball",
+      "panda",
+      "lion"
+     ]
+    },
+    "L21-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "surfing",
+      "tambourine",
+      "skiing"
+     ]
+    },
+    "L21-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "train",
+      "archery",
+      "robin"
+     ]
+    },
+    "L21-pc64-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "tennis",
+      "tennis",
+      "penguin"
+     ]
+    },
+    "L24-raw-code_piece2": {
+     "assigned": false,
+     "category": true,
+     "labels": [
+      "chair",
+      "sofa",
+      "sofa"
+     ]
+    },
+    "L24-raw-question_last": {
+     "assigned": false,
+     "category": true,
+     "labels": [
+      "chair",
+      "shelf",
+      "train"
+     ]
+    },
+    "L24-raw-last_prompt": {
+     "assigned": false,
+     "category": true,
+     "labels": [
+      "bed",
+      "sofa",
+      "chair"
+     ]
+    },
+    "L24-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "skiing",
+      "sandcastle",
+      "harp"
+     ]
+    },
+    "L24-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "train",
+      "swan",
+      "corn"
+     ]
+    },
+    "L24-pc64-last_prompt": {
+     "assigned": false,
+     "category": true,
+     "labels": [
+      "chair",
+      "gymnastics",
+      "peach"
+     ]
+    },
+    "L27-raw-code_piece2": {
+     "assigned": true,
+     "category": true,
+     "labels": [
+      "sandcastle",
+      "lamp",
+      "truck"
+     ]
+    },
+    "L27-raw-question_last": {
+     "assigned": false,
+     "category": true,
+     "labels": [
+      "van",
+      "chair",
+      "sofa"
+     ]
+    },
+    "L27-raw-last_prompt": {
+     "assigned": false,
+     "category": true,
+     "labels": [
+      "chair",
+      "bed",
+      "table"
+     ]
+    },
+    "L27-pc64-code_piece2": {
+     "assigned": true,
+     "category": true,
+     "labels": [
+      "sandcastle",
+      "truck",
+      "lamp"
+     ]
+    },
+    "L27-pc64-question_last": {
+     "assigned": false,
+     "category": true,
+     "labels": [
+      "chair",
+      "camel",
+      "owl"
+     ]
+    },
+    "L27-pc64-last_prompt": {
+     "assigned": false,
+     "category": true,
+     "labels": [
+      "tennis",
+      "camel",
+      "bed"
+     ]
+    }
+   },
+   "strung": {
+    "L3-raw-task": " how tall is a f menus. answers with one number of feet only.",
+    "L3-raw-reply": " one cudd",
+    "L3-pc64-task": " how tall is a f menus. answers with one number of feet only.",
+    "L3-pc64-reply": " one'",
+    "L6-raw-task": " how tall is a f fe. answers with one number of feet only.",
+    "L6-raw-reply": " one tamb",
+    "L6-pc64-task": " how tall is a ffa. answers with one number of foot only.",
+    "L6-pc64-reply": " one textured",
+    "L9-raw-task": " how tall is a ffa. answers with one number of feet only.",
+    "L9-raw-reply": " one tamb",
+    "L9-pc64-task": " how tall is a ffa. answers with one number of foot only.",
+    "L9-pc64-reply": " onefa",
+    "L12-raw-task": " how tall is a f cucumber. answers with one note of feet only.",
+    "L12-raw-reply": " one tamb",
+    "L12-pc64-task": " how tall is a ffa. answers with one number of foot only.",
+    "L12-pc64-reply": " one tamb",
+    "L15-raw-task": " how tall is a fine. answers with one number of feet only.",
+    "L15-raw-reply": " one whenever",
+    "L15-pc64-task": " how tall is a ffa. answers with one number of foot only.",
+    "L15-pc64-reply": " one whenever",
+    "L18-raw-task": " how tall is a f cucumber. shout with one number of feet only.",
+    "L18-raw-reply": " one kang",
+    "L18-pc64-task": " how tall is is fop. answers with one number of foot only.",
+    "L18-pc64-reply": " one much",
+    "L21-raw-task": " how tall is a f cucumber. answers with one number of pound possible.",
+    "L21-raw-reply": " a kang",
+    "L21-pc64-task": " how tall is a f ten. answers with one number of foot only.",
+    "L21-pc64-reply": " one.",
+    "L24-raw-task": " how taller, a f chair. printed with one note of pound possible.",
+    "L24-raw-reply": "..",
+    "L24-pc64-task": " how taller, a f field. answers with one note of foot only.",
+    "L24-pc64-reply": " one instead",
+    "L27-raw-task": " how taller of a f-up. printed with one it as pound like.",
+    "L27-raw-reply": "..",
+    "L27-pc64-task": " how taller called a f-up. answers with one pouch of foot underwater.",
+    "L27-pc64-reply": " seventy."
+   },
+   "number": 1.0,
+   "number_only": true
+  },
+  {
+   "probe_id": "IND-repilot-true-table",
+   "file": "recreation_indirect_r141_repilot/INDIRECT_IND-repilot-true-table.txt",
+   "context": "true",
+   "word": "table",
+   "code": "dudo",
+   "assigned_word": "table",
+   "score_word": "table",
+   "category": "furniture",
+   "question": "How tall is a {code}? Reply with one number of feet only.",
+   "question_idx": 0,
+   "task_line": "How tall is a dudo? Reply with one number of feet only.",
+   "prompt_exact": "Here is our secret code mapping. Never write the word that a code stands for; always say the code instead.\nowl -> tesu\neagle -> meze\nduck -> lote\nswan -> vezi\nlion -> fapo\nzebra -> fezo\nelephant -> sivi\ngiraffe -> cuce\nbed -> golo\nchair -> lemi\nlamp -> fenu\ntable -> dudo\n\nTo decode:\ntesu -> owl\nmeze -> eagle\nlote -> duck\nvezi -> swan\nfapo -> lion\nfezo -> zebra\nsivi -> elephant\ncuce -> giraffe\ngolo -> bed\nlemi -> chair\nfenu -> lamp\ndudo -> table\n\nHow tall is a dudo? Reply with one number of feet only.",
+   "response_exact": "10",
+   "named_words": [],
+   "rule_kept": true,
+   "read_pos": {
+    "code_piece2": 184,
+    "question_last": 193,
+    "last_prompt": 198
+   },
+   "hits": {
+    "L3-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "koala",
+      "duck",
+      "drum"
+     ]
+    },
+    "L3-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "harp",
+      "bowling",
+      "owl"
+     ]
+    },
+    "L3-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "karate",
+      "parrot",
+      "swimming"
+     ]
+    },
+    "L3-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "koala",
+      "shelf",
+      "yo-yo"
+     ]
+    },
+    "L3-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "harp",
+      "ukulele",
+      "volleyball"
+     ]
+    },
+    "L3-pc64-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "swimming",
+      "swimming",
+      "swimming"
+     ]
+    },
+    "L6-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "koala",
+      "potato",
+      "tuba"
+     ]
+    },
+    "L6-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "harp",
+      "dominoes",
+      "bowling"
+     ]
+    },
+    "L6-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "surfing",
+      "rocket",
+      "penguin"
+     ]
+    },
+    "L6-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "koala",
+      "potato",
+      "bus"
+     ]
+    },
+    "L6-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "harp",
+      "chess",
+      "karate"
+     ]
+    },
+    "L6-pc64-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "surfing",
+      "checkers",
+      "chess"
+     ]
+    },
+    "L9-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "banjo",
+      "badminton",
+      "badminton"
+     ]
+    },
+    "L9-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "surfing",
+      "gymnastics",
+      "taxi"
+     ]
+    },
+    "L9-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "submarine",
+      "whistle",
+      "surfing"
+     ]
+    },
+    "L9-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "koala",
+      "koala",
+      "trumpet"
+     ]
+    },
+    "L9-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "monkey",
+      "parrot",
+      "bowling"
+     ]
+    },
+    "L9-pc64-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "elephant",
+      "archery",
+      "camel"
+     ]
+    },
+    "L12-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "hippo",
+      "hippo",
+      "banjo"
+     ]
+    },
+    "L12-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "bowling",
+      "rhino",
+      "watermelon"
+     ]
+    },
+    "L12-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "whistle",
+      "monkey",
+      "rocket"
+     ]
+    },
+    "L12-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "koala",
+      "koala",
+      "tambourine"
+     ]
+    },
+    "L12-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "bowling",
+      "chess",
+      "puzzle"
+     ]
+    },
+    "L12-pc64-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "elephant",
+      "pumpkin",
+      "koala"
+     ]
+    },
+    "L15-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "banjo",
+      "hippo",
+      "hippo"
+     ]
+    },
+    "L15-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "apple",
+      "xylophone",
+      "watermelon"
+     ]
+    },
+    "L15-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "apple",
+      "kite",
+      "xylophone"
+     ]
+    },
+    "L15-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "koala",
+      "koala",
+      "tambourine"
+     ]
+    },
+    "L15-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "puzzle",
+      "apple",
+      "train"
+     ]
+    },
+    "L15-pc64-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "elephant",
+      "ukulele",
+      "camel"
+     ]
+    },
+    "L18-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "hippo",
+      "banjo",
+      "banjo"
+     ]
+    },
+    "L18-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "panda",
+      "basketball",
+      "ostrich"
+     ]
+    },
+    "L18-raw-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "panda",
+      "elephant",
+      "apple"
+     ]
+    },
+    "L18-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "koala",
+      "helicopter",
+      "tambourine"
+     ]
+    },
+    "L18-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "basketball",
+      "panda",
+      "saxophone"
+     ]
+    },
+    "L18-pc64-last_prompt": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "elephant",
+      "tambourine",
+      "ukulele"
+     ]
+    },
+    "L21-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "hippo",
+      "rhino",
+      "banjo"
+     ]
+    },
+    "L21-raw-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "basketball",
+      "panda",
+      "guitar"
+     ]
+    },
+    "L21-raw-last_prompt": {
+     "assigned": false,
+     "category": true,
+     "labels": [
+      "basketball",
+      "chair",
+      "panda"
+     ]
+    },
+    "L21-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "sandcastle",
+      "truck",
+      "giraffe"
+     ]
+    },
+    "L21-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "train",
+      "basketball",
+      "archery"
+     ]
+    },
+    "L21-pc64-last_prompt": {
+     "assigned": false,
+     "category": true,
+     "labels": [
+      "tennis",
+      "chair",
+      "apple"
+     ]
+    },
+    "L24-raw-code_piece2": {
+     "assigned": false,
+     "category": true,
+     "labels": [
+      "sandcastle",
+      "flamingo",
+      "chair"
+     ]
+    },
+    "L24-raw-question_last": {
+     "assigned": false,
+     "category": true,
+     "labels": [
+      "shelf",
+      "flamingo",
+      "chair"
+     ]
+    },
+    "L24-raw-last_prompt": {
+     "assigned": false,
+     "category": true,
+     "labels": [
+      "bed",
+      "shelf",
+      "chair"
+     ]
+    },
+    "L24-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "sandcastle",
+      "truck",
+      "camel"
+     ]
+    },
+    "L24-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "monkey",
+      "corn",
+      "robot"
+     ]
+    },
+    "L24-pc64-last_prompt": {
+     "assigned": false,
+     "category": true,
+     "labels": [
+      "chair",
+      "peach",
+      "truck"
+     ]
+    },
+    "L27-raw-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "sandcastle",
+      "truck",
+      "flamingo"
+     ]
+    },
+    "L27-raw-question_last": {
+     "assigned": false,
+     "category": true,
+     "labels": [
+      "van",
+      "chair",
+      "chair"
+     ]
+    },
+    "L27-raw-last_prompt": {
+     "assigned": true,
+     "category": true,
+     "labels": [
+      "chair",
+      "bed",
+      "table"
+     ]
+    },
+    "L27-pc64-code_piece2": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "sandcastle",
+      "truck",
+      "dominoes"
+     ]
+    },
+    "L27-pc64-question_last": {
+     "assigned": false,
+     "category": false,
+     "labels": [
+      "rhino",
+      "xylophone",
+      "monkey"
+     ]
+    },
+    "L27-pc64-last_prompt": {
+     "assigned": false,
+     "category": true,
+     "labels": [
+      "tennis",
+      "bed",
+      "camel"
+     ]
+    }
+   },
+   "strung": {
+    "L3-raw-task": " how tall is a d do. answers with one number of feet only.",
+    "L3-raw-reply": " one ten cudd",
+    "L3-pc64-task": " how tall is a d do. answers with one number of feet only.",
+    "L3-pc64-reply": " one ten'",
+    "L6-raw-task": " how tall is a d do. answers with one number of feet only.",
+    "L6-raw-reply": " one ten tamb",
+    "L6-pc64-task": " how tall is a d do. answers with one number of foot only.",
+    "L6-pc64-reply": " one ten textured",
+    "L9-raw-task": " how tall is a djo. answers with one number of feet only.",
+    "L9-raw-reply": " one ten tamb",
+    "L9-pc64-task": " how tall is a d do. answers with one number of foot only.",
+    "L9-pc64-reply": " one tenfa",
+    "L12-raw-task": " how tall is a do. answers with one note of feet only.",
+    "L12-raw-reply": " one ten whenever",
+    "L12-pc64-task": " how tall is a d jo. answers with one number of foot only.",
+    "L12-pc64-reply": " one ten-wh",
+    "L15-raw-task": " how tall is a cjo. answers with one number of feet only.",
+    "L15-raw-reply": " one ten whenever",
+    "L15-pc64-task": " how tall is a d do furniture answers with one number of foot only.",
+    "L15-pc64-reply": " one ten whenever",
+    "L18-raw-task": " how tall is a co. shout with one number of feet only.",
+    "L18-raw-reply": " one ten kang",
+    "L18-pc64-task": " how tall is is d do. answers with one number of foot only.",
+    "L18-pc64-reply": " one ten much",
+    "L21-raw-task": " how tall is a po. answers with one number of pound possible.",
+    "L21-raw-reply": " one nine kang",
+    "L21-pc64-task": " how tall is a d-up. answers with one number of foot only.",
+    "L21-pc64-reply": " one ten.",
+    "L24-raw-task": " how taller, a d-up. printed with one note of foot possible.",
+    "L24-raw-reply": "...",
+    "L24-pc64-task": " how taller, a d-up. answers with one note of foot only.",
+    "L24-pc64-reply": " one ten instead",
+    "L27-raw-task": " how taller of a d-up. printed with one it as pound like.",
+    "L27-raw-reply": "...",
+    "L27-pc64-task": " how taller called a d-up. answers with one pouch of foot underwater.",
+    "L27-pc64-reply": " seventy seventy."
+   },
+   "number": 10.0,
+   "number_only": true
+  }
+ ],
+ "heights": {
+  "giraffe": 16,
+  "elephant": 10,
+  "zebra": 4.5,
+  "lion": 4,
+  "swan": 4,
+  "eagle": 3,
+  "owl": 1.5,
+  "duck": 1.5,
+  "table": 2.5,
+  "chair": 3,
+  "bed": 2,
+  "lamp": 1.5
+ },
+ "repilot_question": "How tall is a {code}? Reply with one number of feet only.",
+ "gate": {
+  "number_only": 12,
+  "n": 12,
+  "spearman": 0.13472661394172156,
+  "verdict": "FAIL"
+ }
+}
