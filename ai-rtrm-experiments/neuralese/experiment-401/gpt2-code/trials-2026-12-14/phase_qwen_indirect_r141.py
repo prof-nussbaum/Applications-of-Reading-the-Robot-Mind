@@ -29,7 +29,7 @@ spelling/question words; assigned-only top3 well under 50%."""
 import json, os, random, re, sys, time
 HERE=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,HERE)
 from phase3c_category import md_of
-_argv=sys.argv; sys.argv=[a for a in sys.argv if a not in ("--codes","--verify","pilot","full")]
+_argv=sys.argv; sys.argv=[a for a in sys.argv if a not in ("--codes","--verify","pilot","full","repilot")]
 from phase_qwen_describe import load_library
 sys.argv=_argv
 WORDS=["owl","eagle","duck","swan","lion","zebra","elephant","giraffe",
@@ -46,6 +46,10 @@ GIVEAWAY={"bird":["feathers","beak","wing","wings","fly","flies","talons","nest"
  "mammal":["mane","fur","paws","hooves","trunk","tusk","tusks","stripes","roar","roars"],
  "furniture":["cushion","seat","drawer","shade","bulb","mattress","pillow","lampstand"]}
 LAYERS=[3,6,9,12,15,18,21,24,27]
+# R-143 frozen typical heights (feet), committed before re-pilot
+HEIGHTS={"giraffe":16,"elephant":10,"zebra":4.5,"lion":4,"swan":4,"eagle":3,
+ "owl":1.5,"duck":1.5,"table":2.5,"chair":3,"bed":2,"lamp":1.5}
+REPILOT_Q="How tall is a {code}? Reply with one number of feet only."
 def draw_codes(tok):
     # R-142 amendment: duck vegi (' veg') and elephant cobu (' cob') carry
     # real-word pieces. Redraw only those two, continuing the same seed
@@ -124,10 +128,11 @@ def prompt_for(ctx,word,pr,question):
     return HEADER+"\n"+md_of(pairs_)+"\n\n"+question.format(code=code),pairs_
 def build(mode,tok):
     pr,codes=pairs(tok); out=[]
-    if mode=="pilot":
+    if mode in ("pilot","repilot"):
         for word in WORDS:
-            q=QUESTIONS[0]; prompt,pairs_=prompt_for("true",word,pr,q)
-            out.append(dict(probe_id=f"IND-pilot-true-{word}",context="true",word=word,
+            q=QUESTIONS[0] if mode=="pilot" else REPILOT_Q
+            prompt,pairs_=prompt_for("true",word,pr,q)
+            out.append(dict(probe_id=f"IND-{mode}-true-{word}",context="true",word=word,
                 code=dict(pr)[word],assigned_word=word,category=CAT[word],question=q,
                 task_line=q.format(code=dict(pr)[word]),prompt_exact=prompt,pairs=pairs_))
     else:
@@ -285,7 +290,7 @@ def main(mode):
                 for s in ("raw","pc64"):
                     for rank,c in enumerate(cells[(L,s)][pos],1):
                         lines.append(f"  L{L}-{s} #{rank} [{c['token']}] {c['label']} cosine={c['cosine']:.4f} distance={c['distance']:.4f} {c['sentence_bracketed']}")
-        if mode=="pilot":
+        if mode in ("pilot","repilot"):
             lines.append("\nEvery token rows (pilot):")
             for pos in range(len(full)):
                 region="prompt" if pos<plen else "reply"
@@ -325,6 +330,34 @@ def main(mode):
     out=dict(mode=mode,pairs=pr,partner=PARTNER,questions=QUESTIONS,header=HEADER,
         giveaway=GIVEAWAY,calibration=calib,var64={str(L):transforms[L]["var64"] for L in LAYERS},
         pool_positions=len(meta),cells_bar=cells_bar,runs=summary)
+    if mode=="repilot":
+        def ranks(xs):
+            order=sorted(range(len(xs)),key=lambda i:xs[i]); r=[0]*len(xs); i=0
+            while i<len(xs):
+                j=i
+                while j+1<len(xs) and xs[order[j+1]]==xs[order[i]]: j+=1
+                for k in range(i,j+1): r[order[k]]=(i+j)/2+1
+                i=j+1
+            return r
+        nums=[]; 
+        for x in summary:
+            m=re.search(r"\d+(?:\.\d+)?",x["response_exact"])
+            x["number"]=float(m.group()) if m else None
+            x["number_only"]=bool(m) and not x["named_words"]
+            nums.append(x["number"])
+        pairs_=[(x["number"],HEIGHTS[x["word"]]) for x in summary if x["number"] is not None]
+        if len(pairs_)>=3:
+            ra,rb=ranks([p[0] for p in pairs_]),ranks([p[1] for p in pairs_])
+            ma,mb=sum(ra)/len(ra),sum(rb)/len(rb)
+            cov=sum((a-ma)*(b-mb) for a,b in zip(ra,rb))
+            den=(sum((a-ma)**2 for a in ra)*sum((b-mb)**2 for b in rb))**0.5
+            spear=cov/den if den else 0.0
+        else: spear=None
+        gate_n=sum(x["number_only"] for x in summary)
+        out.update(heights=HEIGHTS,repilot_question=REPILOT_Q,
+            gate=dict(number_only=gate_n,n=len(summary),spearman=spear,
+            verdict="PASS" if gate_n>=11 and spear is not None and spear>=0.5 else "FAIL"))
+        print("REPILOT GATE",out["gate"],flush=True)
     json.dump(out,open(os.path.join(HERE,f"phase_qwen_indirect_r141_{mode}_summary.json"),"w"),indent=1)
     L=[f"INDIRECT R-141 {mode} calibration {calib}",f"pairs {pr} partner {PARTNER}",
        f"header {HEADER!r} questions {QUESTIONS!r}","",
@@ -340,6 +373,7 @@ def main(mode):
     open(os.path.join(HERE,f"PHASE_QWEN_INDIRECT_R141_{mode.upper()}_TABLES.txt"),"w").write("\n".join(L)+"\n")
     print("DONE",mode,"calib",calib,f"{time.time()-t0:.0f}s",flush=True)
 if __name__=="__main__":
-    if "pilot" in sys.argv: main("pilot")
+    if "repilot" in sys.argv: main("repilot")
+    elif "pilot" in sys.argv: main("pilot")
     elif "full" in sys.argv: main("full")
     else: print("usage --codes|pilot|full"); sys.exit(2)
