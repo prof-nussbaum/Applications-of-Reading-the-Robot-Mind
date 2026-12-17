@@ -154,8 +154,20 @@ def main(mode):
         decs[L]=dec.eval()
     tj=json.load(open(os.path.join(HERE,"phase_qwen_decoder_r138_train.json")))
     r2={int(k):v for k,v in tj["r2"].items()}; losses=tj["epoch_mse"]
-    # pool from bird cache
-    d=T.load("/tmp/qwen_pool_r138.pt",weights_only=False); meta,pool=d["meta"],d["pool"]
+    # pool rebuilt fresh (bird /tmp cache lost in runtime restart; same library/recipe)
+    from phase_qwen_describe import load_library
+    tok.padding_side="right"; sents=load_library(); meta=[]; pool={L:[] for L in (21,27)}; B=16
+    for i in range(0,len(sents),B):
+        batch=sents[i:i+B]; enc=tok([t for _,t in batch],return_tensors="pt",padding=True)
+        with T.no_grad(): out=model(**enc,output_hidden_states=True)
+        for j,(label,text) in enumerate(batch):
+            ids=tok(text)["input_ids"]
+            for pos in range(len(ids)):
+                meta.append(dict(label=label,sent_id=i+j,pos=pos,ids=ids,text=text))
+                for L in (21,27): pool[L].append(out.hidden_states[L][j,pos].cpu().clone())
+        if (i//B)%20==0: print(f"pool {i+len(batch)}/1080 {time.time()-t0:.0f}s",flush=True)
+    pool={L:T.stack(v) for L,v in pool.items()}
+    print(f"pool rebuilt {len(meta)}",flush=True)
     def bracket(m):
         ids,q=m["ids"],m["pos"]
         return tok.decode(ids[:q])+"["+tok.decode([ids[q]])+"]"+tok.decode(ids[q+1:])

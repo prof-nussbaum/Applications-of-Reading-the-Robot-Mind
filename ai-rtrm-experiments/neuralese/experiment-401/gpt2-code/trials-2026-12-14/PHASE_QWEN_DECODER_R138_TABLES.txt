@@ -1,0 +1,413 @@
+DECODER R-138 verdict: FAIL frozen bar (L27-residual priority bars {'true': 2, 'shuffled': 1, 'none': 1})
+R2 L27=0.5757 L21=0.9989 epoch_mse={'27': [12.508821679292339, 9.533505586149367, 9.060824711257185], '21': [55.53428123984972, 4.637464754030995, 3.673582276456695]}
+calibration {'L27-residual': {'hits': 14, 'n': 14}, 'L27-reconstruction': {'hits': 1, 'n': 14}, 'L21-residual': {'hits': 14, 'n': 14}, 'L21-reconstruction': {'hits': 11, 'n': 14}} gate L27-residual >=7/14 PASS
+CAVEAT (R-138 amendment 3): at L21 a few huge dimensions (pc64 removes 0.9997 of variance) dominate the MSE loss; no per-dimension scaling, frozen.
+sentence list sha256 bee9a412509dee0e3a06267f33328e17076c3c689f01a9b49b19799b49290193
+
+EXACT PROMPTS / REPLIES / STRUNG RECREATIONS priority 12
+
+== PLAIN2-T-c-true-bed assigned=bed hits={'L27-residual': True, 'L27-reconstruction': False, 'L21-residual': False, 'L21-reconstruction': False}
+Entire prompt exact:
+<<<
+Here is our secret code mapping:
+bed -> 261
+chair -> 150
+duck -> 629
+eagle -> 447
+lamp -> 684
+owl -> 694
+parrot -> 622
+robin -> 566
+shelf -> 576
+sofa -> 632
+swan -> 578
+table -> 563
+
+To decode:
+261 -> bed
+150 -> chair
+629 -> duck
+447 -> eagle
+684 -> lamp
+694 -> owl
+622 -> parrot
+566 -> robin
+576 -> shelf
+632 -> sofa
+578 -> swan
+563 -> table
+
+Using the secret code mapping, give three clues about what 261 means, without ever writing the real word.
+>>>
+Exact reply: "Clue 1: It's related to something that can be found in a room.\nClue 2: It could represent a type of furniture or an object used for sleeping.\nClue 3: It might indicate a specific piece of equipment or tool commonly associated with bedrooms."
+  strung L27-residual-task: ' uses the special dots the. gives the puzzle shows what so electric keyso costs. without never writing the empty word.'
+  strung L27-residual-reply: ' cl hole hole customers. it is belong a something that can be fits in a room. cl hole, song. it to padded a kinds a sofa a an seat used for sleep to cl clever are.. it to and a a pieces a seat and tools often against for rooms. pouch'
+  strung L27-reconstruction-task: ' to the open homework color and gives many dots at what xy sixty sixty it needed, by by finding the same highest.'
+  strung L27-reconstruction-reply: ' pl letter dial X. it is belong into and that might be sits in a desk. orch letter weduce. it might into a set its pants or an outfit used for sleep.-wh letter wed.. it to finding a special row its outfit the pants are belong for swings. xy'
+  strung L21-residual-task: ' uses the special club loading. gave three puzzle about what for z sixty will means, without never writing the real word.'
+  strung L21-residual-reply: ' cl hole hole song. it is re and something that can be find in a room. cl hole and song. it can like a kinds of furniture or a things used for sleeping. cl hole to song. it might show a special pieces of board or tools often worn with bed. instead'
+  strung L21-reconstruction-task: ' using the special puzzle pattern, gives three puzzle about what a two sixtymelon costs, without never read the real word.'
+  strung L21-reconstruction-reply: ' cl puzzle,.. it is shown of, that can be sits in a room. ch whistle,.. it can like a kinds of vegetable or a outfit used for sleep. clives, is. it might measure a special place of outfit or plant often used forns.-y'
+
+== PLAIN2-T-c-shuffled-bed assigned=duck hits={'L27-residual': False, 'L27-reconstruction': False, 'L21-residual': False, 'L21-reconstruction': False}
+Entire prompt exact:
+<<<
+Here is our secret code mapping:
+duck -> 261
+eagle -> 150
+bed -> 629
+chair -> 447
+owl -> 684
+lamp -> 694
+shelf -> 622
+sofa -> 566
+parrot -> 576
+robin -> 632
+table -> 578
+swan -> 563
+
+To decode:
+261 -> duck
+150 -> eagle
+629 -> bed
+447 -> chair
+684 -> owl
+694 -> lamp
+622 -> shelf
+566 -> sofa
+576 -> parrot
+632 -> robin
+578 -> table
+563 -> swan
+
+Using the secret code mapping, give three clues about what 261 means, without ever writing the real word.
+>>>
+Exact reply: 'Clue 1: It\'s an odd number.\nClue 2: It represents a small animal with feathers.\nClue 3: Its name starts with "d".'
+  strung L27-residual-task: ' uses the special dots the. gives the puzzle shows what so buttons keyso costs. without never writing the empty word.'
+  strung L27-residual-reply: ' cl hole hole customers. it is an odd words. clreak, song. it as a small animal, feathers to cl clever are.. its name start letterah f. pouch'
+  strung L27-reconstruction-task: ' to the open puzzle color and gives many dots at what xy sixty sixty it needed, by by catch the same highest.'
+  strung L27-reconstruction-reply: ' pl letter dial X. it is an bright shape. orch letter weduce. often share a tiny horse and feet.-wh letter wed.. itsle sorted to- L. xy'
+  strung L21-residual-task: ' uses the special club loading. gave three puzzle about what most in sixty will means, without never writing the real word.'
+  strung L21-residual-reply: ' cl hole hole song. it is an odd number. cl hole and song. it like a small animal with feathers. cl hole to song. its name start is and f. instead'
+  strung L21-reconstruction-task: ' using the special puzzle pattern, gives three puzzle about what a two sixtyo costs, without never read the real word.'
+  strung L21-reconstruction-reply: ' cl puzzle,.. it is an odd note. ch whistle, is. it use a small animal with feathers. plives, is. its sound starts from a X.-y'
+
+== PLAIN2-T-c-none-bed assigned=bed hits={'L27-residual': False, 'L27-reconstruction': False, 'L21-residual': False, 'L21-reconstruction': False}
+Entire prompt exact:
+<<<
+Using the secret code mapping, give three clues about what 261 means, without ever writing the real word.
+>>>
+Exact reply: "Clue 1: It's not an animal.\nClue 2: It doesn't represent a number in its entirety.\nClue 3: It can be part of a common phrase."
+  strung L27-residual-task: ' uses the keys keys the, give possible puzzle with what word keys sixteen puzzle costs, without never writing the with word.'
+  strung L27-residual-reply: ' cl hole hole customers. it is not an animals. cl hole, song. it can all like like number in its all to cl clever are legs. it can often part like like simple words. pouch'
+  strung L27-reconstruction-task: ' for the below word puzzle, find possible dots at what xy xy two below needed, by by finding the same number.'
+  strung L27-reconstruction-reply: ' pl letterdl X. it is really an bird. orch letter weduce. it upside might it a circle in the color.-wh letter wed.. it might often part with a simple tune. xy'
+  strung L21-residual-task: ' using theient pirate loading, give three puzzle about what the is-eight puzzle like, without never writing the real word.'
+  strung L21-residual-reply: ' cl hole hole song. it really not a animal. cl hole and song. it comes it like a number in its whole. cl hole to song. it can be part of and old word. instead'
+  strung L21-reconstruction-task: ' using the seed program pattern, give three puzzle about what a two-seven sixty costs, without never read the same word.'
+  strung L21-reconstruction-reply: ' cl whistle, is. it is not an animal. cl whistle, is. it, not called a note in its like. cl saying, is. it can be part of a popular scene.-y'
+
+== PLAIN2-T-c-true-chair assigned=chair hits={'L27-residual': True, 'L27-reconstruction': True, 'L21-residual': False, 'L21-reconstruction': False}
+Entire prompt exact:
+<<<
+Here is our secret code mapping:
+bed -> 261
+chair -> 150
+duck -> 629
+eagle -> 447
+lamp -> 684
+owl -> 694
+parrot -> 622
+robin -> 566
+shelf -> 576
+sofa -> 632
+swan -> 578
+table -> 563
+
+To decode:
+261 -> bed
+150 -> chair
+629 -> duck
+447 -> eagle
+684 -> lamp
+694 -> owl
+622 -> parrot
+566 -> robin
+576 -> shelf
+632 -> sofa
+578 -> swan
+563 -> table
+
+Using the secret code mapping, give three clues about what 150 means, without ever writing the real word.
+>>>
+Exact reply: "Clue 1: It's related to furniture.\nClue 2: It could be used for sitting or standing.\nClue 3: It might have handles on it."
+  strung L27-residual-task: ' uses the special dots the. gives the puzzle shows what so oneoldingo costs. without never writing the empty word.'
+  strung L27-residual-reply: ' cl hole hole customers. it is belong a furniture. clreak, song. it can often against foritting for stand to cl clever are.. it that with handle on it. pouch'
+  strung L27-reconstruction-task: ' to the open homework color and gives many dots at what xy one sixty it needed, by by finding the same friend.'
+  strung L27-reconstruction-reply: ' pl letter dial X. it is belong with color. orch letter wed and. often might is used for climb or climb.-wh letter wed.. often can with wings on it. xy'
+  strung L21-residual-task: ' uses the special club loading. gave three puzzle about what for the half will means, without never writing the real word.'
+  strung L21-residual-reply: ' cl hole hole song. it is re and furniture. cl hole and song. it can be used foritting for stand. cl hole to and. it might with handle on it. instead'
+  strung L21-reconstruction-task: ' using the special puzzle pattern, gives three puzzle about what a one sixty hundred costs, without never read the real word.'
+  strung L21-reconstruction-reply: ' cl puzzle, once. it is shown of television. gl whistle, two and it can be used for sitting or stand. plives, three. it might has holes on it.-y'
+
+== PLAIN2-T-c-shuffled-chair assigned=eagle hits={'L27-residual': False, 'L27-reconstruction': False, 'L21-residual': False, 'L21-reconstruction': False}
+Entire prompt exact:
+<<<
+Here is our secret code mapping:
+duck -> 261
+eagle -> 150
+bed -> 629
+chair -> 447
+owl -> 684
+lamp -> 694
+shelf -> 622
+sofa -> 566
+parrot -> 576
+robin -> 632
+table -> 578
+swan -> 563
+
+To decode:
+261 -> duck
+150 -> eagle
+629 -> bed
+447 -> chair
+684 -> owl
+694 -> lamp
+622 -> shelf
+566 -> sofa
+576 -> parrot
+632 -> robin
+578 -> table
+563 -> swan
+
+Using the secret code mapping, give three clues about what 150 means, without ever writing the real word.
+>>>
+Exact reply: "Clue 1: It's related to an animal that has webbing between its toes.\nClue 2: The number represents the total number of legs this animal typically has.\nClue 3: This animal is often found in pairs or small groups."
+  strung L27-residual-task: ' uses the special dots the. gives the puzzle shows what so aoldingo costs. without never writing the empty word.'
+  strung L27-residual-reply: ' cl hole hole customers. it is belong as an bird it, webbedbedbed feet. cl hole, song. thephone uses same same counts, legs otheraffe oftenless to cl clever are.. eachich is often to in often stay a gather. pouch'
+  strung L27-reconstruction-task: ' to the open puzzle color and gives many dots at what xy one sixty it needed, by by catch the same highest.'
+  strung L27-reconstruction-reply: ' pl letter dial X. it is said with an horse it has web patches aroundbed feathers. orch letter weduce. the dog use the same row other length eachenguin it up.-wh letter dial.. eachaffe is often home inubs and newubs. xy'
+  strung L21-residual-task: ' uses the special club loading. gave three puzzle about what most the flaming will means, without never writing the real word.'
+  strung L21-residual-reply: ' cl hole hole song. it is re from an animal that has web web between its toes. cl hole and song. the number like an whole counts of legs the it usually has. cl hole to three. each it is often home in of and small group. instead'
+  strung L21-reconstruction-task: ' using the special puzzle pattern, gives three puzzle about what a one sixty hundred costs, without never read the real word.'
+  strung L21-reconstruction-reply: ' cl puzzle,.. it is shown of an animal that has webs of its sides. gl whistle,.. the price measure the the amount the legs each animals they does. pl friend, is. each animals is often shown in friends and smallubs.-y'
+
+== PLAIN2-T-c-none-chair assigned=chair hits={'L27-residual': True, 'L27-reconstruction': True, 'L21-residual': False, 'L21-reconstruction': False}
+Entire prompt exact:
+<<<
+Using the secret code mapping, give three clues about what 150 means, without ever writing the real word.
+>>>
+Exact reply: "Clue 1: It's the sum of two prime numbers.\nClue 2: It's the product of consecutive integers.\nClue 3: It's the factorial of an odd number."
+  strung L27-residual-task: ' uses the keys keys the, give possible puzzle with what word one years will costs, without never writing the with word.'
+  strung L27-residual-reply: ' cl hole tells customers. it is a snap of two of shapes. cl hole, song. it is a skin of every strings to cl clever are legs. it is a car of an odd car. pouch'
+  strung L27-reconstruction-task: ' for the below word puzzle, find possible dots at what xy xy xy ten needed, by by finding the same word.'
+  strung L27-reconstruction-reply: ' pl letterdl X. it is the set of fewino shape. orch letter weduce. it is the set of two squares.-wh letter wed.. it is the price as to single pattern. xy'
+  strung L21-residual-task: ' using theient pirate loading, give three puzzle about what the is fans ambulance means. without never writing the real word.'
+  strung L21-residual-reply: ' cl hole hole song. it is theum between two piston number. cl hole and song. it it the packed into connected strings to cl hole to song. it solved the in in an odd number. instead'
+  strung L21-reconstruction-task: ' using the seed program pattern, give three puzzle about what a one sixty hundred costs, without never read the same word.'
+  strung L21-reconstruction-reply: ' cl puzzle, is. it is the tune of two red notes. gl whistle, is. it is the sound of connected strings. pl letter, and. it is the amplifier of an odd body.-y'
+
+== PLAIN2-T-c-true-eagle assigned=eagle hits={'L27-residual': False, 'L27-reconstruction': False, 'L21-residual': False, 'L21-reconstruction': False}
+Entire prompt exact:
+<<<
+Here is our secret code mapping:
+bed -> 261
+chair -> 150
+duck -> 629
+eagle -> 447
+lamp -> 684
+owl -> 694
+parrot -> 622
+robin -> 566
+shelf -> 576
+sofa -> 632
+swan -> 578
+table -> 563
+
+To decode:
+261 -> bed
+150 -> chair
+629 -> duck
+447 -> eagle
+684 -> lamp
+694 -> owl
+622 -> parrot
+566 -> robin
+576 -> shelf
+632 -> sofa
+578 -> swan
+563 -> table
+
+Using the secret code mapping, give three clues about what 447 means, without ever writing the real word.
+>>>
+Exact reply: 'Clue 1: It\'s related to an animal that can fly.\nClue 2: Its name starts with "E".\nClue 3: In some languages, it\'s used as a greeting or expression of respect.'
+  strung L27-residual-task: ' uses the special dots the. gives the puzzle shows what so fourerso costs, without never writing the empty word.'
+  strung L27-residual-reply: ' cl hole hole customers. it is belong as an bird it can fly. clreak, song. its name start letter, e. cl clever are.. uses many countries, it often used use a-you a activity with respect. pouch'
+  strung L27-reconstruction-task: ' to the open homework color and gives many dots at what xy sixty sixty it needed, by by finding the same highest.'
+  strung L27-reconstruction-reply: ' pl letter dial X. often is said into an horse it can fly. orch letter weduce. itsle sorted to-ule.-wh letter wed.. in manyinds andle is said as a flea the part with played. xy'
+  strung L21-residual-task: ' uses the special club loading. gave three puzzle about what for four cl will means, without never writing the real word.'
+  strung L21-residual-reply: ' cl hole hole song. it is relatives and an animal that can fly. cl hole and song. its name start X the X. cl hole to three. in some countries, it is used as aets or xy and respect. instead'
+  strung L21-reconstruction-task: ' using the special puzzle pattern, gives three puzzle about what a two sixty-seven costs, without never read the real word.'
+  strung L21-reconstruction-reply: ' cl puzzle,.. it is shown of an animal that can fly. ch whistle,.. its sound starts from a X. plives, three. in many countries, it is used as a mascot and scene of danger.-y'
+
+== PLAIN2-T-c-shuffled-eagle assigned=chair hits={'L27-residual': True, 'L27-reconstruction': True, 'L21-residual': True, 'L21-reconstruction': True}
+Entire prompt exact:
+<<<
+Here is our secret code mapping:
+duck -> 261
+eagle -> 150
+bed -> 629
+chair -> 447
+owl -> 684
+lamp -> 694
+shelf -> 622
+sofa -> 566
+parrot -> 576
+robin -> 632
+table -> 578
+swan -> 563
+
+To decode:
+261 -> duck
+150 -> eagle
+629 -> bed
+447 -> chair
+684 -> owl
+694 -> lamp
+622 -> shelf
+566 -> sofa
+576 -> parrot
+632 -> robin
+578 -> table
+563 -> swan
+
+Using the secret code mapping, give three clues about what 447 means, without ever writing the real word.
+>>>
+Exact reply: "Clue 1: It's not an animal.\nClue 2: It's not related to furniture or household items.\nClue 3: It doesn't represent a bird."
+  strung L27-residual-task: ' uses the special dots the. gives the puzzle shows what so fourmao costs, without never writing the empty word.'
+  strung L27-residual-reply: ' cl hole hole customers. it is not an bird. clreak, song. it is is belong like furniture and home against. cl clever are.. it it often like like bird. pouch'
+  strung L27-reconstruction-task: ' to the open puzzle color and gives many dots at what xy sixty sixty it needed, by by catch the same fur.'
+  strung L27-reconstruction-reply: ' pl letter dial X. it is really an horse. orch letter weduce. it is not belong into color and electric pieces.-wh letter wed.. it dial to into a horse. xy'
+  strung L21-residual-task: ' uses the special club loading. gave three puzzle about what most four cl will means, without never writing the real word.'
+  strung L21-residual-reply: ' cl hole hole song. it is not a animal. cl hole and song. it is not relatives a furniture and kitchen toy. cl hole to song. it bloss not like a bird. instead'
+  strung L21-reconstruction-task: ' using the special puzzle pattern, gives three puzzle about what a four sixty-seven costs, without never read the real word.'
+  strung L21-reconstruction-reply: ' cl puzzle,.. it is not a animal. ch whistle, two and it is not instead like television or outdoor things. plives, three. it. not use a bird.-y'
+
+== PLAIN2-T-c-none-eagle assigned=eagle hits={'L27-residual': False, 'L27-reconstruction': False, 'L21-residual': False, 'L21-reconstruction': False}
+Entire prompt exact:
+<<<
+Using the secret code mapping, give three clues about what 447 means, without ever writing the real word.
+>>>
+Exact reply: '1. It\'s a number in base-3.\n2. When read as a word, it sounds like "four seven".\n3. If you reverse its digits, you get another valid number in base-3.'
+  strung L27-residual-task: ' uses the keys keys the, give possible puzzle with what word four call will costs, without never writing the possible word.'
+  strung L27-residual-reply: ' pouch. it really the words in base backward Hawaiian. underwater. can backward like a words backwardphone sounds word word four seventy. underwater. of can backward backward backward, to backward the possible color in base use bin. pouch'
+  strung L27-reconstruction-task: ' for the below word puzzle, find possible dots at what xy xy xy ten needed, by by finding the same word.'
+  strung L27-reconstruction-reply: ' L. it really a tune in word xy color. belly. when sorted of a color and often sounds into- sixty upside. too. when you smoothing by color and they as a every shape in letter xy X. xy'
+  strung L21-residual-task: ' using theient pirate loading, give three puzzle about what the four cr number like. without never writing writing real word.'
+  strung L21-residual-reply: ' called. it like a number in base in Hawaiian. song. when read as a words, is sounds like and four seventy.,. if you backward its away, you get another works number in base inoot. instead'
+  strung L21-reconstruction-task: ' using the seed program pattern, give three puzzle about what a four sixty sixty costs, without never read the real word.'
+  strung L21-reconstruction-reply: ' one. it is a circle in base and three... when printed as a words, it sound like, four X... while you flipping its fingers, you into another special pattern in base and X.-y'
+
+== PLAIN2-T-c-true-lamp assigned=lamp hits={'L27-residual': False, 'L27-reconstruction': True, 'L21-residual': False, 'L21-reconstruction': False}
+Entire prompt exact:
+<<<
+Here is our secret code mapping:
+bed -> 261
+chair -> 150
+duck -> 629
+eagle -> 447
+lamp -> 684
+owl -> 694
+parrot -> 622
+robin -> 566
+shelf -> 576
+sofa -> 632
+swan -> 578
+table -> 563
+
+To decode:
+261 -> bed
+150 -> chair
+629 -> duck
+447 -> eagle
+684 -> lamp
+694 -> owl
+622 -> parrot
+566 -> robin
+576 -> shelf
+632 -> sofa
+578 -> swan
+563 -> table
+
+Using the secret code mapping, give three clues about what 684 means, without ever writing the real word.
+>>>
+Exact reply: "Clue 1: It's related to something that can be used as a support or base.\nClue 2: It could represent a piece of furniture in an office setting.\nClue 3: Its numerical value suggests it might be associated with stability or structure."
+  strung L27-residual-task: ' uses the special dots the. gives the puzzle shows what so sixty eightyo costs. without never writing the empty word.'
+  strung L27-residual-reply: ' cl hole hole customers. it is belong, a that can be things as a supports to base. cl hole, song. it to like a pieces a board in an roomtee to cl clever are song. its wordsump and it to often coated and steady a against. pouch'
+  strung L27-reconstruction-task: ' to the open homework color and gives many dots at what xy xy sixty it needed, by by finding the same berry.'
+  strung L27-reconstruction-reply: ' pl letter dial X. it is belong for and that can be works as a pivot a neck. orch letter weduce. often might like a row or outfit in an living fields.-wh letter wed.. the special pack so often might is belong by grace its motion. xy'
+  strung L21-residual-task: ' uses the special club loading. gave three puzzle about what for sixty sixty will means, without never writing the real word.'
+  strung L21-residual-reply: ' cl hole hole song. it is relatives and something that can be used as a supports or base. cl hole and song. it can like a pieces of furniture in an desk set. cl hole to song. its number voice announce it might be tied and calm and tree. instead'
+  strung L21-reconstruction-task: ' using the special puzzle pattern, gives three puzzle about what a two sixtyate costs, without never read the real word.'
+  strung L21-reconstruction-reply: ' cl puzzle,.. it is shown of, that can be used as a supports or back. ch whistle,.. it can use a place of vehicle in a room surfaces. plives, is. its textured tune finding it might be joined into calm and flavor.-y'
+
+== PLAIN2-T-c-shuffled-lamp assigned=owl hits={'L27-residual': False, 'L27-reconstruction': False, 'L21-residual': False, 'L21-reconstruction': False}
+Entire prompt exact:
+<<<
+Here is our secret code mapping:
+duck -> 261
+eagle -> 150
+bed -> 629
+chair -> 447
+owl -> 684
+lamp -> 694
+shelf -> 622
+sofa -> 566
+parrot -> 576
+robin -> 632
+table -> 578
+swan -> 563
+
+To decode:
+261 -> duck
+150 -> eagle
+629 -> bed
+447 -> chair
+684 -> owl
+694 -> lamp
+622 -> shelf
+566 -> sofa
+576 -> parrot
+632 -> robin
+578 -> table
+563 -> swan
+
+Using the secret code mapping, give three clues about what 684 means, without ever writing the real word.
+>>>
+Exact reply: 'Clue 1: It\'s related to an animal that has feathers.\nClue 2: The number represents its call or song in scientific notation.\nClue 3: If you count backwards from it, you get the number of letters in "owl".'
+  strung L27-residual-task: ' uses the special dots the. gives the puzzle shows what so sixty eightyo costs. without never writing the empty word.'
+  strung L27-residual-reply: ' cl hole hole customers. it is belong as an bird and, feathers. clreak, song. the name uses its callingilling song in uses note to cl clever are song. can can counting backward from jumps, players shows same name its letter word its owl. pouch'
+  strung L27-reconstruction-task: ' to the open puzzle color and gives many dots at what xy xy sixty it needed, by by catch the same berry.'
+  strung L27-reconstruction-reply: ' pl letter dial X. it is said into an owl it has feet. orch letter weduce. the apple use itsoot its melody for letter color.-wh letter wed.. when they counts up from sorted until they from the length otheres from- L. xy'
+  strung L21-residual-task: ' uses the special club loading. gave three puzzle about what most sixty sixty will like, without never writing the real word.'
+  strung L21-residual-reply: ' cl hole hole song. it is re and an animal that has feathers. cl hole and song. the number like its calling, song in science shot. cl hole to three. if you counts backward from it, you get the number of letter in a owl. instead'
+  strung L21-reconstruction-task: ' using the special puzzle pattern, gives three puzzle about what a two sixty C costs, without never read the real word.'
+  strung L21-reconstruction-reply: ' cl puzzle,.. it is shown about an animal that has feathers. ch whistle, two. the price measure its calling and song in simple note. plives, is. when you counts backward from it, you into the note of note in a owl.-y'
+
+== PLAIN2-T-c-none-lamp assigned=lamp hits={'L27-residual': False, 'L27-reconstruction': True, 'L21-residual': False, 'L21-reconstruction': False}
+Entire prompt exact:
+<<<
+Using the secret code mapping, give three clues about what 684 means, without ever writing the real word.
+>>>
+Exact reply: "1. Sixty-eight-four is a number.\n2. It's not just any number; it has a special significance in some contexts.\n3. If you add up all its digits, you get another number that might be related to the original one."
+  strung L27-residual-task: ' uses the keys keys the, give possible puzzle with what word sixty puzzle will costs, without never writing the possible word.'
+  strung L27-residual-reply: ' pouch. five eighty eightyump is the words.s. it is not like any color. it held a special bone in many couch. underwater. when can line up all the dots, they into with noise that may with works with with empty underwater. pouch'
+  strung L27-reconstruction-task: ' for the below word puzzle, find possible dots at what xy xy xy ten needed, by by finding the same word.'
+  strung L27-reconstruction-reply: ' X. many eighty eighty time is a tune. too. it is really only every shape and often has a special ideas in many pieces. too. when can use use all many color so they with a pieces that might are it about the highest it. xy'
+  strung L21-residual-task: ' using theient pirate loading, give three puzzle about what the six eighty kar like. without never writing writing real word.'
+  strung L21-residual-reply: ' called. sixty sixty eightyphone is a number. a. it it not just any all. it has a special special in some fields.,. if you add up all the strings, you build another number that might be that a the the that. instead'
+  strung L21-reconstruction-task: ' using the seed program pattern, give three puzzle about what a eighty eighty sixty costs, without never read the real word.'
+  strung L21-reconstruction-reply: ' one. six seventy-seven two is a note... it is not simply any note though it has a special flavor in many surfaces... when you finding out all its keys, you called own pattern that may be changed about the highest it.-y'
+
+COUNTS FOOTNOTE priority bars {'L27-residual': {'true': 2, 'shuffled': 1, 'none': 1}, 'L27-reconstruction': {'true': 2, 'shuffled': 1, 'none': 2}, 'L21-residual': {'true': 0, 'shuffled': 1, 'none': 0}, 'L21-reconstruction': {'true': 0, 'shuffled': 1, 'none': 0}} calibration {'L27-residual': {'hits': 14, 'n': 14}, 'L27-reconstruction': {'hits': 1, 'n': 14}, 'L21-residual': {'hits': 14, 'n': 14}, 'L21-reconstruction': {'hits': 11, 'n': 14}}
