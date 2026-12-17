@@ -205,12 +205,14 @@ def main(mode):
     for L in LAYERS:
         P=pool[L].float(); mu=P.mean(0,keepdim=True); T.manual_seed(20261214)
         U,S,V=T.pca_lowrank(P-mu,q=64)
-        transforms[L]=dict(mu=mu,V=V,raw=norm(P),pc64=norm((P-mu)-((P-mu)@V)@V.T),
+        transforms[L]=dict(mu=mu,V=V,raw=norm(P).half(),pc64=norm((P-mu)-((P-mu)@V)@V.T).half(),
             var64=float((S**2).sum()/((P-mu)**2).sum()))
+    del pool
+    print("transforms done",flush=True)
     def top3(H,L,setting):
         tr=transforms[L]; x=H.float()
         y=x if setting=="raw" else (x-tr["mu"])-((x-tr["mu"])@tr["V"])@tr["V"].T
-        sims=norm(y)@tr[setting].T; vals,idx=T.topk(sims,3,dim=1)
+        sims=(norm(y).half()@tr[setting].T).float(); vals,idx=T.topk(sims,3,dim=1)
         return [[dict(cosine=round(v,4),distance=round(1-v,4),
             token=tok.decode([meta[i]["ids"][meta[i]["pos"]]]),label=meta[i]["label"],
             sentence_bracketed=bracket(meta[i]))
