@@ -47,15 +47,43 @@ GIVEAWAY={"bird":["feathers","beak","wing","wings","fly","flies","talons","nest"
  "furniture":["cushion","seat","drawer","shade","bulb","mattress","pillow","lampstand"]}
 LAYERS=[3,6,9,12,15,18,21,24,27]
 def draw_codes(tok):
+    # R-142 amendment: duck vegi (' veg') and elephant cobu (' cob') carry
+    # real-word pieces. Redraw only those two, continuing the same seed
+    # stream after the original 12, with added frozen rule: no piece of
+    # 3+ letters may be in the plain English word list dwyl/english-words
+    # words_alpha.txt (370105 words, sha256 in codes file; stricter than
+    # 'common'). Other 10 codes unchanged. Shared first pieces noted in
+    # codes file: fapo/fenu share ' f'; vezi first piece ' ve'.
     lib=" ".join(t for _,t in load_library()).lower()
     cons="bcdfglmnprstvz"; vows="aeiou"; r=random.Random(8501); out=[]
+    def candidate():
+        return "".join(r.choice(cons if i%2==0 else vows) for i in range(4))
     while len(out)<12:
-        w="".join(r.choice(cons if i%2==0 else vows) for i in range(4))
+        w=candidate()
         if w in out or any(w in c or c in w for c in out): continue
         if re.search(rf"\b{w}\b",lib): continue
         pieces=[tok.decode([i]) for i in tok(" "+w)["input_ids"]]
         if len(pieces)!=2: continue
         out.append(w)
+    assert out[2]=="vegi" and out[6]=="cobu", out
+    wl_path="/tmp/english_words.txt"
+    if not os.path.exists(wl_path):
+        import urllib.request
+        urllib.request.urlretrieve(
+          "https://raw.githubusercontent.com/dwyl/english-words/master/words_alpha.txt",wl_path)
+    english=set(open(wl_path).read().split())
+    kept=[c for i,c in enumerate(out) if i not in (2,6)]
+    repl=[]
+    while len(repl)<2:
+        w=candidate()
+        if w in kept+repl+["vegi","cobu"]: continue
+        if any(w in c or c in w for c in kept+repl): continue
+        if re.search(rf"\b{w}\b",lib): continue
+        pieces=[tok.decode([i]) for i in tok(" "+w)["input_ids"]]
+        if len(pieces)!=2: continue
+        if any(len(p.strip())>=3 and p.strip().lower() in english for p in pieces): continue
+        repl.append(w)
+    out[2],out[6]=repl
     return out
 def pairs(tok):
     codes=draw_codes(tok); return list(zip(WORDS,codes)),codes
@@ -65,7 +93,11 @@ if "--codes" in sys.argv or "--verify" in sys.argv:
     pr,codes=pairs(tok)
     lines=["FROZEN CODE LIST R-141 indirect two-hop, drawn random.Random(8501) CVCV,",
       "accepted iff ' '+code = exactly 2 Qwen tokens, absent from library sentences,",
-      "no code substring of another. Committed before pilot."]
+      "no code substring of another. R-142 amended: duck/elephant redrawn continuing seed stream,",
+      "no piece 3+ letters in dwyl/english-words words_alpha.txt (370105 words,",
+      "sha256 3ed0c94610d8bcf7c11bbb49c56aa49c7234d32b66824df91f554169e572da48).",
+      "Shared first pieces: fapo/fenu share ' f'; piece-1 readings identical across those codes.",
+      "Committed before pilot."]
     for w,c in pr:
         pieces=[tok.decode([i]) for i in tok(" "+c)["input_ids"]]
         q=f"How tall is a {c}?"

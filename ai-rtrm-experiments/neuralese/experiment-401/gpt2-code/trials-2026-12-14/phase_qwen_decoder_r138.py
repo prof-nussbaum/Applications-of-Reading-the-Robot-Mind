@@ -22,7 +22,7 @@ PREDICTED (F-134): residual strings recreate spelling/function words like
 pc64; assigned absent at digits/final; PASS fails."""
 import hashlib, json, os, random, re, sys, time
 HERE=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,HERE)
-_argv=sys.argv; sys.argv=[a for a in sys.argv if a not in ("--sentences","--train","--verify")]
+_argv=sys.argv; sys.argv=[a for a in sys.argv if a not in ("--sentences","--train","--verify","collect","train","readout")]
 from phase_qwen_describe import load_library
 sys.argv=_argv
 LIST=os.path.join(HERE,"phase_qwen_decoder_r138_sentences.txt")
@@ -68,56 +68,92 @@ if "--sentences" in sys.argv:
     build_sentences(); sys.exit(0)
 if "--verify" in sys.argv:
     s,h=load_sentences(); print("VERIFY PASS sentences",len(s),h); print(repr(s[0])); sys.exit(0)
-def main():
-    import torch as T, torch.nn as nn
-    from transformers import AutoModelForCausalLM, AutoTokenizer
-    T.set_num_threads(os.cpu_count() or 4); t0=time.time()
-    sents,shash=load_sentences(); print("sentence list hash",shash,flush=True)
-    name="Qwen/Qwen2.5-1.5B-Instruct"
-    tok=AutoTokenizer.from_pretrained(name,local_files_only=True)
-    if tok.pad_token is None: tok.pad_token=tok.eos_token
-    model=AutoModelForCausalLM.from_pretrained(name,dtype=T.bfloat16,
-        use_safetensors=True,local_files_only=True,low_cpu_mem_usage=True).eval()
-    print(f"loaded {time.time()-t0:.0f}s",flush=True)
-    # training states
-    states={21:[],27:[]}; tok.padding_side="right"; B=16
-    # length-sorted batches (implementation only, padding waste; training
-    # shuffles states anyway). First unsorted attempt stopped at 9 min
-    # before 800/5000, disclosed in F-message.
-    sents=sorted(sents,key=len)
-    for i in range(0,len(sents),B):
-        batch=sents[i:i+B]; enc=tok(batch,return_tensors="pt",padding=True)
-        with T.no_grad(): out=model(**enc,output_hidden_states=True)
-        for j,s in enumerate(batch):
-            n=len(tok(s)["input_ids"])
-            for L in (21,27): states[L].append(out.hidden_states[L][j,:n].cpu().clone())
-        if (i//B)%50==0: print(f"wikitext states {i+len(batch)}/5000 {time.time()-t0:.0f}s",flush=True)
-    states={L:T.cat(v) for L,v in states.items()}
-    print("states",{L:tuple(v.shape) for L,v in states.items()},flush=True)
+def make_dec(nn):
     class Dec(nn.Module):
         def __init__(self):
             super().__init__()
             self.net=nn.Sequential(nn.Linear(1536,512),nn.GELU(),nn.Linear(512,64),
                                    nn.Linear(64,512),nn.GELU(),nn.Linear(512,1536))
         def forward(self,x): return self.net(x)
-    decs={}; r2={}; losses={}
+    return Dec
+def collect(T,tok,model,sents,t0):
+    # OOM lesson 2026-12-16: first full run killed after L27 training
+    # (model+states+fp32 copy > cgroup). Phases now separate processes;
+    # states flushed to workspace chunks, never all beside the model.
+    outdir=os.path.join(HERE,"decoder_states_r138"); os.makedirs(outdir,exist_ok=True)
+    tok.padding_side="right"; B=16; sents=sorted(sents,key=len)
+    states={21:[],27:[]}; chunk_start=0
+    for i in range(0,len(sents),B):
+        if i%800==0 and i>0:
+            for L in (21,27):
+                T.save(T.cat(states[L]),os.path.join(outdir,f"chunk_{chunk_start}_{L}.pt"))
+            states={21:[],27:[]}; chunk_start=i
+            print(f"chunk saved {i}/5000 {time.time()-t0:.0f}s",flush=True)
+        if os.path.exists(os.path.join(outdir,f"chunk_{i-(i%800)}_27.pt")) and i%800!=0:
+            continue
+        if i%800==0 and os.path.exists(os.path.join(outdir,f"chunk_{i}_27.pt")):
+            # whole chunk done in a previous run; skip its batches
+            chunk_start=i; continue
+        batch=sents[i:i+B]; enc=tok(batch,return_tensors="pt",padding=True)
+        with T.no_grad(): out=model(**enc,output_hidden_states=True)
+        for j,s in enumerate(batch):
+            n=len(tok(s)["input_ids"])
+            for L in (21,27): states[L].append(out.hidden_states[L][j,:n].cpu().clone())
+        if (i//B)%50==0: print(f"wikitext states {i+len(batch)}/5000 {time.time()-t0:.0f}s",flush=True)
+    if states[27]:
+        for L in (21,27):
+            T.save(T.cat(states[L]),os.path.join(outdir,f"chunk_{chunk_start}_{L}.pt"))
+    print("COLLECT DONE",flush=True)
+def train(T,t0):
+    import torch.nn as nn
+    Dec=make_dec(nn); r2={}; losses={}
     for L in (27,21):
+        chunks=sorted([f for f in os.listdir(os.path.join(HERE,"decoder_states_r138"))
+                       if f.endswith(f"_{L}.pt")],key=lambda f:int(f.split("_")[1]))
+        X=T.cat([T.load(os.path.join(HERE,"decoder_states_r138",f),weights_only=True) for f in chunks])
+        print(f"L{L} states {tuple(X.shape)}",flush=True)
         T.manual_seed(20261216); dec=Dec(); opt=T.optim.AdamW(dec.parameters(),lr=1e-3,weight_decay=0)
-        X=states[L].float(); n=len(X); ep_losses=[]
+        n=len(X); ep_losses=[]
         for ep in range(3):
             g=T.Generator().manual_seed(20261216+ep); perm=T.randperm(n,generator=g); tot=0.0
             for i in range(0,n,256):
-                xb=X[perm[i:i+256]]; loss=((dec(xb)-xb)**2).mean()
-                opt.zero_grad(); loss.backward(); opt.step(); tot+=float(loss)*len(xb)
+                xb=X[perm[i:i+256]].float(); loss=((dec(xb)-xb)**2).mean()
+                opt.zero_grad(); loss.backward(); opt.step(); tot+=float(loss.detach())*len(xb)
             ep_losses.append(tot/n); print(f"L{L} epoch{ep} mse={tot/n:.4f} {time.time()-t0:.0f}s",flush=True)
         with T.no_grad():
-            ss_res=0.0; 
-            for i in range(0,n,4096): ss_res+=float(((X[i:i+4096]-dec(X[i:i+4096]))**2).sum())
-            ss_tot=float(((X-X.mean(0,keepdim=True))**2).sum())
-        r2[L]=1-ss_res/ss_tot; losses[L]=ep_losses; decs[L]=dec.eval()
-        T.save(dec.state_dict(),f"/tmp/qwen_decoder_r138_L{L}.pt")
-        print(f"L{L} R2={r2[L]:.4f}",flush=True)
-    del states
+            ss_res=0.0; mean=X.float().mean(0,keepdim=True); ss_tot=0.0
+            for i in range(0,n,4096):
+                xb=X[i:i+4096].float()
+                ss_res+=float(((xb-dec(xb))**2).sum()); ss_tot+=float(((xb-mean)**2).sum())
+        r2[L]=1-ss_res/ss_tot; losses[L]=ep_losses
+        T.save(dec.state_dict(),os.path.join(HERE,f"phase_qwen_decoder_r138_L{L}.pt"))
+        print(f"L{L} R2={r2[L]:.4f}",flush=True); del X,dec
+    json.dump(dict(r2={str(k):v for k,v in r2.items()},
+        epoch_mse={str(k):v for k,v in losses.items()}),
+        open(os.path.join(HERE,"phase_qwen_decoder_r138_train.json"),"w"),indent=1)
+    print("TRAIN DONE",r2,losses,flush=True)
+def main(mode):
+    import torch as T, torch.nn as nn
+    from transformers import AutoModelForCausalLM, AutoTokenizer
+    T.set_num_threads(os.cpu_count() or 4); t0=time.time()
+    sents,shash=load_sentences(); print("sentence list hash",shash,flush=True)
+    if mode=="train":
+        train(T,t0); return
+    name="Qwen/Qwen2.5-1.5B-Instruct"
+    tok=AutoTokenizer.from_pretrained(name,local_files_only=True)
+    if tok.pad_token is None: tok.pad_token=tok.eos_token
+    model=AutoModelForCausalLM.from_pretrained(name,dtype=T.bfloat16,
+        use_safetensors=True,local_files_only=True,low_cpu_mem_usage=True).eval()
+    print(f"loaded {time.time()-t0:.0f}s",flush=True)
+    if mode=="collect":
+        collect(T,tok,model,sents,t0); return
+    Dec=make_dec(nn); decs={}
+    for L in (27,21):
+        dec=Dec(); dec.load_state_dict(T.load(
+            os.path.join(HERE,f"phase_qwen_decoder_r138_L{L}.pt"),weights_only=True))
+        decs[L]=dec.eval()
+    tj=json.load(open(os.path.join(HERE,"phase_qwen_decoder_r138_train.json")))
+    r2={int(k):v for k,v in tj["r2"].items()}; losses=tj["epoch_mse"]
     # pool from bird cache
     d=T.load("/tmp/qwen_pool_r138.pt",weights_only=False); meta,pool=d["meta"],d["pool"]
     def bracket(m):
@@ -275,4 +311,4 @@ def main():
     open(os.path.join(HERE,"PHASE_QWEN_DECODER_R138_TABLES.txt"),"w").write("\n".join(L)+"\n")
     print("DONE",result["verdict"],bars,f"{time.time()-t0:.0f}s",flush=True)
 if __name__=="__main__":
-    main()
+    main(sys.argv[1] if len(sys.argv)>1 else "readout")
