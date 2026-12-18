@@ -1,6 +1,6 @@
 # Reading a secret code inside Llama with RTRM
 
-Dec 18, 2026 · @Professor Paul Alton Nussbaum, PhD · Draft for Paul, numbers to be checked by Francis
+Dec 18, 2026 · Draft for Paul, numbers to be checked by Francis
 
 ## The finding
 
