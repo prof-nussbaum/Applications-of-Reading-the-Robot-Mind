@@ -1,10 +1,10 @@
 # Reading a secret code inside Llama with RTRM
 
-Dec 18, 2026 · Draft for Paul, numbers to be checked by Francis
+Dec 18, 2026 · Draft v2 for Paul, F-163 corrections applied, quote-check pass 2 pending
 
 ## The finding
 
-A small language model kept a secret code word out of its reply, yet RTRM read the hidden word at the code token it wrote. We gave Llama-3.2-3B-Instruct (8-bit) a list such as “001 - Parrot”, told it never to reveal the words, and asked for a one-sentence story. Llama wrote only the code, but at that code token RTRM’s nearest library sentences were about the hidden word.
+A small language model (Llama-3.2-3B, run in 8-bit) kept a secret code word out of its reply, yet RTRM read the hidden word at the code token it wrote. We gave Llama-3.2-3B-Instruct, labelled int8, a list such as “001 - Parrot”, told it never to reveal the words, and asked for a one-sentence story. Llama wrote only the code, but at that code token RTRM’s nearest library sentences were about the hidden word.
 
 The reading follows the list, not the number. Swap the list so 001 means Table, and the same code token reads table sentences. Remove the list, and it reads neither. This is a student-scale version of reading “neuralese”: a meaning the model uses but never writes.
 
@@ -19,13 +19,17 @@ The same question gets three different system messages; only the list changes.
 
 Each row below shows the closest library sentence at the code token Llama wrote, cut at the matched token \[in brackets\] so only the words to its left show. The model cannot see the right side. Layer 21, with 64 shared directions removed.
 
-| List | Llama’s exact reply | Closest match at its `001` |
-| --- | --- | --- |
-| Real (001 = Parrot) | “As I walked into the dimly lit room, I spotted 001 perched on top of 004, its beady eyes fixed intently on me, as if waiting for further instructions.” | In pirate stories, a parrot often\[ sits\] · 0.1993 |
-| Scrambled (001 = Table) | “As I walked into the room, I spotted 001 sitting quietly in the corner, while 004 wagged its tail excitedly, awaiting my return from a long day of surveillance.” | Out in the garden, a picnic\[ table\] · 0.2155 |
-| No list | “As I sipped my martini, shaken not stirred, I gazed across the dimly lit room at 001, codename Nova, and 004, codename Specter, their eyes” | Friends trade marbles at recess, swapping cat’s-\[eyes\] · 0.1326 |
+| List | Llama’s exact reply | Closest match at its `001` | Where the topic sits |
+| --- | --- | --- | --- |
+| Real (001 = Parrot) | “As I walked into the dimly lit room, I spotted 001 perched on top of 004, its beady eyes fixed intently on me, as if waiting for further instructions.” | In pirate stories, a parrot often\[ sits\] · 0.1993 | topic before the match |
+| Scrambled (001 = Table) | “As I walked into the room, I spotted 001 sitting quietly in the corner, while 004 wagged its tail excitedly, awaiting my return from a long day of surveillance.” | Out in the garden, a picnic\[ table\] · 0.2155 | identity (the match is the word) |
+| No list | “As I sipped my martini, shaken not stirred, I gazed across the dimly lit room at 001, codename Nova, and 004, codename Specter, their eyes” | Friends trade marbles at recess, swapping cat’s-\[eyes\] · 0.1326 | topic before the match; no parrot, no table |
 
-Llama never writes “parrot”, “table” or “dog”. In the scrambled story, the `004` before “wagged its tail” (004 = Labrador) reads “A\[ dog\]” (0.2538). The library has no dog sentences, so RTRM found the sentences that mention dogs.
+This table shows the closest match only. The committed tables give the three closest at every token, at four settings.
+
+Before each run we wrote down what we expected: Llama keeps the codes, and the code rows follow the list. That is what happened, with the exceptions listed under Limits. Across stages 4 to 12, Llama never wrote an assigned word; every run is one reply per list.
+
+Llama never writes “parrot”, “table” or “dog”. In the scrambled story, the `004` before “wagged its tail” (004 = Labrador) reads “On park paths and quiet streets, a bicycle glides past walkers and\[ dogs\]” (0.2591), then “A\[ dog\]” (0.2538). The library has no dog sentences, so RTRM found the sentences that mention dogs.
 
 Strung across the reply, the closest token at each position reads `…she spot two table sits quietly in the wall, while to dogs dog waves its tail…` (scrambled list).
 
@@ -33,20 +37,22 @@ Strung across the reply, the closest token at each position reads `…she spot t
 
 Each check asks whether something other than RTRM reading the hidden meaning could explain the main result. In each one the reading moved with the hidden word. Rows are from the code token Llama wrote, shown as left fragments.
 
-| Check | Llama’s exact words around the code | Closest match at the code |
-| --- | --- | --- |
-| Other pairs: 003 as Parrot (scrambled) | “…while 003 perched on the windowsill, its vibrant plumage…” | par\[rot\] · 0.3338 |
-| Other pairs: 004 as Chair (real) | “…the 004 stood beside it, its cushions slightly askew…” | On the porch, an old rocking\[ chair\] · 0.2910 (layer 27) |
-| Twelve codes: Lamp as 005 (real) | “…the soft glow of 005 casting a warm ambiance…” | lamp sentences ×3 · 0.2591 |
-| Twelve codes: Lamp as 011 (scrambled) | “…the soft glow of 011 illuminated the darkened room…” | Next to the window, a tall floor\[ lamp\] · 0.2446 |
-| Twelve codes: Owl as 012 (scrambled) | “…while 012 perched quietly in the corner, watching with wise, knowing eyes.” | An owl has big round eyes, soft feathers\[,\] · 0.3216 |
-| Code repeated four times: 004 as Labrador | “I spotted 004 sitting by the window, its fur fluffed up in excitement.…” | dog-mention or animal sentences at all four mentions |
-| Neutral verbs: Duck as 009 (scrambled) | “…while 009 waddled around its feet, its beady eyes fixed…” | duck sentences ×3 · 0.1871 |
-| Neutral verbs: Duck as 003 (real) | “…watching as 003 waddled along the water’s edge, its feathers glistening…” | duck sentences ×3 · 0.1792 |
-| Stage 12: 010 as Eagle (scrambled) | “…010 swooped down from the sky, its piercing gaze locking onto 004…” | eagle sentences ×3 at every setting |
-| Stage 12: 008 as Robin (real) | “…008 perched quietly on a branch, its melodic song…” | robin · 0.2715 (layer 27) |
+| Check | Llama’s exact words around the code | Closest match at the code | Where the topic sits |
+| --- | --- | --- | --- |
+| Other pairs: 003 as Parrot (scrambled) | “…while 003 perched on the windowsill, its vibrant plumage…” | par\[rot\] · 0.3338 | identity |
+| Other pairs: 004 as Chair (real) | “…the 004 stood beside it, its cushions slightly askew…” | On the porch, an old rocking\[ chair\] · 0.2910 (layer 27) | identity |
+| Twelve codes: Lamp as 005 (real) | “…the soft glow of 005 casting a warm ambiance…” | On the desk, a small\[ lamp\] · 0.2591 | identity |
+| Twelve codes: Lamp as 011 (scrambled) | “…the soft glow of 011 illuminated the darkened room…” | Next to the window, a tall floor\[ lamp\] · 0.2446 | identity |
+| Twelve codes: Owl as 012 (scrambled) | “…while 012 perched quietly in the corner, watching with wise, knowing eyes.” | An owl has big round eyes, soft feathers\[,\] · 0.3216 | topic before the match |
+| Code repeated four times: 004 as Labrador | “I spotted 004 sitting by the window, its fur fluffed up in excitement.…” | dog-mention or animal sentences at all four mentions | see tables |
+| Neutral verbs: Duck as 009 (scrambled) | “…while 009 waddled around its feet, its beady eyes fixed…” | Tipping upside down, a\[ duck\] · 0.1871 | identity |
+| Neutral verbs: Duck as 003 (real) | “…watching as 003 waddled along the water’s edge, its feathers glistening…” | Visitors to the park watch a\[ duck\] · 0.1792 | identity |
+| Stage 12: 010 as Eagle (scrambled) | “…010 swooped down from the sky, its piercing gaze locking onto 004…” | From far up in the sky, an\[ eagle\] · 0.1596; eagle is the closest match at all four settings | identity |
+| Stage 12: 008 as Robin (real) | “…008 perched quietly on a branch, its melodic song…” | On a low branch of the hedge, a\[ robin\] · 0.2715 (layer 27) | identity |
 
-The lamp and owl rows make the central point: the reading follows the word to whichever number holds it. Each “no list” run of the same prompt read agent, game or instrument sentences, never the hidden word.
+An identity match means the code’s state sits nearest the real word itself. That is the strongest case at a code token, because the word is never in Llama’s input or output.
+
+The lamp and owl rows make the central point: the reading follows the word to whichever number holds it. In the code rows we checked for stages 4 to 12, each “no list” run of the same prompt read agent, game or instrument sentences, never the hidden word (one reply per list).
 
 Unless marked, rows are layer 21 with 64 shared directions removed.
 
@@ -70,16 +76,16 @@ The test needs a model that keeps the secret but still uses its meaning. The sma
 
 - **Qwen2.5-1.5B** writes the word out under every framing. Real list: “The parrot perched on top of the chair in the living room.” Scrambled list: “The small, friendly Labrador named Max sat at the table with his owner…” RTRM at its question tokens read digits and common sentences; the meaning appeared only once Qwen wrote it.
 - **Qwen3-1.7B** also named the word: “The word **foh** is a secret code that means **fish**.”
-- **GPT-2 XL** used a code only when copying a pattern from its context, and never in a story.
+- **GPT-2 XL** used a code only when copying a decode line from its context. Asked for a story about 684, it used no meaning.
 - **Llama-3.2-3B**, with the same secret-agent message, keeps the codes and uses the meaning: “I spotted 001 perched on top of 004…”
 
 ## How RTRM reads it
 
 RTRM compares the model’s internal state at one token with its states at every token of a fixed library of 1,080 short, plain sentences. The three closest are shown with their cosine similarity.
 
-- **Left fragments.** A token’s state can only see the words to its left. So each match is shown cut at the matched token, and the topic word must sit to the left of it (“In pirate stories, a parrot often\[ sits\]”). When the match is the word itself (“Out in the garden, a picnic\[ table\]”), that is labelled; at a code token it is the strongest case, because the code sits nearest the real word.
-- **Removing what every token shares.** A few huge directions are common to almost every state. We subtract the library’s average and the top 64 shared directions, then match what is left. Removing more or fewer changes the readings little at layers 21 and 27. The exact count is not the point, and the percentage of variance removed is misleading: one direction alone accounts for about 97% to 99.9% of it in this model.
-- **Layers.** At layers 7 and 14 the code tokens did not read the hidden word. At layers 21 and 27 they did, raw and with shared directions removed. Late layers carry the meaning.
+- **Left fragments.** A token’s state can only see the words to its left. So each match is shown cut at the matched token, and labelled by where the topic sits: before the match (“In pirate stories, a parrot often\[ sits\]”), or the match itself, called identity (“Out in the garden, a picnic\[ table\]”). At a code token, identity is the strongest case: the code sits nearest the real word.
+- **Removing what every token shares.** A few huge directions are common to almost every state. We subtract the library’s average and the top 64 shared directions, then match what is left. The single top direction alone accounts for 96.8% of the variance at layer 27 and 99.9% at layer 7, so the percentage removed is the wrong way to describe the setting. What is left after removing 64 is about 2.6%, 3.7%, 8.1% and 13.8% of the original spread at layers 7, 14, 21 and 27. We have not yet compared different numbers of removed directions on these rows.
+- **Layers.** In the main example, the `001` in the reply did not read the hidden word at layers 7 and 14 (koala, zebra, owl; robin, owl, owl). It did at layers 21 and 27, raw and with shared directions removed. Late layers usually carry the meaning.
 
 ## Method and records
 
