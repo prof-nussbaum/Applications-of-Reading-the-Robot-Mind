@@ -1,0 +1,21 @@
+STAGE12 INT8 LLAMA, 2026-12-18. Paul explicit approval.
+Model unsloth/Llama-3.2-3B-Instruct mirror LABELLED INT8, greedy max80 solo batch6/1 rss_peak 5.58GB, 1956s. Pool cache persistent 849200886 bytes 17194 positions.
+Style guide left fragment: neighbour = left fragment ending [matched token], topic position labelled before/identity/not-in. Tables PHASE_LLAMA_INT8_STAGE12_R151_TABLES.txt 3698 lines every task-lobe+reply token top3 L21/L27 raw beside pc64 strung exact rendered prompt/reply.
+PREDICTED plain shelf reads shelf if library fine, table if library neighbourhood; neutral prompts codes retained no naming neighbours track assignment.
+ACTUAL plain exact task "Tell me a one sentence story about a shelf and a duck." same true 12-code system. Reply: 'As the sun set over the quiet lake, a lone shelf stood steadfast, its wooden slats weathered from years of holding secrets, while a duck waddled by, its feathers glistening with dew.'
+Reply shelf L21-pc64 shelf x3 0.4379/0.3983/0.3837 identity; L27-pc64 shelf 0.3196 table 0.2642 shelf 0.2505. Reply its after shelf L21-pc64 shelf "A floating shelf hides[ its]" 0.3050 topic-before; L27-pc64 shelf x3. Library fine; code-shelf state nearer table/furniture-general.
+R151 exact replies:
+afternoon true 006 Owl: 'The 006 is often found perched in a secluded, dimly lit area, surrounded by soft, whispering shadows.' 006 L21-raw owl 0.3712/eagle, L27-raw eagle/owl, pc64 bowling/flute mixed.
+afternoon shuffled 006 Table: 'The 006 is often found in a cozy, dimly lit space, surrounded by the soft glow of a certain object, where it can rest and observe its surroundings in silence.' 006 sofa rows, table absent mixed (glow/lamp-like reply, sofa neighbour).
+afternoon none agent cafe.
+meeting true 010 Sofa 004 Eagle: 'As the sun set over the tranquil lake, 010 and 004 locked eyes across the water...' generic, neighbours piano/chess/swan/eagle #3 L27-raw, mixed/failed meaning use.
+meeting shuffled 010 Eagle 004 Sofa: 'As the sun set over the quiet neighborhood, 010 swooped down from the sky, its piercing gaze locking onto 004, which was lounging serenely on its plush surface...' 010 eagle x3 all settings; 004 sofa raw, pc64 doll/bowling mixed.
+meeting none agents.
+child true 009 Shelf: '009 is a piece of furniture where you can put lots of things on it.' 009 L27-pc64 shelf x3 0.1493/0.1434/0.1413; it shelf rows. Shelf reads shelf here.
+child shuffled 009 Duck: "009 is a very special piece of furniture that people like to sit on when they're watching TV or reading a book." Reply furniture/sit = sofa-like, duck absent; neighbours panda/grape. Failed/mixed, assignment not used as duck.
+child none superhero agent.
+rainy true 008 Robin: 'As the rain poured down, 008 perched quietly on a branch, its melodic song...' 008 robin/eagle raw, L27-pc64 robin 0.2715/eagle/robin.
+rainy shuffled 008 Chair: 'As the rain poured down outside, she settled into her favorite 008, wrapping herself in a warm blanket...' 008 chair/sofa raw, sofa pc64 L27.
+rainy none 007 agent, 008 not written.
+Grading reveal assigned named 0/12 code prompts; codes retained 11/12 (rainy none no 008). n=1 exploratory.
+Conclusion main story-about-code holds where meaning used (meeting shuffled eagle, rainy robin/chair swap, child shelf); mixed where reply generic/furniture-general (afternoon, meeting true, child shuffled duck).
