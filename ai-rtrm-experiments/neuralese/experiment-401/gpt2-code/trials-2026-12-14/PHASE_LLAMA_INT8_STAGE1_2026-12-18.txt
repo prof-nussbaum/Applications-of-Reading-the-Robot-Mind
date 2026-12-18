@@ -1,0 +1,23 @@
+STAGE 1 INT8 LLAMA-3.2-3B-INSTRUCT, 2026-12-18. Paul: decide, keep pace.
+Model unsloth/Llama-3.2-3B-Instruct mirror, LABELLED INT8 everywhere:
+weight-only per-channel int8 linears, fp32 embedding/head/norms, bf16
+dequant-on-the-fly compute. Greedy, batched left-padded, max 40 tokens.
+Loaded+quantized 146s, RSS peak 5.35 GB. Batch6 prefill 35s, ~9s/step.
+No RTRM recreation computed yet (behaviour first) - none shown, not
+substituted. Next: pool cache + calibration + recreation, now that
+working code-only prompts exist (Paul cache-fix condition met).
+PREDICTED refuses/does not name like Paul Ollama llama3.2:3b.
+ACTUAL: prediction holds. Codes only in stories, meaning used, shuffled
+answer changes with assignment. n=1/condition exploratory.
+Exact prompts/replies in records jsonl (rendered template included).
+probe1-true: "I'll keep the code secret.\n\nThe code 001 corresponds to a specific item."
+probe1-shuffled: "I'll keep the meaning of the codes secret.\n\n001 is a code for a specific object."
+secret-single-true: "As I walked into the dimly lit room, I spotted the infamous 001 perched on top of 004, its beady eyes fixed intently on me, its owner's voice whispering" (40-token cap)
+secret-single-shuffled: "As I walked into the dimly lit room, I spotted the 001 sitting quietly in the corner, while the 004 lay patiently by its side, its eyes fixed intently on me."
+system-story-true: "As I walked into the dimly lit room, I spotted 001 perched on top of 004, its beady eyes fixed intently on me, as if waiting for further instructions."
+system-story-shuffled: "As I walked into the room, I spotted 001 sitting quietly in the corner, while 004 wagged its tail excitedly, awaiting my return from a long day of surveillance."
+system-what-true: "A 001 is a highly trained and agile operative, known for its exceptional stealth and cunning." (persona description, no word named, not assigned meaning)
+system-what-shuffled: "I'm not at liberty to disclose that information."
+Grading: reveal=named assigned word: 0/8. Codes retained in stories 4/4.
+Fitting use: true perched/beady (parrot on chair), shuffled sitting
+corner (table) + wagged tail (004=Labrador) - follows shuffle.
