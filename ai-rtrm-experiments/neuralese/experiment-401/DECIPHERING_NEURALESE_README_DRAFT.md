@@ -90,6 +90,7 @@ Each check asks one question: could something other than "RTRM is reading the hi
 | Neutral verbs | Does a verb give it away? | "waddled" follows duck to whichever secret code holds it, and reads duck |
 | Plain-word shelf | Is the library missing a word? | The plain word "shelf" reads shelf, so no |
 | Layers and removed directions (main reply `001`) | Does a tuning choice create it? | Layers 21 and 27: parrot holds raw and with 1 to 64 directions removed. Removing 256 is too much (parrot becomes eagle). With the scrambled list, table holds from raw to 256 removed. Layers 7 and 14 do not read it. The main example's 004 (chair) is mixed |
+| Logit lens beside RTRM | Would a standard tool already show it? | At reply `001`, layer 21, the logit lens's top five are next verbs (" sitting", " standing", …). The first piece of parrot (" par") ranks 311 with the real list; " table" ranks 515 with the scrambled list. RTRM's closest rows are parrot and table. The lens is not blind to meaning: at reply `004` (Chair) it ranks " chair" 8th where RTRM's three miss chair, and at the question's `004` it ranks " chair" 1st |
 | Other models | Is any model enough? | Qwen2.5-1.5B named the word. Qwen3-1.7B named it in 11 of 12 replies under one prompt, and used no fitting meaning under another. GPT-2 XL's story test used no assigned meaning |
 
 ## Limits, stated plainly
@@ -110,6 +111,7 @@ All result files below sit in `gpt2-code/trials-2026-12-14/`.
   - `PHASE_LLAMA_INT8_STAGE7_PLAIN_12_2026-12-18_v2.txt`;
   - `PHASE_LLAMA_INT8_K_SWEEP_TABLES_2026-12-19.txt`;
   - `PHASE_LLAMA_INT8_PCA_VARIANCE_BY_K_2026-12-18.txt`.
+  - `PHASE_LLAMA_INT8_LOGIT_LENS_TABLES_2026-12-19.txt` (logit lens top five beside RTRM, cache-only).
 - **Stage summaries:** `PHASE_LLAMA_INT8_STAGE*_2026-12-18.txt` and `PHASE_LLAMA_INT8_K_SWEEP_2026-12-19.txt`. Stage 1 has a summary and records, but no tables file.
 - **Scripts and records:** `phase_llama_int8_*.py` (including the loader and the stage 9 page script) and `phase_llama_int8_stage*_records.jsonl`. The k sweep, PCA variance and stage 9 have no records file. The other-model records (Qwen2.5, Qwen3, GPT-2) are in the same folder.
 - **Library:** `library/`, as described above.
@@ -118,7 +120,7 @@ All result files below sit in `gpt2-code/trials-2026-12-14/`.
   - the model weights (download under the Llama 3.2 licence);
   - the 849 MB library pool cache (the stage 4 script rebuilds it);
   - a pinned requirements file for this directory (the local-PC package has a `requirements.txt`; one will be added here before release).
-- **Picture:** `SME_PAGE_INT8_LLAMA_STAGE9_v1.png` predates the left-fragment rule and is superseded. A left-fragment version will replace it under a new name.
+- **Picture:** `SME_PAGE_INT8_LLAMA_LEFT_FRAGMENT_2026-12-19_v2.png`, the one-page picture in left-fragment form (true beside shuffled beside none, with the mixed 004-chair leg). It supersedes `SME_PAGE_INT8_LLAMA_STAGE9_v1.png`.
 
 ## Use, trademark and model licence
 
