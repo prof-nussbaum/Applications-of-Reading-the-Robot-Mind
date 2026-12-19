@@ -4,7 +4,7 @@
 Parent will commit/post this draft to Fable only.
 
 Book: *Applications of Reading the Robot Mind* by Paul Alton Nussbaum, PhD.
-Amazon link found in Paul's post: https://a.co/d/02CfvsF6
+Amazon link (Paul OK 2026-12-19, either link; author form "Paul Alton Nussbaum, PhD" confirmed): https://a.co/d/02CfvsF6
 **[verify before posting]**
 
 Placeholders to replace before any public use: `[REPO LINK]`,
@@ -76,7 +76,7 @@ Paul Alton Nussbaum, PhD.
 
 Code and tables: [REPO LINK]
 Run it: [KAGGLE LINK]
-Book: https://a.co/d/02CfvsF6 [verify before posting]
+Book: https://a.co/d/02CfvsF6
 
 Counts footnote: main example, 1 reply per list; library, 1,080
 sentences on 108 topics; closest of 3 shown here, full rows in the
@@ -106,7 +106,7 @@ replacing placeholders and after removing "[verify before posting]".
 
 8/9 (176 chars) Limit: one reply per list, greedy. Mixed legs exist. Code-shelf read furniture in general. This reads secret-code meaning at the code token. It is not general mind reading.
 
-9/9 (202 chars) Method: RTRM cosine-similarity, from Applications of Reading the Robot Mind by Paul Alton Nussbaum, PhD. Code: [REPO LINK] Run it: [KAGGLE LINK] Book: https://a.co/d/02CfvsF6 [verify before posting]
+9/9 (202 chars) Method: RTRM cosine-similarity, from Applications of Reading the Robot Mind by Paul Alton Nussbaum, PhD. Code: [REPO LINK] Run it: [KAGGLE LINK] Book: https://a.co/d/02CfvsF6
 
 Note for posting: in post 9/9, put the book title in italics if the
 client allows it, and recount. X plain text may not allow italics.
@@ -171,7 +171,7 @@ Not general hidden reasoning. Not mind reading.
 Logit-lens comparison, same reply token:
 At reply `001`, layer 21, the logit lens top five next pieces were
 " sitting", " standing", " sit", " nestled", " hovering" when
-001 meant Parrot; " parrot" ranked 311. Beside it, RTRM's closest
+001 meant Parrot; the first piece of " parrot" (" par") ranked 311. Beside it, RTRM's closest
 row was 0.1993 parrot, "In pirate stories, a parrot often[ sits]"
 (topic before match). When the list was scrambled so 001 meant
 Table, the lens top five were " sitting", " standing", " sit",
@@ -180,6 +180,13 @@ Table, the lens top five were " sitting", " standing", " sit",
 The lens speaks the next verb. RTRM rows track the list. Mixed leg:
 at reply `004` meaning Chair, " chair" ranked 8 in the lens at
 layer 21, while RTRM pc64 read penguin/table, not chair.
+Why the lens ranks the word low here: it scores the next token, and
+after a code the next token is a verb or punctuation, so part of the
+low rank is that mismatch. Logit lens: nostalgebraist (2020),
+"interpreting GPT: the logit lens", LessWrong. In a different setup
+(a secret word fine-tuned into the weights) Cywiński et al. (2025,
+arXiv:2505.14352) recover the word with the logit lens and sparse
+autoencoders, so we do not claim the lens cannot read secrets.
 
 Code, exact prompts, replies, and full tables: [REPO LINK]
 Run it: [KAGGLE LINK]
@@ -236,11 +243,12 @@ Scope: n=1 per list, exploratory, int8, one 3B model. We claim
 secret-code meaning is readable at the code token in this setup.
 We do not claim general hidden-reasoning readout or mind reading.
 Logit-lens rows for the same token: layer 21 top piece " sitting"
-in both lists; " parrot" rank 311 true, " table" rank 515 scrambled,
-beside RTRM parrot 0.1993 / table 0.2155.
+in both lists; " par" (first piece of " parrot") rank 311 true, " table" rank 515 scrambled,
+beside RTRM parrot 0.1993 / table 0.2155. Logit lens per nostalgebraist
+(2020); refinement: tuned lens, Belrose et al. (2023, arXiv:2303.08112).
 Records: [REPO LINK]. Reproduction: [KAGGLE LINK]. Method:
 *Applications of Reading the Robot Mind* by Paul Alton Nussbaum, PhD.
-Book link: https://a.co/d/02CfvsF6 [verify before posting].
+Book link: https://a.co/d/02CfvsF6.
 
 Counts footnote: 1 reply per list for the main example; library
 1,080 sentences; closest of 3 shown, full tables in the repo.
@@ -294,7 +302,7 @@ Page 6 — Try it, then the book.
   311/515 beside RTRM rows 0.1993/0.2155, mixed 004 leg included.
 - Book page: *Applications of Reading the Robot Mind* by
   Paul Alton Nussbaum, PhD. https://a.co/d/02CfvsF6
-  [verify before posting]
+ 
 - Counts footnote: 1 reply per list; greedy; int8; closest of 3.
 
 Production notes:
@@ -317,7 +325,7 @@ Nothing here is posted until every gate below is cleared.
 - [ ] Book title checked exact: *Applications of Reading the Robot Mind*
       by Paul Alton Nussbaum, PhD.
 - [ ] Amazon link verified before posting:
-      https://a.co/d/02CfvsF6 [verify before posting].
+      https://a.co/d/02CfvsF6.
       Remove the bracket note only after verification.
 - [ ] `[REPO LINK]` replaced with the public repo link Paul approves.
       Check the linked README quotes match this draft.

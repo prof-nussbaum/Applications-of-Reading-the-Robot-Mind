@@ -34,4 +34,9 @@ Every entry below was checked on 2026-12-16 against its arXiv or ACL Anthology p
     - Notes that current detection relies on informal heuristics, such as whether reasoning looks illegible or suspicious to another LLM.
 
 ## Methods we use or compare against
-- Logit lens (nostalgebraist, 2020, blog post), as cited by entries 1, 2 and 5.
+11. **nostalgebraist (2020).** *interpreting GPT: the logit lens.* Blog post, LessWrong / AI Alignment Forum, https://www.lesswrong.com/posts/AcKRB8wDpdaN6v6ru (checked 2026-12-19).
+   - Origin of the name "logit lens": apply the model's final unembedding to an intermediate layer's state and read the resulting next-token distribution. Cited as the origin by entries 1, 2, 5 and 12.
+   - **How we use it** (`PHASE_LLAMA_INT8_LOGIT_LENS_TABLES_2026-12-19.txt`): saved state at the code token → Llama's final RMSNorm → tied unembedding (`tie_word_embeddings: true` in the unsloth mirror's config) → top five next-token pieces, at layers 7/14/21/27. Untrained, so this is the plain logit lens, not the tuned lens.
+   - **How RTRM differs:** the lens asks "which token would come next from this state?"; RTRM asks "which library token states, in their left contexts, are closest to this state?"
+12. **Belrose, N., Ostrovsky, I., McKinney, L., Furman, Z., Smith, L., Halawi, D., Biderman, S., Steinhardt, J. (2023).** *Eliciting Latent Predictions from Transformers with the Tuned Lens.* arXiv:2303.08112 (checked 2026-12-19).
+   - Trains an affine probe per layer; calls the logit lens "often brittle". We did not run the tuned lens; it is a fair next comparison.
