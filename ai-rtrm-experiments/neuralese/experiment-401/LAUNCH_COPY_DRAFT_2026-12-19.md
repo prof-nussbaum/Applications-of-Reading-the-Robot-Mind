@@ -180,13 +180,13 @@ Table, the lens top five were " sitting", " standing", " sit",
 The lens speaks the next verb. RTRM rows track the list. Mixed leg:
 at reply `004` meaning Chair, " chair" ranked 8 in the lens at
 layer 21, while RTRM pc64 read penguin/table, not chair.
-Why the lens ranks the word low here: it scores the next token, and
-after a code the next token is a verb or punctuation, so part of the
-low rank is that mismatch. Logit lens: nostalgebraist (2020),
-"interpreting GPT: the logit lens", LessWrong. In a different setup
-(a secret word fine-tuned into the weights) Cywiński et al. (2025,
-arXiv:2505.14352) recover the word with the logit lens and sparse
-autoencoders, so we do not claim the lens cannot read secrets.
+Every token of the whole prompt and reply was then read with both
+tools. At the space before the reply's `001`, where a parrot could
+come next, the lens puts `001` itself first; the first piece of
+parrot ranks 1629 at layer 27, table ranks 707 with the scrambled
+list. RTRM at that space is not clean either. Its clean rows are
+at the code token. Logit lens: nostalgebraist (2020),
+"interpreting GPT: the logit lens", LessWrong.
 
 Code, exact prompts, replies, and full tables: [REPO LINK]
 Run it: [KAGGLE LINK]
