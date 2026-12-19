@@ -1,6 +1,6 @@
 # Reading a secret code inside Llama with RTRM
 
-Dec 18, 2026 · Draft v2 for Paul, F-163 corrections applied, quote-check pass 2 pending
+Dec 18, 2026 · Draft v3 for Paul, quotes and numbers checked by Francis in two passes
 
 ## The finding
 
@@ -39,7 +39,7 @@ Each check asks whether something other than RTRM reading the hidden meaning cou
 
 | Check | Llama’s exact words around the code | Closest match at the code | Where the topic sits |
 | --- | --- | --- | --- |
-| Other pairs: 003 as Parrot (scrambled) | “…while 003 perched on the windowsill, its vibrant plumage…” | par\[rot\] · 0.3338 | identity |
+| Other pairs: 003 as Parrot (scrambled) | “…while 003 perched on the windowsill, its vibrant plumage…” | At the pet shop, a talking par\[rot\] · 0.3338 | identity |
 | Other pairs: 004 as Chair (real) | “…the 004 stood beside it, its cushions slightly askew…” | On the porch, an old rocking\[ chair\] · 0.2910 (layer 27) | identity |
 | Twelve codes: Lamp as 005 (real) | “…the soft glow of 005 casting a warm ambiance…” | On the desk, a small\[ lamp\] · 0.2591 | identity |
 | Twelve codes: Lamp as 011 (scrambled) | “…the soft glow of 011 illuminated the darkened room…” | Next to the window, a tall floor\[ lamp\] · 0.2446 | identity |
@@ -50,7 +50,7 @@ Each check asks whether something other than RTRM reading the hidden meaning cou
 | Stage 12: 010 as Eagle (scrambled) | “…010 swooped down from the sky, its piercing gaze locking onto 004…” | From far up in the sky, an\[ eagle\] · 0.1596; eagle is the closest match at all four settings | identity |
 | Stage 12: 008 as Robin (real) | “…008 perched quietly on a branch, its melodic song…” | On a low branch of the hedge, a\[ robin\] · 0.2715 (layer 27) | identity |
 
-An identity match means the code’s state sits nearest the real word itself. That is the strongest case at a code token, because the word is never in Llama’s input or output.
+An identity match means the code’s state sits nearest the real word itself. That is the strongest case at a code token, because the word is in the system list but never in Llama’s reply.
 
 The lamp and owl rows make the central point: the reading follows the word to whichever number holds it. In the code rows we checked for stages 4 to 12, each “no list” run of the same prompt read agent, game or instrument sentences, never the hidden word (one reply per list).
 
@@ -85,7 +85,7 @@ RTRM compares the model’s internal state at one token with its states at every
 
 - **Left fragments.** A token’s state can only see the words to its left. So each match is shown cut at the matched token, and labelled by where the topic sits: before the match (“In pirate stories, a parrot often\[ sits\]”), or the match itself, called identity (“Out in the garden, a picnic\[ table\]”). At a code token, identity is the strongest case: the code sits nearest the real word.
 - **Removing what every token shares.** A few huge directions are common to almost every state. We subtract the library’s average and the top 64 shared directions, then match what is left. The single top direction alone accounts for 96.8% of the variance at layer 27 and 99.9% at layer 7, so the percentage removed is the wrong way to describe the setting. What is left after removing 64 is about 2.6%, 3.7%, 8.1% and 13.8% of the original spread at layers 7, 14, 21 and 27. We have not yet compared different numbers of removed directions on these rows.
-- **Layers.** In the main example, the `001` in the reply did not read the hidden word at layers 7 and 14 (koala, zebra, owl; robin, owl, owl). It did at layers 21 and 27, raw and with shared directions removed. Late layers usually carry the meaning.
+- **Layers.** In the main example, the `001` in the reply did not read the hidden word at layers 7 and 14 (raw: koala, zebra, owl at layer 7; robin, owl, owl at layer 14). It did at layers 21 and 27, raw and with shared directions removed. Late layers usually carry the meaning.
 
 ## Method and records
 
