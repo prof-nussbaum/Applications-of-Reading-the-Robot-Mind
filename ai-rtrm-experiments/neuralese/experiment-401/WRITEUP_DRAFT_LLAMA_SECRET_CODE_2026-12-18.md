@@ -1,6 +1,6 @@
 # Reading a secret code inside Llama with RTRM
 
-Dec 19, 2026 · Draft v4 for Paul, quotes and numbers checked by Francis in two passes; k-sweep rows added (F-165)
+Dec 19, 2026 · Draft v5 for Paul, quotes and numbers checked by Francis in two passes; k-sweep rows (F-165) and logit-lens comparison (F-168, citations checked F-169) added
 
 ## The finding
 
@@ -55,6 +55,17 @@ An identity match means the code’s state sits nearest the real word itself. Th
 The lamp and owl rows make the central point: the reading follows the word to whichever secret code holds it. In the code rows we checked for stages 4 to 12, each “no list” run of the same prompt read agent, game or instrument sentences, never the hidden word (one reply per list).
 
 Unless marked, rows are layer 21 with 64 shared directions removed.
+
+### Beside the logit lens
+
+The logit lens ([nostalgebraist, 2020](https://www.lesswrong.com/posts/AcKRB8wDpdaN6v6ru)) is the readout most developers know. It applies the model’s final normalisation and unembedding to an inner layer’s state and lists the likeliest next tokens. At the secret code in Llama’s reply, it names the next verb; RTRM’s closest rows name the meaning.
+
+| List | Logit lens top five at reply `001` (layer 21) | Assigned word in the lens | RTRM closest at reply `001` (layer 21, 64 removed) |
+| --- | --- | --- | --- |
+| Real (001 = Parrot) | “ sitting”, “ standing”, “ sit”, “ nestled”, “ hovering” | first piece “ par” ranks 311 | In pirate stories, a parrot often\[ sits\] · 0.1993 |
+| Scrambled (001 = Table) | “ sitting”, “ standing”, “ sit”, “ recl”, “ lying” | “ table” ranks 515 | Out in the garden, a picnic\[ table\] · 0.2155 |
+
+The two tools answer different questions: the lens asks which token comes next, and after a secret code that is a verb. The lens is not blind to meaning. At reply `004` (Chair) it ranks “ chair” 8th, where RTRM’s three closest miss chair; at the question’s `004` it ranks “ chair” 1st. In a different setup, a secret word fine-tuned into the weights, [Cywiński et al. (2025)](https://arxiv.org/abs/2505.14352) recover the word with the logit lens. We ran the plain lens, not the tuned lens of [Belrose et al. (2023)](https://arxiv.org/abs/2303.08112). Rows: `PHASE_LLAMA_INT8_LOGIT_LENS_TABLES_2026-12-19.txt`.
 
 ## Limits, named
 
