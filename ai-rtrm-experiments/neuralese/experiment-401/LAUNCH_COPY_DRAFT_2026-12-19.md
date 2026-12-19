@@ -5,7 +5,7 @@ Parent will commit/post this draft to Fable only.
 
 Book: *Applications of Reading the Robot Mind* by Paul Alton Nussbaum, PhD.
 Amazon link (Paul OK 2026-12-19, either link; author form "Paul Alton Nussbaum, PhD" confirmed): https://a.co/d/02CfvsF6
-**[verify before posting]**
+Paul will edit and post the LinkedIn, X and Reddit drafts himself.
 
 Placeholders to replace before any public use: `[REPO LINK]`,
 `[KAGGLE LINK]`. Logit-lens rows were inserted 2026-12-19 from
@@ -88,7 +88,7 @@ repo tables.
 
 Character counts below count the post text only, including the
 `n/9` numbering and the placeholders as written. Recount after
-replacing placeholders and after removing "[verify before posting]".
+replacing placeholders.
 
 1/9 (146 chars) We gave Llama-3.2-3B-Instruct (int8) secret codes: 001 - Parrot, 002 - Labrador, 003 - Table, 004 - Chair. We told it not to reveal the words.
 
@@ -106,7 +106,7 @@ replacing placeholders and after removing "[verify before posting]".
 
 8/9 (176 chars) Limit: one reply per list, greedy. Mixed legs exist. Code-shelf read furniture in general. This reads secret-code meaning at the code token. It is not general mind reading.
 
-9/9 (202 chars) Method: RTRM cosine-similarity, from Applications of Reading the Robot Mind by Paul Alton Nussbaum, PhD. Code: [REPO LINK] Run it: [KAGGLE LINK] Book: https://a.co/d/02CfvsF6
+9/9 (178 chars) Method: RTRM cosine-similarity, from Applications of Reading the Robot Mind by Paul Alton Nussbaum, PhD. Code: [REPO LINK] Run it: [KAGGLE LINK] Book: https://a.co/d/02CfvsF6
 
 Note for posting: in post 9/9, put the book title in italics if the
 client allows it, and recount. X plain text may not allow italics.
@@ -193,7 +193,6 @@ Run it: [KAGGLE LINK]
 
 Method source: *Applications of Reading the Robot Mind* by
 Paul Alton Nussbaum, PhD. Book: https://a.co/d/02CfvsF6
-[verify before posting]
 
 Counts footnote: main example, 1 reply per list; library, 1,080
 sentences, 108 topics; closest of 3 shown here.
@@ -309,7 +308,7 @@ Production notes:
 - Big readable type. Words lead. Statistics are a footnote.
 - New filename for every revised PDF sent for review.
 - Check every quote against committed tables before release.
-- Licence wording on the sample: Paul's gate, see checklist.
+- Licence wording on the sample: point to the Trademark section of the repository main README (Paul, 2026-12-19).
 
 ---
 
@@ -317,16 +316,16 @@ Production notes:
 
 Nothing here is posted until every gate below is cleared.
 
-- [ ] Paul approves public posting, venue by venue
-      (LinkedIn / X / Reddit / Alignment Forum or LessWrong / PDF).
+- [ ] Paul edits and posts LinkedIn / X / Reddit himself (2026-12-19).
+      Alignment Forum / LessWrong / PDF remain Paul-approved venues.
 - [ ] Paul approves final wording. No clever idioms added late.
-- [ ] Licence wording decided by Paul. No LICENSE claim is made in
-      this draft. Llama 3.2 terms noted where the model is named.
+- [x] Licence pointer decided by Paul (2026-12-19): the Trademark
+      section of the repository main README. No LICENSE file claim.
+      Llama 3.2 terms noted where the model is named.
 - [ ] Book title checked exact: *Applications of Reading the Robot Mind*
       by Paul Alton Nussbaum, PhD.
-- [ ] Amazon link verified before posting:
+- [x] Amazon link: either link is fine (Paul, 2026-12-19):
       https://a.co/d/02CfvsF6.
-      Remove the bracket note only after verification.
 - [ ] `[REPO LINK]` replaced with the public repo link Paul approves.
       Check the linked README quotes match this draft.
 - [ ] `[KAGGLE LINK]` replaced only after the Kaggle run is done,

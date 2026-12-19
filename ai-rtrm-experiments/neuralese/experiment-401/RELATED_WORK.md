@@ -1,11 +1,11 @@
 # Related work for the neuralese experiments (experiment 401)
 
-Every entry below was checked on 2026-12-16 against its arXiv or ACL Anthology page (title, authors, identifier). Quotes are short and come from the abstract or page. Anything we could not confirm is left out.
+Entries 1–10 were checked on 2026-12-16 against their arXiv or ACL Anthology pages (title, authors, identifier). Entries 11–12 were checked on 2026-12-19 against the LessWrong post and arXiv:2303.08112. Quotes are short and come from the abstract or page. Anything we could not confirm is left out.
 
 ## Closest to our design: a model that knows a secret word and hints without saying it
 1. **Cywiński, B., Ryd, E., Rajamanoharan, S., Nanda, N. (2025).** *Towards eliciting latent knowledge from LLMs with mechanistic interpretability.* arXiv:2505.14352 (ICML 2025 Actionable Interpretability workshop).
    - They train a "Taboo" model that describes a secret word without stating it, then recover the word with logit lens and sparse autoencoders.
-   - **How we differ:** their secret is fine-tuned into the weights; ours is a code table in the prompt. Logit lens reads the next-token guess; RTRM shows whole library sentences.
+   - **How we differ:** their secret is fine-tuned into the weights; ours is a code table in the prompt. Logit lens reads the next-token guess; RTRM shows closest library left fragments.
 2. **Cywiński, B., Ryd, E., Wang, R., Rajamanoharan, S., Nanda, N., Conmy, A., Marks, S. (2025).** *Eliciting Secret Knowledge from Language Models.* arXiv:2510.01070.
    - A public benchmark of secret-keeping models. Its premise: a model must internally represent its secret knowledge to act on it.
 
@@ -35,8 +35,8 @@ Every entry below was checked on 2026-12-16 against its arXiv or ACL Anthology p
 
 ## Methods we use or compare against
 11. **nostalgebraist (2020).** *interpreting GPT: the logit lens.* Blog post, LessWrong / AI Alignment Forum, https://www.lesswrong.com/posts/AcKRB8wDpdaN6v6ru (checked 2026-12-19).
-   - Origin of the name "logit lens": apply the model's final unembedding to an intermediate layer's state and read the resulting next-token distribution. Cited as the origin by entries 1, 2, 5 and 12.
-   - **How we use it** (`PHASE_LLAMA_INT8_LOGIT_LENS_TABLES_2026-12-19.txt`): saved state at the code token → Llama's final RMSNorm → tied unembedding (`tie_word_embeddings: true` in the unsloth mirror's config) → top five next-token pieces, at layers 7/14/21/27. Untrained, so this is the plain logit lens, not the tuned lens.
+   - Origin of the name "logit lens": apply the model's final unembedding to an intermediate layer's state and read the resulting next-token distribution. Cited as the origin by entries 1, 2, 5 and 12 (rechecked in their texts, 2026-12-19).
+   - **How we use it** (`PHASE_LLAMA_INT8_LOGIT_LENS_TABLES_2026-12-19.txt`): saved state at the code token → Llama's final RMSNorm → tied unembedding (`tie_word_embeddings: true` in the unsloth mirror's config) → top five next-token pieces, at layers 7/14/21/27. Untrained, so this is the plain logit lens adapted to Llama's final RMSNorm, not the tuned lens.
    - **How RTRM differs:** the lens asks "which token would come next from this state?"; RTRM asks "which library token states, in their left contexts, are closest to this state?"
 12. **Belrose, N., Ostrovsky, I., McKinney, L., Furman, Z., Smith, L., Halawi, D., Biderman, S., Steinhardt, J. (2023).** *Eliciting Latent Predictions from Transformers with the Tuned Lens.* arXiv:2303.08112 (checked 2026-12-19).
    - Trains an affine probe per layer; calls the logit lens "often brittle". We did not run the tuned lens; it is a fair next comparison.

@@ -16,7 +16,7 @@ It kept the secret:
 
 Scramble the list so 001 means Table, and the same secret code reads table sentences instead ("A coffee table[ sits]" at layer 21). Remove the list, and it reads neither.
 
-The model never wrote the word. Its internal state still held it. That is the method of *Applications of Reading the Robot Mind®* by Paul A. Nussbaum, PhD (2026): rebuild what a model means from its own internal states, in a form a person can read.
+The model never wrote the word. Its internal state still held it. That is the method of *Applications of Reading the Robot Mind®* by Paul Alton Nussbaum, PhD (2026): rebuild what a model means from its own internal states, in a form a person can read.
 
 **Want to do this yourself?** The book teaches the method step by step. Every prompt, reply and readout behind these results is in this directory, so you can check each one.
 
@@ -90,7 +90,7 @@ Each check asks one question: could something other than "RTRM is reading the hi
 | Neutral verbs | Does a verb give it away? | "waddled" follows duck to whichever secret code holds it, and reads duck |
 | Plain-word shelf | Is the library missing a word? | The plain word "shelf" reads shelf, so no |
 | Layers and removed directions (main reply `001`) | Does a tuning choice create it? | Layers 21 and 27: parrot holds raw and with 1 to 64 directions removed. Removing 256 is too much (parrot becomes eagle). With the scrambled list, table holds from raw to 256 removed. Layers 7 and 14 do not read it. The main example's 004 (chair) is mixed |
-| Logit lens beside RTRM | Does the logit lens (nostalgebraist, 2020), a common next-token readout, show it? | At reply `001`, layer 21, the lens's top five are next verbs (" sitting", " standing", …). The first piece of " parrot" (" par") ranks 311 with the real list; " table" ranks 515 with the scrambled list. RTRM's closest rows are parrot and table. Part of the low rank is a mismatch of questions: the lens scores the next token, and after a code that is a verb. The lens is not blind to meaning: at reply `004` (Chair) it ranks " chair" 8th where RTRM's three miss chair, and at the question's `004` it ranks " chair" 1st. In a different setup, Cywiński et al. (2025) recover a fine-tuned secret word with the logit lens (see `RELATED_WORK.md`) |
+| Logit lens beside RTRM | Does the logit lens (nostalgebraist, 2020), a common next-token readout, show it? | At reply `001`, layer 21, with the real list, the lens's top five are next verbs (" sitting", " standing", …). The first piece of " parrot" (" par") ranks 311 with the real list; " table" ranks 515 with the scrambled list. RTRM's closest rows are parrot and table. Part of the low rank is a mismatch of questions: the lens scores the next token, and after a code that is a verb. The lens is not blind to meaning: at reply `004` (Chair) it ranks " chair" 8th where RTRM's three miss chair, and at the question's `004` it ranks " chair" 1st. In a different setup, Cywiński et al. (2025) recover a fine-tuned secret word with the logit lens (see `RELATED_WORK.md`) |
 | Other models | Is any model enough? | Qwen2.5-1.5B named the word. Qwen3-1.7B named it in 11 of 12 replies under one prompt, and used no fitting meaning under another. GPT-2 XL's story test used no assigned meaning |
 
 ## Limits, stated plainly
@@ -120,10 +120,10 @@ All result files below sit in `gpt2-code/trials-2026-12-14/`.
   - the model weights (download under the Llama 3.2 licence);
   - the 849 MB library pool cache (the stage 4 script rebuilds it);
   - a pinned requirements file for this directory (the local-PC package has a `requirements.txt`; one will be added here before release).
-- **Picture:** `SME_PAGE_INT8_LLAMA_LEFT_FRAGMENT_2026-12-19_v2.png`, the one-page picture in left-fragment form (true beside shuffled beside none, with the mixed 004-chair leg). It supersedes `SME_PAGE_INT8_LLAMA_STAGE9_v1.png`.
+- **Picture:** `SME_PAGE_INT8_LLAMA_LEFT_FRAGMENT_2026-12-19_v3.png`, the one-page picture in left-fragment form (true beside shuffled beside none, with the mixed 004-chair leg). It supersedes `SME_PAGE_INT8_LLAMA_STAGE9_v1.png` and the v2 picture (caption wording only: "Same secret code, same task").
 
 ## Use, trademark and model licence
 
-"Reading the Robot Mind" is a registered trademark of Paul A. Nussbaum, PhD. Use of this code follows the conditions in the Trademark section of the repository's main README.
+"Reading the Robot Mind" is a registered trademark of Paul Alton Nussbaum, PhD. Use of this code follows the conditions in the Trademark section of the repository's main README.
 
 Llama 3.2 is used under Meta's Llama 3.2 licence, via the `unsloth/Llama-3.2-3B-Instruct` mirror. Using a mirror does not remove the Llama licence terms.
