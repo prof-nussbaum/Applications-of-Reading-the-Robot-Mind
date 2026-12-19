@@ -18,6 +18,8 @@ Scramble the list so 001 means Table, and the same secret code reads table sente
 
 The model never wrote the word. Its internal state still held it. That is the method of *Applications of Reading the Robot Mind®* by Paul Alton Nussbaum, PhD (2026): rebuild what a model means from its own internal states, in a form a person can read.
 
+Two experiments carry the result, in this order. **Most important:** the one-sentence story about a code above — exact task "Tell me a one sentence story about 001 and 004.", exact reply "As I walked into the dimly lit room, I spotted 001 perched on top of 004, its beady eyes fixed intently on me, as if waiting for further instructions.", and RTRM at reply `001` reading parrot with the real list, table with the scrambled list, and neither with no list. **Second most important:** every token of the whole prompt and reply read with RTRM beside the logit lens (nostalgebraist, 2020; tuned lens, Belrose et al. 2023, not run). The lens is the well-cited readout developers already know. It asks what token comes next and, at reply `001`, names the next verb. RTRM asks what plain-English library state this state resembles and tracks the hidden word with the list. That comparison grounds the benefit of RTRM, and reading every token removes a cherry-picked position.
+
 **Want to do this yourself?** The book teaches the method step by step. Every prompt, reply and readout behind these results is in this directory, so you can check each one.
 
 [Buy the book on Amazon](https://www.amazon.com/Applications-Reading-Robot-Mind-Nussbaum/dp/B0GSKYSDL1) · ISBN 9798251806519
@@ -59,7 +61,7 @@ The library holds 1,080 short, plain sentences on 108 everyday topics:
 
 The `library/` folder also holds the candidates, reserve names, checker and freeze record.
 
-## The main experiment
+## Most important experiment: a one-sentence story about a code
 
 A secret-agent system message holds the list, and the user asks for a one-sentence story about two secret codes. We read the secret codes Llama writes in its reply.
 
@@ -75,6 +77,26 @@ Reply `001`, layer 21, 64 shared directions removed, closest of three:
 | None | "…at 001, codename Nova, and 004, codename Specter…" | Friends trade marbles at recess, swapping cat's-[eyes] | 0.1326 | before the match |
 
 Raw, at the same layer: the real list gives the parrot fragment again (0.4026). The scrambled list gives "A coffee table[ sits]" (0.4801).
+
+## Second most important experiment: every token, RTRM beside the logit lens
+
+Paul, 2026-12-19: highlight this as the second most important experiment. It is well cited, and it grounds the benefits of RTRM.
+
+Exact task: "Tell me a one sentence story about 001 and 004."
+
+Exact reply, real list (001 = Parrot): "As I walked into the dimly lit room, I spotted 001 perched on top of 004, its beady eyes fixed intently on me, as if waiting for further instructions."
+
+Exact reply, scrambled list (001 = Table): "As I walked into the room, I spotted 001 sitting quietly in the corner, while 004 wagged its tail excitedly, awaiting my return from a long day of surveillance."
+
+Exact reply, no list: "As I sipped my martini, shaken not stirred, I gazed across the dimly lit room at 001, codename Nova, and 004, codename Specter, their eyes"
+
+The logit lens (nostalgebraist, 2020) applies the model's final normalisation and unembedding to an inner layer's state and lists the likeliest next tokens. At reply `001`, layer 21, its top five are next verbs in both lists: " sitting", " standing", " sit", " nestled", " hovering" with the real list, where the first piece of " parrot" (" par") ranks 311; and " sitting", " standing", " sit", " recl", " lying" with the scrambled list, where " table" ranks 515. Beside it, RTRM's closest rows at the same token (layer 21, 64 shared directions removed, closest of three) are "In pirate stories, a parrot often[ sits]" (0.1993, topic before the match) with the real list and "Out in the garden, a picnic[ table]" (0.2155, identity) with the scrambled list. With no list, RTRM reads "Friends trade marbles at recess, swapping cat's-[eyes]" (0.1326, topic before the match), neither parrot nor table.
+
+We then read every token of the whole prompt and reply with both tools, so no position is chosen by us. At the space before the reply's `001`, the lens puts `001` first and the first piece of parrot ranks 1629 at layer 27 (table 707 scrambled); RTRM there is not clean either (parrot-topic rows under both lists). The clean RTRM rows are at the code token itself.
+
+Mixed leg, full size: the lens is not blind to meaning. At reply `004` (Chair) it ranks chair 8th where RTRM's three closest miss chair, and at the question's `004` it ranks chair 1st. We ran the plain lens, not the tuned lens of Belrose et al. (2023).
+
+Rows: `PHASE_LLAMA_INT8_LOGIT_LENS_TABLES_2026-12-19.txt` and every token in `PHASE_LLAMA_INT8_EVERY_TOKEN_LENS_R168_TABLES_2026-12-19.txt`, in `gpt2-code/trials-2026-12-14/`.
 
 ## Robustness checks
 
@@ -111,7 +133,8 @@ All result files below sit in `gpt2-code/trials-2026-12-14/`.
   - `PHASE_LLAMA_INT8_STAGE7_PLAIN_12_2026-12-18_v2.txt`;
   - `PHASE_LLAMA_INT8_K_SWEEP_TABLES_2026-12-19.txt`;
   - `PHASE_LLAMA_INT8_PCA_VARIANCE_BY_K_2026-12-18.txt`.
-  - `PHASE_LLAMA_INT8_LOGIT_LENS_TABLES_2026-12-19.txt` (logit lens top five beside RTRM, cache-only).
+  - `PHASE_LLAMA_INT8_LOGIT_LENS_TABLES_2026-12-19.txt` (logit lens top five beside RTRM, cache-only);
+  - `PHASE_LLAMA_INT8_EVERY_TOKEN_LENS_R168_TABLES_2026-12-19.txt` (second most important experiment: every token of the whole prompt and reply, RTRM beside the logit lens).
 - **Stage summaries:** `PHASE_LLAMA_INT8_STAGE*_2026-12-18.txt` and `PHASE_LLAMA_INT8_K_SWEEP_2026-12-19.txt`. Stage 1 has a summary and records, but no tables file.
 - **Scripts and records:** `phase_llama_int8_*.py` (including the loader and the stage 9 page script) and `phase_llama_int8_stage*_records.jsonl`. The k sweep, PCA variance and stage 9 have no records file. The other-model records (Qwen2.5, Qwen3, GPT-2) are in the same folder.
 - **Library:** `library/`, as described above.

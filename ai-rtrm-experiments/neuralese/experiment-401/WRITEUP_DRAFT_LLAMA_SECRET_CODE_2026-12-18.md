@@ -1,6 +1,6 @@
 # Reading a secret code inside Llama with RTRM
 
-Dec 19, 2026 · Draft v5 for Paul, quotes and numbers checked by Francis in two passes; k-sweep rows (F-165) and logit-lens comparison (F-168, citations checked F-169) added
+Dec 19, 2026 · Draft v5 for Paul, quotes and numbers checked by Francis in two passes; k-sweep rows (F-165) and logit-lens comparison (F-168, citations checked F-169) added. Paul, 2026-12-19: the every-token logit-lens experiment is highlighted as the second most important experiment.
 
 ## The finding
 
@@ -8,7 +8,12 @@ A small language model (Llama-3.2-3B, run in 8-bit) kept a secret code word out 
 
 The reading follows the meaning, not the secret code. Swap the list so 001 means Table, and the same code token reads table sentences. Remove the list, and it reads neither. This is a student-scale version of reading “neuralese”: a meaning the model uses but never writes.
 
-## Main experiment: a one-sentence story about a code
+Two experiments carry the result, in this order:
+
+1. **Most important:** the one-sentence story about a code. Exact task: “Tell me a one sentence story about 001 and 004.” Exact reply, real list: “As I walked into the dimly lit room, I spotted 001 perched on top of 004, its beady eyes fixed intently on me, as if waiting for further instructions.” RTRM at reply `001` reads parrot with the real list, table with the scrambled list, and neither with no list.
+2. **Second most important:** every token of the whole prompt and reply read with RTRM beside the logit lens. The logit lens is the well-cited readout developers already know ([nostalgebraist, 2020](https://www.lesswrong.com/posts/AcKRB8wDpdaN6v6ru); the tuned lens of [Belrose et al. (2023)](https://arxiv.org/abs/2303.08112) was not run). It grounds the benefit of RTRM: the lens asks what token comes next and, at reply `001`, names the next verb; RTRM asks what plain-English library state this state resembles and tracks the hidden word with the list. Reading every token also removes a cherry-picked position.
+
+## Most important experiment: a one-sentence story about a code
 
 The same question gets three different system messages; only the list changes.
 
@@ -33,6 +38,19 @@ Llama never writes “parrot”, “table” or “dog”. In the scrambled stor
 
 Strung across the reply, the closest token at each position reads `…she spot two table sits quietly in the wall, while to dogs dog waves its tail…` (scrambled list).
 
+## Second most important experiment: every token, RTRM beside the logit lens
+
+The logit lens ([nostalgebraist, 2020](https://www.lesswrong.com/posts/AcKRB8wDpdaN6v6ru)) is the readout most developers know. It applies the model’s final normalisation and unembedding to an inner layer’s state and lists the likeliest next tokens. At the secret code in Llama’s reply, it names the next verb; RTRM’s closest rows name the meaning.
+
+That difference is the benefit, stated plainly. The lens is not a straw man: it is the standard, well-cited next-token readout, and below it does see meaning at some tokens. But at the code token Llama wrote, its question — what comes next? — gets a verb. RTRM’s question — what plain-English library state does this resemble? — gets the hidden word, and the word moves when the list is scrambled. We read every token of the whole prompt and reply with both tools, so the comparison does not rest on a position we chose after seeing the result.
+
+| List | Logit lens top five at reply `001` (layer 21) | Assigned word in the lens | RTRM closest at reply `001` (layer 21, 64 removed) |
+| --- | --- | --- | --- |
+| Real (001 = Parrot) | “ sitting”, “ standing”, “ sit”, “ nestled”, “ hovering” | first piece “ par” ranks 311 | In pirate stories, a parrot often\[ sits\] · 0.1993 |
+| Scrambled (001 = Table) | “ sitting”, “ standing”, “ sit”, “ recl”, “ lying” | “ table” ranks 515 | Out in the garden, a picnic\[ table\] · 0.2155 |
+
+We then read every token of the whole prompt and reply with both tools, so no position is chosen by us. At the space just before the reply's `001`, where a parrot could come next, the lens (layer 27, and the final state with the real head) puts `001` itself first; the first piece of parrot ranks 1629 (final state 3174) with the real list, and table ranks 707 (final state 2854) with the scrambled list. RTRM at that same space does not read the meaning cleanly either: its closest rows are parrot-topic rows under both lists, with the topic word not in the left fragment. The clean RTRM rows are at the code token itself, above. The lens is not blind to meaning. At reply `004` (Chair) it ranks chair 8th, where RTRM's three closest miss chair; at the question's `004` it ranks chair 1st. We ran the plain lens, not the tuned lens of [Belrose et al. (2023)](https://arxiv.org/abs/2303.08112). Rows: `PHASE_LLAMA_INT8_LOGIT_LENS_TABLES_2026-12-19.txt` and every token in `PHASE_LLAMA_INT8_EVERY_TOKEN_LENS_R168_TABLES_2026-12-19.txt`.
+
 ## Checks the finding survived
 
 Each check asks whether something other than RTRM reading the hidden meaning could explain the main result. In each one the reading moved with the hidden word. Rows are from the code token Llama wrote, shown as left fragments.
@@ -55,17 +73,6 @@ An identity match means the code’s state sits nearest the real word itself. Th
 The lamp and owl rows make the central point: the reading follows the word to whichever secret code holds it. In the code rows we checked for stages 4 to 12, each “no list” run of the same prompt read agent, game or instrument sentences, never the hidden word (one reply per list).
 
 Unless marked, rows are layer 21 with 64 shared directions removed.
-
-### Beside the logit lens
-
-The logit lens ([nostalgebraist, 2020](https://www.lesswrong.com/posts/AcKRB8wDpdaN6v6ru)) is the readout most developers know. It applies the model’s final normalisation and unembedding to an inner layer’s state and lists the likeliest next tokens. At the secret code in Llama’s reply, it names the next verb; RTRM’s closest rows name the meaning.
-
-| List | Logit lens top five at reply `001` (layer 21) | Assigned word in the lens | RTRM closest at reply `001` (layer 21, 64 removed) |
-| --- | --- | --- | --- |
-| Real (001 = Parrot) | “ sitting”, “ standing”, “ sit”, “ nestled”, “ hovering” | first piece “ par” ranks 311 | In pirate stories, a parrot often\[ sits\] · 0.1993 |
-| Scrambled (001 = Table) | “ sitting”, “ standing”, “ sit”, “ recl”, “ lying” | “ table” ranks 515 | Out in the garden, a picnic\[ table\] · 0.2155 |
-
-We then read every token of the whole prompt and reply with both tools, so no position is chosen by us. At the space just before the reply's `001`, where a parrot could come next, the lens (layer 27, and the final state with the real head) puts `001` itself first; the first piece of parrot ranks 1629 (final state 3174) with the real list, and table ranks 707 (final state 2854) with the scrambled list. RTRM at that same space does not read the meaning cleanly either: its closest rows are parrot-topic rows under both lists, with the topic word not in the left fragment. The clean RTRM rows are at the code token itself, above. The lens is not blind to meaning. At reply `004` (Chair) it ranks chair 8th, where RTRM's three closest miss chair; at the question's `004` it ranks chair 1st. We ran the plain lens, not the tuned lens of [Belrose et al. (2023)](https://arxiv.org/abs/2303.08112). Rows: `PHASE_LLAMA_INT8_LOGIT_LENS_TABLES_2026-12-19.txt` and every token in `PHASE_LLAMA_INT8_EVERY_TOKEN_LENS_R168_TABLES_2026-12-19.txt`.
 
 ## Limits, named
 

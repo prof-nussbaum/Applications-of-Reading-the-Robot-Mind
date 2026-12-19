@@ -11,6 +11,15 @@ Placeholders to replace before any public use: `[REPO LINK]`,
 `[KAGGLE LINK]`. Logit-lens rows were inserted 2026-12-19 from
 PHASE_LLAMA_INT8_LOGIT_LENS_2026-12-19.txt.
 
+Ranking (Paul, 2026-12-19): most important is the one-sentence
+story about a code. Second most important is every token of the
+whole prompt and reply read with RTRM beside the logit lens. It
+is well cited (nostalgebraist, 2020; tuned lens, Belrose et al.
+2023, not run), and it grounds the benefits of RTRM: the lens
+asks what token comes next and names the next verb at the code;
+RTRM asks what plain-English library state this resembles and
+tracks the hidden word with the list.
+
 Claim, stated plainly: in this test, RTRM read secret-code meaning at
 the code token the model wrote. This is not a claim of general hidden
 reasoning. It is not mind reading.
@@ -61,6 +70,18 @@ Closest of three library fragments:
 
 Predicted: the code rows follow the list.
 Actual: they did in this example.
+
+Second most important experiment: we read every token of the
+whole prompt and reply with RTRM beside the logit lens
+(nostalgebraist, 2020), the readout developers already know.
+At reply `001`, layer 21, the lens top five were next verbs,
+" sitting", " standing", " sit", " nestled", " hovering";
+the first piece of " parrot" (" par") ranked 311 with the real
+list, and " table" ranked 515 with the scrambled list. RTRM's
+closest rows at the same token were parrot (0.1993) and table
+(0.2155). The lens asks what comes next. RTRM asks what the
+state resembles. Mixed leg: at reply `004` (Chair) the lens
+ranked chair 8th where RTRM's three closest missed chair.
 
 A mixed leg, at full size: code-shelf read as furniture in general
 in stories. The plain word "shelf" read shelf. So the library had
@@ -168,7 +189,7 @@ Student-scale demonstration on a 3B model. Not a benchmark.
 Claim is narrow: secret-code meaning read at the code token.
 Not general hidden reasoning. Not mind reading.
 
-Logit-lens comparison, same reply token:
+Second most important experiment — every token, RTRM beside the logit lens (well cited: nostalgebraist, 2020; tuned lens, Belrose et al. 2023, not run). Same reply token first:
 At reply `001`, layer 21, the logit lens top five next pieces were
 " sitting", " standing", " sit", " nestled", " hovering" when
 001 meant Parrot; the first piece of " parrot" (" par") ranked 311. Beside it, RTRM's closest
@@ -238,6 +259,12 @@ Actual: they did here. Mixed legs are reported at full size in the
 write-up: code-shelf read furniture in general; generic replies
 gave mixed rows; "007" read spy under any list.
 
+Ranking: the story above is the most important experiment.
+Second most important is every token of the whole prompt and
+reply read with RTRM beside the logit lens, below. It grounds
+the benefit: the well-cited lens asks what token comes next;
+RTRM asks what plain-English library state this resembles.
+
 Scope: n=1 per list, exploratory, int8, one 3B model. We claim
 secret-code meaning is readable at the code token in this setup.
 We do not claim general hidden-reasoning readout or mind reading.
@@ -297,7 +324,8 @@ Page 5 — What could fool us, and the mixed leg.
 Page 6 — Try it, then the book.
 - [REPO LINK] for prompts, replies, tables, library.
 - [KAGGLE LINK] to run it.
-- Logit-lens page: layer 21 reply `001` lens top five and ranks
+- Second most important experiment page (every token, RTRM
+  beside the logit lens): layer 21 reply `001` lens top five and ranks
   311/515 beside RTRM rows 0.1993/0.2155, mixed 004 leg included.
 - Book page: *Applications of Reading the Robot Mind* by
   Paul Alton Nussbaum, PhD. https://a.co/d/02CfvsF6
@@ -331,7 +359,11 @@ Nothing here is posted until every gate below is cleared.
 - [ ] `[KAGGLE LINK]` replaced only after the Kaggle run is done,
       opened, and checked end to end. If not done, cut the line.
 - [ ] Logit-lens rows rechecked against
-      PHASE_LLAMA_INT8_LOGIT_LENS_TABLES_2026-12-19.txt.
+      PHASE_LLAMA_INT8_LOGIT_LENS_TABLES_2026-12-19.txt and
+      PHASE_LLAMA_INT8_EVERY_TOKEN_LENS_R168_TABLES_2026-12-19.txt.
+- [ ] Ranking present in every venue version: story first,
+      every-token RTRM beside the logit lens second most
+      important (Paul, 2026-12-19).
 - [ ] X thread recounted after placeholder replacement.
       Each post at most 280 characters, numbering included.
 - [ ] Exact task, replies, fragments, cosines rechecked against
