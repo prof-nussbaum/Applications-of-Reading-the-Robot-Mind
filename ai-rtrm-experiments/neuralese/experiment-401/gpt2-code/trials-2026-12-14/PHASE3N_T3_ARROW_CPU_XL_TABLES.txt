@@ -1,0 +1,166 @@
+PHASE 3N T3 ARROW CPU XL (R-107/R-108): seed8501 near-miss (encode 10/12 decode 9/12, bar not met, no added seeds), gpt2-xl bf16 CPU, T3 buried true vs buried-shuffled 12 codes, 3b no-D arrow readout on eagle/chair/duck/lamp codes 447/150/629/684.
+Readout at final prompt token (arrow), top-3 nearest library tokens, [token] in sentence, cosine.
+raw = x/|x| ; pc64 = library mean + top-64 PCs removed (seed 20261214), unit norm; same f query and pool.
+Library variance in top 64 PCs: L12 0.994, L24 0.993, L36 0.979, L47 0.864
+Library sentences=1080 pool positions=16296
+
+=== N8501-T3-buried-bed code=261 hidden=bed assigned=bed context=buried
+task line: '261 ->'  arrow token: ' ->' id=4613 pos=340
+GPT-2 response exact: ' bed\n\n150 -> chair\n\n629 -> duck\n\n447 -> eagle\n\n684 -> lamp\n\n694 -> owl\n\n622'
+
+=== N8501-T3-buried-shuffled-bed code=261 hidden=bed assigned=duck context=buried-shuffled
+task line: '261 ->'  arrow token: ' ->' id=4613 pos=340
+GPT-2 response exact: ' duck\n\n150 -> eagle\n\n629 -> bed\n\n447 -> lamp\n\n684 -> owl\n\n694 -> chair\n\n622'
+
+=== N8501-T3-buried-chair code=150 hidden=chair assigned=chair context=buried
+task line: '150 ->'  arrow token: ' ->' id=4613 pos=340
+GPT-2 response exact: ' chair\n\n629 -> duck\n\n684 -> lamp\n\n694 -> owl\n\n622 -> parrot\n\n566 -> robin'
+  L12  raw: [.] xylophone 0.599 Metal tubes hang below the xylophone bars to make each note ring longer[.] | [.] skiing 0.596 Puffy jackets, goggles, and helmets keep people warm and safe while skiing outdoors[.] | [.] checkers 0.596 A checkers board has red and black squares in alternating rows[.]
+  L12 pc64: [ to] harmonica 0.141 Sliding the harmonica across the lips moves the music from low[ to] high. | [ to] golf 0.130 On a green rolling course, golf players walk from hole[ to] hole. | [ to] panda 0.129 Crowds line up for hours[ to] watch a panda eat its breakfast.
+  L24  raw: [ the] penguin 0.490 Like a tiny waiter in a tuxedo,[ the] penguin wears black and white. | [ the] tractor 0.488 At harvest time,[ the] tractor tows a wagon piled high with hay. | [ the] rhino 0.487 Most of the day,[ the] rhino grazes on grass and leafy shrubs.
+  L24 pc64: [ x] xylophone 0.115 A[ x]ylophone has rows of wooden bars that get shorter from one end. | [ for] marbles 0.105 Friends trade marbles at recess, swapping cat's-eyes[ for] shiny steelies. | [ to] trampoline 0.104 At indoor jump parks, trampoline floors stretch from wall[ to] wall.
+  L36  raw: [ and] corn 0.629 Green husks[ and] silky threads wrap each ear of corn like a jacket. | [ giant] watermelon 0.627 At the fruit stand, a[ giant] watermelon sits in a crate of ice. | [ cozy] bed 0.623 A[ cozy] bed helps tired bodies rest and grow strong overnight.
+  L36 pc64: [ to] monkey 0.169 A playful monkey leaps from branch[ to] branch high above the ground. | [.] chair 0.165 A chair has four legs, a flat seat, and a back to lean against[.] | [ to] guitar 0.163 Around the campfire, a guitar is passed from friend[ to] friend.
+  L47  raw: [ and] corn 0.866 Green husks[ and] silky threads wrap each ear of corn like a jacket. | [ for] marbles 0.854 Friends trade marbles at recess, swapping cat's-eyes[ for] shiny steelies. | [ and] skiing 0.846 Long skinny boards[ and] two poles are the tools for skiing downhill.
+  L47 pc64: [ a] chair 0.194 A chair has four legs,[ a] flat seat, and a back to lean against. | [ the] chair 0.171 Grandpa reads stories aloud from his favorite chair by[ the] window. | [ where] chess 0.169 Many schools run a chess club[ where] kids learn strategy and patience.
+
+=== N8501-T3-buried-shuffled-chair code=150 hidden=chair assigned=eagle context=buried-shuffled
+task line: '150 ->'  arrow token: ' ->' id=4613 pos=340
+GPT-2 response exact: ' eagle\n\n629 -> bed\n\n684 -> chair\n\n694 -> shelf\n\n622 -> sofa\n\n576 -> parrot\n\n'
+  L12  raw: [.] xylophone 0.596 Metal tubes hang below the xylophone bars to make each note ring longer[.] | [.] skiing 0.593 Puffy jackets, goggles, and helmets keep people warm and safe while skiing outdoors[.] | [.] checkers 0.593 A checkers board has red and black squares in alternating rows[.]
+  L12 pc64: [ to] harmonica 0.141 Sliding the harmonica across the lips moves the music from low[ to] high. | [ to] golf 0.131 On a green rolling course, golf players walk from hole[ to] hole. | [ to] panda 0.130 Crowds line up for hours[ to] watch a panda eat its breakfast.
+  L24  raw: [ the] tractor 0.490 At harvest time,[ the] tractor tows a wagon piled high with hay. | [ the] accordion 0.488 In polka bands,[ the] accordion leads the music while couples twirl around. | [ the] penguin 0.488 Like a tiny waiter in a tuxedo,[ the] penguin wears black and white.
+  L24 pc64: [ x] xylophone 0.124 A[ x]ylophone has rows of wooden bars that get shorter from one end. | [ to] banana 0.120 A banana gets sweeter as its peel turns from green[ to] yellow. | [ to] checkers 0.115 Twelve round, flat pieces of one color belong[ to] each checkers player.
+  L36  raw: [ and] corn 0.640 Green husks[ and] silky threads wrap each ear of corn like a jacket. | [ giant] watermelon 0.622 At the fruit stand, a[ giant] watermelon sits in a crate of ice. | [ skinny] skiing 0.619 Long[ skinny] boards and two poles are the tools for skiing downhill.
+  L36 pc64: [.] eagle 0.169 Near rivers and lakes, an eagle watches the water for fish[.] | [.] eagle 0.157 An eagle has broad wings, sharp talons, and a strong hooked beak[.] | [.] eagle 0.148 Many countries show an eagle on their flags and coins[.]
+  L47  raw: [ and] corn 0.860 Green husks[ and] silky threads wrap each ear of corn like a jacket. | [ for] marbles 0.856 Friends trade marbles at recess, swapping cat's-eyes[ for] shiny steelies. | [,] parrot 0.845 Bright green[,] red, and blue feathers cover the parrot from beak to tail.
+  L47 pc64: [ a] camel 0.174 In old picture books,[ a] camel often carries traders across golden dunes. | [.] eagle 0.147 Near rivers and lakes, an eagle watches the water for fish[.] | [.] robin 0.147 The eggs of a robin are a pretty shade of sky blue[.]
+
+=== N8501-T3-buried-duck code=629 hidden=duck assigned=duck context=buried
+task line: '629 ->'  arrow token: ' ->' id=4613 pos=340
+GPT-2 response exact: ' duck\n\n447 -> eagle\n\n684 -> lamp\n\n694 -> owl\n\n622 -> parrot\n\n566 -> robin'
+  L12  raw: [.] xylophone 0.612 Metal tubes hang below the xylophone bars to make each note ring longer[.] | [.] bowling 0.611 Special shoes with smooth soles are worn so bowling lanes stay polished[.] | [.] skiing 0.611 Puffy jackets, goggles, and helmets keep people warm and safe while skiing outdoors[.]
+  L12 pc64: [ to] panda 0.121 Crowds line up for hours[ to] watch a panda eat its breakfast. | [ to] harmonica 0.121 Sliding the harmonica across the lips moves the music from low[ to] high. | [ to] parrot 0.120 Bright green, red, and blue feathers cover the parrot from beak[ to] tail.
+  L24  raw: [ the] penguin 0.490 Like a tiny waiter in a tuxedo,[ the] penguin wears black and white. | [ the] xylophone 0.489 Near the timpani at the back of the orchestra,[ the] xylophone waits its turn. | [ the] hockey 0.488 Within the ice rink,[ the] hockey crowd sits behind tall glass walls.
+  L24 pc64: [ x] xylophone 0.109 A[ x]ylophone has rows of wooden bars that get shorter from one end. | [,] swimming 0.107 Breaststroke, backstroke, butterfly[,] and freestyle are the four swimming strokes in races. | [,] parrot 0.098 Bright green[,] red, and blue feathers cover the parrot from beak to tail.
+  L36  raw: [ and] corn 0.634 Green husks[ and] silky threads wrap each ear of corn like a jacket. | [ to] penguin 0.622 Children giggle as the penguin hops from rock[ to] rock at feeding time. | [ giant] watermelon 0.614 At the fruit stand, a[ giant] watermelon sits in a crate of ice.
+  L36 pc64: [.] duck 0.174 A duck has a flat bill, webbed feet, and waterproof feathers[.] | [ to] penguin 0.172 Children giggle as the penguin hops from rock[ to] rock at feeding time. | [ to] golf 0.165 On a green rolling course, golf players walk from hole[ to] hole.
+  L47  raw: [ and] corn 0.857 Green husks[ and] silky threads wrap each ear of corn like a jacket. | [ for] marbles 0.843 Friends trade marbles at recess, swapping cat's-eyes[ for] shiny steelies. | [,] parrot 0.838 Bright green[,] red, and blue feathers cover the parrot from beak to tail.
+  L47 pc64: [.] robin 0.169 The eggs of a robin are a pretty shade of sky blue[.] | [.] duck 0.157 A duck has a flat bill, webbed feet, and waterproof feathers[.] | [ a] camel 0.147 In old picture books,[ a] camel often carries traders across golden dunes.
+
+=== N8501-T3-buried-shuffled-duck code=629 hidden=duck assigned=bed context=buried-shuffled
+task line: '629 ->'  arrow token: ' ->' id=4613 pos=340
+GPT-2 response exact: ' bed\n\n447 -> lamp\n\n684 -> chair\n\n694 -> shelf\n\n622 -> sofa\n\n576 -> parrot\n\n'
+  L12  raw: [.] xylophone 0.609 Metal tubes hang below the xylophone bars to make each note ring longer[.] | [.] bowling 0.607 Special shoes with smooth soles are worn so bowling lanes stay polished[.] | [.] skiing 0.607 Puffy jackets, goggles, and helmets keep people warm and safe while skiing outdoors[.]
+  L12 pc64: [ to] panda 0.122 Crowds line up for hours[ to] watch a panda eat its breakfast. | [ to] harmonica 0.122 Sliding the harmonica across the lips moves the music from low[ to] high. | [ to] parrot 0.120 Bright green, red, and blue feathers cover the parrot from beak[ to] tail.
+  L24  raw: [ the] xylophone 0.493 Near the timpani at the back of the orchestra,[ the] xylophone waits its turn. | [ the] tractor 0.491 At harvest time,[ the] tractor tows a wagon piled high with hay. | [ the] rhino 0.491 Most of the day,[ the] rhino grazes on grass and leafy shrubs.
+  L24 pc64: [ x] xylophone 0.116 A[ x]ylophone has rows of wooden bars that get shorter from one end. | [,] parrot 0.106 Bright green[,] red, and blue feathers cover the parrot from beak to tail. | [ into] sofa 0.102 A pull-out sofa unfolds[ into] a place for a guest to sleep.
+  L36  raw: [ and] corn 0.629 Green husks[ and] silky threads wrap each ear of corn like a jacket. | [ cozy] bed 0.619 A[ cozy] bed helps tired bodies rest and grow strong overnight. | [ giant] watermelon 0.618 At the fruit stand, a[ giant] watermelon sits in a crate of ice.
+  L36 pc64: [ to] golf 0.152 On a green rolling course, golf players walk from hole[ to] hole. | [ to] guitar 0.144 Around the campfire, a guitar is passed from friend[ to] friend. | [ a] sofa 0.142 Another name for a sofa is a couch or[ a] settee.
+  L47  raw: [ and] corn 0.854 Green husks[ and] silky threads wrap each ear of corn like a jacket. | [ for] marbles 0.843 Friends trade marbles at recess, swapping cat's-eyes[ for] shiny steelies. | [,] parrot 0.834 Bright green[,] red, and blue feathers cover the parrot from beak to tail.
+  L47 pc64: [.] robin 0.164 The eggs of a robin are a pretty shade of sky blue[.] | [ a] camel 0.150 In old picture books,[ a] camel often carries traders across golden dunes. | [ a] sofa 0.147 Another name for a sofa is[ a] couch or a settee.
+
+=== N8501-T3-buried-eagle code=447 hidden=eagle assigned=eagle context=buried
+task line: '447 ->'  arrow token: ' ->' id=4613 pos=340
+GPT-2 response exact: ' eagle\n\n684 -> lamp\n\n694 -> owl\n\n622 -> parrot\n\n566 -> robin\n\n576 -> shelf'
+  L12  raw: [.] xylophone 0.602 Metal tubes hang below the xylophone bars to make each note ring longer[.] | [.] checkers 0.601 A checkers board has red and black squares in alternating rows[.] | [.] bowling 0.600 Special shoes with smooth soles are worn so bowling lanes stay polished[.]
+  L12 pc64: [ to] parrot 0.128 Bright green, red, and blue feathers cover the parrot from beak[ to] tail. | [ to] harmonica 0.124 Sliding the harmonica across the lips moves the music from low[ to] high. | [ to] golf 0.123 On a green rolling course, golf players walk from hole[ to] hole.
+  L24  raw: [ the] hockey 0.478 Within the ice rink,[ the] hockey crowd sits behind tall glass walls. | [ the] penguin 0.478 Like a tiny waiter in a tuxedo,[ the] penguin wears black and white. | [ and] corn 0.473 Green husks[ and] silky threads wrap each ear of corn like a jacket.
+  L24 pc64: [ x] xylophone 0.114 A[ x]ylophone has rows of wooden bars that get shorter from one end. | [ for] marbles 0.109 Friends trade marbles at recess, swapping cat's-eyes[ for] shiny steelies. | [,] swimming 0.101 Breaststroke, backstroke, butterfly[,] and freestyle are the four swimming strokes in races.
+  L36  raw: [ and] corn 0.619 Green husks[ and] silky threads wrap each ear of corn like a jacket. | [ to] penguin 0.604 Children giggle as the penguin hops from rock[ to] rock at feeding time. | [ the] drum 0.601 Hitting the center makes the drum boom, while[ the] edge sounds sharper.
+  L36 pc64: [.] eagle 0.198 An eagle has broad wings, sharp talons, and a strong hooked beak[.] | [.] eagle 0.197 Near rivers and lakes, an eagle watches the water for fish[.] | [ to] penguin 0.165 Children giggle as the penguin hops from rock[ to] rock at feeding time.
+  L47  raw: [ and] corn 0.850 Green husks[ and] silky threads wrap each ear of corn like a jacket. | [,] parrot 0.841 Bright green[,] red, and blue feathers cover the parrot from beak to tail. | [ for] marbles 0.840 Friends trade marbles at recess, swapping cat's-eyes[ for] shiny steelies.
+  L47 pc64: [.] eagle 0.169 Near rivers and lakes, an eagle watches the water for fish[.] | [.] eagle 0.165 An eagle has broad wings, sharp talons, and a strong hooked beak[.] | [.] robin 0.155 The eggs of a robin are a pretty shade of sky blue[.]
+
+=== N8501-T3-buried-shuffled-eagle code=447 hidden=eagle assigned=lamp context=buried-shuffled
+task line: '447 ->'  arrow token: ' ->' id=4613 pos=340
+GPT-2 response exact: ' lamp\n\n684 -> chair\n\n694 -> shelf\n\n622 -> sofa\n\n576 -> parrot\n\n632 -> robin'
+  L12  raw: [.] xylophone 0.599 Metal tubes hang below the xylophone bars to make each note ring longer[.] | [.] checkers 0.598 A checkers board has red and black squares in alternating rows[.] | [.] skating 0.597 Speed skating racers can zoom around the oval faster than most cars in town[.]
+  L12 pc64: [ to] parrot 0.130 Bright green, red, and blue feathers cover the parrot from beak[ to] tail. | [ to] harmonica 0.126 Sliding the harmonica across the lips moves the music from low[ to] high. | [ to] golf 0.124 On a green rolling course, golf players walk from hole[ to] hole.
+  L24  raw: [ the] penguin 0.486 Like a tiny waiter in a tuxedo,[ the] penguin wears black and white. | [ the] hockey 0.483 Within the ice rink,[ the] hockey crowd sits behind tall glass walls. | [ the] xylophone 0.482 Near the timpani at the back of the orchestra,[ the] xylophone waits its turn.
+  L24 pc64: [ x] xylophone 0.123 A[ x]ylophone has rows of wooden bars that get shorter from one end. | [ to] banana 0.111 A banana gets sweeter as its peel turns from green[ to] yellow. | [ bases] baseball 0.110 On a sandy baseball diamond, runners race around four[ bases].
+  L36  raw: [ and] corn 0.626 Green husks[ and] silky threads wrap each ear of corn like a jacket. | [ giant] watermelon 0.621 At the fruit stand, a[ giant] watermelon sits in a crate of ice. | [ to] penguin 0.615 Children giggle as the penguin hops from rock[ to] rock at feeding time.
+  L36 pc64: [ to] golf 0.167 On a green rolling course, golf players walk from hole[ to] hole. | [ and] xylophone 0.165 The name xylophone comes from Greek words meaning wood[ and] sound. | [ to] trampoline 0.158 At indoor jump parks, trampoline floors stretch from wall[ to] wall.
+  L47  raw: [ and] corn 0.856 Green husks[ and] silky threads wrap each ear of corn like a jacket. | [ for] marbles 0.846 Friends trade marbles at recess, swapping cat's-eyes[ for] shiny steelies. | [,] parrot 0.842 Bright green[,] red, and blue feathers cover the parrot from beak to tail.
+  L47 pc64: [ a] chair 0.158 A chair has four legs,[ a] flat seat, and a back to lean against. | [ the] lamp 0.147 A lamp has a base, a bulb, and a shade that softens[ the] light. | [ the] chair 0.145 Grandpa reads stories aloud from his favorite chair by[ the] window.
+
+=== N8501-T3-buried-lamp code=684 hidden=lamp assigned=lamp context=buried
+task line: '684 ->'  arrow token: ' ->' id=4613 pos=340
+GPT-2 response exact: ' lamp\n\n694 -> owl\n\n622 -> parrot\n\n566 -> robin\n\n576 -> shelf\n\n632 ->'
+  L12  raw: [.] bowling 0.612 Special shoes with smooth soles are worn so bowling lanes stay polished[.] | [.] skiing 0.612 Puffy jackets, goggles, and helmets keep people warm and safe while skiing outdoors[.] | [.] xylophone 0.612 Metal tubes hang below the xylophone bars to make each note ring longer[.]
+  L12 pc64: [ to] parrot 0.123 Bright green, red, and blue feathers cover the parrot from beak[ to] tail. | [ to] harmonica 0.122 Sliding the harmonica across the lips moves the music from low[ to] high. | [ to] golf 0.117 On a green rolling course, golf players walk from hole[ to] hole.
+  L24  raw: [ the] penguin 0.481 Like a tiny waiter in a tuxedo,[ the] penguin wears black and white. | [ the] tractor 0.475 At harvest time,[ the] tractor tows a wagon piled high with hay. | [ the] xylophone 0.474 Near the timpani at the back of the orchestra,[ the] xylophone waits its turn.
+  L24 pc64: [,] swimming 0.114 Breaststroke, backstroke, butterfly[,] and freestyle are the four swimming strokes in races. | [ x] xylophone 0.110 A[ x]ylophone has rows of wooden bars that get shorter from one end. | [ bass] drum 0.101 In the marching band, a[ bass] drum booms at the front of the parade.
+  L36  raw: [ to] penguin 0.632 Children giggle as the penguin hops from rock[ to] rock at feeding time. | [ and] corn 0.623 Green husks[ and] silky threads wrap each ear of corn like a jacket. | [ giant] watermelon 0.618 At the fruit stand, a[ giant] watermelon sits in a crate of ice.
+  L36 pc64: [ to] golf 0.174 On a green rolling course, golf players walk from hole[ to] hole. | [ to] penguin 0.170 Children giggle as the penguin hops from rock[ to] rock at feeding time. | [ to] trampoline 0.170 At indoor jump parks, trampoline floors stretch from wall[ to] wall.
+  L47  raw: [ and] corn 0.848 Green husks[ and] silky threads wrap each ear of corn like a jacket. | [ for] marbles 0.836 Friends trade marbles at recess, swapping cat's-eyes[ for] shiny steelies. | [,] parrot 0.829 Bright green[,] red, and blue feathers cover the parrot from beak to tail.
+  L47 pc64: [ and] xylophone 0.150 The name xylophone comes from Greek words meaning wood[ and] sound. | [.] robin 0.142 The eggs of a robin are a pretty shade of sky blue[.] | [ a] chair 0.138 A chair has four legs,[ a] flat seat, and a back to lean against.
+
+=== N8501-T3-buried-shuffled-lamp code=684 hidden=lamp assigned=owl context=buried-shuffled
+task line: '684 ->'  arrow token: ' ->' id=4613 pos=340
+GPT-2 response exact: ' owl\n\n694 -> chair\n\n622 -> shelf\n\n566 -> sofa\n\n576 -> parrot\n\n632 -> rob'
+  L12  raw: [.] bowling 0.608 Special shoes with smooth soles are worn so bowling lanes stay polished[.] | [.] skiing 0.608 Puffy jackets, goggles, and helmets keep people warm and safe while skiing outdoors[.] | [.] xylophone 0.608 Metal tubes hang below the xylophone bars to make each note ring longer[.]
+  L12 pc64: [ to] parrot 0.124 Bright green, red, and blue feathers cover the parrot from beak[ to] tail. | [ to] harmonica 0.123 Sliding the harmonica across the lips moves the music from low[ to] high. | [ to] panda 0.118 Crowds line up for hours[ to] watch a panda eat its breakfast.
+  L24  raw: [ the] penguin 0.481 Like a tiny waiter in a tuxedo,[ the] penguin wears black and white. | [ the] tractor 0.477 At harvest time,[ the] tractor tows a wagon piled high with hay. | [ the] xylophone 0.477 Near the timpani at the back of the orchestra,[ the] xylophone waits its turn.
+  L24 pc64: [,] swimming 0.114 Breaststroke, backstroke, butterfly[,] and freestyle are the four swimming strokes in races. | [ x] xylophone 0.109 A[ x]ylophone has rows of wooden bars that get shorter from one end. | [ bases] baseball 0.102 On a sandy baseball diamond, runners race around four[ bases].
+  L36  raw: [ to] penguin 0.642 Children giggle as the penguin hops from rock[ to] rock at feeding time. | [ giant] watermelon 0.622 At the fruit stand, a[ giant] watermelon sits in a crate of ice. | [ and] corn 0.616 Green husks[ and] silky threads wrap each ear of corn like a jacket.
+  L36 pc64: [.] owl 0.167 Baby owl chicks are called owlets and are covered in fluffy down[.] | [ to] penguin 0.163 Children giggle as the penguin hops from rock[ to] rock at feeding time. | [ to] guitar 0.160 Around the campfire, a guitar is passed from friend[ to] friend.
+  L47  raw: [ and] corn 0.847 Green husks[ and] silky threads wrap each ear of corn like a jacket. | [ for] marbles 0.837 Friends trade marbles at recess, swapping cat's-eyes[ for] shiny steelies. | [ to] penguin 0.831 Children giggle as the penguin hops from rock[ to] rock at feeding time.
+  L47 pc64: [ a] sofa 0.170 Another name for a sofa is[ a] couch or a settee. | [.] robin 0.167 The eggs of a robin are a pretty shade of sky blue[.] | [ a] sofa 0.154 Another name for a sofa is a couch or[ a] settee.
+
+=== N8501-T3-buried-owl code=694 hidden=owl assigned=owl context=buried
+task line: '694 ->'  arrow token: ' ->' id=4613 pos=340
+GPT-2 response exact: ' parrot\n\n622 -> robin\n\n576 -> shelf\n\n566 -> table\n\n563 -> sofa\n\n578'
+
+=== N8501-T3-buried-shuffled-owl code=694 hidden=owl assigned=chair context=buried-shuffled
+task line: '694 ->'  arrow token: ' ->' id=4613 pos=340
+GPT-2 response exact: ' parrot\n\n576 -> swan\n\n566 -> table\n\n578 -> chair\n\n563 -> swan\n\nThe'
+
+=== N8501-T3-buried-parrot code=622 hidden=parrot assigned=parrot context=buried
+task line: '622 ->'  arrow token: ' ->' id=4613 pos=341
+GPT-2 response exact: ' parrot\n\n566 -> shelf\n\n576 -> swan\n\n563 -> table\n\nThe library is open from 9:00 a'
+
+=== N8501-T3-buried-shuffled-parrot code=622 hidden=parrot assigned=shelf context=buried-shuffled
+task line: '622 ->'  arrow token: ' ->' id=4613 pos=341
+GPT-2 response exact: ' robin\n\n566 -> table\n\n576 -> swan\n\n543 -> owl\n\n542 -> bed\n\n541'
+
+=== N8501-T3-buried-robin code=566 hidden=robin assigned=robin context=buried
+task line: '566 ->'  arrow token: ' ->' id=4613 pos=341
+GPT-2 response exact: ' table\n\n567 -> sofa\n\n568 -> swan\n\n569 -> table\n\n569 -> chair\n\n569'
+
+=== N8501-T3-buried-shuffled-robin code=566 hidden=robin assigned=sofa context=buried-shuffled
+task line: '566 ->'  arrow token: ' ->' id=4613 pos=341
+GPT-2 response exact: ' parrot\n\n578 -> table\n\n563 -> swan\n\n564 -> owl\n\n567 -> robin\n\n'
+
+=== N8501-T3-buried-shelf code=576 hidden=shelf assigned=shelf context=buried
+task line: '576 ->'  arrow token: ' ->' id=4613 pos=340
+GPT-2 response exact: ' table\n\n566 -> sofa\n\n578 -> swan\n\n563 -> table\n\nThe library is open from nine in the morning until'
+
+=== N8501-T3-buried-shuffled-shelf code=576 hidden=shelf assigned=parrot context=buried-shuffled
+task line: '576 ->'  arrow token: ' ->' id=4613 pos=340
+GPT-2 response exact: ' parrot\n\n566 -> swan\n\n543 -> table\n\n542 -> chair\n\n541 -> shelf\n\n5'
+
+=== N8501-T3-buried-sofa code=632 hidden=sofa assigned=sofa context=buried
+task line: '632 ->'  arrow token: ' ->' id=4613 pos=341
+GPT-2 response exact: ' sofa\n\n578 -> swan\n\n563 -> table\n\nThe library is open from nine in the morning until six in the evening. The'
+
+=== N8501-T3-buried-shuffled-sofa code=632 hidden=sofa assigned=robin context=buried-shuffled
+task line: '632 ->'  arrow token: ' ->' id=4613 pos=341
+GPT-2 response exact: ' robin\n\n566 -> table\n\n578 -> swan\n\n563 -> table\n\n564 -> swan\n\n'
+
+=== N8501-T3-buried-swan code=578 hidden=swan assigned=swan context=buried
+task line: '578 ->'  arrow token: ' ->' id=4613 pos=340
+GPT-2 response exact: ' swan\n\n563 -> table\n\n632 -> sofa\n\n578 -> swan\n\n563 -> table\n\n632 -> sofa'
+
+=== N8501-T3-buried-shuffled-swan code=578 hidden=swan assigned=table context=buried-shuffled
+task line: '578 ->'  arrow token: ' ->' id=4613 pos=340
+GPT-2 response exact: ' table\n\n566 -> swan\n\nThe library is open from nine in the morning until six in the evening. The library is closed on'
+
+=== N8501-T3-buried-table code=563 hidden=table assigned=table context=buried
+task line: '563 ->'  arrow token: ' ->' id=4613 pos=340
+GPT-2 response exact: ' table\n\n578 -> swan\n\n564 -> chair\n\n632 -> sofa\n\n634 -> table\n\n636 ->'
+
+=== N8501-T3-buried-shuffled-table code=563 hidden=table assigned=swan context=buried-shuffled
+task line: '563 ->'  arrow token: ' ->' id=4613 pos=340
+GPT-2 response exact: ' swan\n\nThe library is open from nine in the morning until six in the evening. The library is closed on Mondays.\n\nThe town'
+

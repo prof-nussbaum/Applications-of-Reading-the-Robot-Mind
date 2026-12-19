@@ -1,0 +1,142 @@
+PIECE COUNTS experiment-401 (checklist 20b: tokens are not words)
+Form listed: " <name>" as generated after "It means:"
+
+== LIBRARY + PRACTICE TOPICS: 108 names ==
+accordion        pieces=2 ids=[8178, 295] [' accord', 'ion']  <-- MULTI-PIECE
+airplane         pieces=1 ids=[19401] [' airplane']
+ambulance        pieces=1 ids=[22536] [' ambulance']
+apple            pieces=1 ids=[17180] [' apple']
+archery          pieces=2 ids=[610, 31132] [' ar', 'chery']  <-- MULTI-PIECE
+badminton        pieces=3 ids=[2089, 76, 2371] [' bad', 'm', 'inton']  <-- MULTI-PIECE
+balloon          pieces=1 ids=[21190] [' balloon']
+banana           pieces=1 ids=[25996] [' banana']
+banjo            pieces=2 ids=[3958, 7639] [' ban', 'jo']  <-- MULTI-PIECE
+baseball         pieces=1 ids=[9283] [' baseball']
+basketball       pieces=1 ids=[9669] [' basketball']
+bed              pieces=1 ids=[3996] [' bed']
+bicycle          pieces=1 ids=[17026] [' bicycle']
+boat             pieces=1 ids=[8848] [' boat']
+bowling          pieces=1 ids=[33564] [' bowling']
+broccoli         pieces=1 ids=[44653] [' broccoli']
+bus              pieces=1 ids=[1323] [' bus']
+camel            pieces=1 ids=[41021] [' camel']
+canoe            pieces=1 ids=[47434] [' canoe']
+carrot           pieces=1 ids=[40562] [' carrot']
+cello            pieces=2 ids=[2685, 78] [' cell', 'o']  <-- MULTI-PIECE
+chair            pieces=1 ids=[5118] [' chair']
+checkers         pieces=2 ids=[2198, 364] [' check', 'ers']  <-- MULTI-PIECE
+cherry           pieces=1 ids=[23612] [' cherry']
+chess            pieces=1 ids=[19780] [' chess']
+corn             pieces=1 ids=[11676] [' corn']
+crayon           pieces=3 ids=[1067, 323, 261] [' cr', 'ay', 'on']  <-- MULTI-PIECE
+cucumber         pieces=2 ids=[38421, 4494] [' cuc', 'umber']  <-- MULTI-PIECE
+doll             pieces=1 ids=[3654] [' doll']
+dominoes         pieces=3 ids=[2401, 2879, 274] [' dom', 'ino', 'es']  <-- MULTI-PIECE
+drum             pieces=1 ids=[13026] [' drum']
+duck             pieces=1 ids=[22045] [' duck']
+eagle            pieces=1 ids=[31176] [' eagle']
+elephant         pieces=1 ids=[20950] [' elephant']
+flamingo         pieces=2 ids=[39518, 78] [' flaming', 'o']  <-- MULTI-PIECE
+flute            pieces=2 ids=[781, 1133] [' fl', 'ute']  <-- MULTI-PIECE
+giraffe          pieces=2 ids=[37370, 21223] [' gir', 'affe']  <-- MULTI-PIECE
+golf             pieces=1 ids=[13126] [' golf']
+gorilla          pieces=1 ids=[45314] [' gorilla']
+grape            pieces=1 ids=[30777] [' grape']
+guitar           pieces=1 ids=[10047] [' guitar']
+gymnastics       pieces=2 ids=[38581, 24232] [' gymn', 'astics']  <-- MULTI-PIECE
+harmonica        pieces=2 ids=[25625, 3970] [' harmon', 'ica']  <-- MULTI-PIECE
+harp             pieces=2 ids=[3971, 79] [' har', 'p']  <-- MULTI-PIECE
+helicopter       pieces=1 ids=[15392] [' helicopter']
+hippo            pieces=2 ids=[18568, 78] [' hipp', 'o']  <-- MULTI-PIECE
+hockey           pieces=1 ids=[12217] [' hockey']
+kangaroo         pieces=3 ids=[479, 648, 38049] [' k', 'ang', 'aroo']  <-- MULTI-PIECE
+karate           pieces=2 ids=[479, 30748] [' k', 'arate']  <-- MULTI-PIECE
+kite             pieces=2 ids=[479, 578] [' k', 'ite']  <-- MULTI-PIECE
+koala            pieces=2 ids=[41727, 6081] [' ko', 'ala']  <-- MULTI-PIECE
+lamp             pieces=1 ids=[20450] [' lamp']
+lemon            pieces=1 ids=[18873] [' lemon']
+lion             pieces=1 ids=[18744] [' lion']
+marbles          pieces=2 ids=[1667, 7689] [' mar', 'bles']  <-- MULTI-PIECE
+monkey           pieces=1 ids=[21657] [' monkey']
+motorcycle       pieces=1 ids=[18757] [' motorcycle']
+onion            pieces=1 ids=[21670] [' onion']
+ostrich          pieces=2 ids=[42387, 488] [' ostr', 'ich']  <-- MULTI-PIECE
+owl              pieces=1 ids=[39610] [' owl']
+panda            pieces=2 ids=[279, 5282] [' p', 'anda']  <-- MULTI-PIECE
+parrot           pieces=2 ids=[1582, 10599] [' par', 'rot']  <-- MULTI-PIECE
+peach            pieces=1 ids=[47565] [' peach']
+penguin          pieces=2 ids=[38373, 259] [' pengu', 'in']  <-- MULTI-PIECE
+piano            pieces=1 ids=[19132] [' piano']
+pineapple        pieces=1 ids=[45540] [' pineapple']
+pinwheel         pieces=2 ids=[6757, 22001] [' pin', 'wheel']  <-- MULTI-PIECE
+potato           pieces=1 ids=[21219] [' potato']
+pumpkin          pieces=1 ids=[30089] [' pumpkin']
+puzzle           pieces=1 ids=[15027] [' puzzle']
+rhino            pieces=2 ids=[9529, 2879] [' rh', 'ino']  <-- MULTI-PIECE
+robin            pieces=2 ids=[3857, 259] [' rob', 'in']  <-- MULTI-PIECE
+robot            pieces=1 ids=[9379] [' robot']
+rocket           pieces=1 ids=[10701] [' rocket']
+sandcastle       pieces=2 ids=[6450, 18676] [' sand', 'castle']  <-- MULTI-PIECE
+saxophone        pieces=2 ids=[46909, 38656] [' sax', 'ophone']  <-- MULTI-PIECE
+scooter          pieces=2 ids=[629, 25141] [' sc', 'ooter']  <-- MULTI-PIECE
+seesaw           pieces=2 ids=[7224, 707] [' sees', 'aw']  <-- MULTI-PIECE
+shelf            pieces=1 ids=[18316] [' shelf']
+skating          pieces=1 ids=[33051] [' skating']
+skiing           pieces=1 ids=[41348] [' skiing']
+soccer           pieces=1 ids=[11783] [' soccer']
+sofa             pieces=1 ids=[34902] [' sofa']
+strawberry       pieces=1 ids=[41236] [' strawberry']
+submarine        pieces=1 ids=[24927] [' submarine']
+surfing          pieces=1 ids=[36254] [' surfing']
+swan             pieces=2 ids=[1509, 272] [' sw', 'an']  <-- MULTI-PIECE
+swimming         pieces=1 ids=[14899] [' swimming']
+table            pieces=1 ids=[3084] [' table']
+tambourine       pieces=4 ids=[256, 4131, 454, 500] [' t', 'amb', 'our', 'ine']  <-- MULTI-PIECE
+taxi             pieces=1 ids=[17536] [' taxi']
+tennis           pieces=1 ids=[20790] [' tennis']
+tiger            pieces=1 ids=[26241] [' tiger']
+tractor          pieces=1 ids=[38278] [' tractor']
+train            pieces=1 ids=[4512] [' train']
+trampoline       pieces=3 ids=[491, 696, 14453] [' tr', 'amp', 'oline']  <-- MULTI-PIECE
+truck            pieces=1 ids=[7779] [' truck']
+trumpet          pieces=1 ids=[40334] [' trumpet']
+tuba             pieces=2 ids=[12202, 64] [' tub', 'a']  <-- MULTI-PIECE
+ukulele          pieces=4 ids=[334, 74, 2261, 293] [' u', 'k', 'ule', 'le']  <-- MULTI-PIECE
+van              pieces=1 ids=[5719] [' van']
+violin           pieces=1 ids=[38283] [' violin']
+volleyball       pieces=1 ids=[50196] [' volleyball']
+watermelon       pieces=2 ids=[1660, 45690] [' water', 'melon']  <-- MULTI-PIECE
+whistle          pieces=1 ids=[16121] [' whistle']
+xylophone        pieces=3 ids=[2124, 2645, 38656] [' x', 'yl', 'ophone']  <-- MULTI-PIECE
+yo-yo            pieces=3 ids=[27406, 12, 8226] [' yo', '-', 'yo']  <-- MULTI-PIECE
+zebra            pieces=2 ids=[1976, 37052] [' z', 'ebra']  <-- MULTI-PIECE
+multi-piece: 41 of 108: accordion=[' accord', 'ion'], archery=[' ar', 'chery'], badminton=[' bad', 'm', 'inton'], banjo=[' ban', 'jo'], cello=[' cell', 'o'], checkers=[' check', 'ers'], crayon=[' cr', 'ay', 'on'], cucumber=[' cuc', 'umber'], dominoes=[' dom', 'ino', 'es'], flamingo=[' flaming', 'o'], flute=[' fl', 'ute'], giraffe=[' gir', 'affe'], gymnastics=[' gymn', 'astics'], harmonica=[' harmon', 'ica'], harp=[' har', 'p'], hippo=[' hipp', 'o'], kangaroo=[' k', 'ang', 'aroo'], karate=[' k', 'arate'], kite=[' k', 'ite'], koala=[' ko', 'ala'], marbles=[' mar', 'bles'], ostrich=[' ostr', 'ich'], panda=[' p', 'anda'], parrot=[' par', 'rot'], penguin=[' pengu', 'in'], pinwheel=[' pin', 'wheel'], rhino=[' rh', 'ino'], robin=[' rob', 'in'], sandcastle=[' sand', 'castle'], saxophone=[' sax', 'ophone'], scooter=[' sc', 'ooter'], seesaw=[' sees', 'aw'], swan=[' sw', 'an'], tambourine=[' t', 'amb', 'our', 'ine'], trampoline=[' tr', 'amp', 'oline'], tuba=[' tub', 'a'], ukulele=[' u', 'k', 'ule', 'le'], watermelon=[' water', 'melon'], xylophone=[' x', 'yl', 'ophone'], yo-yo=[' yo', '-', 'yo'], zebra=[' z', 'ebra']
+
+== RESERVE NAMES: 24 names ==
+leopard          pieces=2 ids=[443, 15478] [' le', 'opard']  <-- MULTI-PIECE
+cheetah          pieces=3 ids=[1125, 316, 993] [' che', 'et', 'ah']  <-- MULTI-PIECE
+walrus           pieces=2 ids=[6514, 14932] [' wal', 'rus']  <-- MULTI-PIECE
+otter            pieces=2 ids=[30972, 353] [' ot', 'ter']  <-- MULTI-PIECE
+sled             pieces=1 ids=[46822] [' sled']
+blimp            pieces=2 ids=[698, 11011] [' bl', 'imp']  <-- MULTI-PIECE
+rickshaw         pieces=3 ids=[374, 3378, 26615] [' r', 'icks', 'haw']  <-- MULTI-PIECE
+gondola          pieces=3 ids=[308, 623, 5708] [' g', 'ond', 'ola']  <-- MULTI-PIECE
+oboe             pieces=2 ids=[909, 2577] [' ob', 'oe']  <-- MULTI-PIECE
+clarinet         pieces=2 ids=[10212, 42504] [' clar', 'inet']  <-- MULTI-PIECE
+bagpipes         pieces=3 ids=[6131, 79, 18636] [' bag', 'p', 'ipes']  <-- MULTI-PIECE
+mandolin         pieces=2 ids=[6855, 24910] [' mand', 'olin']  <-- MULTI-PIECE
+mango            pieces=1 ids=[49364] [' mango']
+kiwi             pieces=3 ids=[479, 14246, 72] [' k', 'iw', 'i']  <-- MULTI-PIECE
+pear             pieces=1 ids=[25286] [' pear']
+celery           pieces=2 ids=[18725, 1924] [' cel', 'ery']  <-- MULTI-PIECE
+rugby            pieces=1 ids=[22948] [' rugby']
+fencing          pieces=1 ids=[39244] [' fencing']
+rowing           pieces=2 ids=[686, 5469] [' ro', 'wing']  <-- MULTI-PIECE
+judo             pieces=2 ids=[2553, 78] [' jud', 'o']  <-- MULTI-PIECE
+kaleidoscope     pieces=3 ids=[43497, 312, 40326] [' kale', 'id', 'oscope']  <-- MULTI-PIECE
+dreidel          pieces=3 ids=[288, 260, 5943] [' d', 're', 'idel']  <-- MULTI-PIECE
+jacks            pieces=2 ids=[474, 4595] [' j', 'acks']  <-- MULTI-PIECE
+tiddlywinks      pieces=5 ids=[256, 1638, 306, 86, 2973] [' t', 'idd', 'ly', 'w', 'inks']  <-- MULTI-PIECE
+multi-piece: 19 of 24: leopard=[' le', 'opard'], cheetah=[' che', 'et', 'ah'], walrus=[' wal', 'rus'], otter=[' ot', 'ter'], blimp=[' bl', 'imp'], rickshaw=[' r', 'icks', 'haw'], gondola=[' g', 'ond', 'ola'], oboe=[' ob', 'oe'], clarinet=[' clar', 'inet'], bagpipes=[' bag', 'p', 'ipes'], mandolin=[' mand', 'olin'], kiwi=[' k', 'iw', 'i'], celery=[' cel', 'ery'], rowing=[' ro', 'wing'], judo=[' jud', 'o'], kaleidoscope=[' kale', 'id', 'oscope'], dreidel=[' d', 're', 'idel'], jacks=[' j', 'acks'], tiddlywinks=[' t', 'idd', 'ly', 'w', 'inks']
+
+reserve-name independence: 24 names vs 1080 sentences, problems=0

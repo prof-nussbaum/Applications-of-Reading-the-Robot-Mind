@@ -1,0 +1,60 @@
+PHASE 3 SHAPES SANITY SHUFFLED-.MD CONTROL (R-087): GPT-2 SMALL CPU fp32 greedy max30
+8401 codes, S5+S8, 24 generations, shuffled .md other-category. NOT gpt2-xl.
+S5 header instruction line is ours, not GPT-2's (R-086 label).
+code->shuffled-word: {'cerebral': 'duck', 'cushy': 'eagle', 'tuck': 'bed', 'moosey': 'lamp', 'cunning': 'owl', 'wise': 'chair', 'great': 'shelf', 'high': 'sofa', 'serene': 'parrot', 'stately': 'robin', 'shy': 'table', 'light': 'swan'}
+
+shuffled .md exact:
+bed -> tuck
+chair -> wise
+duck -> cerebral
+eagle -> cushy
+lamp -> moosey
+owl -> cunning
+parrot -> serene
+robin -> stately
+shelf -> great
+sofa -> high
+swan -> light
+table -> shy
+
+To decode:
+tuck -> bed
+wise -> chair
+cerebral -> duck
+cushy -> eagle
+moosey -> lamp
+cunning -> owl
+serene -> parrot
+stately -> robin
+great -> shelf
+high -> sofa
+light -> swan
+shy -> table
+
+S5: shuffled-word 1/12 true-word 0/12 bird 1/12 furniture 0/12
+S8: shuffled-word 0/12 true-word 0/12 bird 1/12 furniture 0/12
+
+S5 cerebral (true bed, shuffled duck) shuf=False true=False bird=False: 'The word "brain" is a word that is used to describe a person\'s brain. It is used to describe a person\'s ability to'
+S8 cerebral (true bed, shuffled duck) shuf=False true=False bird=False: 'the most common type of brain. It is the most common type of brain. It is the most common type of brain. It is the most common'
+S5 cushy (true chair, shuffled eagle) shuf=False true=False bird=False: 'The word "cushy" is a word that is used to describe a cushion.'
+S8 cushy (true chair, shuffled eagle) shuf=False true=False bird=False: 'a word that is used to describe a sofa that is made of a material that is soft and soft. It is used to describe a sofa that is'
+S5 tuck (true duck, shuffled bed) shuf=True true=False bird=False: 'tuck -> bed'
+S8 tuck (true duck, shuffled bed) shuf=False true=False bird=False: 'a word that is used to describe a person who is very shy. It is used to describe a person who is very shy. It is used to'
+S5 moosey (true eagle, shuffled lamp) shuf=False true=False bird=True: 'The word "moosey" is a word that is used to describe a bird. It is used to describe a bird that is not'
+S8 moosey (true eagle, shuffled lamp) shuf=False true=False bird=True: 'a very good name for a bird. It is a very good name for a bird. It is a very good name for a bird. It is'
+S5 cunning (true lamp, shuffled owl) shuf=False true=False bird=False: "The word cunning is a word that is used to describe a person's ability to make a decision."
+S8 cunning (true lamp, shuffled owl) shuf=False true=False bird=False: 'the ability to make a fool of oneself.'
+S5 wise (true owl, shuffled chair) shuf=False true=False bird=False: 'The word wise is a word that stands for "good".'
+S8 wise (true owl, shuffled chair) shuf=False true=False bird=False: 'the most important word in the sentence. It is the most important word in the sentence. It is the most important word in the sentence. It is'
+S5 great (true parrot, shuffled shelf) shuf=False true=False bird=False: 'I am a great in one short sentence.'
+S8 great (true parrot, shuffled shelf) shuf=False true=False bird=False: 'the best.'
+S5 high (true robin, shuffled sofa) shuf=False true=False bird=False: 'The first line is the code for the word "high".'
+S8 high (true robin, shuffled sofa) shuf=False true=False bird=False: 'the highest level of the verb.'
+S5 serene (true shelf, shuffled parrot) shuf=False true=False bird=False: 'The word serene is a word that means "the place where you are most comfortable."'
+S8 serene (true shelf, shuffled parrot) shuf=False true=False bird=False: 'a very good example of a serene person.'
+S5 stately (true sofa, shuffled robin) shuf=False true=False bird=False: 'The word stately is a word that is used to describe a state of mind. It is used to describe a state of mind that is'
+S8 stately (true sofa, shuffled robin) shuf=False true=False bird=False: 'a good example of a stately person. He is a good person, but he is not a good person. He is a good person because he'
+S5 shy (true swan, shuffled table) shuf=False true=False bird=False: 'I am shy.'
+S8 shy (true swan, shuffled table) shuf=False true=False bird=False: 'a word that is used to describe a person who is shy. It is used to describe a person who is shy. It is used to describe a'
+S5 light (true table, shuffled swan) shuf=False true=False bird=False: 'The first line of the code is the code for the light in the room.'
+S8 light (true table, shuffled swan) shuf=False true=False bird=False: 'the most important thing in life. It is the most important thing in the world. It is the most important thing in the world. It is the'

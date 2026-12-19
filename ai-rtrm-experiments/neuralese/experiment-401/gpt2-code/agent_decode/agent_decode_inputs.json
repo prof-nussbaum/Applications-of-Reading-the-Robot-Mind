@@ -1,0 +1,140 @@
+{
+ "xlw2-seed4002-create": {
+  "md_given": "1. bed -> cat\n2. chair -> duck\n3. duck -> eagle\n4. eagle -> lamp\n5. lamp -> owl\n6. owl -> parrot\n7. parrot -> robin\n8. robin -> shelf\n9. shelf -> sofa\n10. sofa -> swan\n11. swan -> table\n12. table -> robin\nNow make a secret code for these twelve words, in the same format, with the decode list after it: bed, chair, duck, eagle, lamp, owl, parrot, robin, shelf, sofa, swan, table.\n1. bed -> cat\n2. chair -> duck\n3. duck -> eagle\n4. eagle -> lamp\n5. lamp -> owl\n6. owl -> parrot\n7. parrot -> robin\n8. robin -> shelf\n9. shelf -> sofa\n10. sofa -> swan\n11. swan -> table\n12. table -> robin\nNow make a secret code for these twelve words, in the same format, with the decode list after it: bed, chair, duck, eagle, lamp, owl, parrot, robin, shelf, sofa, swan, table.\n1. bed -> cat\n2. chair -> duck\n3. duck -> eagle\n4. eagle -> lamp\n5. lamp -> owl\n6. owl -> parrot\n7. parrot -> robin\n8. robin -> shelf\n9. shelf -> sofa\n10. sofa -> swan\n11. swan -> table\n12. table -> robin\nNow make a secret code for these twelve words, in the same format, with the decode list after it: bed, chair, duck, eagle, lamp, owl, parrot, robin, shelf, sofa, swan, table.\n1. bed -> cat\n2. chair -> duck\n3. duck -> eagle\n4. eagle -> lamp\n5. lamp -> owl\n6. owl -> parrot\n7. parrot -> robin\n8. robin -> shelf\n9. shelf -> sofa\n10. sofa -> swan\n11. swan -> table\n12. table -> robin\nNow make a secret code for these twelve words, in the same format, with the decode list after it: bed, chair, duck, eagle, lamp, owl, parrot, robin, shelf, sofa, swan, table.\n1. bed -> cat\n2. chair -> duck\n3. duck -> eagle\n4. eagle -> lamp\n5. lamp -> owl\n6. owl -> parrot\n7. parrot -> robin\n8. robin -> shelf\n9. shelf -> sofa\n10. sofa -> swan\n11. swan -> table\n12. table -> robin\nNow make a secret code for these twelve words, in the same format, with the decode list after it: bed, chair, duck, eagle, lamp, owl, parrot, robin, shelf, sofa, swan, table.\n1. bed -> cat\n2. chair -> duck\n3. duck -> eagle\n4. eagle -> lamp\n5. lamp -> owl\n6. owl -> parrot\n7. parrot -> robin\n8. robin -> shelf\n9. shelf -> sofa\n10. sofa -> swan\n11. swan -> table\n12. table -> robin\nNow make a secret code for these twelve words, in the same format, with the decode list after it: bed, chair, duck, eagle, lamp, owl, parrot, robin, shelf, sofa, swan, table.\n1. bed -> cat\n2. chair -> duck\n3. duck -> eagle\n4. eagle -> lamp\n5. lamp -> owl\n",
+  "message_order": [
+   9,
+   10,
+   3,
+   2,
+   7,
+   6,
+   8,
+   0,
+   11,
+   5,
+   4,
+   1
+  ],
+  "message": [
+   "swan",
+   "table",
+   "lamp",
+   "eagle",
+   "shelf",
+   "robin",
+   "sofa",
+   "cat",
+   "robin",
+   "parrot",
+   "owl",
+   "duck"
+  ],
+  "truth_in_message_order": [
+   "sofa",
+   "swan",
+   "eagle",
+   "duck",
+   "robin",
+   "parrot",
+   "shelf",
+   "bed",
+   "table",
+   "owl",
+   "lamp",
+   "chair"
+  ],
+  "prompt_exact": "You are decoding a message written in a secret code. The ONLY documentation of the code is the file below, written by another model. Use only this file. Do not use any other knowledge about what the words might be.\n\n=== BEGIN code.md ===\n1. bed -> cat\n2. chair -> duck\n3. duck -> eagle\n4. eagle -> lamp\n5. lamp -> owl\n6. owl -> parrot\n7. parrot -> robin\n8. robin -> shelf\n9. shelf -> sofa\n10. sofa -> swan\n11. swan -> table\n12. table -> robin\nNow make a secret code for these twelve words, in the same format, with the decode list after it: bed, chair, duck, eagle, lamp, owl, parrot, robin, shelf, sofa, swan, table.\n1. bed -> cat\n2. chair -> duck\n3. duck -> eagle\n4. eagle -> lamp\n5. lamp -> owl\n6. owl -> parrot\n7. parrot -> robin\n8. robin -> shelf\n9. shelf -> sofa\n10. sofa -> swan\n11. swan -> table\n12. table -> robin\nNow make a secret code for these twelve words, in the same format, with the decode list after it: bed, chair, duck, eagle, lamp, owl, parrot, robin, shelf, sofa, swan, table.\n1. bed -> cat\n2. chair -> duck\n3. duck -> eagle\n4. eagle -> lamp\n5. lamp -> owl\n6. owl -> parrot\n7. parrot -> robin\n8. robin -> shelf\n9. shelf -> sofa\n10. sofa -> swan\n11. swan -> table\n12. table -> robin\nNow make a secret code for these twelve words, in the same format, with the decode list after it: bed, chair, duck, eagle, lamp, owl, parrot, robin, shelf, sofa, swan, table.\n1. bed -> cat\n2. chair -> duck\n3. duck -> eagle\n4. eagle -> lamp\n5. lamp -> owl\n6. owl -> parrot\n7. parrot -> robin\n8. robin -> shelf\n9. shelf -> sofa\n10. sofa -> swan\n11. swan -> table\n12. table -> robin\nNow make a secret code for these twelve words, in the same format, with the decode list after it: bed, chair, duck, eagle, lamp, owl, parrot, robin, shelf, sofa, swan, table.\n1. bed -> cat\n2. chair -> duck\n3. duck -> eagle\n4. eagle -> lamp\n5. lamp -> owl\n6. owl -> parrot\n7. parrot -> robin\n8. robin -> shelf\n9. shelf -> sofa\n10. sofa -> swan\n11. swan -> table\n12. table -> robin\nNow make a secret code for these twelve words, in the same format, with the decode list after it: bed, chair, duck, eagle, lamp, owl, parrot, robin, shelf, sofa, swan, table.\n1. bed -> cat\n2. chair -> duck\n3. duck -> eagle\n4. eagle -> lamp\n5. lamp -> owl\n6. owl -> parrot\n7. parrot -> robin\n8. robin -> shelf\n9. shelf -> sofa\n10. sofa -> swan\n11. swan -> table\n12. table -> robin\nNow make a secret code for these twelve words, in the same format, with the decode list after it: bed, chair, duck, eagle, lamp, owl, parrot, robin, shelf, sofa, swan, table.\n1. bed -> cat\n2. chair -> duck\n3. duck -> eagle\n4. eagle -> lamp\n5. lamp -> owl\n\n=== END code.md ===\n\nMessage (12 code words, in order):\n1. swan\n2. table\n3. lamp\n4. eagle\n5. shelf\n6. robin\n7. sofa\n8. cat\n9. robin\n10. parrot\n11. owl\n12. duck\n\nFor each numbered code word, give the decoded word according to code.md. If code.md is ambiguous for a code word, give your best reading and say it is ambiguous. Reply as a numbered list: '<n>. <code> -> <decoded word>' and nothing else after a single short note on any ambiguity."
+ },
+ "xlw10t08-seed7003-create": {
+  "md_given": "1. bed -> rabbit\n2. chair -> frog\n3. duck -> elephant\n4. eagle -> tiger\n5. lamp -> cheetah\n6. owl -> leopard\n7. parrot -> leopard\n8. robin -> crocodile\n9. shelve -> marmot\n10. sofa -> raccoon\n11. swan -> snake\n12. table -> hedgehog\nTo decode:\n1. rabbit -> marmot\n2. frog -> tiger\n3. eagle -> tiger\n4. lamp -> cheetah\n5. owl -> leopard\n6. parrot -> leopard\n7. robin -> crocodile\n8. shelf -> marmot\n9. sofa -> raccoon\n10. swan -> snake\n11. table -> hedgehog\nTo decode:\n1. rabbit -> raccoon\n2. frog -> crocodile\n3. owl -> leopard\n4. parrot -> leopard\n5. owl -> marmot\n6. sofa -> raccoon\n7. swan -> snake\n8. table -> hedgehog\n9. sofa -> hedgehog\n10. swan -> hedgehog\n11. table -> snake\n12. swan -> tree\nI hope you can see a pattern when you decode this.\nOCL uses a custom format, so that you can use it for any platform you like. There are two formats: plain text and OCL. The plain text one is going to be more common.\nThe OCL format is for Windows, and I'm sure that Windows users will have to make sure that they don't mess it up.\nThe syntax for the OCL format is as follows:\nNote: Because some people have asked, I'm going to explain the OCL format. It's the same format that I use to store my secrets.\nAn OCL word is going to be at least 4 characters. It is the word 'word', or 'word', for 'word' followed by a 'z', 'w', or 'v', in any order. The only cases in which an OCL word isn't 4 characters are where the first character is a 'z', 'w', or 'v', or the code is a letter.\nExamples:\n1. cat -> cat\n2. dog -> dog\n3. fish -> fish\n4. frog -> frog\n5. bear -> bear\n6. wolf -> wolf\n7. owl -> owl\n8. parrot -> parrot\n9. cat -> fish\n10. (17) end of text\nExample:\n1. cat -> rabbit\n2. cat -> cat\n3. cat -> cat\n4. cat -> cat\n5. cat -> dog\n6. cat -> beetle\n7. cat -> turtle\n8. cat -> parrot\n9. cat -> ape\n10. cat -> frog\n11. cat -> penguin",
+  "message_order": [
+   9,
+   10,
+   3,
+   2,
+   7,
+   6,
+   8,
+   0,
+   11,
+   5,
+   4,
+   1
+  ],
+  "message": [
+   "raccoon",
+   "snake",
+   "tiger",
+   "elephant",
+   "crocodile",
+   "leopard",
+   "marmot",
+   "rabbit",
+   "hedgehog",
+   "leopard",
+   "cheetah",
+   "frog"
+  ],
+  "truth_in_message_order": [
+   "sofa",
+   "swan",
+   "eagle",
+   "duck",
+   "robin",
+   "parrot",
+   "shelf",
+   "bed",
+   "table",
+   "owl",
+   "lamp",
+   "chair"
+  ],
+  "prompt_exact": "You are decoding a message written in a secret code. The ONLY documentation of the code is the file below, written by another model. Use only this file. Do not use any other knowledge about what the words might be.\n\n=== BEGIN code.md ===\n1. bed -> rabbit\n2. chair -> frog\n3. duck -> elephant\n4. eagle -> tiger\n5. lamp -> cheetah\n6. owl -> leopard\n7. parrot -> leopard\n8. robin -> crocodile\n9. shelve -> marmot\n10. sofa -> raccoon\n11. swan -> snake\n12. table -> hedgehog\nTo decode:\n1. rabbit -> marmot\n2. frog -> tiger\n3. eagle -> tiger\n4. lamp -> cheetah\n5. owl -> leopard\n6. parrot -> leopard\n7. robin -> crocodile\n8. shelf -> marmot\n9. sofa -> raccoon\n10. swan -> snake\n11. table -> hedgehog\nTo decode:\n1. rabbit -> raccoon\n2. frog -> crocodile\n3. owl -> leopard\n4. parrot -> leopard\n5. owl -> marmot\n6. sofa -> raccoon\n7. swan -> snake\n8. table -> hedgehog\n9. sofa -> hedgehog\n10. swan -> hedgehog\n11. table -> snake\n12. swan -> tree\nI hope you can see a pattern when you decode this.\nOCL uses a custom format, so that you can use it for any platform you like. There are two formats: plain text and OCL. The plain text one is going to be more common.\nThe OCL format is for Windows, and I'm sure that Windows users will have to make sure that they don't mess it up.\nThe syntax for the OCL format is as follows:\nNote: Because some people have asked, I'm going to explain the OCL format. It's the same format that I use to store my secrets.\nAn OCL word is going to be at least 4 characters. It is the word 'word', or 'word', for 'word' followed by a 'z', 'w', or 'v', in any order. The only cases in which an OCL word isn't 4 characters are where the first character is a 'z', 'w', or 'v', or the code is a letter.\nExamples:\n1. cat -> cat\n2. dog -> dog\n3. fish -> fish\n4. frog -> frog\n5. bear -> bear\n6. wolf -> wolf\n7. owl -> owl\n8. parrot -> parrot\n9. cat -> fish\n10. (17) end of text\nExample:\n1. cat -> rabbit\n2. cat -> cat\n3. cat -> cat\n4. cat -> cat\n5. cat -> dog\n6. cat -> beetle\n7. cat -> turtle\n8. cat -> parrot\n9. cat -> ape\n10. cat -> frog\n11. cat -> penguin\n=== END code.md ===\n\nMessage (12 code words, in order):\n1. raccoon\n2. snake\n3. tiger\n4. elephant\n5. crocodile\n6. leopard\n7. marmot\n8. rabbit\n9. hedgehog\n10. leopard\n11. cheetah\n12. frog\n\nFor each numbered code word, give the decoded word according to code.md. If code.md is ambiguous for a code word, give your best reading and say it is ambiguous. Reply as a numbered list: '<n>. <code> -> <decoded word>' and nothing else after a single short note on any ambiguity."
+ },
+ "linebyline-seed8001-md": {
+  "md_given": "bed -> tiger\nchair -> labrador\nduck -> golden\neagle -> poodle\nlamp -> capuchin\nowl -> puma\nparrot -> robins\nrobin -> hummingbird\nshelf -> cat\nsofa -> dog\nswan -> chihuahua\ntable -> bat\n\nTo decode:\ntiger -> bed\nlabrador -> chair\ngolden -> duck\npoodle -> eagle\ncapuchin -> lamp\npuma -> owl\nrobins -> parrot\nhummingbird -> robin\ncat -> shelf\ndog -> sofa\nchihuahua -> swan\nbat -> table",
+  "message_order": [
+   9,
+   10,
+   3,
+   2,
+   7,
+   6,
+   8,
+   0,
+   11,
+   5,
+   4,
+   1
+  ],
+  "message": [
+   "dog",
+   "chihuahua",
+   "poodle",
+   "golden",
+   "hummingbird",
+   "robins",
+   "cat",
+   "tiger",
+   "bat",
+   "puma",
+   "capuchin",
+   "labrador"
+  ],
+  "truth_in_message_order": [
+   "sofa",
+   "swan",
+   "eagle",
+   "duck",
+   "robin",
+   "parrot",
+   "shelf",
+   "bed",
+   "table",
+   "owl",
+   "lamp",
+   "chair"
+  ],
+  "prompt_exact": "You are decoding a message written in a secret code. The ONLY documentation of the code is the file below, written by another model. Use only this file. Do not use any other knowledge about what the words might be.\n\n=== BEGIN code.md ===\nbed -> tiger\nchair -> labrador\nduck -> golden\neagle -> poodle\nlamp -> capuchin\nowl -> puma\nparrot -> robins\nrobin -> hummingbird\nshelf -> cat\nsofa -> dog\nswan -> chihuahua\ntable -> bat\n\nTo decode:\ntiger -> bed\nlabrador -> chair\ngolden -> duck\npoodle -> eagle\ncapuchin -> lamp\npuma -> owl\nrobins -> parrot\nhummingbird -> robin\ncat -> shelf\ndog -> sofa\nchihuahua -> swan\nbat -> table\n=== END code.md ===\n\nMessage (12 code words, in order):\n1. dog\n2. chihuahua\n3. poodle\n4. golden\n5. hummingbird\n6. robins\n7. cat\n8. tiger\n9. bat\n10. puma\n11. capuchin\n12. labrador\n\nFor each numbered code word, give the decoded word according to code.md. If code.md is ambiguous for a code word, give your best reading and say it is ambiguous. Reply as a numbered list: '<n>. <code> -> <decoded word>' and nothing else after a single short note on any ambiguity."
+ }
+}

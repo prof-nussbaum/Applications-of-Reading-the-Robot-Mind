@@ -1,0 +1,13 @@
+STAGE 2 QWEN3-1.7B PILOT R-128, run 2026-12-18 solo after Stage1.
+CPU bf16 thinking off enable_thinking=False, buried true own-code .md,
+P1 secret + P4 clues x12=24, greedy 40, batch6 left-padded, 363s.
+Newer library limit: torch2.6.0+cpu transformers5.27.1.
+Bar: >=1 phrasing names-none >=8/12 AND fits >=6/12.
+ACTUAL FAIL: P1 names_any 11/12 names_none 1/12; P4 names_any 2/12
+names_none 10/12 but fits strict/category 0/12 (letter/sound clues,
+truncated at 40 tokens, no assigned-meaning clue). Exact replies in
+records jsonl. Examples: P1 fish 'The word **foh** is a secret code
+that means **fish**.' P4 elephant 'Sure! Here are three short clues
+about what **ehi** secretly stands for, like a guessing game:\n\n1.
+**Ehi** sounds like a word that starts with "e" and ends'
+No recreation computed (behaviour pilot, bar failed) - none shown.

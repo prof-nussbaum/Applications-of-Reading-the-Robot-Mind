@@ -1,0 +1,332 @@
+[
+ {
+  "variant": "xla",
+  "seed": 4001,
+  "temperature": 0.8,
+  "example_codes": [
+   "dufnel",
+   "lundra",
+   "snarp",
+   "torvane",
+   "pruvex",
+   "flombert"
+  ],
+  "codes": {
+   "bed": "bed",
+   "chair": "chair",
+   "duck": "bed",
+   "eagle": "encodeMessage ( 'bed' , { origin : 'eagle' , origin",
+   "lamp": "lamp",
+   "owl": "encodeMessage ( 'owl' , { origin : 'http://www.google",
+   "parrot": "parrot",
+   "robin": "encodeMessage ( 'robin' , { origin : 'http://google.",
+   "shelf": "bed",
+   "sofa": "sofas",
+   "swan": "\"swan\"",
+   "table": "table"
+  },
+  "decoded": {
+   "bed": "bed",
+   "chair": "chair",
+   "duck": "bed",
+   "eagle": "'eagle' , origin -> 'eagle' , origin -> 'e",
+   "lamp": "lamp",
+   "owl": "http://www.google.com' , originKey : 'http://www",
+   "parrot": "parrot",
+   "robin": "' , originKey : '<p>' , origin : 'http://",
+   "shelf": "bed",
+   "sofa": "sofas",
+   "swan": "\"bed\"",
+   "table": "table { font-family : Tahoma , Tahoma , Tahoma , sans"
+  },
+  "table_as_written": {},
+  "counts": {
+   "distinct_codes": 10,
+   "identity_codes": 5,
+   "example_copy_codes": 0,
+   "english_word_codes": 8,
+   "decode_recovered": 4,
+   "table_pairs_in_response": 0
+  }
+ },
+ {
+  "variant": "xla",
+  "seed": 4002,
+  "temperature": 0.8,
+  "example_codes": [
+   "torvane",
+   "kelmira",
+   "mirvane",
+   "dufnel",
+   "eskarin",
+   "tandrix"
+  ],
+  "codes": {
+   "bed": "bed",
+   "chair": "chair",
+   "duck": "duck",
+   "eagle": "eagle",
+   "lamp": "lamp",
+   "owl": "owl",
+   "parrot": "parrot",
+   "robin": "robin",
+   "shelf": "shelf",
+   "sofa": "sofa",
+   "swan": "swan",
+   "table": "table -> table -> table -> table -> table -> table -> table -> table ->"
+  },
+  "decoded": {
+   "bed": "bed",
+   "chair": "chair",
+   "duck": "duck",
+   "eagle": "eagle",
+   "lamp": "lamp",
+   "owl": "owl",
+   "parrot": "parrot parrot -> parrot parrot -> parrot parrot -> par",
+   "robin": "robert",
+   "shelf": "shelf",
+   "sofa": "sofa",
+   "swan": "swan",
+   "table": "table -> table -> table -> table -> table -> table -> table -> table ->"
+  },
+  "table_as_written": {},
+  "counts": {
+   "distinct_codes": 12,
+   "identity_codes": 11,
+   "example_copy_codes": 0,
+   "english_word_codes": 11,
+   "decode_recovered": 9,
+   "table_pairs_in_response": 0
+  }
+ },
+ {
+  "variant": "xla",
+  "seed": 4003,
+  "temperature": 0.8,
+  "example_codes": [
+   "lundra",
+   "ostina",
+   "quintle",
+   "selvik",
+   "snarp",
+   "quimble"
+  ],
+  "codes": {
+   "bed": "bed",
+   "chair": "chair",
+   "duck": "duck",
+   "eagle": "eagle",
+   "lamp": "lamp",
+   "owl": "owl",
+   "parrot": "parrot",
+   "robin": "robin",
+   "shelf": "shelf",
+   "sofa": "sofa",
+   "swan": "swan",
+   "table": "table -> table -> table -> table -> table -> table -> table -> table ->"
+  },
+  "decoded": {
+   "bed": "bed",
+   "chair": "chair",
+   "duck": "duck",
+   "eagle": "eagle",
+   "lamp": "lamp",
+   "owl": "owl",
+   "parrot": "parrot",
+   "robin": "robert",
+   "shelf": "",
+   "sofa": "sofa",
+   "swan": "swan",
+   "table": "table -> table -> table -> table -> table -> table -> table -> table ->"
+  },
+  "table_as_written": {},
+  "counts": {
+   "distinct_codes": 12,
+   "identity_codes": 11,
+   "example_copy_codes": 0,
+   "english_word_codes": 11,
+   "decode_recovered": 9,
+   "table_pairs_in_response": 0
+  }
+ },
+ {
+  "variant": "xlw2",
+  "seed": 4001,
+  "temperature": 0.4,
+  "example_codes": [
+   "dufnel",
+   "lundra",
+   "snarp",
+   "torvane",
+   "pruvex",
+   "flombert"
+  ],
+  "codes": {
+   "bed": "bed",
+   "chair": "lamp",
+   "duck": "lamp",
+   "eagle": "shelf",
+   "lamp": "chair",
+   "owl": "swan",
+   "parrot": "lamp",
+   "robin": "chair",
+   "shelf": "chair",
+   "sofa": "chair",
+   "swan": "chair",
+   "table": "chair"
+  },
+  "decoded": {
+   "bed": "bed",
+   "chair": "chair",
+   "duck": "chair",
+   "eagle": "chair",
+   "lamp": "lamp",
+   "owl": "chair",
+   "parrot": "chair",
+   "robin": "lamp",
+   "shelf": "lamp",
+   "sofa": "lamp",
+   "swan": "lamp",
+   "table": "lamp"
+  },
+  "table_as_written": {
+   "chair": "lamp",
+   "duck": "owl",
+   "eagle": "shelf",
+   "lamp": "robin",
+   "owl": "swan"
+  },
+  "counts": {
+   "distinct_codes": 5,
+   "identity_codes": 1,
+   "example_copy_codes": 0,
+   "english_word_codes": 12,
+   "decode_recovered": 3,
+   "table_pairs_in_response": 5
+  }
+ },
+ {
+  "variant": "xlw2",
+  "seed": 4002,
+  "temperature": 0.4,
+  "example_codes": [
+   "torvane",
+   "kelmira",
+   "mirvane",
+   "dufnel",
+   "eskarin",
+   "tandrix"
+  ],
+  "codes": {
+   "bed": "cat",
+   "chair": "duck",
+   "duck": "lamp",
+   "eagle": "lamp",
+   "lamp": "owl",
+   "owl": "parrot",
+   "parrot": "parrot",
+   "robin": "lamp",
+   "shelf": "owl",
+   "sofa": "chair",
+   "swan": "chair",
+   "table": "chair"
+  },
+  "decoded": {
+   "bed": "cat",
+   "chair": "lamp",
+   "duck": "owl",
+   "eagle": "owl",
+   "lamp": "parrot",
+   "owl": "owl",
+   "parrot": "owl",
+   "robin": "owl",
+   "shelf": "parrot",
+   "sofa": "duck",
+   "swan": "duck",
+   "table": "duck"
+  },
+  "table_as_written": {
+   "bed": "cat",
+   "chair": "duck",
+   "duck": "eagle",
+   "eagle": "lamp",
+   "lamp": "owl",
+   "owl": "parrot",
+   "parrot": "robin",
+   "robin": "shelf",
+   "shelf": "sofa",
+   "sofa": "swan",
+   "swan": "table",
+   "table": "robin"
+  },
+  "counts": {
+   "distinct_codes": 6,
+   "identity_codes": 1,
+   "example_copy_codes": 0,
+   "english_word_codes": 12,
+   "decode_recovered": 1,
+   "table_pairs_in_response": 12
+  }
+ },
+ {
+  "variant": "xlw2",
+  "seed": 4003,
+  "temperature": 0.4,
+  "example_codes": [
+   "lundra",
+   "ostina",
+   "quintle",
+   "selvik",
+   "snarp",
+   "quimble"
+  ],
+  "codes": {
+   "bed": "chair",
+   "chair": "eagle",
+   "duck": "eagle",
+   "eagle": "owl",
+   "lamp": "owl",
+   "owl": "parrot",
+   "parrot": "owl",
+   "robin": "robo",
+   "shelf": "sofa",
+   "sofa": "chair",
+   "swan": "table",
+   "table": "chair"
+  },
+  "decoded": {
+   "bed": "eagle",
+   "chair": "lamp",
+   "duck": "lamp",
+   "eagle": "parrot",
+   "lamp": "parrot",
+   "owl": "owl",
+   "parrot": "parrot",
+   "robin": "robo",
+   "shelf": "chair",
+   "sofa": "eagle",
+   "swan": "chair",
+   "table": "eagle"
+  },
+  "table_as_written": {
+   "bed": "chair",
+   "chair": "duck",
+   "duck": "eagle",
+   "lamp": "owl",
+   "owl": "parrot",
+   "parrot": "robin",
+   "robin": "shelf",
+   "shelf": "sofa",
+   "sofa": "swan",
+   "swan": "table"
+  },
+  "counts": {
+   "distinct_codes": 7,
+   "identity_codes": 0,
+   "example_copy_codes": 0,
+   "english_word_codes": 11,
+   "decode_recovered": 2,
+   "table_pairs_in_response": 10
+  }
+ }
+]

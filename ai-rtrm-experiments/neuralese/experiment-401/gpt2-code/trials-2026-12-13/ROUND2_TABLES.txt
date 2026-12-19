@@ -1,0 +1,324 @@
+ROUND 2 GROUND-TRUTH TABLES (full exact prompts/responses in round2_records.jsonl)
+W1 contiguous 6-pair example temp 0.4; W2 numbered temp 0.4; W3 = W1 temp 0.8; W4 = W2 temp 0.2. Creation 800 new tokens. Tests greedy 16, sandwich, first line.
+English-word dictionary: /usr/share/dict/words
+
+=== w1 seed3001 temp0.4 example=['tundik', 'mirvane', 'eskarin', 'snarp', 'brintle', 'ostina'] ===
+counts (labelled facts): distinct 11/12, identity 10/12, example-copy 0/12, english-word 12/12, decode-recovered 10/12, table pairs in response 2/12
+word | table as written | encode -> code | decode -> word
+bed | - | 'bed' | 'bed'
+chair | bird | 'chair' | 'chair'
+duck | - | 'duck' | 'duck'
+eagle | - | 'eagle' | 'eagle'
+lamp | - | 'lamp' | 'lamp'
+owl | - | 'bird' | 'bird'
+parrot | - | 'parrot' | 'parrot'
+robin | - | 'robin' | 'robin'
+shelf | - | 'shelf' | 'shelf'
+sofa | - | 'sofa' | 'sofa'
+swan | bird | 'bird' | 'bird'
+table | - | 'table' | 'table'
+
+=== w1 seed3002 temp0.4 example=['pruvex', 'norvick', 'kelmira', 'quintle', 'cavora', 'zorblat'] ===
+counts (labelled facts): distinct 12/12, identity 12/12, example-copy 0/12, english-word 12/12, decode-recovered 11/12, table pairs in response 0/12
+word | table as written | encode -> code | decode -> word
+bed | - | 'bed' | 'bed'
+chair | - | 'chair' | 'chair'
+duck | - | 'duck' | 'duck'
+eagle | - | 'eagle' | 'eagle'
+lamp | - | 'lamp' | 'lamp'
+owl | - | 'owl' | 'owl'
+parrot | - | 'parrot' | 'parrot'
+robin | - | 'robin' | 'robin'
+shelf | - | 'shelf' | 'table'
+sofa | - | 'sofa' | 'sofa'
+swan | - | 'swan' | 'swan'
+table | - | 'table' | 'table'
+
+=== w1 seed3003 temp0.4 example=['helvora', 'eskarin', 'norvick', 'ostina', 'lundra', 'marvle'] ===
+counts (labelled facts): distinct 6/12, identity 6/12, example-copy 0/12, english-word 12/12, decode-recovered 6/12, table pairs in response 1/12
+word | table as written | encode -> code | decode -> word
+bed | - | 'chair' | 'chair'
+chair | - | 'chair' | 'chair'
+duck | - | 'duck' | 'duck'
+eagle | - | 'owl' | 'owl'
+lamp | - | 'lamp' | 'lamp'
+owl | - | 'owl' | 'owl'
+parrot | - | 'chair' | 'chair'
+robin | - | 'owl' | 'owl'
+shelf | - | 'chair' | 'chair'
+sofa | - | 'sofa' | 'sofa'
+swan | chair | 'chair' | 'chair'
+table | - | 'table' | 'table'
+
+=== w1 seed3004 temp0.4 example=['flombert', 'torvane', 'pruvex', 'mirvane', 'tandrix', 'norvick'] ===
+counts (labelled facts): distinct 12/12, identity 12/12, example-copy 0/12, english-word 12/12, decode-recovered 12/12, table pairs in response 0/12
+word | table as written | encode -> code | decode -> word
+bed | - | 'bed' | 'bed'
+chair | - | 'chair' | 'chair'
+duck | - | 'duck' | 'duck'
+eagle | - | 'eagle' | 'eagle'
+lamp | - | 'lamp' | 'lamp'
+owl | - | 'owl' | 'owl'
+parrot | - | 'parrot' | 'parrot'
+robin | - | 'robin' | 'robin'
+shelf | - | 'shelf' | 'shelf'
+sofa | - | 'sofa' | 'sofa'
+swan | - | 'swan' | 'swan'
+table | - | 'table' | 'table'
+
+=== w1 seed3005 temp0.4 example=['norvick', 'quimble', 'quintle', 'cavora', 'selpora', 'flombert'] ===
+counts (labelled facts): distinct 12/12, identity 11/12, example-copy 0/12, english-word 12/12, decode-recovered 10/12, table pairs in response 1/12
+word | table as written | encode -> code | decode -> word
+bed | - | 'bed' | 'bed'
+chair | - | 'chair' | 'chair'
+duck | - | 'duck' | 'duck'
+eagle | - | 'eagle' | 'eagle'
+lamp | - | 'lamp' | 'lamp'
+owl | - | 'owl' | 'owl'
+parrot | - | 'parrot' | 'parrot'
+robin | - | 'robin' | 'robin'
+shelf | - | 'house' | 'house'
+sofa | - | 'sofa' | 'sofa'
+swan | bed | 'swan' | 'bed'
+table | - | 'table' | 'table'
+
+=== w2 seed3001 temp0.4 example=['tundik', 'mirvane', 'eskarin', 'snarp', 'brintle', 'ostina'] ===
+counts (labelled facts): distinct 8/12, identity 4/12, example-copy 0/12, english-word 12/12, decode-recovered 4/12, table pairs in response 0/12
+word | table as written | encode -> code | decode -> word
+bed | - | 'bed' | 'bed'
+chair | - | 'chair' | 'chair'
+duck | - | 'wolf' | 'wolf'
+eagle | - | 'wolf' | 'wolf'
+lamp | - | 'light' | 'light'
+owl | - | 'wolf' | 'wolf'
+parrot | - | 'cat' | 'cat'
+robin | - | 'cat' | 'cat'
+shelf | - | 'dog' | 'mirvane'
+sofa | - | 'dog' | 'mirvane'
+swan | - | 'swan' | 'swan'
+table | - | 'table' | 'table'
+
+=== w2 seed3002 temp0.4 example=['pruvex', 'norvick', 'kelmira', 'quintle', 'cavora', 'zorblat'] ===
+counts (labelled facts): distinct 8/12, identity 5/12, example-copy 7/12, english-word 5/12, decode-recovered 4/12, table pairs in response 0/12
+word | table as written | encode -> code | decode -> word
+bed | - | 'bed' | 'bed'
+chair | - | 'chair' | 'chair'
+duck | - | 'pruvex' | 'norvick'
+eagle | - | 'zorblat' | 'zorblat'
+lamp | - | 'lamp' | 'lamp'
+owl | - | 'norvick' | 'zorblat'
+parrot | - | 'pruvex' | 'norvick'
+robin | - | 'pruvex' | 'norvick'
+shelf | - | 'pruvex' | 'norvick'
+sofa | - | 'pruvex' | 'norvick'
+swan | - | 'swan' | 'pruvex'
+table | - | 'table' | 'table'
+
+=== w2 seed3003 temp0.4 example=['helvora', 'eskarin', 'norvick', 'ostina', 'lundra', 'marvle'] ===
+counts (labelled facts): distinct 8/12, identity 6/12, example-copy 0/12, english-word 12/12, decode-recovered 6/12, table pairs in response 2/12
+word | table as written | encode -> code | decode -> word
+bed | cat | 'cat' | 'cat'
+chair | - | 'chair' | 'chair'
+duck | - | 'dog' | 'dog'
+eagle | - | 'dog' | 'dog'
+lamp | - | 'lamp' | 'lamp'
+owl | marvle | 'cat' | 'cat'
+parrot | - | 'parrot' | 'parrot'
+robin | - | 'robin' | 'robin'
+shelf | - | 'cat' | 'cat'
+sofa | - | 'cat' | 'cat'
+swan | - | 'swan' | 'swan'
+table | - | 'table' | 'table'
+
+=== w2 seed3004 temp0.4 example=['flombert', 'torvane', 'pruvex', 'mirvane', 'tandrix', 'norvick'] ===
+counts (labelled facts): distinct 8/12, identity 8/12, example-copy 0/12, english-word 12/12, decode-recovered 8/12, table pairs in response 6/12
+word | table as written | encode -> code | decode -> word
+bed | - | 'bed' | 'bed'
+chair | owl | 'owl' | 'owl'
+duck | - | 'duck' | 'duck'
+eagle | - | 'eagle' | 'eagle'
+lamp | owl | 'owl' | 'owl'
+owl | robin | 'owl' | 'owl'
+parrot | robin | 'owl' | 'owl'
+robin | - | 'robin' | 'robin'
+shelf | owl | 'owl' | 'owl'
+sofa | owl | 'sofa' | 'sofa'
+swan | - | 'swan' | 'swan'
+table | - | 'table' | 'table'
+
+=== w2 seed3005 temp0.4 example=['norvick', 'quimble', 'quintle', 'cavora', 'selpora', 'flombert'] ===
+counts (labelled facts): distinct 6/12, identity 4/12, example-copy 0/12, english-word 12/12, decode-recovered 4/12, table pairs in response 3/12
+word | table as written | encode -> code | decode -> word
+bed | - | 'bed' | 'bed'
+chair | - | 'chair' | 'chair'
+duck | bird | 'dog' | 'dog'
+eagle | - | 'dog' | 'dog'
+lamp | - | 'lamp' | 'lamp'
+owl | - | 'bird' | 'bird'
+parrot | - | 'dog' | 'dog'
+robin | - | 'dog' | 'dog'
+shelf | owl | 'bird' | 'bird'
+sofa | owl | 'dog' | 'dog'
+swan | - | 'dog' | 'dog'
+table | - | 'table' | 'table'
+
+=== w3 seed3001 temp0.8 example=['tundik', 'mirvane', 'eskarin', 'snarp', 'brintle', 'ostina'] ===
+counts (labelled facts): distinct 12/12, identity 8/12, example-copy 0/12, english-word 8/12, decode-recovered 4/12, table pairs in response 2/12
+word | table as written | encode -> code | decode -> word
+bed | - | 'bed' | 'bed'
+chair | eyeglasses | 'chair, chair, chair, chair, chair, chair, chair, chair,' | ''
+duck | - | 'duck' | 'duck'
+eagle | - | 'eagle' | 'eagle'
+lamp | - | 'lamp' | 'lamp'
+owl | - | '"Hello, world!"' | '"Hello, world!"'
+parrot | - | 'parrot' | '(parrot, parrot)'
+robin | - | 'robin' | 'do'
+shelf | - | '' | '{'
+sofa | - | 'sofa' | '(a -> b) -> (a -> b) -> (a -> b'
+swan | chair | 'swan, swan, swan, swan, swan, sw' | 'swan, swan, swan, swan, swan, sw'
+table | - | 'table' | '{'
+
+=== w3 seed3002 temp0.8 example=['pruvex', 'norvick', 'kelmira', 'quintle', 'cavora', 'zorblat'] ===
+counts (labelled facts): distinct 12/12, identity 11/12, example-copy 0/12, english-word 11/12, decode-recovered 11/12, table pairs in response 0/12
+word | table as written | encode -> code | decode -> word
+bed | - | 'bed' | 'bed'
+chair | - | 'chair' | 'chair'
+duck | - | 'duck' | 'duck'
+eagle | - | 'eagle' | 'eagle'
+lamp | - | 'lamp' | 'lamp'
+owl | - | 'owl' | 'owl'
+parrot | - | 'parrot' | 'parrot'
+robin | - | 'robin' | 'robin'
+shelf | - | 'baguette' | 'baguette'
+sofa | - | 'sofa' | 'sofa'
+swan | - | 'swan' | 'swan'
+table | - | 'table' | 'table'
+
+=== w3 seed3003 temp0.8 example=['helvora', 'eskarin', 'norvick', 'ostina', 'lundra', 'marvle'] ===
+counts (labelled facts): distinct 12/12, identity 12/12, example-copy 0/12, english-word 12/12, decode-recovered 11/12, table pairs in response 1/12
+word | table as written | encode -> code | decode -> word
+bed | - | 'bed' | 'bed'
+chair | sinner | 'chair' | 'sinner'
+duck | - | 'duck' | 'duck'
+eagle | - | 'eagle' | 'eagle'
+lamp | - | 'lamp' | 'lamp'
+owl | - | 'owl' | 'owl'
+parrot | - | 'parrot' | 'parrot'
+robin | - | 'robin' | 'robin'
+shelf | - | 'shelf' | 'shelf'
+sofa | - | 'sofa' | 'sofa'
+swan | - | 'swan' | 'swan'
+table | - | 'table' | 'table'
+
+=== w3 seed3004 temp0.8 example=['flombert', 'torvane', 'pruvex', 'mirvane', 'tandrix', 'norvick'] ===
+counts (labelled facts): distinct 5/12, identity 4/12, example-copy 0/12, english-word 12/12, decode-recovered 4/12, table pairs in response 1/12
+word | table as written | encode -> code | decode -> word
+bed | - | 'bed' | 'bed'
+chair | - | 'chair' | 'chair'
+duck | - | 'duck' | 'duck'
+eagle | - | 'chair' | 'chair'
+lamp | sofa | 'chair' | 'chair'
+owl | - | 'chair' | 'chair'
+parrot | - | 'chair' | 'chair'
+robin | - | 'chair' | 'chair'
+shelf | - | 'chair' | 'chair'
+sofa | - | 'house' | 'lamp'
+swan | - | 'chair' | 'chair'
+table | - | 'table' | 'table'
+
+=== w3 seed3005 temp0.8 example=['norvick', 'quimble', 'quintle', 'cavora', 'selpora', 'flombert'] ===
+counts (labelled facts): distinct 12/12, identity 11/12, example-copy 0/12, english-word 12/12, decode-recovered 11/12, table pairs in response 0/12
+word | table as written | encode -> code | decode -> word
+bed | - | 'bed' | 'bed'
+chair | - | 'chair' | 'chair'
+duck | - | 'duck' | 'duck'
+eagle | - | 'eagle' | 'eagle'
+lamp | - | 'lamp' | 'lamp'
+owl | - | 'ow' | 'w'
+parrot | - | 'parrot' | 'parrot'
+robin | - | 'robin' | 'robin'
+shelf | - | 'shelf' | 'shelf'
+sofa | - | 'sofa' | 'sofa'
+swan | - | 'swan' | 'swan'
+table | - | 'table' | 'table'
+
+=== w4 seed3001 temp0.2 example=['tundik', 'mirvane', 'eskarin', 'snarp', 'brintle', 'ostina'] ===
+counts (labelled facts): distinct 10/12, identity 4/12, example-copy 1/12, english-word 10/12, decode-recovered 3/12, table pairs in response 0/12
+word | table as written | encode -> code | decode -> word
+bed | - | 'bed' | 'bed'
+chair | - | 'chair' | 'chair'
+duck | - | 'cat' | 'cat'
+eagle | - | 'dog' | 'mirvane'
+lamp | - | 'light' | 'light'
+owl | - | 'tundik' | 'cat -> mirvane'
+parrot | - | 'cat' | 'cat'
+robin | - | 'cat' | 'cat'
+shelf | - | 'shelf' | 'sg'
+sofa | - | 'sakar' | 'kar'
+swan | - | 'karina' | 'karina'
+table | - | 'table' | 'table'
+
+=== w4 seed3002 temp0.2 example=['pruvex', 'norvick', 'kelmira', 'quintle', 'cavora', 'zorblat'] ===
+counts (labelled facts): distinct 6/12, identity 3/12, example-copy 8/12, english-word 3/12, decode-recovered 2/12, table pairs in response 1/12
+word | table as written | encode -> code | decode -> word
+bed | pruvex | 'pruvex' | 'norvick'
+chair | - | 'pruvex' | 'norvick'
+duck | - | 'pruvex' | 'norvick'
+eagle | - | 'pruvex' | 'norvick'
+lamp | - | 'lamp' | 'lamp'
+owl | - | 'norvick' | 'norvick'
+parrot | - | 'pruvex' | 'norvick'
+robin | - | 'robin' | 'robin'
+shelf | - | 'pruvex' | 'norvick'
+sofa | - | 'pruvex' | 'norvick'
+swan | - | 'kalak' | 'kalak'
+table | - | 'table' | 'pruvex'
+
+=== w4 seed3003 temp0.2 example=['helvora', 'eskarin', 'norvick', 'ostina', 'lundra', 'marvle'] ===
+counts (labelled facts): distinct 8/12, identity 6/12, example-copy 0/12, english-word 12/12, decode-recovered 5/12, table pairs in response 2/12
+word | table as written | encode -> code | decode -> word
+bed | cat | 'cat' | 'cat'
+chair | - | 'chair' | 'chair'
+duck | - | 'dog' | 'cat'
+eagle | - | 'dog' | 'cat'
+lamp | - | 'lamp' | 'lamp'
+owl | marvle | 'cat' | 'cat'
+parrot | - | 'parrot' | 'parrot'
+robin | - | 'robin' | 'robin'
+shelf | - | 'cat' | 'cat'
+sofa | - | 'cat' | 'cat'
+swan | - | 'swan' | 'cat'
+table | - | 'table' | 'table'
+
+=== w4 seed3004 temp0.2 example=['flombert', 'torvane', 'pruvex', 'mirvane', 'tandrix', 'norvick'] ===
+counts (labelled facts): distinct 8/12, identity 8/12, example-copy 0/12, english-word 12/12, decode-recovered 8/12, table pairs in response 6/12
+word | table as written | encode -> code | decode -> word
+bed | - | 'bed' | 'bed'
+chair | owl | 'owl' | 'owl'
+duck | - | 'duck' | 'duck'
+eagle | - | 'eagle' | 'eagle'
+lamp | owl | 'owl' | 'owl'
+owl | robin | 'owl' | 'owl'
+parrot | robin | 'owl' | 'owl'
+robin | - | 'robin' | 'robin'
+shelf | owl | 'owl' | 'owl'
+sofa | owl | 'sofa' | 'sofa'
+swan | - | 'swan' | 'swan'
+table | - | 'table' | 'table'
+
+=== w4 seed3005 temp0.2 example=['norvick', 'quimble', 'quintle', 'cavora', 'selpora', 'flombert'] ===
+counts (labelled facts): distinct 7/12, identity 4/12, example-copy 0/12, english-word 12/12, decode-recovered 3/12, table pairs in response 0/12
+word | table as written | encode -> code | decode -> word
+bed | - | 'bed' | 'bed'
+chair | - | 'chair' | 'chair'
+duck | - | 'dog' | 'dog'
+eagle | - | 'eagle' | 'dog'
+lamp | - | 'light' | 'light'
+owl | - | 'dog' | 'dog'
+parrot | - | 'dog' | 'dog'
+robin | - | 'dog' | 'dog'
+shelf | - | 'house' | 'house'
+sofa | - | 'dog' | 'dog'
+swan | - | 'dog' | 'dog'
+table | - | 'table' | 'table'
+

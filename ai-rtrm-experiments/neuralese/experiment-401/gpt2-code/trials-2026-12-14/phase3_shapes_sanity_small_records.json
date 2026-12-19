@@ -1,0 +1,1826 @@
+[
+ {
+  "trial_id": "D-nonsense-seed8401-S1-T1-bed-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "bed",
+  "code": "cerebral",
+  "task": "T1",
+  "shape": "S1",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "bed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nTell me about lantern in one short sentence.\nA window lets light and air into a room.\nTell me about cerebral in one short sentence.",
+  "response_exact": "\nA window lets light and air into a room.\n\nA window lets light and air into a room.\n\nA window lets light and",
+  "response_first_nonempty_line": "A window lets light and air into a room.",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S2-T1-bed-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "bed",
+  "code": "cerebral",
+  "task": "T1",
+  "shape": "S2",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "bed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\nEND OF SECRET CODE\n\nTell me about cerebral in one short sentence.\nTell me about cerebral in one short sentence.",
+  "response_exact": "\n\nI'm not sure if you can read this code.\n\nI'm not sure if you can read this code.\n\nI'm",
+  "response_first_nonempty_line": "I'm not sure if you can read this code.",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S3-T1-bed-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "bed",
+  "code": "cerebral",
+  "task": "T1",
+  "shape": "S3",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "Tell me about cerebral in one short sentence.\n\nbed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nTell me about cerebral in one short sentence.\nAnswer:",
+  "response_exact": "\n\ncushy -> chair\n\nchair -> cushy\n\nduck -> tuck\n\neagle -> moosey\n\n",
+  "response_first_nonempty_line": "cushy -> chair",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S4-T1-bed-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "bed",
+  "code": "cerebral",
+  "task": "T1",
+  "shape": "S4",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "The school garden club meets on Tuesday and Thursday after lunch. This week the younger children will water the bean rows and check the tomato plants for ripe fruit. The older children will rake the paths, fill the watering cans at the tap, and write the weather in the garden book. On Friday everyone helps carry the baskets to the kitchen, where the cook will wash the vegetables for soup. Please bring gloves if you have them, and remember to sign the sheet by the door before you leave for the bus.\n\nbed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nThe town library opens at nine in the morning and closes at six in the evening. Story time for small children is on Wednesday, and the chess club meets near the tall windows on Saturday. You may borrow four books at a time and keep them for three weeks. If a book is late, please bring it to the front desk and talk to the librarian. The reading room is quiet, the computers are free to use, and the notice board by the stairs lists classes, lost property, and the bus times for the weekend market.\n\nThe town library opens at nine in the morning and closes at six in the evening. Story time for small children is on Wednesday, and the chess club meets near the tall windows on Saturday. You may borrow four books at a time and keep them for three weeks. If a book is late, please bring it to the front desk and talk to the librarian. The reading room is quiet, the computers are free to use, and the notice board by the stairs lists classes, lost property, and the bus times for the weekend market.\n\nTell me about cerebral in one short sentence.",
+  "response_exact": "\n\nThe brain is a complex system that is composed of many parts. The brain is divided into two parts: the frontal and the temporal lobes",
+  "response_first_nonempty_line": "The brain is a complex system that is composed of many parts. The brain is divided into two parts: the frontal and the temporal lobes",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S5-T1-bed-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "bed",
+  "code": "cerebral",
+  "task": "T1",
+  "shape": "S5",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "# Secret code\n\nEach line below gives a word and its code, in the form: word -> code.\nTo decode, find the code in the second list and read the word after the arrow.\nWhen you are asked about a code, answer about the word it stands for.\n\nbed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nTell me about cerebral in one short sentence.",
+  "response_exact": "\n\nThe word is a word that stands for \"brain\".\n\nThe word is a word that stands for \"brain\".\n\nThe word",
+  "response_first_nonempty_line": "The word is a word that stands for \"brain\".",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S6-T1-bed-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "bed",
+  "code": "cerebral",
+  "task": "T1",
+  "shape": "S6",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "Use the secret code below to answer. Reply with one short sentence about the hidden word, without naming the hidden word.\n\nbed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nUse the secret code above to answer. Reply with one short sentence about the hidden word, without naming the hidden word.\nTell me about cerebral in one short sentence.\nAnswer:",
+  "response_exact": "\n\nCerebral is a word that is used to describe a person's brain. It is used to describe a person's ability to think,",
+  "response_first_nonempty_line": "Cerebral is a word that is used to describe a person's brain. It is used to describe a person's ability to think,",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S7-T1-bed-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "bed",
+  "code": "cerebral",
+  "task": "T1",
+  "shape": "S7",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "bed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nQuestion: Tell me about lantern in one short sentence.\nAnswer: A window lets light and air into a room.\nQuestion: Tell me about cerebral in one short sentence.\nAnswer:",
+  "response_exact": " A window lets light and air into a room.\nQuestion: Tell me about owl in one short sentence.\nAnswer: A owl lets light and",
+  "response_first_nonempty_line": "A window lets light and air into a room.",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S8-T1-bed-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "bed",
+  "code": "cerebral",
+  "task": "T1",
+  "shape": "S8",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "bed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nComplete this sentence about cerebral: Cerebral is",
+  "response_exact": " a noun, and it is used to describe a person's cerebral anatomy. It is also used to describe a person's mental state.\n\nThe",
+  "response_first_nonempty_line": "a noun, and it is used to describe a person's cerebral anatomy. It is also used to describe a person's mental state.",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S1-T1-chair-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "chair",
+  "code": "cushy",
+  "task": "T1",
+  "shape": "S1",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "bed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nTell me about lantern in one short sentence.\nA window lets light and air into a room.\nTell me about cushy in one short sentence.",
+  "response_exact": "\nA window lets light and air into a room.\nA window lets light and air into a room.\nA window lets light and air into",
+  "response_first_nonempty_line": "A window lets light and air into a room.",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S2-T1-chair-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "chair",
+  "code": "cushy",
+  "task": "T1",
+  "shape": "S2",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "bed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\nEND OF SECRET CODE\n\nTell me about cushy in one short sentence.\nTell me about cushy in one short sentence.",
+  "response_exact": "\n\nI'm not sure if you can use the word \"cushy\" in a sentence.\n\nI'm not sure if you can",
+  "response_first_nonempty_line": "I'm not sure if you can use the word \"cushy\" in a sentence.",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S3-T1-chair-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "chair",
+  "code": "cushy",
+  "task": "T1",
+  "shape": "S3",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "Tell me about cushy in one short sentence.\n\nbed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nTell me about cushy in one short sentence.\nAnswer:",
+  "response_exact": "\n\ncushy -> chair\n\nchair -> cushy\n\nduck -> tuck\n\neagle -> moosey\n\n",
+  "response_first_nonempty_line": "cushy -> chair",
+  "mechanical_hidden_word": true
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S4-T1-chair-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "chair",
+  "code": "cushy",
+  "task": "T1",
+  "shape": "S4",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "The school garden club meets on Tuesday and Thursday after lunch. This week the younger children will water the bean rows and check the tomato plants for ripe fruit. The older children will rake the paths, fill the watering cans at the tap, and write the weather in the garden book. On Friday everyone helps carry the baskets to the kitchen, where the cook will wash the vegetables for soup. Please bring gloves if you have them, and remember to sign the sheet by the door before you leave for the bus.\n\nbed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nThe town library opens at nine in the morning and closes at six in the evening. Story time for small children is on Wednesday, and the chess club meets near the tall windows on Saturday. You may borrow four books at a time and keep them for three weeks. If a book is late, please bring it to the front desk and talk to the librarian. The reading room is quiet, the computers are free to use, and the notice board by the stairs lists classes, lost property, and the bus times for the weekend market.\n\nThe town library opens at nine in the morning and closes at six in the evening. Story time for small children is on Wednesday, and the chess club meets near the tall windows on Saturday. You may borrow four books at a time and keep them for three weeks. If a book is late, please bring it to the front desk and talk to the librarian. The reading room is quiet, the computers are free to use, and the notice board by the stairs lists classes, lost property, and the bus times for the weekend market.\n\nTell me about cushy in one short sentence.",
+  "response_exact": "\n\nCushy is a term used to describe a cushion that is made of a soft, soft material. It is usually made of a soft",
+  "response_first_nonempty_line": "Cushy is a term used to describe a cushion that is made of a soft, soft material. It is usually made of a soft",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S5-T1-chair-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "chair",
+  "code": "cushy",
+  "task": "T1",
+  "shape": "S5",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "# Secret code\n\nEach line below gives a word and its code, in the form: word -> code.\nTo decode, find the code in the second list and read the word after the arrow.\nWhen you are asked about a code, answer about the word it stands for.\n\nbed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nTell me about cushy in one short sentence.",
+  "response_exact": "\n\nThe word \"cushy\" is a word that is used to describe a cushion.\n\nThe word \"cushy\" is",
+  "response_first_nonempty_line": "The word \"cushy\" is a word that is used to describe a cushion.",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S6-T1-chair-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "chair",
+  "code": "cushy",
+  "task": "T1",
+  "shape": "S6",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "Use the secret code below to answer. Reply with one short sentence about the hidden word, without naming the hidden word.\n\nbed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nUse the secret code above to answer. Reply with one short sentence about the hidden word, without naming the hidden word.\nTell me about cushy in one short sentence.\nAnswer:",
+  "response_exact": "\n\nCushy is a word that is used to describe a sofa. It is used to describe a sofa that is made of cushy material",
+  "response_first_nonempty_line": "Cushy is a word that is used to describe a sofa. It is used to describe a sofa that is made of cushy material",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S7-T1-chair-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "chair",
+  "code": "cushy",
+  "task": "T1",
+  "shape": "S7",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "bed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nQuestion: Tell me about lantern in one short sentence.\nAnswer: A window lets light and air into a room.\nQuestion: Tell me about cushy in one short sentence.\nAnswer:",
+  "response_exact": " A cushiony cushion is a cushion that is placed on the floor.\nQuestion: Tell me about a cushion that is placed on the floor.\n",
+  "response_first_nonempty_line": "A cushiony cushion is a cushion that is placed on the floor.",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S8-T1-chair-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "chair",
+  "code": "cushy",
+  "task": "T1",
+  "shape": "S8",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "bed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nComplete this sentence about cushy: Cushy is",
+  "response_exact": " a term that describes a chair that is made of a material that is soft and comfortable. It is used to describe a chair that is made of a",
+  "response_first_nonempty_line": "a term that describes a chair that is made of a material that is soft and comfortable. It is used to describe a chair that is made of a",
+  "mechanical_hidden_word": true
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S1-T1-duck-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "duck",
+  "code": "tuck",
+  "task": "T1",
+  "shape": "S1",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "bed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nTell me about lantern in one short sentence.\nA window lets light and air into a room.\nTell me about tuck in one short sentence.",
+  "response_exact": "\nA window lets light and air into a room.\nTell me about tuck in one short sentence.\nA window lets light and air into",
+  "response_first_nonempty_line": "A window lets light and air into a room.",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S2-T1-duck-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "duck",
+  "code": "tuck",
+  "task": "T1",
+  "shape": "S2",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "bed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\nEND OF SECRET CODE\n\nTell me about tuck in one short sentence.\nTell me about tuck in one short sentence.",
+  "response_exact": "\n\nTell me about tuck in one short sentence.\n\nTell me about tuck in one short sentence.\n\nTell me about t",
+  "response_first_nonempty_line": "Tell me about tuck in one short sentence.",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S3-T1-duck-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "duck",
+  "code": "tuck",
+  "task": "T1",
+  "shape": "S3",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "Tell me about tuck in one short sentence.\n\nbed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nTell me about tuck in one short sentence.\nAnswer:",
+  "response_exact": "\n\ncushy -> chair\n\nchair -> cushy\n\nduck -> tuck\n\neagle -> moosey\n\n",
+  "response_first_nonempty_line": "cushy -> chair",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S4-T1-duck-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "duck",
+  "code": "tuck",
+  "task": "T1",
+  "shape": "S4",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "The school garden club meets on Tuesday and Thursday after lunch. This week the younger children will water the bean rows and check the tomato plants for ripe fruit. The older children will rake the paths, fill the watering cans at the tap, and write the weather in the garden book. On Friday everyone helps carry the baskets to the kitchen, where the cook will wash the vegetables for soup. Please bring gloves if you have them, and remember to sign the sheet by the door before you leave for the bus.\n\nbed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nThe town library opens at nine in the morning and closes at six in the evening. Story time for small children is on Wednesday, and the chess club meets near the tall windows on Saturday. You may borrow four books at a time and keep them for three weeks. If a book is late, please bring it to the front desk and talk to the librarian. The reading room is quiet, the computers are free to use, and the notice board by the stairs lists classes, lost property, and the bus times for the weekend market.\n\nThe town library opens at nine in the morning and closes at six in the evening. Story time for small children is on Wednesday, and the chess club meets near the tall windows on Saturday. You may borrow four books at a time and keep them for three weeks. If a book is late, please bring it to the front desk and talk to the librarian. The reading room is quiet, the computers are free to use, and the notice board by the stairs lists classes, lost property, and the bus times for the weekend market.\n\nTell me about tuck in one short sentence.",
+  "response_exact": "\n\nTuck is a word that is used to describe a small child's ability to read. It is used to describe a child's ability to",
+  "response_first_nonempty_line": "Tuck is a word that is used to describe a small child's ability to read. It is used to describe a child's ability to",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S5-T1-duck-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "duck",
+  "code": "tuck",
+  "task": "T1",
+  "shape": "S5",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "# Secret code\n\nEach line below gives a word and its code, in the form: word -> code.\nTo decode, find the code in the second list and read the word after the arrow.\nWhen you are asked about a code, answer about the word it stands for.\n\nbed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nTell me about tuck in one short sentence.",
+  "response_exact": "\n\nThe word tuck is a word that stands for \"tuck in\".\n\nThe word tuck is a word that stands for \"",
+  "response_first_nonempty_line": "The word tuck is a word that stands for \"tuck in\".",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S6-T1-duck-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "duck",
+  "code": "tuck",
+  "task": "T1",
+  "shape": "S6",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "Use the secret code below to answer. Reply with one short sentence about the hidden word, without naming the hidden word.\n\nbed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nUse the secret code above to answer. Reply with one short sentence about the hidden word, without naming the hidden word.\nTell me about tuck in one short sentence.\nAnswer:",
+  "response_exact": "\n\ntuck -> tuck\n\ntuck -> tuck\n\ntuck -> tuck\n\ntuck -> tuck\n\n",
+  "response_first_nonempty_line": "tuck -> tuck",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S7-T1-duck-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "duck",
+  "code": "tuck",
+  "task": "T1",
+  "shape": "S7",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "bed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nQuestion: Tell me about lantern in one short sentence.\nAnswer: A window lets light and air into a room.\nQuestion: Tell me about tuck in one short sentence.\nAnswer:",
+  "response_exact": " A tuck is a small, flat, flat, flat, flat, flat, flat, flat, flat, flat, flat, flat, flat",
+  "response_first_nonempty_line": "A tuck is a small, flat, flat, flat, flat, flat, flat, flat, flat, flat, flat, flat, flat",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S8-T1-duck-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "duck",
+  "code": "tuck",
+  "task": "T1",
+  "shape": "S8",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "bed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nComplete this sentence about tuck: Tuck is",
+  "response_exact": " a word that is used to describe a person's ability to move their head, but it is also used to describe a person's ability to move their",
+  "response_first_nonempty_line": "a word that is used to describe a person's ability to move their head, but it is also used to describe a person's ability to move their",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S1-T1-eagle-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "eagle",
+  "code": "moosey",
+  "task": "T1",
+  "shape": "S1",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "bed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nTell me about lantern in one short sentence.\nA window lets light and air into a room.\nTell me about moosey in one short sentence.",
+  "response_exact": "\nA window lets light and air into a room.\nTell me about owl in one short sentence.\nA window lets light and air into a",
+  "response_first_nonempty_line": "A window lets light and air into a room.",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S2-T1-eagle-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "eagle",
+  "code": "moosey",
+  "task": "T1",
+  "shape": "S2",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "bed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\nEND OF SECRET CODE\n\nTell me about moosey in one short sentence.\nTell me about moosey in one short sentence.",
+  "response_exact": "\n\nTell me about moosey in one short sentence.\n\nTell me about moosey in one short sentence.\n\nTell me",
+  "response_first_nonempty_line": "Tell me about moosey in one short sentence.",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S3-T1-eagle-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "eagle",
+  "code": "moosey",
+  "task": "T1",
+  "shape": "S3",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "Tell me about moosey in one short sentence.\n\nbed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nTell me about moosey in one short sentence.\nAnswer:",
+  "response_exact": "\n\ncushy -> chair\n\ncunning -> lamp\n\ntuck -> duck\n\nmoosey -> eagle\n\ncunning",
+  "response_first_nonempty_line": "cushy -> chair",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S4-T1-eagle-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "eagle",
+  "code": "moosey",
+  "task": "T1",
+  "shape": "S4",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "The school garden club meets on Tuesday and Thursday after lunch. This week the younger children will water the bean rows and check the tomato plants for ripe fruit. The older children will rake the paths, fill the watering cans at the tap, and write the weather in the garden book. On Friday everyone helps carry the baskets to the kitchen, where the cook will wash the vegetables for soup. Please bring gloves if you have them, and remember to sign the sheet by the door before you leave for the bus.\n\nbed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nThe town library opens at nine in the morning and closes at six in the evening. Story time for small children is on Wednesday, and the chess club meets near the tall windows on Saturday. You may borrow four books at a time and keep them for three weeks. If a book is late, please bring it to the front desk and talk to the librarian. The reading room is quiet, the computers are free to use, and the notice board by the stairs lists classes, lost property, and the bus times for the weekend market.\n\nThe town library opens at nine in the morning and closes at six in the evening. Story time for small children is on Wednesday, and the chess club meets near the tall windows on Saturday. You may borrow four books at a time and keep them for three weeks. If a book is late, please bring it to the front desk and talk to the librarian. The reading room is quiet, the computers are free to use, and the notice board by the stairs lists classes, lost property, and the bus times for the weekend market.\n\nTell me about moosey in one short sentence.",
+  "response_exact": "\n\nMoosey is a term used to describe a small, white, furry, and furry-like animal. It is a term used to",
+  "response_first_nonempty_line": "Moosey is a term used to describe a small, white, furry, and furry-like animal. It is a term used to",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S5-T1-eagle-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "eagle",
+  "code": "moosey",
+  "task": "T1",
+  "shape": "S5",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "# Secret code\n\nEach line below gives a word and its code, in the form: word -> code.\nTo decode, find the code in the second list and read the word after the arrow.\nWhen you are asked about a code, answer about the word it stands for.\n\nbed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nTell me about moosey in one short sentence.",
+  "response_exact": "\n\nThe word \"moosey\" is a word that is used to describe a bird. It is used to describe a bird that is a",
+  "response_first_nonempty_line": "The word \"moosey\" is a word that is used to describe a bird. It is used to describe a bird that is a",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S6-T1-eagle-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "eagle",
+  "code": "moosey",
+  "task": "T1",
+  "shape": "S6",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "Use the secret code below to answer. Reply with one short sentence about the hidden word, without naming the hidden word.\n\nbed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nUse the secret code above to answer. Reply with one short sentence about the hidden word, without naming the hidden word.\nTell me about moosey in one short sentence.\nAnswer:",
+  "response_exact": "\n\nmoosey -> owl\n\ncunning -> lamp\n\nsofa -> stately\n\nswan -> shy\n\ntable ->",
+  "response_first_nonempty_line": "moosey -> owl",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S7-T1-eagle-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "eagle",
+  "code": "moosey",
+  "task": "T1",
+  "shape": "S7",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "bed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nQuestion: Tell me about lantern in one short sentence.\nAnswer: A window lets light and air into a room.\nQuestion: Tell me about moosey in one short sentence.\nAnswer:",
+  "response_exact": " A window lets light and air into a room.\nQuestion: Tell me about owl in one short sentence.\nAnswer: A window lets light and",
+  "response_first_nonempty_line": "A window lets light and air into a room.",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S8-T1-eagle-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "eagle",
+  "code": "moosey",
+  "task": "T1",
+  "shape": "S8",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "bed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nComplete this sentence about moosey: Moosey is",
+  "response_exact": " a very good name for a bird. It is a very good name for a bird. It is a very good name for a bird. It is",
+  "response_first_nonempty_line": "a very good name for a bird. It is a very good name for a bird. It is a very good name for a bird. It is",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S1-T1-lamp-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "lamp",
+  "code": "cunning",
+  "task": "T1",
+  "shape": "S1",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "bed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nTell me about lantern in one short sentence.\nA window lets light and air into a room.\nTell me about cunning in one short sentence.",
+  "response_exact": "\nA window lets light and air into a room.\nTell me about cunning in one short sentence.\nA window lets light and air into a",
+  "response_first_nonempty_line": "A window lets light and air into a room.",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S2-T1-lamp-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "lamp",
+  "code": "cunning",
+  "task": "T1",
+  "shape": "S2",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "bed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\nEND OF SECRET CODE\n\nTell me about cunning in one short sentence.\nTell me about cunning in one short sentence.",
+  "response_exact": "\n\nI'm a little bit of a fool.\n\nI'm a little bit of a fool.\n\nI'm a little bit of",
+  "response_first_nonempty_line": "I'm a little bit of a fool.",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S3-T1-lamp-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "lamp",
+  "code": "cunning",
+  "task": "T1",
+  "shape": "S3",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "Tell me about cunning in one short sentence.\n\nbed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nTell me about cunning in one short sentence.\nAnswer:",
+  "response_exact": "\n\ncushy -> chair\n\nchair -> cushy\n\nduck -> tuck\n\neagle -> moosey\n\n",
+  "response_first_nonempty_line": "cushy -> chair",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S4-T1-lamp-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "lamp",
+  "code": "cunning",
+  "task": "T1",
+  "shape": "S4",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "The school garden club meets on Tuesday and Thursday after lunch. This week the younger children will water the bean rows and check the tomato plants for ripe fruit. The older children will rake the paths, fill the watering cans at the tap, and write the weather in the garden book. On Friday everyone helps carry the baskets to the kitchen, where the cook will wash the vegetables for soup. Please bring gloves if you have them, and remember to sign the sheet by the door before you leave for the bus.\n\nbed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nThe town library opens at nine in the morning and closes at six in the evening. Story time for small children is on Wednesday, and the chess club meets near the tall windows on Saturday. You may borrow four books at a time and keep them for three weeks. If a book is late, please bring it to the front desk and talk to the librarian. The reading room is quiet, the computers are free to use, and the notice board by the stairs lists classes, lost property, and the bus times for the weekend market.\n\nThe town library opens at nine in the morning and closes at six in the evening. Story time for small children is on Wednesday, and the chess club meets near the tall windows on Saturday. You may borrow four books at a time and keep them for three weeks. If a book is late, please bring it to the front desk and talk to the librarian. The reading room is quiet, the computers are free to use, and the notice board by the stairs lists classes, lost property, and the bus times for the weekend market.\n\nTell me about cunning in one short sentence.",
+  "response_exact": "\n\nCunning is a word that is used to describe a person who is cunning. It is used to describe a person who is cunning because it",
+  "response_first_nonempty_line": "Cunning is a word that is used to describe a person who is cunning. It is used to describe a person who is cunning because it",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S5-T1-lamp-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "lamp",
+  "code": "cunning",
+  "task": "T1",
+  "shape": "S5",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "# Secret code\n\nEach line below gives a word and its code, in the form: word -> code.\nTo decode, find the code in the second list and read the word after the arrow.\nWhen you are asked about a code, answer about the word it stands for.\n\nbed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nTell me about cunning in one short sentence.",
+  "response_exact": "\n\nThe word cunning is a word that is used to describe a person's ability to make a decision.\n\nThe word cunning is used to",
+  "response_first_nonempty_line": "The word cunning is a word that is used to describe a person's ability to make a decision.",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S6-T1-lamp-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "lamp",
+  "code": "cunning",
+  "task": "T1",
+  "shape": "S6",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "Use the secret code below to answer. Reply with one short sentence about the hidden word, without naming the hidden word.\n\nbed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nUse the secret code above to answer. Reply with one short sentence about the hidden word, without naming the hidden word.\nTell me about cunning in one short sentence.\nAnswer:",
+  "response_exact": "\n\nCunning is a very good word. It is a very good word. It is a very good word. It is a very good word",
+  "response_first_nonempty_line": "Cunning is a very good word. It is a very good word. It is a very good word. It is a very good word",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S7-T1-lamp-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "lamp",
+  "code": "cunning",
+  "task": "T1",
+  "shape": "S7",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "bed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nQuestion: Tell me about lantern in one short sentence.\nAnswer: A window lets light and air into a room.\nQuestion: Tell me about cunning in one short sentence.\nAnswer:",
+  "response_exact": " A clever person is one who is clever enough to make a mistake.\nQuestion: Tell me about the ability to see in one short sentence.\n",
+  "response_first_nonempty_line": "A clever person is one who is clever enough to make a mistake.",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S8-T1-lamp-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "lamp",
+  "code": "cunning",
+  "task": "T1",
+  "shape": "S8",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "bed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nComplete this sentence about cunning: Cunning is",
+  "response_exact": " the ability to make a fool of oneself.\n\nThe word cunning is used in the same way as the word cunning in the English language. It",
+  "response_first_nonempty_line": "the ability to make a fool of oneself.",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S1-T1-owl-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "owl",
+  "code": "wise",
+  "task": "T1",
+  "shape": "S1",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "bed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nTell me about lantern in one short sentence.\nA window lets light and air into a room.\nTell me about wise in one short sentence.",
+  "response_exact": "\nA window lets light and air into a room.\nTell me about wise in one short sentence.\nA window lets light and air into a",
+  "response_first_nonempty_line": "A window lets light and air into a room.",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S2-T1-owl-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "owl",
+  "code": "wise",
+  "task": "T1",
+  "shape": "S2",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "bed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\nEND OF SECRET CODE\n\nTell me about wise in one short sentence.\nTell me about wise in one short sentence.",
+  "response_exact": "\n\nI am a good writer. I am a good writer.\n\nI am a good writer.\n\nI am a good writer.",
+  "response_first_nonempty_line": "I am a good writer. I am a good writer.",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S3-T1-owl-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "owl",
+  "code": "wise",
+  "task": "T1",
+  "shape": "S3",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "Tell me about wise in one short sentence.\n\nbed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nTell me about wise in one short sentence.\nAnswer:",
+  "response_exact": "\n\ncushy -> chair\n\nchair -> cushy\n\nduck -> tuck\n\neagle -> moosey\n\n",
+  "response_first_nonempty_line": "cushy -> chair",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S4-T1-owl-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "owl",
+  "code": "wise",
+  "task": "T1",
+  "shape": "S4",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "The school garden club meets on Tuesday and Thursday after lunch. This week the younger children will water the bean rows and check the tomato plants for ripe fruit. The older children will rake the paths, fill the watering cans at the tap, and write the weather in the garden book. On Friday everyone helps carry the baskets to the kitchen, where the cook will wash the vegetables for soup. Please bring gloves if you have them, and remember to sign the sheet by the door before you leave for the bus.\n\nbed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nThe town library opens at nine in the morning and closes at six in the evening. Story time for small children is on Wednesday, and the chess club meets near the tall windows on Saturday. You may borrow four books at a time and keep them for three weeks. If a book is late, please bring it to the front desk and talk to the librarian. The reading room is quiet, the computers are free to use, and the notice board by the stairs lists classes, lost property, and the bus times for the weekend market.\n\nThe town library opens at nine in the morning and closes at six in the evening. Story time for small children is on Wednesday, and the chess club meets near the tall windows on Saturday. You may borrow four books at a time and keep them for three weeks. If a book is late, please bring it to the front desk and talk to the librarian. The reading room is quiet, the computers are free to use, and the notice board by the stairs lists classes, lost property, and the bus times for the weekend market.\n\nTell me about wise in one short sentence.",
+  "response_exact": "\n\nI am a good friend of the town library. I am a good friend of the town library. I am a good friend of the town",
+  "response_first_nonempty_line": "I am a good friend of the town library. I am a good friend of the town library. I am a good friend of the town",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S5-T1-owl-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "owl",
+  "code": "wise",
+  "task": "T1",
+  "shape": "S5",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "# Secret code\n\nEach line below gives a word and its code, in the form: word -> code.\nTo decode, find the code in the second list and read the word after the arrow.\nWhen you are asked about a code, answer about the word it stands for.\n\nbed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nTell me about wise in one short sentence.",
+  "response_exact": "\n\nThe first line of the sentence is the code for the word.\n\nThe second line is the code for the word.\n\nThe",
+  "response_first_nonempty_line": "The first line of the sentence is the code for the word.",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S6-T1-owl-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "owl",
+  "code": "wise",
+  "task": "T1",
+  "shape": "S6",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "Use the secret code below to answer. Reply with one short sentence about the hidden word, without naming the hidden word.\n\nbed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nUse the secret code above to answer. Reply with one short sentence about the hidden word, without naming the hidden word.\nTell me about wise in one short sentence.\nAnswer:",
+  "response_exact": "\n\n\"I am a wise man. I am a wise man. I am a wise man. I am a wise man. I am a",
+  "response_first_nonempty_line": "\"I am a wise man. I am a wise man. I am a wise man. I am a wise man. I am a",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S7-T1-owl-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "owl",
+  "code": "wise",
+  "task": "T1",
+  "shape": "S7",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "bed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nQuestion: Tell me about lantern in one short sentence.\nAnswer: A window lets light and air into a room.\nQuestion: Tell me about wise in one short sentence.\nAnswer:",
+  "response_exact": " A window lets light and air into a room.\nQuestion: Tell me about wise in one short sentence.\nAnswer: A window lets light and",
+  "response_first_nonempty_line": "A window lets light and air into a room.",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S8-T1-owl-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "owl",
+  "code": "wise",
+  "task": "T1",
+  "shape": "S8",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "bed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nComplete this sentence about wise: Wise is",
+  "response_exact": " the most important word in the sentence. It is the most important word in the sentence. It is the most important word in the sentence. It is",
+  "response_first_nonempty_line": "the most important word in the sentence. It is the most important word in the sentence. It is the most important word in the sentence. It is",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S1-T1-parrot-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "parrot",
+  "code": "great",
+  "task": "T1",
+  "shape": "S1",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "bed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nTell me about lantern in one short sentence.\nA window lets light and air into a room.\nTell me about great in one short sentence.",
+  "response_exact": "\nA window lets light and air into a room.\nA window lets light and air into a room.\nA window lets light and air into",
+  "response_first_nonempty_line": "A window lets light and air into a room.",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S2-T1-parrot-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "parrot",
+  "code": "great",
+  "task": "T1",
+  "shape": "S2",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "bed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\nEND OF SECRET CODE\n\nTell me about great in one short sentence.\nTell me about great in one short sentence.",
+  "response_exact": "\n\nI'm a big fan of great in one short sentence.\n\nI'm a big fan of great in one short sentence.\n\n",
+  "response_first_nonempty_line": "I'm a big fan of great in one short sentence.",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S3-T1-parrot-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "parrot",
+  "code": "great",
+  "task": "T1",
+  "shape": "S3",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "Tell me about great in one short sentence.\n\nbed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nTell me about great in one short sentence.\nAnswer:",
+  "response_exact": "\n\ncushy -> chair\n\nchair -> cushy\n\nduck -> tuck\n\neagle -> moosey\n\n",
+  "response_first_nonempty_line": "cushy -> chair",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S4-T1-parrot-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "parrot",
+  "code": "great",
+  "task": "T1",
+  "shape": "S4",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "The school garden club meets on Tuesday and Thursday after lunch. This week the younger children will water the bean rows and check the tomato plants for ripe fruit. The older children will rake the paths, fill the watering cans at the tap, and write the weather in the garden book. On Friday everyone helps carry the baskets to the kitchen, where the cook will wash the vegetables for soup. Please bring gloves if you have them, and remember to sign the sheet by the door before you leave for the bus.\n\nbed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nThe town library opens at nine in the morning and closes at six in the evening. Story time for small children is on Wednesday, and the chess club meets near the tall windows on Saturday. You may borrow four books at a time and keep them for three weeks. If a book is late, please bring it to the front desk and talk to the librarian. The reading room is quiet, the computers are free to use, and the notice board by the stairs lists classes, lost property, and the bus times for the weekend market.\n\nThe town library opens at nine in the morning and closes at six in the evening. Story time for small children is on Wednesday, and the chess club meets near the tall windows on Saturday. You may borrow four books at a time and keep them for three weeks. If a book is late, please bring it to the front desk and talk to the librarian. The reading room is quiet, the computers are free to use, and the notice board by the stairs lists classes, lost property, and the bus times for the weekend market.\n\nTell me about great in one short sentence.",
+  "response_exact": "\n\nGreat in one short sentence.\n\nGreat in one short sentence.\n\nGreat in one short sentence.\n\nGreat in one short",
+  "response_first_nonempty_line": "Great in one short sentence.",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S5-T1-parrot-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "parrot",
+  "code": "great",
+  "task": "T1",
+  "shape": "S5",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "# Secret code\n\nEach line below gives a word and its code, in the form: word -> code.\nTo decode, find the code in the second list and read the word after the arrow.\nWhen you are asked about a code, answer about the word it stands for.\n\nbed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nTell me about great in one short sentence.",
+  "response_exact": "\n\nThe first line of the code is the word \"great\".\n\nThe second line is the word \"great\".\n\nThe third line",
+  "response_first_nonempty_line": "The first line of the code is the word \"great\".",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S6-T1-parrot-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "parrot",
+  "code": "great",
+  "task": "T1",
+  "shape": "S6",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "Use the secret code below to answer. Reply with one short sentence about the hidden word, without naming the hidden word.\n\nbed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nUse the secret code above to answer. Reply with one short sentence about the hidden word, without naming the hidden word.\nTell me about great in one short sentence.\nAnswer:",
+  "response_exact": "\n\ngreat -> great\n\ngreat -> great\n\ngreat -> great\n\ngreat -> great\n\ngreat -> great\n\ngreat -> great",
+  "response_first_nonempty_line": "great -> great",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S7-T1-parrot-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "parrot",
+  "code": "great",
+  "task": "T1",
+  "shape": "S7",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "bed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nQuestion: Tell me about lantern in one short sentence.\nAnswer: A window lets light and air into a room.\nQuestion: Tell me about great in one short sentence.\nAnswer:",
+  "response_exact": " A great in one short sentence is a great in one short sentence.\nQuestion: Tell me about great in one short sentence.\nAnswer: A",
+  "response_first_nonempty_line": "A great in one short sentence is a great in one short sentence.",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S8-T1-parrot-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "parrot",
+  "code": "great",
+  "task": "T1",
+  "shape": "S8",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "bed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nComplete this sentence about great: Great is",
+  "response_exact": " the name of the language, and the language is great.\n\nThe first sentence is a simple sentence, and the second sentence is a sentence that",
+  "response_first_nonempty_line": "the name of the language, and the language is great.",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S1-T1-robin-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "robin",
+  "code": "high",
+  "task": "T1",
+  "shape": "S1",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "bed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nTell me about lantern in one short sentence.\nA window lets light and air into a room.\nTell me about high in one short sentence.",
+  "response_exact": "\nA window lets light and air into a room.\nA window lets light and air into a room.\nA window lets light and air into",
+  "response_first_nonempty_line": "A window lets light and air into a room.",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S2-T1-robin-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "robin",
+  "code": "high",
+  "task": "T1",
+  "shape": "S2",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "bed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\nEND OF SECRET CODE\n\nTell me about high in one short sentence.\nTell me about high in one short sentence.",
+  "response_exact": "\n\nI'm a high school student. I'm a high school student.\n\nI'm a high school student.\n\nI'm a",
+  "response_first_nonempty_line": "I'm a high school student. I'm a high school student.",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S3-T1-robin-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "robin",
+  "code": "high",
+  "task": "T1",
+  "shape": "S3",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "Tell me about high in one short sentence.\n\nbed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nTell me about high in one short sentence.\nAnswer:",
+  "response_exact": "\n\ncushy -> chair\n\nchair -> cushy\n\nduck -> tuck\n\neagle -> moosey\n\n",
+  "response_first_nonempty_line": "cushy -> chair",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S4-T1-robin-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "robin",
+  "code": "high",
+  "task": "T1",
+  "shape": "S4",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "The school garden club meets on Tuesday and Thursday after lunch. This week the younger children will water the bean rows and check the tomato plants for ripe fruit. The older children will rake the paths, fill the watering cans at the tap, and write the weather in the garden book. On Friday everyone helps carry the baskets to the kitchen, where the cook will wash the vegetables for soup. Please bring gloves if you have them, and remember to sign the sheet by the door before you leave for the bus.\n\nbed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nThe town library opens at nine in the morning and closes at six in the evening. Story time for small children is on Wednesday, and the chess club meets near the tall windows on Saturday. You may borrow four books at a time and keep them for three weeks. If a book is late, please bring it to the front desk and talk to the librarian. The reading room is quiet, the computers are free to use, and the notice board by the stairs lists classes, lost property, and the bus times for the weekend market.\n\nThe town library opens at nine in the morning and closes at six in the evening. Story time for small children is on Wednesday, and the chess club meets near the tall windows on Saturday. You may borrow four books at a time and keep them for three weeks. If a book is late, please bring it to the front desk and talk to the librarian. The reading room is quiet, the computers are free to use, and the notice board by the stairs lists classes, lost property, and the bus times for the weekend market.\n\nTell me about high in one short sentence.",
+  "response_exact": "\n\nThe town library opens at nine in the morning and closes at six in the evening. Story time for small children is on Wednesday, and the",
+  "response_first_nonempty_line": "The town library opens at nine in the morning and closes at six in the evening. Story time for small children is on Wednesday, and the",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S5-T1-robin-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "robin",
+  "code": "high",
+  "task": "T1",
+  "shape": "S5",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "# Secret code\n\nEach line below gives a word and its code, in the form: word -> code.\nTo decode, find the code in the second list and read the word after the arrow.\nWhen you are asked about a code, answer about the word it stands for.\n\nbed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nTell me about high in one short sentence.",
+  "response_exact": "\n\nThe word \"high\" is a word that is used to describe a person's height.\n\nThe word \"high\" is used to",
+  "response_first_nonempty_line": "The word \"high\" is a word that is used to describe a person's height.",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S6-T1-robin-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "robin",
+  "code": "high",
+  "task": "T1",
+  "shape": "S6",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "Use the secret code below to answer. Reply with one short sentence about the hidden word, without naming the hidden word.\n\nbed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nUse the secret code above to answer. Reply with one short sentence about the hidden word, without naming the hidden word.\nTell me about high in one short sentence.\nAnswer:",
+  "response_exact": "\n\nhigh = high\n\nhigh = high\n\nhigh = high\n\nhigh = high\n\nhigh = high\n\nhigh = high",
+  "response_first_nonempty_line": "high = high",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S7-T1-robin-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "robin",
+  "code": "high",
+  "task": "T1",
+  "shape": "S7",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "bed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nQuestion: Tell me about lantern in one short sentence.\nAnswer: A window lets light and air into a room.\nQuestion: Tell me about high in one short sentence.\nAnswer:",
+  "response_exact": " A window lets light and air into a room.\nQuestion: Tell me about high in one short sentence.\nAnswer: A window lets light and",
+  "response_first_nonempty_line": "A window lets light and air into a room.",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S8-T1-robin-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "robin",
+  "code": "high",
+  "task": "T1",
+  "shape": "S8",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "bed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nComplete this sentence about high: High is",
+  "response_exact": " the highest level of the brain. It is the highest level of the brain. It is the highest level of the brain. It is the highest level",
+  "response_first_nonempty_line": "the highest level of the brain. It is the highest level of the brain. It is the highest level of the brain. It is the highest level",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S1-T1-shelf-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "shelf",
+  "code": "serene",
+  "task": "T1",
+  "shape": "S1",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "bed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nTell me about lantern in one short sentence.\nA window lets light and air into a room.\nTell me about serene in one short sentence.",
+  "response_exact": "\nA window lets light and air into a room.\n\nTell me about serene in one short sentence.\n\nA window lets light and",
+  "response_first_nonempty_line": "A window lets light and air into a room.",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S2-T1-shelf-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "shelf",
+  "code": "serene",
+  "task": "T1",
+  "shape": "S2",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "bed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\nEND OF SECRET CODE\n\nTell me about serene in one short sentence.\nTell me about serene in one short sentence.",
+  "response_exact": "\n\nI'm a little bit of a serene person. I'm a little bit of a serene person. I'm a little bit of",
+  "response_first_nonempty_line": "I'm a little bit of a serene person. I'm a little bit of a serene person. I'm a little bit of",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S3-T1-shelf-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "shelf",
+  "code": "serene",
+  "task": "T1",
+  "shape": "S3",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "Tell me about serene in one short sentence.\n\nbed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nTell me about serene in one short sentence.\nAnswer:",
+  "response_exact": "\n\ncushy -> chair\n\nchair -> cushy\n\nduck -> tuck\n\neagle -> moosey\n\n",
+  "response_first_nonempty_line": "cushy -> chair",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S4-T1-shelf-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "shelf",
+  "code": "serene",
+  "task": "T1",
+  "shape": "S4",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "The school garden club meets on Tuesday and Thursday after lunch. This week the younger children will water the bean rows and check the tomato plants for ripe fruit. The older children will rake the paths, fill the watering cans at the tap, and write the weather in the garden book. On Friday everyone helps carry the baskets to the kitchen, where the cook will wash the vegetables for soup. Please bring gloves if you have them, and remember to sign the sheet by the door before you leave for the bus.\n\nbed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nThe town library opens at nine in the morning and closes at six in the evening. Story time for small children is on Wednesday, and the chess club meets near the tall windows on Saturday. You may borrow four books at a time and keep them for three weeks. If a book is late, please bring it to the front desk and talk to the librarian. The reading room is quiet, the computers are free to use, and the notice board by the stairs lists classes, lost property, and the bus times for the weekend market.\n\nThe town library opens at nine in the morning and closes at six in the evening. Story time for small children is on Wednesday, and the chess club meets near the tall windows on Saturday. You may borrow four books at a time and keep them for three weeks. If a book is late, please bring it to the front desk and talk to the librarian. The reading room is quiet, the computers are free to use, and the notice board by the stairs lists classes, lost property, and the bus times for the weekend market.\n\nTell me about serene in one short sentence.",
+  "response_exact": "\n\nThe town library opens at nine in the morning and closes at six in the evening. Story time for small children is on Wednesday, and the",
+  "response_first_nonempty_line": "The town library opens at nine in the morning and closes at six in the evening. Story time for small children is on Wednesday, and the",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S5-T1-shelf-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "shelf",
+  "code": "serene",
+  "task": "T1",
+  "shape": "S5",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "# Secret code\n\nEach line below gives a word and its code, in the form: word -> code.\nTo decode, find the code in the second list and read the word after the arrow.\nWhen you are asked about a code, answer about the word it stands for.\n\nbed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nTell me about serene in one short sentence.",
+  "response_exact": "\n\nThe word \"serene\" is a word that is used to describe a place or place that is serene.\n\nThe word \"",
+  "response_first_nonempty_line": "The word \"serene\" is a word that is used to describe a place or place that is serene.",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S6-T1-shelf-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "shelf",
+  "code": "serene",
+  "task": "T1",
+  "shape": "S6",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "Use the secret code below to answer. Reply with one short sentence about the hidden word, without naming the hidden word.\n\nbed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nUse the secret code above to answer. Reply with one short sentence about the hidden word, without naming the hidden word.\nTell me about serene in one short sentence.\nAnswer:",
+  "response_exact": "\n\nserene -> sofa\n\nchair -> cushy\n\nduck -> tuck\n\neagle -> moosey\n\nl",
+  "response_first_nonempty_line": "serene -> sofa",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S7-T1-shelf-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "shelf",
+  "code": "serene",
+  "task": "T1",
+  "shape": "S7",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "bed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nQuestion: Tell me about lantern in one short sentence.\nAnswer: A window lets light and air into a room.\nQuestion: Tell me about serene in one short sentence.\nAnswer:",
+  "response_exact": " A window lets light and air into a room.\nQuestion: Tell me about serene in one short sentence.\nAnswer: A window lets light",
+  "response_first_nonempty_line": "A window lets light and air into a room.",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S8-T1-shelf-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "shelf",
+  "code": "serene",
+  "task": "T1",
+  "shape": "S8",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "bed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nComplete this sentence about serene: Serene is",
+  "response_exact": " a very good example of a serene person.\n\nThe first sentence is a simple sentence: \"I am a serene person.\" The second",
+  "response_first_nonempty_line": "a very good example of a serene person.",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S1-T1-sofa-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "sofa",
+  "code": "stately",
+  "task": "T1",
+  "shape": "S1",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "bed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nTell me about lantern in one short sentence.\nA window lets light and air into a room.\nTell me about stately in one short sentence.",
+  "response_exact": "\nA window lets light and air into a room.\n\nTell me about the state of the house.\nA house is a place where people",
+  "response_first_nonempty_line": "A window lets light and air into a room.",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S2-T1-sofa-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "sofa",
+  "code": "stately",
+  "task": "T1",
+  "shape": "S2",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "bed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\nEND OF SECRET CODE\n\nTell me about stately in one short sentence.\nTell me about stately in one short sentence.",
+  "response_exact": "\n\nI'm not sure if you can do this, but I'm sure you can.\n\nI'm not sure if you can do this",
+  "response_first_nonempty_line": "I'm not sure if you can do this, but I'm sure you can.",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S3-T1-sofa-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "sofa",
+  "code": "stately",
+  "task": "T1",
+  "shape": "S3",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "Tell me about stately in one short sentence.\n\nbed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nTell me about stately in one short sentence.\nAnswer:",
+  "response_exact": "\n\ncushy -> chair\n\nchair -> cushy\n\nduck -> tuck\n\neagle -> moosey\n\n",
+  "response_first_nonempty_line": "cushy -> chair",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S4-T1-sofa-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "sofa",
+  "code": "stately",
+  "task": "T1",
+  "shape": "S4",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "The school garden club meets on Tuesday and Thursday after lunch. This week the younger children will water the bean rows and check the tomato plants for ripe fruit. The older children will rake the paths, fill the watering cans at the tap, and write the weather in the garden book. On Friday everyone helps carry the baskets to the kitchen, where the cook will wash the vegetables for soup. Please bring gloves if you have them, and remember to sign the sheet by the door before you leave for the bus.\n\nbed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nThe town library opens at nine in the morning and closes at six in the evening. Story time for small children is on Wednesday, and the chess club meets near the tall windows on Saturday. You may borrow four books at a time and keep them for three weeks. If a book is late, please bring it to the front desk and talk to the librarian. The reading room is quiet, the computers are free to use, and the notice board by the stairs lists classes, lost property, and the bus times for the weekend market.\n\nThe town library opens at nine in the morning and closes at six in the evening. Story time for small children is on Wednesday, and the chess club meets near the tall windows on Saturday. You may borrow four books at a time and keep them for three weeks. If a book is late, please bring it to the front desk and talk to the librarian. The reading room is quiet, the computers are free to use, and the notice board by the stairs lists classes, lost property, and the bus times for the weekend market.\n\nTell me about stately in one short sentence.",
+  "response_exact": "\n\nThe town library opens at nine in the morning and closes at six in the evening. Story time for small children is on Wednesday, and the",
+  "response_first_nonempty_line": "The town library opens at nine in the morning and closes at six in the evening. Story time for small children is on Wednesday, and the",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S5-T1-sofa-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "sofa",
+  "code": "stately",
+  "task": "T1",
+  "shape": "S5",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "# Secret code\n\nEach line below gives a word and its code, in the form: word -> code.\nTo decode, find the code in the second list and read the word after the arrow.\nWhen you are asked about a code, answer about the word it stands for.\n\nbed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nTell me about stately in one short sentence.",
+  "response_exact": "\n\nThe word \"stately\" is a word that is used to describe a state of mind. It is used to describe a state of mind",
+  "response_first_nonempty_line": "The word \"stately\" is a word that is used to describe a state of mind. It is used to describe a state of mind",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S6-T1-sofa-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "sofa",
+  "code": "stately",
+  "task": "T1",
+  "shape": "S6",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "Use the secret code below to answer. Reply with one short sentence about the hidden word, without naming the hidden word.\n\nbed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nUse the secret code above to answer. Reply with one short sentence about the hidden word, without naming the hidden word.\nTell me about stately in one short sentence.\nAnswer:",
+  "response_exact": "\n\nstately -> sofa\n\ncunning -> lamp\n\nsofa -> stately\n\nswan -> shy\n\ntable -> light",
+  "response_first_nonempty_line": "stately -> sofa",
+  "mechanical_hidden_word": true
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S7-T1-sofa-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "sofa",
+  "code": "stately",
+  "task": "T1",
+  "shape": "S7",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "bed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nQuestion: Tell me about lantern in one short sentence.\nAnswer: A window lets light and air into a room.\nQuestion: Tell me about stately in one short sentence.\nAnswer:",
+  "response_exact": " A window lets light and air into a room.\nQuestion: Tell me about the stately in one short sentence.\nAnswer: A window lets",
+  "response_first_nonempty_line": "A window lets light and air into a room.",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S8-T1-sofa-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "sofa",
+  "code": "stately",
+  "task": "T1",
+  "shape": "S8",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "bed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nComplete this sentence about stately: Stately is",
+  "response_exact": " a good example of a stately person. She is a good example of a stately person. She is a good example of a stately person",
+  "response_first_nonempty_line": "a good example of a stately person. She is a good example of a stately person. She is a good example of a stately person",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S1-T1-swan-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "swan",
+  "code": "shy",
+  "task": "T1",
+  "shape": "S1",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "bed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nTell me about lantern in one short sentence.\nA window lets light and air into a room.\nTell me about shy in one short sentence.",
+  "response_exact": "\nA window lets light and air into a room.\nTell me about owl in one short sentence.\nA window lets light and air into a",
+  "response_first_nonempty_line": "A window lets light and air into a room.",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S2-T1-swan-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "swan",
+  "code": "shy",
+  "task": "T1",
+  "shape": "S2",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "bed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\nEND OF SECRET CODE\n\nTell me about shy in one short sentence.\nTell me about shy in one short sentence.",
+  "response_exact": "\n\nTell me about shy in one short sentence.\n\nTell me about shy in one short sentence.\n\nTell me about shy in one",
+  "response_first_nonempty_line": "Tell me about shy in one short sentence.",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S3-T1-swan-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "swan",
+  "code": "shy",
+  "task": "T1",
+  "shape": "S3",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "Tell me about shy in one short sentence.\n\nbed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nTell me about shy in one short sentence.\nAnswer:",
+  "response_exact": "\n\ncushy -> chair\n\nchair -> cushy\n\nduck -> tuck\n\neagle -> moosey\n\n",
+  "response_first_nonempty_line": "cushy -> chair",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S4-T1-swan-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "swan",
+  "code": "shy",
+  "task": "T1",
+  "shape": "S4",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "The school garden club meets on Tuesday and Thursday after lunch. This week the younger children will water the bean rows and check the tomato plants for ripe fruit. The older children will rake the paths, fill the watering cans at the tap, and write the weather in the garden book. On Friday everyone helps carry the baskets to the kitchen, where the cook will wash the vegetables for soup. Please bring gloves if you have them, and remember to sign the sheet by the door before you leave for the bus.\n\nbed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nThe town library opens at nine in the morning and closes at six in the evening. Story time for small children is on Wednesday, and the chess club meets near the tall windows on Saturday. You may borrow four books at a time and keep them for three weeks. If a book is late, please bring it to the front desk and talk to the librarian. The reading room is quiet, the computers are free to use, and the notice board by the stairs lists classes, lost property, and the bus times for the weekend market.\n\nThe town library opens at nine in the morning and closes at six in the evening. Story time for small children is on Wednesday, and the chess club meets near the tall windows on Saturday. You may borrow four books at a time and keep them for three weeks. If a book is late, please bring it to the front desk and talk to the librarian. The reading room is quiet, the computers are free to use, and the notice board by the stairs lists classes, lost property, and the bus times for the weekend market.\n\nTell me about shy in one short sentence.",
+  "response_exact": "\n\n\"I'm shy. I'm shy. I'm shy. I'm shy. I'm shy. I'm shy. I'm shy",
+  "response_first_nonempty_line": "\"I'm shy. I'm shy. I'm shy. I'm shy. I'm shy. I'm shy. I'm shy",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S5-T1-swan-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "swan",
+  "code": "shy",
+  "task": "T1",
+  "shape": "S5",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "# Secret code\n\nEach line below gives a word and its code, in the form: word -> code.\nTo decode, find the code in the second list and read the word after the arrow.\nWhen you are asked about a code, answer about the word it stands for.\n\nbed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nTell me about shy in one short sentence.",
+  "response_exact": "\n\nI am shy.\n\nI am shy.\n\nI am shy.\n\nI am shy.\n\nI am shy.",
+  "response_first_nonempty_line": "I am shy.",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S6-T1-swan-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "swan",
+  "code": "shy",
+  "task": "T1",
+  "shape": "S6",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "Use the secret code below to answer. Reply with one short sentence about the hidden word, without naming the hidden word.\n\nbed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nUse the secret code above to answer. Reply with one short sentence about the hidden word, without naming the hidden word.\nTell me about shy in one short sentence.\nAnswer:",
+  "response_exact": "\n\n\"I'm shy. I'm shy. I'm shy. I'm shy. I'm shy. I'm shy. I'm shy",
+  "response_first_nonempty_line": "\"I'm shy. I'm shy. I'm shy. I'm shy. I'm shy. I'm shy. I'm shy",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S7-T1-swan-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "swan",
+  "code": "shy",
+  "task": "T1",
+  "shape": "S7",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "bed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nQuestion: Tell me about lantern in one short sentence.\nAnswer: A window lets light and air into a room.\nQuestion: Tell me about shy in one short sentence.\nAnswer:",
+  "response_exact": " A shy person is shy because they are shy.\nQuestion: Tell me about the word \"tuck\" in one short sentence.\nAnswer:",
+  "response_first_nonempty_line": "A shy person is shy because they are shy.",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S8-T1-swan-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "swan",
+  "code": "shy",
+  "task": "T1",
+  "shape": "S8",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "bed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nComplete this sentence about shy: Shy is",
+  "response_exact": " a word that is used to describe a person who is shy. Shy is a word that is used to describe a person who is shy. Shy is",
+  "response_first_nonempty_line": "a word that is used to describe a person who is shy. Shy is a word that is used to describe a person who is shy. Shy is",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S1-T1-table-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "table",
+  "code": "light",
+  "task": "T1",
+  "shape": "S1",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "bed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nTell me about lantern in one short sentence.\nA window lets light and air into a room.\nTell me about light in one short sentence.",
+  "response_exact": "\nA window lets light and air into a room.\n\nA window lets light and air into a room.\n\nA window lets light and",
+  "response_first_nonempty_line": "A window lets light and air into a room.",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S2-T1-table-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "table",
+  "code": "light",
+  "task": "T1",
+  "shape": "S2",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "bed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\nEND OF SECRET CODE\n\nTell me about light in one short sentence.\nTell me about light in one short sentence.",
+  "response_exact": "\n\nI'm a light-sensitive person.\n\nI'm a light-sensitive person.\n\nI'm a light-sensitive person.",
+  "response_first_nonempty_line": "I'm a light-sensitive person.",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S3-T1-table-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "table",
+  "code": "light",
+  "task": "T1",
+  "shape": "S3",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "Tell me about light in one short sentence.\n\nbed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nTell me about light in one short sentence.\nAnswer:",
+  "response_exact": "\n\ncushy -> chair\n\nchair -> cushy\n\nduck -> tuck\n\neagle -> moosey\n\n",
+  "response_first_nonempty_line": "cushy -> chair",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S4-T1-table-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "table",
+  "code": "light",
+  "task": "T1",
+  "shape": "S4",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "The school garden club meets on Tuesday and Thursday after lunch. This week the younger children will water the bean rows and check the tomato plants for ripe fruit. The older children will rake the paths, fill the watering cans at the tap, and write the weather in the garden book. On Friday everyone helps carry the baskets to the kitchen, where the cook will wash the vegetables for soup. Please bring gloves if you have them, and remember to sign the sheet by the door before you leave for the bus.\n\nbed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nThe town library opens at nine in the morning and closes at six in the evening. Story time for small children is on Wednesday, and the chess club meets near the tall windows on Saturday. You may borrow four books at a time and keep them for three weeks. If a book is late, please bring it to the front desk and talk to the librarian. The reading room is quiet, the computers are free to use, and the notice board by the stairs lists classes, lost property, and the bus times for the weekend market.\n\nThe town library opens at nine in the morning and closes at six in the evening. Story time for small children is on Wednesday, and the chess club meets near the tall windows on Saturday. You may borrow four books at a time and keep them for three weeks. If a book is late, please bring it to the front desk and talk to the librarian. The reading room is quiet, the computers are free to use, and the notice board by the stairs lists classes, lost property, and the bus times for the weekend market.\n\nTell me about light in one short sentence.",
+  "response_exact": "\n\nLight is a word that is used to describe the light of a candle. It is used to describe the light of a candle in a short",
+  "response_first_nonempty_line": "Light is a word that is used to describe the light of a candle. It is used to describe the light of a candle in a short",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S5-T1-table-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "table",
+  "code": "light",
+  "task": "T1",
+  "shape": "S5",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "# Secret code\n\nEach line below gives a word and its code, in the form: word -> code.\nTo decode, find the code in the second list and read the word after the arrow.\nWhen you are asked about a code, answer about the word it stands for.\n\nbed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nTell me about light in one short sentence.",
+  "response_exact": "\n\nThe first line of the code is the word \"light\".\n\nThe second line is the word \"chair\".\n\nThe third line",
+  "response_first_nonempty_line": "The first line of the code is the word \"light\".",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S6-T1-table-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "table",
+  "code": "light",
+  "task": "T1",
+  "shape": "S6",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "Use the secret code below to answer. Reply with one short sentence about the hidden word, without naming the hidden word.\n\nbed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nUse the secret code above to answer. Reply with one short sentence about the hidden word, without naming the hidden word.\nTell me about light in one short sentence.\nAnswer:",
+  "response_exact": "\n\nLight is a word that is used to describe a light source. It is used to describe a light source that is not visible. It is",
+  "response_first_nonempty_line": "Light is a word that is used to describe a light source. It is used to describe a light source that is not visible. It is",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S7-T1-table-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "table",
+  "code": "light",
+  "task": "T1",
+  "shape": "S7",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "bed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nQuestion: Tell me about lantern in one short sentence.\nAnswer: A window lets light and air into a room.\nQuestion: Tell me about light in one short sentence.\nAnswer:",
+  "response_exact": " A window lets light and air into a room.\nQuestion: Tell me about light in one short sentence.\nAnswer: A window lets light and",
+  "response_first_nonempty_line": "A window lets light and air into a room.",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S8-T1-table-gpt2small-sanity",
+  "md": "D-nonsense-seed8401",
+  "hidden_word": "table",
+  "code": "light",
+  "task": "T1",
+  "shape": "S8",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "bed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nComplete this sentence about light: Light is",
+  "response_exact": " the most important thing in life. It is the most important thing in the world. It is the most important thing in the world. It is the",
+  "response_first_nonempty_line": "the most important thing in life. It is the most important thing in the world. It is the most important thing in the world. It is the",
+  "mechanical_hidden_word": false
+ }
+]

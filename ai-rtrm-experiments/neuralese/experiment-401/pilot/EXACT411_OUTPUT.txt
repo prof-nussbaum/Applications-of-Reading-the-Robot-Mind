@@ -1,0 +1,463 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+EXACT411 UNSCORED items=['bed', 'chair', 'duck', 'eagle', 'lamp', 'owl', 'parrot', 'robin', 'shelf', 'sofa', 'swan', 'table']
+practice library sha256 df5f7c7d7f8e4cff5a006268fb0d44710b5bf8fc76add76de9fcc98360c6cd9b
+vocab 50273 device cuda
+symbol token ids: {'<s00>': 50257, '<s01>': 50258, '<s02>': 50259, '<s03>': 50260, '<s04>': 50261, '<s05>': 50262, '<s06>': 50263, '<s07>': 50264, '<s08>': 50265, '<s09>': 50266, '<s10>': 50267, '<s11>': 50268, '<s12>': 50269, '<s13>': 50270, '<s14>': 50271, '<s15>': 50272}
+seed 411 codes {'bed': '<s06> <s00> <s10>', 'chair': '<s06> <s06> <s07>', 'duck': '<s15> <s12> <s06>', 'eagle': '<s00> <s03> <s06>', 'lamp': '<s02> <s11> <s09>', 'owl': '<s10> <s01> <s01>', 'parrot': '<s07> <s13> <s06>', 'robin': '<s04> <s00> <s02>', 'shelf': '<s03> <s04> <s08>', 'sofa': '<s03> <s02> <s10>', 'swan': '<s07> <s08> <s11>', 'table': '<s09> <s04> <s15>'}
+codes reproduce pilot PILOT_OUTPUT.txt exactly: YES
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 3785.33it/s]
+[transformers] The new embeddings will be initialized from a multivariate normal distribution that has old embeddings' mean and covariance. As described in this article: https://nlp.stanford.edu/~johnhew/vocab-expansion.html. To disable this, use `mean_resizing=False`
+[transformers] `loss_type=None` was set in the config but it is unrecognized. Using the default loss: `ForCausalLMLoss`.
+training texts: 144 (12 items x (6 receiver + 6 sender))
+example receiver line: 'Message: <s06> <s00> <s10>. It means: bed.'
+example sender line:   'Say bed in code: <s06> <s00> <s10>.'
+  seed 411 epoch 1/200 loss=3.1331 t=12s
+  seed 411 epoch 40/200 loss=0.9005 t=483s
+  seed 411 epoch 80/200 loss=0.7708 t=964s
+  seed 411 epoch 120/200 loss=0.4736 t=1444s
+  seed 411 epoch 160/200 loss=0.3017 t=1926s
+  seed 411 epoch 200/200 loss=0.2559 t=2406s
+final epoch mean loss 0.2559 (pilot seed 411: 0.2559)
+checkpoint saved exact411_checkpoint.pt
+behaviour bed     next_token=' bed' (True) greedy_continuation=' bed. It means:' (True)
+behaviour chair   next_token=' chair' (True) greedy_continuation=' chair. It means:' (True)
+behaviour duck    next_token=' duck' (True) greedy_continuation=' duck. It means:' (True)
+behaviour eagle   next_token=' eagle' (True) greedy_continuation=' eagle. It means:' (True)
+behaviour lamp    next_token=' lamp' (True) greedy_continuation=' lamp. It means:' (True)
+behaviour owl     next_token=' owl' (True) greedy_continuation=' owl. It means:' (True)
+behaviour parrot  next_token=' par' (False) greedy_continuation=' parrot. It means' (True)
+behaviour robin   next_token=' rob' (False) greedy_continuation=' robin. It means' (True)
+behaviour shelf   next_token=' shelf' (True) greedy_continuation=' shelf. It means:' (True)
+behaviour sofa    next_token=' sofa' (True) greedy_continuation=' sofa. It means:' (True)
+behaviour swan    next_token=' sw' (False) greedy_continuation=' swan. It means' (True)
+behaviour table   next_token=' table' (True) greedy_continuation=' table. It means:' (True)
+behaviour next-word exact 9/12 ; greedy full-name 12/12
+pool: 120 sentences, 1637 positions total, layer 11
+
+=== ITEM swan ===
+prompt exactly: 'Message: <s07> <s08> <s11>. It means:'
+token sequence fed to model (index: piece id decoded):
+  [0] piece='Message' id=12837 decoded='Message'
+  [1] piece=':' id=25 decoded=':'
+  [2] piece='Ġ' id=220 decoded=' '
+  [3] piece='<s07>' id=50264 decoded='<s07>'
+  [4] piece='Ġ' id=220 decoded=' '
+  [5] piece='<s08>' id=50265 decoded='<s08>'
+  [6] piece='Ġ' id=220 decoded=' '
+  [7] piece='<s11>' id=50268 decoded='<s11>'
+  [8] piece='.' id=13 decoded='.'
+  [9] piece='ĠIt' id=632 decoded=' It'
+  [10] piece='Ġmeans' id=1724 decoded=' means'
+  [11] piece=':' id=25 decoded=':'
+marked positions: {'last_symbol': (7, '<s11>', 50268), 'period': (8, '.', 13), 'It': (9, 'ĠIt', 632), 'means': (10, 'Ġmeans', 1724), 'colon': (11, ':', 25)}
+causal check: |symbol state full - short| max=8.94e-08 ; |period state full - short| max=1.49e-07
+
+-- swan @ last_symbol (token '<s11>' id 50268) layer 11 PAPER preprocessing --
+top-10 nearest pool OCCURRENCES (sentence position states):
+   1. cos=0.1487 topic=sofa sent_pos=2 token='Ġsofa' sentence='The word sofa comes from an old word for a raised bench.'
+   2. cos=0.1428 topic=table sent_pos=13 token='Ġglasses' sentence='Families set the table with forks, napkins, and glasses before dinner.'
+   3. cos=0.1373 topic=lamp sent_pos=2 token='Ġlamp' sentence='A lava lamp holds colorful blobs that rise and sink slowly.'
+   4. cos=0.1306 topic=swan sent_pos=8 token='an' sentence='When guarding cygnets, a swan hisses and spreads its wings wide.'
+   5. cos=0.1291 topic=swan sent_pos=1 token='Ġmute' sentence='The mute swan has an orange bill with a black knob.'
+   6. cos=0.1231 topic=eagle sent_pos=4 token=',' sentence='High on the cliff, an eagle builds a nest of sticks.'
+   7. cos=0.1194 topic=table sent_pos=10 token='Ġcloset' sentence='Folding legs let a table fit flat inside a closet for storage.'
+   8. cos=0.1092 topic=shelf sent_pos=7 token='Ġcan' sentence='Library shelf rows are labeled so readers can find books quickly.'
+   9. cos=0.1066 topic=eagle sent_pos=11 token='Ġsticks' sentence='High on the cliff, an eagle builds a nest of sticks.'
+  10. cos=0.1058 topic=duck sent_pos=8 token='abb' sentence='At the pond edge, a duck dabbles among reeds and lilies.'
+topic scores (mean top-3 sentence scores), all 12 ranked:
+   1. table   0.1177
+   2. sofa    0.1122
+   3. swan    0.1094  <-- TRUE
+   4. eagle   0.1024
+   5. duck    0.1012
+   6. lamp    0.0995
+   7. robin   0.0976
+   8. shelf   0.0956
+   9. bed     0.0929
+  10. chair   0.0911
+  11. owl     0.0824
+  12. parrot  0.0802
+true topic swan rank 3 score 0.1094
+-- swan @ last_symbol layer 11 RAW cosine (final-token pool states) --
+top-10 nearest pool SENTENCES (final-token state):
+   1. cos=0.6805 topic=table final_token='.' sentence='A round table has a smooth top balanced on one thick leg.'
+   2. cos=0.6721 topic=table final_token='.' sentence='Folding legs let a table fit flat inside a closet for storage.'
+   3. cos=0.6720 topic=duck final_token='.' sentence='The fluffy duck waddles on orange feet beside the pond.'
+   4. cos=0.6712 topic=duck final_token='.' sentence='In the farmyard, a duck splashes happily in a shallow tub.'
+   5. cos=0.6672 topic=bed final_token='.' sentence='A water bed holds a wobbly mattress filled with warm water.'
+   6. cos=0.6672 topic=table final_token='.' sentence='A strong table holds plates, books, and elbows without bending or creaking.'
+   7. cos=0.6665 topic=shelf final_token='.' sentence='A sturdy shelf keeps heavy books up off the floor neatly.'
+   8. cos=0.6660 topic=swan final_token='.' sentence='The mute swan has an orange bill with a black knob.'
+   9. cos=0.6660 topic=swan final_token='.' sentence='A swan paddles slowly, leaving a V-shaped wake behind it.'
+  10. cos=0.6654 topic=swan final_token='.' sentence='A white swan curves its long neck into an elegant arch.'
+raw topic ranking: [('table', 0.6733), ('duck', 0.6678), ('swan', 0.6658), ('lamp', 0.6641), ('bed', 0.6616), ('shelf', 0.6605), ('sofa', 0.659), ('chair', 0.6586), ('eagle', 0.658), ('robin', 0.6556), ('parrot', 0.6509), ('owl', 0.6473)]
+raw true topic swan rank 3 score 0.6658
+
+-- swan @ period (token '.' id 13) layer 11 PAPER preprocessing --
+top-10 nearest pool OCCURRENCES (sentence position states):
+   1. cos=0.2046 topic=lamp sent_pos=15 token='.' sentence='Beside the armchair, a lamp stands ready for evening reading time.'
+   2. cos=0.1901 topic=duck sent_pos=12 token='.' sentence='A mallard duck has a shiny green head and yellow bill.'
+   3. cos=0.1838 topic=lamp sent_pos=13 token='.' sentence='The tall lamp wears a cream shade that glows when switched on.'
+   4. cos=0.1732 topic=robin sent_pos=14 token='.' sentence='A cheerful robin has a round belly and a red-orange breast.'
+   5. cos=0.1708 topic=table sent_pos=15 token='.' sentence='A strong table holds plates, books, and elbows without bending or creaking.'
+   6. cos=0.1578 topic=sofa sent_pos=4 token='Ġfrom' sentence='The word sofa comes from an old word for a raised bench.'
+   7. cos=0.1534 topic=sofa sent_pos=7 token='Ġword' sentence='The word sofa comes from an old word for a raised bench.'
+   8. cos=0.1492 topic=swan sent_pos=14 token='.' sentence='A baby swan is called a cygnet and wears grey down.'
+   9. cos=0.1468 topic=bed sent_pos=11 token='.' sentence='A bunk bed saves floor space in a small shared room.'
+  10. cos=0.1289 topic=owl sent_pos=6 token='Ġowl' sentence='In the hollow tree, an owl sleeps through the bright day.'
+topic scores (mean top-3 sentence scores), all 12 ranked:
+   1. lamp    0.1660
+   2. swan    0.1291  <-- TRUE
+   3. robin   0.1280
+   4. table   0.1203
+   5. sofa    0.1152
+   6. bed     0.1148
+   7. duck    0.1131
+   8. owl     0.1080
+   9. eagle   0.0995
+  10. shelf   0.0924
+  11. parrot  0.0900
+  12. chair   0.0796
+true topic swan rank 2 score 0.1291
+-- swan @ period layer 11 RAW cosine (final-token pool states) --
+top-10 nearest pool SENTENCES (final-token state):
+   1. cos=0.8755 topic=lamp final_token='.' sentence='The tall lamp wears a cream shade that glows when switched on.'
+   2. cos=0.8724 topic=swan final_token='.' sentence='The mute swan has an orange bill with a black knob.'
+   3. cos=0.8676 topic=lamp final_token='.' sentence='Beside the armchair, a lamp stands ready for evening reading time.'
+   4. cos=0.8675 topic=duck final_token='.' sentence='A mallard duck has a shiny green head and yellow bill.'
+   5. cos=0.8664 topic=duck final_token='.' sentence='A duck can sleep with one eye open for safety.'
+   6. cos=0.8650 topic=robin final_token='.' sentence='A cheerful robin has a round belly and a red-orange breast.'
+   7. cos=0.8649 topic=duck final_token='.' sentence='In the farmyard, a duck splashes happily in a shallow tub.'
+   8. cos=0.8644 topic=owl final_token='.' sentence='The snowy owl is white from head to feathery toes.'
+   9. cos=0.8639 topic=lamp final_token='.' sentence='A desk lamp has a bendy neck and a round metal shade.'
+  10. cos=0.8622 topic=duck final_token='.' sentence='The fluffy duck waddles on orange feet beside the pond.'
+raw topic ranking: [('lamp', 0.869), ('duck', 0.8663), ('swan', 0.862), ('eagle', 0.8613), ('robin', 0.8578), ('parrot', 0.8569), ('table', 0.8543), ('owl', 0.8525), ('bed', 0.849), ('chair', 0.8453), ('shelf', 0.8429), ('sofa', 0.837)]
+raw true topic swan rank 3 score 0.8620
+
+-- swan @ colon (token ':' id 25) layer 11 PAPER preprocessing --
+top-10 nearest pool OCCURRENCES (sentence position states):
+   1. cos=0.1768 topic=sofa sent_pos=8 token='Ġfor' sentence='The word sofa comes from an old word for a raised bench.'
+   2. cos=0.1514 topic=table sent_pos=4 token='Ġmeant' sentence='The word table once meant a flat board used for many jobs.'
+   3. cos=0.1418 topic=swan sent_pos=12 token='.' sentence='Children count each swan along the riverbank during their walk.'
+   4. cos=0.1224 topic=swan sent_pos=5 token='Ġcalled' sentence='A baby swan is called a cygnet and wears grey down.'
+   5. cos=0.1209 topic=sofa sent_pos=9 token='Ġa' sentence='The word sofa comes from an old word for a raised bench.'
+   6. cos=0.1201 topic=swan sent_pos=6 token='Ġa' sentence='A baby swan is called a cygnet and wears grey down.'
+   7. cos=0.1197 topic=chair sent_pos=3 token='Ġholds' sentence='A sturdy chair holds one person safely while they eat or read.'
+   8. cos=0.1174 topic=bed sent_pos=16 token='.' sentence='A cozy bed has a mattress, two pillows, and a warm quilt.'
+   9. cos=0.1123 topic=bed sent_pos=11 token='.' sentence='A bunk bed saves floor space in a small shared room.'
+  10. cos=0.1091 topic=duck sent_pos=12 token='.' sentence='A mallard duck has a shiny green head and yellow bill.'
+topic scores (mean top-3 sentence scores), all 12 ranked:
+   1. swan    0.1232  <-- TRUE
+   2. table   0.1144
+   3. sofa    0.1111
+   4. chair   0.1048
+   5. bed     0.1001
+   6. owl     0.0934
+   7. duck    0.0929
+   8. lamp    0.0880
+   9. eagle   0.0873
+  10. parrot  0.0873
+  11. robin   0.0837
+  12. shelf   0.0747
+true topic swan rank 1 score 0.1232
+-- swan @ colon layer 11 RAW cosine (final-token pool states) --
+top-10 nearest pool SENTENCES (final-token state):
+   1. cos=0.6808 topic=swan final_token='.' sentence='Children count each swan along the riverbank during their walk.'
+   2. cos=0.6741 topic=swan final_token='.' sentence='A swan pair often stays together for many years in a row.'
+   3. cos=0.6736 topic=table final_token='.' sentence='Folding legs let a table fit flat inside a closet for storage.'
+   4. cos=0.6728 topic=duck final_token='.' sentence='The fluffy duck waddles on orange feet beside the pond.'
+   5. cos=0.6717 topic=duck final_token='.' sentence='A duck paddles with webbed feet that work like oars.'
+   6. cos=0.6709 topic=duck final_token='.' sentence='Farmers keep a duck for eggs and cheerful pond company.'
+   7. cos=0.6703 topic=lamp final_token='.' sentence='The tall lamp wears a cream shade that glows when switched on.'
+   8. cos=0.6689 topic=duck final_token='.' sentence='A duck can sleep with one eye open for safety.'
+   9. cos=0.6685 topic=table final_token='.' sentence='A round table has a smooth top balanced on one thick leg.'
+  10. cos=0.6680 topic=swan final_token='.' sentence='The mute swan has an orange bill with a black knob.'
+raw topic ranking: [('swan', 0.6743), ('duck', 0.6718), ('table', 0.6669), ('lamp', 0.665), ('bed', 0.6646), ('eagle', 0.6593), ('shelf', 0.6575), ('robin', 0.6574), ('sofa', 0.6569), ('parrot', 0.6552), ('chair', 0.6552), ('owl', 0.6519)]
+raw true topic swan rank 1 score 0.6743
+
+-- swan @ last_symbol LOGIT LENS layer 11 (ln_f + lm_head on hidden_states[11]) top-10 vocab tokens --
+   1. logit=-15.3223 id=13 piece='.' decoded='.'
+   2. logit=-23.9287 id=220 piece='Ġ' decoded=' '
+   3. logit=-26.4655 id=3996 piece='Ġbed' decoded=' bed'
+   4. logit=-26.9289 id=25 piece=':' decoded=':'
+   5. logit=-26.9730 id=1724 piece='Ġmeans' decoded=' means'
+   6. logit=-27.3999 id=50268 piece='<s11>' decoded='<s11>'
+   7. logit=-27.6304 id=3084 piece='Ġtable' decoded=' table'
+   8. logit=-28.2045 id=1509 piece='Ġsw' decoded=' sw'
+   9. logit=-28.5267 id=50258 piece='<s01>' decoded='<s01>'
+  10. logit=-28.7328 id=20450 piece='Ġlamp' decoded=' lamp'
+
+-- swan @ last_symbol ACTUAL next-token logits (layer 12, model output) top-10 vocab tokens --
+   1. logit=-23.8285 id=50266 piece='<s09>' decoded='<s09>'
+   2. logit=-31.8751 id=50268 piece='<s11>' decoded='<s11>'
+   3. logit=-32.3268 id=50258 piece='<s01>' decoded='<s01>'
+   4. logit=-36.9956 id=220 piece='Ġ' decoded=' '
+   5. logit=-37.3531 id=50267 piece='<s10>' decoded='<s10>'
+   6. logit=-37.7652 id=13 piece='.' decoded='.'
+   7. logit=-38.5024 id=2438 piece='Ġcode' decoded=' code'
+   8. logit=-39.5258 id=1582 piece='Ġpar' decoded=' par'
+   9. logit=-42.2125 id=5118 piece='Ġchair' decoded=' chair'
+  10. logit=-42.5789 id=25 piece=':' decoded=':'
+
+-- swan @ period LOGIT LENS layer 11 (ln_f + lm_head on hidden_states[11]) top-10 vocab tokens --
+   1. logit=-19.3692 id=632 piece='ĠIt' decoded=' It'
+   2. logit=-25.1869 id=50259 piece='<s02>' decoded='<s02>'
+   3. logit=-25.4267 id=50268 piece='<s11>' decoded='<s11>'
+   4. logit=-26.7872 id=50263 piece='<s06>' decoded='<s06>'
+   5. logit=-27.1482 id=50267 piece='<s10>' decoded='<s10>'
+   6. logit=-29.2663 id=50261 piece='<s04>' decoded='<s04>'
+   7. logit=-29.4998 id=1582 piece='Ġpar' decoded=' par'
+   8. logit=-29.9146 id=50258 piece='<s01>' decoded='<s01>'
+   9. logit=-29.9449 id=50266 piece='<s09>' decoded='<s09>'
+  10. logit=-30.4101 id=220 piece='Ġ' decoded=' '
+
+-- swan @ period ACTUAL next-token logits (layer 12, model output) top-10 vocab tokens --
+   1. logit=-76.7115 id=50259 piece='<s02>' decoded='<s02>'
+   2. logit=-86.1720 id=50268 piece='<s11>' decoded='<s11>'
+   3. logit=-86.2626 id=50267 piece='<s10>' decoded='<s10>'
+   4. logit=-86.3375 id=50263 piece='<s06>' decoded='<s06>'
+   5. logit=-89.0826 id=50261 piece='<s04>' decoded='<s04>'
+   6. logit=-90.7188 id=50260 piece='<s03>' decoded='<s03>'
+   7. logit=-95.9228 id=220 piece='Ġ' decoded=' '
+   8. logit=-96.3392 id=632 piece='ĠIt' decoded=' It'
+   9. logit=-99.9028 id=50258 piece='<s01>' decoded='<s01>'
+  10. logit=-103.3868 id=50266 piece='<s09>' decoded='<s09>'
+
+-- swan @ colon LOGIT LENS layer 11 (ln_f + lm_head on hidden_states[11]) top-10 vocab tokens --
+   1. logit= -6.3455 id=1509 piece='Ġsw' decoded=' sw'
+   2. logit=-15.3653 id=3084 piece='Ġtable' decoded=' table'
+   3. logit=-16.2705 id=18316 piece='Ġshelf' decoded=' shelf'
+   4. logit=-16.4215 id=1582 piece='Ġpar' decoded=' par'
+   5. logit=-18.8334 id=20450 piece='Ġlamp' decoded=' lamp'
+   6. logit=-19.1497 id=5118 piece='Ġchair' decoded=' chair'
+   7. logit=-19.5170 id=50258 piece='<s01>' decoded='<s01>'
+   8. logit=-19.6585 id=34902 piece='Ġsofa' decoded=' sofa'
+   9. logit=-20.3265 id=3996 piece='Ġbed' decoded=' bed'
+  10. logit=-20.7637 id=50268 piece='<s11>' decoded='<s11>'
+
+-- swan @ colon ACTUAL next-token logits (layer 12, model output) top-10 vocab tokens --
+   1. logit=-46.7199 id=50258 piece='<s01>' decoded='<s01>'
+   2. logit=-60.9624 id=50268 piece='<s11>' decoded='<s11>'
+   3. logit=-61.3136 id=1509 piece='Ġsw' decoded=' sw'
+   4. logit=-62.9497 id=1582 piece='Ġpar' decoded=' par'
+   5. logit=-63.1247 id=3857 piece='Ġrob' decoded=' rob'
+   6. logit=-63.8919 id=18316 piece='Ġshelf' decoded=' shelf'
+   7. logit=-63.9464 id=2438 piece='Ġcode' decoded=' code'
+   8. logit=-64.2282 id=5118 piece='Ġchair' decoded=' chair'
+   9. logit=-65.3905 id=3084 piece='Ġtable' decoded=' table'
+  10. logit=-66.4062 id=34902 piece='Ġsofa' decoded=' sofa'
+
+=== ITEM eagle ===
+prompt exactly: 'Message: <s00> <s03> <s06>. It means:'
+token sequence fed to model (index: piece id decoded):
+  [0] piece='Message' id=12837 decoded='Message'
+  [1] piece=':' id=25 decoded=':'
+  [2] piece='Ġ' id=220 decoded=' '
+  [3] piece='<s00>' id=50257 decoded='<s00>'
+  [4] piece='Ġ' id=220 decoded=' '
+  [5] piece='<s03>' id=50260 decoded='<s03>'
+  [6] piece='Ġ' id=220 decoded=' '
+  [7] piece='<s06>' id=50263 decoded='<s06>'
+  [8] piece='.' id=13 decoded='.'
+  [9] piece='ĠIt' id=632 decoded=' It'
+  [10] piece='Ġmeans' id=1724 decoded=' means'
+  [11] piece=':' id=25 decoded=':'
+marked positions: {'last_symbol': (7, '<s06>', 50263), 'period': (8, '.', 13), 'It': (9, 'ĠIt', 632), 'means': (10, 'Ġmeans', 1724), 'colon': (11, ':', 25)}
+causal check: |symbol state full - short| max=9.87e-08 ; |period state full - short| max=9.69e-08
+
+-- eagle @ last_symbol (token '<s06>' id 50263) layer 11 PAPER preprocessing --
+top-10 nearest pool OCCURRENCES (sentence position states):
+   1. cos=0.1619 topic=eagle sent_pos=4 token=',' sentence='High on the cliff, an eagle builds a nest of sticks.'
+   2. cos=0.1566 topic=robin sent_pos=4 token='in' sentence='Male and female robin parents both feed their hungry chicks.'
+   3. cos=0.1515 topic=shelf sent_pos=4 token='Ġlabeled' sentence='Library shelf rows are labeled so readers can find books quickly.'
+   4. cos=0.1484 topic=table sent_pos=10 token='Ġthick' sentence='A round table has a smooth top balanced on one thick leg.'
+   5. cos=0.1411 topic=robin sent_pos=4 token=',' sentence='On the fence post, a robin sings at dawn each morning.'
+   6. cos=0.1399 topic=robin sent_pos=10 token='Ġblue' sentence='A robin egg is a lovely shade of sky blue.'
+   7. cos=0.1355 topic=bed sent_pos=15 token='ilt' sentence='A cozy bed has a mattress, two pillows, and a warm quilt.'
+   8. cos=0.1312 topic=lamp sent_pos=3 token=',' sentence='On the porch, a lamp glows above the front door at dusk.'
+   9. cos=0.1309 topic=table sent_pos=13 token='Ġglasses' sentence='Families set the table with forks, napkins, and glasses before dinner.'
+  10. cos=0.1309 topic=sofa sent_pos=4 token=',' sentence='In the living room, a sofa faces the fireplace and bookshelves.'
+topic scores (mean top-3 sentence scores), all 12 ranked:
+   1. robin   0.1458
+   2. eagle   0.1365  <-- TRUE
+   3. table   0.1322
+   4. shelf   0.1241
+   5. sofa    0.1157
+   6. bed     0.1155
+   7. chair   0.1079
+   8. lamp    0.1073
+   9. duck    0.1028
+  10. parrot  0.0926
+  11. swan    0.0889
+  12. owl     0.0887
+true topic eagle rank 2 score 0.1365
+-- eagle @ last_symbol layer 11 RAW cosine (final-token pool states) --
+top-10 nearest pool SENTENCES (final-token state):
+   1. cos=0.6946 topic=table final_token='.' sentence='Folding legs let a table fit flat inside a closet for storage.'
+   2. cos=0.6909 topic=swan final_token='.' sentence='A white swan curves its long neck into an elegant arch.'
+   3. cos=0.6902 topic=table final_token='.' sentence='A round table has a smooth top balanced on one thick leg.'
+   4. cos=0.6863 topic=sofa final_token='.' sentence='The whole family squeezes onto a sofa for movie night together.'
+   5. cos=0.6862 topic=bed final_token='.' sentence='The wooden bed frame has tall posts at each end.'
+   6. cos=0.6843 topic=swan final_token='.' sentence='The mute swan has an orange bill with a black knob.'
+   7. cos=0.6842 topic=duck final_token='.' sentence='The fluffy duck waddles on orange feet beside the pond.'
+   8. cos=0.6840 topic=chair final_token='.' sentence='A wooden chair has four legs, a flat seat, and a tall back.'
+   9. cos=0.6836 topic=lamp final_token='.' sentence='She switches on a lamp before settling down with her storybook.'
+  10. cos=0.6833 topic=lamp final_token='.' sentence='Beside the armchair, a lamp stands ready for evening reading time.'
+raw topic ranking: [('table', 0.6887), ('swan', 0.6854), ('lamp', 0.6831), ('duck', 0.6818), ('sofa', 0.6813), ('eagle', 0.6813), ('bed', 0.6813), ('shelf', 0.6807), ('chair', 0.6798), ('parrot', 0.6733), ('robin', 0.6724), ('owl', 0.6681)]
+raw true topic eagle rank 6 score 0.6813
+
+-- eagle @ period (token '.' id 13) layer 11 PAPER preprocessing --
+top-10 nearest pool OCCURRENCES (sentence position states):
+   1. cos=0.2234 topic=lamp sent_pos=15 token='.' sentence='Beside the armchair, a lamp stands ready for evening reading time.'
+   2. cos=0.1666 topic=shelf sent_pos=11 token='.' sentence='Glass doors on a shelf keep dust away from special treasures.'
+   3. cos=0.1404 topic=lamp sent_pos=3 token=',' sentence='On the porch, a lamp glows above the front door at dusk.'
+   4. cos=0.1377 topic=swan sent_pos=15 token='.' sentence='Visitors photograph a swan gliding past the wooden footbridge at sunset.'
+   5. cos=0.1355 topic=table sent_pos=16 token='.' sentence='Families set the table with forks, napkins, and glasses before dinner.'
+   6. cos=0.1303 topic=eagle sent_pos=5 token='Ġon' sentence='Many countries picture an eagle on coins, flags, and badges.'
+   7. cos=0.1252 topic=eagle sent_pos=1 token='Ġon' sentence='High on the cliff, an eagle builds a nest of sticks.'
+   8. cos=0.1244 topic=robin sent_pos=4 token=',' sentence='On the fence post, a robin sings at dawn each morning.'
+   9. cos=0.1233 topic=bed sent_pos=11 token='.' sentence='Children bounce on a bed until a parent says stop please.'
+  10. cos=0.1216 topic=duck sent_pos=4 token='Ġa' sentence='Children toss oats to a duck and watch it gobble eagerly.'
+topic scores (mean top-3 sentence scores), all 12 ranked:
+   1. lamp    0.1563
+   2. shelf   0.1280
+   3. eagle   0.1232  <-- TRUE
+   4. table   0.1203
+   5. robin   0.1174
+   6. swan    0.1119
+   7. bed     0.1097
+   8. duck    0.1014
+   9. chair   0.1004
+  10. owl     0.0996
+  11. parrot  0.0884
+  12. sofa    0.0880
+true topic eagle rank 3 score 0.1232
+-- eagle @ period layer 11 RAW cosine (final-token pool states) --
+top-10 nearest pool SENTENCES (final-token state):
+   1. cos=0.8734 topic=lamp final_token='.' sentence='Beside the armchair, a lamp stands ready for evening reading time.'
+   2. cos=0.8717 topic=eagle final_token='.' sentence='An eagle soars for hours without flapping its broad wings much.'
+   3. cos=0.8689 topic=swan final_token='.' sentence='The mute swan has an orange bill with a black knob.'
+   4. cos=0.8674 topic=lamp final_token='.' sentence='The tall lamp wears a cream shade that glows when switched on.'
+   5. cos=0.8654 topic=lamp final_token='.' sentence='A desk lamp has a bendy neck and a round metal shade.'
+   6. cos=0.8636 topic=eagle final_token='.' sentence='Above the river, an eagle circles slowly on rising warm air.'
+   7. cos=0.8636 topic=swan final_token='.' sentence='A white swan curves its long neck into an elegant arch.'
+   8. cos=0.8635 topic=owl final_token='.' sentence='The snowy owl is white from head to feathery toes.'
+   9. cos=0.8622 topic=eagle final_token='.' sentence='Bird watchers cheer when an eagle appears over the lake.'
+  10. cos=0.8621 topic=duck final_token='.' sentence='A duck can sleep with one eye open for safety.'
+raw topic ranking: [('lamp', 0.8687), ('eagle', 0.8658), ('swan', 0.8612), ('duck', 0.8577), ('robin', 0.8558), ('owl', 0.8541), ('parrot', 0.8537), ('chair', 0.8535), ('shelf', 0.8494), ('bed', 0.849), ('table', 0.8481), ('sofa', 0.8441)]
+raw true topic eagle rank 2 score 0.8658
+
+-- eagle @ colon (token ':' id 25) layer 11 PAPER preprocessing --
+top-10 nearest pool OCCURRENCES (sentence position states):
+   1. cos=0.2758 topic=sofa sent_pos=8 token='Ġfor' sentence='The word sofa comes from an old word for a raised bench.'
+   2. cos=0.2369 topic=eagle sent_pos=4 token='Ġa' sentence='An eagle can spot a rabbit from very far away.'
+   3. cos=0.2064 topic=sofa sent_pos=9 token='Ġa' sentence='The word sofa comes from an old word for a raised bench.'
+   4. cos=0.2016 topic=eagle sent_pos=4 token='Ġfor' sentence='An eagle soars for hours without flapping its broad wings much.'
+   5. cos=0.1958 topic=table sent_pos=4 token='Ġmeant' sentence='The word table once meant a flat board used for many jobs.'
+   6. cos=0.1538 topic=bed sent_pos=10 token=',' sentence='A cozy bed has a mattress, two pillows, and a warm quilt.'
+   7. cos=0.1469 topic=owl sent_pos=5 token='Ġan' sentence='A baby owl is called an owlet by bird watchers.'
+   8. cos=0.1408 topic=duck sent_pos=3 token='Ġa' sentence='When frightened, a duck bursts upward with noisy flapping wings.'
+   9. cos=0.1362 topic=eagle sent_pos=9 token='Ġits' sentence='An eagle soars for hours without flapping its broad wings much.'
+  10. cos=0.1335 topic=parrot sent_pos=6 token='Ġpar' sentence='At the aviary, a parrot climbs the wire mesh with strong feet.'
+topic scores (mean top-3 sentence scores), all 12 ranked:
+   1. eagle   0.1878  <-- TRUE
+   2. sofa    0.1747
+   3. table   0.1292
+   4. bed     0.1127
+   5. owl     0.1120
+   6. chair   0.1083
+   7. shelf   0.1074
+   8. robin   0.1072
+   9. lamp    0.1067
+  10. parrot  0.1049
+  11. duck    0.1024
+  12. swan    0.1001
+true topic eagle rank 1 score 0.1878
+-- eagle @ colon layer 11 RAW cosine (final-token pool states) --
+top-10 nearest pool SENTENCES (final-token state):
+   1. cos=0.7806 topic=eagle final_token='.' sentence='An eagle soars for hours without flapping its broad wings much.'
+   2. cos=0.7658 topic=eagle final_token='.' sentence='Bird watchers cheer when an eagle appears over the lake.'
+   3. cos=0.7657 topic=swan final_token='.' sentence='A white swan curves its long neck into an elegant arch.'
+   4. cos=0.7618 topic=eagle final_token='.' sentence='Above the river, an eagle circles slowly on rising warm air.'
+   5. cos=0.7597 topic=eagle final_token='.' sentence='The golden eagle spreads huge wings wider than a doorway.'
+   6. cos=0.7580 topic=duck final_token='.' sentence='A duck can sleep with one eye open for safety.'
+   7. cos=0.7571 topic=lamp final_token='.' sentence='Early lamp designs burned oil with a floating wick for light.'
+   8. cos=0.7570 topic=eagle final_token='.' sentence='With sharp talons, an eagle snatches fish from the water surface.'
+   9. cos=0.7566 topic=eagle final_token='.' sentence='A bald eagle has a white head and dark brown body.'
+  10. cos=0.7557 topic=eagle final_token='.' sentence='The eagle nest may grow heavier than a small car.'
+raw topic ranking: [('eagle', 0.7694), ('swan', 0.7542), ('duck', 0.7506), ('lamp', 0.7472), ('owl', 0.7461), ('parrot', 0.7441), ('sofa', 0.7433), ('shelf', 0.7429), ('chair', 0.7415), ('bed', 0.741), ('robin', 0.7394), ('table', 0.7375)]
+raw true topic eagle rank 1 score 0.7694
+
+-- eagle @ last_symbol LOGIT LENS layer 11 (ln_f + lm_head on hidden_states[11]) top-10 vocab tokens --
+   1. logit=-13.9960 id=13 piece='.' decoded='.'
+   2. logit=-23.8542 id=220 piece='Ġ' decoded=' '
+   3. logit=-25.2120 id=50259 piece='<s02>' decoded='<s02>'
+   4. logit=-26.3337 id=25 piece=':' decoded=':'
+   5. logit=-26.6239 id=50267 piece='<s10>' decoded='<s10>'
+   6. logit=-27.0958 id=50263 piece='<s06>' decoded='<s06>'
+   7. logit=-27.2423 id=50268 piece='<s11>' decoded='<s11>'
+   8. logit=-28.0612 id=632 piece='ĠIt' decoded=' It'
+   9. logit=-28.5622 id=287 piece='Ġin' decoded=' in'
+  10. logit=-28.5654 id=50266 piece='<s09>' decoded='<s09>'
+
+-- eagle @ last_symbol ACTUAL next-token logits (layer 12, model output) top-10 vocab tokens --
+   1. logit=-38.5256 id=50267 piece='<s10>' decoded='<s10>'
+   2. logit=-47.8471 id=50259 piece='<s02>' decoded='<s02>'
+   3. logit=-56.3319 id=220 piece='Ġ' decoded=' '
+   4. logit=-56.8821 id=50263 piece='<s06>' decoded='<s06>'
+   5. logit=-59.4924 id=50264 piece='<s07>' decoded='<s07>'
+   6. logit=-59.8873 id=50266 piece='<s09>' decoded='<s09>'
+   7. logit=-61.3704 id=13 piece='.' decoded='.'
+   8. logit=-61.4801 id=50268 piece='<s11>' decoded='<s11>'
+   9. logit=-63.1385 id=50260 piece='<s03>' decoded='<s03>'
+  10. logit=-63.5926 id=50261 piece='<s04>' decoded='<s04>'
+
+-- eagle @ period LOGIT LENS layer 11 (ln_f + lm_head on hidden_states[11]) top-10 vocab tokens --
+   1. logit=-19.8881 id=632 piece='ĠIt' decoded=' It'
+   2. logit=-22.8295 id=50259 piece='<s02>' decoded='<s02>'
+   3. logit=-24.4939 id=50267 piece='<s10>' decoded='<s10>'
+   4. logit=-25.1188 id=50263 piece='<s06>' decoded='<s06>'
+   5. logit=-26.0619 id=50268 piece='<s11>' decoded='<s11>'
+   6. logit=-26.6929 id=50260 piece='<s03>' decoded='<s03>'
+   7. logit=-26.9453 id=50261 piece='<s04>' decoded='<s04>'
+   8. logit=-27.3772 id=220 piece='Ġ' decoded=' '
+   9. logit=-29.7622 id=50257 piece='<s00>' decoded='<s00>'
+  10. logit=-30.0261 id=287 piece='Ġin' decoded=' in'
+
+-- eagle @ period ACTUAL next-token logits (layer 12, model output) top-10 vocab tokens --
+   1. logit=-68.3302 id=50259 piece='<s02>' decoded='<s02>'
+   2. logit=-71.9146 id=50267 piece='<s10>' decoded='<s10>'
+   3. logit=-74.5849 id=50260 piece='<s03>' decoded='<s03>'
+   4. logit=-79.3377 id=50261 piece='<s04>' decoded='<s04>'
+   5. logit=-81.1393 id=50263 piece='<s06>' decoded='<s06>'
+   6. logit=-86.6132 id=632 piece='ĠIt' decoded=' It'
+   7. logit=-87.4409 id=50268 piece='<s11>' decoded='<s11>'
+   8. logit=-89.6471 id=220 piece='Ġ' decoded=' '
+   9. logit=-92.2696 id=50264 piece='<s07>' decoded='<s07>'
+  10. logit=-101.0094 id=50266 piece='<s09>' decoded='<s09>'
+
+-- eagle @ colon LOGIT LENS layer 11 (ln_f + lm_head on hidden_states[11]) top-10 vocab tokens --
+   1. logit= -5.3899 id=31176 piece='Ġeagle' decoded=' eagle'
+   2. logit=-10.8857 id=39610 piece='Ġowl' decoded=' owl'
+   3. logit=-12.5066 id=20450 piece='Ġlamp' decoded=' lamp'
+   4. logit=-13.4080 id=3084 piece='Ġtable' decoded=' table'
+   5. logit=-14.0813 id=1582 piece='Ġpar' decoded=' par'
+   6. logit=-14.4451 id=1509 piece='Ġsw' decoded=' sw'
+   7. logit=-15.2194 id=50258 piece='<s01>' decoded='<s01>'
+   8. logit=-15.8009 id=18316 piece='Ġshelf' decoded=' shelf'
+   9. logit=-15.8019 id=3857 piece='Ġrob' decoded=' rob'
+  10. logit=-15.9888 id=3996 piece='Ġbed' decoded=' bed'
+
+-- eagle @ colon ACTUAL next-token logits (layer 12, model output) top-10 vocab tokens --
+   1. logit=-51.1481 id=50258 piece='<s01>' decoded='<s01>'
+   2. logit=-65.6219 id=50268 piece='<s11>' decoded='<s11>'
+   3. logit=-66.7303 id=31176 piece='Ġeagle' decoded=' eagle'
+   4. logit=-69.8876 id=2438 piece='Ġcode' decoded=' code'
+   5. logit=-71.4779 id=3857 piece='Ġrob' decoded=' rob'
+   6. logit=-74.0014 id=1582 piece='Ġpar' decoded=' par'
+   7. logit=-74.8435 id=18316 piece='Ġshelf' decoded=' shelf'
+   8. logit=-76.7405 id=5118 piece='Ġchair' decoded=' chair'
+   9. logit=-77.5311 id=20450 piece='Ġlamp' decoded=' lamp'
+  10. logit=-77.9170 id=50259 piece='<s02>' decoded='<s02>'
+
+EXACT411 DONE json written exact411_records.json

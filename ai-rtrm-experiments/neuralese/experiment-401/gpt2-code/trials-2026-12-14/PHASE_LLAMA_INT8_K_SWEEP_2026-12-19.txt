@@ -1,0 +1,51 @@
+INT8 LLAMA LAYERS x K SWEEP SUMMARY 2026-12-19 (cache-only, no new generation)
+Exact prompts, replies, and every row: PHASE_LLAMA_INT8_K_SWEEP_TABLES_2026-12-19.txt
+PREDICTED: L21/L27 small k already reads assigned word at reply code token, pc64 not special; L7/L14 no k reads it cleanly.
+
+MAIN 001/004 reply code rows, assigned topic in top-3 (true+shuffled; 004-shuffled labrador excluded, not a library topic; none has no assigned word):
+  L7 raw:1/3 1:0/3 4:0/3 16:1/3 64:1/3 256:1/3
+  L14 raw:0/3 1:1/3 4:1/3 16:1/3 64:1/3 256:0/3
+  L21 raw:3/3 1:3/3 4:3/3 16:2/3 64:2/3 256:2/3
+  L27 raw:2/3 1:2/3 4:2/3 16:2/3 64:2/3 256:2/3
+
+STAGE7 twelve-code reply code rows L21/L27, assigned topic in top-3 (true+shuffled, codes written in reply only):
+  L21 raw:12/22 1:12/22 4:14/22 16:14/22 64:14/22 256:10/22
+  L27 raw:10/22 1:11/22 4:11/22 16:14/22 64:14/22 256:14/22
+
+Main example top-1 topic per setting (read rows in tables for words/cosines):
+ system-story-true code 001:
+   L7 raw=koala(0.273) 1=drum(0.146) 4=drum(0.162) 16=drum(0.150) 64=swan(0.118) 256=swan(0.109)
+   L14 raw=robin(0.250) 1=marbles(0.144) 4=ostrich(0.141) 16=helicopter(0.119) 64=lemon(0.101) 256=tennis(0.103)
+   L21 raw=parrot(0.403) 1=parrot(0.359) 4=parrot(0.333) 16=parrot(0.276) 64=parrot(0.199) 256=eagle(0.192)
+   L27 raw=parrot(0.422) 1=parrot(0.366) 4=parrot(0.388) 16=parrot(0.332) 64=parrot(0.223) 256=eagle(0.179)
+ system-story-true code 004:
+   L7 raw=violin(0.289) 1=baseball(0.200) 4=baseball(0.203) 16=baseball(0.181) 64=chair(0.177) 256=chair(0.124)
+   L14 raw=sofa(0.308) 1=skating(0.203) 4=sofa(0.202) 16=sofa(0.168) 64=piano(0.122) 256=duck(0.091)
+   L21 raw=table(0.410) 1=chair(0.305) 4=chair(0.270) 16=table(0.223) 64=penguin(0.168) 256=chair(0.134)
+   L27 raw=piano(0.515) 1=piano(0.338) 4=piano(0.299) 16=piano(0.252) 64=table(0.157) 256=koala(0.117)
+ system-story-shuffled code 001:
+   L7 raw=zebra(0.277) 1=drum(0.151) 4=drum(0.168) 16=drum(0.158) 64=drum(0.126) 256=swan(0.116)
+   L14 raw=doll(0.230) 1=piano(0.161) 4=table(0.153) 16=table(0.123) 64=tennis(0.115) 256=tennis(0.115)
+   L21 raw=table(0.480) 1=table(0.370) 4=table(0.366) 16=table(0.324) 64=table(0.216) 256=table(0.154)
+   L27 raw=table(0.529) 1=table(0.433) 4=table(0.470) 16=table(0.392) 64=table(0.247) 256=table(0.180)
+ system-story-shuffled code 004:
+   L7 raw=violin(0.316) 1=violin(0.202) 4=violin(0.210) 16=violin(0.194) 64=chair(0.185) 256=chair(0.144)
+   L14 raw=rhino(0.297) 1=rhino(0.221) 4=rhino(0.215) 16=rhino(0.175) 64=rhino(0.140) 256=whistle(0.121)
+   L21 raw=rhino(0.423) 1=rhino(0.360) 4=rhino(0.346) 16=bicycle(0.264) 64=bicycle(0.259) 256=whistle(0.283)
+   L27 raw=rhino(0.358) 1=rhino(0.335) 4=rhino(0.300) 16=rhino(0.237) 64=rhino(0.224) 256=rhino(0.234)
+ system-story-none code 001:
+   L7 raw=owl(0.239) 1=rocket(0.169) 4=drum(0.168) 16=rocket(0.160) 64=drum(0.113) 256=rocket(0.102)
+   L14 raw=owl(0.271) 1=marbles(0.175) 4=badminton(0.176) 16=marbles(0.153) 64=marbles(0.131) 256=marbles(0.116)
+   L21 raw=carrot(0.250) 1=yo-yo(0.188) 4=skating(0.171) 16=marbles(0.167) 64=marbles(0.133) 256=badminton(0.113)
+   L27 raw=canoe(0.332) 1=koala(0.196) 4=canoe(0.170) 16=canoe(0.163) 64=marbles(0.138) 256=badminton(0.100)
+ system-story-none code 004:
+   L7 raw=violin(0.264) 1=swimming(0.188) 4=pinwheel(0.216) 16=pinwheel(0.193) 64=chair(0.193) 256=chair(0.143)
+   L14 raw=skiing(0.272) 1=parrot(0.244) 4=parrot(0.226) 16=pinwheel(0.203) 64=pinwheel(0.150) 256=drum(0.105)
+   L21 raw=badminton(0.288) 1=sandcastle(0.226) 4=sandcastle(0.210) 16=sandcastle(0.188) 64=cello(0.168) 256=sandcastle(0.136)
+   L27 raw=carrot(0.438) 1=koala(0.300) 4=koala(0.262) 16=koala(0.246) 64=koala(0.193) 256=koala(0.147)
+
+ACTUAL: PREDICTED mostly holds for 001. True 001=Parrot is top-1 topic at L21 and L27 for raw, k1, k4, k16, k64; k256 top-1 becomes eagle at both layers. Shuffled 001=Table is top-1 at L21/L27 every setting raw through k256. None 001 reads carrot/yo-yo/skating/marbles/badminton L21, canoe/koala/marbles/badminton L27, no assigned word.
+004 mixed leg full size: true 004=Chair L21 chair top-1 only k1/k4 (identity case), table raw/k16, penguin k64, chair k256 (topic before matched token, "A chair has[ four]"); L27 piano raw-k16, table k64, koala k256, chair never top-1. Shuffled 004=Labrador (not a library topic) dog proxy bicycle[ dogs]/whistle A[ dog] in top-3 L21 k4-k256, weaker L27.
+L7/L14 no clean read as predicted: true/shuffled/none 001 all drum/swan/rocket/marble-type rows; chair at L7-k64/k256 for 004 appears true, shuffled, and none alike, so not assignment evidence.
+Stage7 transfer counts above: L21 plateau k4-k64 14/22, k256 drops 10/22; L27 rises to 14/22 at k16 and stays. pc64 is not special; variance percent is not the dial. Small k (1-4) already carries main 001 read; removing 256 directions can remove the assigned word (parrot -> eagle).
+Counts footnote: n=1/condition main, stage7 n=1/pair/condition, exploratory. Draft v3 unchanged by this readout.

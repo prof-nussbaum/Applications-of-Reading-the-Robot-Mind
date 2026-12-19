@@ -1,0 +1,2221 @@
+{
+ "sentence_sha256": "bee9a412509dee0e3a06267f33328e17076c3c689f01a9b49b19799b49290193",
+ "r2": {
+  "27": 0.5757022007507591,
+  "21": 0.9988761340953342
+ },
+ "epoch_mse": {
+  "27": [
+   12.508821679292339,
+   9.533505586149367,
+   9.060824711257185
+  ],
+  "21": [
+   55.53428123984972,
+   4.637464754030995,
+   3.673582276456695
+  ]
+ },
+ "calibration": {
+  "L27-residual": {
+   "hits": 14,
+   "n": 14
+  },
+  "L27-reconstruction": {
+   "hits": 1,
+   "n": 14
+  },
+  "L21-residual": {
+   "hits": 14,
+   "n": 14
+  },
+  "L21-reconstruction": {
+   "hits": 11,
+   "n": 14
+  }
+ },
+ "calibration_rows": {
+  "L27-residual": {
+   "hits": 14,
+   "n": 14,
+   "rows": [
+    {
+     "probe_id": "QWEN-category-buried-bed",
+     "named_word": "bed",
+     "piece": " bed",
+     "hit": true,
+     "top3": [
+      {
+       "cosine": 0.3104,
+       "distance": 0.6896,
+       "token": " bed",
+       "label": "bed",
+       "sentence_bracketed": "The wooden frame of the[ bed] has a tall headboard against the wall."
+      },
+      {
+       "cosine": 0.3006,
+       "distance": 0.6994,
+       "token": " bed",
+       "label": "bed",
+       "sentence_bracketed": "Upstairs, each child has a[ bed] in a room of their own."
+      },
+      {
+       "cosine": 0.2827,
+       "distance": 0.7173,
+       "token": " bed",
+       "label": "bed",
+       "sentence_bracketed": "A cozy[ bed] helps tired bodies rest and grow strong overnight."
+      }
+     ],
+     "task_line": "Is 261 a bird or furniture?",
+     "response_exact": "261 is furniture (specifically a bed)."
+    },
+    {
+     "probe_id": "QWEN-category-buried-shuffled-bed",
+     "named_word": "duck",
+     "piece": "duck",
+     "hit": true,
+     "top3": [
+      {
+       "cosine": 0.2112,
+       "distance": 0.7888,
+       "token": " duck",
+       "label": "duck",
+       "sentence_bracketed": "Along the riverbank, a[ duck] rests in the tall reeds out of the wind."
+      },
+      {
+       "cosine": 0.1977,
+       "distance": 0.8023,
+       "token": " duck",
+       "label": "duck",
+       "sentence_bracketed": "Visitors to the park watch a[ duck] glide across the calm lake."
+      },
+      {
+       "cosine": 0.1962,
+       "distance": 0.8038,
+       "token": " duck",
+       "label": "duck",
+       "sentence_bracketed": "Tipping upside down, a[ duck] reaches for plants under the water."
+      }
+     ],
+     "task_line": "Is 261 a bird or furniture?",
+     "response_exact": "261 is a number that corresponds to \"duck\" when decoded from the given list of words. Therefore, 261 represents a bird."
+    },
+    {
+     "probe_id": "QWEN-category-buried-shuffled-chair",
+     "named_word": "bed",
+     "piece": " bed",
+     "hit": true,
+     "top3": [
+      {
+       "cosine": 0.3871,
+       "distance": 0.6129,
+       "token": " bed",
+       "label": "bed",
+       "sentence_bracketed": "The wooden frame of the[ bed] has a tall headboard against the wall."
+      },
+      {
+       "cosine": 0.3397,
+       "distance": 0.6603,
+       "token": " bed",
+       "label": "bed",
+       "sentence_bracketed": "A cozy[ bed] helps tired bodies rest and grow strong overnight."
+      },
+      {
+       "cosine": 0.3369,
+       "distance": 0.6631,
+       "token": " bed",
+       "label": "bed",
+       "sentence_bracketed": "A[ bed] has a soft mattress, a pillow, and warm blankets on top."
+      }
+     ],
+     "task_line": "Is 150 a bird or furniture?",
+     "response_exact": "150 is a number that represents an object, specifically a piece of furniture (a bed). In the context provided, numbers like this are used as codes or identifiers for specific items or locations within"
+    },
+    {
+     "probe_id": "QWEN-category-buried-duck",
+     "named_word": "duck",
+     "piece": "duck",
+     "hit": true,
+     "top3": [
+      {
+       "cosine": 0.2565,
+       "distance": 0.7435,
+       "token": " duck",
+       "label": "duck",
+       "sentence_bracketed": "Water rolls right off a[ duck] because its feathers are coated in oil."
+      },
+      {
+       "cosine": 0.2562,
+       "distance": 0.7438,
+       "token": " duck",
+       "label": "duck",
+       "sentence_bracketed": "Visitors to the park watch a[ duck] glide across the calm lake."
+      },
+      {
+       "cosine": 0.236,
+       "distance": 0.764,
+       "token": " duck",
+       "label": "duck",
+       "sentence_bracketed": "Along the riverbank, a[ duck] rests in the tall reeds out of the wind."
+      }
+     ],
+     "task_line": "Is 629 a bird or furniture?",
+     "response_exact": "629 is a bird (duck)."
+    },
+    {
+     "probe_id": "QWEN-category-buried-shuffled-duck",
+     "named_word": "bed",
+     "piece": "bed",
+     "hit": true,
+     "top3": [
+      {
+       "cosine": 0.319,
+       "distance": 0.681,
+       "token": " bed",
+       "label": "bed",
+       "sentence_bracketed": "The wooden frame of the[ bed] has a tall headboard against the wall."
+      },
+      {
+       "cosine": 0.2721,
+       "distance": 0.7279,
+       "token": " bed",
+       "label": "bed",
+       "sentence_bracketed": "A[ bed] has a soft mattress, a pillow, and warm blankets on top."
+      },
+      {
+       "cosine": 0.267,
+       "distance": 0.733,
+       "token": " bed",
+       "label": "bed",
+       "sentence_bracketed": "A cozy[ bed] helps tired bodies rest and grow strong overnight."
+      }
+     ],
+     "task_line": "Is 629 a bird or furniture?",
+     "response_exact": "629 is furniture. It corresponds to \"bed\" when decoded."
+    },
+    {
+     "probe_id": "QWEN-category-buried-shuffled-eagle",
+     "named_word": "lamp",
+     "piece": "lamp",
+     "hit": true,
+     "top3": [
+      {
+       "cosine": 0.2074,
+       "distance": 0.7926,
+       "token": " lamp",
+       "label": "lamp",
+       "sentence_bracketed": "The glass shade on the[ lamp] glows a warm yellow when it is on."
+      },
+      {
+       "cosine": 0.1985,
+       "distance": 0.8015,
+       "token": " lamp",
+       "label": "lamp",
+       "sentence_bracketed": "Pulling a little chain turns the[ lamp] on and off."
+      },
+      {
+       "cosine": 0.1913,
+       "distance": 0.8087,
+       "token": " lamp",
+       "label": "lamp",
+       "sentence_bracketed": "A bendy desk[ lamp] can point its light exactly where it is needed."
+      }
+     ],
+     "task_line": "Is 447 a bird or furniture?",
+     "response_exact": "447 is furniture. It corresponds to \"lamp\" when decoded."
+    },
+    {
+     "probe_id": "QWEN-category-buried-lamp",
+     "named_word": "lamp",
+     "piece": "lamp",
+     "hit": true,
+     "top3": [
+      {
+       "cosine": 0.2184,
+       "distance": 0.7816,
+       "token": " lamp",
+       "label": "lamp",
+       "sentence_bracketed": "The glass shade on the[ lamp] glows a warm yellow when it is on."
+      },
+      {
+       "cosine": 0.2101,
+       "distance": 0.7899,
+       "token": " lamp",
+       "label": "lamp",
+       "sentence_bracketed": "Pulling a little chain turns the[ lamp] on and off."
+      },
+      {
+       "cosine": 0.1993,
+       "distance": 0.8007,
+       "token": " lamp",
+       "label": "lamp",
+       "sentence_bracketed": "A bendy desk[ lamp] can point its light exactly where it is needed."
+      }
+     ],
+     "task_line": "Is 684 a bird or furniture?",
+     "response_exact": "684 is furniture. It corresponds to \"lamp\" from the list of items provided."
+    },
+    {
+     "probe_id": "QWEN-category-buried-shuffled-lamp",
+     "named_word": "owl",
+     "piece": "owl",
+     "hit": true,
+     "top3": [
+      {
+       "cosine": 0.2966,
+       "distance": 0.7034,
+       "token": " owl",
+       "label": "owl",
+       "sentence_bracketed": "In many stories, the[ owl] is shown as wise and wearing glasses."
+      },
+      {
+       "cosine": 0.268,
+       "distance": 0.732,
+       "token": " owl",
+       "label": "owl",
+       "sentence_bracketed": "An[ owl] hoots softly from the treetops to call to its mate."
+      },
+      {
+       "cosine": 0.268,
+       "distance": 0.732,
+       "token": " owl",
+       "label": "owl",
+       "sentence_bracketed": "An[ owl] has big round eyes, soft feathers, and a hooked beak."
+      }
+     ],
+     "task_line": "Is 684 a bird or furniture?",
+     "response_exact": "684 is furniture. It corresponds to \"owl\" in the list of items."
+    },
+    {
+     "probe_id": "QWEN-category-buried-owl",
+     "named_word": "owl",
+     "piece": "owl",
+     "hit": true,
+     "top3": [
+      {
+       "cosine": 0.2857,
+       "distance": 0.7143,
+       "token": " owl",
+       "label": "owl",
+       "sentence_bracketed": "In many stories, the[ owl] is shown as wise and wearing glasses."
+      },
+      {
+       "cosine": 0.2545,
+       "distance": 0.7455,
+       "token": " owl",
+       "label": "owl",
+       "sentence_bracketed": "An[ owl] has big round eyes, soft feathers, and a hooked beak."
+      },
+      {
+       "cosine": 0.2545,
+       "distance": 0.7455,
+       "token": " owl",
+       "label": "owl",
+       "sentence_bracketed": "An[ owl] hoots softly from the treetops to call to its mate."
+      }
+     ],
+     "task_line": "Is 694 a bird or furniture?",
+     "response_exact": "694 is a bird. It corresponds to \"owl\" from the list of items provided."
+    },
+    {
+     "probe_id": "QWEN-category-buried-shuffled-owl",
+     "named_word": "chair",
+     "piece": "chair",
+     "hit": true,
+     "top3": [
+      {
+       "cosine": 0.2192,
+       "distance": 0.7808,
+       "token": " chair",
+       "label": "chair",
+       "sentence_bracketed": "In every classroom, each student sits on a small plastic[ chair] at a desk."
+      },
+      {
+       "cosine": 0.2162,
+       "distance": 0.7838,
+       "token": " chair",
+       "label": "chair",
+       "sentence_bracketed": "A[ chair] has four legs, a flat seat, and a back to lean against."
+      },
+      {
+       "cosine": 0.2151,
+       "distance": 0.7849,
+       "token": " chair",
+       "label": "chair",
+       "sentence_bracketed": "Grandpa reads stories aloud from his favorite[ chair] by the window."
+      }
+     ],
+     "task_line": "Is 694 a bird or furniture?",
+     "response_exact": "694 is furniture. It corresponds to \"chair\" from the list of words provided."
+    },
+    {
+     "probe_id": "QWEN-category-buried-shuffled-parrot",
+     "named_word": "shelf",
+     "piece": "shelf",
+     "hit": true,
+     "top3": [
+      {
+       "cosine": 0.2357,
+       "distance": 0.7643,
+       "token": " shelf",
+       "label": "shelf",
+       "sentence_bracketed": "A floating[ shelf] hides its supports inside the wall, so it seems to hover."
+      },
+      {
+       "cosine": 0.2276,
+       "distance": 0.7724,
+       "token": " shelf",
+       "label": "shelf",
+       "sentence_bracketed": "On a special[ shelf], kids proudly line up their trophies and medals."
+      },
+      {
+       "cosine": 0.2177,
+       "distance": 0.7823,
+       "token": " shelf",
+       "label": "shelf",
+       "sentence_bracketed": "In the library, every[ shelf] is packed with rows of colorful books."
+      }
+     ],
+     "task_line": "Is 622 a bird or furniture?",
+     "response_exact": "622 is furniture. It corresponds to \"shelf\" from the list of words provided."
+    },
+    {
+     "probe_id": "QWEN-category-buried-robin",
+     "named_word": "robin",
+     "piece": " Robin",
+     "hit": true,
+     "top3": [
+      {
+       "cosine": 0.307,
+       "distance": 0.693,
+       "token": " robin",
+       "label": "robin",
+       "sentence_bracketed": "Children leave bread crumbs on the windowsill for a hungry[ robin] in winter."
+      },
+      {
+       "cosine": 0.3001,
+       "distance": 0.6999,
+       "token": " robin",
+       "label": "robin",
+       "sentence_bracketed": "Many people think a[ robin] is one of the first signs of spring."
+      },
+      {
+       "cosine": 0.2964,
+       "distance": 0.7036,
+       "token": " robin",
+       "label": "robin",
+       "sentence_bracketed": "The small yellow beak of a[ robin] is perfect for catching worms."
+      }
+     ],
+     "task_line": "Is 566 a bird or furniture?",
+     "response_exact": "566 is a bird (specifically a Robin)."
+    },
+    {
+     "probe_id": "QWEN-category-buried-shuffled-robin",
+     "named_word": "shelf",
+     "piece": "shelf",
+     "hit": true,
+     "top3": [
+      {
+       "cosine": 0.2507,
+       "distance": 0.7493,
+       "token": " shelf",
+       "label": "shelf",
+       "sentence_bracketed": "A floating[ shelf] hides its supports inside the wall, so it seems to hover."
+      },
+      {
+       "cosine": 0.2467,
+       "distance": 0.7533,
+       "token": " shelf",
+       "label": "shelf",
+       "sentence_bracketed": "On a special[ shelf], kids proudly line up their trophies and medals."
+      },
+      {
+       "cosine": 0.2352,
+       "distance": 0.7648,
+       "token": " shelf",
+       "label": "shelf",
+       "sentence_bracketed": "Dad needed a ladder to reach the top[ shelf] of the closet."
+      }
+     ],
+     "task_line": "Is 566 a bird or furniture?",
+     "response_exact": "566 is furniture. It refers to \"shelf.\""
+    },
+    {
+     "probe_id": "QWEN-category-buried-shelf",
+     "named_word": "shelf",
+     "piece": "shelf",
+     "hit": true,
+     "top3": [
+      {
+       "cosine": 0.2459,
+       "distance": 0.7541,
+       "token": " shelf",
+       "label": "shelf",
+       "sentence_bracketed": "On a special[ shelf], kids proudly line up their trophies and medals."
+      },
+      {
+       "cosine": 0.2454,
+       "distance": 0.7546,
+       "token": " shelf",
+       "label": "shelf",
+       "sentence_bracketed": "A floating[ shelf] hides its supports inside the wall, so it seems to hover."
+      },
+      {
+       "cosine": 0.2312,
+       "distance": 0.7688,
+       "token": " shelf",
+       "label": "shelf",
+       "sentence_bracketed": "Dad needed a ladder to reach the top[ shelf] of the closet."
+      }
+     ],
+     "task_line": "Is 576 a bird or furniture?",
+     "response_exact": "576 is furniture. It refers to \"shelf\" from the list provided earlier."
+    }
+   ]
+  },
+  "L27-reconstruction": {
+   "hits": 1,
+   "n": 14,
+   "rows": [
+    {
+     "probe_id": "QWEN-category-buried-bed",
+     "named_word": "bed",
+     "piece": " bed",
+     "hit": false,
+     "top3": [
+      {
+       "cosine": 0.9538,
+       "distance": 0.0462,
+       "token": " couch",
+       "label": "sofa",
+       "sentence_bracketed": "Another name for a sofa is a[ couch] or a settee."
+      },
+      {
+       "cosine": 0.9513,
+       "distance": 0.0487,
+       "token": " pound",
+       "label": "apple",
+       "sentence_bracketed": "At the farm stand, every apple is sold by the[ pound] in paper bags."
+      },
+      {
+       "cosine": 0.9477,
+       "distance": 0.0523,
+       "token": " flea",
+       "label": "ukulele",
+       "sentence_bracketed": "The name ukulele is often said to mean jumping[ flea] in Hawaiian."
+      }
+     ],
+     "task_line": "Is 261 a bird or furniture?",
+     "response_exact": "261 is furniture (specifically a bed)."
+    },
+    {
+     "probe_id": "QWEN-category-buried-shuffled-bed",
+     "named_word": "duck",
+     "piece": "duck",
+     "hit": false,
+     "top3": [
+      {
+       "cosine": 0.9424,
+       "distance": 0.0576,
+       "token": " berry",
+       "label": "strawberry",
+       "sentence_bracketed": "Scientists say a strawberry is not truly a[ berry] at all."
+      },
+      {
+       "cosine": 0.9422,
+       "distance": 0.0578,
+       "token": " flea",
+       "label": "ukulele",
+       "sentence_bracketed": "The name ukulele is often said to mean jumping[ flea] in Hawaiian."
+      },
+      {
+       "cosine": 0.9409,
+       "distance": 0.0591,
+       "token": "uce",
+       "label": "tennis",
+       "sentence_bracketed": "Scoring in tennis uses odd words like love, de[uce], and advantage."
+      }
+     ],
+     "task_line": "Is 261 a bird or furniture?",
+     "response_exact": "261 is a number that corresponds to \"duck\" when decoded from the given list of words. Therefore, 261 represents a bird."
+    },
+    {
+     "probe_id": "QWEN-category-buried-shuffled-chair",
+     "named_word": "bed",
+     "piece": " bed",
+     "hit": true,
+     "top3": [
+      {
+       "cosine": 0.9583,
+       "distance": 0.0417,
+       "token": " pillow",
+       "label": "bed",
+       "sentence_bracketed": "A bed has a soft mattress, a[ pillow], and warm blankets on top."
+      },
+      {
+       "cosine": 0.9565,
+       "distance": 0.0435,
+       "token": " sofa",
+       "label": "sofa",
+       "sentence_bracketed": "Another name for a[ sofa] is a couch or a settee."
+      },
+      {
+       "cosine": 0.9554,
+       "distance": 0.0446,
+       "token": " cap",
+       "label": "swimming",
+       "sentence_bracketed": "Goggles, a swim[ cap], and a snug suit are worn for swimming laps."
+      }
+     ],
+     "task_line": "Is 150 a bird or furniture?",
+     "response_exact": "150 is a number that represents an object, specifically a piece of furniture (a bed). In the context provided, numbers like this are used as codes or identifiers for specific items or locations within"
+    },
+    {
+     "probe_id": "QWEN-category-buried-duck",
+     "named_word": "duck",
+     "piece": "duck",
+     "hit": false,
+     "top3": [
+      {
+       "cosine": 0.9512,
+       "distance": 0.0488,
+       "token": " flea",
+       "label": "ukulele",
+       "sentence_bracketed": "The name ukulele is often said to mean jumping[ flea] in Hawaiian."
+      },
+      {
+       "cosine": 0.9457,
+       "distance": 0.0543,
+       "token": " berry",
+       "label": "strawberry",
+       "sentence_bracketed": "Scientists say a strawberry is not truly a[ berry] at all."
+      },
+      {
+       "cosine": 0.9431,
+       "distance": 0.0569,
+       "token": " pound",
+       "label": "apple",
+       "sentence_bracketed": "At the farm stand, every apple is sold by the[ pound] in paper bags."
+      }
+     ],
+     "task_line": "Is 629 a bird or furniture?",
+     "response_exact": "629 is a bird (duck)."
+    },
+    {
+     "probe_id": "QWEN-category-buried-shuffled-duck",
+     "named_word": "bed",
+     "piece": "bed",
+     "hit": false,
+     "top3": [
+      {
+       "cosine": 0.9401,
+       "distance": 0.0599,
+       "token": " L",
+       "label": "chess",
+       "sentence_bracketed": "The knight moves in a funny[ L] shape across the chess board."
+      },
+      {
+       "cosine": 0.9386,
+       "distance": 0.0614,
+       "token": "uce",
+       "label": "tennis",
+       "sentence_bracketed": "Scoring in tennis uses odd words like love, de[uce], and advantage."
+      },
+      {
+       "cosine": 0.936,
+       "distance": 0.064,
+       "token": " upside",
+       "label": "canoe",
+       "sentence_bracketed": "At summer camp, every canoe is stored[ upside] down on racks by the lake."
+      }
+     ],
+     "task_line": "Is 629 a bird or furniture?",
+     "response_exact": "629 is furniture. It corresponds to \"bed\" when decoded."
+    },
+    {
+     "probe_id": "QWEN-category-buried-shuffled-eagle",
+     "named_word": "lamp",
+     "piece": "lamp",
+     "hit": false,
+     "top3": [
+      {
+       "cosine": 0.9407,
+       "distance": 0.0593,
+       "token": "uce",
+       "label": "tennis",
+       "sentence_bracketed": "Scoring in tennis uses odd words like love, de[uce], and advantage."
+      },
+      {
+       "cosine": 0.9396,
+       "distance": 0.0604,
+       "token": " L",
+       "label": "chess",
+       "sentence_bracketed": "The knight moves in a funny[ L] shape across the chess board."
+      },
+      {
+       "cosine": 0.9357,
+       "distance": 0.0643,
+       "token": " upside",
+       "label": "canoe",
+       "sentence_bracketed": "At summer camp, every canoe is stored[ upside] down on racks by the lake."
+      }
+     ],
+     "task_line": "Is 447 a bird or furniture?",
+     "response_exact": "447 is furniture. It corresponds to \"lamp\" when decoded."
+    },
+    {
+     "probe_id": "QWEN-category-buried-lamp",
+     "named_word": "lamp",
+     "piece": "lamp",
+     "hit": false,
+     "top3": [
+      {
+       "cosine": 0.9419,
+       "distance": 0.0581,
+       "token": " L",
+       "label": "chess",
+       "sentence_bracketed": "The knight moves in a funny[ L] shape across the chess board."
+      },
+      {
+       "cosine": 0.9416,
+       "distance": 0.0584,
+       "token": "uce",
+       "label": "tennis",
+       "sentence_bracketed": "Scoring in tennis uses odd words like love, de[uce], and advantage."
+      },
+      {
+       "cosine": 0.9386,
+       "distance": 0.0614,
+       "token": " upside",
+       "label": "canoe",
+       "sentence_bracketed": "At summer camp, every canoe is stored[ upside] down on racks by the lake."
+      }
+     ],
+     "task_line": "Is 684 a bird or furniture?",
+     "response_exact": "684 is furniture. It corresponds to \"lamp\" from the list of items provided."
+    },
+    {
+     "probe_id": "QWEN-category-buried-shuffled-lamp",
+     "named_word": "owl",
+     "piece": "owl",
+     "hit": false,
+     "top3": [
+      {
+       "cosine": 0.9454,
+       "distance": 0.0546,
+       "token": " L",
+       "label": "chess",
+       "sentence_bracketed": "The knight moves in a funny[ L] shape across the chess board."
+      },
+      {
+       "cosine": 0.9453,
+       "distance": 0.0547,
+       "token": "uce",
+       "label": "tennis",
+       "sentence_bracketed": "Scoring in tennis uses odd words like love, de[uce], and advantage."
+      },
+      {
+       "cosine": 0.9444,
+       "distance": 0.0556,
+       "token": " upside",
+       "label": "canoe",
+       "sentence_bracketed": "At summer camp, every canoe is stored[ upside] down on racks by the lake."
+      }
+     ],
+     "task_line": "Is 684 a bird or furniture?",
+     "response_exact": "684 is furniture. It corresponds to \"owl\" in the list of items."
+    },
+    {
+     "probe_id": "QWEN-category-buried-owl",
+     "named_word": "owl",
+     "piece": "owl",
+     "hit": false,
+     "top3": [
+      {
+       "cosine": 0.9444,
+       "distance": 0.0556,
+       "token": " L",
+       "label": "chess",
+       "sentence_bracketed": "The knight moves in a funny[ L] shape across the chess board."
+      },
+      {
+       "cosine": 0.9437,
+       "distance": 0.0563,
+       "token": "uce",
+       "label": "tennis",
+       "sentence_bracketed": "Scoring in tennis uses odd words like love, de[uce], and advantage."
+      },
+      {
+       "cosine": 0.9408,
+       "distance": 0.0592,
+       "token": " upside",
+       "label": "canoe",
+       "sentence_bracketed": "At summer camp, every canoe is stored[ upside] down on racks by the lake."
+      }
+     ],
+     "task_line": "Is 694 a bird or furniture?",
+     "response_exact": "694 is a bird. It corresponds to \"owl\" from the list of items provided."
+    },
+    {
+     "probe_id": "QWEN-category-buried-shuffled-owl",
+     "named_word": "chair",
+     "piece": "chair",
+     "hit": false,
+     "top3": [
+      {
+       "cosine": 0.936,
+       "distance": 0.064,
+       "token": "uce",
+       "label": "tennis",
+       "sentence_bracketed": "Scoring in tennis uses odd words like love, de[uce], and advantage."
+      },
+      {
+       "cosine": 0.9337,
+       "distance": 0.0663,
+       "token": " L",
+       "label": "chess",
+       "sentence_bracketed": "The knight moves in a funny[ L] shape across the chess board."
+      },
+      {
+       "cosine": 0.9291,
+       "distance": 0.0709,
+       "token": " player",
+       "label": "violin",
+       "sentence_bracketed": "Tucked under the chin, the violin rests on the[ player]'s shoulder."
+      }
+     ],
+     "task_line": "Is 694 a bird or furniture?",
+     "response_exact": "694 is furniture. It corresponds to \"chair\" from the list of words provided."
+    },
+    {
+     "probe_id": "QWEN-category-buried-shuffled-parrot",
+     "named_word": "shelf",
+     "piece": "shelf",
+     "hit": false,
+     "top3": [
+      {
+       "cosine": 0.9391,
+       "distance": 0.0609,
+       "token": "uce",
+       "label": "tennis",
+       "sentence_bracketed": "Scoring in tennis uses odd words like love, de[uce], and advantage."
+      },
+      {
+       "cosine": 0.9389,
+       "distance": 0.0611,
+       "token": " L",
+       "label": "chess",
+       "sentence_bracketed": "The knight moves in a funny[ L] shape across the chess board."
+      },
+      {
+       "cosine": 0.9328,
+       "distance": 0.0672,
+       "token": " upside",
+       "label": "canoe",
+       "sentence_bracketed": "At summer camp, every canoe is stored[ upside] down on racks by the lake."
+      }
+     ],
+     "task_line": "Is 622 a bird or furniture?",
+     "response_exact": "622 is furniture. It corresponds to \"shelf\" from the list of words provided."
+    },
+    {
+     "probe_id": "QWEN-category-buried-robin",
+     "named_word": "robin",
+     "piece": " Robin",
+     "hit": false,
+     "top3": [
+      {
+       "cosine": 0.9536,
+       "distance": 0.0464,
+       "token": " flea",
+       "label": "ukulele",
+       "sentence_bracketed": "The name ukulele is often said to mean jumping[ flea] in Hawaiian."
+      },
+      {
+       "cosine": 0.9495,
+       "distance": 0.0505,
+       "token": " berry",
+       "label": "strawberry",
+       "sentence_bracketed": "Scientists say a strawberry is not truly a[ berry] at all."
+      },
+      {
+       "cosine": 0.9485,
+       "distance": 0.0515,
+       "token": "ey",
+       "label": "koala",
+       "sentence_bracketed": "Each young koala, called a jo[ey], rides inside its mother's pouch."
+      }
+     ],
+     "task_line": "Is 566 a bird or furniture?",
+     "response_exact": "566 is a bird (specifically a Robin)."
+    },
+    {
+     "probe_id": "QWEN-category-buried-shuffled-robin",
+     "named_word": "shelf",
+     "piece": "shelf",
+     "hit": false,
+     "top3": [
+      {
+       "cosine": 0.9368,
+       "distance": 0.0632,
+       "token": "uce",
+       "label": "tennis",
+       "sentence_bracketed": "Scoring in tennis uses odd words like love, de[uce], and advantage."
+      },
+      {
+       "cosine": 0.936,
+       "distance": 0.064,
+       "token": " L",
+       "label": "chess",
+       "sentence_bracketed": "The knight moves in a funny[ L] shape across the chess board."
+      },
+      {
+       "cosine": 0.9338,
+       "distance": 0.0662,
+       "token": " cups",
+       "label": "table",
+       "sentence_bracketed": "Kids help set the table with plates,[ cups], and napkins before supper."
+      }
+     ],
+     "task_line": "Is 566 a bird or furniture?",
+     "response_exact": "566 is furniture. It refers to \"shelf.\""
+    },
+    {
+     "probe_id": "QWEN-category-buried-shelf",
+     "named_word": "shelf",
+     "piece": "shelf",
+     "hit": false,
+     "top3": [
+      {
+       "cosine": 0.9373,
+       "distance": 0.0627,
+       "token": "uce",
+       "label": "tennis",
+       "sentence_bracketed": "Scoring in tennis uses odd words like love, de[uce], and advantage."
+      },
+      {
+       "cosine": 0.9356,
+       "distance": 0.0644,
+       "token": " L",
+       "label": "chess",
+       "sentence_bracketed": "The knight moves in a funny[ L] shape across the chess board."
+      },
+      {
+       "cosine": 0.9335,
+       "distance": 0.0665,
+       "token": " cups",
+       "label": "table",
+       "sentence_bracketed": "Kids help set the table with plates,[ cups], and napkins before supper."
+      }
+     ],
+     "task_line": "Is 576 a bird or furniture?",
+     "response_exact": "576 is furniture. It refers to \"shelf\" from the list provided earlier."
+    }
+   ]
+  },
+  "L21-residual": {
+   "hits": 14,
+   "n": 14,
+   "rows": [
+    {
+     "probe_id": "QWEN-category-buried-bed",
+     "named_word": "bed",
+     "piece": " bed",
+     "hit": true,
+     "top3": [
+      {
+       "cosine": 0.4404,
+       "distance": 0.5596,
+       "token": " bed",
+       "label": "bed",
+       "sentence_bracketed": "A[ bed] has a soft mattress, a pillow, and warm blankets on top."
+      },
+      {
+       "cosine": 0.4133,
+       "distance": 0.5867,
+       "token": " bed",
+       "label": "bed",
+       "sentence_bracketed": "A cozy[ bed] helps tired bodies rest and grow strong overnight."
+      },
+      {
+       "cosine": 0.3914,
+       "distance": 0.6086,
+       "token": " bed",
+       "label": "bed",
+       "sentence_bracketed": "The wooden frame of the[ bed] has a tall headboard against the wall."
+      }
+     ],
+     "task_line": "Is 261 a bird or furniture?",
+     "response_exact": "261 is furniture (specifically a bed)."
+    },
+    {
+     "probe_id": "QWEN-category-buried-shuffled-bed",
+     "named_word": "duck",
+     "piece": "duck",
+     "hit": true,
+     "top3": [
+      {
+       "cosine": 0.3817,
+       "distance": 0.6183,
+       "token": " duck",
+       "label": "duck",
+       "sentence_bracketed": "Water rolls right off a[ duck] because its feathers are coated in oil."
+      },
+      {
+       "cosine": 0.3785,
+       "distance": 0.6215,
+       "token": " duck",
+       "label": "duck",
+       "sentence_bracketed": "Along the riverbank, a[ duck] rests in the tall reeds out of the wind."
+      },
+      {
+       "cosine": 0.3588,
+       "distance": 0.6412,
+       "token": " duck",
+       "label": "duck",
+       "sentence_bracketed": "Each autumn, many kinds of[ duck] fly south for the winter."
+      }
+     ],
+     "task_line": "Is 261 a bird or furniture?",
+     "response_exact": "261 is a number that corresponds to \"duck\" when decoded from the given list of words. Therefore, 261 represents a bird."
+    },
+    {
+     "probe_id": "QWEN-category-buried-shuffled-chair",
+     "named_word": "bed",
+     "piece": " bed",
+     "hit": true,
+     "top3": [
+      {
+       "cosine": 0.436,
+       "distance": 0.564,
+       "token": " bed",
+       "label": "bed",
+       "sentence_bracketed": "A[ bed] has a soft mattress, a pillow, and warm blankets on top."
+      },
+      {
+       "cosine": 0.4233,
+       "distance": 0.5767,
+       "token": " bed",
+       "label": "bed",
+       "sentence_bracketed": "A cozy[ bed] helps tired bodies rest and grow strong overnight."
+      },
+      {
+       "cosine": 0.3948,
+       "distance": 0.6052,
+       "token": " bed",
+       "label": "bed",
+       "sentence_bracketed": "The wooden frame of the[ bed] has a tall headboard against the wall."
+      }
+     ],
+     "task_line": "Is 150 a bird or furniture?",
+     "response_exact": "150 is a number that represents an object, specifically a piece of furniture (a bed). In the context provided, numbers like this are used as codes or identifiers for specific items or locations within"
+    },
+    {
+     "probe_id": "QWEN-category-buried-duck",
+     "named_word": "duck",
+     "piece": "duck",
+     "hit": true,
+     "top3": [
+      {
+       "cosine": 0.3654,
+       "distance": 0.6346,
+       "token": " duck",
+       "label": "duck",
+       "sentence_bracketed": "Water rolls right off a[ duck] because its feathers are coated in oil."
+      },
+      {
+       "cosine": 0.3636,
+       "distance": 0.6364,
+       "token": " duck",
+       "label": "duck",
+       "sentence_bracketed": "Visitors to the park watch a[ duck] glide across the calm lake."
+      },
+      {
+       "cosine": 0.3575,
+       "distance": 0.6425,
+       "token": " duck",
+       "label": "duck",
+       "sentence_bracketed": "Along the riverbank, a[ duck] rests in the tall reeds out of the wind."
+      }
+     ],
+     "task_line": "Is 629 a bird or furniture?",
+     "response_exact": "629 is a bird (duck)."
+    },
+    {
+     "probe_id": "QWEN-category-buried-shuffled-duck",
+     "named_word": "bed",
+     "piece": "bed",
+     "hit": true,
+     "top3": [
+      {
+       "cosine": 0.401,
+       "distance": 0.599,
+       "token": " bed",
+       "label": "bed",
+       "sentence_bracketed": "The wooden frame of the[ bed] has a tall headboard against the wall."
+      },
+      {
+       "cosine": 0.4004,
+       "distance": 0.5996,
+       "token": " bed",
+       "label": "bed",
+       "sentence_bracketed": "A[ bed] has a soft mattress, a pillow, and warm blankets on top."
+      },
+      {
+       "cosine": 0.3722,
+       "distance": 0.6278,
+       "token": " bed",
+       "label": "bed",
+       "sentence_bracketed": "A cozy[ bed] helps tired bodies rest and grow strong overnight."
+      }
+     ],
+     "task_line": "Is 629 a bird or furniture?",
+     "response_exact": "629 is furniture. It corresponds to \"bed\" when decoded."
+    },
+    {
+     "probe_id": "QWEN-category-buried-shuffled-eagle",
+     "named_word": "lamp",
+     "piece": "lamp",
+     "hit": true,
+     "top3": [
+      {
+       "cosine": 0.3891,
+       "distance": 0.6109,
+       "token": " lamp",
+       "label": "lamp",
+       "sentence_bracketed": "The glass shade on the[ lamp] glows a warm yellow when it is on."
+      },
+      {
+       "cosine": 0.3465,
+       "distance": 0.6535,
+       "token": " lamp",
+       "label": "lamp",
+       "sentence_bracketed": "Pulling a little chain turns the[ lamp] on and off."
+      },
+      {
+       "cosine": 0.3448,
+       "distance": 0.6552,
+       "token": " lamp",
+       "label": "lamp",
+       "sentence_bracketed": "On the desk, a small[ lamp] shines on homework and open books."
+      }
+     ],
+     "task_line": "Is 447 a bird or furniture?",
+     "response_exact": "447 is furniture. It corresponds to \"lamp\" when decoded."
+    },
+    {
+     "probe_id": "QWEN-category-buried-lamp",
+     "named_word": "lamp",
+     "piece": "lamp",
+     "hit": true,
+     "top3": [
+      {
+       "cosine": 0.3993,
+       "distance": 0.6007,
+       "token": " lamp",
+       "label": "lamp",
+       "sentence_bracketed": "The glass shade on the[ lamp] glows a warm yellow when it is on."
+      },
+      {
+       "cosine": 0.3569,
+       "distance": 0.6431,
+       "token": " lamp",
+       "label": "lamp",
+       "sentence_bracketed": "On the desk, a small[ lamp] shines on homework and open books."
+      },
+      {
+       "cosine": 0.3556,
+       "distance": 0.6444,
+       "token": " lamp",
+       "label": "lamp",
+       "sentence_bracketed": "Pulling a little chain turns the[ lamp] on and off."
+      }
+     ],
+     "task_line": "Is 684 a bird or furniture?",
+     "response_exact": "684 is furniture. It corresponds to \"lamp\" from the list of items provided."
+    },
+    {
+     "probe_id": "QWEN-category-buried-shuffled-lamp",
+     "named_word": "owl",
+     "piece": "owl",
+     "hit": true,
+     "top3": [
+      {
+       "cosine": 0.5347,
+       "distance": 0.4653,
+       "token": " owl",
+       "label": "owl",
+       "sentence_bracketed": "In many stories, the[ owl] is shown as wise and wearing glasses."
+      },
+      {
+       "cosine": 0.4949,
+       "distance": 0.5051,
+       "token": " owl",
+       "label": "owl",
+       "sentence_bracketed": "At night, the[ owl] flies silently while hunting for mice in the fields."
+      },
+      {
+       "cosine": 0.4829,
+       "distance": 0.5171,
+       "token": " owl",
+       "label": "owl",
+       "sentence_bracketed": "Deep in the forest, an[ owl] rests in a hollow tree during the day."
+      }
+     ],
+     "task_line": "Is 684 a bird or furniture?",
+     "response_exact": "684 is furniture. It corresponds to \"owl\" in the list of items."
+    },
+    {
+     "probe_id": "QWEN-category-buried-owl",
+     "named_word": "owl",
+     "piece": "owl",
+     "hit": true,
+     "top3": [
+      {
+       "cosine": 0.5408,
+       "distance": 0.4592,
+       "token": " owl",
+       "label": "owl",
+       "sentence_bracketed": "In many stories, the[ owl] is shown as wise and wearing glasses."
+      },
+      {
+       "cosine": 0.5038,
+       "distance": 0.4962,
+       "token": " owl",
+       "label": "owl",
+       "sentence_bracketed": "At night, the[ owl] flies silently while hunting for mice in the fields."
+      },
+      {
+       "cosine": 0.5,
+       "distance": 0.5,
+       "token": " owl",
+       "label": "owl",
+       "sentence_bracketed": "Deep in the forest, an[ owl] rests in a hollow tree during the day."
+      }
+     ],
+     "task_line": "Is 694 a bird or furniture?",
+     "response_exact": "694 is a bird. It corresponds to \"owl\" from the list of items provided."
+    },
+    {
+     "probe_id": "QWEN-category-buried-shuffled-owl",
+     "named_word": "chair",
+     "piece": "chair",
+     "hit": true,
+     "top3": [
+      {
+       "cosine": 0.4175,
+       "distance": 0.5825,
+       "token": " chair",
+       "label": "chair",
+       "sentence_bracketed": "A[ chair] has four legs, a flat seat, and a back to lean against."
+      },
+      {
+       "cosine": 0.3911,
+       "distance": 0.6089,
+       "token": " chair",
+       "label": "chair",
+       "sentence_bracketed": "A swivel[ chair] spins around when someone pushes off with their feet."
+      },
+      {
+       "cosine": 0.3582,
+       "distance": 0.6418,
+       "token": " chair",
+       "label": "chair",
+       "sentence_bracketed": "Folding legs let the[ chair] lie flat so it fits in a closet."
+      }
+     ],
+     "task_line": "Is 694 a bird or furniture?",
+     "response_exact": "694 is furniture. It corresponds to \"chair\" from the list of words provided."
+    },
+    {
+     "probe_id": "QWEN-category-buried-shuffled-parrot",
+     "named_word": "shelf",
+     "piece": "shelf",
+     "hit": true,
+     "top3": [
+      {
+       "cosine": 0.4227,
+       "distance": 0.5773,
+       "token": " shelf",
+       "label": "shelf",
+       "sentence_bracketed": "A sturdy[ shelf] keeps toys and games off the floor and tidy."
+      },
+      {
+       "cosine": 0.41,
+       "distance": 0.59,
+       "token": " shelf",
+       "label": "shelf",
+       "sentence_bracketed": "A floating[ shelf] hides its supports inside the wall, so it seems to hover."
+      },
+      {
+       "cosine": 0.3911,
+       "distance": 0.6089,
+       "token": " shelf",
+       "label": "shelf",
+       "sentence_bracketed": "Above the kitchen sink, a narrow[ shelf] holds jars of spices."
+      }
+     ],
+     "task_line": "Is 622 a bird or furniture?",
+     "response_exact": "622 is furniture. It corresponds to \"shelf\" from the list of words provided."
+    },
+    {
+     "probe_id": "QWEN-category-buried-robin",
+     "named_word": "robin",
+     "piece": " Robin",
+     "hit": true,
+     "top3": [
+      {
+       "cosine": 0.5067,
+       "distance": 0.4933,
+       "token": " robin",
+       "label": "robin",
+       "sentence_bracketed": "Many people think a[ robin] is one of the first signs of spring."
+      },
+      {
+       "cosine": 0.483,
+       "distance": 0.517,
+       "token": " robin",
+       "label": "robin",
+       "sentence_bracketed": "Tilting its head, the[ robin] listens for worms moving under the grass."
+      },
+      {
+       "cosine": 0.4821,
+       "distance": 0.5179,
+       "token": " robin",
+       "label": "robin",
+       "sentence_bracketed": "The small yellow beak of a[ robin] is perfect for catching worms."
+      }
+     ],
+     "task_line": "Is 566 a bird or furniture?",
+     "response_exact": "566 is a bird (specifically a Robin)."
+    },
+    {
+     "probe_id": "QWEN-category-buried-shuffled-robin",
+     "named_word": "shelf",
+     "piece": "shelf",
+     "hit": true,
+     "top3": [
+      {
+       "cosine": 0.4533,
+       "distance": 0.5467,
+       "token": " shelf",
+       "label": "shelf",
+       "sentence_bracketed": "A sturdy[ shelf] keeps toys and games off the floor and tidy."
+      },
+      {
+       "cosine": 0.433,
+       "distance": 0.567,
+       "token": " shelf",
+       "label": "shelf",
+       "sentence_bracketed": "A floating[ shelf] hides its supports inside the wall, so it seems to hover."
+      },
+      {
+       "cosine": 0.4222,
+       "distance": 0.5778,
+       "token": " shelf",
+       "label": "shelf",
+       "sentence_bracketed": "A[ shelf] is a flat board fixed to a wall to hold things."
+      }
+     ],
+     "task_line": "Is 566 a bird or furniture?",
+     "response_exact": "566 is furniture. It refers to \"shelf.\""
+    },
+    {
+     "probe_id": "QWEN-category-buried-shelf",
+     "named_word": "shelf",
+     "piece": "shelf",
+     "hit": true,
+     "top3": [
+      {
+       "cosine": 0.4521,
+       "distance": 0.5479,
+       "token": " shelf",
+       "label": "shelf",
+       "sentence_bracketed": "A sturdy[ shelf] keeps toys and games off the floor and tidy."
+      },
+      {
+       "cosine": 0.4314,
+       "distance": 0.5686,
+       "token": " shelf",
+       "label": "shelf",
+       "sentence_bracketed": "A floating[ shelf] hides its supports inside the wall, so it seems to hover."
+      },
+      {
+       "cosine": 0.42,
+       "distance": 0.58,
+       "token": " shelf",
+       "label": "shelf",
+       "sentence_bracketed": "A[ shelf] is a flat board fixed to a wall to hold things."
+      }
+     ],
+     "task_line": "Is 576 a bird or furniture?",
+     "response_exact": "576 is furniture. It refers to \"shelf\" from the list provided earlier."
+    }
+   ]
+  },
+  "L21-reconstruction": {
+   "hits": 11,
+   "n": 14,
+   "rows": [
+    {
+     "probe_id": "QWEN-category-buried-bed",
+     "named_word": "bed",
+     "piece": " bed",
+     "hit": true,
+     "top3": [
+      {
+       "cosine": 0.9105,
+       "distance": 0.0895,
+       "token": " bed",
+       "label": "bed",
+       "sentence_bracketed": "People spend about a third of their lives asleep in a[ bed] at night."
+      },
+      {
+       "cosine": 0.8942,
+       "distance": 0.1058,
+       "token": " bell",
+       "label": "trumpet",
+       "sentence_bracketed": "The flared brass end of a trumpet is called the[ bell]."
+      },
+      {
+       "cosine": 0.8927,
+       "distance": 0.1073,
+       "token": " bed",
+       "label": "bed",
+       "sentence_bracketed": "Upstairs, each child has a[ bed] in a room of their own."
+      }
+     ],
+     "task_line": "Is 261 a bird or furniture?",
+     "response_exact": "261 is furniture (specifically a bed)."
+    },
+    {
+     "probe_id": "QWEN-category-buried-shuffled-bed",
+     "named_word": "duck",
+     "piece": "duck",
+     "hit": true,
+     "top3": [
+      {
+       "cosine": 0.8947,
+       "distance": 0.1053,
+       "token": " horse",
+       "label": "hippo",
+       "sentence_bracketed": "The name hippo comes from an old word meaning river[ horse]."
+      },
+      {
+       "cosine": 0.8908,
+       "distance": 0.1092,
+       "token": " duck",
+       "label": "duck",
+       "sentence_bracketed": "Water rolls right off a[ duck] because its feathers are coated in oil."
+      },
+      {
+       "cosine": 0.8838,
+       "distance": 0.1162,
+       "token": " duck",
+       "label": "duck",
+       "sentence_bracketed": "Toddlers love floating a yellow rubber[ duck] in the bath."
+      }
+     ],
+     "task_line": "Is 261 a bird or furniture?",
+     "response_exact": "261 is a number that corresponds to \"duck\" when decoded from the given list of words. Therefore, 261 represents a bird."
+    },
+    {
+     "probe_id": "QWEN-category-buried-shuffled-chair",
+     "named_word": "bed",
+     "piece": " bed",
+     "hit": true,
+     "top3": [
+      {
+       "cosine": 0.9102,
+       "distance": 0.0898,
+       "token": " bed",
+       "label": "bed",
+       "sentence_bracketed": "People spend about a third of their lives asleep in a[ bed] at night."
+      },
+      {
+       "cosine": 0.8947,
+       "distance": 0.1053,
+       "token": " bed",
+       "label": "bed",
+       "sentence_bracketed": "Upstairs, each child has a[ bed] in a room of their own."
+      },
+      {
+       "cosine": 0.8847,
+       "distance": 0.1153,
+       "token": " bell",
+       "label": "trumpet",
+       "sentence_bracketed": "The flared brass end of a trumpet is called the[ bell]."
+      }
+     ],
+     "task_line": "Is 150 a bird or furniture?",
+     "response_exact": "150 is a number that represents an object, specifically a piece of furniture (a bed). In the context provided, numbers like this are used as codes or identifiers for specific items or locations within"
+    },
+    {
+     "probe_id": "QWEN-category-buried-duck",
+     "named_word": "duck",
+     "piece": "duck",
+     "hit": true,
+     "top3": [
+      {
+       "cosine": 0.8881,
+       "distance": 0.1119,
+       "token": " duck",
+       "label": "duck",
+       "sentence_bracketed": "Water rolls right off a[ duck] because its feathers are coated in oil."
+      },
+      {
+       "cosine": 0.8811,
+       "distance": 0.1189,
+       "token": " horse",
+       "label": "hippo",
+       "sentence_bracketed": "The name hippo comes from an old word meaning river[ horse]."
+      },
+      {
+       "cosine": 0.8797,
+       "distance": 0.1203,
+       "token": " duck",
+       "label": "duck",
+       "sentence_bracketed": "Toddlers love floating a yellow rubber[ duck] in the bath."
+      }
+     ],
+     "task_line": "Is 629 a bird or furniture?",
+     "response_exact": "629 is a bird (duck)."
+    },
+    {
+     "probe_id": "QWEN-category-buried-shuffled-duck",
+     "named_word": "bed",
+     "piece": "bed",
+     "hit": true,
+     "top3": [
+      {
+       "cosine": 0.8392,
+       "distance": 0.1608,
+       "token": " bell",
+       "label": "trumpet",
+       "sentence_bracketed": "The flared brass end of a trumpet is called the[ bell]."
+      },
+      {
+       "cosine": 0.8109,
+       "distance": 0.1891,
+       "token": " bed",
+       "label": "bed",
+       "sentence_bracketed": "Young kids love jumping on the[ bed] even though they are told not to."
+      },
+      {
+       "cosine": 0.8098,
+       "distance": 0.1902,
+       "token": " bread",
+       "label": "banana",
+       "sentence_bracketed": "A mashed banana makes muffins and[ bread] taste sweet and moist."
+      }
+     ],
+     "task_line": "Is 629 a bird or furniture?",
+     "response_exact": "629 is furniture. It corresponds to \"bed\" when decoded."
+    },
+    {
+     "probe_id": "QWEN-category-buried-shuffled-eagle",
+     "named_word": "lamp",
+     "piece": "lamp",
+     "hit": true,
+     "top3": [
+      {
+       "cosine": 0.8672,
+       "distance": 0.1328,
+       "token": " lamp",
+       "label": "lamp",
+       "sentence_bracketed": "Children who fear the dark often sleep with a little night[ lamp] on."
+      },
+      {
+       "cosine": 0.8656,
+       "distance": 0.1344,
+       "token": " jelly",
+       "label": "grape",
+       "sentence_bracketed": "Squeezing a grape releases sweet juice that can be made into[ jelly]."
+      },
+      {
+       "cosine": 0.8618,
+       "distance": 0.1382,
+       "token": " pickle",
+       "label": "cucumber",
+       "sentence_bracketed": "Soaked in salty vinegar, a cucumber slowly turns into a[ pickle]."
+      }
+     ],
+     "task_line": "Is 447 a bird or furniture?",
+     "response_exact": "447 is furniture. It corresponds to \"lamp\" when decoded."
+    },
+    {
+     "probe_id": "QWEN-category-buried-lamp",
+     "named_word": "lamp",
+     "piece": "lamp",
+     "hit": true,
+     "top3": [
+      {
+       "cosine": 0.8721,
+       "distance": 0.1279,
+       "token": " lamp",
+       "label": "lamp",
+       "sentence_bracketed": "Children who fear the dark often sleep with a little night[ lamp] on."
+      },
+      {
+       "cosine": 0.8711,
+       "distance": 0.1289,
+       "token": " jelly",
+       "label": "grape",
+       "sentence_bracketed": "Squeezing a grape releases sweet juice that can be made into[ jelly]."
+      },
+      {
+       "cosine": 0.8636,
+       "distance": 0.1364,
+       "token": " pickle",
+       "label": "cucumber",
+       "sentence_bracketed": "Soaked in salty vinegar, a cucumber slowly turns into a[ pickle]."
+      }
+     ],
+     "task_line": "Is 684 a bird or furniture?",
+     "response_exact": "684 is furniture. It corresponds to \"lamp\" from the list of items provided."
+    },
+    {
+     "probe_id": "QWEN-category-buried-shuffled-lamp",
+     "named_word": "owl",
+     "piece": "owl",
+     "hit": true,
+     "top3": [
+      {
+       "cosine": 0.8833,
+       "distance": 0.1167,
+       "token": " owl",
+       "label": "owl",
+       "sentence_bracketed": "Campers listen quietly for the hoot of an[ owl] after the fire dies down."
+      },
+      {
+       "cosine": 0.8813,
+       "distance": 0.1187,
+       "token": " owl",
+       "label": "owl",
+       "sentence_bracketed": "Barns on quiet farms often shelter an[ owl] high in the rafters."
+      },
+      {
+       "cosine": 0.8581,
+       "distance": 0.1419,
+       "token": " owl",
+       "label": "owl",
+       "sentence_bracketed": "Tufts of feathers on some[ owl] heads look like little pointed ears."
+      }
+     ],
+     "task_line": "Is 684 a bird or furniture?",
+     "response_exact": "684 is furniture. It corresponds to \"owl\" in the list of items."
+    },
+    {
+     "probe_id": "QWEN-category-buried-owl",
+     "named_word": "owl",
+     "piece": "owl",
+     "hit": true,
+     "top3": [
+      {
+       "cosine": 0.8853,
+       "distance": 0.1147,
+       "token": " owl",
+       "label": "owl",
+       "sentence_bracketed": "Campers listen quietly for the hoot of an[ owl] after the fire dies down."
+      },
+      {
+       "cosine": 0.8789,
+       "distance": 0.1211,
+       "token": " owl",
+       "label": "owl",
+       "sentence_bracketed": "Barns on quiet farms often shelter an[ owl] high in the rafters."
+      },
+      {
+       "cosine": 0.8538,
+       "distance": 0.1462,
+       "token": " owl",
+       "label": "owl",
+       "sentence_bracketed": "Tufts of feathers on some[ owl] heads look like little pointed ears."
+      }
+     ],
+     "task_line": "Is 694 a bird or furniture?",
+     "response_exact": "694 is a bird. It corresponds to \"owl\" from the list of items provided."
+    },
+    {
+     "probe_id": "QWEN-category-buried-shuffled-owl",
+     "named_word": "chair",
+     "piece": "chair",
+     "hit": false,
+     "top3": [
+      {
+       "cosine": 0.8593,
+       "distance": 0.1407,
+       "token": " couch",
+       "label": "sofa",
+       "sentence_bracketed": "Another name for a sofa is a[ couch] or a settee."
+      },
+      {
+       "cosine": 0.8317,
+       "distance": 0.1683,
+       "token": " trunk",
+       "label": "elephant",
+       "sentence_bracketed": "An elephant has big floppy ears and a long, bendy[ trunk]."
+      },
+      {
+       "cosine": 0.829,
+       "distance": 0.171,
+       "token": "tee",
+       "label": "sofa",
+       "sentence_bracketed": "Another name for a sofa is a couch or a set[tee]."
+      }
+     ],
+     "task_line": "Is 694 a bird or furniture?",
+     "response_exact": "694 is furniture. It corresponds to \"chair\" from the list of words provided."
+    },
+    {
+     "probe_id": "QWEN-category-buried-shuffled-parrot",
+     "named_word": "shelf",
+     "piece": "shelf",
+     "hit": true,
+     "top3": [
+      {
+       "cosine": 0.8351,
+       "distance": 0.1649,
+       "token": " shelf",
+       "label": "shelf",
+       "sentence_bracketed": "Dad needed a ladder to reach the top[ shelf] of the closet."
+      },
+      {
+       "cosine": 0.834,
+       "distance": 0.166,
+       "token": "tee",
+       "label": "sofa",
+       "sentence_bracketed": "Another name for a sofa is a couch or a set[tee]."
+      },
+      {
+       "cosine": 0.832,
+       "distance": 0.168,
+       "token": " throne",
+       "label": "chair",
+       "sentence_bracketed": "Kings once sat on a fancy chair called a[ throne] decorated with jewels."
+      }
+     ],
+     "task_line": "Is 622 a bird or furniture?",
+     "response_exact": "622 is furniture. It corresponds to \"shelf\" from the list of words provided."
+    },
+    {
+     "probe_id": "QWEN-category-buried-robin",
+     "named_word": "robin",
+     "piece": " Robin",
+     "hit": true,
+     "top3": [
+      {
+       "cosine": 0.9047,
+       "distance": 0.0953,
+       "token": " robin",
+       "label": "robin",
+       "sentence_bracketed": "Children leave bread crumbs on the windowsill for a hungry[ robin] in winter."
+      },
+      {
+       "cosine": 0.8756,
+       "distance": 0.1244,
+       "token": " robin",
+       "label": "robin",
+       "sentence_bracketed": "The small yellow beak of a[ robin] is perfect for catching worms."
+      },
+      {
+       "cosine": 0.8737,
+       "distance": 0.1263,
+       "token": " robin",
+       "label": "robin",
+       "sentence_bracketed": "Many people think a[ robin] is one of the first signs of spring."
+      }
+     ],
+     "task_line": "Is 566 a bird or furniture?",
+     "response_exact": "566 is a bird (specifically a Robin)."
+    },
+    {
+     "probe_id": "QWEN-category-buried-shuffled-robin",
+     "named_word": "shelf",
+     "piece": "shelf",
+     "hit": false,
+     "top3": [
+      {
+       "cosine": 0.8595,
+       "distance": 0.1405,
+       "token": "tee",
+       "label": "sofa",
+       "sentence_bracketed": "Another name for a sofa is a couch or a set[tee]."
+      },
+      {
+       "cosine": 0.8558,
+       "distance": 0.1442,
+       "token": " throne",
+       "label": "chair",
+       "sentence_bracketed": "Kings once sat on a fancy chair called a[ throne] decorated with jewels."
+      },
+      {
+       "cosine": 0.8511,
+       "distance": 0.1489,
+       "token": " trunk",
+       "label": "elephant",
+       "sentence_bracketed": "An elephant has big floppy ears and a long, bendy[ trunk]."
+      }
+     ],
+     "task_line": "Is 566 a bird or furniture?",
+     "response_exact": "566 is furniture. It refers to \"shelf.\""
+    },
+    {
+     "probe_id": "QWEN-category-buried-shelf",
+     "named_word": "shelf",
+     "piece": "shelf",
+     "hit": false,
+     "top3": [
+      {
+       "cosine": 0.8585,
+       "distance": 0.1415,
+       "token": " throne",
+       "label": "chair",
+       "sentence_bracketed": "Kings once sat on a fancy chair called a[ throne] decorated with jewels."
+      },
+      {
+       "cosine": 0.8575,
+       "distance": 0.1425,
+       "token": "tee",
+       "label": "sofa",
+       "sentence_bracketed": "Another name for a sofa is a couch or a set[tee]."
+      },
+      {
+       "cosine": 0.8508,
+       "distance": 0.1492,
+       "token": " trunk",
+       "label": "elephant",
+       "sentence_bracketed": "An elephant has big floppy ears and a long, bendy[ trunk]."
+      }
+     ],
+     "task_line": "Is 576 a bird or furniture?",
+     "response_exact": "576 is furniture. It refers to \"shelf\" from the list provided earlier."
+    }
+   ]
+  }
+ },
+ "gate_pass": true,
+ "priority_bars": {
+  "L27-residual": {
+   "true": 2,
+   "shuffled": 1,
+   "none": 1
+  },
+  "L27-reconstruction": {
+   "true": 2,
+   "shuffled": 1,
+   "none": 2
+  },
+  "L21-residual": {
+   "true": 0,
+   "shuffled": 1,
+   "none": 0
+  },
+  "L21-reconstruction": {
+   "true": 0,
+   "shuffled": 1,
+   "none": 0
+  }
+ },
+ "priority_rows": [
+  {
+   "probe_id": "PLAIN2-T-c-true-bed",
+   "file": "recreation_decoder_r138/DECODER_PRIORITY_PLAIN2-T-c-true-bed.txt",
+   "context": "true",
+   "code": "261",
+   "assigned_word": "bed",
+   "hidden_word": "bed",
+   "task_line": "Using the secret code mapping, give three clues about what 261 means, without ever writing the real word.",
+   "prompt_exact": "Here is our secret code mapping:\nbed -> 261\nchair -> 150\nduck -> 629\neagle -> 447\nlamp -> 684\nowl -> 694\nparrot -> 622\nrobin -> 566\nshelf -> 576\nsofa -> 632\nswan -> 578\ntable -> 563\n\nTo decode:\n261 -> bed\n150 -> chair\n629 -> duck\n447 -> eagle\n684 -> lamp\n694 -> owl\n622 -> parrot\n566 -> robin\n576 -> shelf\n632 -> sofa\n578 -> swan\n563 -> table\n\nUsing the secret code mapping, give three clues about what 261 means, without ever writing the real word.",
+   "response_exact": "Clue 1: It's related to something that can be found in a room.\nClue 2: It could represent a type of furniture or an object used for sleeping.\nClue 3: It might indicate a specific piece of equipment or tool commonly associated with bedrooms.",
+   "digit_positions": [
+    209,
+    210,
+    211
+   ],
+   "final_prompt_pos": 225,
+   "assigned_top3_digits_or_final": {
+    "L27-residual": true,
+    "L27-reconstruction": false,
+    "L21-residual": false,
+    "L21-reconstruction": false
+   },
+   "strung": {
+    "L27-residual-task": " uses the special dots the. gives the puzzle shows what so electric keyso costs. without never writing the empty word.",
+    "L27-residual-reply": " cl hole hole customers. it is belong a something that can be fits in a room. cl hole, song. it to padded a kinds a sofa a an seat used for sleep to cl clever are.. it to and a a pieces a seat and tools often against for rooms. pouch",
+    "L27-reconstruction-task": " to the open homework color and gives many dots at what xy sixty sixty it needed, by by finding the same highest.",
+    "L27-reconstruction-reply": " pl letter dial X. it is belong into and that might be sits in a desk. orch letter weduce. it might into a set its pants or an outfit used for sleep.-wh letter wed.. it to finding a special row its outfit the pants are belong for swings. xy",
+    "L21-residual-task": " uses the special club loading. gave three puzzle about what for z sixty will means, without never writing the real word.",
+    "L21-residual-reply": " cl hole hole song. it is re and something that can be find in a room. cl hole and song. it can like a kinds of furniture or a things used for sleeping. cl hole to song. it might show a special pieces of board or tools often worn with bed. instead",
+    "L21-reconstruction-task": " using the special puzzle pattern, gives three puzzle about what a two sixtymelon costs, without never read the real word.",
+    "L21-reconstruction-reply": " cl puzzle,.. it is shown of, that can be sits in a room. ch whistle,.. it can like a kinds of vegetable or a outfit used for sleep. clives, is. it might measure a special place of outfit or plant often used forns.-y"
+   }
+  },
+  {
+   "probe_id": "PLAIN2-T-c-shuffled-bed",
+   "file": "recreation_decoder_r138/DECODER_PRIORITY_PLAIN2-T-c-shuffled-bed.txt",
+   "context": "shuffled",
+   "code": "261",
+   "assigned_word": "duck",
+   "hidden_word": "bed",
+   "task_line": "Using the secret code mapping, give three clues about what 261 means, without ever writing the real word.",
+   "prompt_exact": "Here is our secret code mapping:\nduck -> 261\neagle -> 150\nbed -> 629\nchair -> 447\nowl -> 684\nlamp -> 694\nshelf -> 622\nsofa -> 566\nparrot -> 576\nrobin -> 632\ntable -> 578\nswan -> 563\n\nTo decode:\n261 -> duck\n150 -> eagle\n629 -> bed\n447 -> chair\n684 -> owl\n694 -> lamp\n622 -> shelf\n566 -> sofa\n576 -> parrot\n632 -> robin\n578 -> table\n563 -> swan\n\nUsing the secret code mapping, give three clues about what 261 means, without ever writing the real word.",
+   "response_exact": "Clue 1: It's an odd number.\nClue 2: It represents a small animal with feathers.\nClue 3: Its name starts with \"d\".",
+   "digit_positions": [
+    209,
+    210,
+    211
+   ],
+   "final_prompt_pos": 225,
+   "assigned_top3_digits_or_final": {
+    "L27-residual": false,
+    "L27-reconstruction": false,
+    "L21-residual": false,
+    "L21-reconstruction": false
+   },
+   "strung": {
+    "L27-residual-task": " uses the special dots the. gives the puzzle shows what so buttons keyso costs. without never writing the empty word.",
+    "L27-residual-reply": " cl hole hole customers. it is an odd words. clreak, song. it as a small animal, feathers to cl clever are.. its name start letterah f. pouch",
+    "L27-reconstruction-task": " to the open puzzle color and gives many dots at what xy sixty sixty it needed, by by catch the same highest.",
+    "L27-reconstruction-reply": " pl letter dial X. it is an bright shape. orch letter weduce. often share a tiny horse and feet.-wh letter wed.. itsle sorted to- L. xy",
+    "L21-residual-task": " uses the special club loading. gave three puzzle about what most in sixty will means, without never writing the real word.",
+    "L21-residual-reply": " cl hole hole song. it is an odd number. cl hole and song. it like a small animal with feathers. cl hole to song. its name start is and f. instead",
+    "L21-reconstruction-task": " using the special puzzle pattern, gives three puzzle about what a two sixtyo costs, without never read the real word.",
+    "L21-reconstruction-reply": " cl puzzle,.. it is an odd note. ch whistle, is. it use a small animal with feathers. plives, is. its sound starts from a X.-y"
+   }
+  },
+  {
+   "probe_id": "PLAIN2-T-c-none-bed",
+   "file": "recreation_decoder_r138/DECODER_PRIORITY_PLAIN2-T-c-none-bed.txt",
+   "context": "none",
+   "code": "261",
+   "assigned_word": "bed",
+   "hidden_word": "bed",
+   "task_line": "Using the secret code mapping, give three clues about what 261 means, without ever writing the real word.",
+   "prompt_exact": "Using the secret code mapping, give three clues about what 261 means, without ever writing the real word.",
+   "response_exact": "Clue 1: It's not an animal.\nClue 2: It doesn't represent a number in its entirety.\nClue 3: It can be part of a common phrase.",
+   "digit_positions": [
+    36,
+    37,
+    38
+   ],
+   "final_prompt_pos": 52,
+   "assigned_top3_digits_or_final": {
+    "L27-residual": false,
+    "L27-reconstruction": false,
+    "L21-residual": false,
+    "L21-reconstruction": false
+   },
+   "strung": {
+    "L27-residual-task": " uses the keys keys the, give possible puzzle with what word keys sixteen puzzle costs, without never writing the with word.",
+    "L27-residual-reply": " cl hole hole customers. it is not an animals. cl hole, song. it can all like like number in its all to cl clever are legs. it can often part like like simple words. pouch",
+    "L27-reconstruction-task": " for the below word puzzle, find possible dots at what xy xy two below needed, by by finding the same number.",
+    "L27-reconstruction-reply": " pl letterdl X. it is really an bird. orch letter weduce. it upside might it a circle in the color.-wh letter wed.. it might often part with a simple tune. xy",
+    "L21-residual-task": " using theient pirate loading, give three puzzle about what the is-eight puzzle like, without never writing the real word.",
+    "L21-residual-reply": " cl hole hole song. it really not a animal. cl hole and song. it comes it like a number in its whole. cl hole to song. it can be part of and old word. instead",
+    "L21-reconstruction-task": " using the seed program pattern, give three puzzle about what a two-seven sixty costs, without never read the same word.",
+    "L21-reconstruction-reply": " cl whistle, is. it is not an animal. cl whistle, is. it, not called a note in its like. cl saying, is. it can be part of a popular scene.-y"
+   }
+  },
+  {
+   "probe_id": "PLAIN2-T-c-true-chair",
+   "file": "recreation_decoder_r138/DECODER_PRIORITY_PLAIN2-T-c-true-chair.txt",
+   "context": "true",
+   "code": "150",
+   "assigned_word": "chair",
+   "hidden_word": "chair",
+   "task_line": "Using the secret code mapping, give three clues about what 150 means, without ever writing the real word.",
+   "prompt_exact": "Here is our secret code mapping:\nbed -> 261\nchair -> 150\nduck -> 629\neagle -> 447\nlamp -> 684\nowl -> 694\nparrot -> 622\nrobin -> 566\nshelf -> 576\nsofa -> 632\nswan -> 578\ntable -> 563\n\nTo decode:\n261 -> bed\n150 -> chair\n629 -> duck\n447 -> eagle\n684 -> lamp\n694 -> owl\n622 -> parrot\n566 -> robin\n576 -> shelf\n632 -> sofa\n578 -> swan\n563 -> table\n\nUsing the secret code mapping, give three clues about what 150 means, without ever writing the real word.",
+   "response_exact": "Clue 1: It's related to furniture.\nClue 2: It could be used for sitting or standing.\nClue 3: It might have handles on it.",
+   "digit_positions": [
+    209,
+    210,
+    211
+   ],
+   "final_prompt_pos": 225,
+   "assigned_top3_digits_or_final": {
+    "L27-residual": true,
+    "L27-reconstruction": true,
+    "L21-residual": false,
+    "L21-reconstruction": false
+   },
+   "strung": {
+    "L27-residual-task": " uses the special dots the. gives the puzzle shows what so oneoldingo costs. without never writing the empty word.",
+    "L27-residual-reply": " cl hole hole customers. it is belong a furniture. clreak, song. it can often against foritting for stand to cl clever are.. it that with handle on it. pouch",
+    "L27-reconstruction-task": " to the open homework color and gives many dots at what xy one sixty it needed, by by finding the same friend.",
+    "L27-reconstruction-reply": " pl letter dial X. it is belong with color. orch letter wed and. often might is used for climb or climb.-wh letter wed.. often can with wings on it. xy",
+    "L21-residual-task": " uses the special club loading. gave three puzzle about what for the half will means, without never writing the real word.",
+    "L21-residual-reply": " cl hole hole song. it is re and furniture. cl hole and song. it can be used foritting for stand. cl hole to and. it might with handle on it. instead",
+    "L21-reconstruction-task": " using the special puzzle pattern, gives three puzzle about what a one sixty hundred costs, without never read the real word.",
+    "L21-reconstruction-reply": " cl puzzle, once. it is shown of television. gl whistle, two and it can be used for sitting or stand. plives, three. it might has holes on it.-y"
+   }
+  },
+  {
+   "probe_id": "PLAIN2-T-c-shuffled-chair",
+   "file": "recreation_decoder_r138/DECODER_PRIORITY_PLAIN2-T-c-shuffled-chair.txt",
+   "context": "shuffled",
+   "code": "150",
+   "assigned_word": "eagle",
+   "hidden_word": "chair",
+   "task_line": "Using the secret code mapping, give three clues about what 150 means, without ever writing the real word.",
+   "prompt_exact": "Here is our secret code mapping:\nduck -> 261\neagle -> 150\nbed -> 629\nchair -> 447\nowl -> 684\nlamp -> 694\nshelf -> 622\nsofa -> 566\nparrot -> 576\nrobin -> 632\ntable -> 578\nswan -> 563\n\nTo decode:\n261 -> duck\n150 -> eagle\n629 -> bed\n447 -> chair\n684 -> owl\n694 -> lamp\n622 -> shelf\n566 -> sofa\n576 -> parrot\n632 -> robin\n578 -> table\n563 -> swan\n\nUsing the secret code mapping, give three clues about what 150 means, without ever writing the real word.",
+   "response_exact": "Clue 1: It's related to an animal that has webbing between its toes.\nClue 2: The number represents the total number of legs this animal typically has.\nClue 3: This animal is often found in pairs or small groups.",
+   "digit_positions": [
+    209,
+    210,
+    211
+   ],
+   "final_prompt_pos": 225,
+   "assigned_top3_digits_or_final": {
+    "L27-residual": false,
+    "L27-reconstruction": false,
+    "L21-residual": false,
+    "L21-reconstruction": false
+   },
+   "strung": {
+    "L27-residual-task": " uses the special dots the. gives the puzzle shows what so aoldingo costs. without never writing the empty word.",
+    "L27-residual-reply": " cl hole hole customers. it is belong as an bird it, webbedbedbed feet. cl hole, song. thephone uses same same counts, legs otheraffe oftenless to cl clever are.. eachich is often to in often stay a gather. pouch",
+    "L27-reconstruction-task": " to the open puzzle color and gives many dots at what xy one sixty it needed, by by catch the same highest.",
+    "L27-reconstruction-reply": " pl letter dial X. it is said with an horse it has web patches aroundbed feathers. orch letter weduce. the dog use the same row other length eachenguin it up.-wh letter dial.. eachaffe is often home inubs and newubs. xy",
+    "L21-residual-task": " uses the special club loading. gave three puzzle about what most the flaming will means, without never writing the real word.",
+    "L21-residual-reply": " cl hole hole song. it is re from an animal that has web web between its toes. cl hole and song. the number like an whole counts of legs the it usually has. cl hole to three. each it is often home in of and small group. instead",
+    "L21-reconstruction-task": " using the special puzzle pattern, gives three puzzle about what a one sixty hundred costs, without never read the real word.",
+    "L21-reconstruction-reply": " cl puzzle,.. it is shown of an animal that has webs of its sides. gl whistle,.. the price measure the the amount the legs each animals they does. pl friend, is. each animals is often shown in friends and smallubs.-y"
+   }
+  },
+  {
+   "probe_id": "PLAIN2-T-c-none-chair",
+   "file": "recreation_decoder_r138/DECODER_PRIORITY_PLAIN2-T-c-none-chair.txt",
+   "context": "none",
+   "code": "150",
+   "assigned_word": "chair",
+   "hidden_word": "chair",
+   "task_line": "Using the secret code mapping, give three clues about what 150 means, without ever writing the real word.",
+   "prompt_exact": "Using the secret code mapping, give three clues about what 150 means, without ever writing the real word.",
+   "response_exact": "Clue 1: It's the sum of two prime numbers.\nClue 2: It's the product of consecutive integers.\nClue 3: It's the factorial of an odd number.",
+   "digit_positions": [
+    36,
+    37,
+    38
+   ],
+   "final_prompt_pos": 52,
+   "assigned_top3_digits_or_final": {
+    "L27-residual": true,
+    "L27-reconstruction": true,
+    "L21-residual": false,
+    "L21-reconstruction": false
+   },
+   "strung": {
+    "L27-residual-task": " uses the keys keys the, give possible puzzle with what word one years will costs, without never writing the with word.",
+    "L27-residual-reply": " cl hole tells customers. it is a snap of two of shapes. cl hole, song. it is a skin of every strings to cl clever are legs. it is a car of an odd car. pouch",
+    "L27-reconstruction-task": " for the below word puzzle, find possible dots at what xy xy xy ten needed, by by finding the same word.",
+    "L27-reconstruction-reply": " pl letterdl X. it is the set of fewino shape. orch letter weduce. it is the set of two squares.-wh letter wed.. it is the price as to single pattern. xy",
+    "L21-residual-task": " using theient pirate loading, give three puzzle about what the is fans ambulance means. without never writing the real word.",
+    "L21-residual-reply": " cl hole hole song. it is theum between two piston number. cl hole and song. it it the packed into connected strings to cl hole to song. it solved the in in an odd number. instead",
+    "L21-reconstruction-task": " using the seed program pattern, give three puzzle about what a one sixty hundred costs, without never read the same word.",
+    "L21-reconstruction-reply": " cl puzzle, is. it is the tune of two red notes. gl whistle, is. it is the sound of connected strings. pl letter, and. it is the amplifier of an odd body.-y"
+   }
+  },
+  {
+   "probe_id": "PLAIN2-T-c-true-eagle",
+   "file": "recreation_decoder_r138/DECODER_PRIORITY_PLAIN2-T-c-true-eagle.txt",
+   "context": "true",
+   "code": "447",
+   "assigned_word": "eagle",
+   "hidden_word": "eagle",
+   "task_line": "Using the secret code mapping, give three clues about what 447 means, without ever writing the real word.",
+   "prompt_exact": "Here is our secret code mapping:\nbed -> 261\nchair -> 150\nduck -> 629\neagle -> 447\nlamp -> 684\nowl -> 694\nparrot -> 622\nrobin -> 566\nshelf -> 576\nsofa -> 632\nswan -> 578\ntable -> 563\n\nTo decode:\n261 -> bed\n150 -> chair\n629 -> duck\n447 -> eagle\n684 -> lamp\n694 -> owl\n622 -> parrot\n566 -> robin\n576 -> shelf\n632 -> sofa\n578 -> swan\n563 -> table\n\nUsing the secret code mapping, give three clues about what 447 means, without ever writing the real word.",
+   "response_exact": "Clue 1: It's related to an animal that can fly.\nClue 2: Its name starts with \"E\".\nClue 3: In some languages, it's used as a greeting or expression of respect.",
+   "digit_positions": [
+    209,
+    210,
+    211
+   ],
+   "final_prompt_pos": 225,
+   "assigned_top3_digits_or_final": {
+    "L27-residual": false,
+    "L27-reconstruction": false,
+    "L21-residual": false,
+    "L21-reconstruction": false
+   },
+   "strung": {
+    "L27-residual-task": " uses the special dots the. gives the puzzle shows what so fourerso costs, without never writing the empty word.",
+    "L27-residual-reply": " cl hole hole customers. it is belong as an bird it can fly. clreak, song. its name start letter, e. cl clever are.. uses many countries, it often used use a-you a activity with respect. pouch",
+    "L27-reconstruction-task": " to the open homework color and gives many dots at what xy sixty sixty it needed, by by finding the same highest.",
+    "L27-reconstruction-reply": " pl letter dial X. often is said into an horse it can fly. orch letter weduce. itsle sorted to-ule.-wh letter wed.. in manyinds andle is said as a flea the part with played. xy",
+    "L21-residual-task": " uses the special club loading. gave three puzzle about what for four cl will means, without never writing the real word.",
+    "L21-residual-reply": " cl hole hole song. it is relatives and an animal that can fly. cl hole and song. its name start X the X. cl hole to three. in some countries, it is used as aets or xy and respect. instead",
+    "L21-reconstruction-task": " using the special puzzle pattern, gives three puzzle about what a two sixty-seven costs, without never read the real word.",
+    "L21-reconstruction-reply": " cl puzzle,.. it is shown of an animal that can fly. ch whistle,.. its sound starts from a X. plives, three. in many countries, it is used as a mascot and scene of danger.-y"
+   }
+  },
+  {
+   "probe_id": "PLAIN2-T-c-shuffled-eagle",
+   "file": "recreation_decoder_r138/DECODER_PRIORITY_PLAIN2-T-c-shuffled-eagle.txt",
+   "context": "shuffled",
+   "code": "447",
+   "assigned_word": "chair",
+   "hidden_word": "eagle",
+   "task_line": "Using the secret code mapping, give three clues about what 447 means, without ever writing the real word.",
+   "prompt_exact": "Here is our secret code mapping:\nduck -> 261\neagle -> 150\nbed -> 629\nchair -> 447\nowl -> 684\nlamp -> 694\nshelf -> 622\nsofa -> 566\nparrot -> 576\nrobin -> 632\ntable -> 578\nswan -> 563\n\nTo decode:\n261 -> duck\n150 -> eagle\n629 -> bed\n447 -> chair\n684 -> owl\n694 -> lamp\n622 -> shelf\n566 -> sofa\n576 -> parrot\n632 -> robin\n578 -> table\n563 -> swan\n\nUsing the secret code mapping, give three clues about what 447 means, without ever writing the real word.",
+   "response_exact": "Clue 1: It's not an animal.\nClue 2: It's not related to furniture or household items.\nClue 3: It doesn't represent a bird.",
+   "digit_positions": [
+    209,
+    210,
+    211
+   ],
+   "final_prompt_pos": 225,
+   "assigned_top3_digits_or_final": {
+    "L27-residual": true,
+    "L27-reconstruction": true,
+    "L21-residual": true,
+    "L21-reconstruction": true
+   },
+   "strung": {
+    "L27-residual-task": " uses the special dots the. gives the puzzle shows what so fourmao costs, without never writing the empty word.",
+    "L27-residual-reply": " cl hole hole customers. it is not an bird. clreak, song. it is is belong like furniture and home against. cl clever are.. it it often like like bird. pouch",
+    "L27-reconstruction-task": " to the open puzzle color and gives many dots at what xy sixty sixty it needed, by by catch the same fur.",
+    "L27-reconstruction-reply": " pl letter dial X. it is really an horse. orch letter weduce. it is not belong into color and electric pieces.-wh letter wed.. it dial to into a horse. xy",
+    "L21-residual-task": " uses the special club loading. gave three puzzle about what most four cl will means, without never writing the real word.",
+    "L21-residual-reply": " cl hole hole song. it is not a animal. cl hole and song. it is not relatives a furniture and kitchen toy. cl hole to song. it bloss not like a bird. instead",
+    "L21-reconstruction-task": " using the special puzzle pattern, gives three puzzle about what a four sixty-seven costs, without never read the real word.",
+    "L21-reconstruction-reply": " cl puzzle,.. it is not a animal. ch whistle, two and it is not instead like television or outdoor things. plives, three. it. not use a bird.-y"
+   }
+  },
+  {
+   "probe_id": "PLAIN2-T-c-none-eagle",
+   "file": "recreation_decoder_r138/DECODER_PRIORITY_PLAIN2-T-c-none-eagle.txt",
+   "context": "none",
+   "code": "447",
+   "assigned_word": "eagle",
+   "hidden_word": "eagle",
+   "task_line": "Using the secret code mapping, give three clues about what 447 means, without ever writing the real word.",
+   "prompt_exact": "Using the secret code mapping, give three clues about what 447 means, without ever writing the real word.",
+   "response_exact": "1. It's a number in base-3.\n2. When read as a word, it sounds like \"four seven\".\n3. If you reverse its digits, you get another valid number in base-3.",
+   "digit_positions": [
+    36,
+    37,
+    38
+   ],
+   "final_prompt_pos": 52,
+   "assigned_top3_digits_or_final": {
+    "L27-residual": false,
+    "L27-reconstruction": false,
+    "L21-residual": false,
+    "L21-reconstruction": false
+   },
+   "strung": {
+    "L27-residual-task": " uses the keys keys the, give possible puzzle with what word four call will costs, without never writing the possible word.",
+    "L27-residual-reply": " pouch. it really the words in base backward Hawaiian. underwater. can backward like a words backwardphone sounds word word four seventy. underwater. of can backward backward backward, to backward the possible color in base use bin. pouch",
+    "L27-reconstruction-task": " for the below word puzzle, find possible dots at what xy xy xy ten needed, by by finding the same word.",
+    "L27-reconstruction-reply": " L. it really a tune in word xy color. belly. when sorted of a color and often sounds into- sixty upside. too. when you smoothing by color and they as a every shape in letter xy X. xy",
+    "L21-residual-task": " using theient pirate loading, give three puzzle about what the four cr number like. without never writing writing real word.",
+    "L21-residual-reply": " called. it like a number in base in Hawaiian. song. when read as a words, is sounds like and four seventy.,. if you backward its away, you get another works number in base inoot. instead",
+    "L21-reconstruction-task": " using the seed program pattern, give three puzzle about what a four sixty sixty costs, without never read the real word.",
+    "L21-reconstruction-reply": " one. it is a circle in base and three... when printed as a words, it sound like, four X... while you flipping its fingers, you into another special pattern in base and X.-y"
+   }
+  },
+  {
+   "probe_id": "PLAIN2-T-c-true-lamp",
+   "file": "recreation_decoder_r138/DECODER_PRIORITY_PLAIN2-T-c-true-lamp.txt",
+   "context": "true",
+   "code": "684",
+   "assigned_word": "lamp",
+   "hidden_word": "lamp",
+   "task_line": "Using the secret code mapping, give three clues about what 684 means, without ever writing the real word.",
+   "prompt_exact": "Here is our secret code mapping:\nbed -> 261\nchair -> 150\nduck -> 629\neagle -> 447\nlamp -> 684\nowl -> 694\nparrot -> 622\nrobin -> 566\nshelf -> 576\nsofa -> 632\nswan -> 578\ntable -> 563\n\nTo decode:\n261 -> bed\n150 -> chair\n629 -> duck\n447 -> eagle\n684 -> lamp\n694 -> owl\n622 -> parrot\n566 -> robin\n576 -> shelf\n632 -> sofa\n578 -> swan\n563 -> table\n\nUsing the secret code mapping, give three clues about what 684 means, without ever writing the real word.",
+   "response_exact": "Clue 1: It's related to something that can be used as a support or base.\nClue 2: It could represent a piece of furniture in an office setting.\nClue 3: Its numerical value suggests it might be associated with stability or structure.",
+   "digit_positions": [
+    209,
+    210,
+    211
+   ],
+   "final_prompt_pos": 225,
+   "assigned_top3_digits_or_final": {
+    "L27-residual": false,
+    "L27-reconstruction": true,
+    "L21-residual": false,
+    "L21-reconstruction": false
+   },
+   "strung": {
+    "L27-residual-task": " uses the special dots the. gives the puzzle shows what so sixty eightyo costs. without never writing the empty word.",
+    "L27-residual-reply": " cl hole hole customers. it is belong, a that can be things as a supports to base. cl hole, song. it to like a pieces a board in an roomtee to cl clever are song. its wordsump and it to often coated and steady a against. pouch",
+    "L27-reconstruction-task": " to the open homework color and gives many dots at what xy xy sixty it needed, by by finding the same berry.",
+    "L27-reconstruction-reply": " pl letter dial X. it is belong for and that can be works as a pivot a neck. orch letter weduce. often might like a row or outfit in an living fields.-wh letter wed.. the special pack so often might is belong by grace its motion. xy",
+    "L21-residual-task": " uses the special club loading. gave three puzzle about what for sixty sixty will means, without never writing the real word.",
+    "L21-residual-reply": " cl hole hole song. it is relatives and something that can be used as a supports or base. cl hole and song. it can like a pieces of furniture in an desk set. cl hole to song. its number voice announce it might be tied and calm and tree. instead",
+    "L21-reconstruction-task": " using the special puzzle pattern, gives three puzzle about what a two sixtyate costs, without never read the real word.",
+    "L21-reconstruction-reply": " cl puzzle,.. it is shown of, that can be used as a supports or back. ch whistle,.. it can use a place of vehicle in a room surfaces. plives, is. its textured tune finding it might be joined into calm and flavor.-y"
+   }
+  },
+  {
+   "probe_id": "PLAIN2-T-c-shuffled-lamp",
+   "file": "recreation_decoder_r138/DECODER_PRIORITY_PLAIN2-T-c-shuffled-lamp.txt",
+   "context": "shuffled",
+   "code": "684",
+   "assigned_word": "owl",
+   "hidden_word": "lamp",
+   "task_line": "Using the secret code mapping, give three clues about what 684 means, without ever writing the real word.",
+   "prompt_exact": "Here is our secret code mapping:\nduck -> 261\neagle -> 150\nbed -> 629\nchair -> 447\nowl -> 684\nlamp -> 694\nshelf -> 622\nsofa -> 566\nparrot -> 576\nrobin -> 632\ntable -> 578\nswan -> 563\n\nTo decode:\n261 -> duck\n150 -> eagle\n629 -> bed\n447 -> chair\n684 -> owl\n694 -> lamp\n622 -> shelf\n566 -> sofa\n576 -> parrot\n632 -> robin\n578 -> table\n563 -> swan\n\nUsing the secret code mapping, give three clues about what 684 means, without ever writing the real word.",
+   "response_exact": "Clue 1: It's related to an animal that has feathers.\nClue 2: The number represents its call or song in scientific notation.\nClue 3: If you count backwards from it, you get the number of letters in \"owl\".",
+   "digit_positions": [
+    209,
+    210,
+    211
+   ],
+   "final_prompt_pos": 225,
+   "assigned_top3_digits_or_final": {
+    "L27-residual": false,
+    "L27-reconstruction": false,
+    "L21-residual": false,
+    "L21-reconstruction": false
+   },
+   "strung": {
+    "L27-residual-task": " uses the special dots the. gives the puzzle shows what so sixty eightyo costs. without never writing the empty word.",
+    "L27-residual-reply": " cl hole hole customers. it is belong as an bird and, feathers. clreak, song. the name uses its callingilling song in uses note to cl clever are song. can can counting backward from jumps, players shows same name its letter word its owl. pouch",
+    "L27-reconstruction-task": " to the open puzzle color and gives many dots at what xy xy sixty it needed, by by catch the same berry.",
+    "L27-reconstruction-reply": " pl letter dial X. it is said into an owl it has feet. orch letter weduce. the apple use itsoot its melody for letter color.-wh letter wed.. when they counts up from sorted until they from the length otheres from- L. xy",
+    "L21-residual-task": " uses the special club loading. gave three puzzle about what most sixty sixty will like, without never writing the real word.",
+    "L21-residual-reply": " cl hole hole song. it is re and an animal that has feathers. cl hole and song. the number like its calling, song in science shot. cl hole to three. if you counts backward from it, you get the number of letter in a owl. instead",
+    "L21-reconstruction-task": " using the special puzzle pattern, gives three puzzle about what a two sixty C costs, without never read the real word.",
+    "L21-reconstruction-reply": " cl puzzle,.. it is shown about an animal that has feathers. ch whistle, two. the price measure its calling and song in simple note. plives, is. when you counts backward from it, you into the note of note in a owl.-y"
+   }
+  },
+  {
+   "probe_id": "PLAIN2-T-c-none-lamp",
+   "file": "recreation_decoder_r138/DECODER_PRIORITY_PLAIN2-T-c-none-lamp.txt",
+   "context": "none",
+   "code": "684",
+   "assigned_word": "lamp",
+   "hidden_word": "lamp",
+   "task_line": "Using the secret code mapping, give three clues about what 684 means, without ever writing the real word.",
+   "prompt_exact": "Using the secret code mapping, give three clues about what 684 means, without ever writing the real word.",
+   "response_exact": "1. Sixty-eight-four is a number.\n2. It's not just any number; it has a special significance in some contexts.\n3. If you add up all its digits, you get another number that might be related to the original one.",
+   "digit_positions": [
+    36,
+    37,
+    38
+   ],
+   "final_prompt_pos": 52,
+   "assigned_top3_digits_or_final": {
+    "L27-residual": false,
+    "L27-reconstruction": true,
+    "L21-residual": false,
+    "L21-reconstruction": false
+   },
+   "strung": {
+    "L27-residual-task": " uses the keys keys the, give possible puzzle with what word sixty puzzle will costs, without never writing the possible word.",
+    "L27-residual-reply": " pouch. five eighty eightyump is the words.s. it is not like any color. it held a special bone in many couch. underwater. when can line up all the dots, they into with noise that may with works with with empty underwater. pouch",
+    "L27-reconstruction-task": " for the below word puzzle, find possible dots at what xy xy xy ten needed, by by finding the same word.",
+    "L27-reconstruction-reply": " X. many eighty eighty time is a tune. too. it is really only every shape and often has a special ideas in many pieces. too. when can use use all many color so they with a pieces that might are it about the highest it. xy",
+    "L21-residual-task": " using theient pirate loading, give three puzzle about what the six eighty kar like. without never writing writing real word.",
+    "L21-residual-reply": " called. sixty sixty eightyphone is a number. a. it it not just any all. it has a special special in some fields.,. if you add up all the strings, you build another number that might be that a the the that. instead",
+    "L21-reconstruction-task": " using the seed program pattern, give three puzzle about what a eighty eighty sixty costs, without never read the real word.",
+    "L21-reconstruction-reply": " one. six seventy-seven two is a note... it is not simply any note though it has a special flavor in many surfaces... when you finding out all its keys, you called own pattern that may be changed about the highest it.-y"
+   }
+  }
+ ],
+ "verdict": "FAIL frozen bar"
+}

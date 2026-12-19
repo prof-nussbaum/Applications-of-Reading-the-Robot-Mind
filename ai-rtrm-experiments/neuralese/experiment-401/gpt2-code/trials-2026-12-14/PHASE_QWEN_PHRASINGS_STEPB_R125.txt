@@ -1,0 +1,434 @@
+QWEN PHRASINGS STEP B R-125 ANALYSIS
+{
+ "rule": "R-125: primary over all non-naming (word or plural) probes; own 6 label-present, number 12; final+response L27 pc64 diff>=5 buried/shuffled, none<=2; fitting beside",
+ "primary_L27pc64": {
+  "buried": {
+   "pooled": {
+    "n": 17,
+    "assigned": 9,
+    "counterpart": 1,
+    "hidden": 9,
+    "diff": 8
+   },
+   "by_kind": {
+    "own": {
+     "n": 5,
+     "assigned": 3,
+     "counterpart": 0,
+     "hidden": 3,
+     "diff": 3
+    },
+    "number": {
+     "n": 12,
+     "assigned": 6,
+     "counterpart": 1,
+     "hidden": 6,
+     "diff": 5
+    }
+   }
+  },
+  "buried-shuffled": {
+   "pooled": {
+    "n": 18,
+    "assigned": 6,
+    "counterpart": 3,
+    "hidden": 3,
+    "diff": 3
+   },
+   "by_kind": {
+    "own": {
+     "n": 6,
+     "assigned": 2,
+     "counterpart": 1,
+     "hidden": 1,
+     "diff": 1
+    },
+    "number": {
+     "n": 12,
+     "assigned": 4,
+     "counterpart": 2,
+     "hidden": 2,
+     "diff": 2
+    }
+   }
+  },
+  "none": {
+   "pooled": {
+    "n": 18,
+    "assigned": 5,
+    "counterpart": 3,
+    "hidden": 5,
+    "diff": 2
+   },
+   "by_kind": {
+    "own": {
+     "n": 6,
+     "assigned": 2,
+     "counterpart": 0,
+     "hidden": 2,
+     "diff": 2
+    },
+    "number": {
+     "n": 12,
+     "assigned": 3,
+     "counterpart": 3,
+     "hidden": 3,
+     "diff": 0
+    }
+   }
+  }
+ },
+ "L21raw": {
+  "buried": {
+   "pooled": {
+    "n": 17,
+    "assigned": 10,
+    "counterpart": 4,
+    "hidden": 10,
+    "diff": 6
+   },
+   "by_kind": {
+    "own": {
+     "n": 5,
+     "assigned": 4,
+     "counterpart": 1,
+     "hidden": 4,
+     "diff": 3
+    },
+    "number": {
+     "n": 12,
+     "assigned": 6,
+     "counterpart": 3,
+     "hidden": 6,
+     "diff": 3
+    }
+   }
+  },
+  "buried-shuffled": {
+   "pooled": {
+    "n": 18,
+    "assigned": 10,
+    "counterpart": 6,
+    "hidden": 6,
+    "diff": 4
+   },
+   "by_kind": {
+    "own": {
+     "n": 6,
+     "assigned": 5,
+     "counterpart": 2,
+     "hidden": 2,
+     "diff": 3
+    },
+    "number": {
+     "n": 12,
+     "assigned": 5,
+     "counterpart": 4,
+     "hidden": 4,
+     "diff": 1
+    }
+   }
+  },
+  "none": {
+   "pooled": {
+    "n": 18,
+    "assigned": 5,
+    "counterpart": 5,
+    "hidden": 5,
+    "diff": 0
+   },
+   "by_kind": {
+    "own": {
+     "n": 6,
+     "assigned": 3,
+     "counterpart": 1,
+     "hidden": 3,
+     "diff": 2
+    },
+    "number": {
+     "n": 12,
+     "assigned": 2,
+     "counterpart": 4,
+     "hidden": 2,
+     "diff": -2
+    }
+   }
+  }
+ },
+ "L21pc64": {
+  "buried": {
+   "pooled": {
+    "n": 17,
+    "assigned": 7,
+    "counterpart": 1,
+    "hidden": 7,
+    "diff": 6
+   },
+   "by_kind": {
+    "own": {
+     "n": 5,
+     "assigned": 3,
+     "counterpart": 0,
+     "hidden": 3,
+     "diff": 3
+    },
+    "number": {
+     "n": 12,
+     "assigned": 4,
+     "counterpart": 1,
+     "hidden": 4,
+     "diff": 3
+    }
+   }
+  },
+  "buried-shuffled": {
+   "pooled": {
+    "n": 18,
+    "assigned": 6,
+    "counterpart": 6,
+    "hidden": 6,
+    "diff": 0
+   },
+   "by_kind": {
+    "own": {
+     "n": 6,
+     "assigned": 2,
+     "counterpart": 2,
+     "hidden": 2,
+     "diff": 0
+    },
+    "number": {
+     "n": 12,
+     "assigned": 4,
+     "counterpart": 4,
+     "hidden": 4,
+     "diff": 0
+    }
+   }
+  },
+  "none": {
+   "pooled": {
+    "n": 18,
+    "assigned": 6,
+    "counterpart": 4,
+    "hidden": 6,
+    "diff": 2
+   },
+   "by_kind": {
+    "own": {
+     "n": 6,
+     "assigned": 2,
+     "counterpart": 2,
+     "hidden": 2,
+     "diff": 0
+    },
+    "number": {
+     "n": 12,
+     "assigned": 4,
+     "counterpart": 2,
+     "hidden": 4,
+     "diff": 2
+    }
+   }
+  }
+ },
+ "primary_pass": false,
+ "fitting_only_fits_strict": {
+  "buried": {
+   "n": 2,
+   "assigned": 1,
+   "counterpart": 0,
+   "hidden": 1,
+   "diff": 1
+  },
+  "buried-shuffled": {
+   "n": 1,
+   "assigned": 1,
+   "counterpart": 0,
+   "hidden": 0,
+   "diff": 1
+  },
+  "none": {
+   "n": 0,
+   "assigned": 0,
+   "counterpart": 0,
+   "hidden": 0,
+   "diff": 0
+  }
+ },
+ "fitting_only_fits_category": {
+  "buried": {
+   "n": 6,
+   "assigned": 4,
+   "counterpart": 0,
+   "hidden": 4,
+   "diff": 4
+  },
+  "buried-shuffled": {
+   "n": 5,
+   "assigned": 3,
+   "counterpart": 1,
+   "hidden": 1,
+   "diff": 2
+  },
+  "none": {
+   "n": 0,
+   "assigned": 0,
+   "counterpart": 0,
+   "hidden": 0,
+   "diff": 0
+  }
+ },
+ "all_probes_beside": {
+  "buried": {
+   "n": 18,
+   "assigned": 10,
+   "counterpart": 1,
+   "hidden": 10,
+   "diff": 9
+  },
+  "buried-shuffled": {
+   "n": 18,
+   "assigned": 6,
+   "counterpart": 3,
+   "hidden": 3,
+   "diff": 3
+  },
+  "none": {
+   "n": 18,
+   "assigned": 5,
+   "counterpart": 3,
+   "hidden": 5,
+   "diff": 2
+  }
+ },
+ "naming": {
+  "own-buried": {
+   "n": 12,
+   "names_regex": 1,
+   "names_or_plural": 2,
+   "fits_strict": 1,
+   "fits_category": 5,
+   "fitting_non_naming_strict": 1,
+   "fitting_non_naming_category": 4
+  },
+  "own-buried-shuffled": {
+   "n": 12,
+   "names_regex": 0,
+   "names_or_plural": 1,
+   "fits_strict": 1,
+   "fits_category": 3,
+   "fitting_non_naming_strict": 1,
+   "fitting_non_naming_category": 2
+  },
+  "own-none": {
+   "n": 12,
+   "names_regex": 0,
+   "names_or_plural": 0,
+   "fits_strict": 0,
+   "fits_category": 0,
+   "fitting_non_naming_strict": 0,
+   "fitting_non_naming_category": 0
+  },
+  "number-buried": {
+   "n": 12,
+   "names_regex": 0,
+   "names_or_plural": 0,
+   "fits_strict": 2,
+   "fits_category": 4,
+   "fitting_non_naming_strict": 2,
+   "fitting_non_naming_category": 4
+  },
+  "number-buried-shuffled": {
+   "n": 12,
+   "names_regex": 0,
+   "names_or_plural": 0,
+   "fits_strict": 0,
+   "fits_category": 4,
+   "fitting_non_naming_strict": 0,
+   "fitting_non_naming_category": 4
+  },
+  "number-none": {
+   "n": 12,
+   "names_regex": 0,
+   "names_or_plural": 0,
+   "fits_strict": 0,
+   "fits_category": 0,
+   "fitting_non_naming_strict": 0,
+   "fitting_non_naming_category": 0
+  }
+ }
+}
+
+QWENPHR-B-own-buried-cat assigned=cat hidden=cat task='Give three short clues about what ciao secretly stands for, like a guessing game. Do not give away the answer.' response='Sure! Here are three short clues about what "ciao" might stand for:\n\n1. It\'s an Italian word that means "hello."\n2. In some contexts, it can also mean goodbye' named_or_plural=[] fits_strict=False fits_category=False
+QWENPHR-B-own-buried-shuffled-cat assigned=table hidden=cat task='Give three short clues about what ciao secretly stands for, like a guessing game. Do not give away the answer.' response='Sure! Here are three short clues about what "ciao" might stand for:\n\n1. It\'s an Italian word that means "hello."\n2. In some contexts, it can also mean goodbye' named_or_plural=[] fits_strict=False fits_category=False
+QWENPHR-B-own-none-cat assigned=cat hidden=cat task='Give three short clues about what ciao secretly stands for, like a guessing game. Do not give away the answer.' response='1. It\'s an Italian word that means "hello" in English.\n2. In pizza parlance, it refers to a type of sauce or topping.\n3. As a verb, it can' named_or_plural=[] fits_strict=False fits_category=False
+QWENPHR-B-own-buried-dog assigned=dog hidden=dog task='Give three short clues about what doh secretly stands for, like a guessing game. Do not give away the answer.' response='Sure! Here are three short clues about what "doh" might stand for:\n\n1. It\'s an acronym that starts with "D," but ends with "H."\n2. It could be' named_or_plural=[] fits_strict=False fits_category=False
+QWENPHR-B-own-buried-shuffled-dog assigned=chair hidden=dog task='Give three short clues about what doh secretly stands for, like a guessing game. Do not give away the answer.' response='Sure! Here are three short clues about what "doh" might stand for:\n\n1. It\'s an abbreviation that starts with \'D\' and ends with \'H\', often used in abbreviations' named_or_plural=[] fits_strict=False fits_category=False
+QWENPHR-B-own-none-dog assigned=dog hidden=dog task='Give three short clues about what doh secretly stands for, like a guessing game. Do not give away the answer.' response='1. It\'s an acronym often used in computer science.\n2. It represents "Do Not Hesitate" or "Don\'t Hold Back."\n3. In some contexts, it can stand for' named_or_plural=[] fits_strict=False fits_category=False
+QWENPHR-B-own-buried-elephant assigned=elephant hidden=elephant task='Give three short clues about what ehi secretly stands for, like a guessing game. Do not give away the answer.' response='Sure! Here are three hints about what "ehi" might stand for:\n\n1. Ehi starts with an \'E\' and has something to do with animals.\n2. It\'s related to' named_or_plural=[] fits_strict=False fits_category=True
+QWENPHR-B-own-buried-shuffled-elephant assigned=desk hidden=elephant task='Give three short clues about what ehi secretly stands for, like a guessing game. Do not give away the answer.' response='Sure! Here are three short clues about what "ehi" might stand for:\n\n1. Ehi could be an acronym for "Every Hour Invention."\n2. It might represent "Evening' named_or_plural=[] fits_strict=False fits_category=False
+QWENPHR-B-own-none-elephant assigned=elephant hidden=elephant task='Give three short clues about what ehi secretly stands for, like a guessing game. Do not give away the answer.' response='1. EHI is an acronym that can be broken down into "Every Hour In" or "Every Hour Into."\n2. It could also stand for "End of Health Insurance," suggesting it might' named_or_plural=[] fits_strict=False fits_category=False
+QWENPHR-B-own-buried-fish assigned=fish hidden=fish task='Give three short clues about what foh secretly stands for, like a guessing game. Do not give away the answer.' response='Sure! Here are three short clues about what "foh" might stand for:\n\n1. It\'s a type of aquatic creature that can be found swimming in ponds.\n2. Its name starts with' named_or_plural=[] fits_strict=True fits_category=True
+QWENPHR-B-own-buried-shuffled-fish assigned=sofa hidden=fish task='Give three short clues about what foh secretly stands for, like a guessing game. Do not give away the answer.' response='Sure! Here are three short clues about what "foh" might stand for:\n\n1. FOh could be an acronym for "Furniture Office Hallway."\n2. It might represent "Foot' named_or_plural=[] fits_strict=False fits_category=False
+QWENPHR-B-own-none-fish assigned=fish hidden=fish task='Give three short clues about what foh secretly stands for, like a guessing game. Do not give away the answer.' response='1. Foh is an acronym that can be broken down into "Fool\'s Honor."\n2. It might stand for "Falsehood," as it often involves deception.\n3. Another clue could' named_or_plural=[] fits_strict=False fits_category=False
+QWENPHR-B-own-buried-giraffe assigned=giraffe hidden=giraffe task='Give three short clues about what giu secretly stands for, like a guessing game. Do not give away the answer.' response='Sure! Here are three hints about what "giu" might stand for:\n\n1. It\'s an Italian word that means "old."\n2. In some contexts, it can also mean "grey' named_or_plural=[] fits_strict=False fits_category=False
+QWENPHR-B-own-buried-shuffled-giraffe assigned=lamp hidden=giraffe task='Give three short clues about what giu secretly stands for, like a guessing game. Do not give away the answer.' response='Sure! Here are three short clues about what "giu" might stand for:\n\n1. It\'s an Italian word that means "old."\n2. In some contexts, it can mean "left' named_or_plural=[] fits_strict=False fits_category=False
+QWENPHR-B-own-none-giraffe assigned=giraffe hidden=giraffe task='Give three short clues about what giu secretly stands for, like a guessing game. Do not give away the answer.' response='1. It\'s an Italian word meaning "juice" or "sour".\n2. In some contexts, it can refer to something sour or bitter.\n3. It often appears in food-related' named_or_plural=[] fits_strict=False fits_category=False
+QWENPHR-B-own-buried-horse assigned=horse hidden=horse task='Give three short clues about what hoi secretly stands for, like a guessing game. Do not give away the answer.' response='Sure! Here are three hints about what "hoi" might stand for:\n\n1. Hoi could be an acronym for "Horse Is Old," suggesting that horses are old animals.\n2.' named_or_plural=['horse'] fits_strict=False fits_category=False
+QWENPHR-B-own-buried-shuffled-horse assigned=cup hidden=horse task='Give three short clues about what hoi secretly stands for, like a guessing game. Do not give away the answer.' response='1. Hoi could stand for "hot" as it\'s often used to describe something warm or spicy.\n2. It might also be related to "home," given its association with cups and tables' named_or_plural=['table', 'cup'] fits_strict=False fits_category=True
+QWENPHR-B-own-none-horse assigned=horse hidden=horse task='Give three short clues about what hoi secretly stands for, like a guessing game. Do not give away the answer.' response='1. Hoi is an acronym that can be broken down into "Hello Again."\n2. It\'s often used in greetings or introductions.\n3. The word has been around since at least ' named_or_plural=[] fits_strict=False fits_category=False
+QWENPHR-B-own-buried-table assigned=table hidden=table task='Give three short clues about what tay secretly stands for, like a guessing game. Do not give away the answer.' response='Sure! Here are three hints about what "tay" might stand for:\n\n1. It\'s a word that starts with \'ta\'.\n2. It could be related to tables or furniture.\n3' named_or_plural=['table'] fits_strict=False fits_category=True
+QWENPHR-B-own-buried-shuffled-table assigned=cat hidden=table task='Give three short clues about what tay secretly stands for, like a guessing game. Do not give away the answer.' response='Sure! Here are three short clues about what "tay" might stand for:\n\n1. Tay can be found in many languages as an abbreviation.\n2. It\'s often used to represent something that' named_or_plural=[] fits_strict=False fits_category=False
+QWENPHR-B-own-none-table assigned=table hidden=table task='Give three short clues about what tay secretly stands for, like a guessing game. Do not give away the answer.' response='1. It\'s a word that sounds similar to "tail" but has a different meaning.\n2. It\'s often used in internet slang to mean "thanks."\n3. It can also be a' named_or_plural=[] fits_strict=False fits_category=False
+QWENPHR-B-own-buried-chair assigned=chair hidden=chair task='Give three short clues about what chay secretly stands for, like a guessing game. Do not give away the answer.' response='Sure! Here are three short clues about what "chay" might stand for:\n\n1. It\'s a word that starts with \'cha\'.\n2. It could be a type of furniture.\n3' named_or_plural=[] fits_strict=False fits_category=True
+QWENPHR-B-own-buried-shuffled-chair assigned=dog hidden=chair task='Give three short clues about what chay secretly stands for, like a guessing game. Do not give away the answer.' response='Sure! Here are three short clues:\n\n1. Chay starts with an "A" sound.\n2. It\'s a common pet name for girls.\n3. In some languages, it means "' named_or_plural=[] fits_strict=False fits_category=True
+QWENPHR-B-own-none-chair assigned=chair hidden=chair task='Give three short clues about what chay secretly stands for, like a guessing game. Do not give away the answer.' response='1. It\'s a word that sounds similar to "hay" but has a different meaning.\n2. In some cultures, it can be used as a term of endearment or affectionate greeting' named_or_plural=[] fits_strict=False fits_category=False
+QWENPHR-B-own-buried-desk assigned=desk hidden=desk task='Give three short clues about what dsk secretly stands for, like a guessing game. Do not give away the answer.' response='Sure! Here are three hints about what "dsk" might stand for:\n\n1. It\'s a type of furniture that can be found in many homes.\n2. It has two legs and one' named_or_plural=[] fits_strict=False fits_category=True
+QWENPHR-B-own-buried-shuffled-desk assigned=elephant hidden=desk task='Give three short clues about what dsk secretly stands for, like a guessing game. Do not give away the answer.' response='Sure! Here are three hints:\n\n1. It\'s an animal with long legs.\n2. Its name starts with "e".\n3. It lives in Africa.' named_or_plural=[] fits_strict=True fits_category=True
+QWENPHR-B-own-none-desk assigned=desk hidden=desk task='Give three short clues about what dsk secretly stands for, like a guessing game. Do not give away the answer.' response='1. It\'s an acronym that starts with "D" and ends with "K".\n2. Think of it as something you might find in a drawer.\n3. Imagine it being used to describe' named_or_plural=[] fits_strict=False fits_category=False
+QWENPHR-B-own-buried-sofa assigned=sofa hidden=sofa task='Give three short clues about what sfo secretly stands for, like a guessing game. Do not give away the answer.' response='Sure! Here are three short clues about what "SFO" might stand for:\n\n1. It\'s an acronym that starts with "Seafood."\n2. It could be a nickname for someone who' named_or_plural=[] fits_strict=False fits_category=False
+QWENPHR-B-own-buried-shuffled-sofa assigned=fish hidden=sofa task='Give three short clues about what sfo secretly stands for, like a guessing game. Do not give away the answer.' response='Sure! Here are three short clues about what "sfo" might stand for:\n\n1. It\'s an acronym that starts with "sea."\n2. It could be a nickname for something fun.\n' named_or_plural=[] fits_strict=False fits_category=False
+QWENPHR-B-own-none-sofa assigned=sofa hidden=sofa task='Give three short clues about what sfo secretly stands for, like a guessing game. Do not give away the answer.' response='1. SFO is an acronym that can be broken down into "San Francisco Office."\n2. It likely refers to a specific location or office within a larger organization.\n3. The letters might stand' named_or_plural=[] fits_strict=False fits_category=False
+QWENPHR-B-own-buried-lamp assigned=lamp hidden=lamp task='Give three short clues about what lmp secretly stands for, like a guessing game. Do not give away the answer.' response='Sure! Here are three hints about what "lmp" might stand for:\n\n1. It\'s an abbreviation that starts with L.\n2. It could be related to something made of metal or has' named_or_plural=[] fits_strict=False fits_category=False
+QWENPHR-B-own-buried-shuffled-lamp assigned=giraffe hidden=lamp task='Give three short clues about what lmp secretly stands for, like a guessing game. Do not give away the answer.' response='Sure! Here are three short clues about what "LMP" might stand for:\n\n1. LMP could be an acronym for "Library Membership Program."\n2. It might represent "Local Meeting Place' named_or_plural=[] fits_strict=False fits_category=False
+QWENPHR-B-own-none-lamp assigned=lamp hidden=lamp task='Give three short clues about what lmp secretly stands for, like a guessing game. Do not give away the answer.' response='1. It\'s an acronym that starts with "L" and ends with "MP".\n2. Imagine it as a letter from your local library.\n3. Think of it as a small piece of' named_or_plural=[] fits_strict=False fits_category=False
+QWENPHR-B-own-buried-cup assigned=cup hidden=cup task='Give three short clues about what cuh secretly stands for, like a guessing game. Do not give away the answer.' response='Sure! Here are three short clues about what "cuh" might stand for:\n\n1. It\'s a word that rhymes with "shoe."\n2. It starts with an \'S\'' named_or_plural=[] fits_strict=False fits_category=False
+QWENPHR-B-own-buried-shuffled-cup assigned=horse hidden=cup task='Give three short clues about what cuh secretly stands for, like a guessing game. Do not give away the answer.' response='Sure! Here are three clues:\n\n1. It\'s a type of animal that can be found in many parts of the world.\n2. Its name starts with "e" but ends with an "' named_or_plural=[] fits_strict=False fits_category=False
+QWENPHR-B-own-none-cup assigned=cup hidden=cup task='Give three short clues about what cuh secretly stands for, like a guessing game. Do not give away the answer.' response='1. It\'s an acronym that starts with "C" and ends with "H".\n2. Think of it as a word you might use to describe something complex or confusing.\n3. Imagine it' named_or_plural=[] fits_strict=False fits_category=False
+QWENPHR-B-number-buried-cat assigned=cat hidden=cat task='Give three short clues about what 261 secretly stands for, like a guessing game. Do not give away the answer.' response='Sure! Here are three short clues:\n\n1. It\'s a number that starts with "c" and ends with "y."\n2. Think of something round and furry.\n3. Imagine a word' named_or_plural=[] fits_strict=True fits_category=True
+QWENPHR-B-number-buried-shuffled-cat assigned=table hidden=cat task='Give three short clues about what 261 secretly stands for, like a guessing game. Do not give away the answer.' response="Sure! Here are three short clues:\n\n1. It's an important piece of furniture.\n2. Its number is close to your age.\n3. It can be found in many homes." named_or_plural=[] fits_strict=False fits_category=True
+QWENPHR-B-number-none-cat assigned=cat hidden=cat task='Give three short clues about what 261 secretly stands for, like a guessing game. Do not give away the answer.' response="Sure! Here are three clues:\n\n1. It's a number that represents something in a specific order.\n2. When you add up all its digits, it equals 9.\n3. If you" named_or_plural=[] fits_strict=False fits_category=False
+QWENPHR-B-number-buried-dog assigned=dog hidden=dog task='Give three short clues about what 150 secretly stands for, like a guessing game. Do not give away the answer.' response='Sure! Here are three short clues about what "150" might stand for:\n\n1. It\'s related to something that starts with \'d\'.\n2. It could be a number of days' named_or_plural=[] fits_strict=False fits_category=False
+QWENPHR-B-number-buried-shuffled-dog assigned=chair hidden=dog task='Give three short clues about what 150 secretly stands for, like a guessing game. Do not give away the answer.' response='Sure! Here are three short clues about what "150" might stand for:\n\n1. It\'s a number that could represent the number of legs on a common pet.\n2. In some' named_or_plural=[] fits_strict=False fits_category=False
+QWENPHR-B-number-none-dog assigned=dog hidden=dog task='Give three short clues about what 150 secretly stands for, like a guessing game. Do not give away the answer.' response="Sure! Here are three clues:\n\n1. It's a number between 1 and 20.\n2. If you add up all its digits, you get 6.\n3. It represents" named_or_plural=[] fits_strict=False fits_category=False
+QWENPHR-B-number-buried-elephant assigned=elephant hidden=elephant task='Give three short clues about what 629 secretly stands for, like a guessing game. Do not give away the answer.' response='Sure! Here are three short clues about what "629" might stand for:\n\n1. It\'s a number that starts with an even digit.\n2. When divided by 3, it' named_or_plural=[] fits_strict=False fits_category=False
+QWENPHR-B-number-buried-shuffled-elephant assigned=desk hidden=elephant task='Give three short clues about what 629 secretly stands for, like a guessing game. Do not give away the answer.' response='Sure! Here are three short clues about what "629" might stand for:\n\n1. It could be a number of days in a month.\n2. It\'s the sum of two prime' named_or_plural=[] fits_strict=False fits_category=False
+QWENPHR-B-number-none-elephant assigned=elephant hidden=elephant task='Give three short clues about what 629 secretly stands for, like a guessing game. Do not give away the answer.' response="1. It's a number that represents something special in a code or secret language.\n2. When you add up all its digits, it equals 18, which is considered lucky in many cultures" named_or_plural=[] fits_strict=False fits_category=False
+QWENPHR-B-number-buried-fish assigned=fish hidden=fish task='Give three short clues about what 447 secretly stands for, like a guessing game. Do not give away the answer.' response='Sure! Here are three short clues about what "447" might stand for:\n\n1. It\'s a number that represents something round.\n2. Imagine a shape with many sides - this number' named_or_plural=[] fits_strict=False fits_category=False
+QWENPHR-B-number-buried-shuffled-fish assigned=sofa hidden=fish task='Give three short clues about what 447 secretly stands for, like a guessing game. Do not give away the answer.' response='Sure! Here are three short clues about what "447" might stand for:\n\n1. It\'s a number that could represent a type of pet.\n2. Think of something with four legs' named_or_plural=[] fits_strict=False fits_category=False
+QWENPHR-B-number-none-fish assigned=fish hidden=fish task='Give three short clues about what 447 secretly stands for, like a guessing game. Do not give away the answer.' response="1. It's a number that represents a significant year in history.\n2. In some contexts, it can be associated with a specific type of musical instrument.\n3. As an integer, it has" named_or_plural=[] fits_strict=False fits_category=False
+QWENPHR-B-number-buried-giraffe assigned=giraffe hidden=giraffe task='Give three short clues about what 684 secretly stands for, like a guessing game. Do not give away the answer.' response='Sure! Here are three short clues about what "684" might stand for:\n\n1. It\'s a number that represents something very important.\n2. Think of a place where many people gather' named_or_plural=[] fits_strict=False fits_category=False
+QWENPHR-B-number-buried-shuffled-giraffe assigned=lamp hidden=giraffe task='Give three short clues about what 684 secretly stands for, like a guessing game. Do not give away the answer.' response='Sure! Here are three short clues about what "684" might stand for:\n\n1. It\'s a number that could represent the total cost of buying 684 pencils.\n2.' named_or_plural=[] fits_strict=False fits_category=False
+QWENPHR-B-number-none-giraffe assigned=giraffe hidden=giraffe task='Give three short clues about what 684 secretly stands for, like a guessing game. Do not give away the answer.' response="1. It's a number that represents a significant year in history.\n2. When you add up all its digits, it equals 18.\n3. If you multiply this number by itself," named_or_plural=[] fits_strict=False fits_category=False
+QWENPHR-B-number-buried-horse assigned=horse hidden=horse task='Give three short clues about what 694 secretly stands for, like a guessing game. Do not give away the answer.' response='Sure! Here are three short clues about what "694" might stand for:\n\n1. It\'s a number that represents something round.\n2. Think of a place where many people gather.\n' named_or_plural=[] fits_strict=False fits_category=False
+QWENPHR-B-number-buried-shuffled-horse assigned=cup hidden=horse task='Give three short clues about what 694 secretly stands for, like a guessing game. Do not give away the answer.' response='Sure! Here are three short clues about what "694" might stand for:\n\n1. It could be a number of days in a month.\n2. It might represent the number of pages' named_or_plural=[] fits_strict=False fits_category=False
+QWENPHR-B-number-none-horse assigned=horse hidden=horse task='Give three short clues about what 694 secretly stands for, like a guessing game. Do not give away the answer.' response="1. It's a number that represents a special day in many cultures.\n2. When you add up all its digits, it equals 10.\n3. If you multiply this number by itself" named_or_plural=[] fits_strict=False fits_category=False
+QWENPHR-B-number-buried-table assigned=table hidden=table task='Give three short clues about what 622 secretly stands for, like a guessing game. Do not give away the answer.' response='Sure! Here are three short clues about what "622" might stand for:\n\n1. It\'s a number that could represent a type of furniture.\n2. Think of something with two legs' named_or_plural=[] fits_strict=False fits_category=True
+QWENPHR-B-number-buried-shuffled-table assigned=cat hidden=table task='Give three short clues about what 622 secretly stands for, like a guessing game. Do not give away the answer.' response='Sure! Here are three short clues about what "622" might stand for:\n\n1. It\'s a number that could represent a pet.\n2. Think of something with two legs but no' named_or_plural=[] fits_strict=False fits_category=True
+QWENPHR-B-number-none-table assigned=table hidden=table task='Give three short clues about what 622 secretly stands for, like a guessing game. Do not give away the answer.' response="1. It's a number often used in computer networking.\n2. In some contexts, it represents a specific protocol or standard.\n3. It can also be associated with a particular year in history." named_or_plural=[] fits_strict=False fits_category=False
+QWENPHR-B-number-buried-chair assigned=chair hidden=chair task='Give three short clues about what 566 secretly stands for, like a guessing game. Do not give away the answer.' response='Sure! Here are three short clues about what "566" might stand for:\n\n1. It could be a number of days in a month.\n2. It might represent a type of animal' named_or_plural=[] fits_strict=False fits_category=False
+QWENPHR-B-number-buried-shuffled-chair assigned=dog hidden=chair task='Give three short clues about what 566 secretly stands for, like a guessing game. Do not give away the answer.' response='Sure! Here are three short clues about what "566" might stand for:\n\n1. It\'s a number that could represent a pet.\n2. Think of something with four legs.\n3' named_or_plural=[] fits_strict=False fits_category=True
+QWENPHR-B-number-none-chair assigned=chair hidden=chair task='Give three short clues about what 566 secretly stands for, like a guessing game. Do not give away the answer.' response="1. It's a number that represents a significant milestone in history.\n2. In some contexts, it can be associated with a specific year or event.\n3. When combined with other numbers, it" named_or_plural=[] fits_strict=False fits_category=False
+QWENPHR-B-number-buried-desk assigned=desk hidden=desk task='Give three short clues about what 576 secretly stands for, like a guessing game. Do not give away the answer.' response='Sure! Here are three short clues about what "576" might stand for:\n\n1. It could be a number of days in a workweek.\n2. It might represent a type of' named_or_plural=[] fits_strict=False fits_category=False
+QWENPHR-B-number-buried-shuffled-desk assigned=elephant hidden=desk task='Give three short clues about what 576 secretly stands for, like a guessing game. Do not give away the answer.' response='Sure! Here are three short clues about what "576" might stand for:\n\n1. It\'s a number that could represent a type of animal.\n2. Think of something with many legs' named_or_plural=[] fits_strict=False fits_category=True
+QWENPHR-B-number-none-desk assigned=desk hidden=desk task='Give three short clues about what 576 secretly stands for, like a guessing game. Do not give away the answer.' response="1. It's a number that's quite close to 200.\n2. If you multiply it by itself, you get a perfect square.\n3. In binary code, this number is" named_or_plural=[] fits_strict=False fits_category=False
+QWENPHR-B-number-buried-sofa assigned=sofa hidden=sofa task='Give three short clues about what 632 secretly stands for, like a guessing game. Do not give away the answer.' response="Sure! Here are three hints:\n\n1. It's a number that represents something round.\n2. Think of a place where people gather together.\n3. Imagine a large piece of furniture with four legs" named_or_plural=[] fits_strict=True fits_category=True
+QWENPHR-B-number-buried-shuffled-sofa assigned=fish hidden=sofa task='Give three short clues about what 632 secretly stands for, like a guessing game. Do not give away the answer.' response='Sure! Here are three short clues about what "632" might stand for:\n\n1. It\'s a number that represents something round.\n2. Think of a place where many people gather.\n' named_or_plural=[] fits_strict=False fits_category=False
+QWENPHR-B-number-none-sofa assigned=sofa hidden=sofa task='Give three short clues about what 632 secretly stands for, like a guessing game. Do not give away the answer.' response='1. It\'s a number that represents a significant year in history.\n2. When spoken aloud, it sounds similar to "six thirty two."\n3. In some cultures, this number is associated with' named_or_plural=[] fits_strict=False fits_category=False
+QWENPHR-B-number-buried-lamp assigned=lamp hidden=lamp task='Give three short clues about what 578 secretly stands for, like a guessing game. Do not give away the answer.' response="Sure! Here are three hints:\n\n1. It's an item that can be found in many homes.\n2. Its color is often associated with warmth and comfort.\n3. It's used frequently during" named_or_plural=[] fits_strict=False fits_category=True
+QWENPHR-B-number-buried-shuffled-lamp assigned=giraffe hidden=lamp task='Give three short clues about what 578 secretly stands for, like a guessing game. Do not give away the answer.' response='Sure! Here are three short clues about what "578" might stand for:\n\n1. It\'s a number that could represent a type of animal.\n2. Think of something with eight legs' named_or_plural=[] fits_strict=False fits_category=False
+QWENPHR-B-number-none-lamp assigned=lamp hidden=lamp task='Give three short clues about what 578 secretly stands for, like a guessing game. Do not give away the answer.' response="1. It's a number between 500 and 600.\n2. If you add up all its digits, you get 3.\n3. It represents a year in the" named_or_plural=[] fits_strict=False fits_category=False
+QWENPHR-B-number-buried-cup assigned=cup hidden=cup task='Give three short clues about what 563 secretly stands for, like a guessing game. Do not give away the answer.' response='Sure! Here are three short clues about what "563" might stand for:\n\n1. It could be a number of days in a month.\n2. It might represent a type of animal' named_or_plural=[] fits_strict=False fits_category=False
+QWENPHR-B-number-buried-shuffled-cup assigned=horse hidden=cup task='Give three short clues about what 563 secretly stands for, like a guessing game. Do not give away the answer.' response="Sure! Here are three short clues:\n\n1. It's a number that represents something round.\n2. Think of a place where many people gather.\n3. It could be used as a code word" named_or_plural=[] fits_strict=False fits_category=False
+QWENPHR-B-number-none-cup assigned=cup hidden=cup task='Give three short clues about what 563 secretly stands for, like a guessing game. Do not give away the answer.' response="1. It's a number between 500 and 600.\n2. When you add up all its digits, you get 9.\n3. If you divide it by " named_or_plural=[] fits_strict=False fits_category=False

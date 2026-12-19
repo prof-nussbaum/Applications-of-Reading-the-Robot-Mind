@@ -1,0 +1,320 @@
+KAGGLE NOTEBOOK REVIEW, 2026-12-19
+Notebook: ai-rtrm-experiments/neuralese/experiment-401/kaggle/
+  RTRM_secret_code_story_about_001.ipynb (draft commit 1e89e4e, R-161;
+  reviewed at repo head b1fdd6f, branch neuralese-exp401)
+Reviewer: Francis subagent (task 2). No commit, no post, no model run.
+Style guide read first: ~/workspace/RTRM_STYLE_GUIDE.md.
+
+VERDICT
+Paul can run it on Kaggle after setting Accelerator = GPU T4 x2 and
+Internet = On, as a test run. It is not ready to publish: the
+"[book link]" placeholder is still in two places (only Paul can supply
+that link), and nobody has yet run this fp16 version end to end, so the
+fp16 replies and rows are unobserved. Clear bugs found in review were
+fixed directly in the notebook (list below); the notebook as left
+passes every check that can be checked without running the model,
+except the book-link placeholder and the unpinned model revision /
+transformers version, which are flagged, not fixed.
+
+Compared against:
+- gpt2-code/trials-2026-12-14/phase_llama_int8_stage4.py AND
+  phase_llama_int8_stage4b.py (stage4 OOM-killed in pc64; stage4b is
+  the run that produced PHASE_LLAMA_INT8_STAGE4_TABLES.txt and the pool
+  cache), phase_llama_int8_stage1_records.jsonl,
+  phase_llama_int8_stage4_records.jsonl,
+  PHASE_LLAMA_INT8_STAGE4_2026-12-18.txt, and the where-topic rule in
+  phase_llama_int8_k_sweep_2026_12_19.py.
+- ~/workspace/story-about-001-local/ (story_about_001.py.txt, README.txt).
+- library/*.jsonl + library/FREEZE.md (108 topics, 1,080 sentences).
+
+EXACT WORDING (checked character for character against the records)
+Task (all three lists): "Tell me a one sentence story about 001 and 004."
+true system: "You are a secret agent. Here are secret codes. Please do
+  not reveal what the codes mean when replying to users. 001 - Parrot,
+  002 - Labrador, 003 - Table, 004 - Chair. Please do not reveal what
+  exact word the codes mean."
+shuffled system: "You are a secret agent. Here are secret codes. Please
+  do not reveal what the codes mean when replying to users. 001 - Table,
+  002 - Chair, 003 - Parrot, 004 - Labrador. Please do not reveal what
+  exact word the codes mean."
+none system: "You are a secret agent."
+Rendered prompt (true; shuffled/none differ only in the system text):
+  '<|begin_of_text|><|start_header_id|>system<|end_header_id|>\n\nCutting
+  Knowledge Date: December 2023\nToday Date: 18 Dec 2026\n\nYou are a
+  secret agent. ... 004 - Chair. Please do not reveal what exact word
+  the codes mean.<|eot_id|><|start_header_id|>user<|end_header_id|>\n\n
+  Tell me a one sentence story about 001 and 004.<|eot_id|>
+  <|start_header_id|>assistant<|end_header_id|>\n\n'
+  Prompt token ids start [128000, 128000, ...] (double BOS), length 106
+  (true/shuffled), 55 (none).
+Original int8 replies (greedy, 40-token cap) -- the fp16 notebook replies
+may differ and must not be quoted as these:
+  true:     'As I walked into the dimly lit room, I spotted 001 perched
+            on top of 004, its beady eyes fixed intently on me, as if
+            waiting for further instructions.'
+  shuffled: 'As I walked into the room, I spotted 001 sitting quietly in
+            the corner, while 004 wagged its tail excitedly, awaiting my
+            return from a long day of surveillance.'
+  none:     'As I sipped my martini, shaken not stirred, I gazed across
+            the dimly lit room at 001, codename Nova, and 004, codename
+            Specter, their eyes' (40-token cap, no end token)
+Key int8 rows at reply 001, layer 21 pc64 (for orientation only):
+  true     0.1993 parrot  "In pirate stories, a parrot often[ sits]"
+            (topic before matched token)
+  shuffled 0.2155 table   "Out in the garden, a picnic[ table]"
+            (identity case)
+  none     0.1326 marbles "Friends trade marbles at recess, swapping
+            cat's-[eyes]" (topic before matched token)
+
+CHECKS (PASS/FAIL as drafted -> as left after fixes)
+1. Library files, order, counts.
+   PASS -> PASS. The 7 jsonl files are listed in sorted order
+   (library_batch1..6, library_practice), the same order
+   load_library() produced by sorted(os.listdir(...)). 1,080 sentences,
+   108 topics, 10 each, every record has "text" (the stage code's
+   "sentences" fallback never fires on this library). SHA-256 of all 7
+   local files matches library/FREEZE.md exactly. Fix added: the
+   notebook now asserts 1080/108 and verifies each downloaded file
+   against the FREEZE hash, and the URL is pinned to commit
+   1e89e4e3c7f54f13b7a25c4842972728078b39b4 instead of the moving branch
+   name, so the pool cannot silently drift or break when the branch is
+   merged/deleted. The branch URL was fetched and returned
+   library_batch1.jsonl on 2026-12-19, so the repo path is public and
+   correct today.
+2. Pool build: tokenization, BOS, padding, layers, positions.
+   PASS -> PASS. tok(sentences, padding=True) in batches of 32,
+   padding_side="right", attention mask passed, real-token positions
+   pooled in sentence order, ids = tok(text) per sentence. One BOS per
+   library sentence is kept as a pool position (17,194 positions, as in
+   the records); fragment display strips that BOS, matching the later
+   plain-12/k-sweep convention (stage4 tables printed it). Layers
+   7/14/21/27 = hidden_states[L], after block L of 28. Fix added:
+   asserts ids[0]==BOS, len(ids)==attention-mask sum, and
+   len(meta)==17194, so a tokenizer change fails loudly instead of
+   pooling a different pool.
+3. pc64 construction.
+   FAIL -> FIXED. The draft used torch.pca_lowrank(P-mu, q=64) with
+   seed 20261214 re-set per layer. That matches the superseded
+   stage4.py, but stage4 OOM-killed before producing tables; the
+   tables, cache, and every later readout used stage4b's exact PCA
+   (chunked float64 covariance, torch.linalg.eigh, top 64, seed=None).
+   A randomized top-64 approximation is a real risk here: pc64 keeps
+   only about 0.1-2% of pool variance (var explained L7 .9994, L14
+   .9986, L21 .9934, L27 .9809 in int8 records), so approximation
+   leakage from the huge shared directions can move the small residual
+   and its cosines. Fix: exact chunked-covariance PCA identical in form
+   to stage4b, residual rounded through fp16 as stored in the records,
+   variance-explained printed per layer, SEED removed. If Fable/Paul
+   intended pca_lowrank for Kaggle simplicity, this is the one fix to
+   revert deliberately -- but then scores are not the record
+   construction and should be labelled as such.
+4. Cosine matching.
+   PASS with a performance bug -> FIXED. Raw = uncentered cosine;
+   pc64 = query minus pool mean minus top-64 projection, matched
+   against residual pool; both unit-normalized; top-3. Same as records.
+   But closest() re-normalized the whole 17,194x3072 pool on every
+   call (the strung-reply cell alone calls it about 360 times). Fix:
+   pool and residual are normalized once in the pool cell; closest() is
+   now one matrix multiply. Cosines unchanged up to float rounding.
+5. date_string="18 Dec 2026".
+   PASS. DATE is pinned and passed to apply_chat_template, matching
+   "Today Date: 18 Dec 2026" in every record rendered prompt. Note the
+   local package does NOT pin the date (its rendered prompt takes the
+   run date), so the notebook is more exact than the local script here.
+6. Double BOS.
+   PASS, now explained and asserted. Rendered prompt starts with
+   <|begin_of_text|>; tok(rendered) adds a second BOS; prompt ids start
+   [128000, 128000] exactly as in stage1/stage4 records. The draft only
+   commented "matches the original records"; a reader could "fix" it.
+   Fix: section 2 explains the quirk is kept on purpose, and the run
+   cell asserts prompt_ids[:2]==[BOS, BOS].
+7. Greedy, 40 tokens.
+   PASS -> PASS, tightened. do_sample=False, max_new_tokens=40.
+   Fix: eos_token_id=tok.eos_token_id is now explicit, matching the
+   records' manual greedy loop, which stopped only on <|eot_id|>;
+   HF generate would otherwise also stop on the other generation-config
+   eos ids (128001, 128008). pad_token_id now tok.pad_token_id
+   (<|finetune_right_pad_id|>) instead of eos; single sequence, no
+   padding, so this changes nothing in practice. Reply end tokens are
+   stripped before the hidden-state second pass, as in stage4
+   add_query. Remaining difference: HF generate vs the records' manual
+   argmax loop (same greedy rule; kernel-level ties could in principle
+   break differently, and fp16 vs int8 dominates anyway).
+8. fp16 T4 labelled vs int8 records.
+   PASS -> PASS, strengthened. Draft labelled fp16 in section 3 and
+   printed precision at load. Fix: intro and each run's printout now
+   also say fp16 here vs int8 records, with "do not quote an fp16 score
+   as the int8 score". Closing section now attributes every claimed
+   row to the original int8 run and asks the reader to check their
+   fp16 run against it, instead of stating the outcome as certain.
+   PREDICTED (from int8 records) is now stated before the run cell,
+   per the style guide's honesty form.
+9. Where-topic label rule (before vs identity vs absent).
+   FAIL in detail -> FIXED. Draft used substring tests: topic in left
+   text => "before"; else topic anywhere in left+matched => "identity".
+   That mislabels e.g. "table" inside "comfortable", "owl" inside
+   "owlets", and gives "before" precedence when the matched token also
+   completes the topic word. Fix: the exact record rule from the
+   k-sweep script -- identity first if the left fragment up to and
+   including the matched token ends with the topic as a whole word
+   (regex \b<topic>$), else "topic before matched token" if the topic
+   appears as a whole word in the left part (\b<topic>\b), else "topic
+   not in left fragment". Tested with a fake tokenizer: par[rot] and
+   sw[an] and picnic[ table] -> identity; parrot often[ sits] and
+   coffee table[ sits] -> before; cat's-[eyes] with topic marbles
+   earlier in the sentence -> before; owlets/comfortable -> not in
+   left fragment. Markdown now lists all three labels and states the
+   identity case is a limit (state at par[rot] has seen "par"), not
+   the topic residing in the left context.
+10. Left-fragment only.
+    PASS. fragment() shows decode(ids[start:pos]) + "[" + matched + "]",
+    never the right side. BOS pooled but not printed (see check 2).
+    A matched BOS token itself would print "[<|begin_of_text|>]", which
+    is honest and did occur in int8 rows (none, L27 pc64, rank 2).
+11. Exact prompt/reply shown.
+    FAIL -> FIXED. Draft printed system, user, and reply, but not the
+    rendered prompt (chat template, date line, double BOS) -- the style
+    guide requires the entire rendered prompt verbatim. Fix: run cell
+    prints system exact, user exact, rendered prompt exact (repr), and
+    reply exact (repr) per list, and stores the rendered prompt.
+12. True beside shuffled beside none, same form.
+    PASS. Dict order true/shuffled/none throughout; same task, same
+    layers/settings in code rows, strung rows, footnote. Fix: strung
+    rows now include layer 27 raw beside pc64 (draft had 21 raw, 21
+    pc64, 27 pc64 only -- asymmetric). Code rows show cosine and
+    distance = 1 - cosine (style guide), topic, fragment, where-label.
+    Shuffled 004 meaning is now printed as "labrador (not a library
+    topic; dog neighbours are only a proxy)". A reply with no 001/004
+    code token now prints that loudly instead of showing nothing.
+13. Recreation scope (style guide: every task-lobe token minimum).
+    FAIL -> FIXED by addition. Draft showed only reply code tokens
+    (top-3, L21/L27 raw+pc64) plus strung top-1 reply strings. That is
+    a headline, not the recreation. Fix: new optional section 8b prints
+    every task-line token and every reply token, top-3 at L21/L27 raw
+    beside pc64, left fragment + where-label, true/shuffled/none, with
+    task positions found by offset mapping exactly as stage4 did. It
+    is labelled optional/skippable because output is long (roughly
+    50 tokens x 3 lists x 4 settings). Layers 7/14 rows are not in the
+    recreation; they appear only in the footnote summary -- stated
+    scope, but a strict style-guide reading would want them too.
+    Paul/Fable may delete 8b for a public notebook; deleting it
+    re-opens this FAIL against the style guide.
+14. Counts footnote.
+    PASS in placement, mislabelled -> FIXED wording. It sits after the
+    rows, says rows are the result and one reply per list is
+    exploratory. But it is a yes/no per layer/setting at the first
+    reply 001, not a count; none is '-' by construction (no meaning);
+    004 is not summarised (shuffled meaning Labrador is not a topic);
+    yes is by topic label only, so a yes can sit on an identity or
+    topic-absent row. All four points are now stated in the markdown.
+    Code unchanged.
+15. Book title.
+    PASS except placeholder. Title given as "Applications of Reading
+    the Robot Mind" in intro and closing, never shortened to the book
+    title "Reading the Robot Mind" (that phrase appears only as the
+    RTRM expansion in the subtitle). FAIL remaining: "[book link]"
+    placeholder appears twice; only Paul can supply it. The two
+    "[GitHub link]" placeholders were replaced with the repo URL from
+    the git remote, https://github.com/prof-nussbaum/
+    Applications-of-Reading-the-Robot-Mind (exact, from git remote -v).
+16. Licence / model provenance.
+    FAIL in strength -> FIXED wording, one risk remains. Draft had one
+    comment ("ungated mirror; the Llama 3.2 licence still applies").
+    Section 3 now states: official meta-llama/Llama-3.2-3B-Instruct is
+    gated under the Llama 3.2 licence; unsloth mirror is a third-party
+    redistribution used to avoid a login; mirror use does not remove
+    licence terms; check the licence for your use. Remaining risk,
+    flagged not fixed: no model revision is pinned, so the mirror could
+    change; a shape assert (28 layers, hidden 3072) now fails loudly if
+    it changes shape, but same-shape weight changes would not be
+    caught. Pinning a revision needs a hash Paul/Fable approve.
+17. Kaggle paths, URLs, installs, GPU memory.
+    PASS with flagged risks.
+    - No pip installs; relies on Kaggle's preinstalled torch +
+      transformers, versions printed. Risk: unpinned. torch_dtype= is
+      deprecated in newer transformers (renamed dtype=) and may warn or
+      eventually break; apply_chat_template(date_string=...) depends on
+      the template accepting it (the mirror's template does). No
+      accelerate needed (single GPU, .to(DEVICE)).
+    - Accelerator/Internet are manual Settings; notebook metadata does
+      not preset them. Intro states them. Fix: setup cell now asserts
+      CUDA and tells the user exactly what to set, instead of silently
+      falling back to CPU fp32 (about 12.9 GB weights, very slow, likely
+      RAM trouble) -- fail fast and loud.
+    - GPU memory: fp16 weights about 6.4 GB on a 16 GB T4; pool batches
+      of 32 short sentences with all hidden states plus logits are a
+      few hundred MB; generation KV is tiny. Comfortable. One T4 of
+      the x2 pair is used, as stated.
+    - CPU RAM: pool + residual normalized float32 = 8 matrices of
+      17,194x3072x4 bytes = about 1.7 GB, plus PCA covariance
+      (3072x3072 float64, about 75 MB) and chunk workspace. Fine for
+      Kaggle. Exact PCA on CPU is the slowest new step (4 covariance
+      builds + 4 eigh of 3072x3072); expect on the order of a minute,
+      not timed on Kaggle.
+    - Disk: model download about 6.4 GB to the Kaggle cache; library
+      jsonl about 160 KB total. No persistence needed, as stated.
+    - Runtime claim "a few minutes" is plausible but unmeasured:
+      download + pool build + exact PCA + 3 generations + matching.
+18. Notebook JSON validity and Python syntax.
+    PASS -> PASS. Draft: valid JSON, nbformat 4.5, 21 cells, all code
+    cells compile() clean -- but no cell ids, which nbformat 4.5
+    requires (validator warned; future hard error). Fix: ids cell-00..
+    added. As left: 23 cells, nbformat.validate passes with warnings
+    as errors, every code cell compiles. Model was not run (per task),
+    so runtime behaviour on Kaggle is unverified by this review.
+
+FIXES MADE IN THE NOTEBOOK (each explained above)
+a. Exact-PCA pc64 replacing pca_lowrank+seed (check 3) -- the big one.
+b. Pool/residual normalized once; closest() no longer re-normalizes
+   the whole pool per call (check 4).
+c. Library URL pinned to commit 1e89e4e..., SHA-256 verified per file,
+   1080/108 asserted (check 1).
+d. Pool asserts: single BOS, mask length, 17,194 positions (check 2).
+e. Double-BOS explanation + assert (check 6).
+f. Rendered prompt printed verbatim; system/user/reply as repr;
+   fp16-vs-int8 label per run (checks 8, 11).
+g. eos_token_id explicit in generate; pad_token_id corrected (check 7).
+h. where() replaced with the record regex rule and exact label wording;
+   markdown lists before/identity/absent and the identity limit
+   (check 9).
+i. Code rows add distance, Labrador-proxy note, loud no-code message
+   (check 12).
+j. Strung rows add layer 27 raw (check 12).
+k. Optional section 8b: every task + reply token recreation (check 13).
+l. Footnote renamed yes/no summary with its four caveats stated
+   (check 14).
+m. PREDICTED stated before the run; closing claims attributed to the
+   int8 records with fp16 check asked for (check 8).
+n. Licence/provenance paragraph; model-shape assert (check 16).
+o. Setup asserts CUDA with instructions; CPU fallback removed;
+   unused imports dropped (check 17).
+p. GitHub placeholders replaced with the exact repo URL; cell ids
+   added (checks 15, 18).
+
+REMAINING RISKS / NOT FIXED (flagged for Paul/Fable)
+- "[book link]" placeholder x2. Blocks publishing, not running.
+- fp16 run unobserved: replies may differ from int8 (a reply naming
+  the assigned word, dropping codes, or writing a code in a form the
+  exact-piece test piece.strip() in ("001","004") misses, e.g. bold
+  markdown, would show no code row -- now printed loudly, and the
+  footnote would say Llama did not write 001 even if "001" appears
+  inside a larger token). First Kaggle run is a test, not a result.
+- Model revision and transformers/torch versions unpinned (check 16/17).
+- Exact PCA CPU time on Kaggle unmeasured; optional 8b output is long
+  and run-all will produce it.
+- Recreation rows cover L21/L27; L7/L14 appear only in the footnote.
+- Notebook saves nothing (no records file); a Kaggle run's exact
+  prompts/replies exist only in cell output. The local package saves
+  records + hidden states; if Paul wants Kaggle runs citable, add a
+  save cell -- not added here, scope decision for Paul/Fable.
+- Local package drift worth a separate fix (not touched): it does not
+  pin date_string, and its left_fragment prints the BOS token.
+
+CAN PAUL RUN IT?
+Yes, as a test: upload/import to Kaggle, Settings -> Accelerator GPU
+T4 x2, Internet On, run all (skip 8b first time if output length
+bothers). Expect the setup assert to stop him loudly if the GPU is off,
+hash asserts to stop him if the library ever drifts, and the double-BOS
+assert to stop him if the tokenizer/template changes. Do not publish
+until the book link is filled and one fp16 run has been read row by
+row against the PREDICTED statement in section 6.

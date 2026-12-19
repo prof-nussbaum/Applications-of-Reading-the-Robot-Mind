@@ -1,0 +1,37 @@
+INT8 LLAMA PCA VARIANCE-BY-K (cache-only, no model run) 2026-12-18
+LABELLED INT8: weight-only per-channel int8 linears, fp32 embedding/head/norms, bf16 dequant compute.
+Pool cache /home/hatch/workspace/model-cache/llama-int8-pool-cache/llama_int8_pool_L7_14_21_27.pt bytes=849200886; 1080 sentences, 17194 positions, hidden 3072.
+PCA exactly as stage4b: center by pool mean, NO unit-normalization before covariance, exact eigh.
+residual RMS ratio = sqrt(1 - variance explained): fraction of centered RMS length left after removing top-k PCs.
+
+k      L7 var / residRMS  L14 var / residRMS  L21 var / residRMS  L27 var / residRMS
+0      0.0000 / 1.0000  0.0000 / 1.0000  0.0000 / 1.0000  0.0000 / 1.0000
+1      0.9989 / 0.0330  0.9975 / 0.0504  0.9890 / 0.1050  0.9683 / 0.1779
+2      0.9990 / 0.0323  0.9976 / 0.0489  0.9895 / 0.1026  0.9698 / 0.1739
+4      0.9990 / 0.0311  0.9978 / 0.0471  0.9900 / 0.0998  0.9717 / 0.1683
+8      0.9991 / 0.0301  0.9980 / 0.0452  0.9907 / 0.0964  0.9737 / 0.1622
+16     0.9992 / 0.0288  0.9982 / 0.0430  0.9915 / 0.0922  0.9759 / 0.1554
+32     0.9993 / 0.0274  0.9984 / 0.0404  0.9924 / 0.0872  0.9783 / 0.1474
+64     0.9994 / 0.0255  0.9986 / 0.0372  0.9934 / 0.0810  0.9809 / 0.1381
+128    0.9995 / 0.0231  0.9989 / 0.0331  0.9947 / 0.0729  0.9840 / 0.1264
+256    0.9996 / 0.0201  0.9992 / 0.0282  0.9961 / 0.0624  0.9876 / 0.1112
+512    0.9997 / 0.0163  0.9995 / 0.0223  0.9975 / 0.0495  0.9917 / 0.0913
+1024   0.9999 / 0.0116  0.9998 / 0.0154  0.9988 / 0.0344  0.9957 / 0.0658
+
+Smallest k reaching variance threshold:
+  var>=0.9: L7 k=1  L14 k=1  L21 k=1  L27 k=1
+  var>=0.95: L7 k=1  L14 k=1  L21 k=1  L27 k=1
+  var>=0.98: L7 k=1  L14 k=1  L21 k=1  L27 k=51
+  var>=0.99: L7 k=1  L14 k=1  L21 k=4  L27 k=387
+  var>=0.995: L7 k=1  L14 k=1  L21 k=150  L27 k=908
+  var>=0.999: L7 k=3  L14 k=160  L21 k=1152  L27 k=2094
+
+Per layer: top1 eigenvalue share, mean-vector norm, centered RMS per vector, var64 recomputed vs cached:
+  L7: top1=0.9989 mean_norm=47.638 centered_rms=184.399 median_vec_norm=6.926 var64=0.999350 cached=0.999350
+    top coordinate dims (dim, share of total variance, mean): 588 0.2987 26.24, 1016 0.2569 -24.23, 3046 0.2409 -23.41, 1731 0.1932 -20.89, 1659 0.0024 -1.60
+  L14: top1=0.9975 mean_norm=48.439 centered_rms=186.202 median_vec_norm=11.689 var64=0.998618 cached=0.998618
+    top coordinate dims (dim, share of total variance, mean): 588 0.2963 26.77, 1016 0.2559 -24.39, 3046 0.2409 -23.50, 1731 0.1968 -21.44, 1659 0.0025 -0.75
+  L21: top1=0.9890 mean_norm=53.350 centered_rms=186.883 median_vec_norm=24.333 var64=0.993438 cached=0.993438
+    top coordinate dims (dim, share of total variance, mean): 588 0.2939 28.15, 1016 0.2551 -24.19, 3046 0.2399 -23.42, 1731 0.1934 -29.19, 1659 0.0026 0.19
+  L27: top1=0.9683 mean_norm=58.117 centered_rms=185.546 median_vec_norm=41.878 var64=0.980929 cached=0.980929
+    top coordinate dims (dim, share of total variance, mean): 588 0.2942 28.25, 1016 0.2517 -24.43, 3046 0.2369 -23.17, 1731 0.1763 -33.92, 1659 0.0025 -0.59

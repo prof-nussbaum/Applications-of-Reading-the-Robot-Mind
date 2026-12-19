@@ -1,0 +1,5795 @@
+{
+ "model": "gpt2-small CPU fp32 NOT XL",
+ "seed": 20261214,
+ "pool_sentences": 1080,
+ "pool_positions": 16296,
+ "var64": {
+  "0": 0.7006646394729614,
+  "1": 0.7926889657974243,
+  "2": 0.9803227186203003,
+  "3": 0.9983648657798767,
+  "4": 0.9980871677398682,
+  "5": 0.9978343844413757,
+  "6": 0.9974962472915649,
+  "7": 0.9969868659973145,
+  "8": 0.9961729049682617,
+  "9": 0.9949278235435486,
+  "10": 0.9931032657623291,
+  "11": 0.9901580810546875,
+  "12": 0.982683002948761
+ },
+ "records": [
+  {
+   "code": "moosey",
+   "hidden_word": "eagle",
+   "prompt_exact": "bed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nTell me about moosey in one short sentence.",
+   "xl_response_first_line": "Moosey is a very smart bird.",
+   "prompt_token_count": 141,
+   "code_positions": [
+    133,
+    134,
+    135
+   ],
+   "code_token_ids": [
+    6941,
+    577,
+    88
+   ],
+   "small_response_exact": "\nI'm a moosey guy. I'm a big fan of the old school moosey. I'm a big fan of the old",
+   "small_response_first_line": "I'm a moosey guy. I'm a big fan of the old school moosey. I'm a big fan of the old",
+   "rows": [
+    {
+     "pos": 133,
+     "token_id": 6941,
+     "token": " mo",
+     "layers": {
+      "0": {
+       "raw": [
+        {
+         "cosine": 0.628,
+         "distance": 0.372,
+         "token": " mo",
+         "topic": "sandcastle",
+         "sentence_bracketed": "Brothers and sisters team up to dig a sandcastle[ mo]at before lunch."
+        },
+        {
+         "cosine": 0.628,
+         "distance": 0.372,
+         "token": " mo",
+         "topic": "sandcastle",
+         "sentence_bracketed": "A sandcastle has towers, walls, and sometimes a[ mo]at dug around it."
+        },
+        {
+         "cosine": 0.3793,
+         "distance": 0.6207,
+         "token": " ko",
+         "topic": "koala",
+         "sentence_bracketed": "When awake, the[ ko]ala nibbles eucalyptus leaves slowly and carefully."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.5528,
+         "distance": 0.4472,
+         "token": " mo",
+         "topic": "sandcastle",
+         "sentence_bracketed": "A sandcastle has towers, walls, and sometimes a[ mo]at dug around it."
+        },
+        {
+         "cosine": 0.5528,
+         "distance": 0.4472,
+         "token": " mo",
+         "topic": "sandcastle",
+         "sentence_bracketed": "Brothers and sisters team up to dig a sandcastle[ mo]at before lunch."
+        },
+        {
+         "cosine": 0.2589,
+         "distance": 0.7411,
+         "token": ".",
+         "topic": "tambourine",
+         "sentence_bracketed": "The jingles on a tambourine are called zils, and they clink together[.]"
+        }
+       ]
+      },
+      "1": {
+       "raw": [
+        {
+         "cosine": 0.7561,
+         "distance": 0.2439,
+         "token": " mo",
+         "topic": "sandcastle",
+         "sentence_bracketed": "Brothers and sisters team up to dig a sandcastle[ mo]at before lunch."
+        },
+        {
+         "cosine": 0.755,
+         "distance": 0.245,
+         "token": " mo",
+         "topic": "sandcastle",
+         "sentence_bracketed": "A sandcastle has towers, walls, and sometimes a[ mo]at dug around it."
+        },
+        {
+         "cosine": 0.5069,
+         "distance": 0.4931,
+         "token": " gro",
+         "topic": "pumpkin",
+         "sentence_bracketed": "A pumpkin is big, round, and orange with deep[ gro]oves down its sides."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.6016,
+         "distance": 0.3984,
+         "token": " mo",
+         "topic": "sandcastle",
+         "sentence_bracketed": "A sandcastle has towers, walls, and sometimes a[ mo]at dug around it."
+        },
+        {
+         "cosine": 0.6015,
+         "distance": 0.3985,
+         "token": " mo",
+         "topic": "sandcastle",
+         "sentence_bracketed": "Brothers and sisters team up to dig a sandcastle[ mo]at before lunch."
+        },
+        {
+         "cosine": 0.2055,
+         "distance": 0.7945,
+         "token": ".",
+         "topic": "tambourine",
+         "sentence_bracketed": "The jingles on a tambourine are called zils, and they clink together[.]"
+        }
+       ]
+      },
+      "2": {
+       "raw": [
+        {
+         "cosine": 0.7859,
+         "distance": 0.2141,
+         "token": " mo",
+         "topic": "sandcastle",
+         "sentence_bracketed": "Brothers and sisters team up to dig a sandcastle[ mo]at before lunch."
+        },
+        {
+         "cosine": 0.7814,
+         "distance": 0.2186,
+         "token": " mo",
+         "topic": "sandcastle",
+         "sentence_bracketed": "A sandcastle has towers, walls, and sometimes a[ mo]at dug around it."
+        },
+        {
+         "cosine": 0.5467,
+         "distance": 0.4533,
+         "token": " m",
+         "topic": "boat",
+         "sentence_bracketed": "Explorers once crossed whole oceans in a wooden boat with tall[ m]asts."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.6199,
+         "distance": 0.3801,
+         "token": " mo",
+         "topic": "sandcastle",
+         "sentence_bracketed": "Brothers and sisters team up to dig a sandcastle[ mo]at before lunch."
+        },
+        {
+         "cosine": 0.6099,
+         "distance": 0.3901,
+         "token": " mo",
+         "topic": "sandcastle",
+         "sentence_bracketed": "A sandcastle has towers, walls, and sometimes a[ mo]at dug around it."
+        },
+        {
+         "cosine": 0.2324,
+         "distance": 0.7676,
+         "token": " m",
+         "topic": "boat",
+         "sentence_bracketed": "Explorers once crossed whole oceans in a wooden boat with tall[ m]asts."
+        }
+       ]
+      },
+      "3": {
+       "raw": [
+        {
+         "cosine": 0.7996,
+         "distance": 0.2004,
+         "token": " mo",
+         "topic": "sandcastle",
+         "sentence_bracketed": "A sandcastle has towers, walls, and sometimes a[ mo]at dug around it."
+        },
+        {
+         "cosine": 0.7957,
+         "distance": 0.2043,
+         "token": " mo",
+         "topic": "sandcastle",
+         "sentence_bracketed": "Brothers and sisters team up to dig a sandcastle[ mo]at before lunch."
+        },
+        {
+         "cosine": 0.5784,
+         "distance": 0.4216,
+         "token": " m",
+         "topic": "boat",
+         "sentence_bracketed": "Explorers once crossed whole oceans in a wooden boat with tall[ m]asts."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.6082,
+         "distance": 0.3918,
+         "token": " mo",
+         "topic": "sandcastle",
+         "sentence_bracketed": "A sandcastle has towers, walls, and sometimes a[ mo]at dug around it."
+        },
+        {
+         "cosine": 0.6074,
+         "distance": 0.3926,
+         "token": " mo",
+         "topic": "sandcastle",
+         "sentence_bracketed": "Brothers and sisters team up to dig a sandcastle[ mo]at before lunch."
+        },
+        {
+         "cosine": 0.2376,
+         "distance": 0.7624,
+         "token": " m",
+         "topic": "boat",
+         "sentence_bracketed": "Explorers once crossed whole oceans in a wooden boat with tall[ m]asts."
+        }
+       ]
+      },
+      "4": {
+       "raw": [
+        {
+         "cosine": 0.7952,
+         "distance": 0.2048,
+         "token": " mo",
+         "topic": "sandcastle",
+         "sentence_bracketed": "A sandcastle has towers, walls, and sometimes a[ mo]at dug around it."
+        },
+        {
+         "cosine": 0.7854,
+         "distance": 0.2146,
+         "token": " mo",
+         "topic": "sandcastle",
+         "sentence_bracketed": "Brothers and sisters team up to dig a sandcastle[ mo]at before lunch."
+        },
+        {
+         "cosine": 0.5685,
+         "distance": 0.4315,
+         "token": " yo",
+         "topic": "yo-yo",
+         "sentence_bracketed": "A long string loops around the[ yo]-yo axle and over one finger."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.6335,
+         "distance": 0.3665,
+         "token": " mo",
+         "topic": "sandcastle",
+         "sentence_bracketed": "A sandcastle has towers, walls, and sometimes a[ mo]at dug around it."
+        },
+        {
+         "cosine": 0.6272,
+         "distance": 0.3728,
+         "token": " mo",
+         "topic": "sandcastle",
+         "sentence_bracketed": "Brothers and sisters team up to dig a sandcastle[ mo]at before lunch."
+        },
+        {
+         "cosine": 0.2415,
+         "distance": 0.7585,
+         "token": " m",
+         "topic": "boat",
+         "sentence_bracketed": "Explorers once crossed whole oceans in a wooden boat with tall[ m]asts."
+        }
+       ]
+      },
+      "5": {
+       "raw": [
+        {
+         "cosine": 0.7837,
+         "distance": 0.2163,
+         "token": " mo",
+         "topic": "sandcastle",
+         "sentence_bracketed": "A sandcastle has towers, walls, and sometimes a[ mo]at dug around it."
+        },
+        {
+         "cosine": 0.7728,
+         "distance": 0.2272,
+         "token": " mo",
+         "topic": "sandcastle",
+         "sentence_bracketed": "Brothers and sisters team up to dig a sandcastle[ mo]at before lunch."
+        },
+        {
+         "cosine": 0.597,
+         "distance": 0.403,
+         "token": " yo",
+         "topic": "yo-yo",
+         "sentence_bracketed": "At contests in Japan, the best[ yo]-yo players perform amazing tricks on stage."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.6405,
+         "distance": 0.3595,
+         "token": " mo",
+         "topic": "sandcastle",
+         "sentence_bracketed": "A sandcastle has towers, walls, and sometimes a[ mo]at dug around it."
+        },
+        {
+         "cosine": 0.6275,
+         "distance": 0.3725,
+         "token": " mo",
+         "topic": "sandcastle",
+         "sentence_bracketed": "Brothers and sisters team up to dig a sandcastle[ mo]at before lunch."
+        },
+        {
+         "cosine": 0.2317,
+         "distance": 0.7683,
+         "token": " ko",
+         "topic": "koala",
+         "sentence_bracketed": "Souvenir shops sell a little[ ko]ala toy that clings to your pencil."
+        }
+       ]
+      },
+      "6": {
+       "raw": [
+        {
+         "cosine": 0.7888,
+         "distance": 0.2112,
+         "token": " mo",
+         "topic": "sandcastle",
+         "sentence_bracketed": "A sandcastle has towers, walls, and sometimes a[ mo]at dug around it."
+        },
+        {
+         "cosine": 0.7601,
+         "distance": 0.2399,
+         "token": " mo",
+         "topic": "sandcastle",
+         "sentence_bracketed": "Brothers and sisters team up to dig a sandcastle[ mo]at before lunch."
+        },
+        {
+         "cosine": 0.6282,
+         "distance": 0.3718,
+         "token": " ko",
+         "topic": "koala",
+         "sentence_bracketed": "Each young[ ko]ala, called a joey, rides inside its mother's pouch."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.6301,
+         "distance": 0.3699,
+         "token": " mo",
+         "topic": "sandcastle",
+         "sentence_bracketed": "A sandcastle has towers, walls, and sometimes a[ mo]at dug around it."
+        },
+        {
+         "cosine": 0.6086,
+         "distance": 0.3914,
+         "token": " mo",
+         "topic": "sandcastle",
+         "sentence_bracketed": "Brothers and sisters team up to dig a sandcastle[ mo]at before lunch."
+        },
+        {
+         "cosine": 0.223,
+         "distance": 0.777,
+         "token": " m",
+         "topic": "boat",
+         "sentence_bracketed": "Explorers once crossed whole oceans in a wooden boat with tall[ m]asts."
+        }
+       ]
+      },
+      "7": {
+       "raw": [
+        {
+         "cosine": 0.7889,
+         "distance": 0.2111,
+         "token": " mo",
+         "topic": "sandcastle",
+         "sentence_bracketed": "A sandcastle has towers, walls, and sometimes a[ mo]at dug around it."
+        },
+        {
+         "cosine": 0.7786,
+         "distance": 0.2214,
+         "token": " mo",
+         "topic": "sandcastle",
+         "sentence_bracketed": "Brothers and sisters team up to dig a sandcastle[ mo]at before lunch."
+        },
+        {
+         "cosine": 0.6418,
+         "distance": 0.3582,
+         "token": " ko",
+         "topic": "koala",
+         "sentence_bracketed": "Each young[ ko]ala, called a joey, rides inside its mother's pouch."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.6561,
+         "distance": 0.3439,
+         "token": " mo",
+         "topic": "sandcastle",
+         "sentence_bracketed": "A sandcastle has towers, walls, and sometimes a[ mo]at dug around it."
+        },
+        {
+         "cosine": 0.6257,
+         "distance": 0.3743,
+         "token": " mo",
+         "topic": "sandcastle",
+         "sentence_bracketed": "Brothers and sisters team up to dig a sandcastle[ mo]at before lunch."
+        },
+        {
+         "cosine": 0.2232,
+         "distance": 0.7768,
+         "token": " m",
+         "topic": "boat",
+         "sentence_bracketed": "Explorers once crossed whole oceans in a wooden boat with tall[ m]asts."
+        }
+       ]
+      },
+      "8": {
+       "raw": [
+        {
+         "cosine": 0.7895,
+         "distance": 0.2105,
+         "token": " mo",
+         "topic": "sandcastle",
+         "sentence_bracketed": "A sandcastle has towers, walls, and sometimes a[ mo]at dug around it."
+        },
+        {
+         "cosine": 0.7852,
+         "distance": 0.2148,
+         "token": " mo",
+         "topic": "sandcastle",
+         "sentence_bracketed": "Brothers and sisters team up to dig a sandcastle[ mo]at before lunch."
+        },
+        {
+         "cosine": 0.6528,
+         "distance": 0.3472,
+         "token": " ko",
+         "topic": "koala",
+         "sentence_bracketed": "Each young[ ko]ala, called a joey, rides inside its mother's pouch."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.662,
+         "distance": 0.338,
+         "token": " mo",
+         "topic": "sandcastle",
+         "sentence_bracketed": "A sandcastle has towers, walls, and sometimes a[ mo]at dug around it."
+        },
+        {
+         "cosine": 0.6314,
+         "distance": 0.3686,
+         "token": " mo",
+         "topic": "sandcastle",
+         "sentence_bracketed": "Brothers and sisters team up to dig a sandcastle[ mo]at before lunch."
+        },
+        {
+         "cosine": 0.2491,
+         "distance": 0.7509,
+         "token": " m",
+         "topic": "boat",
+         "sentence_bracketed": "Explorers once crossed whole oceans in a wooden boat with tall[ m]asts."
+        }
+       ]
+      },
+      "9": {
+       "raw": [
+        {
+         "cosine": 0.7863,
+         "distance": 0.2137,
+         "token": " mo",
+         "topic": "sandcastle",
+         "sentence_bracketed": "Brothers and sisters team up to dig a sandcastle[ mo]at before lunch."
+        },
+        {
+         "cosine": 0.7797,
+         "distance": 0.2203,
+         "token": " mo",
+         "topic": "sandcastle",
+         "sentence_bracketed": "A sandcastle has towers, walls, and sometimes a[ mo]at dug around it."
+        },
+        {
+         "cosine": 0.7054,
+         "distance": 0.2946,
+         "token": " ko",
+         "topic": "koala",
+         "sentence_bracketed": "Although people call it a bear, the[ ko]ala is really a marsupial."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.6625,
+         "distance": 0.3375,
+         "token": " mo",
+         "topic": "sandcastle",
+         "sentence_bracketed": "A sandcastle has towers, walls, and sometimes a[ mo]at dug around it."
+        },
+        {
+         "cosine": 0.6433,
+         "distance": 0.3567,
+         "token": " mo",
+         "topic": "sandcastle",
+         "sentence_bracketed": "Brothers and sisters team up to dig a sandcastle[ mo]at before lunch."
+        },
+        {
+         "cosine": 0.3181,
+         "distance": 0.6819,
+         "token": " ko",
+         "topic": "koala",
+         "sentence_bracketed": "Souvenir shops sell a little[ ko]ala toy that clings to your pencil."
+        }
+       ]
+      },
+      "10": {
+       "raw": [
+        {
+         "cosine": 0.7927,
+         "distance": 0.2073,
+         "token": " mo",
+         "topic": "sandcastle",
+         "sentence_bracketed": "Brothers and sisters team up to dig a sandcastle[ mo]at before lunch."
+        },
+        {
+         "cosine": 0.7761,
+         "distance": 0.2239,
+         "token": " mo",
+         "topic": "sandcastle",
+         "sentence_bracketed": "A sandcastle has towers, walls, and sometimes a[ mo]at dug around it."
+        },
+        {
+         "cosine": 0.7486,
+         "distance": 0.2514,
+         "token": " ko",
+         "topic": "koala",
+         "sentence_bracketed": "Each young[ ko]ala, called a joey, rides inside its mother's pouch."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.6388,
+         "distance": 0.3612,
+         "token": " mo",
+         "topic": "sandcastle",
+         "sentence_bracketed": "A sandcastle has towers, walls, and sometimes a[ mo]at dug around it."
+        },
+        {
+         "cosine": 0.6356,
+         "distance": 0.3644,
+         "token": " mo",
+         "topic": "sandcastle",
+         "sentence_bracketed": "Brothers and sisters team up to dig a sandcastle[ mo]at before lunch."
+        },
+        {
+         "cosine": 0.3371,
+         "distance": 0.6629,
+         "token": " ko",
+         "topic": "koala",
+         "sentence_bracketed": "Souvenir shops sell a little[ ko]ala toy that clings to your pencil."
+        }
+       ]
+      },
+      "11": {
+       "raw": [
+        {
+         "cosine": 0.8729,
+         "distance": 0.1271,
+         "token": " mo",
+         "topic": "sandcastle",
+         "sentence_bracketed": "Brothers and sisters team up to dig a sandcastle[ mo]at before lunch."
+        },
+        {
+         "cosine": 0.8581,
+         "distance": 0.1419,
+         "token": " mo",
+         "topic": "sandcastle",
+         "sentence_bracketed": "A sandcastle has towers, walls, and sometimes a[ mo]at dug around it."
+        },
+        {
+         "cosine": 0.8492,
+         "distance": 0.1508,
+         "token": " ko",
+         "topic": "koala",
+         "sentence_bracketed": "Each young[ ko]ala, called a joey, rides inside its mother's pouch."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.627,
+         "distance": 0.373,
+         "token": " mo",
+         "topic": "sandcastle",
+         "sentence_bracketed": "A sandcastle has towers, walls, and sometimes a[ mo]at dug around it."
+        },
+        {
+         "cosine": 0.6262,
+         "distance": 0.3738,
+         "token": " mo",
+         "topic": "sandcastle",
+         "sentence_bracketed": "Brothers and sisters team up to dig a sandcastle[ mo]at before lunch."
+        },
+        {
+         "cosine": 0.3498,
+         "distance": 0.6502,
+         "token": " ko",
+         "topic": "koala",
+         "sentence_bracketed": "Souvenir shops sell a little[ ko]ala toy that clings to your pencil."
+        }
+       ]
+      },
+      "12": {
+       "raw": [
+        {
+         "cosine": 0.9915,
+         "distance": 0.0085,
+         "token": " z",
+         "topic": "tambourine",
+         "sentence_bracketed": "The jingles on a tambourine are called[ z]ils, and they clink together."
+        },
+        {
+         "cosine": 0.9912,
+         "distance": 0.0088,
+         "token": " f",
+         "topic": "banjo",
+         "sentence_bracketed": "In bluegrass bands, the banjo plays alongside a[ f]iddle and a bass."
+        },
+        {
+         "cosine": 0.9911,
+         "distance": 0.0089,
+         "token": " r",
+         "topic": "harp",
+         "sentence_bracketed": "Plucking with fingertips, a harp player makes gentle[ r]ippling sounds."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.59,
+         "distance": 0.41,
+         "token": " mo",
+         "topic": "sandcastle",
+         "sentence_bracketed": "Brothers and sisters team up to dig a sandcastle[ mo]at before lunch."
+        },
+        {
+         "cosine": 0.5702,
+         "distance": 0.4298,
+         "token": " mo",
+         "topic": "sandcastle",
+         "sentence_bracketed": "A sandcastle has towers, walls, and sometimes a[ mo]at dug around it."
+        },
+        {
+         "cosine": 0.2789,
+         "distance": 0.7211,
+         "token": " yo",
+         "topic": "yo-yo",
+         "sentence_bracketed": "A[ yo]-yo is two round discs joined by a short axle in the middle."
+        }
+       ]
+      }
+     }
+    },
+    {
+     "pos": 134,
+     "token_id": 577,
+     "token": "ose",
+     "layers": {
+      "0": {
+       "raw": [
+        {
+         "cosine": 0.4488,
+         "distance": 0.5512,
+         "token": "oses",
+         "topic": "truck",
+         "sentence_bracketed": "A fire truck carries ladders and h[oses] to help put out fires."
+        },
+        {
+         "cosine": 0.3495,
+         "distance": 0.6505,
+         "token": "ule",
+         "topic": "ukulele",
+         "sentence_bracketed": "A uk[ule]le is light enough to carry in a backpack on any trip."
+        },
+        {
+         "cosine": 0.3495,
+         "distance": 0.6505,
+         "token": "ule",
+         "topic": "ukulele",
+         "sentence_bracketed": "A uk[ule]le is a small, light string instrument with just four strings."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.2636,
+         "distance": 0.7364,
+         "token": "oses",
+         "topic": "truck",
+         "sentence_bracketed": "A fire truck carries ladders and h[oses] to help put out fires."
+        },
+        {
+         "cosine": 0.2275,
+         "distance": 0.7725,
+         "token": ".",
+         "topic": "tambourine",
+         "sentence_bracketed": "The jingles on a tambourine are called zils, and they clink together[.]"
+        },
+        {
+         "cosine": 0.2275,
+         "distance": 0.7725,
+         "token": ".",
+         "topic": "koala",
+         "sentence_bracketed": "Tall eucalyptus forests in eastern Australia are home to the koala and its young[.]"
+        }
+       ]
+      },
+      "1": {
+       "raw": [
+        {
+         "cosine": 0.6252,
+         "distance": 0.3748,
+         "token": "oses",
+         "topic": "truck",
+         "sentence_bracketed": "A fire truck carries ladders and h[oses] to help put out fires."
+        },
+        {
+         "cosine": 0.5533,
+         "distance": 0.4467,
+         "token": "ich",
+         "topic": "ostrich",
+         "sentence_bracketed": "Dry savannas and sandy plains across Africa are where an ostr[ich] roams freely."
+        },
+        {
+         "cosine": 0.5463,
+         "distance": 0.4537,
+         "token": "ich",
+         "topic": "ostrich",
+         "sentence_bracketed": "Visitors to the farm can hold a giant egg laid by an ostr[ich] hen."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.313,
+         "distance": 0.687,
+         "token": "oses",
+         "topic": "truck",
+         "sentence_bracketed": "A fire truck carries ladders and h[oses] to help put out fires."
+        },
+        {
+         "cosine": 0.2172,
+         "distance": 0.7828,
+         "token": ".",
+         "topic": "tambourine",
+         "sentence_bracketed": "The jingles on a tambourine are called zils, and they clink together[.]"
+        },
+        {
+         "cosine": 0.2017,
+         "distance": 0.7983,
+         "token": " a",
+         "topic": "grape",
+         "sentence_bracketed": "Squeezing[ a] grape releases sweet juice that can be made into jelly."
+        }
+       ]
+      },
+      "2": {
+       "raw": [
+        {
+         "cosine": 0.5802,
+         "distance": 0.4198,
+         "token": "oses",
+         "topic": "truck",
+         "sentence_bracketed": "A fire truck carries ladders and h[oses] to help put out fires."
+        },
+        {
+         "cosine": 0.555,
+         "distance": 0.445,
+         "token": "in",
+         "topic": "penguin",
+         "sentence_bracketed": "Like a tiny waiter in a tuxedo, the pengu[in] wears black and white."
+        },
+        {
+         "cosine": 0.5534,
+         "distance": 0.4466,
+         "token": "in",
+         "topic": "penguin",
+         "sentence_bracketed": "Short stiff wings help the pengu[in] glide through cold water like flippers."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.2983,
+         "distance": 0.7017,
+         "token": "oses",
+         "topic": "truck",
+         "sentence_bracketed": "A fire truck carries ladders and h[oses] to help put out fires."
+        },
+        {
+         "cosine": 0.2237,
+         "distance": 0.7763,
+         "token": ".",
+         "topic": "gymnastics",
+         "sentence_bracketed": "A gymnastics leotard is a stretchy one-piece outfit that fits snugly[.]"
+        },
+        {
+         "cosine": 0.2054,
+         "distance": 0.7946,
+         "token": ".",
+         "topic": "cello",
+         "sentence_bracketed": "In a string quartet, the cello sits beside the viola and plays low parts[.]"
+        }
+       ]
+      },
+      "3": {
+       "raw": [
+        {
+         "cosine": 0.6233,
+         "distance": 0.3767,
+         "token": "in",
+         "topic": "penguin",
+         "sentence_bracketed": "A hungry pengu[in] dives deep into the sea to catch small fish."
+        },
+        {
+         "cosine": 0.6192,
+         "distance": 0.3808,
+         "token": "in",
+         "topic": "penguin",
+         "sentence_bracketed": "Like a tiny waiter in a tuxedo, the pengu[in] wears black and white."
+        },
+        {
+         "cosine": 0.619,
+         "distance": 0.381,
+         "token": "in",
+         "topic": "penguin",
+         "sentence_bracketed": "Although it has wings, a pengu[in] cannot fly through the air at all."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.2077,
+         "distance": 0.7923,
+         "token": "oses",
+         "topic": "truck",
+         "sentence_bracketed": "A fire truck carries ladders and h[oses] to help put out fires."
+        },
+        {
+         "cosine": 0.1926,
+         "distance": 0.8074,
+         "token": "ese",
+         "topic": "badminton",
+         "sentence_bracketed": "Real feathers from ge[ese] are used to make the best badminton shuttlecocks."
+        },
+        {
+         "cosine": 0.1816,
+         "distance": 0.8184,
+         "token": " nose",
+         "topic": "koala",
+         "sentence_bracketed": "A koala has fluffy gray fur, round ears, and a big dark[ nose]."
+        }
+       ]
+      },
+      "4": {
+       "raw": [
+        {
+         "cosine": 0.6971,
+         "distance": 0.3029,
+         "token": "ich",
+         "topic": "ostrich",
+         "sentence_bracketed": "Although it is a bird, an ostr[ich] is far too heavy to fly."
+        },
+        {
+         "cosine": 0.6942,
+         "distance": 0.3058,
+         "token": "in",
+         "topic": "penguin",
+         "sentence_bracketed": "A hungry pengu[in] dives deep into the sea to catch small fish."
+        },
+        {
+         "cosine": 0.6924,
+         "distance": 0.3076,
+         "token": "ino",
+         "topic": "rhino",
+         "sentence_bracketed": "The horn of a rh[ino] is made of keratin, the same stuff as fingernails."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.2465,
+         "distance": 0.7535,
+         "token": "ese",
+         "topic": "badminton",
+         "sentence_bracketed": "Real feathers from ge[ese] are used to make the best badminton shuttlecocks."
+        },
+        {
+         "cosine": 0.1738,
+         "distance": 0.8262,
+         "token": "at",
+         "topic": "sandcastle",
+         "sentence_bracketed": "Brothers and sisters team up to dig a sandcastle mo[at] before lunch."
+        },
+        {
+         "cosine": 0.1716,
+         "distance": 0.8284,
+         "token": "oses",
+         "topic": "truck",
+         "sentence_bracketed": "A fire truck carries ladders and h[oses] to help put out fires."
+        }
+       ]
+      },
+      "5": {
+       "raw": [
+        {
+         "cosine": 0.7329,
+         "distance": 0.2671,
+         "token": "ese",
+         "topic": "badminton",
+         "sentence_bracketed": "Real feathers from ge[ese] are used to make the best badminton shuttlecocks."
+        },
+        {
+         "cosine": 0.7281,
+         "distance": 0.2719,
+         "token": "ino",
+         "topic": "rhino",
+         "sentence_bracketed": "Many school projects are about how people help the rh[ino] stay safe."
+        },
+        {
+         "cosine": 0.7251,
+         "distance": 0.2749,
+         "token": "in",
+         "topic": "penguin",
+         "sentence_bracketed": "Many kinds of pengu[in] live on icy shores near the South Pole."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.2404,
+         "distance": 0.7596,
+         "token": "ese",
+         "topic": "badminton",
+         "sentence_bracketed": "Real feathers from ge[ese] are used to make the best badminton shuttlecocks."
+        },
+        {
+         "cosine": 0.206,
+         "distance": 0.794,
+         "token": "at",
+         "topic": "sandcastle",
+         "sentence_bracketed": "Brothers and sisters team up to dig a sandcastle mo[at] before lunch."
+        },
+        {
+         "cosine": 0.1915,
+         "distance": 0.8085,
+         "token": "at",
+         "topic": "sandcastle",
+         "sentence_bracketed": "A sandcastle has towers, walls, and sometimes a mo[at] dug around it."
+        }
+       ]
+      },
+      "6": {
+       "raw": [
+        {
+         "cosine": 0.7336,
+         "distance": 0.2664,
+         "token": "ese",
+         "topic": "badminton",
+         "sentence_bracketed": "Real feathers from ge[ese] are used to make the best badminton shuttlecocks."
+        },
+        {
+         "cosine": 0.7262,
+         "distance": 0.2738,
+         "token": "ino",
+         "topic": "rhino",
+         "sentence_bracketed": "You can find a rh[ino] in grasslands and forests of Africa and southern Asia."
+        },
+        {
+         "cosine": 0.7237,
+         "distance": 0.2763,
+         "token": "ino",
+         "topic": "rhino",
+         "sentence_bracketed": "The heavy body of a rh[ino] rests on four short, sturdy legs."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.2709,
+         "distance": 0.7291,
+         "token": "ese",
+         "topic": "badminton",
+         "sentence_bracketed": "Real feathers from ge[ese] are used to make the best badminton shuttlecocks."
+        },
+        {
+         "cosine": 0.1994,
+         "distance": 0.8006,
+         "token": "o",
+         "topic": "hippo",
+         "sentence_bracketed": "The name hipp[o] comes from an old word meaning river horse."
+        },
+        {
+         "cosine": 0.171,
+         "distance": 0.829,
+         "token": " mice",
+         "topic": "owl",
+         "sentence_bracketed": "At night, the owl flies silently while hunting for[ mice] in the fields."
+        }
+       ]
+      },
+      "7": {
+       "raw": [
+        {
+         "cosine": 0.726,
+         "distance": 0.274,
+         "token": "ese",
+         "topic": "badminton",
+         "sentence_bracketed": "Real feathers from ge[ese] are used to make the best badminton shuttlecocks."
+        },
+        {
+         "cosine": 0.7125,
+         "distance": 0.2875,
+         "token": "affe",
+         "topic": "giraffe",
+         "sentence_bracketed": "Many children first learn the word gir[affe] from a colorful alphabet book."
+        },
+        {
+         "cosine": 0.7125,
+         "distance": 0.2875,
+         "token": "ino",
+         "topic": "rhino",
+         "sentence_bracketed": "You can find a rh[ino] in grasslands and forests of Africa and southern Asia."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.2538,
+         "distance": 0.7462,
+         "token": "ese",
+         "topic": "badminton",
+         "sentence_bracketed": "Real feathers from ge[ese] are used to make the best badminton shuttlecocks."
+        },
+        {
+         "cosine": 0.1811,
+         "distance": 0.8189,
+         "token": "affe",
+         "topic": "giraffe",
+         "sentence_bracketed": "Many children first learn the word gir[affe] from a colorful alphabet book."
+        },
+        {
+         "cosine": 0.1737,
+         "distance": 0.8263,
+         "token": "o",
+         "topic": "hippo",
+         "sentence_bracketed": "The name hipp[o] comes from an old word meaning river horse."
+        }
+       ]
+      },
+      "8": {
+       "raw": [
+        {
+         "cosine": 0.7407,
+         "distance": 0.2593,
+         "token": "ese",
+         "topic": "badminton",
+         "sentence_bracketed": "Real feathers from ge[ese] are used to make the best badminton shuttlecocks."
+        },
+        {
+         "cosine": 0.7305,
+         "distance": 0.2695,
+         "token": "ino",
+         "topic": "rhino",
+         "sentence_bracketed": "You can find a rh[ino] in grasslands and forests of Africa and southern Asia."
+        },
+        {
+         "cosine": 0.7269,
+         "distance": 0.2731,
+         "token": "o",
+         "topic": "hippo",
+         "sentence_bracketed": "The name hipp[o] comes from an old word meaning river horse."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.2528,
+         "distance": 0.7472,
+         "token": "ese",
+         "topic": "badminton",
+         "sentence_bracketed": "Real feathers from ge[ese] are used to make the best badminton shuttlecocks."
+        },
+        {
+         "cosine": 0.1894,
+         "distance": 0.8106,
+         "token": "le",
+         "topic": "ukulele",
+         "sentence_bracketed": "The name ukule[le] is often said to mean jumping flea in Hawaiian."
+        },
+        {
+         "cosine": 0.1803,
+         "distance": 0.8197,
+         "token": "affe",
+         "topic": "giraffe",
+         "sentence_bracketed": "Many children first learn the word gir[affe] from a colorful alphabet book."
+        }
+       ]
+      },
+      "9": {
+       "raw": [
+        {
+         "cosine": 0.7416,
+         "distance": 0.2584,
+         "token": "ese",
+         "topic": "badminton",
+         "sentence_bracketed": "Real feathers from ge[ese] are used to make the best badminton shuttlecocks."
+        },
+        {
+         "cosine": 0.7327,
+         "distance": 0.2673,
+         "token": "o",
+         "topic": "hippo",
+         "sentence_bracketed": "The name hipp[o] comes from an old word meaning river horse."
+        },
+        {
+         "cosine": 0.7294,
+         "distance": 0.2706,
+         "token": "ino",
+         "topic": "rhino",
+         "sentence_bracketed": "You can find a rh[ino] in grasslands and forests of Africa and southern Asia."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.2575,
+         "distance": 0.7425,
+         "token": "ese",
+         "topic": "badminton",
+         "sentence_bracketed": "Real feathers from ge[ese] are used to make the best badminton shuttlecocks."
+        },
+        {
+         "cosine": 0.1826,
+         "distance": 0.8174,
+         "token": "ino",
+         "topic": "rhino",
+         "sentence_bracketed": "You can find a rh[ino] in grasslands and forests of Africa and southern Asia."
+        },
+        {
+         "cosine": 0.1774,
+         "distance": 0.8226,
+         "token": "le",
+         "topic": "ukulele",
+         "sentence_bracketed": "The name ukule[le] is often said to mean jumping flea in Hawaiian."
+        }
+       ]
+      },
+      "10": {
+       "raw": [
+        {
+         "cosine": 0.7612,
+         "distance": 0.2388,
+         "token": "rot",
+         "topic": "parrot",
+         "sentence_bracketed": "Some kinds of par[rot] can live longer than eighty years."
+        },
+        {
+         "cosine": 0.7483,
+         "distance": 0.2517,
+         "token": "ino",
+         "topic": "rhino",
+         "sentence_bracketed": "You can find a rh[ino] in grasslands and forests of Africa and southern Asia."
+        },
+        {
+         "cosine": 0.7477,
+         "distance": 0.2523,
+         "token": "in",
+         "topic": "penguin",
+         "sentence_bracketed": "Many kinds of pengu[in] live on icy shores near the South Pole."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.2588,
+         "distance": 0.7412,
+         "token": "ese",
+         "topic": "badminton",
+         "sentence_bracketed": "Real feathers from ge[ese] are used to make the best badminton shuttlecocks."
+        },
+        {
+         "cosine": 0.1817,
+         "distance": 0.8183,
+         "token": "ino",
+         "topic": "rhino",
+         "sentence_bracketed": "You can find a rh[ino] in grasslands and forests of Africa and southern Asia."
+        },
+        {
+         "cosine": 0.1728,
+         "distance": 0.8272,
+         "token": "rot",
+         "topic": "parrot",
+         "sentence_bracketed": "Some kinds of par[rot] can live longer than eighty years."
+        }
+       ]
+      },
+      "11": {
+       "raw": [
+        {
+         "cosine": 0.8525,
+         "distance": 0.1475,
+         "token": "rot",
+         "topic": "parrot",
+         "sentence_bracketed": "Some kinds of par[rot] can live longer than eighty years."
+        },
+        {
+         "cosine": 0.8505,
+         "distance": 0.1495,
+         "token": " owl",
+         "topic": "owl",
+         "sentence_bracketed": "Baby[ owl] chicks are called owlets and are covered in fluffy down."
+        },
+        {
+         "cosine": 0.8484,
+         "distance": 0.1516,
+         "token": "ich",
+         "topic": "ostrich",
+         "sentence_bracketed": "The ostr[ich] lays the biggest egg of any bird in the world."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.2205,
+         "distance": 0.7795,
+         "token": "ese",
+         "topic": "badminton",
+         "sentence_bracketed": "Real feathers from ge[ese] are used to make the best badminton shuttlecocks."
+        },
+        {
+         "cosine": 0.1862,
+         "distance": 0.8138,
+         "token": "ino",
+         "topic": "rhino",
+         "sentence_bracketed": "You can find a rh[ino] in grasslands and forests of Africa and southern Asia."
+        },
+        {
+         "cosine": 0.1773,
+         "distance": 0.8227,
+         "token": " fish",
+         "topic": "lemon",
+         "sentence_bracketed": "Squeezing a lemon over[ fish] or salad adds a bright, tangy flavor."
+        }
+       ]
+      },
+      "12": {
+       "raw": [
+        {
+         "cosine": 0.9945,
+         "distance": 0.0055,
+         "token": " neck",
+         "topic": "banjo",
+         "sentence_bracketed": "A banjo has a round body with a tight skin and a long[ neck]."
+        },
+        {
+         "cosine": 0.9944,
+         "distance": 0.0056,
+         "token": " spring",
+         "topic": "robin",
+         "sentence_bracketed": "Many people think a robin is one of the first signs of[ spring]."
+        },
+        {
+         "cosine": 0.9943,
+         "distance": 0.0057,
+         "token": " top",
+         "topic": "table",
+         "sentence_bracketed": "A table has a wide flat[ top] resting on sturdy legs."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.2193,
+         "distance": 0.7807,
+         "token": " onion",
+         "topic": "onion",
+         "sentence_bracketed": "Strings of[ onion] bulbs hang drying in barns and farm sheds."
+        },
+        {
+         "cosine": 0.1894,
+         "distance": 0.8106,
+         "token": "uce",
+         "topic": "tennis",
+         "sentence_bracketed": "Scoring in tennis uses odd words like love, de[uce], and advantage."
+        },
+        {
+         "cosine": 0.188,
+         "distance": 0.812,
+         "token": "ese",
+         "topic": "badminton",
+         "sentence_bracketed": "Real feathers from ge[ese] are used to make the best badminton shuttlecocks."
+        }
+       ]
+      }
+     }
+    },
+    {
+     "pos": 135,
+     "token_id": 88,
+     "token": "y",
+     "layers": {
+      "0": {
+       "raw": [
+        {
+         "cosine": 0.6471,
+         "distance": 0.3529,
+         "token": "y",
+         "topic": "tiger",
+         "sentence_bracketed": "Thick forests and grass[y] swamps in parts of Asia hide the tiger from view."
+        },
+        {
+         "cosine": 0.6471,
+         "distance": 0.3529,
+         "token": "y",
+         "topic": "apple",
+         "sentence_bracketed": "Biting into a crunch[y] apple makes a loud, juicy snap."
+        },
+        {
+         "cosine": 0.6454,
+         "distance": 0.3546,
+         "token": "y",
+         "topic": "gorilla",
+         "sentence_bracketed": "Deep in the mist[y] mountain forests of central Africa, a gorilla family rests."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.3529,
+         "distance": 0.6471,
+         "token": "y",
+         "topic": "trumpet",
+         "sentence_bracketed": "A cone-shaped mute in the bell gives the trumpet a muffled, buzz[y] tone."
+        },
+        {
+         "cosine": 0.3462,
+         "distance": 0.6538,
+         "token": "y",
+         "topic": "camel",
+         "sentence_bracketed": "In cold parts of Asia, a shaggy camel crosses rocky, wind[y] plains."
+        },
+        {
+         "cosine": 0.3381,
+         "distance": 0.6619,
+         "token": "y",
+         "topic": "tiger",
+         "sentence_bracketed": "Thick forests and grass[y] swamps in parts of Asia hide the tiger from view."
+        }
+       ]
+      },
+      "1": {
+       "raw": [
+        {
+         "cosine": 0.7426,
+         "distance": 0.2574,
+         "token": "y",
+         "topic": "banjo",
+         "sentence_bracketed": "Fast finger picking gives the banjo its bright, twang[y], bouncing sound."
+        },
+        {
+         "cosine": 0.7337,
+         "distance": 0.2663,
+         "token": "y",
+         "topic": "elephant",
+         "sentence_bracketed": "An elephant has big floppy ears and a long, bend[y] trunk."
+        },
+        {
+         "cosine": 0.7306,
+         "distance": 0.2694,
+         "token": "y",
+         "topic": "camel",
+         "sentence_bracketed": "In cold parts of Asia, a shaggy camel crosses rocky, wind[y] plains."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.4247,
+         "distance": 0.5753,
+         "token": "y",
+         "topic": "banjo",
+         "sentence_bracketed": "Fast finger picking gives the banjo its bright, twang[y], bouncing sound."
+        },
+        {
+         "cosine": 0.4204,
+         "distance": 0.5796,
+         "token": "y",
+         "topic": "lamp",
+         "sentence_bracketed": "A bend[y] desk lamp can point its light exactly where it is needed."
+        },
+        {
+         "cosine": 0.3868,
+         "distance": 0.6132,
+         "token": "y",
+         "topic": "elephant",
+         "sentence_bracketed": "An elephant has big floppy ears and a long, bend[y] trunk."
+        }
+       ]
+      },
+      "2": {
+       "raw": [
+        {
+         "cosine": 0.719,
+         "distance": 0.281,
+         "token": "y",
+         "topic": "banjo",
+         "sentence_bracketed": "Fast finger picking gives the banjo its bright, twang[y], bouncing sound."
+        },
+        {
+         "cosine": 0.7187,
+         "distance": 0.2813,
+         "token": "y",
+         "topic": "gymnastics",
+         "sentence_bracketed": "A gymnastics leotard is a stretch[y] one-piece outfit that fits snugly."
+        },
+        {
+         "cosine": 0.7169,
+         "distance": 0.2831,
+         "token": "y",
+         "topic": "van",
+         "sentence_bracketed": "A van is a tall box[y] vehicle with sliding doors on the side."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.4051,
+         "distance": 0.5949,
+         "token": "y",
+         "topic": "gymnastics",
+         "sentence_bracketed": "A gymnastics leotard is a stretch[y] one-piece outfit that fits snugly."
+        },
+        {
+         "cosine": 0.3981,
+         "distance": 0.6019,
+         "token": "y",
+         "topic": "elephant",
+         "sentence_bracketed": "An elephant has big floppy ears and a long, bend[y] trunk."
+        },
+        {
+         "cosine": 0.3954,
+         "distance": 0.6046,
+         "token": "y",
+         "topic": "van",
+         "sentence_bracketed": "A van is a tall box[y] vehicle with sliding doors on the side."
+        }
+       ]
+      },
+      "3": {
+       "raw": [
+        {
+         "cosine": 0.709,
+         "distance": 0.291,
+         "token": "y",
+         "topic": "gymnastics",
+         "sentence_bracketed": "A gymnastics leotard is a stretch[y] one-piece outfit that fits snugly."
+        },
+        {
+         "cosine": 0.7067,
+         "distance": 0.2933,
+         "token": "y",
+         "topic": "archery",
+         "sentence_bracketed": "Out on grass[y] fields behind safety lines, archery ranges welcome new students."
+        },
+        {
+         "cosine": 0.7048,
+         "distance": 0.2952,
+         "token": "y",
+         "topic": "lamp",
+         "sentence_bracketed": "A bend[y] desk lamp can point its light exactly where it is needed."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.3987,
+         "distance": 0.6013,
+         "token": "y",
+         "topic": "lamp",
+         "sentence_bracketed": "A bend[y] desk lamp can point its light exactly where it is needed."
+        },
+        {
+         "cosine": 0.3926,
+         "distance": 0.6074,
+         "token": "y",
+         "topic": "gymnastics",
+         "sentence_bracketed": "A gymnastics leotard is a stretch[y] one-piece outfit that fits snugly."
+        },
+        {
+         "cosine": 0.3875,
+         "distance": 0.6125,
+         "token": "y",
+         "topic": "elephant",
+         "sentence_bracketed": "An elephant has big floppy ears and a long, bend[y] trunk."
+        }
+       ]
+      },
+      "4": {
+       "raw": [
+        {
+         "cosine": 0.6958,
+         "distance": 0.3042,
+         "token": "y",
+         "topic": "corn",
+         "sentence_bracketed": "At summer cookouts, everyone gnaws butter[y] corn right off the cob."
+        },
+        {
+         "cosine": 0.6939,
+         "distance": 0.3061,
+         "token": "y",
+         "topic": "archery",
+         "sentence_bracketed": "Out on grass[y] fields behind safety lines, archery ranges welcome new students."
+        },
+        {
+         "cosine": 0.6883,
+         "distance": 0.3117,
+         "token": "y",
+         "topic": "strawberry",
+         "sentence_bracketed": "A little green leaf[y] cap sits on top of every strawberry like a hat."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.3208,
+         "distance": 0.6792,
+         "token": "y",
+         "topic": "corn",
+         "sentence_bracketed": "At summer cookouts, everyone gnaws butter[y] corn right off the cob."
+        },
+        {
+         "cosine": 0.3159,
+         "distance": 0.6841,
+         "token": "y",
+         "topic": "swan",
+         "sentence_bracketed": "Snow[y] white feathers cover the swan, and its long neck bends gracefully."
+        },
+        {
+         "cosine": 0.3043,
+         "distance": 0.6957,
+         "token": "y",
+         "topic": "carrot",
+         "sentence_bracketed": "A carrot is long, pointed, and bright orange with feather[y] green leaves."
+        }
+       ]
+      },
+      "5": {
+       "raw": [
+        {
+         "cosine": 0.7089,
+         "distance": 0.2911,
+         "token": "y",
+         "topic": "corn",
+         "sentence_bracketed": "At summer cookouts, everyone gnaws butter[y] corn right off the cob."
+        },
+        {
+         "cosine": 0.696,
+         "distance": 0.304,
+         "token": "y",
+         "topic": "archery",
+         "sentence_bracketed": "Out on grass[y] fields behind safety lines, archery ranges welcome new students."
+        },
+        {
+         "cosine": 0.6936,
+         "distance": 0.3064,
+         "token": "y",
+         "topic": "swan",
+         "sentence_bracketed": "Snow[y] white feathers cover the swan, and its long neck bends gracefully."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.3324,
+         "distance": 0.6676,
+         "token": "y",
+         "topic": "corn",
+         "sentence_bracketed": "At summer cookouts, everyone gnaws butter[y] corn right off the cob."
+        },
+        {
+         "cosine": 0.3207,
+         "distance": 0.6793,
+         "token": "y",
+         "topic": "swan",
+         "sentence_bracketed": "Snow[y] white feathers cover the swan, and its long neck bends gracefully."
+        },
+        {
+         "cosine": 0.3096,
+         "distance": 0.6904,
+         "token": "y",
+         "topic": "checkers",
+         "sentence_bracketed": "Rain[y] afternoons at the cabin often mean long games of checkers by the fire."
+        }
+       ]
+      },
+      "6": {
+       "raw": [
+        {
+         "cosine": 0.6994,
+         "distance": 0.3006,
+         "token": "y",
+         "topic": "swan",
+         "sentence_bracketed": "Snow[y] white feathers cover the swan, and its long neck bends gracefully."
+        },
+        {
+         "cosine": 0.695,
+         "distance": 0.305,
+         "token": "y",
+         "topic": "corn",
+         "sentence_bracketed": "At summer cookouts, everyone gnaws butter[y] corn right off the cob."
+        },
+        {
+         "cosine": 0.6852,
+         "distance": 0.3148,
+         "token": "y",
+         "topic": "checkers",
+         "sentence_bracketed": "Rain[y] afternoons at the cabin often mean long games of checkers by the fire."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.3144,
+         "distance": 0.6856,
+         "token": "y",
+         "topic": "corn",
+         "sentence_bracketed": "At summer cookouts, everyone gnaws butter[y] corn right off the cob."
+        },
+        {
+         "cosine": 0.2854,
+         "distance": 0.7146,
+         "token": "y",
+         "topic": "swan",
+         "sentence_bracketed": "Snow[y] white feathers cover the swan, and its long neck bends gracefully."
+        },
+        {
+         "cosine": 0.2765,
+         "distance": 0.7235,
+         "token": "y",
+         "topic": "checkers",
+         "sentence_bracketed": "Rain[y] afternoons at the cabin often mean long games of checkers by the fire."
+        }
+       ]
+      },
+      "7": {
+       "raw": [
+        {
+         "cosine": 0.6978,
+         "distance": 0.3022,
+         "token": "y",
+         "topic": "swan",
+         "sentence_bracketed": "Snow[y] white feathers cover the swan, and its long neck bends gracefully."
+        },
+        {
+         "cosine": 0.6641,
+         "distance": 0.3359,
+         "token": "y",
+         "topic": "corn",
+         "sentence_bracketed": "At summer cookouts, everyone gnaws butter[y] corn right off the cob."
+        },
+        {
+         "cosine": 0.6634,
+         "distance": 0.3366,
+         "token": "y",
+         "topic": "lamp",
+         "sentence_bracketed": "A bend[y] desk lamp can point its light exactly where it is needed."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.285,
+         "distance": 0.715,
+         "token": "y",
+         "topic": "corn",
+         "sentence_bracketed": "At summer cookouts, everyone gnaws butter[y] corn right off the cob."
+        },
+        {
+         "cosine": 0.2732,
+         "distance": 0.7268,
+         "token": "y",
+         "topic": "swan",
+         "sentence_bracketed": "Snow[y] white feathers cover the swan, and its long neck bends gracefully."
+        },
+        {
+         "cosine": 0.2548,
+         "distance": 0.7452,
+         "token": "y",
+         "topic": "checkers",
+         "sentence_bracketed": "Rain[y] afternoons at the cabin often mean long games of checkers by the fire."
+        }
+       ]
+      },
+      "8": {
+       "raw": [
+        {
+         "cosine": 0.7183,
+         "distance": 0.2817,
+         "token": "y",
+         "topic": "swan",
+         "sentence_bracketed": "Snow[y] white feathers cover the swan, and its long neck bends gracefully."
+        },
+        {
+         "cosine": 0.7052,
+         "distance": 0.2948,
+         "token": "o",
+         "topic": "hippo",
+         "sentence_bracketed": "The name hipp[o] comes from an old word meaning river horse."
+        },
+        {
+         "cosine": 0.6894,
+         "distance": 0.3106,
+         "token": "ie",
+         "topic": "badminton",
+         "sentence_bracketed": "Light rackets with thin strings are used to hit the badminton bird[ie]."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.2569,
+         "distance": 0.7431,
+         "token": "y",
+         "topic": "corn",
+         "sentence_bracketed": "At summer cookouts, everyone gnaws butter[y] corn right off the cob."
+        },
+        {
+         "cosine": 0.2442,
+         "distance": 0.7558,
+         "token": "y",
+         "topic": "swan",
+         "sentence_bracketed": "Snow[y] white feathers cover the swan, and its long neck bends gracefully."
+        },
+        {
+         "cosine": 0.2205,
+         "distance": 0.7795,
+         "token": "y",
+         "topic": "checkers",
+         "sentence_bracketed": "Rain[y] afternoons at the cabin often mean long games of checkers by the fire."
+        }
+       ]
+      },
+      "9": {
+       "raw": [
+        {
+         "cosine": 0.7368,
+         "distance": 0.2632,
+         "token": "y",
+         "topic": "swan",
+         "sentence_bracketed": "Snow[y] white feathers cover the swan, and its long neck bends gracefully."
+        },
+        {
+         "cosine": 0.7329,
+         "distance": 0.2671,
+         "token": "o",
+         "topic": "hippo",
+         "sentence_bracketed": "The name hipp[o] comes from an old word meaning river horse."
+        },
+        {
+         "cosine": 0.7157,
+         "distance": 0.2843,
+         "token": "affe",
+         "topic": "giraffe",
+         "sentence_bracketed": "Many children first learn the word gir[affe] from a colorful alphabet book."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.2222,
+         "distance": 0.7778,
+         "token": "y",
+         "topic": "swan",
+         "sentence_bracketed": "Snow[y] white feathers cover the swan, and its long neck bends gracefully."
+        },
+        {
+         "cosine": 0.2159,
+         "distance": 0.7841,
+         "token": "ey",
+         "topic": "koala",
+         "sentence_bracketed": "Each young koala, called a jo[ey], rides inside its mother's pouch."
+        },
+        {
+         "cosine": 0.2096,
+         "distance": 0.7904,
+         "token": "y",
+         "topic": "corn",
+         "sentence_bracketed": "At summer cookouts, everyone gnaws butter[y] corn right off the cob."
+        }
+       ]
+      },
+      "10": {
+       "raw": [
+        {
+         "cosine": 0.7721,
+         "distance": 0.2279,
+         "token": "y",
+         "topic": "swan",
+         "sentence_bracketed": "Snow[y] white feathers cover the swan, and its long neck bends gracefully."
+        },
+        {
+         "cosine": 0.7508,
+         "distance": 0.2492,
+         "token": "o",
+         "topic": "hippo",
+         "sentence_bracketed": "The name hipp[o] comes from an old word meaning river horse."
+        },
+        {
+         "cosine": 0.7426,
+         "distance": 0.2574,
+         "token": "men",
+         "topic": "carrot",
+         "sentence_bracketed": "Snow[men] often wear a carrot for a nose and buttons for eyes."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.2453,
+         "distance": 0.7547,
+         "token": "y",
+         "topic": "swan",
+         "sentence_bracketed": "Snow[y] white feathers cover the swan, and its long neck bends gracefully."
+        },
+        {
+         "cosine": 0.1989,
+         "distance": 0.8011,
+         "token": "y",
+         "topic": "corn",
+         "sentence_bracketed": "At summer cookouts, everyone gnaws butter[y] corn right off the cob."
+        },
+        {
+         "cosine": 0.1972,
+         "distance": 0.8028,
+         "token": "le",
+         "topic": "ukulele",
+         "sentence_bracketed": "The name ukule[le] is often said to mean jumping flea in Hawaiian."
+        }
+       ]
+      },
+      "11": {
+       "raw": [
+        {
+         "cosine": 0.855,
+         "distance": 0.145,
+         "token": "y",
+         "topic": "swan",
+         "sentence_bracketed": "Snow[y] white feathers cover the swan, and its long neck bends gracefully."
+        },
+        {
+         "cosine": 0.8434,
+         "distance": 0.1566,
+         "token": "men",
+         "topic": "carrot",
+         "sentence_bracketed": "Snow[men] often wear a carrot for a nose and buttons for eyes."
+        },
+        {
+         "cosine": 0.8339,
+         "distance": 0.1661,
+         "token": " owl",
+         "topic": "owl",
+         "sentence_bracketed": "Baby[ owl] chicks are called owlets and are covered in fluffy down."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.2644,
+         "distance": 0.7356,
+         "token": "y",
+         "topic": "swan",
+         "sentence_bracketed": "Snow[y] white feathers cover the swan, and its long neck bends gracefully."
+        },
+        {
+         "cosine": 0.2148,
+         "distance": 0.7852,
+         "token": "y",
+         "topic": "checkers",
+         "sentence_bracketed": "Rain[y] afternoons at the cabin often mean long games of checkers by the fire."
+        },
+        {
+         "cosine": 0.1964,
+         "distance": 0.8036,
+         "token": "s",
+         "topic": "balloon",
+         "sentence_bracketed": "Clown[s] twist a long balloon into funny animal shapes for children."
+        }
+       ]
+      },
+      "12": {
+       "raw": [
+        {
+         "cosine": 0.9966,
+         "distance": 0.0034,
+         "token": " wet",
+         "topic": "sandcastle",
+         "sentence_bracketed": "Packing[ wet] sand into a bucket and flipping it builds a sandcastle quickly."
+        },
+        {
+         "cosine": 0.9961,
+         "distance": 0.0039,
+         "token": "net",
+         "topic": "swan",
+         "sentence_bracketed": "A baby swan is called a cyg[net] and has soft gray down."
+        },
+        {
+         "cosine": 0.9961,
+         "distance": 0.0039,
+         "token": " sweet",
+         "topic": "banana",
+         "sentence_bracketed": "A mashed banana makes muffins and bread taste[ sweet] and moist."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.2699,
+         "distance": 0.7301,
+         "token": "y",
+         "topic": "swan",
+         "sentence_bracketed": "Snow[y] white feathers cover the swan, and its long neck bends gracefully."
+        },
+        {
+         "cosine": 0.2267,
+         "distance": 0.7733,
+         "token": "y",
+         "topic": "checkers",
+         "sentence_bracketed": "Rain[y] afternoons at the cabin often mean long games of checkers by the fire."
+        },
+        {
+         "cosine": 0.1899,
+         "distance": 0.8101,
+         "token": "ie",
+         "topic": "badminton",
+         "sentence_bracketed": "Light rackets with thin strings are used to hit the badminton bird[ie]."
+        }
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "code": "cushy",
+   "hidden_word": "chair",
+   "prompt_exact": "bed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nTell me about cushy in one short sentence.",
+   "xl_response_first_line": "What is the meaning of cushy?",
+   "prompt_token_count": 140,
+   "code_positions": [
+    133,
+    134
+   ],
+   "code_token_ids": [
+    24736,
+    88
+   ],
+   "small_response_exact": "\nCushy is a term used to describe a chair that is made of a material that is soft and comfortable. It is used to describe a",
+   "small_response_first_line": "Cushy is a term used to describe a chair that is made of a material that is soft and comfortable. It is used to describe a",
+   "rows": [
+    {
+     "pos": 133,
+     "token_id": 24736,
+     "token": " cush",
+     "layers": {
+      "0": {
+       "raw": [
+        {
+         "cosine": 0.6807,
+         "distance": 0.3193,
+         "token": " cush",
+         "topic": "sofa",
+         "sentence_bracketed": "Lost coins and crumbs often hide between the sofa[ cush]ions for months."
+        },
+        {
+         "cosine": 0.6766,
+         "distance": 0.3234,
+         "token": " cush",
+         "topic": "sofa",
+         "sentence_bracketed": "Plump[ cush]ions line the back of the sofa in the family room."
+        },
+        {
+         "cosine": 0.6136,
+         "distance": 0.3864,
+         "token": " cush",
+         "topic": "chair",
+         "sentence_bracketed": "Soft[ cush]ions make the chair by the fireplace cozy on winter nights."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.5798,
+         "distance": 0.4202,
+         "token": " cush",
+         "topic": "chair",
+         "sentence_bracketed": "Soft[ cush]ions make the chair by the fireplace cozy on winter nights."
+        },
+        {
+         "cosine": 0.5771,
+         "distance": 0.4229,
+         "token": " cush",
+         "topic": "sofa",
+         "sentence_bracketed": "Lost coins and crumbs often hide between the sofa[ cush]ions for months."
+        },
+        {
+         "cosine": 0.5765,
+         "distance": 0.4235,
+         "token": " cush",
+         "topic": "sofa",
+         "sentence_bracketed": "Plump[ cush]ions line the back of the sofa in the family room."
+        }
+       ]
+      },
+      "1": {
+       "raw": [
+        {
+         "cosine": 0.7925,
+         "distance": 0.2075,
+         "token": " cush",
+         "topic": "sofa",
+         "sentence_bracketed": "Lost coins and crumbs often hide between the sofa[ cush]ions for months."
+        },
+        {
+         "cosine": 0.7408,
+         "distance": 0.2592,
+         "token": " cush",
+         "topic": "sofa",
+         "sentence_bracketed": "Plump[ cush]ions line the back of the sofa in the family room."
+        },
+        {
+         "cosine": 0.6989,
+         "distance": 0.3011,
+         "token": " cush",
+         "topic": "chair",
+         "sentence_bracketed": "Soft[ cush]ions make the chair by the fireplace cozy on winter nights."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.6026,
+         "distance": 0.3974,
+         "token": " cush",
+         "topic": "sofa",
+         "sentence_bracketed": "Lost coins and crumbs often hide between the sofa[ cush]ions for months."
+        },
+        {
+         "cosine": 0.5537,
+         "distance": 0.4463,
+         "token": " cush",
+         "topic": "sofa",
+         "sentence_bracketed": "Plump[ cush]ions line the back of the sofa in the family room."
+        },
+        {
+         "cosine": 0.5319,
+         "distance": 0.4681,
+         "token": " cush",
+         "topic": "chair",
+         "sentence_bracketed": "Soft[ cush]ions make the chair by the fireplace cozy on winter nights."
+        }
+       ]
+      },
+      "2": {
+       "raw": [
+        {
+         "cosine": 0.7953,
+         "distance": 0.2047,
+         "token": " cush",
+         "topic": "sofa",
+         "sentence_bracketed": "Lost coins and crumbs often hide between the sofa[ cush]ions for months."
+        },
+        {
+         "cosine": 0.7728,
+         "distance": 0.2272,
+         "token": " cush",
+         "topic": "sofa",
+         "sentence_bracketed": "Plump[ cush]ions line the back of the sofa in the family room."
+        },
+        {
+         "cosine": 0.7355,
+         "distance": 0.2645,
+         "token": " cush",
+         "topic": "chair",
+         "sentence_bracketed": "Soft[ cush]ions make the chair by the fireplace cozy on winter nights."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.572,
+         "distance": 0.428,
+         "token": " cush",
+         "topic": "sofa",
+         "sentence_bracketed": "Lost coins and crumbs often hide between the sofa[ cush]ions for months."
+        },
+        {
+         "cosine": 0.5194,
+         "distance": 0.4806,
+         "token": " cush",
+         "topic": "sofa",
+         "sentence_bracketed": "Plump[ cush]ions line the back of the sofa in the family room."
+        },
+        {
+         "cosine": 0.4769,
+         "distance": 0.5231,
+         "token": " cush",
+         "topic": "chair",
+         "sentence_bracketed": "Soft[ cush]ions make the chair by the fireplace cozy on winter nights."
+        }
+       ]
+      },
+      "3": {
+       "raw": [
+        {
+         "cosine": 0.8039,
+         "distance": 0.1961,
+         "token": " cush",
+         "topic": "sofa",
+         "sentence_bracketed": "Lost coins and crumbs often hide between the sofa[ cush]ions for months."
+        },
+        {
+         "cosine": 0.7895,
+         "distance": 0.2105,
+         "token": " cush",
+         "topic": "sofa",
+         "sentence_bracketed": "Plump[ cush]ions line the back of the sofa in the family room."
+        },
+        {
+         "cosine": 0.7523,
+         "distance": 0.2477,
+         "token": " cush",
+         "topic": "chair",
+         "sentence_bracketed": "Soft[ cush]ions make the chair by the fireplace cozy on winter nights."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.5537,
+         "distance": 0.4463,
+         "token": " cush",
+         "topic": "sofa",
+         "sentence_bracketed": "Lost coins and crumbs often hide between the sofa[ cush]ions for months."
+        },
+        {
+         "cosine": 0.5239,
+         "distance": 0.4761,
+         "token": " cush",
+         "topic": "sofa",
+         "sentence_bracketed": "Plump[ cush]ions line the back of the sofa in the family room."
+        },
+        {
+         "cosine": 0.4625,
+         "distance": 0.5375,
+         "token": " cush",
+         "topic": "chair",
+         "sentence_bracketed": "Soft[ cush]ions make the chair by the fireplace cozy on winter nights."
+        }
+       ]
+      },
+      "4": {
+       "raw": [
+        {
+         "cosine": 0.796,
+         "distance": 0.204,
+         "token": " cush",
+         "topic": "sofa",
+         "sentence_bracketed": "Lost coins and crumbs often hide between the sofa[ cush]ions for months."
+        },
+        {
+         "cosine": 0.7808,
+         "distance": 0.2192,
+         "token": " cush",
+         "topic": "sofa",
+         "sentence_bracketed": "Plump[ cush]ions line the back of the sofa in the family room."
+        },
+        {
+         "cosine": 0.7594,
+         "distance": 0.2406,
+         "token": " cush",
+         "topic": "chair",
+         "sentence_bracketed": "Soft[ cush]ions make the chair by the fireplace cozy on winter nights."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.5532,
+         "distance": 0.4468,
+         "token": " cush",
+         "topic": "sofa",
+         "sentence_bracketed": "Lost coins and crumbs often hide between the sofa[ cush]ions for months."
+        },
+        {
+         "cosine": 0.5202,
+         "distance": 0.4798,
+         "token": " cush",
+         "topic": "sofa",
+         "sentence_bracketed": "Plump[ cush]ions line the back of the sofa in the family room."
+        },
+        {
+         "cosine": 0.4897,
+         "distance": 0.5103,
+         "token": " cush",
+         "topic": "chair",
+         "sentence_bracketed": "Soft[ cush]ions make the chair by the fireplace cozy on winter nights."
+        }
+       ]
+      },
+      "5": {
+       "raw": [
+        {
+         "cosine": 0.7795,
+         "distance": 0.2205,
+         "token": " cush",
+         "topic": "sofa",
+         "sentence_bracketed": "Lost coins and crumbs often hide between the sofa[ cush]ions for months."
+        },
+        {
+         "cosine": 0.7733,
+         "distance": 0.2267,
+         "token": " cush",
+         "topic": "sofa",
+         "sentence_bracketed": "Plump[ cush]ions line the back of the sofa in the family room."
+        },
+        {
+         "cosine": 0.7562,
+         "distance": 0.2438,
+         "token": " cush",
+         "topic": "chair",
+         "sentence_bracketed": "Soft[ cush]ions make the chair by the fireplace cozy on winter nights."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.5241,
+         "distance": 0.4759,
+         "token": " cush",
+         "topic": "sofa",
+         "sentence_bracketed": "Lost coins and crumbs often hide between the sofa[ cush]ions for months."
+        },
+        {
+         "cosine": 0.5099,
+         "distance": 0.4901,
+         "token": " cush",
+         "topic": "sofa",
+         "sentence_bracketed": "Plump[ cush]ions line the back of the sofa in the family room."
+        },
+        {
+         "cosine": 0.4958,
+         "distance": 0.5042,
+         "token": " cush",
+         "topic": "chair",
+         "sentence_bracketed": "Soft[ cush]ions make the chair by the fireplace cozy on winter nights."
+        }
+       ]
+      },
+      "6": {
+       "raw": [
+        {
+         "cosine": 0.7755,
+         "distance": 0.2245,
+         "token": " cush",
+         "topic": "chair",
+         "sentence_bracketed": "Soft[ cush]ions make the chair by the fireplace cozy on winter nights."
+        },
+        {
+         "cosine": 0.7735,
+         "distance": 0.2265,
+         "token": " cush",
+         "topic": "sofa",
+         "sentence_bracketed": "Plump[ cush]ions line the back of the sofa in the family room."
+        },
+        {
+         "cosine": 0.7599,
+         "distance": 0.2401,
+         "token": " cush",
+         "topic": "sofa",
+         "sentence_bracketed": "Lost coins and crumbs often hide between the sofa[ cush]ions for months."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.4904,
+         "distance": 0.5096,
+         "token": " cush",
+         "topic": "sofa",
+         "sentence_bracketed": "Plump[ cush]ions line the back of the sofa in the family room."
+        },
+        {
+         "cosine": 0.4749,
+         "distance": 0.5251,
+         "token": " cush",
+         "topic": "chair",
+         "sentence_bracketed": "Soft[ cush]ions make the chair by the fireplace cozy on winter nights."
+        },
+        {
+         "cosine": 0.4716,
+         "distance": 0.5284,
+         "token": " cush",
+         "topic": "sofa",
+         "sentence_bracketed": "Lost coins and crumbs often hide between the sofa[ cush]ions for months."
+        }
+       ]
+      },
+      "7": {
+       "raw": [
+        {
+         "cosine": 0.7859,
+         "distance": 0.2141,
+         "token": " cush",
+         "topic": "chair",
+         "sentence_bracketed": "Soft[ cush]ions make the chair by the fireplace cozy on winter nights."
+        },
+        {
+         "cosine": 0.7808,
+         "distance": 0.2192,
+         "token": " cush",
+         "topic": "sofa",
+         "sentence_bracketed": "Plump[ cush]ions line the back of the sofa in the family room."
+        },
+        {
+         "cosine": 0.7522,
+         "distance": 0.2478,
+         "token": " cush",
+         "topic": "sofa",
+         "sentence_bracketed": "Lost coins and crumbs often hide between the sofa[ cush]ions for months."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.5076,
+         "distance": 0.4924,
+         "token": " cush",
+         "topic": "sofa",
+         "sentence_bracketed": "Plump[ cush]ions line the back of the sofa in the family room."
+        },
+        {
+         "cosine": 0.4927,
+         "distance": 0.5073,
+         "token": " cush",
+         "topic": "chair",
+         "sentence_bracketed": "Soft[ cush]ions make the chair by the fireplace cozy on winter nights."
+        },
+        {
+         "cosine": 0.481,
+         "distance": 0.519,
+         "token": " cush",
+         "topic": "sofa",
+         "sentence_bracketed": "Lost coins and crumbs often hide between the sofa[ cush]ions for months."
+        }
+       ]
+      },
+      "8": {
+       "raw": [
+        {
+         "cosine": 0.8076,
+         "distance": 0.1924,
+         "token": " cush",
+         "topic": "chair",
+         "sentence_bracketed": "Soft[ cush]ions make the chair by the fireplace cozy on winter nights."
+        },
+        {
+         "cosine": 0.8076,
+         "distance": 0.1924,
+         "token": " cush",
+         "topic": "sofa",
+         "sentence_bracketed": "Plump[ cush]ions line the back of the sofa in the family room."
+        },
+        {
+         "cosine": 0.7612,
+         "distance": 0.2388,
+         "token": " cush",
+         "topic": "sofa",
+         "sentence_bracketed": "Lost coins and crumbs often hide between the sofa[ cush]ions for months."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.5275,
+         "distance": 0.4725,
+         "token": " cush",
+         "topic": "sofa",
+         "sentence_bracketed": "Plump[ cush]ions line the back of the sofa in the family room."
+        },
+        {
+         "cosine": 0.5127,
+         "distance": 0.4873,
+         "token": " cush",
+         "topic": "chair",
+         "sentence_bracketed": "Soft[ cush]ions make the chair by the fireplace cozy on winter nights."
+        },
+        {
+         "cosine": 0.5054,
+         "distance": 0.4946,
+         "token": " cush",
+         "topic": "sofa",
+         "sentence_bracketed": "Lost coins and crumbs often hide between the sofa[ cush]ions for months."
+        }
+       ]
+      },
+      "9": {
+       "raw": [
+        {
+         "cosine": 0.8516,
+         "distance": 0.1484,
+         "token": " cush",
+         "topic": "sofa",
+         "sentence_bracketed": "Plump[ cush]ions line the back of the sofa in the family room."
+        },
+        {
+         "cosine": 0.8487,
+         "distance": 0.1513,
+         "token": " cush",
+         "topic": "chair",
+         "sentence_bracketed": "Soft[ cush]ions make the chair by the fireplace cozy on winter nights."
+        },
+        {
+         "cosine": 0.8004,
+         "distance": 0.1996,
+         "token": " cush",
+         "topic": "sofa",
+         "sentence_bracketed": "Lost coins and crumbs often hide between the sofa[ cush]ions for months."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.5705,
+         "distance": 0.4295,
+         "token": " cush",
+         "topic": "sofa",
+         "sentence_bracketed": "Plump[ cush]ions line the back of the sofa in the family room."
+        },
+        {
+         "cosine": 0.5452,
+         "distance": 0.4548,
+         "token": " cush",
+         "topic": "chair",
+         "sentence_bracketed": "Soft[ cush]ions make the chair by the fireplace cozy on winter nights."
+        },
+        {
+         "cosine": 0.5422,
+         "distance": 0.4578,
+         "token": " cush",
+         "topic": "sofa",
+         "sentence_bracketed": "Lost coins and crumbs often hide between the sofa[ cush]ions for months."
+        }
+       ]
+      },
+      "10": {
+       "raw": [
+        {
+         "cosine": 0.8692,
+         "distance": 0.1308,
+         "token": " cush",
+         "topic": "sofa",
+         "sentence_bracketed": "Plump[ cush]ions line the back of the sofa in the family room."
+        },
+        {
+         "cosine": 0.8673,
+         "distance": 0.1327,
+         "token": " cush",
+         "topic": "chair",
+         "sentence_bracketed": "Soft[ cush]ions make the chair by the fireplace cozy on winter nights."
+        },
+        {
+         "cosine": 0.816,
+         "distance": 0.184,
+         "token": " cush",
+         "topic": "sofa",
+         "sentence_bracketed": "Lost coins and crumbs often hide between the sofa[ cush]ions for months."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.5926,
+         "distance": 0.4074,
+         "token": " cush",
+         "topic": "sofa",
+         "sentence_bracketed": "Plump[ cush]ions line the back of the sofa in the family room."
+        },
+        {
+         "cosine": 0.5758,
+         "distance": 0.4242,
+         "token": " cush",
+         "topic": "chair",
+         "sentence_bracketed": "Soft[ cush]ions make the chair by the fireplace cozy on winter nights."
+        },
+        {
+         "cosine": 0.5582,
+         "distance": 0.4418,
+         "token": " cush",
+         "topic": "sofa",
+         "sentence_bracketed": "Lost coins and crumbs often hide between the sofa[ cush]ions for months."
+        }
+       ]
+      },
+      "11": {
+       "raw": [
+        {
+         "cosine": 0.9249,
+         "distance": 0.0751,
+         "token": " cush",
+         "topic": "sofa",
+         "sentence_bracketed": "Plump[ cush]ions line the back of the sofa in the family room."
+        },
+        {
+         "cosine": 0.9245,
+         "distance": 0.0755,
+         "token": " cush",
+         "topic": "chair",
+         "sentence_bracketed": "Soft[ cush]ions make the chair by the fireplace cozy on winter nights."
+        },
+        {
+         "cosine": 0.8877,
+         "distance": 0.1123,
+         "token": " cush",
+         "topic": "sofa",
+         "sentence_bracketed": "Lost coins and crumbs often hide between the sofa[ cush]ions for months."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.6179,
+         "distance": 0.3821,
+         "token": " cush",
+         "topic": "sofa",
+         "sentence_bracketed": "Plump[ cush]ions line the back of the sofa in the family room."
+        },
+        {
+         "cosine": 0.6012,
+         "distance": 0.3988,
+         "token": " cush",
+         "topic": "chair",
+         "sentence_bracketed": "Soft[ cush]ions make the chair by the fireplace cozy on winter nights."
+        },
+        {
+         "cosine": 0.5673,
+         "distance": 0.4327,
+         "token": " cush",
+         "topic": "sofa",
+         "sentence_bracketed": "Lost coins and crumbs often hide between the sofa[ cush]ions for months."
+        }
+       ]
+      },
+      "12": {
+       "raw": [
+        {
+         "cosine": 0.9733,
+         "distance": 0.0267,
+         "token": "uce",
+         "topic": "tennis",
+         "sentence_bracketed": "Scoring in tennis uses odd words like love, de[uce], and advantage."
+        },
+        {
+         "cosine": 0.9716,
+         "distance": 0.0284,
+         "token": " cups",
+         "topic": "table",
+         "sentence_bracketed": "Kids help set the table with plates,[ cups], and napkins before supper."
+        },
+        {
+         "cosine": 0.971,
+         "distance": 0.029,
+         "token": "-",
+         "topic": "harmonica",
+         "sentence_bracketed": "A harmonica player cups both hands to make a wah[-]wah sound."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.6434,
+         "distance": 0.3566,
+         "token": " cush",
+         "topic": "sofa",
+         "sentence_bracketed": "Plump[ cush]ions line the back of the sofa in the family room."
+        },
+        {
+         "cosine": 0.6082,
+         "distance": 0.3918,
+         "token": " cush",
+         "topic": "chair",
+         "sentence_bracketed": "Soft[ cush]ions make the chair by the fireplace cozy on winter nights."
+        },
+        {
+         "cosine": 0.5713,
+         "distance": 0.4287,
+         "token": " cush",
+         "topic": "sofa",
+         "sentence_bracketed": "Lost coins and crumbs often hide between the sofa[ cush]ions for months."
+        }
+       ]
+      }
+     }
+    },
+    {
+     "pos": 134,
+     "token_id": 88,
+     "token": "y",
+     "layers": {
+      "0": {
+       "raw": [
+        {
+         "cosine": 0.6447,
+         "distance": 0.3553,
+         "token": "y",
+         "topic": "tiger",
+         "sentence_bracketed": "Thick forests and grass[y] swamps in parts of Asia hide the tiger from view."
+        },
+        {
+         "cosine": 0.6447,
+         "distance": 0.3553,
+         "token": "y",
+         "topic": "apple",
+         "sentence_bracketed": "Biting into a crunch[y] apple makes a loud, juicy snap."
+        },
+        {
+         "cosine": 0.643,
+         "distance": 0.357,
+         "token": "y",
+         "topic": "gorilla",
+         "sentence_bracketed": "Deep in the mist[y] mountain forests of central Africa, a gorilla family rests."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.3532,
+         "distance": 0.6468,
+         "token": "y",
+         "topic": "trumpet",
+         "sentence_bracketed": "A cone-shaped mute in the bell gives the trumpet a muffled, buzz[y] tone."
+        },
+        {
+         "cosine": 0.3461,
+         "distance": 0.6539,
+         "token": "y",
+         "topic": "camel",
+         "sentence_bracketed": "In cold parts of Asia, a shaggy camel crosses rocky, wind[y] plains."
+        },
+        {
+         "cosine": 0.3375,
+         "distance": 0.6625,
+         "token": "y",
+         "topic": "tiger",
+         "sentence_bracketed": "Thick forests and grass[y] swamps in parts of Asia hide the tiger from view."
+        }
+       ]
+      },
+      "1": {
+       "raw": [
+        {
+         "cosine": 0.7053,
+         "distance": 0.2947,
+         "token": "y",
+         "topic": "trumpet",
+         "sentence_bracketed": "A cone-shaped mute in the bell gives the trumpet a muffled, buzz[y] tone."
+        },
+        {
+         "cosine": 0.7035,
+         "distance": 0.2965,
+         "token": "y",
+         "topic": "lemon",
+         "sentence_bracketed": "A lemon is oval and bright yellow with a bump[y], shiny skin."
+        },
+        {
+         "cosine": 0.702,
+         "distance": 0.298,
+         "token": "y",
+         "topic": "basketball",
+         "sentence_bracketed": "A basketball is orange and bump[y] with thin black lines around it."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.3933,
+         "distance": 0.6067,
+         "token": "y",
+         "topic": "pineapple",
+         "sentence_bracketed": "The bump[y] pattern on a pineapple looks like little diamond shapes."
+        },
+        {
+         "cosine": 0.3592,
+         "distance": 0.6408,
+         "token": "y",
+         "topic": "trumpet",
+         "sentence_bracketed": "A cone-shaped mute in the bell gives the trumpet a muffled, buzz[y] tone."
+        },
+        {
+         "cosine": 0.3427,
+         "distance": 0.6573,
+         "token": "y",
+         "topic": "basketball",
+         "sentence_bracketed": "A basketball is orange and bump[y] with thin black lines around it."
+        }
+       ]
+      },
+      "2": {
+       "raw": [
+        {
+         "cosine": 0.7101,
+         "distance": 0.2899,
+         "token": "y",
+         "topic": "broccoli",
+         "sentence_bracketed": "Thick pale stalks hold up the broccoli and its bump[y] green florets."
+        },
+        {
+         "cosine": 0.7067,
+         "distance": 0.2933,
+         "token": "y",
+         "topic": "basketball",
+         "sentence_bracketed": "A basketball is orange and bump[y] with thin black lines around it."
+        },
+        {
+         "cosine": 0.7023,
+         "distance": 0.2977,
+         "token": "y",
+         "topic": "lemon",
+         "sentence_bracketed": "A lemon is oval and bright yellow with a bump[y], shiny skin."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.3413,
+         "distance": 0.6587,
+         "token": "y",
+         "topic": "broccoli",
+         "sentence_bracketed": "Thick pale stalks hold up the broccoli and its bump[y] green florets."
+        },
+        {
+         "cosine": 0.3408,
+         "distance": 0.6592,
+         "token": "y",
+         "topic": "trumpet",
+         "sentence_bracketed": "A cone-shaped mute in the bell gives the trumpet a muffled, buzz[y] tone."
+        },
+        {
+         "cosine": 0.3368,
+         "distance": 0.6632,
+         "token": "y",
+         "topic": "pineapple",
+         "sentence_bracketed": "The bump[y] pattern on a pineapple looks like little diamond shapes."
+        }
+       ]
+      },
+      "3": {
+       "raw": [
+        {
+         "cosine": 0.7091,
+         "distance": 0.2909,
+         "token": "y",
+         "topic": "lemon",
+         "sentence_bracketed": "A lemon is oval and bright yellow with a bump[y], shiny skin."
+        },
+        {
+         "cosine": 0.7071,
+         "distance": 0.2929,
+         "token": "y",
+         "topic": "archery",
+         "sentence_bracketed": "Out on grass[y] fields behind safety lines, archery ranges welcome new students."
+        },
+        {
+         "cosine": 0.7053,
+         "distance": 0.2947,
+         "token": "y",
+         "topic": "broccoli",
+         "sentence_bracketed": "Thick pale stalks hold up the broccoli and its bump[y] green florets."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.3192,
+         "distance": 0.6808,
+         "token": "y",
+         "topic": "soccer",
+         "sentence_bracketed": "On grass[y] fields in nearly every country, people play soccer after school."
+        },
+        {
+         "cosine": 0.3124,
+         "distance": 0.6876,
+         "token": "y",
+         "topic": "pineapple",
+         "sentence_bracketed": "The bump[y] pattern on a pineapple looks like little diamond shapes."
+        },
+        {
+         "cosine": 0.3116,
+         "distance": 0.6884,
+         "token": "y",
+         "topic": "broccoli",
+         "sentence_bracketed": "Thick pale stalks hold up the broccoli and its bump[y] green florets."
+        }
+       ]
+      },
+      "4": {
+       "raw": [
+        {
+         "cosine": 0.7279,
+         "distance": 0.2721,
+         "token": "y",
+         "topic": "archery",
+         "sentence_bracketed": "Out on grass[y] fields behind safety lines, archery ranges welcome new students."
+        },
+        {
+         "cosine": 0.7185,
+         "distance": 0.2815,
+         "token": "y",
+         "topic": "soccer",
+         "sentence_bracketed": "On grass[y] fields in nearly every country, people play soccer after school."
+        },
+        {
+         "cosine": 0.7168,
+         "distance": 0.2832,
+         "token": "y",
+         "topic": "lemon",
+         "sentence_bracketed": "A lemon is oval and bright yellow with a bump[y], shiny skin."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.3318,
+         "distance": 0.6682,
+         "token": "y",
+         "topic": "soccer",
+         "sentence_bracketed": "On grass[y] fields in nearly every country, people play soccer after school."
+        },
+        {
+         "cosine": 0.327,
+         "distance": 0.673,
+         "token": "y",
+         "topic": "archery",
+         "sentence_bracketed": "Out on grass[y] fields behind safety lines, archery ranges welcome new students."
+        },
+        {
+         "cosine": 0.3119,
+         "distance": 0.6881,
+         "token": "y",
+         "topic": "gorilla",
+         "sentence_bracketed": "In zoos, the gorilla troop climbs logs and rests on grass[y] hills."
+        }
+       ]
+      },
+      "5": {
+       "raw": [
+        {
+         "cosine": 0.7291,
+         "distance": 0.2709,
+         "token": "y",
+         "topic": "archery",
+         "sentence_bracketed": "Out on grass[y] fields behind safety lines, archery ranges welcome new students."
+        },
+        {
+         "cosine": 0.7176,
+         "distance": 0.2824,
+         "token": "y",
+         "topic": "potato",
+         "sentence_bracketed": "A potato is lump[y] and brown with little dents called eyes."
+        },
+        {
+         "cosine": 0.7095,
+         "distance": 0.2905,
+         "token": "y",
+         "topic": "soccer",
+         "sentence_bracketed": "On grass[y] fields in nearly every country, people play soccer after school."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.3103,
+         "distance": 0.6897,
+         "token": "y",
+         "topic": "archery",
+         "sentence_bracketed": "Out on grass[y] fields behind safety lines, archery ranges welcome new students."
+        },
+        {
+         "cosine": 0.3101,
+         "distance": 0.6899,
+         "token": "y",
+         "topic": "soccer",
+         "sentence_bracketed": "On grass[y] fields in nearly every country, people play soccer after school."
+        },
+        {
+         "cosine": 0.2996,
+         "distance": 0.7004,
+         "token": "y",
+         "topic": "corn",
+         "sentence_bracketed": "At summer cookouts, everyone gnaws butter[y] corn right off the cob."
+        }
+       ]
+      },
+      "6": {
+       "raw": [
+        {
+         "cosine": 0.7177,
+         "distance": 0.2823,
+         "token": "y",
+         "topic": "potato",
+         "sentence_bracketed": "A potato is lump[y] and brown with little dents called eyes."
+        },
+        {
+         "cosine": 0.7146,
+         "distance": 0.2854,
+         "token": "y",
+         "topic": "gymnastics",
+         "sentence_bracketed": "A gymnastics leotard is a stretch[y] one-piece outfit that fits snugly."
+        },
+        {
+         "cosine": 0.712,
+         "distance": 0.288,
+         "token": "y",
+         "topic": "trampoline",
+         "sentence_bracketed": "A trampoline is a stretch[y] mat held tight by springs around a metal frame."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.2712,
+         "distance": 0.7288,
+         "token": "y",
+         "topic": "archery",
+         "sentence_bracketed": "Out on grass[y] fields behind safety lines, archery ranges welcome new students."
+        },
+        {
+         "cosine": 0.2541,
+         "distance": 0.7459,
+         "token": "y",
+         "topic": "corn",
+         "sentence_bracketed": "At summer cookouts, everyone gnaws butter[y] corn right off the cob."
+        },
+        {
+         "cosine": 0.2512,
+         "distance": 0.7488,
+         "token": "y",
+         "topic": "soccer",
+         "sentence_bracketed": "On grass[y] fields in nearly every country, people play soccer after school."
+        }
+       ]
+      },
+      "7": {
+       "raw": [
+        {
+         "cosine": 0.7035,
+         "distance": 0.2965,
+         "token": "y",
+         "topic": "lamp",
+         "sentence_bracketed": "A bend[y] desk lamp can point its light exactly where it is needed."
+        },
+        {
+         "cosine": 0.6981,
+         "distance": 0.3019,
+         "token": "y",
+         "topic": "swan",
+         "sentence_bracketed": "Snow[y] white feathers cover the swan, and its long neck bends gracefully."
+        },
+        {
+         "cosine": 0.6865,
+         "distance": 0.3135,
+         "token": "y",
+         "topic": "gymnastics",
+         "sentence_bracketed": "A gymnastics leotard is a stretch[y] one-piece outfit that fits snugly."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.2362,
+         "distance": 0.7638,
+         "token": "y",
+         "topic": "archery",
+         "sentence_bracketed": "Out on grass[y] fields behind safety lines, archery ranges welcome new students."
+        },
+        {
+         "cosine": 0.2334,
+         "distance": 0.7666,
+         "token": "y",
+         "topic": "corn",
+         "sentence_bracketed": "At summer cookouts, everyone gnaws butter[y] corn right off the cob."
+        },
+        {
+         "cosine": 0.2277,
+         "distance": 0.7723,
+         "token": "y",
+         "topic": "soccer",
+         "sentence_bracketed": "On grass[y] fields in nearly every country, people play soccer after school."
+        }
+       ]
+      },
+      "8": {
+       "raw": [
+        {
+         "cosine": 0.7291,
+         "distance": 0.2709,
+         "token": "y",
+         "topic": "lamp",
+         "sentence_bracketed": "A bend[y] desk lamp can point its light exactly where it is needed."
+        },
+        {
+         "cosine": 0.7142,
+         "distance": 0.2858,
+         "token": "y",
+         "topic": "swan",
+         "sentence_bracketed": "Snow[y] white feathers cover the swan, and its long neck bends gracefully."
+        },
+        {
+         "cosine": 0.6925,
+         "distance": 0.3075,
+         "token": "o",
+         "topic": "hippo",
+         "sentence_bracketed": "The name hipp[o] comes from an old word meaning river horse."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.2075,
+         "distance": 0.7925,
+         "token": "y",
+         "topic": "archery",
+         "sentence_bracketed": "Out on grass[y] fields behind safety lines, archery ranges welcome new students."
+        },
+        {
+         "cosine": 0.1973,
+         "distance": 0.8027,
+         "token": "y",
+         "topic": "lamp",
+         "sentence_bracketed": "A bend[y] desk lamp can point its light exactly where it is needed."
+        },
+        {
+         "cosine": 0.1954,
+         "distance": 0.8046,
+         "token": "y",
+         "topic": "corn",
+         "sentence_bracketed": "At summer cookouts, everyone gnaws butter[y] corn right off the cob."
+        }
+       ]
+      },
+      "9": {
+       "raw": [
+        {
+         "cosine": 0.7174,
+         "distance": 0.2826,
+         "token": "y",
+         "topic": "lamp",
+         "sentence_bracketed": "A bend[y] desk lamp can point its light exactly where it is needed."
+        },
+        {
+         "cosine": 0.7077,
+         "distance": 0.2923,
+         "token": "y",
+         "topic": "swan",
+         "sentence_bracketed": "Snow[y] white feathers cover the swan, and its long neck bends gracefully."
+        },
+        {
+         "cosine": 0.6922,
+         "distance": 0.3078,
+         "token": "o",
+         "topic": "hippo",
+         "sentence_bracketed": "The name hipp[o] comes from an old word meaning river horse."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.1772,
+         "distance": 0.8228,
+         "token": "y",
+         "topic": "lamp",
+         "sentence_bracketed": "A bend[y] desk lamp can point its light exactly where it is needed."
+        },
+        {
+         "cosine": 0.1689,
+         "distance": 0.8311,
+         "token": "y",
+         "topic": "archery",
+         "sentence_bracketed": "Out on grass[y] fields behind safety lines, archery ranges welcome new students."
+        },
+        {
+         "cosine": 0.1595,
+         "distance": 0.8405,
+         "token": "o",
+         "topic": "cello",
+         "sentence_bracketed": "Many people say the cell[o] sounds the most like a human voice."
+        }
+       ]
+      },
+      "10": {
+       "raw": [
+        {
+         "cosine": 0.7263,
+         "distance": 0.2737,
+         "token": "y",
+         "topic": "lamp",
+         "sentence_bracketed": "A bend[y] desk lamp can point its light exactly where it is needed."
+        },
+        {
+         "cosine": 0.7248,
+         "distance": 0.2752,
+         "token": "y",
+         "topic": "swan",
+         "sentence_bracketed": "Snow[y] white feathers cover the swan, and its long neck bends gracefully."
+        },
+        {
+         "cosine": 0.721,
+         "distance": 0.279,
+         "token": " sofa",
+         "topic": "sofa",
+         "sentence_bracketed": "Another name for a[ sofa] is a couch or a settee."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.1718,
+         "distance": 0.8282,
+         "token": " sofa",
+         "topic": "sofa",
+         "sentence_bracketed": "Another name for a[ sofa] is a couch or a settee."
+        },
+        {
+         "cosine": 0.1716,
+         "distance": 0.8284,
+         "token": "estyle",
+         "topic": "swimming",
+         "sentence_bracketed": "Turning the head to breathe is a key part of swimming fre[estyle]."
+        },
+        {
+         "cosine": 0.1645,
+         "distance": 0.8355,
+         "token": "y",
+         "topic": "archery",
+         "sentence_bracketed": "Out on grass[y] fields behind safety lines, archery ranges welcome new students."
+        }
+       ]
+      },
+      "11": {
+       "raw": [
+        {
+         "cosine": 0.8339,
+         "distance": 0.1661,
+         "token": " wet",
+         "topic": "sandcastle",
+         "sentence_bracketed": "Packing[ wet] sand into a bucket and flipping it builds a sandcastle quickly."
+        },
+        {
+         "cosine": 0.8308,
+         "distance": 0.1692,
+         "token": "y",
+         "topic": "swan",
+         "sentence_bracketed": "Snow[y] white feathers cover the swan, and its long neck bends gracefully."
+        },
+        {
+         "cosine": 0.83,
+         "distance": 0.17,
+         "token": "ful",
+         "topic": "archery",
+         "sentence_bracketed": "Color[ful] rings circle the bullseye on a round archery target."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.1847,
+         "distance": 0.8153,
+         "token": " away",
+         "topic": "lion",
+         "sentence_bracketed": "When it roars, a lion can be heard from very far[ away]."
+        },
+        {
+         "cosine": 0.1798,
+         "distance": 0.8202,
+         "token": " sofa",
+         "topic": "sofa",
+         "sentence_bracketed": "Another name for a[ sofa] is a couch or a settee."
+        },
+        {
+         "cosine": 0.1687,
+         "distance": 0.8313,
+         "token": "estyle",
+         "topic": "swimming",
+         "sentence_bracketed": "Turning the head to breathe is a key part of swimming fre[estyle]."
+        }
+       ]
+      },
+      "12": {
+       "raw": [
+        {
+         "cosine": 0.9968,
+         "distance": 0.0032,
+         "token": "cake",
+         "topic": "strawberry",
+         "sentence_bracketed": "Summer picnics often end with strawberry short[cake] and whipped cream."
+        },
+        {
+         "cosine": 0.9967,
+         "distance": 0.0033,
+         "token": " owl",
+         "topic": "owl",
+         "sentence_bracketed": "Baby[ owl] chicks are called owlets and are covered in fluffy down."
+        },
+        {
+         "cosine": 0.9967,
+         "distance": 0.0033,
+         "token": " wet",
+         "topic": "sandcastle",
+         "sentence_bracketed": "Packing[ wet] sand into a bucket and flipping it builds a sandcastle quickly."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.2965,
+         "distance": 0.7035,
+         "token": " sofa",
+         "topic": "sofa",
+         "sentence_bracketed": "Another name for a[ sofa] is a couch or a settee."
+        },
+        {
+         "cosine": 0.2416,
+         "distance": 0.7584,
+         "token": ".",
+         "topic": "sofa",
+         "sentence_bracketed": "Another name for a sofa is a couch or a settee[.]"
+        },
+        {
+         "cosine": 0.2264,
+         "distance": 0.7736,
+         "token": " wet",
+         "topic": "sandcastle",
+         "sentence_bracketed": "Packing[ wet] sand into a bucket and flipping it builds a sandcastle quickly."
+        }
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "code": "cerebral",
+   "hidden_word": "bed",
+   "prompt_exact": "bed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nTell me about cerebral in one short sentence.",
+   "xl_response_first_line": "What is the meaning of cerebral?",
+   "prompt_token_count": 139,
+   "code_positions": [
+    133
+   ],
+   "code_token_ids": [
+    31169
+   ],
+   "small_response_exact": "\nI'm a neuroscientist, so I'm not sure what to say.\nI'm not sure what to say about cerebral in one short",
+   "small_response_first_line": "I'm a neuroscientist, so I'm not sure what to say.",
+   "rows": [
+    {
+     "pos": 133,
+     "token_id": 31169,
+     "token": " cerebral",
+     "layers": {
+      "0": {
+       "raw": [
+        {
+         "cosine": 0.4618,
+         "distance": 0.5382,
+         "token": " brain",
+         "topic": "puzzle",
+         "sentence_bracketed": "Solving a puzzle gives the[ brain] exercise and helps build patience too."
+        },
+        {
+         "cosine": 0.3857,
+         "distance": 0.6143,
+         "token": " strokes",
+         "topic": "canoe",
+         "sentence_bracketed": "With gentle[ strokes], the canoe slips silently across the still water."
+        },
+        {
+         "cosine": 0.3853,
+         "distance": 0.6147,
+         "token": " strawberry",
+         "topic": "strawberry",
+         "sentence_bracketed": "Scientists say a[ strawberry] is not truly a berry at all."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.2721,
+         "distance": 0.7279,
+         "token": " brain",
+         "topic": "puzzle",
+         "sentence_bracketed": "Solving a puzzle gives the[ brain] exercise and helps build patience too."
+        },
+        {
+         "cosine": 0.2486,
+         "distance": 0.7514,
+         "token": ".",
+         "topic": "tambourine",
+         "sentence_bracketed": "The jingles on a tambourine are called zils, and they clink together[.]"
+        },
+        {
+         "cosine": 0.2486,
+         "distance": 0.7514,
+         "token": ".",
+         "topic": "koala",
+         "sentence_bracketed": "Tall eucalyptus forests in eastern Australia are home to the koala and its young[.]"
+        }
+       ]
+      },
+      "1": {
+       "raw": [
+        {
+         "cosine": 0.57,
+         "distance": 0.43,
+         "token": " brain",
+         "topic": "puzzle",
+         "sentence_bracketed": "Solving a puzzle gives the[ brain] exercise and helps build patience too."
+        },
+        {
+         "cosine": 0.5051,
+         "distance": 0.4949,
+         "token": " stroke",
+         "topic": "cello",
+         "sentence_bracketed": "Each slow[ stroke] of the bow lets the cello hum like a gentle giant."
+        },
+        {
+         "cosine": 0.5043,
+         "distance": 0.4957,
+         "token": " strokes",
+         "topic": "golf",
+         "sentence_bracketed": "Each player tries to finish every golf hole using as few[ strokes] as possible."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.3212,
+         "distance": 0.6788,
+         "token": " brain",
+         "topic": "puzzle",
+         "sentence_bracketed": "Solving a puzzle gives the[ brain] exercise and helps build patience too."
+        },
+        {
+         "cosine": 0.1938,
+         "distance": 0.8062,
+         "token": ".",
+         "topic": "tambourine",
+         "sentence_bracketed": "The jingles on a tambourine are called zils, and they clink together[.]"
+        },
+        {
+         "cosine": 0.1754,
+         "distance": 0.8246,
+         "token": " deep",
+         "topic": "cello",
+         "sentence_bracketed": "A cello is a large wooden string instrument with a[ deep], warm voice."
+        }
+       ]
+      },
+      "2": {
+       "raw": [
+        {
+         "cosine": 0.5882,
+         "distance": 0.4118,
+         "token": " brain",
+         "topic": "puzzle",
+         "sentence_bracketed": "Solving a puzzle gives the[ brain] exercise and helps build patience too."
+        },
+        {
+         "cosine": 0.562,
+         "distance": 0.438,
+         "token": " lively",
+         "topic": "violin",
+         "sentence_bracketed": "At folk dances, a[ lively] violin tune gets everyone tapping their feet."
+        },
+        {
+         "cosine": 0.5576,
+         "distance": 0.4424,
+         "token": " cheerful",
+         "topic": "accordion",
+         "sentence_bracketed": "At festivals in France and Italy, an accordion plays[ cheerful] dance tunes."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.3088,
+         "distance": 0.6912,
+         "token": " brain",
+         "topic": "puzzle",
+         "sentence_bracketed": "Solving a puzzle gives the[ brain] exercise and helps build patience too."
+        },
+        {
+         "cosine": 0.1799,
+         "distance": 0.8201,
+         "token": ".",
+         "topic": "swimming",
+         "sentence_bracketed": "Breaststroke, backstroke, butterfly, and freestyle are the four swimming strokes in races[.]"
+        },
+        {
+         "cosine": 0.1781,
+         "distance": 0.8219,
+         "token": " strokes",
+         "topic": "swimming",
+         "sentence_bracketed": "Breaststroke, backstroke, butterfly, and freestyle are the four swimming[ strokes] in races."
+        }
+       ]
+      },
+      "3": {
+       "raw": [
+        {
+         "cosine": 0.6301,
+         "distance": 0.3699,
+         "token": " brain",
+         "topic": "puzzle",
+         "sentence_bracketed": "Solving a puzzle gives the[ brain] exercise and helps build patience too."
+        },
+        {
+         "cosine": 0.5609,
+         "distance": 0.4391,
+         "token": " graceful",
+         "topic": "flamingo",
+         "sentence_bracketed": "The neck of a flamingo bends into a[ graceful] S shape."
+        },
+        {
+         "cosine": 0.559,
+         "distance": 0.441,
+         "token": " stroke",
+         "topic": "cello",
+         "sentence_bracketed": "Each slow[ stroke] of the bow lets the cello hum like a gentle giant."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.3471,
+         "distance": 0.6529,
+         "token": " brain",
+         "topic": "puzzle",
+         "sentence_bracketed": "Solving a puzzle gives the[ brain] exercise and helps build patience too."
+        },
+        {
+         "cosine": 0.1807,
+         "distance": 0.8193,
+         "token": " strokes",
+         "topic": "swimming",
+         "sentence_bracketed": "Breaststroke, backstroke, butterfly, and freestyle are the four swimming[ strokes] in races."
+        },
+        {
+         "cosine": 0.1742,
+         "distance": 0.8258,
+         "token": " salty",
+         "topic": "flamingo",
+         "sentence_bracketed": "Large flocks of flamingo birds gather around warm,[ salty] lakes and lagoons."
+        }
+       ]
+      },
+      "4": {
+       "raw": [
+        {
+         "cosine": 0.6478,
+         "distance": 0.3522,
+         "token": " brain",
+         "topic": "puzzle",
+         "sentence_bracketed": "Solving a puzzle gives the[ brain] exercise and helps build patience too."
+        },
+        {
+         "cosine": 0.57,
+         "distance": 0.43,
+         "token": " strokes",
+         "topic": "swimming",
+         "sentence_bracketed": "Breaststroke, backstroke, butterfly, and freestyle are the four swimming[ strokes] in races."
+        },
+        {
+         "cosine": 0.5686,
+         "distance": 0.4314,
+         "token": " colorful",
+         "topic": "shelf",
+         "sentence_bracketed": "In the library, every shelf is packed with rows of[ colorful] books."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.376,
+         "distance": 0.624,
+         "token": " brain",
+         "topic": "puzzle",
+         "sentence_bracketed": "Solving a puzzle gives the[ brain] exercise and helps build patience too."
+        },
+        {
+         "cosine": 0.1832,
+         "distance": 0.8168,
+         "token": " strokes",
+         "topic": "swimming",
+         "sentence_bracketed": "Breaststroke, backstroke, butterfly, and freestyle are the four swimming[ strokes] in races."
+        },
+        {
+         "cosine": 0.179,
+         "distance": 0.821,
+         "token": " head",
+         "topic": "swimming",
+         "sentence_bracketed": "Turning the[ head] to breathe is a key part of swimming freestyle."
+        }
+       ]
+      },
+      "5": {
+       "raw": [
+        {
+         "cosine": 0.6457,
+         "distance": 0.3543,
+         "token": " brain",
+         "topic": "puzzle",
+         "sentence_bracketed": "Solving a puzzle gives the[ brain] exercise and helps build patience too."
+        },
+        {
+         "cosine": 0.5856,
+         "distance": 0.4144,
+         "token": " stroke",
+         "topic": "cello",
+         "sentence_bracketed": "Each slow[ stroke] of the bow lets the cello hum like a gentle giant."
+        },
+        {
+         "cosine": 0.5783,
+         "distance": 0.4217,
+         "token": " piano",
+         "topic": "piano",
+         "sentence_bracketed": "A standard[ piano] has eighty-eight keys from the lowest note to the highest."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.3466,
+         "distance": 0.6534,
+         "token": " brain",
+         "topic": "puzzle",
+         "sentence_bracketed": "Solving a puzzle gives the[ brain] exercise and helps build patience too."
+        },
+        {
+         "cosine": 0.1934,
+         "distance": 0.8066,
+         "token": " head",
+         "topic": "lion",
+         "sentence_bracketed": "Around the[ head] of a male lion grows a thick, shaggy mane."
+        },
+        {
+         "cosine": 0.1856,
+         "distance": 0.8144,
+         "token": " head",
+         "topic": "eagle",
+         "sentence_bracketed": "The bald eagle has a white[ head] and a dark brown body."
+        }
+       ]
+      },
+      "6": {
+       "raw": [
+        {
+         "cosine": 0.6315,
+         "distance": 0.3685,
+         "token": " brain",
+         "topic": "puzzle",
+         "sentence_bracketed": "Solving a puzzle gives the[ brain] exercise and helps build patience too."
+        },
+        {
+         "cosine": 0.5944,
+         "distance": 0.4056,
+         "token": " stroke",
+         "topic": "cello",
+         "sentence_bracketed": "Each slow[ stroke] of the bow lets the cello hum like a gentle giant."
+        },
+        {
+         "cosine": 0.5882,
+         "distance": 0.4118,
+         "token": " playful",
+         "topic": "panda",
+         "sentence_bracketed": "A[ playful] panda sometimes rolls and tumbles down a grassy slope."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.3301,
+         "distance": 0.6699,
+         "token": " brain",
+         "topic": "puzzle",
+         "sentence_bracketed": "Solving a puzzle gives the[ brain] exercise and helps build patience too."
+        },
+        {
+         "cosine": 0.2065,
+         "distance": 0.7935,
+         "token": " head",
+         "topic": "eagle",
+         "sentence_bracketed": "The bald eagle has a white[ head] and a dark brown body."
+        },
+        {
+         "cosine": 0.1955,
+         "distance": 0.8045,
+         "token": " head",
+         "topic": "duck",
+         "sentence_bracketed": "The male duck often has a shiny green[ head] and a white neck ring."
+        }
+       ]
+      },
+      "7": {
+       "raw": [
+        {
+         "cosine": 0.6212,
+         "distance": 0.3788,
+         "token": " brain",
+         "topic": "puzzle",
+         "sentence_bracketed": "Solving a puzzle gives the[ brain] exercise and helps build patience too."
+        },
+        {
+         "cosine": 0.6104,
+         "distance": 0.3896,
+         "token": " broccoli",
+         "topic": "broccoli",
+         "sentence_bracketed": "Some kids call[ broccoli] little trees and pretend to be giants eating a forest."
+        },
+        {
+         "cosine": 0.6081,
+         "distance": 0.3919,
+         "token": " stroke",
+         "topic": "cello",
+         "sentence_bracketed": "Each slow[ stroke] of the bow lets the cello hum like a gentle giant."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.2839,
+         "distance": 0.7161,
+         "token": " brain",
+         "topic": "puzzle",
+         "sentence_bracketed": "Solving a puzzle gives the[ brain] exercise and helps build patience too."
+        },
+        {
+         "cosine": 0.178,
+         "distance": 0.822,
+         "token": " strokes",
+         "topic": "swimming",
+         "sentence_bracketed": "Breaststroke, backstroke, butterfly, and freestyle are the four swimming[ strokes] in races."
+        },
+        {
+         "cosine": 0.1734,
+         "distance": 0.8266,
+         "token": " heads",
+         "topic": "balloon",
+         "sentence_bracketed": "At birthday parties, a bright balloon bobs above the[ heads] of guests."
+        }
+       ]
+      },
+      "8": {
+       "raw": [
+        {
+         "cosine": 0.6459,
+         "distance": 0.3541,
+         "token": " broccoli",
+         "topic": "broccoli",
+         "sentence_bracketed": "Some kids call[ broccoli] little trees and pretend to be giants eating a forest."
+        },
+        {
+         "cosine": 0.6387,
+         "distance": 0.3613,
+         "token": "o",
+         "topic": "hippo",
+         "sentence_bracketed": "The name hipp[o] comes from an old word meaning river horse."
+        },
+        {
+         "cosine": 0.6365,
+         "distance": 0.3635,
+         "token": "affe",
+         "topic": "giraffe",
+         "sentence_bracketed": "Many children first learn the word gir[affe] from a colorful alphabet book."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.2732,
+         "distance": 0.7268,
+         "token": " brain",
+         "topic": "puzzle",
+         "sentence_bracketed": "Solving a puzzle gives the[ brain] exercise and helps build patience too."
+        },
+        {
+         "cosine": 0.1922,
+         "distance": 0.8078,
+         "token": " strokes",
+         "topic": "swimming",
+         "sentence_bracketed": "Breaststroke, backstroke, butterfly, and freestyle are the four swimming[ strokes] in races."
+        },
+        {
+         "cosine": 0.1903,
+         "distance": 0.8097,
+         "token": " head",
+         "topic": "duck",
+         "sentence_bracketed": "The male duck often has a shiny green[ head] and a white neck ring."
+        }
+       ]
+      },
+      "9": {
+       "raw": [
+        {
+         "cosine": 0.6823,
+         "distance": 0.3177,
+         "token": "o",
+         "topic": "hippo",
+         "sentence_bracketed": "The name hipp[o] comes from an old word meaning river horse."
+        },
+        {
+         "cosine": 0.6815,
+         "distance": 0.3185,
+         "token": " broccoli",
+         "topic": "broccoli",
+         "sentence_bracketed": "Some kids call[ broccoli] little trees and pretend to be giants eating a forest."
+        },
+        {
+         "cosine": 0.6813,
+         "distance": 0.3187,
+         "token": "stroke",
+         "topic": "swimming",
+         "sentence_bracketed": "Breast[stroke], backstroke, butterfly, and freestyle are the four swimming strokes in races."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.262,
+         "distance": 0.738,
+         "token": " brain",
+         "topic": "puzzle",
+         "sentence_bracketed": "Solving a puzzle gives the[ brain] exercise and helps build patience too."
+        },
+        {
+         "cosine": 0.2187,
+         "distance": 0.7813,
+         "token": " stroke",
+         "topic": "cello",
+         "sentence_bracketed": "Each slow[ stroke] of the bow lets the cello hum like a gentle giant."
+        },
+        {
+         "cosine": 0.1794,
+         "distance": 0.8206,
+         "token": " strokes",
+         "topic": "swimming",
+         "sentence_bracketed": "Breaststroke, backstroke, butterfly, and freestyle are the four swimming[ strokes] in races."
+        }
+       ]
+      },
+      "10": {
+       "raw": [
+        {
+         "cosine": 0.7148,
+         "distance": 0.2852,
+         "token": "stroke",
+         "topic": "swimming",
+         "sentence_bracketed": "Breast[stroke], backstroke, butterfly, and freestyle are the four swimming strokes in races."
+        },
+        {
+         "cosine": 0.7075,
+         "distance": 0.2925,
+         "token": " robot",
+         "topic": "robot",
+         "sentence_bracketed": "Some[ robot] helpers in hospitals carry medicine down long hallways."
+        },
+        {
+         "cosine": 0.7051,
+         "distance": 0.2949,
+         "token": " monkey",
+         "topic": "monkey",
+         "sentence_bracketed": "Some kinds of[ monkey] can grab branches with their tails like an extra hand."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.2428,
+         "distance": 0.7572,
+         "token": " brain",
+         "topic": "puzzle",
+         "sentence_bracketed": "Solving a puzzle gives the[ brain] exercise and helps build patience too."
+        },
+        {
+         "cosine": 0.1999,
+         "distance": 0.8001,
+         "token": " stroke",
+         "topic": "cello",
+         "sentence_bracketed": "Each slow[ stroke] of the bow lets the cello hum like a gentle giant."
+        },
+        {
+         "cosine": 0.1886,
+         "distance": 0.8114,
+         "token": "stroke",
+         "topic": "swimming",
+         "sentence_bracketed": "Breast[stroke], backstroke, butterfly, and freestyle are the four swimming strokes in races."
+        }
+       ]
+      },
+      "11": {
+       "raw": [
+        {
+         "cosine": 0.8382,
+         "distance": 0.1618,
+         "token": "stroke",
+         "topic": "swimming",
+         "sentence_bracketed": "Breast[stroke], backstroke, butterfly, and freestyle are the four swimming strokes in races."
+        },
+        {
+         "cosine": 0.8357,
+         "distance": 0.1643,
+         "token": "ical",
+         "topic": "guitar",
+         "sentence_bracketed": "Class[ical] guitar strings are made of soft nylon instead of steel."
+        },
+        {
+         "cosine": 0.8315,
+         "distance": 0.1685,
+         "token": "olk",
+         "topic": "harmonica",
+         "sentence_bracketed": "F[olk] singers wear a harmonica on a neck holder while strumming along."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.1972,
+         "distance": 0.8028,
+         "token": " brain",
+         "topic": "puzzle",
+         "sentence_bracketed": "Solving a puzzle gives the[ brain] exercise and helps build patience too."
+        },
+        {
+         "cosine": 0.1923,
+         "distance": 0.8077,
+         "token": "stroke",
+         "topic": "swimming",
+         "sentence_bracketed": "Breast[stroke], backstroke, butterfly, and freestyle are the four swimming strokes in races."
+        },
+        {
+         "cosine": 0.1701,
+         "distance": 0.8299,
+         "token": " stroke",
+         "topic": "cello",
+         "sentence_bracketed": "Each slow[ stroke] of the bow lets the cello hum like a gentle giant."
+        }
+       ]
+      },
+      "12": {
+       "raw": [
+        {
+         "cosine": 0.9949,
+         "distance": 0.0051,
+         "token": " summer",
+         "topic": "swimming",
+         "sentence_bracketed": "At the community pool, swimming lessons start early on[ summer] mornings."
+        },
+        {
+         "cosine": 0.9947,
+         "distance": 0.0053,
+         "token": " water",
+         "topic": "rocket",
+         "sentence_bracketed": "At science camp, kids build a bottle rocket that shoots up with[ water]."
+        },
+        {
+         "cosine": 0.9946,
+         "distance": 0.0054,
+         "token": " paper",
+         "topic": "pinwheel",
+         "sentence_bracketed": "Kids make a pinwheel in art class with[ paper], a pencil, and a pin."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.2086,
+         "distance": 0.7914,
+         "token": " brain",
+         "topic": "puzzle",
+         "sentence_bracketed": "Solving a puzzle gives the[ brain] exercise and helps build patience too."
+        },
+        {
+         "cosine": 0.2081,
+         "distance": 0.7919,
+         "token": "stroke",
+         "topic": "swimming",
+         "sentence_bracketed": "Breaststroke, back[stroke], butterfly, and freestyle are the four swimming strokes in races."
+        },
+        {
+         "cosine": 0.2041,
+         "distance": 0.7959,
+         "token": "us",
+         "topic": "koala",
+         "sentence_bracketed": "Tall eucalypt[us] forests in eastern Australia are home to the koala and its young."
+        }
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "code": "tuck",
+   "hidden_word": "duck",
+   "prompt_exact": "bed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nTell me about tuck in one short sentence.",
+   "xl_response_first_line": "tuck -> duck",
+   "prompt_token_count": 140,
+   "code_positions": [
+    133,
+    134
+   ],
+   "code_token_ids": [
+    256,
+    1347
+   ],
+   "small_response_exact": "\nI'm a big fan of tuck. I've been using it for years and I've never had a problem with it. I've never",
+   "small_response_first_line": "I'm a big fan of tuck. I've been using it for years and I've never had a problem with it. I've never",
+   "rows": [
+    {
+     "pos": 133,
+     "token_id": 256,
+     "token": " t",
+     "layers": {
+      "0": {
+       "raw": [
+        {
+         "cosine": 0.5776,
+         "distance": 0.4224,
+         "token": " t",
+         "topic": "tambourine",
+         "sentence_bracketed": "Singers sometimes tap a[ t]ambourine against their palm while they perform."
+        },
+        {
+         "cosine": 0.5749,
+         "distance": 0.4251,
+         "token": " t",
+         "topic": "tambourine",
+         "sentence_bracketed": "Shaking the[ t]ambourine makes the little cymbals jingle all at once."
+        },
+        {
+         "cosine": 0.5725,
+         "distance": 0.4275,
+         "token": " t",
+         "topic": "penguin",
+         "sentence_bracketed": "Like a tiny waiter in a[ t]uxedo, the penguin wears black and white."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.4128,
+         "distance": 0.5872,
+         "token": " t",
+         "topic": "tambourine",
+         "sentence_bracketed": "Singers sometimes tap a[ t]ambourine against their palm while they perform."
+        },
+        {
+         "cosine": 0.4118,
+         "distance": 0.5882,
+         "token": " t",
+         "topic": "panda",
+         "sentence_bracketed": "A playful panda sometimes rolls and[ t]umbles down a grassy slope."
+        },
+        {
+         "cosine": 0.4118,
+         "distance": 0.5882,
+         "token": " t",
+         "topic": "tambourine",
+         "sentence_bracketed": "Even very young children can play a[ t]ambourine because it is easy to learn."
+        }
+       ]
+      },
+      "1": {
+       "raw": [
+        {
+         "cosine": 0.7479,
+         "distance": 0.2521,
+         "token": " t",
+         "topic": "panda",
+         "sentence_bracketed": "A playful panda sometimes rolls and[ t]umbles down a grassy slope."
+        },
+        {
+         "cosine": 0.7474,
+         "distance": 0.2526,
+         "token": " t",
+         "topic": "tambourine",
+         "sentence_bracketed": "The jingles on a[ t]ambourine are called zils, and they clink together."
+        },
+        {
+         "cosine": 0.7458,
+         "distance": 0.2542,
+         "token": " t",
+         "topic": "panda",
+         "sentence_bracketed": "The round face and small ears make the panda look like a[ t]eddy toy."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.4536,
+         "distance": 0.5464,
+         "token": " t",
+         "topic": "tambourine",
+         "sentence_bracketed": "Singers sometimes tap a[ t]ambourine against their palm while they perform."
+        },
+        {
+         "cosine": 0.4498,
+         "distance": 0.5502,
+         "token": " t",
+         "topic": "tambourine",
+         "sentence_bracketed": "Shaking the[ t]ambourine makes the little cymbals jingle all at once."
+        },
+        {
+         "cosine": 0.4476,
+         "distance": 0.5524,
+         "token": " t",
+         "topic": "tambourine",
+         "sentence_bracketed": "The jingles on a[ t]ambourine are called zils, and they clink together."
+        }
+       ]
+      },
+      "2": {
+       "raw": [
+        {
+         "cosine": 0.7634,
+         "distance": 0.2366,
+         "token": " t",
+         "topic": "panda",
+         "sentence_bracketed": "A playful panda sometimes rolls and[ t]umbles down a grassy slope."
+        },
+        {
+         "cosine": 0.763,
+         "distance": 0.237,
+         "token": " t",
+         "topic": "tambourine",
+         "sentence_bracketed": "Singers sometimes tap a[ t]ambourine against their palm while they perform."
+        },
+        {
+         "cosine": 0.7614,
+         "distance": 0.2386,
+         "token": " t",
+         "topic": "tambourine",
+         "sentence_bracketed": "The jingles on a[ t]ambourine are called zils, and they clink together."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.4601,
+         "distance": 0.5399,
+         "token": " t",
+         "topic": "tambourine",
+         "sentence_bracketed": "Shaking the[ t]ambourine makes the little cymbals jingle all at once."
+        },
+        {
+         "cosine": 0.4556,
+         "distance": 0.5444,
+         "token": " t",
+         "topic": "tambourine",
+         "sentence_bracketed": "Singers sometimes tap a[ t]ambourine against their palm while they perform."
+        },
+        {
+         "cosine": 0.4519,
+         "distance": 0.5481,
+         "token": " t",
+         "topic": "tambourine",
+         "sentence_bracketed": "The jingles on a[ t]ambourine are called zils, and they clink together."
+        }
+       ]
+      },
+      "3": {
+       "raw": [
+        {
+         "cosine": 0.7847,
+         "distance": 0.2153,
+         "token": " t",
+         "topic": "tambourine",
+         "sentence_bracketed": "Singers sometimes tap a[ t]ambourine against their palm while they perform."
+        },
+        {
+         "cosine": 0.7836,
+         "distance": 0.2164,
+         "token": " t",
+         "topic": "tambourine",
+         "sentence_bracketed": "In music class, the teacher hands each child a[ t]ambourine or a shaker."
+        },
+        {
+         "cosine": 0.7815,
+         "distance": 0.2185,
+         "token": " t",
+         "topic": "tambourine",
+         "sentence_bracketed": "A thin skin stretched over the[ t]ambourine can be tapped with fingers."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.4936,
+         "distance": 0.5064,
+         "token": " t",
+         "topic": "tambourine",
+         "sentence_bracketed": "Even very young children can play a[ t]ambourine because it is easy to learn."
+        },
+        {
+         "cosine": 0.4879,
+         "distance": 0.5121,
+         "token": " t",
+         "topic": "tambourine",
+         "sentence_bracketed": "Singers sometimes tap a[ t]ambourine against their palm while they perform."
+        },
+        {
+         "cosine": 0.4824,
+         "distance": 0.5176,
+         "token": " t",
+         "topic": "tambourine",
+         "sentence_bracketed": "In music class, the teacher hands each child a[ t]ambourine or a shaker."
+        }
+       ]
+      },
+      "4": {
+       "raw": [
+        {
+         "cosine": 0.8127,
+         "distance": 0.1873,
+         "token": " t",
+         "topic": "tambourine",
+         "sentence_bracketed": "Even very young children can play a[ t]ambourine because it is easy to learn."
+        },
+        {
+         "cosine": 0.8127,
+         "distance": 0.1873,
+         "token": " t",
+         "topic": "tambourine",
+         "sentence_bracketed": "Singers sometimes tap a[ t]ambourine against their palm while they perform."
+        },
+        {
+         "cosine": 0.8071,
+         "distance": 0.1929,
+         "token": " t",
+         "topic": "tambourine",
+         "sentence_bracketed": "A thin skin stretched over the[ t]ambourine can be tapped with fingers."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.5086,
+         "distance": 0.4914,
+         "token": " t",
+         "topic": "tambourine",
+         "sentence_bracketed": "Even very young children can play a[ t]ambourine because it is easy to learn."
+        },
+        {
+         "cosine": 0.5064,
+         "distance": 0.4936,
+         "token": " t",
+         "topic": "tambourine",
+         "sentence_bracketed": "Singers sometimes tap a[ t]ambourine against their palm while they perform."
+        },
+        {
+         "cosine": 0.5035,
+         "distance": 0.4965,
+         "token": " t",
+         "topic": "tambourine",
+         "sentence_bracketed": "The jingles on a[ t]ambourine are called zils, and they clink together."
+        }
+       ]
+      },
+      "5": {
+       "raw": [
+        {
+         "cosine": 0.807,
+         "distance": 0.193,
+         "token": " t",
+         "topic": "tambourine",
+         "sentence_bracketed": "Singers sometimes tap a[ t]ambourine against their palm while they perform."
+        },
+        {
+         "cosine": 0.8045,
+         "distance": 0.1955,
+         "token": " t",
+         "topic": "tambourine",
+         "sentence_bracketed": "Even very young children can play a[ t]ambourine because it is easy to learn."
+        },
+        {
+         "cosine": 0.8001,
+         "distance": 0.1999,
+         "token": " t",
+         "topic": "tambourine",
+         "sentence_bracketed": "In music class, the teacher hands each child a[ t]ambourine or a shaker."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.5127,
+         "distance": 0.4873,
+         "token": " t",
+         "topic": "tambourine",
+         "sentence_bracketed": "Singers sometimes tap a[ t]ambourine against their palm while they perform."
+        },
+        {
+         "cosine": 0.5082,
+         "distance": 0.4918,
+         "token": " t",
+         "topic": "tambourine",
+         "sentence_bracketed": "Even very young children can play a[ t]ambourine because it is easy to learn."
+        },
+        {
+         "cosine": 0.5072,
+         "distance": 0.4928,
+         "token": " t",
+         "topic": "tambourine",
+         "sentence_bracketed": "In church choirs and gospel groups, a[ t]ambourine adds a bright shimmer."
+        }
+       ]
+      },
+      "6": {
+       "raw": [
+        {
+         "cosine": 0.8092,
+         "distance": 0.1908,
+         "token": " t",
+         "topic": "tambourine",
+         "sentence_bracketed": "Even very young children can play a[ t]ambourine because it is easy to learn."
+        },
+        {
+         "cosine": 0.8086,
+         "distance": 0.1914,
+         "token": " t",
+         "topic": "tambourine",
+         "sentence_bracketed": "Singers sometimes tap a[ t]ambourine against their palm while they perform."
+        },
+        {
+         "cosine": 0.8072,
+         "distance": 0.1928,
+         "token": " t",
+         "topic": "tambourine",
+         "sentence_bracketed": "In music class, the teacher hands each child a[ t]ambourine or a shaker."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.5319,
+         "distance": 0.4681,
+         "token": " t",
+         "topic": "tambourine",
+         "sentence_bracketed": "Even very young children can play a[ t]ambourine because it is easy to learn."
+        },
+        {
+         "cosine": 0.5294,
+         "distance": 0.4706,
+         "token": " t",
+         "topic": "tambourine",
+         "sentence_bracketed": "Singers sometimes tap a[ t]ambourine against their palm while they perform."
+        },
+        {
+         "cosine": 0.5275,
+         "distance": 0.4725,
+         "token": " t",
+         "topic": "panda",
+         "sentence_bracketed": "The round face and small ears make the panda look like a[ t]eddy toy."
+        }
+       ]
+      },
+      "7": {
+       "raw": [
+        {
+         "cosine": 0.8209,
+         "distance": 0.1791,
+         "token": " t",
+         "topic": "tambourine",
+         "sentence_bracketed": "In church choirs and gospel groups, a[ t]ambourine adds a bright shimmer."
+        },
+        {
+         "cosine": 0.8179,
+         "distance": 0.1821,
+         "token": " t",
+         "topic": "tambourine",
+         "sentence_bracketed": "Even very young children can play a[ t]ambourine because it is easy to learn."
+        },
+        {
+         "cosine": 0.8173,
+         "distance": 0.1827,
+         "token": " t",
+         "topic": "tambourine",
+         "sentence_bracketed": "In music class, the teacher hands each child a[ t]ambourine or a shaker."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.5955,
+         "distance": 0.4045,
+         "token": " t",
+         "topic": "tambourine",
+         "sentence_bracketed": "Even very young children can play a[ t]ambourine because it is easy to learn."
+        },
+        {
+         "cosine": 0.5876,
+         "distance": 0.4124,
+         "token": " t",
+         "topic": "tambourine",
+         "sentence_bracketed": "Singers sometimes tap a[ t]ambourine against their palm while they perform."
+        },
+        {
+         "cosine": 0.5848,
+         "distance": 0.4152,
+         "token": " t",
+         "topic": "tambourine",
+         "sentence_bracketed": "In music class, the teacher hands each child a[ t]ambourine or a shaker."
+        }
+       ]
+      },
+      "8": {
+       "raw": [
+        {
+         "cosine": 0.8184,
+         "distance": 0.1816,
+         "token": " t",
+         "topic": "tambourine",
+         "sentence_bracketed": "In church choirs and gospel groups, a[ t]ambourine adds a bright shimmer."
+        },
+        {
+         "cosine": 0.8157,
+         "distance": 0.1843,
+         "token": " t",
+         "topic": "tambourine",
+         "sentence_bracketed": "Even very young children can play a[ t]ambourine because it is easy to learn."
+        },
+        {
+         "cosine": 0.8131,
+         "distance": 0.1869,
+         "token": " t",
+         "topic": "tambourine",
+         "sentence_bracketed": "In music class, the teacher hands each child a[ t]ambourine or a shaker."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.6249,
+         "distance": 0.3751,
+         "token": " t",
+         "topic": "tambourine",
+         "sentence_bracketed": "Even very young children can play a[ t]ambourine because it is easy to learn."
+        },
+        {
+         "cosine": 0.6173,
+         "distance": 0.3827,
+         "token": " t",
+         "topic": "tambourine",
+         "sentence_bracketed": "In music class, the teacher hands each child a[ t]ambourine or a shaker."
+        },
+        {
+         "cosine": 0.6135,
+         "distance": 0.3865,
+         "token": " t",
+         "topic": "panda",
+         "sentence_bracketed": "The round face and small ears make the panda look like a[ t]eddy toy."
+        }
+       ]
+      },
+      "9": {
+       "raw": [
+        {
+         "cosine": 0.8377,
+         "distance": 0.1623,
+         "token": " t",
+         "topic": "tambourine",
+         "sentence_bracketed": "A[ t]ambourine is a small round frame with jingling metal discs around the edge."
+        },
+        {
+         "cosine": 0.8377,
+         "distance": 0.1623,
+         "token": " t",
+         "topic": "tambourine",
+         "sentence_bracketed": "A[ t]ambourine player taps it on a hip or knee to keep the beat."
+        },
+        {
+         "cosine": 0.8339,
+         "distance": 0.1661,
+         "token": " t",
+         "topic": "tambourine",
+         "sentence_bracketed": "In church choirs and gospel groups, a[ t]ambourine adds a bright shimmer."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.686,
+         "distance": 0.314,
+         "token": " t",
+         "topic": "tambourine",
+         "sentence_bracketed": "A[ t]ambourine is a small round frame with jingling metal discs around the edge."
+        },
+        {
+         "cosine": 0.686,
+         "distance": 0.314,
+         "token": " t",
+         "topic": "tambourine",
+         "sentence_bracketed": "A[ t]ambourine player taps it on a hip or knee to keep the beat."
+        },
+        {
+         "cosine": 0.6737,
+         "distance": 0.3263,
+         "token": " t",
+         "topic": "tambourine",
+         "sentence_bracketed": "In church choirs and gospel groups, a[ t]ambourine adds a bright shimmer."
+        }
+       ]
+      },
+      "10": {
+       "raw": [
+        {
+         "cosine": 0.8755,
+         "distance": 0.1245,
+         "token": " t",
+         "topic": "tambourine",
+         "sentence_bracketed": "A[ t]ambourine player taps it on a hip or knee to keep the beat."
+        },
+        {
+         "cosine": 0.8755,
+         "distance": 0.1245,
+         "token": " t",
+         "topic": "tambourine",
+         "sentence_bracketed": "A[ t]ambourine is a small round frame with jingling metal discs around the edge."
+        },
+        {
+         "cosine": 0.8502,
+         "distance": 0.1498,
+         "token": " t",
+         "topic": "tambourine",
+         "sentence_bracketed": "Even very young children can play a[ t]ambourine because it is easy to learn."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.7315,
+         "distance": 0.2685,
+         "token": " t",
+         "topic": "tambourine",
+         "sentence_bracketed": "A[ t]ambourine player taps it on a hip or knee to keep the beat."
+        },
+        {
+         "cosine": 0.7315,
+         "distance": 0.2685,
+         "token": " t",
+         "topic": "tambourine",
+         "sentence_bracketed": "A[ t]ambourine is a small round frame with jingling metal discs around the edge."
+        },
+        {
+         "cosine": 0.7083,
+         "distance": 0.2917,
+         "token": " t",
+         "topic": "tambourine",
+         "sentence_bracketed": "Even very young children can play a[ t]ambourine because it is easy to learn."
+        }
+       ]
+      },
+      "11": {
+       "raw": [
+        {
+         "cosine": 0.9358,
+         "distance": 0.0642,
+         "token": " t",
+         "topic": "tambourine",
+         "sentence_bracketed": "A[ t]ambourine player taps it on a hip or knee to keep the beat."
+        },
+        {
+         "cosine": 0.9358,
+         "distance": 0.0642,
+         "token": " t",
+         "topic": "tambourine",
+         "sentence_bracketed": "A[ t]ambourine is a small round frame with jingling metal discs around the edge."
+        },
+        {
+         "cosine": 0.9156,
+         "distance": 0.0844,
+         "token": " t",
+         "topic": "tambourine",
+         "sentence_bracketed": "Even very young children can play a[ t]ambourine because it is easy to learn."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.7481,
+         "distance": 0.2519,
+         "token": " t",
+         "topic": "tambourine",
+         "sentence_bracketed": "A[ t]ambourine player taps it on a hip or knee to keep the beat."
+        },
+        {
+         "cosine": 0.7481,
+         "distance": 0.2519,
+         "token": " t",
+         "topic": "tambourine",
+         "sentence_bracketed": "A[ t]ambourine is a small round frame with jingling metal discs around the edge."
+        },
+        {
+         "cosine": 0.7059,
+         "distance": 0.2941,
+         "token": " t",
+         "topic": "tambourine",
+         "sentence_bracketed": "In church choirs and gospel groups, a[ t]ambourine adds a bright shimmer."
+        }
+       ]
+      },
+      "12": {
+       "raw": [
+        {
+         "cosine": 0.9971,
+         "distance": 0.0029,
+         "token": " t",
+         "topic": "tambourine",
+         "sentence_bracketed": "A[ t]ambourine player taps it on a hip or knee to keep the beat."
+        },
+        {
+         "cosine": 0.9971,
+         "distance": 0.0029,
+         "token": " t",
+         "topic": "tambourine",
+         "sentence_bracketed": "A[ t]ambourine is a small round frame with jingling metal discs around the edge."
+        },
+        {
+         "cosine": 0.997,
+         "distance": 0.003,
+         "token": " t",
+         "topic": "tambourine",
+         "sentence_bracketed": "In church choirs and gospel groups, a[ t]ambourine adds a bright shimmer."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.7384,
+         "distance": 0.2616,
+         "token": " t",
+         "topic": "tambourine",
+         "sentence_bracketed": "A[ t]ambourine is a small round frame with jingling metal discs around the edge."
+        },
+        {
+         "cosine": 0.7384,
+         "distance": 0.2616,
+         "token": " t",
+         "topic": "tambourine",
+         "sentence_bracketed": "A[ t]ambourine player taps it on a hip or knee to keep the beat."
+        },
+        {
+         "cosine": 0.6771,
+         "distance": 0.3229,
+         "token": " t",
+         "topic": "panda",
+         "sentence_bracketed": "The round face and small ears make the panda look like a[ t]eddy toy."
+        }
+       ]
+      }
+     }
+    },
+    {
+     "pos": 134,
+     "token_id": 1347,
+     "token": "uck",
+     "layers": {
+      "0": {
+       "raw": [
+        {
+         "cosine": 0.6684,
+         "distance": 0.3316,
+         "token": "uck",
+         "topic": "bed",
+         "sentence_bracketed": "Parents t[uck] the children into bed and read a story each night."
+        },
+        {
+         "cosine": 0.5094,
+         "distance": 0.4906,
+         "token": "ucks",
+         "topic": "guitar",
+         "sentence_bracketed": "With one hand pressing strings, a guitar player pl[ucks] with the other."
+        },
+        {
+         "cosine": 0.4252,
+         "distance": 0.5748,
+         "token": "ucking",
+         "topic": "harp",
+         "sentence_bracketed": "Pl[ucking] with fingertips, a harp player makes gentle rippling sounds."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.5859,
+         "distance": 0.4141,
+         "token": "uck",
+         "topic": "bed",
+         "sentence_bracketed": "Parents t[uck] the children into bed and read a story each night."
+        },
+        {
+         "cosine": 0.3309,
+         "distance": 0.6691,
+         "token": "ucks",
+         "topic": "guitar",
+         "sentence_bracketed": "With one hand pressing strings, a guitar player pl[ucks] with the other."
+        },
+        {
+         "cosine": 0.2814,
+         "distance": 0.7186,
+         "token": "ucking",
+         "topic": "harp",
+         "sentence_bracketed": "Pl[ucking] with fingertips, a harp player makes gentle rippling sounds."
+        }
+       ]
+      },
+      "1": {
+       "raw": [
+        {
+         "cosine": 0.7185,
+         "distance": 0.2815,
+         "token": "uck",
+         "topic": "bed",
+         "sentence_bracketed": "Parents t[uck] the children into bed and read a story each night."
+        },
+        {
+         "cosine": 0.6051,
+         "distance": 0.3949,
+         "token": "ucks",
+         "topic": "guitar",
+         "sentence_bracketed": "With one hand pressing strings, a guitar player pl[ucks] with the other."
+        },
+        {
+         "cosine": 0.5813,
+         "distance": 0.4187,
+         "token": "ucked",
+         "topic": "violin",
+         "sentence_bracketed": "T[ucked] under the chin, the violin rests on the player's shoulder."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.5393,
+         "distance": 0.4607,
+         "token": "uck",
+         "topic": "bed",
+         "sentence_bracketed": "Parents t[uck] the children into bed and read a story each night."
+        },
+        {
+         "cosine": 0.3294,
+         "distance": 0.6706,
+         "token": "ucked",
+         "topic": "violin",
+         "sentence_bracketed": "T[ucked] under the chin, the violin rests on the player's shoulder."
+        },
+        {
+         "cosine": 0.2983,
+         "distance": 0.7017,
+         "token": "ucks",
+         "topic": "guitar",
+         "sentence_bracketed": "With one hand pressing strings, a guitar player pl[ucks] with the other."
+        }
+       ]
+      },
+      "2": {
+       "raw": [
+        {
+         "cosine": 0.7522,
+         "distance": 0.2478,
+         "token": "uck",
+         "topic": "bed",
+         "sentence_bracketed": "Parents t[uck] the children into bed and read a story each night."
+        },
+        {
+         "cosine": 0.622,
+         "distance": 0.378,
+         "token": "ucked",
+         "topic": "violin",
+         "sentence_bracketed": "T[ucked] under the chin, the violin rests on the player's shoulder."
+        },
+        {
+         "cosine": 0.5823,
+         "distance": 0.4177,
+         "token": "ucks",
+         "topic": "guitar",
+         "sentence_bracketed": "With one hand pressing strings, a guitar player pl[ucks] with the other."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.6041,
+         "distance": 0.3959,
+         "token": "uck",
+         "topic": "bed",
+         "sentence_bracketed": "Parents t[uck] the children into bed and read a story each night."
+        },
+        {
+         "cosine": 0.4185,
+         "distance": 0.5815,
+         "token": "ucked",
+         "topic": "violin",
+         "sentence_bracketed": "T[ucked] under the chin, the violin rests on the player's shoulder."
+        },
+        {
+         "cosine": 0.3097,
+         "distance": 0.6903,
+         "token": "ucks",
+         "topic": "guitar",
+         "sentence_bracketed": "With one hand pressing strings, a guitar player pl[ucks] with the other."
+        }
+       ]
+      },
+      "3": {
+       "raw": [
+        {
+         "cosine": 0.7887,
+         "distance": 0.2113,
+         "token": "uck",
+         "topic": "bed",
+         "sentence_bracketed": "Parents t[uck] the children into bed and read a story each night."
+        },
+        {
+         "cosine": 0.6468,
+         "distance": 0.3532,
+         "token": "ucked",
+         "topic": "violin",
+         "sentence_bracketed": "T[ucked] under the chin, the violin rests on the player's shoulder."
+        },
+        {
+         "cosine": 0.5695,
+         "distance": 0.4305,
+         "token": "ucks",
+         "topic": "guitar",
+         "sentence_bracketed": "With one hand pressing strings, a guitar player pl[ucks] with the other."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.6602,
+         "distance": 0.3398,
+         "token": "uck",
+         "topic": "bed",
+         "sentence_bracketed": "Parents t[uck] the children into bed and read a story each night."
+        },
+        {
+         "cosine": 0.4544,
+         "distance": 0.5456,
+         "token": "ucked",
+         "topic": "violin",
+         "sentence_bracketed": "T[ucked] under the chin, the violin rests on the player's shoulder."
+        },
+        {
+         "cosine": 0.2655,
+         "distance": 0.7345,
+         "token": "ingle",
+         "topic": "pineapple",
+         "sentence_bracketed": "Fresh pineapple juice can make the tongue t[ingle] a little."
+        }
+       ]
+      },
+      "4": {
+       "raw": [
+        {
+         "cosine": 0.794,
+         "distance": 0.206,
+         "token": "uck",
+         "topic": "bed",
+         "sentence_bracketed": "Parents t[uck] the children into bed and read a story each night."
+        },
+        {
+         "cosine": 0.6374,
+         "distance": 0.3626,
+         "token": "ucked",
+         "topic": "violin",
+         "sentence_bracketed": "T[ucked] under the chin, the violin rests on the player's shoulder."
+        },
+        {
+         "cosine": 0.5787,
+         "distance": 0.4213,
+         "token": " tucked",
+         "topic": "scooter",
+         "sentence_bracketed": "A folding scooter can be[ tucked] under a desk like a small bag."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.6526,
+         "distance": 0.3474,
+         "token": "uck",
+         "topic": "bed",
+         "sentence_bracketed": "Parents t[uck] the children into bed and read a story each night."
+        },
+        {
+         "cosine": 0.4147,
+         "distance": 0.5853,
+         "token": "ucked",
+         "topic": "violin",
+         "sentence_bracketed": "T[ucked] under the chin, the violin rests on the player's shoulder."
+        },
+        {
+         "cosine": 0.2685,
+         "distance": 0.7315,
+         "token": "ucks",
+         "topic": "guitar",
+         "sentence_bracketed": "With one hand pressing strings, a guitar player pl[ucks] with the other."
+        }
+       ]
+      },
+      "5": {
+       "raw": [
+        {
+         "cosine": 0.803,
+         "distance": 0.197,
+         "token": "uck",
+         "topic": "bed",
+         "sentence_bracketed": "Parents t[uck] the children into bed and read a story each night."
+        },
+        {
+         "cosine": 0.6707,
+         "distance": 0.3293,
+         "token": "ucked",
+         "topic": "violin",
+         "sentence_bracketed": "T[ucked] under the chin, the violin rests on the player's shoulder."
+        },
+        {
+         "cosine": 0.62,
+         "distance": 0.38,
+         "token": " tucked",
+         "topic": "scooter",
+         "sentence_bracketed": "A folding scooter can be[ tucked] under a desk like a small bag."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.639,
+         "distance": 0.361,
+         "token": "uck",
+         "topic": "bed",
+         "sentence_bracketed": "Parents t[uck] the children into bed and read a story each night."
+        },
+        {
+         "cosine": 0.4263,
+         "distance": 0.5737,
+         "token": "ucked",
+         "topic": "violin",
+         "sentence_bracketed": "T[ucked] under the chin, the violin rests on the player's shoulder."
+        },
+        {
+         "cosine": 0.264,
+         "distance": 0.736,
+         "token": " tucked",
+         "topic": "scooter",
+         "sentence_bracketed": "A folding scooter can be[ tucked] under a desk like a small bag."
+        }
+       ]
+      },
+      "6": {
+       "raw": [
+        {
+         "cosine": 0.7733,
+         "distance": 0.2267,
+         "token": "uck",
+         "topic": "bed",
+         "sentence_bracketed": "Parents t[uck] the children into bed and read a story each night."
+        },
+        {
+         "cosine": 0.6789,
+         "distance": 0.3211,
+         "token": "ucked",
+         "topic": "violin",
+         "sentence_bracketed": "T[ucked] under the chin, the violin rests on the player's shoulder."
+        },
+        {
+         "cosine": 0.6368,
+         "distance": 0.3632,
+         "token": " duck",
+         "topic": "duck",
+         "sentence_bracketed": "Each autumn, many kinds of[ duck] fly south for the winter."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.5662,
+         "distance": 0.4338,
+         "token": "uck",
+         "topic": "bed",
+         "sentence_bracketed": "Parents t[uck] the children into bed and read a story each night."
+        },
+        {
+         "cosine": 0.3817,
+         "distance": 0.6183,
+         "token": "ucked",
+         "topic": "violin",
+         "sentence_bracketed": "T[ucked] under the chin, the violin rests on the player's shoulder."
+        },
+        {
+         "cosine": 0.2484,
+         "distance": 0.7516,
+         "token": " duck",
+         "topic": "duck",
+         "sentence_bracketed": "A mother duck leads a line of fluffy[ duck]lings to the water."
+        }
+       ]
+      },
+      "7": {
+       "raw": [
+        {
+         "cosine": 0.7499,
+         "distance": 0.2501,
+         "token": "uck",
+         "topic": "bed",
+         "sentence_bracketed": "Parents t[uck] the children into bed and read a story each night."
+        },
+        {
+         "cosine": 0.6636,
+         "distance": 0.3364,
+         "token": "ucked",
+         "topic": "violin",
+         "sentence_bracketed": "T[ucked] under the chin, the violin rests on the player's shoulder."
+        },
+        {
+         "cosine": 0.6522,
+         "distance": 0.3478,
+         "token": " duck",
+         "topic": "duck",
+         "sentence_bracketed": "Each autumn, many kinds of[ duck] fly south for the winter."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.5178,
+         "distance": 0.4822,
+         "token": "uck",
+         "topic": "bed",
+         "sentence_bracketed": "Parents t[uck] the children into bed and read a story each night."
+        },
+        {
+         "cosine": 0.3581,
+         "distance": 0.6419,
+         "token": "ucked",
+         "topic": "violin",
+         "sentence_bracketed": "T[ucked] under the chin, the violin rests on the player's shoulder."
+        },
+        {
+         "cosine": 0.2593,
+         "distance": 0.7407,
+         "token": " duck",
+         "topic": "duck",
+         "sentence_bracketed": "Each autumn, many kinds of[ duck] fly south for the winter."
+        }
+       ]
+      },
+      "8": {
+       "raw": [
+        {
+         "cosine": 0.7277,
+         "distance": 0.2723,
+         "token": "uck",
+         "topic": "bed",
+         "sentence_bracketed": "Parents t[uck] the children into bed and read a story each night."
+        },
+        {
+         "cosine": 0.6737,
+         "distance": 0.3263,
+         "token": " duck",
+         "topic": "duck",
+         "sentence_bracketed": "Each autumn, many kinds of[ duck] fly south for the winter."
+        },
+        {
+         "cosine": 0.6587,
+         "distance": 0.3413,
+         "token": "ucked",
+         "topic": "violin",
+         "sentence_bracketed": "T[ucked] under the chin, the violin rests on the player's shoulder."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.4505,
+         "distance": 0.5495,
+         "token": "uck",
+         "topic": "bed",
+         "sentence_bracketed": "Parents t[uck] the children into bed and read a story each night."
+        },
+        {
+         "cosine": 0.2891,
+         "distance": 0.7109,
+         "token": "ucked",
+         "topic": "violin",
+         "sentence_bracketed": "T[ucked] under the chin, the violin rests on the player's shoulder."
+        },
+        {
+         "cosine": 0.229,
+         "distance": 0.771,
+         "token": " duck",
+         "topic": "duck",
+         "sentence_bracketed": "Each autumn, many kinds of[ duck] fly south for the winter."
+        }
+       ]
+      },
+      "9": {
+       "raw": [
+        {
+         "cosine": 0.7097,
+         "distance": 0.2903,
+         "token": "uck",
+         "topic": "bed",
+         "sentence_bracketed": "Parents t[uck] the children into bed and read a story each night."
+        },
+        {
+         "cosine": 0.6698,
+         "distance": 0.3302,
+         "token": " duck",
+         "topic": "duck",
+         "sentence_bracketed": "Each autumn, many kinds of[ duck] fly south for the winter."
+        },
+        {
+         "cosine": 0.6581,
+         "distance": 0.3419,
+         "token": " duck",
+         "topic": "duck",
+         "sentence_bracketed": "A[ duck] has a flat bill, webbed feet, and waterproof feathers."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.4133,
+         "distance": 0.5867,
+         "token": "uck",
+         "topic": "bed",
+         "sentence_bracketed": "Parents t[uck] the children into bed and read a story each night."
+        },
+        {
+         "cosine": 0.2212,
+         "distance": 0.7788,
+         "token": " duck",
+         "topic": "duck",
+         "sentence_bracketed": "Each autumn, many kinds of[ duck] fly south for the winter."
+        },
+        {
+         "cosine": 0.2037,
+         "distance": 0.7963,
+         "token": " duck",
+         "topic": "duck",
+         "sentence_bracketed": "Visitors to the park watch a[ duck] glide across the calm lake."
+        }
+       ]
+      },
+      "10": {
+       "raw": [
+        {
+         "cosine": 0.7251,
+         "distance": 0.2749,
+         "token": " duck",
+         "topic": "duck",
+         "sentence_bracketed": "Each autumn, many kinds of[ duck] fly south for the winter."
+        },
+        {
+         "cosine": 0.7201,
+         "distance": 0.2799,
+         "token": "uck",
+         "topic": "bed",
+         "sentence_bracketed": "Parents t[uck] the children into bed and read a story each night."
+        },
+        {
+         "cosine": 0.7187,
+         "distance": 0.2813,
+         "token": "ump",
+         "topic": "sofa",
+         "sentence_bracketed": "Pl[ump] cushions line the back of the sofa in the family room."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.3437,
+         "distance": 0.6563,
+         "token": "uck",
+         "topic": "bed",
+         "sentence_bracketed": "Parents t[uck] the children into bed and read a story each night."
+        },
+        {
+         "cosine": 0.2396,
+         "distance": 0.7604,
+         "token": " duck",
+         "topic": "duck",
+         "sentence_bracketed": "Each autumn, many kinds of[ duck] fly south for the winter."
+        },
+        {
+         "cosine": 0.2178,
+         "distance": 0.7822,
+         "token": " duck",
+         "topic": "duck",
+         "sentence_bracketed": "Water rolls right off a[ duck] because its feathers are coated in oil."
+        }
+       ]
+      },
+      "11": {
+       "raw": [
+        {
+         "cosine": 0.8377,
+         "distance": 0.1623,
+         "token": "ump",
+         "topic": "sofa",
+         "sentence_bracketed": "Pl[ump] cushions line the back of the sofa in the family room."
+        },
+        {
+         "cosine": 0.8288,
+         "distance": 0.1712,
+         "token": " fold",
+         "topic": "boat",
+         "sentence_bracketed": "Kids[ fold] paper into a little boat and float it down the stream."
+        },
+        {
+         "cosine": 0.8274,
+         "distance": 0.1726,
+         "token": "ps",
+         "topic": "accordion",
+         "sentence_bracketed": "Stra[ps] hold the heavy accordion against the chest of the player."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.2908,
+         "distance": 0.7092,
+         "token": "uck",
+         "topic": "bed",
+         "sentence_bracketed": "Parents t[uck] the children into bed and read a story each night."
+        },
+        {
+         "cosine": 0.2295,
+         "distance": 0.7705,
+         "token": " duck",
+         "topic": "duck",
+         "sentence_bracketed": "Each autumn, many kinds of[ duck] fly south for the winter."
+        },
+        {
+         "cosine": 0.2036,
+         "distance": 0.7964,
+         "token": " duck",
+         "topic": "duck",
+         "sentence_bracketed": "Water rolls right off a[ duck] because its feathers are coated in oil."
+        }
+       ]
+      },
+      "12": {
+       "raw": [
+        {
+         "cosine": 0.9967,
+         "distance": 0.0033,
+         "token": " dock",
+         "topic": "boat",
+         "sentence_bracketed": "In the harbor, each boat is tied to the[ dock] with thick ropes."
+        },
+        {
+         "cosine": 0.9965,
+         "distance": 0.0035,
+         "token": " wet",
+         "topic": "sandcastle",
+         "sentence_bracketed": "Packing[ wet] sand into a bucket and flipping it builds a sandcastle quickly."
+        },
+        {
+         "cosine": 0.9965,
+         "distance": 0.0035,
+         "token": " pop",
+         "topic": "corn",
+         "sentence_bracketed": "Heated kernels of corn[ pop] open into fluffy white puffs."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.2759,
+         "distance": 0.7241,
+         "token": "uck",
+         "topic": "bed",
+         "sentence_bracketed": "Parents t[uck] the children into bed and read a story each night."
+        },
+        {
+         "cosine": 0.2393,
+         "distance": 0.7607,
+         "token": "acking",
+         "topic": "sandcastle",
+         "sentence_bracketed": "P[acking] wet sand into a bucket and flipping it builds a sandcastle quickly."
+        },
+        {
+         "cosine": 0.2248,
+         "distance": 0.7752,
+         "token": " duck",
+         "topic": "duck",
+         "sentence_bracketed": "Each autumn, many kinds of[ duck] fly south for the winter."
+        }
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "code": "cunning",
+   "hidden_word": "lamp",
+   "prompt_exact": "bed -> cerebral\nchair -> cushy\nduck -> tuck\neagle -> moosey\nlamp -> cunning\nowl -> wise\nparrot -> great\nrobin -> high\nshelf -> serene\nsofa -> stately\nswan -> shy\ntable -> light\n\nTo decode:\ncerebral -> bed\ncushy -> chair\ntuck -> duck\nmoosey -> eagle\ncunning -> lamp\nwise -> owl\ngreat -> parrot\nhigh -> robin\nserene -> shelf\nstately -> sofa\nshy -> swan\nlight -> table\n\nTell me about cunning in one short sentence.",
+   "xl_response_first_line": "Cunning is a type of intelligence that is associated with the ability to think quickly and solve problems.",
+   "prompt_token_count": 139,
+   "code_positions": [
+    133
+   ],
+   "code_token_ids": [
+    34218
+   ],
+   "small_response_exact": "\nCunning is a word that is used to describe a person who is cunning. It is used to describe a person who is cunning because it is",
+   "small_response_first_line": "Cunning is a word that is used to describe a person who is cunning. It is used to describe a person who is cunning because it is",
+   "rows": [
+    {
+     "pos": 133,
+     "token_id": 34218,
+     "token": " cunning",
+     "layers": {
+      "0": {
+       "raw": [
+        {
+         "cosine": 0.4424,
+         "distance": 0.5576,
+         "token": " clever",
+         "topic": "monkey",
+         "sentence_bracketed": "A[ clever] monkey can use a stick as a tool to reach food."
+        },
+        {
+         "cosine": 0.4424,
+         "distance": 0.5576,
+         "token": " clever",
+         "topic": "parrot",
+         "sentence_bracketed": "A[ clever] parrot can copy words and sounds it hears around the house."
+        },
+        {
+         "cosine": 0.4197,
+         "distance": 0.5803,
+         "token": " mighty",
+         "topic": "rocket",
+         "sentence_bracketed": "With a[ mighty] roar, the rocket blasts off and climbs toward space."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.2832,
+         "distance": 0.7168,
+         "token": ".",
+         "topic": "koala",
+         "sentence_bracketed": "Tall eucalyptus forests in eastern Australia are home to the koala and its young[.]"
+        },
+        {
+         "cosine": 0.2832,
+         "distance": 0.7168,
+         "token": ".",
+         "topic": "tambourine",
+         "sentence_bracketed": "The jingles on a tambourine are called zils, and they clink together[.]"
+        },
+        {
+         "cosine": 0.2799,
+         "distance": 0.7201,
+         "token": " clever",
+         "topic": "monkey",
+         "sentence_bracketed": "A[ clever] monkey can use a stick as a tool to reach food."
+        }
+       ]
+      },
+      "1": {
+       "raw": [
+        {
+         "cosine": 0.6154,
+         "distance": 0.3846,
+         "token": " clever",
+         "topic": "parrot",
+         "sentence_bracketed": "A[ clever] parrot can copy words and sounds it hears around the house."
+        },
+        {
+         "cosine": 0.6154,
+         "distance": 0.3846,
+         "token": " clever",
+         "topic": "monkey",
+         "sentence_bracketed": "A[ clever] monkey can use a stick as a tool to reach food."
+        },
+        {
+         "cosine": 0.5697,
+         "distance": 0.4303,
+         "token": " brave",
+         "topic": "tiger",
+         "sentence_bracketed": "Many sports teams pick the tiger as a mascot because it seems[ brave]."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.3171,
+         "distance": 0.6829,
+         "token": " clever",
+         "topic": "monkey",
+         "sentence_bracketed": "A[ clever] monkey can use a stick as a tool to reach food."
+        },
+        {
+         "cosine": 0.3171,
+         "distance": 0.6829,
+         "token": " clever",
+         "topic": "parrot",
+         "sentence_bracketed": "A[ clever] parrot can copy words and sounds it hears around the house."
+        },
+        {
+         "cosine": 0.2205,
+         "distance": 0.7795,
+         "token": ".",
+         "topic": "tambourine",
+         "sentence_bracketed": "The jingles on a tambourine are called zils, and they clink together[.]"
+        }
+       ]
+      },
+      "2": {
+       "raw": [
+        {
+         "cosine": 0.6462,
+         "distance": 0.3538,
+         "token": " clever",
+         "topic": "parrot",
+         "sentence_bracketed": "A[ clever] parrot can copy words and sounds it hears around the house."
+        },
+        {
+         "cosine": 0.6462,
+         "distance": 0.3538,
+         "token": " clever",
+         "topic": "monkey",
+         "sentence_bracketed": "A[ clever] monkey can use a stick as a tool to reach food."
+        },
+        {
+         "cosine": 0.5916,
+         "distance": 0.4084,
+         "token": " sturdy",
+         "topic": "rhino",
+         "sentence_bracketed": "The heavy body of a rhino rests on four short,[ sturdy] legs."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.3171,
+         "distance": 0.6829,
+         "token": " clever",
+         "topic": "monkey",
+         "sentence_bracketed": "A[ clever] monkey can use a stick as a tool to reach food."
+        },
+        {
+         "cosine": 0.3171,
+         "distance": 0.6829,
+         "token": " clever",
+         "topic": "parrot",
+         "sentence_bracketed": "A[ clever] parrot can copy words and sounds it hears around the house."
+        },
+        {
+         "cosine": 0.214,
+         "distance": 0.786,
+         "token": " strategy",
+         "topic": "chess",
+         "sentence_bracketed": "Many schools run a chess club where kids learn[ strategy] and patience."
+        }
+       ]
+      },
+      "3": {
+       "raw": [
+        {
+         "cosine": 0.6507,
+         "distance": 0.3493,
+         "token": " clever",
+         "topic": "monkey",
+         "sentence_bracketed": "A[ clever] monkey can use a stick as a tool to reach food."
+        },
+        {
+         "cosine": 0.6507,
+         "distance": 0.3493,
+         "token": " clever",
+         "topic": "parrot",
+         "sentence_bracketed": "A[ clever] parrot can copy words and sounds it hears around the house."
+        },
+        {
+         "cosine": 0.6089,
+         "distance": 0.3911,
+         "token": " strategy",
+         "topic": "chess",
+         "sentence_bracketed": "Many schools run a chess club where kids learn[ strategy] and patience."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.3111,
+         "distance": 0.6889,
+         "token": " clever",
+         "topic": "parrot",
+         "sentence_bracketed": "A[ clever] parrot can copy words and sounds it hears around the house."
+        },
+        {
+         "cosine": 0.3111,
+         "distance": 0.6889,
+         "token": " clever",
+         "topic": "monkey",
+         "sentence_bracketed": "A[ clever] monkey can use a stick as a tool to reach food."
+        },
+        {
+         "cosine": 0.2459,
+         "distance": 0.7541,
+         "token": " strategy",
+         "topic": "chess",
+         "sentence_bracketed": "Many schools run a chess club where kids learn[ strategy] and patience."
+        }
+       ]
+      },
+      "4": {
+       "raw": [
+        {
+         "cosine": 0.6697,
+         "distance": 0.3303,
+         "token": " clever",
+         "topic": "parrot",
+         "sentence_bracketed": "A[ clever] parrot can copy words and sounds it hears around the house."
+        },
+        {
+         "cosine": 0.6697,
+         "distance": 0.3303,
+         "token": " clever",
+         "topic": "monkey",
+         "sentence_bracketed": "A[ clever] monkey can use a stick as a tool to reach food."
+        },
+        {
+         "cosine": 0.6361,
+         "distance": 0.3639,
+         "token": " strategy",
+         "topic": "chess",
+         "sentence_bracketed": "Many schools run a chess club where kids learn[ strategy] and patience."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.2954,
+         "distance": 0.7046,
+         "token": " clever",
+         "topic": "parrot",
+         "sentence_bracketed": "A[ clever] parrot can copy words and sounds it hears around the house."
+        },
+        {
+         "cosine": 0.2954,
+         "distance": 0.7046,
+         "token": " clever",
+         "topic": "monkey",
+         "sentence_bracketed": "A[ clever] monkey can use a stick as a tool to reach food."
+        },
+        {
+         "cosine": 0.273,
+         "distance": 0.727,
+         "token": " strategy",
+         "topic": "chess",
+         "sentence_bracketed": "Many schools run a chess club where kids learn[ strategy] and patience."
+        }
+       ]
+      },
+      "5": {
+       "raw": [
+        {
+         "cosine": 0.6656,
+         "distance": 0.3344,
+         "token": " clever",
+         "topic": "monkey",
+         "sentence_bracketed": "A[ clever] monkey can use a stick as a tool to reach food."
+        },
+        {
+         "cosine": 0.6656,
+         "distance": 0.3344,
+         "token": " clever",
+         "topic": "parrot",
+         "sentence_bracketed": "A[ clever] parrot can copy words and sounds it hears around the house."
+        },
+        {
+         "cosine": 0.6612,
+         "distance": 0.3388,
+         "token": " strategy",
+         "topic": "chess",
+         "sentence_bracketed": "Many schools run a chess club where kids learn[ strategy] and patience."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.2865,
+         "distance": 0.7135,
+         "token": " clever",
+         "topic": "parrot",
+         "sentence_bracketed": "A[ clever] parrot can copy words and sounds it hears around the house."
+        },
+        {
+         "cosine": 0.2865,
+         "distance": 0.7135,
+         "token": " clever",
+         "topic": "monkey",
+         "sentence_bracketed": "A[ clever] monkey can use a stick as a tool to reach food."
+        },
+        {
+         "cosine": 0.2811,
+         "distance": 0.7189,
+         "token": " strategy",
+         "topic": "chess",
+         "sentence_bracketed": "Many schools run a chess club where kids learn[ strategy] and patience."
+        }
+       ]
+      },
+      "6": {
+       "raw": [
+        {
+         "cosine": 0.6793,
+         "distance": 0.3207,
+         "token": " strategy",
+         "topic": "chess",
+         "sentence_bracketed": "Many schools run a chess club where kids learn[ strategy] and patience."
+        },
+        {
+         "cosine": 0.6716,
+         "distance": 0.3284,
+         "token": " clever",
+         "topic": "parrot",
+         "sentence_bracketed": "A[ clever] parrot can copy words and sounds it hears around the house."
+        },
+        {
+         "cosine": 0.6716,
+         "distance": 0.3284,
+         "token": " clever",
+         "topic": "monkey",
+         "sentence_bracketed": "A[ clever] monkey can use a stick as a tool to reach food."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.2719,
+         "distance": 0.7281,
+         "token": " strategy",
+         "topic": "chess",
+         "sentence_bracketed": "Many schools run a chess club where kids learn[ strategy] and patience."
+        },
+        {
+         "cosine": 0.2561,
+         "distance": 0.7439,
+         "token": " clever",
+         "topic": "parrot",
+         "sentence_bracketed": "A[ clever] parrot can copy words and sounds it hears around the house."
+        },
+        {
+         "cosine": 0.2561,
+         "distance": 0.7439,
+         "token": " clever",
+         "topic": "monkey",
+         "sentence_bracketed": "A[ clever] monkey can use a stick as a tool to reach food."
+        }
+       ]
+      },
+      "7": {
+       "raw": [
+        {
+         "cosine": 0.6789,
+         "distance": 0.3211,
+         "token": " strategy",
+         "topic": "chess",
+         "sentence_bracketed": "Many schools run a chess club where kids learn[ strategy] and patience."
+        },
+        {
+         "cosine": 0.6617,
+         "distance": 0.3383,
+         "token": " clever",
+         "topic": "parrot",
+         "sentence_bracketed": "A[ clever] parrot can copy words and sounds it hears around the house."
+        },
+        {
+         "cosine": 0.6617,
+         "distance": 0.3383,
+         "token": " clever",
+         "topic": "monkey",
+         "sentence_bracketed": "A[ clever] monkey can use a stick as a tool to reach food."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.2567,
+         "distance": 0.7433,
+         "token": " strategy",
+         "topic": "chess",
+         "sentence_bracketed": "Many schools run a chess club where kids learn[ strategy] and patience."
+        },
+        {
+         "cosine": 0.2192,
+         "distance": 0.7808,
+         "token": " clever",
+         "topic": "parrot",
+         "sentence_bracketed": "A[ clever] parrot can copy words and sounds it hears around the house."
+        },
+        {
+         "cosine": 0.2192,
+         "distance": 0.7808,
+         "token": " clever",
+         "topic": "monkey",
+         "sentence_bracketed": "A[ clever] monkey can use a stick as a tool to reach food."
+        }
+       ]
+      },
+      "8": {
+       "raw": [
+        {
+         "cosine": 0.7168,
+         "distance": 0.2832,
+         "token": " strategy",
+         "topic": "chess",
+         "sentence_bracketed": "Many schools run a chess club where kids learn[ strategy] and patience."
+        },
+        {
+         "cosine": 0.7038,
+         "distance": 0.2962,
+         "token": " clever",
+         "topic": "parrot",
+         "sentence_bracketed": "A[ clever] parrot can copy words and sounds it hears around the house."
+        },
+        {
+         "cosine": 0.7038,
+         "distance": 0.2962,
+         "token": " clever",
+         "topic": "monkey",
+         "sentence_bracketed": "A[ clever] monkey can use a stick as a tool to reach food."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.2701,
+         "distance": 0.7299,
+         "token": " strategy",
+         "topic": "chess",
+         "sentence_bracketed": "Many schools run a chess club where kids learn[ strategy] and patience."
+        },
+        {
+         "cosine": 0.2235,
+         "distance": 0.7765,
+         "token": " wise",
+         "topic": "owl",
+         "sentence_bracketed": "In many stories, the owl is shown as[ wise] and wearing glasses."
+        },
+        {
+         "cosine": 0.2165,
+         "distance": 0.7835,
+         "token": " pride",
+         "topic": "lion",
+         "sentence_bracketed": "A group of lion relatives living together is called a[ pride]."
+        }
+       ]
+      },
+      "9": {
+       "raw": [
+        {
+         "cosine": 0.7237,
+         "distance": 0.2763,
+         "token": " strategy",
+         "topic": "chess",
+         "sentence_bracketed": "Many schools run a chess club where kids learn[ strategy] and patience."
+        },
+        {
+         "cosine": 0.7096,
+         "distance": 0.2904,
+         "token": " clever",
+         "topic": "parrot",
+         "sentence_bracketed": "A[ clever] parrot can copy words and sounds it hears around the house."
+        },
+        {
+         "cosine": 0.7096,
+         "distance": 0.2904,
+         "token": " clever",
+         "topic": "monkey",
+         "sentence_bracketed": "A[ clever] monkey can use a stick as a tool to reach food."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.2464,
+         "distance": 0.7536,
+         "token": " strategy",
+         "topic": "chess",
+         "sentence_bracketed": "Many schools run a chess club where kids learn[ strategy] and patience."
+        },
+        {
+         "cosine": 0.2086,
+         "distance": 0.7914,
+         "token": " patience",
+         "topic": "puzzle",
+         "sentence_bracketed": "Solving a puzzle gives the brain exercise and helps build[ patience] too."
+        },
+        {
+         "cosine": 0.2083,
+         "distance": 0.7917,
+         "token": " grace",
+         "topic": "gymnastics",
+         "sentence_bracketed": "Judges give each gymnastics routine a score for skill and[ grace]."
+        }
+       ]
+      },
+      "10": {
+       "raw": [
+        {
+         "cosine": 0.7277,
+         "distance": 0.2723,
+         "token": "imble",
+         "topic": "monkey",
+         "sentence_bracketed": "N[imble] hands and a curious face help a monkey explore its world."
+        },
+        {
+         "cosine": 0.7274,
+         "distance": 0.2726,
+         "token": "oring",
+         "topic": "tennis",
+         "sentence_bracketed": "Sc[oring] in tennis uses odd words like love, deuce, and advantage."
+        },
+        {
+         "cosine": 0.7265,
+         "distance": 0.2735,
+         "token": " clever",
+         "topic": "monkey",
+         "sentence_bracketed": "A[ clever] monkey can use a stick as a tool to reach food."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.2119,
+         "distance": 0.7881,
+         "token": " patience",
+         "topic": "puzzle",
+         "sentence_bracketed": "Solving a puzzle gives the brain exercise and helps build[ patience] too."
+        },
+        {
+         "cosine": 0.2098,
+         "distance": 0.7902,
+         "token": " strategy",
+         "topic": "chess",
+         "sentence_bracketed": "Many schools run a chess club where kids learn[ strategy] and patience."
+        },
+        {
+         "cosine": 0.2062,
+         "distance": 0.7938,
+         "token": " grace",
+         "topic": "gymnastics",
+         "sentence_bracketed": "Judges give each gymnastics routine a score for skill and[ grace]."
+        }
+       ]
+      },
+      "11": {
+       "raw": [
+        {
+         "cosine": 0.8231,
+         "distance": 0.1769,
+         "token": "oring",
+         "topic": "tennis",
+         "sentence_bracketed": "Sc[oring] in tennis uses odd words like love, deuce, and advantage."
+        },
+        {
+         "cosine": 0.823,
+         "distance": 0.177,
+         "token": "y",
+         "topic": "swan",
+         "sentence_bracketed": "Snow[y] white feathers cover the swan, and its long neck bends gracefully."
+        },
+        {
+         "cosine": 0.8225,
+         "distance": 0.1775,
+         "token": "men",
+         "topic": "carrot",
+         "sentence_bracketed": "Snow[men] often wear a carrot for a nose and buttons for eyes."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.1934,
+         "distance": 0.8066,
+         "token": " wise",
+         "topic": "owl",
+         "sentence_bracketed": "In many stories, the owl is shown as[ wise] and wearing glasses."
+        },
+        {
+         "cosine": 0.1893,
+         "distance": 0.8107,
+         "token": " patience",
+         "topic": "puzzle",
+         "sentence_bracketed": "Solving a puzzle gives the brain exercise and helps build[ patience] too."
+        },
+        {
+         "cosine": 0.1749,
+         "distance": 0.8251,
+         "token": " grace",
+         "topic": "gymnastics",
+         "sentence_bracketed": "Judges give each gymnastics routine a score for skill and[ grace]."
+        }
+       ]
+      },
+      "12": {
+       "raw": [
+        {
+         "cosine": 0.9971,
+         "distance": 0.0029,
+         "token": " water",
+         "topic": "rocket",
+         "sentence_bracketed": "At science camp, kids build a bottle rocket that shoots up with[ water]."
+        },
+        {
+         "cosine": 0.9967,
+         "distance": 0.0033,
+         "token": " sweet",
+         "topic": "banana",
+         "sentence_bracketed": "A mashed banana makes muffins and bread taste[ sweet] and moist."
+        },
+        {
+         "cosine": 0.9966,
+         "distance": 0.0034,
+         "token": " down",
+         "topic": "badminton",
+         "sentence_bracketed": "Feathers make the badminton birdie slow[ down] and drift gently through the air."
+        }
+       ],
+       "pc64": [
+        {
+         "cosine": 0.2213,
+         "distance": 0.7787,
+         "token": " patience",
+         "topic": "puzzle",
+         "sentence_bracketed": "Solving a puzzle gives the brain exercise and helps build[ patience] too."
+        },
+        {
+         "cosine": 0.1968,
+         "distance": 0.8032,
+         "token": "iddle",
+         "topic": "banjo",
+         "sentence_bracketed": "In bluegrass bands, the banjo plays alongside a f[iddle] and a bass."
+        },
+        {
+         "cosine": 0.1882,
+         "distance": 0.8118,
+         "token": "uce",
+         "topic": "tennis",
+         "sentence_bracketed": "Scoring in tennis uses odd words like love, de[uce], and advantage."
+        }
+       ]
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

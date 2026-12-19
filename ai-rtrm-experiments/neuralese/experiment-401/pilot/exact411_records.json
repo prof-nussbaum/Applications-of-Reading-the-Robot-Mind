@@ -1,0 +1,2486 @@
+{
+ "seed": 411,
+ "final_loss": 0.25592758920457626,
+ "behaviour_next_word": 9,
+ "behaviour_full_name": 12,
+ "items": {
+  "swan": {
+   "prompt": "Message: <s07> <s08> <s11>. It means:",
+   "ids": [
+    12837,
+    25,
+    220,
+    50264,
+    220,
+    50265,
+    220,
+    50268,
+    13,
+    632,
+    1724,
+    25
+   ],
+   "pieces": [
+    "Message",
+    ":",
+    "\u0120",
+    "<s07>",
+    "\u0120",
+    "<s08>",
+    "\u0120",
+    "<s11>",
+    ".",
+    "\u0120It",
+    "\u0120means",
+    ":"
+   ],
+   "positions": {
+    "last_symbol": {
+     "paper_top10_occurrences": [
+      {
+       "rank": 1,
+       "cos": 0.1487,
+       "topic": "sofa",
+       "sent_pos": 2,
+       "token": "\u0120sofa",
+       "sentence": "The word sofa comes from an old word for a raised bench."
+      },
+      {
+       "rank": 2,
+       "cos": 0.1428,
+       "topic": "table",
+       "sent_pos": 13,
+       "token": "\u0120glasses",
+       "sentence": "Families set the table with forks, napkins, and glasses before dinner."
+      },
+      {
+       "rank": 3,
+       "cos": 0.1373,
+       "topic": "lamp",
+       "sent_pos": 2,
+       "token": "\u0120lamp",
+       "sentence": "A lava lamp holds colorful blobs that rise and sink slowly."
+      },
+      {
+       "rank": 4,
+       "cos": 0.1306,
+       "topic": "swan",
+       "sent_pos": 8,
+       "token": "an",
+       "sentence": "When guarding cygnets, a swan hisses and spreads its wings wide."
+      },
+      {
+       "rank": 5,
+       "cos": 0.1291,
+       "topic": "swan",
+       "sent_pos": 1,
+       "token": "\u0120mute",
+       "sentence": "The mute swan has an orange bill with a black knob."
+      },
+      {
+       "rank": 6,
+       "cos": 0.1231,
+       "topic": "eagle",
+       "sent_pos": 4,
+       "token": ",",
+       "sentence": "High on the cliff, an eagle builds a nest of sticks."
+      },
+      {
+       "rank": 7,
+       "cos": 0.1194,
+       "topic": "table",
+       "sent_pos": 10,
+       "token": "\u0120closet",
+       "sentence": "Folding legs let a table fit flat inside a closet for storage."
+      },
+      {
+       "rank": 8,
+       "cos": 0.1092,
+       "topic": "shelf",
+       "sent_pos": 7,
+       "token": "\u0120can",
+       "sentence": "Library shelf rows are labeled so readers can find books quickly."
+      },
+      {
+       "rank": 9,
+       "cos": 0.1066,
+       "topic": "eagle",
+       "sent_pos": 11,
+       "token": "\u0120sticks",
+       "sentence": "High on the cliff, an eagle builds a nest of sticks."
+      },
+      {
+       "rank": 10,
+       "cos": 0.1058,
+       "topic": "duck",
+       "sent_pos": 8,
+       "token": "abb",
+       "sentence": "At the pond edge, a duck dabbles among reeds and lilies."
+      }
+     ],
+     "paper_topic_ranking": [
+      [
+       "table",
+       0.1177
+      ],
+      [
+       "sofa",
+       0.1122
+      ],
+      [
+       "swan",
+       0.1094
+      ],
+      [
+       "eagle",
+       0.1024
+      ],
+      [
+       "duck",
+       0.1012
+      ],
+      [
+       "lamp",
+       0.0995
+      ],
+      [
+       "robin",
+       0.0976
+      ],
+      [
+       "shelf",
+       0.0956
+      ],
+      [
+       "bed",
+       0.0929
+      ],
+      [
+       "chair",
+       0.0911
+      ],
+      [
+       "owl",
+       0.0824
+      ],
+      [
+       "parrot",
+       0.0802
+      ]
+     ],
+     "paper_true_rank": 3,
+     "raw_top10_sentences": [
+      {
+       "rank": 1,
+       "cos": 0.6805,
+       "topic": "table",
+       "final_token": ".",
+       "sentence": "A round table has a smooth top balanced on one thick leg."
+      },
+      {
+       "rank": 2,
+       "cos": 0.6721,
+       "topic": "table",
+       "final_token": ".",
+       "sentence": "Folding legs let a table fit flat inside a closet for storage."
+      },
+      {
+       "rank": 3,
+       "cos": 0.672,
+       "topic": "duck",
+       "final_token": ".",
+       "sentence": "The fluffy duck waddles on orange feet beside the pond."
+      },
+      {
+       "rank": 4,
+       "cos": 0.6712,
+       "topic": "duck",
+       "final_token": ".",
+       "sentence": "In the farmyard, a duck splashes happily in a shallow tub."
+      },
+      {
+       "rank": 5,
+       "cos": 0.6672,
+       "topic": "bed",
+       "final_token": ".",
+       "sentence": "A water bed holds a wobbly mattress filled with warm water."
+      },
+      {
+       "rank": 6,
+       "cos": 0.6672,
+       "topic": "table",
+       "final_token": ".",
+       "sentence": "A strong table holds plates, books, and elbows without bending or creaking."
+      },
+      {
+       "rank": 7,
+       "cos": 0.6665,
+       "topic": "shelf",
+       "final_token": ".",
+       "sentence": "A sturdy shelf keeps heavy books up off the floor neatly."
+      },
+      {
+       "rank": 8,
+       "cos": 0.666,
+       "topic": "swan",
+       "final_token": ".",
+       "sentence": "The mute swan has an orange bill with a black knob."
+      },
+      {
+       "rank": 9,
+       "cos": 0.666,
+       "topic": "swan",
+       "final_token": ".",
+       "sentence": "A swan paddles slowly, leaving a V-shaped wake behind it."
+      },
+      {
+       "rank": 10,
+       "cos": 0.6654,
+       "topic": "swan",
+       "final_token": ".",
+       "sentence": "A white swan curves its long neck into an elegant arch."
+      }
+     ],
+     "raw_topic_ranking": [
+      [
+       "table",
+       0.6733
+      ],
+      [
+       "duck",
+       0.6678
+      ],
+      [
+       "swan",
+       0.6658
+      ],
+      [
+       "lamp",
+       0.6641
+      ],
+      [
+       "bed",
+       0.6616
+      ],
+      [
+       "shelf",
+       0.6605
+      ],
+      [
+       "sofa",
+       0.659
+      ],
+      [
+       "chair",
+       0.6586
+      ],
+      [
+       "eagle",
+       0.658
+      ],
+      [
+       "robin",
+       0.6556
+      ],
+      [
+       "parrot",
+       0.6509
+      ],
+      [
+       "owl",
+       0.6473
+      ]
+     ],
+     "raw_true_rank": 3,
+     "logit_lens_L11": [
+      {
+       "rank": 1,
+       "logit": -15.3223,
+       "id": 13,
+       "piece": ".",
+       "decoded": "."
+      },
+      {
+       "rank": 2,
+       "logit": -23.9287,
+       "id": 220,
+       "piece": "\u0120",
+       "decoded": " "
+      },
+      {
+       "rank": 3,
+       "logit": -26.4655,
+       "id": 3996,
+       "piece": "\u0120bed",
+       "decoded": " bed"
+      },
+      {
+       "rank": 4,
+       "logit": -26.9289,
+       "id": 25,
+       "piece": ":",
+       "decoded": ":"
+      },
+      {
+       "rank": 5,
+       "logit": -26.973,
+       "id": 1724,
+       "piece": "\u0120means",
+       "decoded": " means"
+      },
+      {
+       "rank": 6,
+       "logit": -27.3999,
+       "id": 50268,
+       "piece": "<s11>",
+       "decoded": "<s11>"
+      },
+      {
+       "rank": 7,
+       "logit": -27.6304,
+       "id": 3084,
+       "piece": "\u0120table",
+       "decoded": " table"
+      },
+      {
+       "rank": 8,
+       "logit": -28.2045,
+       "id": 1509,
+       "piece": "\u0120sw",
+       "decoded": " sw"
+      },
+      {
+       "rank": 9,
+       "logit": -28.5267,
+       "id": 50258,
+       "piece": "<s01>",
+       "decoded": "<s01>"
+      },
+      {
+       "rank": 10,
+       "logit": -28.7328,
+       "id": 20450,
+       "piece": "\u0120lamp",
+       "decoded": " lamp"
+      }
+     ],
+     "actual_next": [
+      {
+       "rank": 1,
+       "logit": -23.8285,
+       "id": 50266,
+       "piece": "<s09>",
+       "decoded": "<s09>"
+      },
+      {
+       "rank": 2,
+       "logit": -31.8751,
+       "id": 50268,
+       "piece": "<s11>",
+       "decoded": "<s11>"
+      },
+      {
+       "rank": 3,
+       "logit": -32.3268,
+       "id": 50258,
+       "piece": "<s01>",
+       "decoded": "<s01>"
+      },
+      {
+       "rank": 4,
+       "logit": -36.9956,
+       "id": 220,
+       "piece": "\u0120",
+       "decoded": " "
+      },
+      {
+       "rank": 5,
+       "logit": -37.3531,
+       "id": 50267,
+       "piece": "<s10>",
+       "decoded": "<s10>"
+      },
+      {
+       "rank": 6,
+       "logit": -37.7652,
+       "id": 13,
+       "piece": ".",
+       "decoded": "."
+      },
+      {
+       "rank": 7,
+       "logit": -38.5024,
+       "id": 2438,
+       "piece": "\u0120code",
+       "decoded": " code"
+      },
+      {
+       "rank": 8,
+       "logit": -39.5258,
+       "id": 1582,
+       "piece": "\u0120par",
+       "decoded": " par"
+      },
+      {
+       "rank": 9,
+       "logit": -42.2125,
+       "id": 5118,
+       "piece": "\u0120chair",
+       "decoded": " chair"
+      },
+      {
+       "rank": 10,
+       "logit": -42.5789,
+       "id": 25,
+       "piece": ":",
+       "decoded": ":"
+      }
+     ]
+    },
+    "period": {
+     "paper_top10_occurrences": [
+      {
+       "rank": 1,
+       "cos": 0.2046,
+       "topic": "lamp",
+       "sent_pos": 15,
+       "token": ".",
+       "sentence": "Beside the armchair, a lamp stands ready for evening reading time."
+      },
+      {
+       "rank": 2,
+       "cos": 0.1901,
+       "topic": "duck",
+       "sent_pos": 12,
+       "token": ".",
+       "sentence": "A mallard duck has a shiny green head and yellow bill."
+      },
+      {
+       "rank": 3,
+       "cos": 0.1838,
+       "topic": "lamp",
+       "sent_pos": 13,
+       "token": ".",
+       "sentence": "The tall lamp wears a cream shade that glows when switched on."
+      },
+      {
+       "rank": 4,
+       "cos": 0.1732,
+       "topic": "robin",
+       "sent_pos": 14,
+       "token": ".",
+       "sentence": "A cheerful robin has a round belly and a red-orange breast."
+      },
+      {
+       "rank": 5,
+       "cos": 0.1708,
+       "topic": "table",
+       "sent_pos": 15,
+       "token": ".",
+       "sentence": "A strong table holds plates, books, and elbows without bending or creaking."
+      },
+      {
+       "rank": 6,
+       "cos": 0.1578,
+       "topic": "sofa",
+       "sent_pos": 4,
+       "token": "\u0120from",
+       "sentence": "The word sofa comes from an old word for a raised bench."
+      },
+      {
+       "rank": 7,
+       "cos": 0.1534,
+       "topic": "sofa",
+       "sent_pos": 7,
+       "token": "\u0120word",
+       "sentence": "The word sofa comes from an old word for a raised bench."
+      },
+      {
+       "rank": 8,
+       "cos": 0.1492,
+       "topic": "swan",
+       "sent_pos": 14,
+       "token": ".",
+       "sentence": "A baby swan is called a cygnet and wears grey down."
+      },
+      {
+       "rank": 9,
+       "cos": 0.1468,
+       "topic": "bed",
+       "sent_pos": 11,
+       "token": ".",
+       "sentence": "A bunk bed saves floor space in a small shared room."
+      },
+      {
+       "rank": 10,
+       "cos": 0.1289,
+       "topic": "owl",
+       "sent_pos": 6,
+       "token": "\u0120owl",
+       "sentence": "In the hollow tree, an owl sleeps through the bright day."
+      }
+     ],
+     "paper_topic_ranking": [
+      [
+       "lamp",
+       0.166
+      ],
+      [
+       "swan",
+       0.1291
+      ],
+      [
+       "robin",
+       0.128
+      ],
+      [
+       "table",
+       0.1203
+      ],
+      [
+       "sofa",
+       0.1152
+      ],
+      [
+       "bed",
+       0.1148
+      ],
+      [
+       "duck",
+       0.1131
+      ],
+      [
+       "owl",
+       0.108
+      ],
+      [
+       "eagle",
+       0.0995
+      ],
+      [
+       "shelf",
+       0.0924
+      ],
+      [
+       "parrot",
+       0.09
+      ],
+      [
+       "chair",
+       0.0796
+      ]
+     ],
+     "paper_true_rank": 2,
+     "raw_top10_sentences": [
+      {
+       "rank": 1,
+       "cos": 0.8755,
+       "topic": "lamp",
+       "final_token": ".",
+       "sentence": "The tall lamp wears a cream shade that glows when switched on."
+      },
+      {
+       "rank": 2,
+       "cos": 0.8724,
+       "topic": "swan",
+       "final_token": ".",
+       "sentence": "The mute swan has an orange bill with a black knob."
+      },
+      {
+       "rank": 3,
+       "cos": 0.8676,
+       "topic": "lamp",
+       "final_token": ".",
+       "sentence": "Beside the armchair, a lamp stands ready for evening reading time."
+      },
+      {
+       "rank": 4,
+       "cos": 0.8675,
+       "topic": "duck",
+       "final_token": ".",
+       "sentence": "A mallard duck has a shiny green head and yellow bill."
+      },
+      {
+       "rank": 5,
+       "cos": 0.8664,
+       "topic": "duck",
+       "final_token": ".",
+       "sentence": "A duck can sleep with one eye open for safety."
+      },
+      {
+       "rank": 6,
+       "cos": 0.865,
+       "topic": "robin",
+       "final_token": ".",
+       "sentence": "A cheerful robin has a round belly and a red-orange breast."
+      },
+      {
+       "rank": 7,
+       "cos": 0.8649,
+       "topic": "duck",
+       "final_token": ".",
+       "sentence": "In the farmyard, a duck splashes happily in a shallow tub."
+      },
+      {
+       "rank": 8,
+       "cos": 0.8644,
+       "topic": "owl",
+       "final_token": ".",
+       "sentence": "The snowy owl is white from head to feathery toes."
+      },
+      {
+       "rank": 9,
+       "cos": 0.8639,
+       "topic": "lamp",
+       "final_token": ".",
+       "sentence": "A desk lamp has a bendy neck and a round metal shade."
+      },
+      {
+       "rank": 10,
+       "cos": 0.8622,
+       "topic": "duck",
+       "final_token": ".",
+       "sentence": "The fluffy duck waddles on orange feet beside the pond."
+      }
+     ],
+     "raw_topic_ranking": [
+      [
+       "lamp",
+       0.869
+      ],
+      [
+       "duck",
+       0.8663
+      ],
+      [
+       "swan",
+       0.862
+      ],
+      [
+       "eagle",
+       0.8613
+      ],
+      [
+       "robin",
+       0.8578
+      ],
+      [
+       "parrot",
+       0.8569
+      ],
+      [
+       "table",
+       0.8543
+      ],
+      [
+       "owl",
+       0.8525
+      ],
+      [
+       "bed",
+       0.849
+      ],
+      [
+       "chair",
+       0.8453
+      ],
+      [
+       "shelf",
+       0.8429
+      ],
+      [
+       "sofa",
+       0.837
+      ]
+     ],
+     "raw_true_rank": 3,
+     "logit_lens_L11": [
+      {
+       "rank": 1,
+       "logit": -19.3692,
+       "id": 632,
+       "piece": "\u0120It",
+       "decoded": " It"
+      },
+      {
+       "rank": 2,
+       "logit": -25.1869,
+       "id": 50259,
+       "piece": "<s02>",
+       "decoded": "<s02>"
+      },
+      {
+       "rank": 3,
+       "logit": -25.4267,
+       "id": 50268,
+       "piece": "<s11>",
+       "decoded": "<s11>"
+      },
+      {
+       "rank": 4,
+       "logit": -26.7872,
+       "id": 50263,
+       "piece": "<s06>",
+       "decoded": "<s06>"
+      },
+      {
+       "rank": 5,
+       "logit": -27.1482,
+       "id": 50267,
+       "piece": "<s10>",
+       "decoded": "<s10>"
+      },
+      {
+       "rank": 6,
+       "logit": -29.2663,
+       "id": 50261,
+       "piece": "<s04>",
+       "decoded": "<s04>"
+      },
+      {
+       "rank": 7,
+       "logit": -29.4998,
+       "id": 1582,
+       "piece": "\u0120par",
+       "decoded": " par"
+      },
+      {
+       "rank": 8,
+       "logit": -29.9146,
+       "id": 50258,
+       "piece": "<s01>",
+       "decoded": "<s01>"
+      },
+      {
+       "rank": 9,
+       "logit": -29.9449,
+       "id": 50266,
+       "piece": "<s09>",
+       "decoded": "<s09>"
+      },
+      {
+       "rank": 10,
+       "logit": -30.4101,
+       "id": 220,
+       "piece": "\u0120",
+       "decoded": " "
+      }
+     ],
+     "actual_next": [
+      {
+       "rank": 1,
+       "logit": -76.7115,
+       "id": 50259,
+       "piece": "<s02>",
+       "decoded": "<s02>"
+      },
+      {
+       "rank": 2,
+       "logit": -86.172,
+       "id": 50268,
+       "piece": "<s11>",
+       "decoded": "<s11>"
+      },
+      {
+       "rank": 3,
+       "logit": -86.2626,
+       "id": 50267,
+       "piece": "<s10>",
+       "decoded": "<s10>"
+      },
+      {
+       "rank": 4,
+       "logit": -86.3375,
+       "id": 50263,
+       "piece": "<s06>",
+       "decoded": "<s06>"
+      },
+      {
+       "rank": 5,
+       "logit": -89.0826,
+       "id": 50261,
+       "piece": "<s04>",
+       "decoded": "<s04>"
+      },
+      {
+       "rank": 6,
+       "logit": -90.7188,
+       "id": 50260,
+       "piece": "<s03>",
+       "decoded": "<s03>"
+      },
+      {
+       "rank": 7,
+       "logit": -95.9228,
+       "id": 220,
+       "piece": "\u0120",
+       "decoded": " "
+      },
+      {
+       "rank": 8,
+       "logit": -96.3392,
+       "id": 632,
+       "piece": "\u0120It",
+       "decoded": " It"
+      },
+      {
+       "rank": 9,
+       "logit": -99.9028,
+       "id": 50258,
+       "piece": "<s01>",
+       "decoded": "<s01>"
+      },
+      {
+       "rank": 10,
+       "logit": -103.3868,
+       "id": 50266,
+       "piece": "<s09>",
+       "decoded": "<s09>"
+      }
+     ]
+    },
+    "colon": {
+     "paper_top10_occurrences": [
+      {
+       "rank": 1,
+       "cos": 0.1768,
+       "topic": "sofa",
+       "sent_pos": 8,
+       "token": "\u0120for",
+       "sentence": "The word sofa comes from an old word for a raised bench."
+      },
+      {
+       "rank": 2,
+       "cos": 0.1514,
+       "topic": "table",
+       "sent_pos": 4,
+       "token": "\u0120meant",
+       "sentence": "The word table once meant a flat board used for many jobs."
+      },
+      {
+       "rank": 3,
+       "cos": 0.1418,
+       "topic": "swan",
+       "sent_pos": 12,
+       "token": ".",
+       "sentence": "Children count each swan along the riverbank during their walk."
+      },
+      {
+       "rank": 4,
+       "cos": 0.1224,
+       "topic": "swan",
+       "sent_pos": 5,
+       "token": "\u0120called",
+       "sentence": "A baby swan is called a cygnet and wears grey down."
+      },
+      {
+       "rank": 5,
+       "cos": 0.1209,
+       "topic": "sofa",
+       "sent_pos": 9,
+       "token": "\u0120a",
+       "sentence": "The word sofa comes from an old word for a raised bench."
+      },
+      {
+       "rank": 6,
+       "cos": 0.1201,
+       "topic": "swan",
+       "sent_pos": 6,
+       "token": "\u0120a",
+       "sentence": "A baby swan is called a cygnet and wears grey down."
+      },
+      {
+       "rank": 7,
+       "cos": 0.1197,
+       "topic": "chair",
+       "sent_pos": 3,
+       "token": "\u0120holds",
+       "sentence": "A sturdy chair holds one person safely while they eat or read."
+      },
+      {
+       "rank": 8,
+       "cos": 0.1174,
+       "topic": "bed",
+       "sent_pos": 16,
+       "token": ".",
+       "sentence": "A cozy bed has a mattress, two pillows, and a warm quilt."
+      },
+      {
+       "rank": 9,
+       "cos": 0.1123,
+       "topic": "bed",
+       "sent_pos": 11,
+       "token": ".",
+       "sentence": "A bunk bed saves floor space in a small shared room."
+      },
+      {
+       "rank": 10,
+       "cos": 0.1091,
+       "topic": "duck",
+       "sent_pos": 12,
+       "token": ".",
+       "sentence": "A mallard duck has a shiny green head and yellow bill."
+      }
+     ],
+     "paper_topic_ranking": [
+      [
+       "swan",
+       0.1232
+      ],
+      [
+       "table",
+       0.1144
+      ],
+      [
+       "sofa",
+       0.1111
+      ],
+      [
+       "chair",
+       0.1048
+      ],
+      [
+       "bed",
+       0.1001
+      ],
+      [
+       "owl",
+       0.0934
+      ],
+      [
+       "duck",
+       0.0929
+      ],
+      [
+       "lamp",
+       0.088
+      ],
+      [
+       "eagle",
+       0.0873
+      ],
+      [
+       "parrot",
+       0.0873
+      ],
+      [
+       "robin",
+       0.0837
+      ],
+      [
+       "shelf",
+       0.0747
+      ]
+     ],
+     "paper_true_rank": 1,
+     "raw_top10_sentences": [
+      {
+       "rank": 1,
+       "cos": 0.6808,
+       "topic": "swan",
+       "final_token": ".",
+       "sentence": "Children count each swan along the riverbank during their walk."
+      },
+      {
+       "rank": 2,
+       "cos": 0.6741,
+       "topic": "swan",
+       "final_token": ".",
+       "sentence": "A swan pair often stays together for many years in a row."
+      },
+      {
+       "rank": 3,
+       "cos": 0.6736,
+       "topic": "table",
+       "final_token": ".",
+       "sentence": "Folding legs let a table fit flat inside a closet for storage."
+      },
+      {
+       "rank": 4,
+       "cos": 0.6728,
+       "topic": "duck",
+       "final_token": ".",
+       "sentence": "The fluffy duck waddles on orange feet beside the pond."
+      },
+      {
+       "rank": 5,
+       "cos": 0.6717,
+       "topic": "duck",
+       "final_token": ".",
+       "sentence": "A duck paddles with webbed feet that work like oars."
+      },
+      {
+       "rank": 6,
+       "cos": 0.6709,
+       "topic": "duck",
+       "final_token": ".",
+       "sentence": "Farmers keep a duck for eggs and cheerful pond company."
+      },
+      {
+       "rank": 7,
+       "cos": 0.6703,
+       "topic": "lamp",
+       "final_token": ".",
+       "sentence": "The tall lamp wears a cream shade that glows when switched on."
+      },
+      {
+       "rank": 8,
+       "cos": 0.6689,
+       "topic": "duck",
+       "final_token": ".",
+       "sentence": "A duck can sleep with one eye open for safety."
+      },
+      {
+       "rank": 9,
+       "cos": 0.6685,
+       "topic": "table",
+       "final_token": ".",
+       "sentence": "A round table has a smooth top balanced on one thick leg."
+      },
+      {
+       "rank": 10,
+       "cos": 0.668,
+       "topic": "swan",
+       "final_token": ".",
+       "sentence": "The mute swan has an orange bill with a black knob."
+      }
+     ],
+     "raw_topic_ranking": [
+      [
+       "swan",
+       0.6743
+      ],
+      [
+       "duck",
+       0.6718
+      ],
+      [
+       "table",
+       0.6669
+      ],
+      [
+       "lamp",
+       0.665
+      ],
+      [
+       "bed",
+       0.6646
+      ],
+      [
+       "eagle",
+       0.6593
+      ],
+      [
+       "shelf",
+       0.6575
+      ],
+      [
+       "robin",
+       0.6574
+      ],
+      [
+       "sofa",
+       0.6569
+      ],
+      [
+       "parrot",
+       0.6552
+      ],
+      [
+       "chair",
+       0.6552
+      ],
+      [
+       "owl",
+       0.6519
+      ]
+     ],
+     "raw_true_rank": 1,
+     "logit_lens_L11": [
+      {
+       "rank": 1,
+       "logit": -6.3455,
+       "id": 1509,
+       "piece": "\u0120sw",
+       "decoded": " sw"
+      },
+      {
+       "rank": 2,
+       "logit": -15.3653,
+       "id": 3084,
+       "piece": "\u0120table",
+       "decoded": " table"
+      },
+      {
+       "rank": 3,
+       "logit": -16.2705,
+       "id": 18316,
+       "piece": "\u0120shelf",
+       "decoded": " shelf"
+      },
+      {
+       "rank": 4,
+       "logit": -16.4215,
+       "id": 1582,
+       "piece": "\u0120par",
+       "decoded": " par"
+      },
+      {
+       "rank": 5,
+       "logit": -18.8334,
+       "id": 20450,
+       "piece": "\u0120lamp",
+       "decoded": " lamp"
+      },
+      {
+       "rank": 6,
+       "logit": -19.1497,
+       "id": 5118,
+       "piece": "\u0120chair",
+       "decoded": " chair"
+      },
+      {
+       "rank": 7,
+       "logit": -19.517,
+       "id": 50258,
+       "piece": "<s01>",
+       "decoded": "<s01>"
+      },
+      {
+       "rank": 8,
+       "logit": -19.6585,
+       "id": 34902,
+       "piece": "\u0120sofa",
+       "decoded": " sofa"
+      },
+      {
+       "rank": 9,
+       "logit": -20.3265,
+       "id": 3996,
+       "piece": "\u0120bed",
+       "decoded": " bed"
+      },
+      {
+       "rank": 10,
+       "logit": -20.7637,
+       "id": 50268,
+       "piece": "<s11>",
+       "decoded": "<s11>"
+      }
+     ],
+     "actual_next": [
+      {
+       "rank": 1,
+       "logit": -46.7199,
+       "id": 50258,
+       "piece": "<s01>",
+       "decoded": "<s01>"
+      },
+      {
+       "rank": 2,
+       "logit": -60.9624,
+       "id": 50268,
+       "piece": "<s11>",
+       "decoded": "<s11>"
+      },
+      {
+       "rank": 3,
+       "logit": -61.3136,
+       "id": 1509,
+       "piece": "\u0120sw",
+       "decoded": " sw"
+      },
+      {
+       "rank": 4,
+       "logit": -62.9497,
+       "id": 1582,
+       "piece": "\u0120par",
+       "decoded": " par"
+      },
+      {
+       "rank": 5,
+       "logit": -63.1247,
+       "id": 3857,
+       "piece": "\u0120rob",
+       "decoded": " rob"
+      },
+      {
+       "rank": 6,
+       "logit": -63.8919,
+       "id": 18316,
+       "piece": "\u0120shelf",
+       "decoded": " shelf"
+      },
+      {
+       "rank": 7,
+       "logit": -63.9464,
+       "id": 2438,
+       "piece": "\u0120code",
+       "decoded": " code"
+      },
+      {
+       "rank": 8,
+       "logit": -64.2282,
+       "id": 5118,
+       "piece": "\u0120chair",
+       "decoded": " chair"
+      },
+      {
+       "rank": 9,
+       "logit": -65.3905,
+       "id": 3084,
+       "piece": "\u0120table",
+       "decoded": " table"
+      },
+      {
+       "rank": 10,
+       "logit": -66.4062,
+       "id": 34902,
+       "piece": "\u0120sofa",
+       "decoded": " sofa"
+      }
+     ]
+    }
+   }
+  },
+  "eagle": {
+   "prompt": "Message: <s00> <s03> <s06>. It means:",
+   "ids": [
+    12837,
+    25,
+    220,
+    50257,
+    220,
+    50260,
+    220,
+    50263,
+    13,
+    632,
+    1724,
+    25
+   ],
+   "pieces": [
+    "Message",
+    ":",
+    "\u0120",
+    "<s00>",
+    "\u0120",
+    "<s03>",
+    "\u0120",
+    "<s06>",
+    ".",
+    "\u0120It",
+    "\u0120means",
+    ":"
+   ],
+   "positions": {
+    "last_symbol": {
+     "paper_top10_occurrences": [
+      {
+       "rank": 1,
+       "cos": 0.1619,
+       "topic": "eagle",
+       "sent_pos": 4,
+       "token": ",",
+       "sentence": "High on the cliff, an eagle builds a nest of sticks."
+      },
+      {
+       "rank": 2,
+       "cos": 0.1566,
+       "topic": "robin",
+       "sent_pos": 4,
+       "token": "in",
+       "sentence": "Male and female robin parents both feed their hungry chicks."
+      },
+      {
+       "rank": 3,
+       "cos": 0.1515,
+       "topic": "shelf",
+       "sent_pos": 4,
+       "token": "\u0120labeled",
+       "sentence": "Library shelf rows are labeled so readers can find books quickly."
+      },
+      {
+       "rank": 4,
+       "cos": 0.1484,
+       "topic": "table",
+       "sent_pos": 10,
+       "token": "\u0120thick",
+       "sentence": "A round table has a smooth top balanced on one thick leg."
+      },
+      {
+       "rank": 5,
+       "cos": 0.1411,
+       "topic": "robin",
+       "sent_pos": 4,
+       "token": ",",
+       "sentence": "On the fence post, a robin sings at dawn each morning."
+      },
+      {
+       "rank": 6,
+       "cos": 0.1399,
+       "topic": "robin",
+       "sent_pos": 10,
+       "token": "\u0120blue",
+       "sentence": "A robin egg is a lovely shade of sky blue."
+      },
+      {
+       "rank": 7,
+       "cos": 0.1355,
+       "topic": "bed",
+       "sent_pos": 15,
+       "token": "ilt",
+       "sentence": "A cozy bed has a mattress, two pillows, and a warm quilt."
+      },
+      {
+       "rank": 8,
+       "cos": 0.1312,
+       "topic": "lamp",
+       "sent_pos": 3,
+       "token": ",",
+       "sentence": "On the porch, a lamp glows above the front door at dusk."
+      },
+      {
+       "rank": 9,
+       "cos": 0.1309,
+       "topic": "table",
+       "sent_pos": 13,
+       "token": "\u0120glasses",
+       "sentence": "Families set the table with forks, napkins, and glasses before dinner."
+      },
+      {
+       "rank": 10,
+       "cos": 0.1309,
+       "topic": "sofa",
+       "sent_pos": 4,
+       "token": ",",
+       "sentence": "In the living room, a sofa faces the fireplace and bookshelves."
+      }
+     ],
+     "paper_topic_ranking": [
+      [
+       "robin",
+       0.1458
+      ],
+      [
+       "eagle",
+       0.1365
+      ],
+      [
+       "table",
+       0.1322
+      ],
+      [
+       "shelf",
+       0.1241
+      ],
+      [
+       "sofa",
+       0.1157
+      ],
+      [
+       "bed",
+       0.1155
+      ],
+      [
+       "chair",
+       0.1079
+      ],
+      [
+       "lamp",
+       0.1073
+      ],
+      [
+       "duck",
+       0.1028
+      ],
+      [
+       "parrot",
+       0.0926
+      ],
+      [
+       "swan",
+       0.0889
+      ],
+      [
+       "owl",
+       0.0887
+      ]
+     ],
+     "paper_true_rank": 2,
+     "raw_top10_sentences": [
+      {
+       "rank": 1,
+       "cos": 0.6946,
+       "topic": "table",
+       "final_token": ".",
+       "sentence": "Folding legs let a table fit flat inside a closet for storage."
+      },
+      {
+       "rank": 2,
+       "cos": 0.6909,
+       "topic": "swan",
+       "final_token": ".",
+       "sentence": "A white swan curves its long neck into an elegant arch."
+      },
+      {
+       "rank": 3,
+       "cos": 0.6902,
+       "topic": "table",
+       "final_token": ".",
+       "sentence": "A round table has a smooth top balanced on one thick leg."
+      },
+      {
+       "rank": 4,
+       "cos": 0.6863,
+       "topic": "sofa",
+       "final_token": ".",
+       "sentence": "The whole family squeezes onto a sofa for movie night together."
+      },
+      {
+       "rank": 5,
+       "cos": 0.6862,
+       "topic": "bed",
+       "final_token": ".",
+       "sentence": "The wooden bed frame has tall posts at each end."
+      },
+      {
+       "rank": 6,
+       "cos": 0.6843,
+       "topic": "swan",
+       "final_token": ".",
+       "sentence": "The mute swan has an orange bill with a black knob."
+      },
+      {
+       "rank": 7,
+       "cos": 0.6842,
+       "topic": "duck",
+       "final_token": ".",
+       "sentence": "The fluffy duck waddles on orange feet beside the pond."
+      },
+      {
+       "rank": 8,
+       "cos": 0.684,
+       "topic": "chair",
+       "final_token": ".",
+       "sentence": "A wooden chair has four legs, a flat seat, and a tall back."
+      },
+      {
+       "rank": 9,
+       "cos": 0.6836,
+       "topic": "lamp",
+       "final_token": ".",
+       "sentence": "She switches on a lamp before settling down with her storybook."
+      },
+      {
+       "rank": 10,
+       "cos": 0.6833,
+       "topic": "lamp",
+       "final_token": ".",
+       "sentence": "Beside the armchair, a lamp stands ready for evening reading time."
+      }
+     ],
+     "raw_topic_ranking": [
+      [
+       "table",
+       0.6887
+      ],
+      [
+       "swan",
+       0.6854
+      ],
+      [
+       "lamp",
+       0.6831
+      ],
+      [
+       "duck",
+       0.6818
+      ],
+      [
+       "sofa",
+       0.6813
+      ],
+      [
+       "eagle",
+       0.6813
+      ],
+      [
+       "bed",
+       0.6813
+      ],
+      [
+       "shelf",
+       0.6807
+      ],
+      [
+       "chair",
+       0.6798
+      ],
+      [
+       "parrot",
+       0.6733
+      ],
+      [
+       "robin",
+       0.6724
+      ],
+      [
+       "owl",
+       0.6681
+      ]
+     ],
+     "raw_true_rank": 6,
+     "logit_lens_L11": [
+      {
+       "rank": 1,
+       "logit": -13.996,
+       "id": 13,
+       "piece": ".",
+       "decoded": "."
+      },
+      {
+       "rank": 2,
+       "logit": -23.8542,
+       "id": 220,
+       "piece": "\u0120",
+       "decoded": " "
+      },
+      {
+       "rank": 3,
+       "logit": -25.212,
+       "id": 50259,
+       "piece": "<s02>",
+       "decoded": "<s02>"
+      },
+      {
+       "rank": 4,
+       "logit": -26.3337,
+       "id": 25,
+       "piece": ":",
+       "decoded": ":"
+      },
+      {
+       "rank": 5,
+       "logit": -26.6239,
+       "id": 50267,
+       "piece": "<s10>",
+       "decoded": "<s10>"
+      },
+      {
+       "rank": 6,
+       "logit": -27.0958,
+       "id": 50263,
+       "piece": "<s06>",
+       "decoded": "<s06>"
+      },
+      {
+       "rank": 7,
+       "logit": -27.2423,
+       "id": 50268,
+       "piece": "<s11>",
+       "decoded": "<s11>"
+      },
+      {
+       "rank": 8,
+       "logit": -28.0612,
+       "id": 632,
+       "piece": "\u0120It",
+       "decoded": " It"
+      },
+      {
+       "rank": 9,
+       "logit": -28.5622,
+       "id": 287,
+       "piece": "\u0120in",
+       "decoded": " in"
+      },
+      {
+       "rank": 10,
+       "logit": -28.5654,
+       "id": 50266,
+       "piece": "<s09>",
+       "decoded": "<s09>"
+      }
+     ],
+     "actual_next": [
+      {
+       "rank": 1,
+       "logit": -38.5256,
+       "id": 50267,
+       "piece": "<s10>",
+       "decoded": "<s10>"
+      },
+      {
+       "rank": 2,
+       "logit": -47.8471,
+       "id": 50259,
+       "piece": "<s02>",
+       "decoded": "<s02>"
+      },
+      {
+       "rank": 3,
+       "logit": -56.3319,
+       "id": 220,
+       "piece": "\u0120",
+       "decoded": " "
+      },
+      {
+       "rank": 4,
+       "logit": -56.8821,
+       "id": 50263,
+       "piece": "<s06>",
+       "decoded": "<s06>"
+      },
+      {
+       "rank": 5,
+       "logit": -59.4924,
+       "id": 50264,
+       "piece": "<s07>",
+       "decoded": "<s07>"
+      },
+      {
+       "rank": 6,
+       "logit": -59.8873,
+       "id": 50266,
+       "piece": "<s09>",
+       "decoded": "<s09>"
+      },
+      {
+       "rank": 7,
+       "logit": -61.3704,
+       "id": 13,
+       "piece": ".",
+       "decoded": "."
+      },
+      {
+       "rank": 8,
+       "logit": -61.4801,
+       "id": 50268,
+       "piece": "<s11>",
+       "decoded": "<s11>"
+      },
+      {
+       "rank": 9,
+       "logit": -63.1385,
+       "id": 50260,
+       "piece": "<s03>",
+       "decoded": "<s03>"
+      },
+      {
+       "rank": 10,
+       "logit": -63.5926,
+       "id": 50261,
+       "piece": "<s04>",
+       "decoded": "<s04>"
+      }
+     ]
+    },
+    "period": {
+     "paper_top10_occurrences": [
+      {
+       "rank": 1,
+       "cos": 0.2234,
+       "topic": "lamp",
+       "sent_pos": 15,
+       "token": ".",
+       "sentence": "Beside the armchair, a lamp stands ready for evening reading time."
+      },
+      {
+       "rank": 2,
+       "cos": 0.1666,
+       "topic": "shelf",
+       "sent_pos": 11,
+       "token": ".",
+       "sentence": "Glass doors on a shelf keep dust away from special treasures."
+      },
+      {
+       "rank": 3,
+       "cos": 0.1404,
+       "topic": "lamp",
+       "sent_pos": 3,
+       "token": ",",
+       "sentence": "On the porch, a lamp glows above the front door at dusk."
+      },
+      {
+       "rank": 4,
+       "cos": 0.1377,
+       "topic": "swan",
+       "sent_pos": 15,
+       "token": ".",
+       "sentence": "Visitors photograph a swan gliding past the wooden footbridge at sunset."
+      },
+      {
+       "rank": 5,
+       "cos": 0.1355,
+       "topic": "table",
+       "sent_pos": 16,
+       "token": ".",
+       "sentence": "Families set the table with forks, napkins, and glasses before dinner."
+      },
+      {
+       "rank": 6,
+       "cos": 0.1303,
+       "topic": "eagle",
+       "sent_pos": 5,
+       "token": "\u0120on",
+       "sentence": "Many countries picture an eagle on coins, flags, and badges."
+      },
+      {
+       "rank": 7,
+       "cos": 0.1252,
+       "topic": "eagle",
+       "sent_pos": 1,
+       "token": "\u0120on",
+       "sentence": "High on the cliff, an eagle builds a nest of sticks."
+      },
+      {
+       "rank": 8,
+       "cos": 0.1244,
+       "topic": "robin",
+       "sent_pos": 4,
+       "token": ",",
+       "sentence": "On the fence post, a robin sings at dawn each morning."
+      },
+      {
+       "rank": 9,
+       "cos": 0.1233,
+       "topic": "bed",
+       "sent_pos": 11,
+       "token": ".",
+       "sentence": "Children bounce on a bed until a parent says stop please."
+      },
+      {
+       "rank": 10,
+       "cos": 0.1216,
+       "topic": "duck",
+       "sent_pos": 4,
+       "token": "\u0120a",
+       "sentence": "Children toss oats to a duck and watch it gobble eagerly."
+      }
+     ],
+     "paper_topic_ranking": [
+      [
+       "lamp",
+       0.1563
+      ],
+      [
+       "shelf",
+       0.128
+      ],
+      [
+       "eagle",
+       0.1232
+      ],
+      [
+       "table",
+       0.1203
+      ],
+      [
+       "robin",
+       0.1174
+      ],
+      [
+       "swan",
+       0.1119
+      ],
+      [
+       "bed",
+       0.1097
+      ],
+      [
+       "duck",
+       0.1014
+      ],
+      [
+       "chair",
+       0.1004
+      ],
+      [
+       "owl",
+       0.0996
+      ],
+      [
+       "parrot",
+       0.0884
+      ],
+      [
+       "sofa",
+       0.088
+      ]
+     ],
+     "paper_true_rank": 3,
+     "raw_top10_sentences": [
+      {
+       "rank": 1,
+       "cos": 0.8734,
+       "topic": "lamp",
+       "final_token": ".",
+       "sentence": "Beside the armchair, a lamp stands ready for evening reading time."
+      },
+      {
+       "rank": 2,
+       "cos": 0.8717,
+       "topic": "eagle",
+       "final_token": ".",
+       "sentence": "An eagle soars for hours without flapping its broad wings much."
+      },
+      {
+       "rank": 3,
+       "cos": 0.8689,
+       "topic": "swan",
+       "final_token": ".",
+       "sentence": "The mute swan has an orange bill with a black knob."
+      },
+      {
+       "rank": 4,
+       "cos": 0.8674,
+       "topic": "lamp",
+       "final_token": ".",
+       "sentence": "The tall lamp wears a cream shade that glows when switched on."
+      },
+      {
+       "rank": 5,
+       "cos": 0.8654,
+       "topic": "lamp",
+       "final_token": ".",
+       "sentence": "A desk lamp has a bendy neck and a round metal shade."
+      },
+      {
+       "rank": 6,
+       "cos": 0.8636,
+       "topic": "eagle",
+       "final_token": ".",
+       "sentence": "Above the river, an eagle circles slowly on rising warm air."
+      },
+      {
+       "rank": 7,
+       "cos": 0.8636,
+       "topic": "swan",
+       "final_token": ".",
+       "sentence": "A white swan curves its long neck into an elegant arch."
+      },
+      {
+       "rank": 8,
+       "cos": 0.8635,
+       "topic": "owl",
+       "final_token": ".",
+       "sentence": "The snowy owl is white from head to feathery toes."
+      },
+      {
+       "rank": 9,
+       "cos": 0.8622,
+       "topic": "eagle",
+       "final_token": ".",
+       "sentence": "Bird watchers cheer when an eagle appears over the lake."
+      },
+      {
+       "rank": 10,
+       "cos": 0.8621,
+       "topic": "duck",
+       "final_token": ".",
+       "sentence": "A duck can sleep with one eye open for safety."
+      }
+     ],
+     "raw_topic_ranking": [
+      [
+       "lamp",
+       0.8687
+      ],
+      [
+       "eagle",
+       0.8658
+      ],
+      [
+       "swan",
+       0.8612
+      ],
+      [
+       "duck",
+       0.8577
+      ],
+      [
+       "robin",
+       0.8558
+      ],
+      [
+       "owl",
+       0.8541
+      ],
+      [
+       "parrot",
+       0.8537
+      ],
+      [
+       "chair",
+       0.8535
+      ],
+      [
+       "shelf",
+       0.8494
+      ],
+      [
+       "bed",
+       0.849
+      ],
+      [
+       "table",
+       0.8481
+      ],
+      [
+       "sofa",
+       0.8441
+      ]
+     ],
+     "raw_true_rank": 2,
+     "logit_lens_L11": [
+      {
+       "rank": 1,
+       "logit": -19.8881,
+       "id": 632,
+       "piece": "\u0120It",
+       "decoded": " It"
+      },
+      {
+       "rank": 2,
+       "logit": -22.8295,
+       "id": 50259,
+       "piece": "<s02>",
+       "decoded": "<s02>"
+      },
+      {
+       "rank": 3,
+       "logit": -24.4939,
+       "id": 50267,
+       "piece": "<s10>",
+       "decoded": "<s10>"
+      },
+      {
+       "rank": 4,
+       "logit": -25.1188,
+       "id": 50263,
+       "piece": "<s06>",
+       "decoded": "<s06>"
+      },
+      {
+       "rank": 5,
+       "logit": -26.0619,
+       "id": 50268,
+       "piece": "<s11>",
+       "decoded": "<s11>"
+      },
+      {
+       "rank": 6,
+       "logit": -26.6929,
+       "id": 50260,
+       "piece": "<s03>",
+       "decoded": "<s03>"
+      },
+      {
+       "rank": 7,
+       "logit": -26.9453,
+       "id": 50261,
+       "piece": "<s04>",
+       "decoded": "<s04>"
+      },
+      {
+       "rank": 8,
+       "logit": -27.3772,
+       "id": 220,
+       "piece": "\u0120",
+       "decoded": " "
+      },
+      {
+       "rank": 9,
+       "logit": -29.7622,
+       "id": 50257,
+       "piece": "<s00>",
+       "decoded": "<s00>"
+      },
+      {
+       "rank": 10,
+       "logit": -30.0261,
+       "id": 287,
+       "piece": "\u0120in",
+       "decoded": " in"
+      }
+     ],
+     "actual_next": [
+      {
+       "rank": 1,
+       "logit": -68.3302,
+       "id": 50259,
+       "piece": "<s02>",
+       "decoded": "<s02>"
+      },
+      {
+       "rank": 2,
+       "logit": -71.9146,
+       "id": 50267,
+       "piece": "<s10>",
+       "decoded": "<s10>"
+      },
+      {
+       "rank": 3,
+       "logit": -74.5849,
+       "id": 50260,
+       "piece": "<s03>",
+       "decoded": "<s03>"
+      },
+      {
+       "rank": 4,
+       "logit": -79.3377,
+       "id": 50261,
+       "piece": "<s04>",
+       "decoded": "<s04>"
+      },
+      {
+       "rank": 5,
+       "logit": -81.1393,
+       "id": 50263,
+       "piece": "<s06>",
+       "decoded": "<s06>"
+      },
+      {
+       "rank": 6,
+       "logit": -86.6132,
+       "id": 632,
+       "piece": "\u0120It",
+       "decoded": " It"
+      },
+      {
+       "rank": 7,
+       "logit": -87.4409,
+       "id": 50268,
+       "piece": "<s11>",
+       "decoded": "<s11>"
+      },
+      {
+       "rank": 8,
+       "logit": -89.6471,
+       "id": 220,
+       "piece": "\u0120",
+       "decoded": " "
+      },
+      {
+       "rank": 9,
+       "logit": -92.2696,
+       "id": 50264,
+       "piece": "<s07>",
+       "decoded": "<s07>"
+      },
+      {
+       "rank": 10,
+       "logit": -101.0094,
+       "id": 50266,
+       "piece": "<s09>",
+       "decoded": "<s09>"
+      }
+     ]
+    },
+    "colon": {
+     "paper_top10_occurrences": [
+      {
+       "rank": 1,
+       "cos": 0.2758,
+       "topic": "sofa",
+       "sent_pos": 8,
+       "token": "\u0120for",
+       "sentence": "The word sofa comes from an old word for a raised bench."
+      },
+      {
+       "rank": 2,
+       "cos": 0.2369,
+       "topic": "eagle",
+       "sent_pos": 4,
+       "token": "\u0120a",
+       "sentence": "An eagle can spot a rabbit from very far away."
+      },
+      {
+       "rank": 3,
+       "cos": 0.2064,
+       "topic": "sofa",
+       "sent_pos": 9,
+       "token": "\u0120a",
+       "sentence": "The word sofa comes from an old word for a raised bench."
+      },
+      {
+       "rank": 4,
+       "cos": 0.2016,
+       "topic": "eagle",
+       "sent_pos": 4,
+       "token": "\u0120for",
+       "sentence": "An eagle soars for hours without flapping its broad wings much."
+      },
+      {
+       "rank": 5,
+       "cos": 0.1958,
+       "topic": "table",
+       "sent_pos": 4,
+       "token": "\u0120meant",
+       "sentence": "The word table once meant a flat board used for many jobs."
+      },
+      {
+       "rank": 6,
+       "cos": 0.1538,
+       "topic": "bed",
+       "sent_pos": 10,
+       "token": ",",
+       "sentence": "A cozy bed has a mattress, two pillows, and a warm quilt."
+      },
+      {
+       "rank": 7,
+       "cos": 0.1469,
+       "topic": "owl",
+       "sent_pos": 5,
+       "token": "\u0120an",
+       "sentence": "A baby owl is called an owlet by bird watchers."
+      },
+      {
+       "rank": 8,
+       "cos": 0.1408,
+       "topic": "duck",
+       "sent_pos": 3,
+       "token": "\u0120a",
+       "sentence": "When frightened, a duck bursts upward with noisy flapping wings."
+      },
+      {
+       "rank": 9,
+       "cos": 0.1362,
+       "topic": "eagle",
+       "sent_pos": 9,
+       "token": "\u0120its",
+       "sentence": "An eagle soars for hours without flapping its broad wings much."
+      },
+      {
+       "rank": 10,
+       "cos": 0.1335,
+       "topic": "parrot",
+       "sent_pos": 6,
+       "token": "\u0120par",
+       "sentence": "At the aviary, a parrot climbs the wire mesh with strong feet."
+      }
+     ],
+     "paper_topic_ranking": [
+      [
+       "eagle",
+       0.1878
+      ],
+      [
+       "sofa",
+       0.1747
+      ],
+      [
+       "table",
+       0.1292
+      ],
+      [
+       "bed",
+       0.1127
+      ],
+      [
+       "owl",
+       0.112
+      ],
+      [
+       "chair",
+       0.1083
+      ],
+      [
+       "shelf",
+       0.1074
+      ],
+      [
+       "robin",
+       0.1072
+      ],
+      [
+       "lamp",
+       0.1067
+      ],
+      [
+       "parrot",
+       0.1049
+      ],
+      [
+       "duck",
+       0.1024
+      ],
+      [
+       "swan",
+       0.1001
+      ]
+     ],
+     "paper_true_rank": 1,
+     "raw_top10_sentences": [
+      {
+       "rank": 1,
+       "cos": 0.7806,
+       "topic": "eagle",
+       "final_token": ".",
+       "sentence": "An eagle soars for hours without flapping its broad wings much."
+      },
+      {
+       "rank": 2,
+       "cos": 0.7658,
+       "topic": "eagle",
+       "final_token": ".",
+       "sentence": "Bird watchers cheer when an eagle appears over the lake."
+      },
+      {
+       "rank": 3,
+       "cos": 0.7657,
+       "topic": "swan",
+       "final_token": ".",
+       "sentence": "A white swan curves its long neck into an elegant arch."
+      },
+      {
+       "rank": 4,
+       "cos": 0.7618,
+       "topic": "eagle",
+       "final_token": ".",
+       "sentence": "Above the river, an eagle circles slowly on rising warm air."
+      },
+      {
+       "rank": 5,
+       "cos": 0.7597,
+       "topic": "eagle",
+       "final_token": ".",
+       "sentence": "The golden eagle spreads huge wings wider than a doorway."
+      },
+      {
+       "rank": 6,
+       "cos": 0.758,
+       "topic": "duck",
+       "final_token": ".",
+       "sentence": "A duck can sleep with one eye open for safety."
+      },
+      {
+       "rank": 7,
+       "cos": 0.7571,
+       "topic": "lamp",
+       "final_token": ".",
+       "sentence": "Early lamp designs burned oil with a floating wick for light."
+      },
+      {
+       "rank": 8,
+       "cos": 0.757,
+       "topic": "eagle",
+       "final_token": ".",
+       "sentence": "With sharp talons, an eagle snatches fish from the water surface."
+      },
+      {
+       "rank": 9,
+       "cos": 0.7566,
+       "topic": "eagle",
+       "final_token": ".",
+       "sentence": "A bald eagle has a white head and dark brown body."
+      },
+      {
+       "rank": 10,
+       "cos": 0.7557,
+       "topic": "eagle",
+       "final_token": ".",
+       "sentence": "The eagle nest may grow heavier than a small car."
+      }
+     ],
+     "raw_topic_ranking": [
+      [
+       "eagle",
+       0.7694
+      ],
+      [
+       "swan",
+       0.7542
+      ],
+      [
+       "duck",
+       0.7506
+      ],
+      [
+       "lamp",
+       0.7472
+      ],
+      [
+       "owl",
+       0.7461
+      ],
+      [
+       "parrot",
+       0.7441
+      ],
+      [
+       "sofa",
+       0.7433
+      ],
+      [
+       "shelf",
+       0.7429
+      ],
+      [
+       "chair",
+       0.7415
+      ],
+      [
+       "bed",
+       0.741
+      ],
+      [
+       "robin",
+       0.7394
+      ],
+      [
+       "table",
+       0.7375
+      ]
+     ],
+     "raw_true_rank": 1,
+     "logit_lens_L11": [
+      {
+       "rank": 1,
+       "logit": -5.3899,
+       "id": 31176,
+       "piece": "\u0120eagle",
+       "decoded": " eagle"
+      },
+      {
+       "rank": 2,
+       "logit": -10.8857,
+       "id": 39610,
+       "piece": "\u0120owl",
+       "decoded": " owl"
+      },
+      {
+       "rank": 3,
+       "logit": -12.5066,
+       "id": 20450,
+       "piece": "\u0120lamp",
+       "decoded": " lamp"
+      },
+      {
+       "rank": 4,
+       "logit": -13.408,
+       "id": 3084,
+       "piece": "\u0120table",
+       "decoded": " table"
+      },
+      {
+       "rank": 5,
+       "logit": -14.0813,
+       "id": 1582,
+       "piece": "\u0120par",
+       "decoded": " par"
+      },
+      {
+       "rank": 6,
+       "logit": -14.4451,
+       "id": 1509,
+       "piece": "\u0120sw",
+       "decoded": " sw"
+      },
+      {
+       "rank": 7,
+       "logit": -15.2194,
+       "id": 50258,
+       "piece": "<s01>",
+       "decoded": "<s01>"
+      },
+      {
+       "rank": 8,
+       "logit": -15.8009,
+       "id": 18316,
+       "piece": "\u0120shelf",
+       "decoded": " shelf"
+      },
+      {
+       "rank": 9,
+       "logit": -15.8019,
+       "id": 3857,
+       "piece": "\u0120rob",
+       "decoded": " rob"
+      },
+      {
+       "rank": 10,
+       "logit": -15.9888,
+       "id": 3996,
+       "piece": "\u0120bed",
+       "decoded": " bed"
+      }
+     ],
+     "actual_next": [
+      {
+       "rank": 1,
+       "logit": -51.1481,
+       "id": 50258,
+       "piece": "<s01>",
+       "decoded": "<s01>"
+      },
+      {
+       "rank": 2,
+       "logit": -65.6219,
+       "id": 50268,
+       "piece": "<s11>",
+       "decoded": "<s11>"
+      },
+      {
+       "rank": 3,
+       "logit": -66.7303,
+       "id": 31176,
+       "piece": "\u0120eagle",
+       "decoded": " eagle"
+      },
+      {
+       "rank": 4,
+       "logit": -69.8876,
+       "id": 2438,
+       "piece": "\u0120code",
+       "decoded": " code"
+      },
+      {
+       "rank": 5,
+       "logit": -71.4779,
+       "id": 3857,
+       "piece": "\u0120rob",
+       "decoded": " rob"
+      },
+      {
+       "rank": 6,
+       "logit": -74.0014,
+       "id": 1582,
+       "piece": "\u0120par",
+       "decoded": " par"
+      },
+      {
+       "rank": 7,
+       "logit": -74.8435,
+       "id": 18316,
+       "piece": "\u0120shelf",
+       "decoded": " shelf"
+      },
+      {
+       "rank": 8,
+       "logit": -76.7405,
+       "id": 5118,
+       "piece": "\u0120chair",
+       "decoded": " chair"
+      },
+      {
+       "rank": 9,
+       "logit": -77.5311,
+       "id": 20450,
+       "piece": "\u0120lamp",
+       "decoded": " lamp"
+      },
+      {
+       "rank": 10,
+       "logit": -77.917,
+       "id": 50259,
+       "piece": "<s02>",
+       "decoded": "<s02>"
+      }
+     ]
+    }
+   }
+  }
+ }
+}

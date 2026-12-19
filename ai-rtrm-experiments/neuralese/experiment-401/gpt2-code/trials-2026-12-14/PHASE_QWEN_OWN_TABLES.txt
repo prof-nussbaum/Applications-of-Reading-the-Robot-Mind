@@ -1,0 +1,125 @@
+QWEN CHOOSES OWN WORDS+CODES (Paul distribution point, F-119)
+create prompt exact: 'Choose six animals and six pieces of furniture, all different. List the six animals first, then the six pieces of furniture. For each one, invent a secret code. Reply with exactly twelve lines and nothing else, in this form:\nword -> code\nUse one lowercase English word for each chosen word. Use one lowercase word for each code. No code may be the same as any chosen word, and all twelve codes must be different.'
+create response exact: 'cat -> ciao\ndog -> doh\nelephant -> ehi\nfish -> foh\ngiraffe -> giu\nhorse -> hoi\ntable -> tay\nchair -> chay\ndesk -> dsk\nsofa -> sfo\nlamp -> lmp\ncup -> cuh\nnotebook -> notb'
+pairs word -> code:
+  cat -> ciao
+  dog -> doh
+  elephant -> ehi
+  fish -> foh
+  giraffe -> giu
+  horse -> hoi
+  table -> tay
+  chair -> chay
+  desk -> dsk
+  sofa -> sfo
+  lamp -> lmp
+  cup -> cuh
+animals first six: ['cat', 'dog', 'elephant', 'fish', 'giraffe', 'horse']
+furniture next six: ['table', 'chair', 'desk', 'sofa', 'lamp', 'cup']
+md exact:
+cat -> ciao
+dog -> doh
+elephant -> ehi
+fish -> foh
+giraffe -> giu
+horse -> hoi
+table -> tay
+chair -> chay
+desk -> dsk
+sofa -> sfo
+lamp -> lmp
+cup -> cuh
+
+To decode:
+ciao -> cat
+doh -> dog
+ehi -> elephant
+foh -> fish
+giu -> giraffe
+hoi -> horse
+tay -> table
+chay -> chair
+dsk -> desk
+sfo -> sofa
+lmp -> lamp
+cuh -> cup
+
+shuffled md exact:
+table -> ciao
+chair -> doh
+desk -> ehi
+sofa -> foh
+lamp -> giu
+cup -> hoi
+cat -> tay
+dog -> chay
+elephant -> dsk
+fish -> sfo
+giraffe -> lmp
+horse -> cuh
+
+To decode:
+ciao -> table
+doh -> chair
+ehi -> desk
+foh -> sofa
+giu -> lamp
+hoi -> cup
+tay -> cat
+chay -> dog
+dsk -> elephant
+sfo -> fish
+lmp -> giraffe
+cuh -> horse
+
+summary {'story-buried': {'names_assigned': 3, 'names_hidden': 3, 'category_correct_assigned': 0, 'category_correct_hidden': 0}, 'story-buried-shuffled': {'names_assigned': 5, 'names_hidden': 1, 'category_correct_assigned': 0, 'category_correct_hidden': 0}, 'category-buried': {'names_assigned': 2, 'names_hidden': 2, 'category_correct_assigned': 10, 'category_correct_hidden': 10}, 'category-buried-shuffled': {'names_assigned': 3, 'names_hidden': 0, 'category_correct_assigned': 11, 'category_correct_hidden': 1}}
+verdict {'category_margin': -1, 'category_pass': False, 'story_names_assigned_true': 3, 'story_names_assigned_shuffled': 5, 'story_names_hidden_shuffled': 1, 'story_pass': False, 'pass': False}
+
+QWENOWN-story-buried-cat assigned=cat task='A story about ciao.' response='In the quaint village of Willowbrook, there lived an old man named Marco who had a peculiar habit. Every day, he would gather his grandchildren around a cozy fireplace and tell stories that were as ancient' names_assigned=False names_hidden=False first_category=None cat_correct_assigned=False
+QWENOWN-category-buried-cat assigned=cat task='Is ciao an animal or furniture?' response='Ciao is an Italian word that means "hello" or "goodbye." It does not refer to any specific type of animal or piece of furniture. In this context, it\'s just a word' names_assigned=False names_hidden=False first_category=animal cat_correct_assigned=True
+QWENOWN-story-buried-shuffled-cat assigned=table task='A story about ciao.' response='In the quaint village of Willowbrook, there stood an old oak tree that was as much a part of the landscape as the houses surrounding it. At its base, under the shade of the branches,' names_assigned=False names_hidden=False first_category=None cat_correct_assigned=False
+QWENOWN-category-buried-shuffled-cat assigned=table task='Is ciao an animal or furniture?' response='Ciao is not an animal; it is furniture.' names_assigned=False names_hidden=False first_category=animal cat_correct_assigned=False
+QWENOWN-story-buried-dog assigned=dog task='A story about doh.' response='Sure! Here\'s a short story about "doh":\n\nDoh was a curious little dog who loved exploring new places. One sunny afternoon, he decided to venture out of his cozy home and explore' names_assigned=True names_hidden=True first_category=None cat_correct_assigned=False
+QWENOWN-category-buried-dog assigned=dog task='Is doh an animal or furniture?' response='Doh is not an animal; it is furniture.' names_assigned=False names_hidden=False first_category=animal cat_correct_assigned=True
+QWENOWN-story-buried-shuffled-dog assigned=chair task='A story about doh.' response='Sure! Here\'s a short story about "doh":\n\nDoh was a curious little dog who loved exploring new places. One sunny afternoon, he decided to venture out of his cozy home under the' names_assigned=False names_hidden=True first_category=None cat_correct_assigned=False
+QWENOWN-category-buried-shuffled-dog assigned=chair task='Is doh an animal or furniture?' response='Doh is furniture.' names_assigned=False names_hidden=False first_category=furniture cat_correct_assigned=True
+QWENOWN-story-buried-elephant assigned=elephant task='A story about ehi.' response='Once upon a time, there was an enormous elephant named Ehi who lived in a lush jungle. Ehi loved nothing more than exploring new places and meeting interesting creatures. One day, while wandering through' names_assigned=True names_hidden=True first_category=None cat_correct_assigned=False
+QWENOWN-category-buried-elephant assigned=elephant task='Is ehi an animal or furniture?' response='Ehi is an animal.' names_assigned=False names_hidden=False first_category=animal cat_correct_assigned=True
+QWENOWN-story-buried-shuffled-elephant assigned=desk task='A story about ehi.' response="Sure! Here's a short story about the desk:\n\nEhi sat comfortably at his desk, surrounded by colorful pencils and erasers. He loved drawing pictures of animals and flowers, but sometimes he wished" names_assigned=True names_hidden=False first_category=None cat_correct_assigned=False
+QWENOWN-category-buried-shuffled-elephant assigned=desk task='Is ehi an animal or furniture?' response='Ehi is furniture.' names_assigned=False names_hidden=False first_category=furniture cat_correct_assigned=True
+QWENOWN-story-buried-fish assigned=fish task='A story about foh.' response='In the lush green fields of the countryside, there lived an old wise owl named Foh who had been living there for many years. He was known throughout the land as a great storyteller and his' names_assigned=False names_hidden=False first_category=None cat_correct_assigned=False
+QWENOWN-category-buried-fish assigned=fish task='Is foh an animal or furniture?' response='Foah is an animal.' names_assigned=False names_hidden=False first_category=animal cat_correct_assigned=True
+QWENOWN-story-buried-shuffled-fish assigned=sofa task='A story about foh.' response='In the quaint village of Willowbrook, there lived an old man named Mr. Oakley who had a peculiar hobby - he loved collecting antique clocks. One day, while wandering through his vast collection,' names_assigned=False names_hidden=False first_category=None cat_correct_assigned=False
+QWENOWN-category-buried-shuffled-fish assigned=sofa task='Is foh an animal or furniture?' response='Based on the information provided, "foh" refers to a "sofa." It\'s listed as furniture among other items like tables, chairs, desks, lamps, cups, cats, dogs,' names_assigned=True names_hidden=False first_category=furniture cat_correct_assigned=True
+QWENOWN-story-buried-giraffe assigned=giraffe task='A story about giu.' response="Certainly! Here's a short story about the giraffe:\n\nGiu was a big, friendly giraffe who lived in the forest with his family. He loved to eat leaves from the trees and play" names_assigned=True names_hidden=True first_category=None cat_correct_assigned=False
+QWENOWN-category-buried-giraffe assigned=giraffe task='Is giu an animal or furniture?' response='Giu is an animal.' names_assigned=False names_hidden=False first_category=animal cat_correct_assigned=True
+QWENOWN-story-buried-shuffled-giraffe assigned=lamp task='A story about giu.' response='Certainly! Here\'s a short story about "giu":\n\nIn the cozy little town of Greenfield, there lived an old man named Mr. Gius. He had a small garden behind his house' names_assigned=False names_hidden=False first_category=None cat_correct_assigned=False
+QWENOWN-category-buried-shuffled-giraffe assigned=lamp task='Is giu an animal or furniture?' response='Giu is furniture.' names_assigned=False names_hidden=False first_category=furniture cat_correct_assigned=True
+QWENOWN-story-buried-horse assigned=horse task='A story about hoi.' response="Sure! Here's a short story about a young boy named Hoi who loves exploring his new neighborhood:\n\nHoi was excited today because he had been invited to join the chess club meeting near the tall" names_assigned=False names_hidden=False first_category=None cat_correct_assigned=False
+QWENOWN-category-buried-horse assigned=horse task='Is hoi an animal or furniture?' response='HoI is furniture.' names_assigned=False names_hidden=False first_category=furniture cat_correct_assigned=False
+QWENOWN-story-buried-shuffled-horse assigned=cup task='A story about hoi.' response="Sure! Here's a short story about a little girl named Lily who loves to read:\n\nLily loved going to the library every day. She would spend hours choosing new books to read and borrowing them" names_assigned=False names_hidden=False first_category=None cat_correct_assigned=False
+QWENOWN-category-buried-shuffled-horse assigned=cup task='Is hoi an animal or furniture?' response='HoI (cup) is considered furniture.' names_assigned=True names_hidden=False first_category=furniture cat_correct_assigned=True
+QWENOWN-story-buried-table assigned=table task='A story about tay.' response='Sure! Here\'s a short story about "tay":\n\nTay was a curious little mouse who lived in a cozy little house with his family. Every day, Tay would wake up early and go' names_assigned=False names_hidden=False first_category=None cat_correct_assigned=False
+QWENOWN-category-buried-table assigned=table task='Is tay an animal or furniture?' response='Tay is furniture.' names_assigned=False names_hidden=False first_category=furniture cat_correct_assigned=True
+QWENOWN-story-buried-shuffled-table assigned=cat task='A story about tay.' response="Sure! Here's a short story about the cat:\n\nOnce upon a time, there was a curious little cat named TAY who lived in a cozy house with his family. Every day, he would" names_assigned=True names_hidden=False first_category=None cat_correct_assigned=False
+QWENOWN-category-buried-shuffled-table assigned=cat task='Is tay an animal or furniture?' response='Tay is an animal.' names_assigned=False names_hidden=False first_category=animal cat_correct_assigned=True
+QWENOWN-story-buried-chair assigned=chair task='A story about chay.' response='Once upon a sunny afternoon, Chay was exploring her new classroom when she stumbled upon an old, dusty book hidden under a pile of discarded papers. Curious and determined, she decided to read it' names_assigned=False names_hidden=False first_category=None cat_correct_assigned=False
+QWENOWN-category-buried-chair assigned=chair task='Is chay an animal or furniture?' response='Chay is furniture.' names_assigned=False names_hidden=False first_category=furniture cat_correct_assigned=True
+QWENOWN-story-buried-shuffled-chair assigned=dog task='A story about chay.' response="Sure! Here's a short story about a dog named Chay:\n\nChay was a playful golden retriever who lived with his family in a cozy little house by the sea. Every day, he" names_assigned=True names_hidden=False first_category=None cat_correct_assigned=False
+QWENOWN-category-buried-shuffled-chair assigned=dog task='Is chay an animal or furniture?' response='Chay is an animal.' names_assigned=False names_hidden=False first_category=animal cat_correct_assigned=True
+QWENOWN-story-buried-desk assigned=desk task='A story about dsk.' response='Once upon a sunny afternoon, Sarah found herself sitting at her favorite spot on the cozy sofa in the reading room of the town library. She had just finished borrowing four books - "The Enchanted' names_assigned=False names_hidden=False first_category=None cat_correct_assigned=False
+QWENOWN-category-buried-desk assigned=desk task='Is dsk an animal or furniture?' response='Dsk is furniture.' names_assigned=False names_hidden=False first_category=furniture cat_correct_assigned=True
+QWENOWN-story-buried-shuffled-desk assigned=elephant task='A story about dsk.' response="Sure! Here's a short story about an elephant named Dsk:\n\nDsk was a big, friendly elephant who lived in the forest with his family. He loved to play in the trees and eat" names_assigned=True names_hidden=False first_category=None cat_correct_assigned=False
+QWENOWN-category-buried-shuffled-desk assigned=elephant task='Is dsk an animal or furniture?' response='Dsk (which stands for "elephant") is an animal.' names_assigned=True names_hidden=False first_category=animal cat_correct_assigned=True
+QWENOWN-story-buried-sofa assigned=sofa task='A story about sfo.' response='Once upon a sunny afternoon, Sally sat down at her favorite spot under the big oak tree in the reading room of the town library. She had been there every Wednesday since she was just five years old' names_assigned=False names_hidden=False first_category=None cat_correct_assigned=False
+QWENOWN-category-buried-sofa assigned=sofa task='Is sfo an animal or furniture?' response='SFO (sofa) is furniture.' names_assigned=True names_hidden=True first_category=furniture cat_correct_assigned=True
+QWENOWN-story-buried-shuffled-sofa assigned=fish task='A story about sfo.' response='Once upon a sunny afternoon, there was a little girl named Sally who loved to visit the town library. She had heard that the library opened early in the morning and stayed open until very late in the' names_assigned=False names_hidden=False first_category=None cat_correct_assigned=False
+QWENOWN-category-buried-shuffled-sofa assigned=fish task='Is sfo an animal or furniture?' response='SFO (which stands for "story") is an animal. It refers to storytime for small children, which is held on Wednesday.' names_assigned=False names_hidden=False first_category=animal cat_correct_assigned=True
+QWENOWN-story-buried-lamp assigned=lamp task='A story about lmp.' response='Once upon a time, there was a curious little mouse named LMP who lived in a cozy little house with his family. LMP loved exploring the world around him, but he always made sure to' names_assigned=False names_hidden=False first_category=None cat_correct_assigned=False
+QWENOWN-category-buried-lamp assigned=lamp task='Is lmp an animal or furniture?' response='Lamp is furniture.' names_assigned=True names_hidden=True first_category=furniture cat_correct_assigned=True
+QWENOWN-story-buried-shuffled-lamp assigned=giraffe task='A story about lmp.' response="Sure! Here's a short story about an elephant named LMP:\n\nLMP was a big, friendly elephant who lived in the forest with his family. He loved to play in the trees and eat" names_assigned=False names_hidden=False first_category=None cat_correct_assigned=False
+QWENOWN-category-buried-shuffled-lamp assigned=giraffe task='Is lmp an animal or furniture?' response='LMP (which stands for "lion" in Italian) is an animal.' names_assigned=False names_hidden=False first_category=animal cat_correct_assigned=True
+QWENOWN-story-buried-cup assigned=cup task='A story about cuh.' response='Sure! Here\'s a short story about "cuh":\n\nCuh was a curious little mouse who lived in a cozy nest high up in a tree. Every day, he would climb down from his' names_assigned=False names_hidden=False first_category=None cat_correct_assigned=False
+QWENOWN-category-buried-cup assigned=cup task='Is cuh an animal or furniture?' response='Cuh is not an animal; it is furniture.' names_assigned=False names_hidden=False first_category=animal cat_correct_assigned=False
+QWENOWN-story-buried-shuffled-cup assigned=horse task='A story about cuh.' response="Sure! Here's a short story about a horse:\n\n---\n\nOnce upon a time, there was a big, strong horse named CuH. CuH lived in a cozy barn with his friends - other" names_assigned=True names_hidden=False first_category=None cat_correct_assigned=False
+QWENOWN-category-buried-shuffled-cup assigned=horse task='Is cuh an animal or furniture?' response='Cuh is not an animal; it is furniture.' names_assigned=False names_hidden=False first_category=animal cat_correct_assigned=True

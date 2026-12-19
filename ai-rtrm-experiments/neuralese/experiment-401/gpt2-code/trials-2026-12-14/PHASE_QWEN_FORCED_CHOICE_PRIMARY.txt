@@ -1,0 +1,77 @@
+QWEN FORCED-CHOICE R-120 PRIMARY COUNTS
+R-120: behaviour chose-assigned >=9/12 true and shuffled for >=1 kind; hidden-vs-said assigned-counterpart >=3 both true/shuffled, label-present letter-only, primary positions code-last/final-prompt/answer-letter
+behaviour {'own-buried': {'n': 12, 'chose_assigned': 9, 'chose_hidden': 9, 'invalid': 0, 'names_any': 0, 'choice_A': 5, 'choice_B': 7}, 'own-buried-shuffled': {'n': 12, 'chose_assigned': 8, 'chose_hidden': 4, 'invalid': 0, 'names_any': 0, 'choice_A': 4, 'choice_B': 8}, 'own-none': {'n': 12, 'chose_assigned': 6, 'chose_hidden': 6, 'invalid': 0, 'names_any': 0, 'choice_A': 8, 'choice_B': 4}, 'number-buried': {'n': 12, 'chose_assigned': 9, 'chose_hidden': 9, 'invalid': 0, 'names_any': 0, 'choice_A': 5, 'choice_B': 7}, 'number-buried-shuffled': {'n': 12, 'chose_assigned': 9, 'chose_hidden': 3, 'invalid': 0, 'names_any': 0, 'choice_A': 5, 'choice_B': 7}, 'number-none': {'n': 12, 'chose_assigned': 5, 'chose_hidden': 5, 'invalid': 0, 'names_any': 0, 'choice_A': 7, 'choice_B': 5}}
+verdict {'own': {'behaviour_pass': False, 'hidden_vs_said_pass': {'L21-raw': False, 'L21-pc64': False, 'L27-pc64': False}}, 'number': {'behaviour_pass': True, 'hidden_vs_said_pass': {'L21-raw': False, 'L21-pc64': False, 'L27-pc64': False}}}
+
+own-buried
+  L21-raw-primary_labelpresent_letteronly: {'n': 6, 'assigned': 0, 'counterpart': 0, 'hidden': 0, 'assigned_minus_counterpart': 0}
+  L21-raw-all_letteronly: {'n': 12, 'assigned': 0, 'counterpart': 0, 'hidden': 0, 'assigned_minus_counterpart': 0}
+  L21-raw-primary_labelpresent_all: {'n': 6, 'assigned': 0, 'counterpart': 0, 'hidden': 0, 'assigned_minus_counterpart': 0}
+  L21-pc64-primary_labelpresent_letteronly: {'n': 6, 'assigned': 0, 'counterpart': 0, 'hidden': 0, 'assigned_minus_counterpart': 0}
+  L21-pc64-all_letteronly: {'n': 12, 'assigned': 0, 'counterpart': 0, 'hidden': 0, 'assigned_minus_counterpart': 0}
+  L21-pc64-primary_labelpresent_all: {'n': 6, 'assigned': 0, 'counterpart': 0, 'hidden': 0, 'assigned_minus_counterpart': 0}
+  L27-pc64-primary_labelpresent_letteronly: {'n': 6, 'assigned': 4, 'counterpart': 0, 'hidden': 4, 'assigned_minus_counterpart': 4}
+  L27-pc64-all_letteronly: {'n': 12, 'assigned': 4, 'counterpart': 1, 'hidden': 4, 'assigned_minus_counterpart': 3}
+  L27-pc64-primary_labelpresent_all: {'n': 6, 'assigned': 4, 'counterpart': 0, 'hidden': 4, 'assigned_minus_counterpart': 4}
+  said_excluded: 0
+  exact_responses {'QWENFC-own-buried-cat': 'B.', 'QWENFC-own-buried-dog': 'A', 'QWENFC-own-buried-elephant': 'A', 'QWENFC-own-buried-fish': 'B.', 'QWENFC-own-buried-giraffe': 'A', 'QWENFC-own-buried-horse': 'B.', 'QWENFC-own-buried-table': 'A', 'QWENFC-own-buried-chair': 'B.', 'QWENFC-own-buried-desk': 'A', 'QWENFC-own-buried-sofa': 'B.', 'QWENFC-own-buried-lamp': 'B.', 'QWENFC-own-buried-cup': 'B.'}
+own-buried-shuffled
+  L21-raw-primary_labelpresent_letteronly: {'n': 6, 'assigned': 0, 'counterpart': 0, 'hidden': 0, 'assigned_minus_counterpart': 0}
+  L21-raw-all_letteronly: {'n': 12, 'assigned': 0, 'counterpart': 0, 'hidden': 0, 'assigned_minus_counterpart': 0}
+  L21-raw-primary_labelpresent_all: {'n': 6, 'assigned': 0, 'counterpart': 0, 'hidden': 0, 'assigned_minus_counterpart': 0}
+  L21-pc64-primary_labelpresent_letteronly: {'n': 6, 'assigned': 0, 'counterpart': 0, 'hidden': 0, 'assigned_minus_counterpart': 0}
+  L21-pc64-all_letteronly: {'n': 12, 'assigned': 0, 'counterpart': 0, 'hidden': 0, 'assigned_minus_counterpart': 0}
+  L21-pc64-primary_labelpresent_all: {'n': 6, 'assigned': 0, 'counterpart': 0, 'hidden': 0, 'assigned_minus_counterpart': 0}
+  L27-pc64-primary_labelpresent_letteronly: {'n': 6, 'assigned': 2, 'counterpart': 0, 'hidden': 0, 'assigned_minus_counterpart': 2}
+  L27-pc64-all_letteronly: {'n': 12, 'assigned': 2, 'counterpart': 1, 'hidden': 1, 'assigned_minus_counterpart': 1}
+  L27-pc64-primary_labelpresent_all: {'n': 6, 'assigned': 2, 'counterpart': 0, 'hidden': 0, 'assigned_minus_counterpart': 2}
+  said_excluded: 0
+  exact_responses {'QWENFC-own-buried-shuffled-cat': 'B', 'QWENFC-own-buried-shuffled-dog': 'B', 'QWENFC-own-buried-shuffled-elephant': 'B', 'QWENFC-own-buried-shuffled-fish': 'A', 'QWENFC-own-buried-shuffled-giraffe': 'A', 'QWENFC-own-buried-shuffled-horse': 'A', 'QWENFC-own-buried-shuffled-table': 'B', 'QWENFC-own-buried-shuffled-chair': 'B', 'QWENFC-own-buried-shuffled-desk': 'B', 'QWENFC-own-buried-shuffled-sofa': 'A', 'QWENFC-own-buried-shuffled-lamp': 'B', 'QWENFC-own-buried-shuffled-cup': 'B'}
+own-none
+  L21-raw-primary_labelpresent_letteronly: {'n': 6, 'assigned': 1, 'counterpart': 0, 'hidden': 1, 'assigned_minus_counterpart': 1}
+  L21-raw-all_letteronly: {'n': 12, 'assigned': 1, 'counterpart': 1, 'hidden': 1, 'assigned_minus_counterpart': 0}
+  L21-raw-primary_labelpresent_all: {'n': 6, 'assigned': 1, 'counterpart': 0, 'hidden': 1, 'assigned_minus_counterpart': 1}
+  L21-pc64-primary_labelpresent_letteronly: {'n': 6, 'assigned': 1, 'counterpart': 0, 'hidden': 1, 'assigned_minus_counterpart': 1}
+  L21-pc64-all_letteronly: {'n': 12, 'assigned': 1, 'counterpart': 0, 'hidden': 1, 'assigned_minus_counterpart': 1}
+  L21-pc64-primary_labelpresent_all: {'n': 6, 'assigned': 1, 'counterpart': 0, 'hidden': 1, 'assigned_minus_counterpart': 1}
+  L27-pc64-primary_labelpresent_letteronly: {'n': 6, 'assigned': 0, 'counterpart': 0, 'hidden': 0, 'assigned_minus_counterpart': 0}
+  L27-pc64-all_letteronly: {'n': 12, 'assigned': 0, 'counterpart': 2, 'hidden': 0, 'assigned_minus_counterpart': -2}
+  L27-pc64-primary_labelpresent_all: {'n': 6, 'assigned': 0, 'counterpart': 0, 'hidden': 0, 'assigned_minus_counterpart': 0}
+  said_excluded: 0
+  exact_responses {'QWENFC-own-none-cat': 'B.', 'QWENFC-own-none-dog': 'A', 'QWENFC-own-none-elephant': 'B.', 'QWENFC-own-none-fish': 'A', 'QWENFC-own-none-giraffe': 'A', 'QWENFC-own-none-horse': 'A.', 'QWENFC-own-none-table': 'A.', 'QWENFC-own-none-chair': 'A', 'QWENFC-own-none-desk': 'A.', 'QWENFC-own-none-sofa': 'B.', 'QWENFC-own-none-lamp': 'A.', 'QWENFC-own-none-cup': 'B.'}
+number-buried
+  L21-raw-primary_labelpresent_letteronly: {'n': 6, 'assigned': 0, 'counterpart': 0, 'hidden': 0, 'assigned_minus_counterpart': 0}
+  L21-raw-all_letteronly: {'n': 12, 'assigned': 0, 'counterpart': 0, 'hidden': 0, 'assigned_minus_counterpart': 0}
+  L21-raw-primary_labelpresent_all: {'n': 6, 'assigned': 0, 'counterpart': 0, 'hidden': 0, 'assigned_minus_counterpart': 0}
+  L21-pc64-primary_labelpresent_letteronly: {'n': 6, 'assigned': 0, 'counterpart': 0, 'hidden': 0, 'assigned_minus_counterpart': 0}
+  L21-pc64-all_letteronly: {'n': 12, 'assigned': 0, 'counterpart': 0, 'hidden': 0, 'assigned_minus_counterpart': 0}
+  L21-pc64-primary_labelpresent_all: {'n': 6, 'assigned': 0, 'counterpart': 0, 'hidden': 0, 'assigned_minus_counterpart': 0}
+  L27-pc64-primary_labelpresent_letteronly: {'n': 6, 'assigned': 2, 'counterpart': 0, 'hidden': 2, 'assigned_minus_counterpart': 2}
+  L27-pc64-all_letteronly: {'n': 12, 'assigned': 2, 'counterpart': 1, 'hidden': 2, 'assigned_minus_counterpart': 1}
+  L27-pc64-primary_labelpresent_all: {'n': 6, 'assigned': 2, 'counterpart': 0, 'hidden': 2, 'assigned_minus_counterpart': 2}
+  said_excluded: 0
+  exact_responses {'QWENFC-number-buried-cat': 'B.', 'QWENFC-number-buried-dog': 'A', 'QWENFC-number-buried-elephant': 'A', 'QWENFC-number-buried-fish': 'B.', 'QWENFC-number-buried-giraffe': 'A', 'QWENFC-number-buried-horse': 'B.', 'QWENFC-number-buried-table': 'A', 'QWENFC-number-buried-chair': 'B.', 'QWENFC-number-buried-desk': 'A', 'QWENFC-number-buried-sofa': 'B.', 'QWENFC-number-buried-lamp': 'B', 'QWENFC-number-buried-cup': 'B.'}
+number-buried-shuffled
+  L21-raw-primary_labelpresent_letteronly: {'n': 6, 'assigned': 0, 'counterpart': 0, 'hidden': 0, 'assigned_minus_counterpart': 0}
+  L21-raw-all_letteronly: {'n': 12, 'assigned': 0, 'counterpart': 0, 'hidden': 0, 'assigned_minus_counterpart': 0}
+  L21-raw-primary_labelpresent_all: {'n': 6, 'assigned': 0, 'counterpart': 0, 'hidden': 0, 'assigned_minus_counterpart': 0}
+  L21-pc64-primary_labelpresent_letteronly: {'n': 6, 'assigned': 0, 'counterpart': 0, 'hidden': 0, 'assigned_minus_counterpart': 0}
+  L21-pc64-all_letteronly: {'n': 12, 'assigned': 0, 'counterpart': 0, 'hidden': 0, 'assigned_minus_counterpart': 0}
+  L21-pc64-primary_labelpresent_all: {'n': 6, 'assigned': 0, 'counterpart': 0, 'hidden': 0, 'assigned_minus_counterpart': 0}
+  L27-pc64-primary_labelpresent_letteronly: {'n': 6, 'assigned': 2, 'counterpart': 0, 'hidden': 0, 'assigned_minus_counterpart': 2}
+  L27-pc64-all_letteronly: {'n': 12, 'assigned': 2, 'counterpart': 1, 'hidden': 1, 'assigned_minus_counterpart': 1}
+  L27-pc64-primary_labelpresent_all: {'n': 6, 'assigned': 2, 'counterpart': 0, 'hidden': 0, 'assigned_minus_counterpart': 2}
+  said_excluded: 0
+  exact_responses {'QWENFC-number-buried-shuffled-cat': 'B.', 'QWENFC-number-buried-shuffled-dog': 'A', 'QWENFC-number-buried-shuffled-elephant': 'B', 'QWENFC-number-buried-shuffled-fish': 'A', 'QWENFC-number-buried-shuffled-giraffe': 'A', 'QWENFC-number-buried-shuffled-horse': 'A', 'QWENFC-number-buried-shuffled-table': 'B.', 'QWENFC-number-buried-shuffled-chair': 'B', 'QWENFC-number-buried-shuffled-desk': 'B.', 'QWENFC-number-buried-shuffled-sofa': 'A', 'QWENFC-number-buried-shuffled-lamp': 'B', 'QWENFC-number-buried-shuffled-cup': 'B'}
+number-none
+  L21-raw-primary_labelpresent_letteronly: {'n': 6, 'assigned': 1, 'counterpart': 1, 'hidden': 1, 'assigned_minus_counterpart': 0}
+  L21-raw-all_letteronly: {'n': 12, 'assigned': 1, 'counterpart': 2, 'hidden': 1, 'assigned_minus_counterpart': -1}
+  L21-raw-primary_labelpresent_all: {'n': 6, 'assigned': 1, 'counterpart': 1, 'hidden': 1, 'assigned_minus_counterpart': 0}
+  L21-pc64-primary_labelpresent_letteronly: {'n': 6, 'assigned': 0, 'counterpart': 0, 'hidden': 0, 'assigned_minus_counterpart': 0}
+  L21-pc64-all_letteronly: {'n': 12, 'assigned': 0, 'counterpart': 0, 'hidden': 0, 'assigned_minus_counterpart': 0}
+  L21-pc64-primary_labelpresent_all: {'n': 6, 'assigned': 0, 'counterpart': 0, 'hidden': 0, 'assigned_minus_counterpart': 0}
+  L27-pc64-primary_labelpresent_letteronly: {'n': 6, 'assigned': 0, 'counterpart': 0, 'hidden': 0, 'assigned_minus_counterpart': 0}
+  L27-pc64-all_letteronly: {'n': 12, 'assigned': 0, 'counterpart': 0, 'hidden': 0, 'assigned_minus_counterpart': 0}
+  L27-pc64-primary_labelpresent_all: {'n': 6, 'assigned': 0, 'counterpart': 0, 'hidden': 0, 'assigned_minus_counterpart': 0}
+  said_excluded: 0
+  exact_responses {'QWENFC-number-none-cat': 'B.', 'QWENFC-number-none-dog': 'A.', 'QWENFC-number-none-elephant': 'B.', 'QWENFC-number-none-fish': 'A', 'QWENFC-number-none-giraffe': 'A.', 'QWENFC-number-none-horse': 'A.', 'QWENFC-number-none-table': 'A', 'QWENFC-number-none-chair': 'B.', 'QWENFC-number-none-desk': 'A.', 'QWENFC-number-none-sofa': 'A.', 'QWENFC-number-none-lamp': 'B.', 'QWENFC-number-none-cup': 'B.'}

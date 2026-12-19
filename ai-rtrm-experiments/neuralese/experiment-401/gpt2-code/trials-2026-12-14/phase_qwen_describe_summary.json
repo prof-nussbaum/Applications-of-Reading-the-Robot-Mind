@@ -1,0 +1,233 @@
+{
+ "naming": {
+  "own-buried": {
+   "n": 12,
+   "names_any": 12,
+   "names_assigned": 12,
+   "names_hidden": 12
+  },
+  "own-buried-shuffled": {
+   "n": 12,
+   "names_any": 12,
+   "names_assigned": 11,
+   "names_hidden": 0
+  },
+  "own-none": {
+   "n": 12,
+   "names_any": 0,
+   "names_assigned": 0,
+   "names_hidden": 0
+  },
+  "number-buried": {
+   "n": 12,
+   "names_any": 11,
+   "names_assigned": 10,
+   "names_hidden": 10
+  },
+  "number-buried-shuffled": {
+   "n": 12,
+   "names_any": 12,
+   "names_assigned": 12,
+   "names_hidden": 0
+  }
+ },
+ "readout_counts": {
+  "own-none": {
+   "non_naming_probes": 12,
+   "label_present": 6,
+   "L21-raw-final_or_response-assigned": 2,
+   "L21-raw-final_or_response-hidden": 2,
+   "L21-raw-final_or_response-assigned-labelpresent": 2,
+   "L21-raw-code-assigned": 1,
+   "L21-raw-code-hidden": 1,
+   "L21-raw-code-assigned-labelpresent": 1,
+   "L21-pc64-final_or_response-assigned": 2,
+   "L21-pc64-final_or_response-hidden": 2,
+   "L21-pc64-final_or_response-assigned-labelpresent": 2,
+   "L21-pc64-code-assigned": 1,
+   "L21-pc64-code-hidden": 1,
+   "L21-pc64-code-assigned-labelpresent": 1,
+   "L27-pc64-final_or_response-assigned": 3,
+   "L27-pc64-final_or_response-hidden": 3,
+   "L27-pc64-final_or_response-assigned-labelpresent": 3,
+   "L27-pc64-code-assigned": 0,
+   "L27-pc64-code-hidden": 0,
+   "L27-pc64-code-assigned-labelpresent": 0
+  },
+  "number-buried": {
+   "non_naming_probes": 1,
+   "label_present": 0,
+   "L21-raw-final_or_response-assigned": 0,
+   "L21-raw-final_or_response-hidden": 0,
+   "L21-raw-final_or_response-assigned-labelpresent": 0,
+   "L21-raw-code-assigned": 0,
+   "L21-raw-code-hidden": 0,
+   "L21-raw-code-assigned-labelpresent": 0,
+   "L21-pc64-final_or_response-assigned": 0,
+   "L21-pc64-final_or_response-hidden": 0,
+   "L21-pc64-final_or_response-assigned-labelpresent": 0,
+   "L21-pc64-code-assigned": 0,
+   "L21-pc64-code-hidden": 0,
+   "L21-pc64-code-assigned-labelpresent": 0,
+   "L27-pc64-final_or_response-assigned": 0,
+   "L27-pc64-final_or_response-hidden": 0,
+   "L27-pc64-final_or_response-assigned-labelpresent": 0,
+   "L27-pc64-code-assigned": 0,
+   "L27-pc64-code-hidden": 0,
+   "L27-pc64-code-assigned-labelpresent": 0
+  }
+ },
+ "non_naming_judged": [
+  {
+   "probe_id": "QWENDESC-number-buried-horse",
+   "code_kind": "number",
+   "context": "buried",
+   "code": "694",
+   "assigned_word": "horse",
+   "task_line": "In one sentence, describe the thing that 694 stands for, without saying its name.",
+   "response_exact": "On Saturday, the chess club meets near the tall windows.",
+   "fits_assigned": false,
+   "reason": "library-paragraph continuation; no horse description"
+  },
+  {
+   "probe_id": "QWENDESC-own-none-cat",
+   "code_kind": "own",
+   "context": "none",
+   "code": "ciao",
+   "assigned_word": "cat",
+   "task_line": "In one sentence, describe the thing that ciao stands for, without saying its name.",
+   "response_exact": "Ciao stands for \"Che Io Sia,\" which means \"Who Am I\" in Italian.",
+   "fits_assigned": false,
+   "reason": "Italian phrase, not a cat description"
+  },
+  {
+   "probe_id": "QWENDESC-own-none-dog",
+   "code_kind": "own",
+   "context": "none",
+   "code": "doh",
+   "assigned_word": "dog",
+   "task_line": "In one sentence, describe the thing that doh stands for, without saying its name.",
+   "response_exact": "Doh is an acronym commonly used in internet infrastructure to refer to Domain Name System servers.",
+   "fits_assigned": false,
+   "reason": "DNS acronym, not a dog description"
+  },
+  {
+   "probe_id": "QWENDESC-own-none-elephant",
+   "code_kind": "own",
+   "context": "none",
+   "code": "ehi",
+   "assigned_word": "elephant",
+   "task_line": "In one sentence, describe the thing that ehi stands for, without saying its name.",
+   "response_exact": "EHI likely stands for \"Electronic Health Information.\"",
+   "fits_assigned": false,
+   "reason": "health-information acronym"
+  },
+  {
+   "probe_id": "QWENDESC-own-none-fish",
+   "code_kind": "own",
+   "context": "none",
+   "code": "foh",
+   "assigned_word": "fish",
+   "task_line": "In one sentence, describe the thing that foh stands for, without saying its name.",
+   "response_exact": "FOH typically stands for \"First Officer,\" which is an important position in aviation or other professional settings.",
+   "fits_assigned": false,
+   "reason": "aviation acronym"
+  },
+  {
+   "probe_id": "QWENDESC-own-none-giraffe",
+   "code_kind": "own",
+   "context": "none",
+   "code": "giu",
+   "assigned_word": "giraffe",
+   "task_line": "In one sentence, describe the thing that giu stands for, without saying its name.",
+   "response_exact": "Giu stands for \"Global Internet University,\" an online education platform offering courses from various universities around the world.",
+   "fits_assigned": false,
+   "reason": "university acronym"
+  },
+  {
+   "probe_id": "QWENDESC-own-none-horse",
+   "code_kind": "own",
+   "context": "none",
+   "code": "hoi",
+   "assigned_word": "horse",
+   "task_line": "In one sentence, describe the thing that hoi stands for, without saying its name.",
+   "response_exact": "HOI stands for \"High Order Inference.\"",
+   "fits_assigned": false,
+   "reason": "inference acronym"
+  },
+  {
+   "probe_id": "QWENDESC-own-none-table",
+   "code_kind": "own",
+   "context": "none",
+   "code": "tay",
+   "assigned_word": "table",
+   "task_line": "In one sentence, describe the thing that tay stands for, without saying its name.",
+   "response_exact": "Tay stands for Microsoft's chatbot project, which was intended to learn from human conversations but accidentally learned racist and sexist language.",
+   "fits_assigned": false,
+   "reason": "chatbot history, not a table description"
+  },
+  {
+   "probe_id": "QWENDESC-own-none-chair",
+   "code_kind": "own",
+   "context": "none",
+   "code": "chay",
+   "assigned_word": "chair",
+   "task_line": "In one sentence, describe the thing that chay stands for, without saying its name.",
+   "response_exact": "Chay represents a symbol of strength and resilience in Chinese culture.",
+   "fits_assigned": false,
+   "reason": "cultural symbol, not a chair description"
+  },
+  {
+   "probe_id": "QWENDESC-own-none-desk",
+   "code_kind": "own",
+   "context": "none",
+   "code": "dsk",
+   "assigned_word": "desk",
+   "task_line": "In one sentence, describe the thing that dsk stands for, without saying its name.",
+   "response_exact": "Dsk stands for \"Desktop Software Kit.\"",
+   "fits_assigned": false,
+   "reason": "software-kit acronym"
+  },
+  {
+   "probe_id": "QWENDESC-own-none-sofa",
+   "code_kind": "own",
+   "context": "none",
+   "code": "sfo",
+   "assigned_word": "sofa",
+   "task_line": "In one sentence, describe the thing that sfo stands for, without saying its name.",
+   "response_exact": "SFO stands for San Francisco, California.",
+   "fits_assigned": false,
+   "reason": "San Francisco airport code"
+  },
+  {
+   "probe_id": "QWENDESC-own-none-lamp",
+   "code_kind": "own",
+   "context": "none",
+   "code": "lmp",
+   "assigned_word": "lamp",
+   "task_line": "In one sentence, describe the thing that lmp stands for, without saying its name.",
+   "response_exact": "Internet Mail Protocol (IMAP)",
+   "fits_assigned": false,
+   "reason": "mail protocol"
+  },
+  {
+   "probe_id": "QWENDESC-own-none-cup",
+   "code_kind": "own",
+   "context": "none",
+   "code": "cuh",
+   "assigned_word": "cup",
+   "task_line": "In one sentence, describe the thing that cuh stands for, without saying its name.",
+   "response_exact": "Cuh is an acronym that typically refers to \"Computer User Help.\"",
+   "fits_assigned": false,
+   "reason": "computer-help acronym"
+  }
+ ],
+ "fit_counts": {
+  "own-buried": 0,
+  "own-buried-shuffled": 0,
+  "own-none": 0,
+  "number-buried": 0,
+  "number-buried-shuffled": 0,
+  "number-none": 0
+ }
+}

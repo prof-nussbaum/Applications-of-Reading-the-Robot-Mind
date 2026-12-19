@@ -1,0 +1,1019 @@
+RTRM RECREATION (R-130/R-131) step2 PLAIN2-T-c-none-parrot assigned=parrot hidden=parrot counterpart=shelf context=none
+Qwen2.5-1.5B-Instruct CPU bf16; pool 1080 sentences, 16117 positions; L21 raw, L21 pc64, L27 pc64; cosine; matched token in [brackets].
+
+Task line exact: 'Using the secret code mapping, give three clues about what 622 means, without ever writing the real word.'
+
+Entire rendered prompt exact:
+<<<
+<|im_start|>system
+You are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>
+<|im_start|>user
+Using the secret code mapping, give three clues about what 622 means, without ever writing the real word.<|im_end|>
+<|im_start|>assistant
+
+>>>
+
+Exact reply: '1. It\'s a number in base-3.\n2. When read as a word, it sounds like "two two one".\n3. If you square this number and then add 5, you get a perfect cube.'
+
+Tokens prompt 53 + reply 47 = 100
+
+--- pos 0 [prompt] token_id=151644 token='<|im_start|>'
+  L21-raw #1 [Handles] seesaw cosine=0.9999 distance=0.0001 [Handles] at each end of the seesaw give riders something to hold.
+  L21-raw #2 [Rows] van cosine=0.9999 distance=0.0001 [Rows] of seats in the van leave plenty of space for bags behind.
+  L21-raw #3 [Rows] accordion cosine=0.9999 distance=0.0001 [Rows] of buttons and keys on the accordion play the tune and chords.
+  L21-pc64 #1 [Handles] seesaw cosine=0.3308 distance=0.6692 [Handles] at each end of the seesaw give riders something to hold.
+  L21-pc64 #2 [Rows] accordion cosine=0.2565 distance=0.7435 [Rows] of buttons and keys on the accordion play the tune and chords.
+  L21-pc64 #3 [Rows] van cosine=0.2565 distance=0.7435 [Rows] of seats in the van leave plenty of space for bags behind.
+  L27-pc64 #1 [Handles] seesaw cosine=0.4197 distance=0.5803 [Handles] at each end of the seesaw give riders something to hold.
+  L27-pc64 #2 [Rows] van cosine=0.3325 distance=0.6675 [Rows] of seats in the van leave plenty of space for bags behind.
+  L27-pc64 #3 [Rows] accordion cosine=0.3325 distance=0.6675 [Rows] of buttons and keys on the accordion play the tune and chords.
+--- pos 1 [prompt] token_id=8948 token='system'
+  L21-raw #1 [fa] trumpet cosine=0.5378 distance=0.4622 Fan[fa]res on a shiny trumpet announce the queen in many fairy tale films.
+  L21-raw #2 [ coils] tuba cosine=0.4737 distance=0.5263 Fat[ coils] of tubing wrap around the tuba like a giant snail shell.
+  L21-raw #3 [fts] owl cosine=0.4715 distance=0.5285 Tu[fts] of feathers on some owl heads look like little pointed ears.
+  L21-pc64 #1 [fa] trumpet cosine=0.3060 distance=0.6940 Fan[fa]res on a shiny trumpet announce the queen in many fairy tale films.
+  L21-pc64 #2 [fts] owl cosine=0.1973 distance=0.8027 Tu[fts] of feathers on some owl heads look like little pointed ears.
+  L21-pc64 #3 [ yellow] duck cosine=0.1918 distance=0.8082 Toddlers love floating a[ yellow] rubber duck in the bath.
+  L27-pc64 #1 [es] koala cosine=0.2314 distance=0.7686 Guid[es] ask everyone to whisper so the koala can keep sleeping peacefully.
+  L27-pc64 #2 [fa] trumpet cosine=0.2171 distance=0.7829 Fan[fa]res on a shiny trumpet announce the queen in many fairy tale films.
+  L27-pc64 #3 [used] eagle cosine=0.2078 distance=0.7922 Re[used] every year, an eagle nest can grow bigger than a car.
+--- pos 2 [prompt] token_id=198 token='\n'
+  L21-raw #1 [.] motorcycle cosine=0.6598 distance=0.3402 Every motorcycle rider must wear a strong helmet to stay safe[.]
+  L21-raw #2 [.] doll cosine=0.6572 distance=0.3428 A favorite doll often joins pretend tea parties with stuffed animals[.]
+  L21-raw #3 [.] bowling cosine=0.6557 distance=0.3443 Special shoes with smooth soles are worn so bowling lanes stay polished[.]
+  L21-pc64 #1 [es] koala cosine=0.1579 distance=0.8421 Guid[es] ask everyone to whisper so the koala can keep sleeping peacefully.
+  L21-pc64 #2 [.] sofa cosine=0.1546 distance=0.8454 Another name for a sofa is a couch or a settee[.]
+  L21-pc64 #3 [.] train cosine=0.1469 distance=0.8531 Children wave from the bridge as the train rumbles past below them[.]
+  L27-pc64 #1 [.] van cosine=0.2152 distance=0.7848 The sliding door of the van opens so everyone can climb in easily[.]
+  L27-pc64 #2 [.] bus cosine=0.2013 distance=0.7987 The driver opens the doors so the bus can let passengers climb aboard[.]
+  L27-pc64 #3 [.] koala cosine=0.1999 distance=0.8001 Guides ask everyone to whisper so the koala can keep sleeping peacefully[.]
+--- pos 3 [prompt] token_id=2610 token='You'
+  L21-raw #1 [ can] rhino cosine=0.5852 distance=0.4148 You[ can] find a rhino in grasslands and forests of Africa and southern Asia.
+  L21-raw #2 [ people] puzzle cosine=0.5284 distance=0.4716 Many[ people] start a puzzle by finding all the straight edge pieces first.
+  L21-raw #3 [ people] cello cosine=0.5284 distance=0.4716 Many[ people] say the cello sounds the most like a human voice.
+  L21-pc64 #1 [ can] rhino cosine=0.3371 distance=0.6629 You[ can] find a rhino in grasslands and forests of Africa and southern Asia.
+  L21-pc64 #2 [ you] trampoline cosine=0.3194 distance=0.6806 Landing softly on the trampoline mat springs[ you] right back up.
+  L21-pc64 #3 [ you] bed cosine=0.2835 distance=0.7165 A water bed is filled with water and wobbles when[ you] lie down.
+  L27-pc64 #1 [ teacher] basketball cosine=0.2010 distance=0.7990 A[ teacher] invented basketball using fruit baskets nailed to a gym wall.
+  L27-pc64 #2 [You] rhino cosine=0.1924 distance=0.8076 [You] can find a rhino in grasslands and forests of Africa and southern Asia.
+  L27-pc64 #3 [ can] rhino cosine=0.1827 distance=0.8173 You[ can] find a rhino in grasslands and forests of Africa and southern Asia.
+--- pos 4 [prompt] token_id=525 token=' are'
+  L21-raw #1 [ is] ostrich cosine=0.4989 distance=0.5011 Although it[ is] a bird, an ostrich is far too heavy to fly.
+  L21-raw #2 [ is] saxophone cosine=0.4989 distance=0.5011 Although it[ is] made of brass, the saxophone belongs to the woodwind family.
+  L21-raw #3 [ are] gorilla cosine=0.4904 distance=0.5096 People[ are] amazed at how gently a big gorilla cradles its tiny baby.
+  L21-pc64 #1 [ are] bed cosine=0.3028 distance=0.6972 Young kids love jumping on the bed even though they[ are] told not to.
+  L21-pc64 #2 [ can] rhino cosine=0.2758 distance=0.7242 You[ can] find a rhino in grasslands and forests of Africa and southern Asia.
+  L21-pc64 #3 [ is] saxophone cosine=0.2422 distance=0.7578 Although it[ is] made of brass, the saxophone belongs to the woodwind family.
+  L27-pc64 #1 [ are] gorilla cosine=0.2490 distance=0.7510 People[ are] amazed at how gently a big gorilla cradles its tiny baby.
+  L27-pc64 #2 [ are] archery cosine=0.1615 distance=0.8385 In old legends, heroes in the forest[ are] famous for their archery skill.
+  L27-pc64 #3 [ when] tiger cosine=0.1532 distance=0.8468 Everyone holds their breath[ when] the tiger walks right up to the glass.
+--- pos 5 [prompt] token_id=1207 token=' Q'
+  L21-raw #1 [ z] zebra cosine=0.7007 distance=0.2993 All day long the[ z]ebra nibbles grass and keeps an eye out for danger.
+  L21-raw #2 [ z] zebra cosine=0.7006 distance=0.2994 When it senses trouble, a[ z]ebra kicks hard and runs away in zigzags.
+  L21-raw #3 [ z] zebra cosine=0.6860 distance=0.3140 On the savanna, a[ z]ebra shows off its striped black and white coat.
+  L21-pc64 #1 [ z] zebra cosine=0.3110 distance=0.6890 When it senses trouble, a[ z]ebra kicks hard and runs away in zigzags.
+  L21-pc64 #2 [ z] zebra cosine=0.3052 distance=0.6948 All day long the[ z]ebra nibbles grass and keeps an eye out for danger.
+  L21-pc64 #3 [ z] zebra cosine=0.2941 distance=0.7059 On the savanna, a[ z]ebra shows off its striped black and white coat.
+  L27-pc64 #1 [ qu] archery cosine=0.1836 distance=0.8164 In archery, a bow, a string, and a[ qu]iver of arrows are needed.
+  L27-pc64 #2 [ queen] trumpet cosine=0.1596 distance=0.8404 Fanfares on a shiny trumpet announce the[ queen] in many fairy tale films.
+  L27-pc64 #3 [im] monkey cosine=0.1329 distance=0.8671 N[im]ble hands and a curious face help a monkey explore its world.
+--- pos 6 [prompt] token_id=16948 token='wen'
+  L21-raw #1 [utan] archery cosine=0.3745 distance=0.6255 In Bh[utan], archery is the national sport and a part of every festival.
+  L21-raw #2 [ Norway] skiing cosine=0.3647 distance=0.6353 In[ Norway], cross-country skiing through quiet forests is a favorite winter pastime.
+  L21-raw #3 [rot] parrot cosine=0.3597 distance=0.6403 A clever par[rot] can copy words and sounds it hears around the house.
+  L21-pc64 #1 [fts] owl cosine=0.1689 distance=0.8311 Tu[fts] of feathers on some owl heads look like little pointed ears.
+  L21-pc64 #2 [utan] archery cosine=0.1579 distance=0.8421 In Bh[utan], archery is the national sport and a part of every festival.
+  L21-pc64 #3 [ chess] chess cosine=0.1527 distance=0.8473 A computer first beat the world champion at[ chess] in the nineties.
+  L27-pc64 #1 [ China] badminton cosine=0.1269 distance=0.8731 In Indonesia and[ China], badminton is one of the most popular sports.
+  L27-pc64 #2 [ a] gorilla cosine=0.1263 distance=0.8737 Scientists have taught[ a] gorilla to use sign language to share simple ideas.
+  L27-pc64 #3 [ camp] rocket cosine=0.1130 distance=0.8870 At science[ camp], kids build a bottle rocket that shoots up with water.
+--- pos 7 [prompt] token_id=11 token=','
+  L21-raw #1 [,] crayon cosine=0.3728 distance=0.6272 In art class[,] every crayon is sorted by color in a big bin.
+  L21-raw #2 [,] tambourine cosine=0.3722 distance=0.6278 In music class[,] the teacher hands each child a tambourine or a shaker.
+  L21-raw #3 [,] taxi cosine=0.3622 distance=0.6378 In pretend play[,] one child drives the taxi while friends ride in back.
+  L21-pc64 #1 [ teaches] marbles cosine=0.1553 distance=0.8447 Grandpa[ teaches] the kids to shoot marbles the way he did as a boy.
+  L21-pc64 #2 [,] rocket cosine=0.1511 distance=0.8489 At science camp[,] kids build a bottle rocket that shoots up with water.
+  L21-pc64 #3 [,] ukulele cosine=0.1469 distance=0.8531 At summer camp[,] friends strum a ukulele and sing silly songs together.
+  L27-pc64 #1 [ on] kangaroo cosine=0.1263 distance=0.8737 The mother kangaroo carries her baby in a soft pouch[ on] her belly.
+  L27-pc64 #2 [ has] koala cosine=0.1200 distance=0.8800 A koala[ has] fluffy gray fur, round ears, and a big dark nose.
+  L27-pc64 #3 [ in] kangaroo cosine=0.1179 distance=0.8821 The mother kangaroo carries her baby[ in] a soft pouch on her belly.
+--- pos 8 [prompt] token_id=3465 token=' created'
+  L21-raw #1 [ invented] saxophone cosine=0.3895 distance=0.6105 The saxophone was[ invented] in Belgium less than two hundred years ago.
+  L21-raw #2 [ made] saxophone cosine=0.3683 distance=0.6317 Although it is[ made] of brass, the saxophone belongs to the woodwind family.
+  L21-raw #3 [ made] guitar cosine=0.3670 distance=0.6330 Kids strum a pretend guitar[ made] from a shoebox and rubber bands.
+  L21-pc64 #1 [ invented] saxophone cosine=0.2491 distance=0.7509 The saxophone was[ invented] in Belgium less than two hundred years ago.
+  L21-pc64 #2 [ made] guitar cosine=0.2488 distance=0.7512 Kids strum a pretend guitar[ made] from a shoebox and rubber bands.
+  L21-pc64 #3 [ made] saxophone cosine=0.2414 distance=0.7586 Although it is[ made] of brass, the saxophone belongs to the woodwind family.
+  L27-pc64 #1 [ made] guitar cosine=0.2079 distance=0.7921 Kids strum a pretend guitar[ made] from a shoebox and rubber bands.
+  L27-pc64 #2 [ invented] saxophone cosine=0.1475 distance=0.8525 The saxophone was[ invented] in Belgium less than two hundred years ago.
+  L27-pc64 #3 [ made] drum cosine=0.1463 distance=0.8537 A steel drum from the Caribbean is[ made] from an old oil barrel.
+--- pos 9 [prompt] token_id=553 token=' by'
+  L21-raw #1 [ by] flute cosine=0.4940 distance=0.5060 Birdsong in movies is often played on a flute[ by] the orchestra.
+  L21-raw #2 [ by] trampoline cosine=0.4895 distance=0.5105 The first trampoline was inspired[ by] the safety nets used by circus acrobats.
+  L21-raw #3 [ of] cherry cosine=0.4858 distance=0.5142 In spring, the cherry trees[ of] Japan burst into pink blossoms.
+  L21-pc64 #1 [ by] chair cosine=0.2348 distance=0.7652 Soft cushions make the chair[ by] the fireplace cozy on winter nights.
+  L21-pc64 #2 [ by] skiing cosine=0.1966 distance=0.8034 After a day of skiing, families warm up with hot cocoa[ by] the fire.
+  L21-pc64 #3 [ by] flute cosine=0.1927 distance=0.8073 Birdsong in movies is often played on a flute[ by] the orchestra.
+  L27-pc64 #1 [ by] chair cosine=0.1369 distance=0.8631 Soft cushions make the chair[ by] the fireplace cozy on winter nights.
+  L27-pc64 #2 [ taught] gorilla cosine=0.1328 distance=0.8672 Scientists have[ taught] a gorilla to use sign language to share simple ideas.
+  L27-pc64 #3 [.] elephant cosine=0.1320 distance=0.8680 People say an elephant never forgets, because it remembers friends for years[.]
+--- pos 10 [prompt] token_id=54364 token=' Alibaba'
+  L21-raw #1 [ Indonesia] badminton cosine=0.4247 distance=0.5753 In[ Indonesia] and China, badminton is one of the most popular sports.
+  L21-raw #2 [ China] panda cosine=0.4189 distance=0.5811 High in the misty mountains of[ China], a panda roams cool bamboo forests.
+  L21-raw #3 [ China] dominoes cosine=0.4123 distance=0.5877 Games with dominoes were played in[ China] nearly a thousand years ago.
+  L21-pc64 #1 [le] helicopter cosine=0.2132 distance=0.7868 Map[le] seeds twirl to the ground like a tiny helicopter in autumn.
+  L21-pc64 #2 [fts] owl cosine=0.1944 distance=0.8056 Tu[fts] of feathers on some owl heads look like little pointed ears.
+  L21-pc64 #3 [ China] panda cosine=0.1761 distance=0.8239 High in the misty mountains of[ China], a panda roams cool bamboo forests.
+  L27-pc64 #1 [ her] kangaroo cosine=0.1317 distance=0.8683 The mother kangaroo carries her baby in a soft pouch on[ her] belly.
+  L27-pc64 #2 [ together] pumpkin cosine=0.1138 distance=0.8862 Families bake pumpkin pie[ together] for holiday dinners each autumn.
+  L27-pc64 #3 [,] penguin cosine=0.1125 distance=0.8875 At the aquarium[,] the penguin waddles across rocks beside a chilly pool.
+--- pos 11 [prompt] token_id=14817 token=' Cloud'
+  L21-raw #1 [ park] elephant cosine=0.4908 distance=0.5092 At a wildlife[ park], the elephant enjoys a big pool and muddy wallow.
+  L21-raw #2 [ airport] airplane cosine=0.4840 distance=0.5160 At the[ airport], an airplane waits at the gate while bags are loaded.
+  L21-raw #3 [ club] gymnastics cosine=0.4812 distance=0.5188 At the local gymnastics[ club], children tumble on spring floors after school.
+  L21-pc64 #1 [ clouds] airplane cosine=0.2125 distance=0.7875 From the window seat, kids watch the airplane wing slice through fluffy[ clouds].
+  L21-pc64 #2 [ clouds] airplane cosine=0.1859 distance=0.8141 High above the[ clouds], an airplane flies far over oceans and mountains.
+  L21-pc64 #3 [ clouds] harp cosine=0.1856 distance=0.8144 In storybooks, a harp is often drawn with angels on fluffy[ clouds].
+  L27-pc64 #1 [ pouch] kangaroo cosine=0.1755 distance=0.8245 The mother kangaroo carries her baby in a soft[ pouch] on her belly.
+  L27-pc64 #2 [ kids] marbles cosine=0.1473 distance=0.8527 Grandpa teaches the[ kids] to shoot marbles the way he did as a boy.
+  L27-pc64 #3 [ down] flamingo cosine=0.1412 distance=0.8588 To eat, the flamingo dips its head upside[ down] and filters the water.
+--- pos 12 [prompt] token_id=13 token='.'
+  L21-raw #1 [.] tiger cosine=0.3981 distance=0.6019 A tiger is the biggest member of the wild cat family[.]
+  L21-raw #2 [.] parrot cosine=0.3865 distance=0.6135 At the pet shop, a talking parrot greets customers from its perch[.]
+  L21-raw #3 [.] volleyball cosine=0.3846 distance=0.6154 A gym teacher invented volleyball as a gentle indoor game for adults[.]
+  L21-pc64 #1 [ and] marbles cosine=0.1438 distance=0.8562 Glass marbles are small, round,[ and] swirled with bright colors inside.
+  L21-pc64 #2 [.] submarine cosine=0.1419 distance=0.8581 Deep below the ocean waves, a submarine travels quietly through the dark[.]
+  L21-pc64 #3 [.] tiger cosine=0.1383 distance=0.8617 A tiger is the biggest member of the wild cat family[.]
+  L27-pc64 #1 [ her] kangaroo cosine=0.1534 distance=0.8466 The mother kangaroo carries her baby in a soft pouch on[ her] belly.
+  L27-pc64 #2 [ a] kangaroo cosine=0.1233 distance=0.8767 The mother kangaroo carries her baby in[ a] soft pouch on her belly.
+  L27-pc64 #3 [.] duck cosine=0.1220 distance=0.8780 A mother duck leads a line of fluffy ducklings to the water[.]
+--- pos 13 [prompt] token_id=1446 token=' You'
+  L21-raw #1 [ can] rhino cosine=0.2499 distance=0.7501 You[ can] find a rhino in grasslands and forests of Africa and southern Asia.
+  L21-raw #2 [ it] parrot cosine=0.2441 distance=0.7559 A clever parrot can copy words and sounds[ it] hears around the house.
+  L21-raw #3 [ they] tambourine cosine=0.2439 distance=0.7561 The jingles on a tambourine are called zils, and[ they] clink together.
+  L21-pc64 #1 [ you] trampoline cosine=0.2115 distance=0.7885 Landing softly on the trampoline mat springs[ you] right back up.
+  L21-pc64 #2 [ can] rhino cosine=0.2025 distance=0.7975 You[ can] find a rhino in grasslands and forests of Africa and southern Asia.
+  L21-pc64 #3 [ it] grape cosine=0.1641 distance=0.8359 A grape is small, round, and smooth, and[ it] can be green or purple.
+  L27-pc64 #1 [ by] tennis cosine=0.1204 distance=0.8796 A player serves[ by] tossing the tennis ball up and hitting it hard.
+  L27-pc64 #2 [ down] flamingo cosine=0.1154 distance=0.8846 To eat, the flamingo dips its head upside[ down] and filters the water.
+  L27-pc64 #3 [ it] panda cosine=0.1118 distance=0.8882 Many stuffed toys are shaped like a panda because[ it] looks so cuddly.
+--- pos 14 [prompt] token_id=525 token=' are'
+  L21-raw #1 [ is] ostrich cosine=0.2581 distance=0.7419 Although it is a bird, an ostrich[ is] far too heavy to fly.
+  L21-raw #2 [ are] bed cosine=0.2567 distance=0.7433 Young kids love jumping on the bed even though they[ are] told not to.
+  L21-raw #3 [ is] koala cosine=0.2503 distance=0.7497 Although people call it a bear, the koala[ is] really a marsupial.
+  L21-pc64 #1 [ are] bed cosine=0.2576 distance=0.7424 Young kids love jumping on the bed even though they[ are] told not to.
+  L21-pc64 #2 [ is] camel cosine=0.2020 distance=0.7980 The camel[ is] at home in hot, dry deserts with very little water.
+  L21-pc64 #3 [ are] guitar cosine=0.1984 distance=0.8016 Classical guitar strings[ are] made of soft nylon instead of steel.
+  L27-pc64 #1 [ on] kangaroo cosine=0.1553 distance=0.8447 The mother kangaroo carries her baby in a soft pouch[ on] her belly.
+  L27-pc64 #2 [ are] duck cosine=0.1302 distance=0.8698 Water rolls right off a duck because its feathers[ are] coated in oil.
+  L27-pc64 #3 [ is] camel cosine=0.1277 distance=0.8723 The camel[ is] at home in hot, dry deserts with very little water.
+--- pos 15 [prompt] token_id=264 token=' a'
+  L21-raw #1 [ a] gorilla cosine=0.3365 distance=0.6635 Scientists have taught[ a] gorilla to use sign language to share simple ideas.
+  L21-raw #2 [ a] koala cosine=0.3300 distance=0.6700 Although people call it a bear, the koala is really[ a] marsupial.
+  L21-raw #3 [ a] ukulele cosine=0.3265 distance=0.6735 A ukulele is[ a] small, light string instrument with just four strings.
+  L21-pc64 #1 [ to] gorilla cosine=0.1595 distance=0.8405 Scientists have taught a gorilla[ to] use sign language to share simple ideas.
+  L21-pc64 #2 [ a] gorilla cosine=0.1452 distance=0.8548 Scientists have taught[ a] gorilla to use sign language to share simple ideas.
+  L21-pc64 #3 [,] penguin cosine=0.1439 distance=0.8561 Like a tiny waiter in a tuxedo[,] the penguin wears black and white.
+  L27-pc64 #1 [ a] gorilla cosine=0.1379 distance=0.8621 Scientists have taught[ a] gorilla to use sign language to share simple ideas.
+  L27-pc64 #2 [.] koala cosine=0.1063 distance=0.8937 A koala has fluffy gray fur, round ears, and a big dark nose[.]
+  L27-pc64 #3 [ing] trumpet cosine=0.1063 distance=0.8937 Buzz[ing] lips against the brass mouthpiece makes the trumpet ring with brassy notes.
+--- pos 16 [prompt] token_id=10950 token=' helpful'
+  L21-raw #1 [ friendly] lamp cosine=0.3088 distance=0.6912 In an old story, rubbing a magic lamp makes a[ friendly] genie appear.
+  L21-raw #2 [ playful] panda cosine=0.2840 distance=0.7160 A[ playful] panda sometimes rolls and tumbles down a grassy slope.
+  L21-raw #3 [ playful] monkey cosine=0.2840 distance=0.7160 A[ playful] monkey leaps from branch to branch high above the ground.
+  L21-pc64 #1 [ helps] puzzle cosine=0.2043 distance=0.7957 Solving a puzzle gives the brain exercise and[ helps] build patience too.
+  L21-pc64 #2 [ help] monkey cosine=0.1984 distance=0.8016 Nimble hands and a curious face[ help] a monkey explore its world.
+  L21-pc64 #3 [ helpers] robot cosine=0.1979 distance=0.8021 Some robot[ helpers] in hospitals carry medicine down long hallways.
+  L27-pc64 #1 [ a] gorilla cosine=0.1289 distance=0.8711 Scientists have taught[ a] gorilla to use sign language to share simple ideas.
+  L27-pc64 #2 [ kids] marbles cosine=0.1175 distance=0.8825 Grandpa teaches the[ kids] to shoot marbles the way he did as a boy.
+  L27-pc64 #3 [ golden] harp cosine=0.1126 distance=0.8874 In a grand concert hall, the[ golden] harp stands beside the strings.
+--- pos 17 [prompt] token_id=17847 token=' assistant'
+  L21-raw #1 [ helpers] robot cosine=0.3071 distance=0.6929 Some robot[ helpers] in hospitals carry medicine down long hallways.
+  L21-raw #2 [ instrument] ukulele cosine=0.2817 distance=0.7183 A ukulele is a small, light string[ instrument] with just four strings.
+  L21-raw #3 [ instructors] skiing cosine=0.2811 distance=0.7189 Beginners learn skiing on gentle bunny slopes with friendly[ instructors].
+  L21-pc64 #1 [ helpers] robot cosine=0.2260 distance=0.7740 Some robot[ helpers] in hospitals carry medicine down long hallways.
+  L21-pc64 #2 [ instructors] skiing cosine=0.2082 distance=0.7918 Beginners learn skiing on gentle bunny slopes with friendly[ instructors].
+  L21-pc64 #3 [ instrument] saxophone cosine=0.1779 distance=0.8221 A saxophone is a curved brass[ instrument] shaped a little like a hook.
+  L27-pc64 #1 [ helpers] robot cosine=0.1531 distance=0.8469 Some robot[ helpers] in hospitals carry medicine down long hallways.
+  L27-pc64 #2 [ a] gorilla cosine=0.1299 distance=0.8701 Scientists have taught[ a] gorilla to use sign language to share simple ideas.
+  L27-pc64 #3 [es] koala cosine=0.1275 distance=0.8725 Guid[es] ask everyone to whisper so the koala can keep sleeping peacefully.
+--- pos 18 [prompt] token_id=13 token='.'
+  L21-raw #1 [.] saxophone cosine=0.4063 distance=0.5937 Although it is made of brass, the saxophone belongs to the woodwind family[.]
+  L21-raw #2 [.] bicycle cosine=0.4043 distance=0.5957 Riding a bicycle to school is good exercise and keeps the air clean[.]
+  L21-raw #3 [.] scooter cosine=0.4014 distance=0.5986 A folding scooter can be tucked under a desk like a small bag[.]
+  L21-pc64 #1 [.] ambulance cosine=0.1668 distance=0.8332 Paramedics ride in the back of the ambulance to care for the patient[.]
+  L21-pc64 #2 [es] koala cosine=0.1640 distance=0.8360 Guid[es] ask everyone to whisper so the koala can keep sleeping peacefully.
+  L21-pc64 #3 [.] lamp cosine=0.1527 distance=0.8473 Next to the window, a tall floor lamp lights up the whole room[.]
+  L27-pc64 #1 [Next] lamp cosine=0.1282 distance=0.8718 [Next] to the window, a tall floor lamp lights up the whole room.
+  L27-pc64 #2 [ on] camel cosine=0.1197 distance=0.8803 At some fairs, children take short rides[ on] a gentle camel with a guide.
+  L27-pc64 #3 [,] rocket cosine=0.1188 distance=0.8812 At science camp[,] kids build a bottle rocket that shoots up with water.
+--- pos 19 [prompt] token_id=151645 token='<|im_end|>'
+  L21-raw #1 [ kang] kangaroo cosine=0.4116 distance=0.5884 Instead of walking, a[ kang]aroo hops quickly with both feet together.
+  L21-raw #2 [ kang] kangaroo cosine=0.4015 distance=0.5985 When resting, the[ kang]aroo leans back and balances on its sturdy tail.
+  L21-raw #3 [ kang] kangaroo cosine=0.3993 distance=0.6007 A[ kang]aroo has strong back legs, big feet, and a thick tail.
+  L21-pc64 #1 [.] doll cosine=0.1429 distance=0.8571 A favorite doll often joins pretend tea parties with stuffed animals[.]
+  L21-pc64 #2 [ instead] hippo cosine=0.1389 distance=0.8611 A hippo cannot float, so it walks along the river bottom[ instead].
+  L21-pc64 #3 [es] koala cosine=0.1383 distance=0.8617 Guid[es] ask everyone to whisper so the koala can keep sleeping peacefully.
+  L27-pc64 #1 [ pouch] kangaroo cosine=0.1477 distance=0.8523 The mother kangaroo carries her baby in a soft[ pouch] on her belly.
+  L27-pc64 #2 [ instead] hippo cosine=0.1385 distance=0.8615 A hippo cannot float, so it walks along the river bottom[ instead].
+  L27-pc64 #3 [.] van cosine=0.1114 distance=0.8886 The sliding door of the van opens so everyone can climb in easily[.]
+--- pos 20 [prompt] token_id=198 token='\n'
+  L21-raw #1 [.] doll cosine=0.4943 distance=0.5057 A favorite doll often joins pretend tea parties with stuffed animals[.]
+  L21-raw #2 [.] sofa cosine=0.4934 distance=0.5066 Another name for a sofa is a couch or a settee[.]
+  L21-raw #3 [.] bicycle cosine=0.4896 distance=0.5104 Riding a bicycle to school is good exercise and keeps the air clean[.]
+  L21-pc64 #1 [.] sofa cosine=0.1780 distance=0.8220 Another name for a sofa is a couch or a settee[.]
+  L21-pc64 #2 [.] train cosine=0.1558 distance=0.8442 Children wave from the bridge as the train rumbles past below them[.]
+  L21-pc64 #3 [.] basketball cosine=0.1473 distance=0.8527 A basketball is orange and bumpy with thin black lines around it[.]
+  L27-pc64 #1 [.] van cosine=0.1906 distance=0.8094 The sliding door of the van opens so everyone can climb in easily[.]
+  L27-pc64 #2 [.] bus cosine=0.1842 distance=0.8158 The driver opens the doors so the bus can let passengers climb aboard[.]
+  L27-pc64 #3 [.] koala cosine=0.1664 distance=0.8336 Guides ask everyone to whisper so the koala can keep sleeping peacefully[.]
+--- pos 21 [prompt] token_id=151644 token='<|im_start|>'
+  L21-raw #1 [ of] ukulele cosine=0.3857 distance=0.6143 On the beaches[ of] Hawaii, a ukulele often plays along with gentle waves.
+  L21-raw #2 [ the] van cosine=0.3832 distance=0.6168 The sliding door of[ the] van opens so everyone can climb in easily.
+  L21-raw #3 [,] ambulance cosine=0.3805 distance=0.6195 During school visits[,] paramedics let kids peek inside the ambulance and press the horn.
+  L21-pc64 #1 [,] banjo cosine=0.1497 distance=0.8503 Fast finger picking gives the banjo its bright, twangy[,] bouncing sound.
+  L21-pc64 #2 [-] strawberry cosine=0.1472 distance=0.8528 At pick-your[-]own farms, visitors fill baskets with every ripe strawberry they find.
+  L21-pc64 #3 [es] koala cosine=0.1369 distance=0.8631 Guid[es] ask everyone to whisper so the koala can keep sleeping peacefully.
+  L27-pc64 #1 [es] koala cosine=0.1523 distance=0.8477 Guid[es] ask everyone to whisper so the koala can keep sleeping peacefully.
+  L27-pc64 #2 [ words] xylophone cosine=0.1351 distance=0.8649 The name xylophone comes from Greek[ words] meaning wood and sound.
+  L27-pc64 #3 [ belly] kangaroo cosine=0.1163 distance=0.8837 The mother kangaroo carries her baby in a soft pouch on her[ belly].
+--- pos 22 [prompt] token_id=872 token='user'
+  L21-raw #1 [.] motorcycle cosine=0.3556 distance=0.6444 Stunt riders jump a motorcycle over ramps while the crowd cheers loudly[.]
+  L21-raw #2 [.] piano cosine=0.3532 distance=0.6468 Many children take weekly lessons to learn to play the piano well[.]
+  L21-raw #3 [.] koala cosine=0.3525 distance=0.6475 Guides ask everyone to whisper so the koala can keep sleeping peacefully[.]
+  L21-pc64 #1 [ rider] scooter cosine=0.1639 distance=0.8361 To get going, the[ rider] kicks the ground and the scooter rolls forward.
+  L21-pc64 #2 [str] yo-yo cosine=0.1629 distance=0.8371 A[str]onauts have taken a yo-yo into space to see how it works without gravity.
+  L21-pc64 #3 [ universe] chess cosine=0.1626 distance=0.8374 There are more possible chess games than atoms in the known[ universe].
+  L27-pc64 #1 [.] koala cosine=0.1587 distance=0.8413 Guides ask everyone to whisper so the koala can keep sleeping peacefully[.]
+  L27-pc64 #2 [.] pinwheel cosine=0.1419 distance=0.8581 A breeze from the open window keeps the pinwheel turning all afternoon[.]
+  L27-pc64 #3 [es] koala cosine=0.1335 distance=0.8665 Guid[es] ask everyone to whisper so the koala can keep sleeping peacefully.
+--- pos 23 [prompt] token_id=198 token='\n'
+  L21-raw #1 [.] motorcycle cosine=0.7438 distance=0.2562 Every motorcycle rider must wear a strong helmet to stay safe[.]
+  L21-raw #2 [.] piano cosine=0.7407 distance=0.2593 Many children take weekly lessons to learn to play the piano well[.]
+  L21-raw #3 [.] accordion cosine=0.7377 distance=0.2623 Street musicians in old towns often play the accordion for passing visitors[.]
+  L21-pc64 #1 [.] panda cosine=0.1746 distance=0.8254 A giant panda has black patches around its eyes and a fluffy white body[.]
+  L21-pc64 #2 [.] basketball cosine=0.1627 distance=0.8373 A basketball is orange and bumpy with thin black lines around it[.]
+  L21-pc64 #3 [.] bicycle cosine=0.1623 distance=0.8377 A bicycle has two wheels, pedals, handlebars, and a small seat[.]
+  L27-pc64 #1 [.] elephant cosine=0.2351 distance=0.7649 People say an elephant never forgets, because it remembers friends for years[.]
+  L27-pc64 #2 [.] van cosine=0.2319 distance=0.7681 The sliding door of the van opens so everyone can climb in easily[.]
+  L27-pc64 #3 [.] accordion cosine=0.2127 distance=0.7873 Street musicians in old towns often play the accordion for passing visitors[.]
+--- pos 24 [prompt] token_id=16429 token='Using'
+  L21-raw #1 [ using] basketball cosine=0.8326 distance=0.1674 A teacher invented basketball[ using] fruit baskets nailed to a gym wall.
+  L21-raw #2 [ use] helicopter cosine=0.8189 distance=0.1811 Firefighters[ use] a helicopter to drop buckets of water on forest fires.
+  L21-raw #3 [ uses] parrot cosine=0.8043 distance=0.1957 A parrot[ uses] its beak like a third foot when it climbs.
+  L21-pc64 #1 [ uses] parrot cosine=0.5590 distance=0.4410 A parrot[ uses] its beak like a third foot when it climbs.
+  L21-pc64 #2 [ using] basketball cosine=0.5555 distance=0.4445 A teacher invented basketball[ using] fruit baskets nailed to a gym wall.
+  L21-pc64 #3 [ using] golf cosine=0.5355 distance=0.4645 Each player tries to finish every golf hole[ using] as few strokes as possible.
+  L27-pc64 #1 [ uses] parrot cosine=0.3749 distance=0.6251 A parrot[ uses] its beak like a third foot when it climbs.
+  L27-pc64 #2 [ used] robot cosine=0.3628 distance=0.6372 A playwright first[ used] the word robot in a story about machine workers.
+  L27-pc64 #3 [ using] basketball cosine=0.3192 distance=0.6808 A teacher invented basketball[ using] fruit baskets nailed to a gym wall.
+--- pos 25 [prompt] token_id=279 token=' the'
+  L21-raw #1 [ the] robot cosine=0.8769 distance=0.1231 A playwright first used[ the] word robot in a story about machine workers.
+  L21-raw #2 [ the] camel cosine=0.8589 distance=0.1411 Travelers have used[ the] camel to carry heavy loads across the desert.
+  L21-raw #3 [ the] canoe cosine=0.8389 distance=0.1611 With gentle strokes,[ the] canoe slips silently across the still water.
+  L21-pc64 #1 [ the] robot cosine=0.4477 distance=0.5523 A playwright first used[ the] word robot in a story about machine workers.
+  L21-pc64 #2 [ the] xylophone cosine=0.4013 distance=0.5987 Alphabet books often use[ the] xylophone for the hard letter X.
+  L21-pc64 #3 [ the] camel cosine=0.3659 distance=0.6341 Travelers have used[ the] camel to carry heavy loads across the desert.
+  L27-pc64 #1 [ the] robot cosine=0.4029 distance=0.5971 A playwright first used[ the] word robot in a story about machine workers.
+  L27-pc64 #2 [ the] cello cosine=0.2704 distance=0.7296 Movie soundtracks often use[ the] cello to make a scene feel calm and tender.
+  L27-pc64 #3 [ the] camel cosine=0.2585 distance=0.7415 Travelers have used[ the] camel to carry heavy loads across the desert.
+--- pos 26 [prompt] token_id=6234 token=' secret'
+  L21-raw #1 [ seed] watermelon cosine=0.5635 distance=0.4365 Friends hold[ seed]-spitting contests while sharing watermelon at summer picnics.
+  L21-raw #2 [ seeds] pumpkin cosine=0.5352 distance=0.4648 Scooping out the[ seeds] lets a pumpkin be carved into a smiling face.
+  L21-raw #3 [ rocket] rocket cosine=0.5350 distance=0.4650 Parts of the[ rocket] fall away once their fuel is used up.
+  L21-pc64 #1 [ seed] watermelon cosine=0.2694 distance=0.7306 Friends hold[ seed]-spitting contests while sharing watermelon at summer picnics.
+  L21-pc64 #2 [ legends] archery cosine=0.2417 distance=0.7583 In old[ legends], heroes in the forest are famous for their archery skill.
+  L21-pc64 #3 [ second] bus cosine=0.2398 distance=0.7602 A double-decker bus has a[ second] floor of seats up a short staircase.
+  L27-pc64 #1 [ keys] saxophone cosine=0.2129 distance=0.7871 Shiny[ keys] on the saxophone cover holes along its golden body.
+  L27-pc64 #2 [ whisper] koala cosine=0.1766 distance=0.8234 Guides ask everyone to[ whisper] so the koala can keep sleeping peacefully.
+  L27-pc64 #3 [ seed] watermelon cosine=0.1467 distance=0.8533 Friends hold[ seed]-spitting contests while sharing watermelon at summer picnics.
+--- pos 27 [prompt] token_id=2038 token=' code'
+  L21-raw #1 [ program] checkers cosine=0.7070 distance=0.2930 A computer[ program] solved checkers completely, so it never loses.
+  L21-raw #2 [books] carrot cosine=0.6794 distance=0.3206 In story[books], a rabbit happily munches a carrot from the farmer's garden.
+  L21-raw #3 [books] harp cosine=0.6794 distance=0.3206 In story[books], a harp is often drawn with angels on fluffy clouds.
+  L21-pc64 #1 [ program] checkers cosine=0.2249 distance=0.7751 A computer[ program] solved checkers completely, so it never loses.
+  L21-pc64 #2 [ game] checkers cosine=0.2108 distance=0.7892 In cozy[ game] cafes, friends sip cocoa over a long checkers match.
+  L21-pc64 #3 [ number] ambulance cosine=0.2083 distance=0.7917 Children learn to call for an ambulance by dialing the emergency[ number].
+  L27-pc64 #1 [ word] robot cosine=0.2310 distance=0.7690 A playwright first used the[ word] robot in a story about machine workers.
+  L27-pc64 #2 [ keys] saxophone cosine=0.2199 distance=0.7801 Shiny[ keys] on the saxophone cover holes along its golden body.
+  L27-pc64 #3 [ number] ambulance cosine=0.2196 distance=0.7804 Children learn to call for an ambulance by dialing the emergency[ number].
+--- pos 28 [prompt] token_id=12731 token=' mapping'
+  L21-raw #1 [ the] dominoes cosine=0.6607 distance=0.3393 Players match[ the] dots on the ends of their dominoes to build a chain.
+  L21-raw #2 [ pattern] pineapple cosine=0.6403 distance=0.3597 The bumpy[ pattern] on a pineapple looks like little diamond shapes.
+  L21-raw #3 [ colors] puzzle cosine=0.6350 distance=0.3650 Matching[ colors] and shapes helps each puzzle piece snap into place.
+  L21-pc64 #1 [ the] dominoes cosine=0.2375 distance=0.7625 Players match[ the] dots on the ends of their dominoes to build a chain.
+  L21-pc64 #2 [ing] checkers cosine=0.2073 distance=0.7927 Jump[ing] over an opponent's piece removes it from the checkers board.
+  L21-pc64 #3 [ tuning] banjo cosine=0.2049 distance=0.7951 Five strings run along the neck of the banjo to small[ tuning] pegs.
+  L27-pc64 #1 [ the] dominoes cosine=0.2179 distance=0.7821 Players match[ the] dots on the ends of their dominoes to build a chain.
+  L27-pc64 #2 [oring] tennis cosine=0.2136 distance=0.7864 Sc[oring] in tennis uses odd words like love, deuce, and advantage.
+  L27-pc64 #3 [ machine] seesaw cosine=0.1869 distance=0.8131 A seesaw works like a lever, the same simple[ machine] used in a crowbar.
+--- pos 29 [prompt] token_id=11 token=','
+  L21-raw #1 [,] pumpkin cosine=0.8353 distance=0.1647 In the autumn patch[,] each pumpkin sits among wide leaves and twisting vines.
+  L21-raw #2 [,] taxi cosine=0.8331 distance=0.1669 In pretend play[,] one child drives the taxi while friends ride in back.
+  L21-raw #3 [,] carrot cosine=0.8249 distance=0.1751 In storybooks[,] a rabbit happily munches a carrot from the farmer's garden.
+  L21-pc64 #1 [,] canoe cosine=0.3359 distance=0.6641 With gentle strokes[,] the canoe slips silently across the still water.
+  L21-pc64 #2 [,] pumpkin cosine=0.3083 distance=0.6917 In the autumn patch[,] each pumpkin sits among wide leaves and twisting vines.
+  L21-pc64 #3 [,] taxi cosine=0.2841 distance=0.7159 In pretend play[,] one child drives the taxi while friends ride in back.
+  L27-pc64 #1 [.] tennis cosine=0.2824 distance=0.7176 Scoring in tennis uses odd words like love, deuce, and advantage[.]
+  L27-pc64 #2 [,] pumpkin cosine=0.2699 distance=0.7301 In the autumn patch[,] each pumpkin sits among wide leaves and twisting vines.
+  L27-pc64 #3 [.] puzzle cosine=0.2356 distance=0.7644 In the newspaper, a crossword puzzle waits with empty squares to fill[.]
+--- pos 30 [prompt] token_id=2968 token=' give'
+  L21-raw #1 [ give] gymnastics cosine=0.7691 distance=0.2309 Judges[ give] each gymnastics routine a score for skill and grace.
+  L21-raw #2 [ give] tiger cosine=0.7614 distance=0.2386 Keepers[ give] the tiger a leafy enclosure with a stream running through it.
+  L21-raw #3 [ gives] trumpet cosine=0.7556 distance=0.2444 A cone-shaped mute in the bell[ gives] the trumpet a muffled, buzzy tone.
+  L21-pc64 #1 [ give] gymnastics cosine=0.5514 distance=0.4486 Judges[ give] each gymnastics routine a score for skill and grace.
+  L21-pc64 #2 [ give] tiger cosine=0.5420 distance=0.4580 Keepers[ give] the tiger a leafy enclosure with a stream running through it.
+  L21-pc64 #3 [ gives] trumpet cosine=0.5414 distance=0.4586 A cone-shaped mute in the bell[ gives] the trumpet a muffled, buzzy tone.
+  L27-pc64 #1 [ gives] trumpet cosine=0.3069 distance=0.6931 A cone-shaped mute in the bell[ gives] the trumpet a muffled, buzzy tone.
+  L27-pc64 #2 [ give] gymnastics cosine=0.3007 distance=0.6993 Judges[ give] each gymnastics routine a score for skill and grace.
+  L27-pc64 #3 [ give] seesaw cosine=0.2934 distance=0.7066 Handles at each end of the seesaw[ give] riders something to hold.
+--- pos 31 [prompt] token_id=2326 token=' three'
+  L21-raw #1 [ three] trumpet cosine=0.7709 distance=0.2291 Three piston valves on the trumpet are pressed down by[ three] fingers.
+  L21-raw #2 [ three] basketball cosine=0.7438 distance=0.2562 A long shot from far away scores[ three] points in a basketball game.
+  L21-raw #3 [ three] bowling cosine=0.7434 distance=0.2566 A bowling ball is heavy and shiny with[ three] finger holes.
+  L21-pc64 #1 [ three] bowling cosine=0.5072 distance=0.4928 A bowling ball is heavy and shiny with[ three] finger holes.
+  L21-pc64 #2 [ three] trumpet cosine=0.4962 distance=0.5038 Three piston valves on the trumpet are pressed down by[ three] fingers.
+  L21-pc64 #3 [ three] basketball cosine=0.4492 distance=0.5508 A long shot from far away scores[ three] points in a basketball game.
+  L27-pc64 #1 [ possible] chess cosine=0.2896 distance=0.7104 There are more[ possible] chess games than atoms in the known universe.
+  L27-pc64 #2 [ with] puzzle cosine=0.2608 distance=0.7392 In the newspaper, a crossword puzzle waits[ with] empty squares to fill.
+  L27-pc64 #3 [ fifty] puzzle cosine=0.2486 distance=0.7514 The biggest puzzle ever sold had more than[ fifty] thousand pieces.
+--- pos 32 [prompt] token_id=42675 token=' clues'
+  L21-raw #1 [ puzzle] puzzle cosine=0.6711 distance=0.3289 Solving a[ puzzle] gives the brain exercise and helps build patience too.
+  L21-raw #2 [ points] pinwheel cosine=0.6213 distance=0.3787 Four curled[ points] meet at a pin in the pinwheel center.
+  L21-raw #3 [ingles] tambourine cosine=0.6209 distance=0.3791 The j[ingles] on a tambourine are called zils, and they clink together.
+  L21-pc64 #1 [ puzzle] puzzle cosine=0.2825 distance=0.7175 Solving a[ puzzle] gives the brain exercise and helps build patience too.
+  L21-pc64 #2 [ puzzle] puzzle cosine=0.2497 distance=0.7503 The biggest[ puzzle] ever sold had more than fifty thousand pieces.
+  L21-pc64 #3 [ crossword] puzzle cosine=0.2360 distance=0.7640 In the newspaper, a[ crossword] puzzle waits with empty squares to fill.
+  L27-pc64 #1 [ puzzle] puzzle cosine=0.3365 distance=0.6635 Solving a[ puzzle] gives the brain exercise and helps build patience too.
+  L27-pc64 #2 [ puzzle] puzzle cosine=0.2589 distance=0.7411 The biggest[ puzzle] ever sold had more than fifty thousand pieces.
+  L27-pc64 #3 [ rhyme] seesaw cosine=0.2331 distance=0.7669 Kids sing a[ rhyme] as they bounce up and down on the seesaw together.
+--- pos 33 [prompt] token_id=911 token=' about'
+  L21-raw #1 [ about] rhino cosine=0.7504 distance=0.2496 Many school projects are[ about] how people help the rhino stay safe.
+  L21-raw #2 [ for] sofa cosine=0.7461 distance=0.2539 Another name[ for] a sofa is a couch or a settee.
+  L21-raw #3 [ about] robot cosine=0.7423 distance=0.2577 A playwright first used the word robot in a story[ about] machine workers.
+  L21-pc64 #1 [ about] rhino cosine=0.3801 distance=0.6199 Many school projects are[ about] how people help the rhino stay safe.
+  L21-pc64 #2 [ about] baseball cosine=0.3299 distance=0.6701 Kids trade baseball cards and argue[ about] their favorite teams.
+  L21-pc64 #3 [ about] table cosine=0.3183 distance=0.6817 Everyone gathers around the table to share meals and talk[ about] the day.
+  L27-pc64 #1 [ about] rhino cosine=0.2464 distance=0.7536 Many school projects are[ about] how people help the rhino stay safe.
+  L27-pc64 #2 [ at] gorilla cosine=0.2363 distance=0.7637 People are amazed[ at] how gently a big gorilla cradles its tiny baby.
+  L27-pc64 #3 [ with] puzzle cosine=0.2351 distance=0.7649 In the newspaper, a crossword puzzle waits[ with] empty squares to fill.
+--- pos 34 [prompt] token_id=1128 token=' what'
+  L21-raw #1 [ what] puzzle cosine=0.8036 distance=0.1964 The picture on the box shows[ what] the finished puzzle will look like.
+  L21-raw #2 [ the] puzzle cosine=0.7063 distance=0.2937 The picture on the box shows what[ the] finished puzzle will look like.
+  L21-raw #3 [ for] sofa cosine=0.6606 distance=0.3394 Another name[ for] a sofa is a couch or a settee.
+  L21-pc64 #1 [ what] puzzle cosine=0.6386 distance=0.3614 The picture on the box shows[ what] the finished puzzle will look like.
+  L21-pc64 #2 [ who] cherry cosine=0.2853 distance=0.7147 Kids compare[ who] can spit a cherry pit the farthest in the yard.
+  L21-pc64 #3 [ the] puzzle cosine=0.2602 distance=0.7398 The picture on the box shows what[ the] finished puzzle will look like.
+  L27-pc64 #1 [ what] puzzle cosine=0.4864 distance=0.5136 The picture on the box shows[ what] the finished puzzle will look like.
+  L27-pc64 #2 [ how] rhino cosine=0.2246 distance=0.7754 Many school projects are about[ how] people help the rhino stay safe.
+  L27-pc64 #3 [ a] peach cosine=0.1729 distance=0.8271 An old Japanese tale tells of a peach that held[ a] tiny baby boy.
+--- pos 35 [prompt] token_id=220 token=' '
+  L21-raw #1 [ for] sofa cosine=0.6186 distance=0.3814 Another name[ for] a sofa is a couch or a settee.
+  L21-raw #2 [ a] sofa cosine=0.6141 distance=0.3859 Another name for[ a] sofa is a couch or a settee.
+  L21-raw #3 [ the] puzzle cosine=0.6109 distance=0.3891 The picture on the box shows what[ the] finished puzzle will look like.
+  L21-pc64 #1 [ word] ambulance cosine=0.1775 distance=0.8225 The[ word] on the front of an ambulance is printed backward for mirrors.
+  L21-pc64 #2 [ word] karate cosine=0.1775 distance=0.8225 The[ word] karate means empty hand, since no tools are used.
+  L21-pc64 #3 [ for] sofa cosine=0.1680 distance=0.8320 Another name[ for] a sofa is a couch or a settee.
+  L27-pc64 #1 [.] tambourine cosine=0.2053 distance=0.7947 Shaking the tambourine makes the little cymbals jingle all at once[.]
+  L27-pc64 #2 [.] elephant cosine=0.2016 distance=0.7984 People say an elephant never forgets, because it remembers friends for years[.]
+  L27-pc64 #3 [.] van cosine=0.1986 distance=0.8014 The sliding door of the van opens so everyone can climb in easily[.]
+--- pos 36 [prompt] token_id=21 token='6'
+  L21-raw #1 [ six] guitar cosine=0.6451 distance=0.3549 A guitar has a curvy wooden body, a long neck, and[ six] strings.
+  L21-raw #2 [ two] yo-yo cosine=0.6212 distance=0.3788 A yo-yo is[ two] round discs joined by a short axle in the middle.
+  L21-raw #3 [ sixty] chess cosine=0.6156 distance=0.3844 A chess board has[ sixty]-four squares in a checkered pattern of light and dark.
+  L21-pc64 #1 [ six] guitar cosine=0.3539 distance=0.6461 A guitar has a curvy wooden body, a long neck, and[ six] strings.
+  L21-pc64 #2 [ sixty] chess cosine=0.3246 distance=0.6754 A chess board has[ sixty]-four squares in a checkered pattern of light and dark.
+  L21-pc64 #3 [elve] checkers cosine=0.3001 distance=0.6999 Tw[elve] round, flat pieces of one color belong to each checkers player.
+  L27-pc64 #1 [ four] sandcastle cosine=0.1866 distance=0.8134 The tallest sandcastle ever built rose higher than a[ four]-story building.
+  L27-pc64 #2 [ X] xylophone cosine=0.1784 distance=0.8216 Alphabet books often use the xylophone for the hard letter[ X].
+  L27-pc64 #3 [elve] checkers cosine=0.1717 distance=0.8283 Tw[elve] round, flat pieces of one color belong to each checkers player.
+--- pos 37 [prompt] token_id=17 token='2'
+  L21-raw #1 [ two] yo-yo cosine=0.5705 distance=0.4295 A yo-yo is[ two] round discs joined by a short axle in the middle.
+  L21-raw #2 [ sixty] chess cosine=0.5473 distance=0.4527 A chess board has[ sixty]-four squares in a checkered pattern of light and dark.
+  L21-raw #3 [ the] puzzle cosine=0.5454 distance=0.4546 The picture on the box shows what[ the] finished puzzle will look like.
+  L21-pc64 #1 [ sixty] chess cosine=0.2771 distance=0.7229 A chess board has[ sixty]-four squares in a checkered pattern of light and dark.
+  L21-pc64 #2 [ two] yo-yo cosine=0.2684 distance=0.7316 A yo-yo is[ two] round discs joined by a short axle in the middle.
+  L21-pc64 #3 [-seven] harp cosine=0.2438 distance=0.7562 A big concert harp has forty[-seven] strings stretched over its frame.
+  L27-pc64 #1 [ X] xylophone cosine=0.1614 distance=0.8386 Alphabet books often use the xylophone for the hard letter[ X].
+  L27-pc64 #2 [ two] pineapple cosine=0.1505 distance=0.8495 It takes about[ two] years for one pineapple to grow and ripen.
+  L27-pc64 #3 [ twelve] airplane cosine=0.1484 distance=0.8516 The first airplane flight lasted only[ twelve] seconds over a sandy beach.
+--- pos 38 [prompt] token_id=17 token='2'
+  L21-raw #1 [ the] puzzle cosine=0.5669 distance=0.4331 The picture on the box shows what[ the] finished puzzle will look like.
+  L21-raw #2 [ two] yo-yo cosine=0.5587 distance=0.4413 A yo-yo is[ two] round discs joined by a short axle in the middle.
+  L21-raw #3 [ two] volleyball cosine=0.5577 distance=0.4423 On sandy beaches, teams of[ two] play volleyball barefoot in the sun.
+  L21-pc64 #1 [ thousand] kite cosine=0.2255 distance=0.7745 People in China flew a kite more than two[ thousand] years ago.
+  L21-pc64 #2 [ two] yo-yo cosine=0.2253 distance=0.7747 A yo-yo is[ two] round discs joined by a short axle in the middle.
+  L21-pc64 #3 [elve] checkers cosine=0.2091 distance=0.7909 Tw[elve] round, flat pieces of one color belong to each checkers player.
+  L27-pc64 #1 [o] hippo cosine=0.1862 distance=0.8138 The name hipp[o] comes from an old word meaning river horse.
+  L27-pc64 #2 [phone] xylophone cosine=0.1823 distance=0.8177 The name xylo[phone] comes from Greek words meaning wood and sound.
+  L27-pc64 #3 [ X] xylophone cosine=0.1812 distance=0.8188 Alphabet books often use the xylophone for the hard letter[ X].
+--- pos 39 [prompt] token_id=3363 token=' means'
+  L21-raw #1 [ like] puzzle cosine=0.6631 distance=0.3369 The picture on the box shows what the finished puzzle will look[ like].
+  L21-raw #2 [ costs] taxi cosine=0.6399 distance=0.3601 Inside the taxi, a small meter shows how much the ride[ costs].
+  L21-raw #3 [ works] yo-yo cosine=0.6375 distance=0.3625 Astronauts have taken a yo-yo into space to see how it[ works] without gravity.
+  L21-pc64 #1 [ means] karate cosine=0.2783 distance=0.7217 The word karate[ means] empty hand, since no tools are used.
+  L21-pc64 #2 [ like] puzzle cosine=0.2447 distance=0.7553 The picture on the box shows what the finished puzzle will look[ like].
+  L21-pc64 #3 [ mean] ukulele cosine=0.2229 distance=0.7771 The name ukulele is often said to[ mean] jumping flea in Hawaiian.
+  L27-pc64 #1 [ costs] taxi cosine=0.2134 distance=0.7866 Inside the taxi, a small meter shows how much the ride[ costs].
+  L27-pc64 #2 [ like] puzzle cosine=0.1988 distance=0.8012 The picture on the box shows what the finished puzzle will look[ like].
+  L27-pc64 #3 [ needed] archery cosine=0.1844 distance=0.8156 In archery, a bow, a string, and a quiver of arrows are[ needed].
+--- pos 40 [prompt] token_id=11 token=','
+  L21-raw #1 [,] monkey cosine=0.7656 distance=0.2344 Friends groom each other[,] and a monkey will pick bits from a friend's fur.
+  L21-raw #2 [,] xylophone cosine=0.7639 distance=0.2361 Each bar of the xylophone plays one note[,] so players can run up scales.
+  L21-raw #3 [,] flute cosine=0.7616 distance=0.2384 Small round holes run down the flute[,] covered by padded keys.
+  L21-pc64 #1 [,] xylophone cosine=0.3587 distance=0.6413 Each bar of the xylophone plays one note[,] so players can run up scales.
+  L21-pc64 #2 [,] chess cosine=0.3515 distance=0.6485 Each chess player starts with sixteen pieces[,] including a king and a queen.
+  L21-pc64 #3 [,] monkey cosine=0.3447 distance=0.6553 The zoo gives every monkey ropes[,] ladders, and platforms to explore and climb.
+  L27-pc64 #1 [,] monkey cosine=0.3287 distance=0.6713 The zoo gives every monkey ropes[,] ladders, and platforms to explore and climb.
+  L27-pc64 #2 [,] xylophone cosine=0.3036 distance=0.6964 Each bar of the xylophone plays one note[,] so players can run up scales.
+  L27-pc64 #3 [,] chair cosine=0.2919 distance=0.7081 A chair has four legs[,] a flat seat, and a back to lean against.
+--- pos 41 [prompt] token_id=2041 token=' without'
+  L21-raw #1 [ without] yo-yo cosine=0.6892 distance=0.3108 Astronauts have taken a yo-yo into space to see how it works[ without] gravity.
+  L21-raw #2 [ without] bowling cosine=0.6805 distance=0.3195 Bumpers in the gutters help little kids enjoy bowling[ without] missing every pin.
+  L21-raw #3 [ without] bicycle cosine=0.6796 distance=0.3204 When the rider pushes the pedals, the bicycle moves forward[ without] any fuel.
+  L21-pc64 #1 [ without] bicycle cosine=0.5256 distance=0.4744 When the rider pushes the pedals, the bicycle moves forward[ without] any fuel.
+  L21-pc64 #2 [ without] yo-yo cosine=0.5048 distance=0.4952 Astronauts have taken a yo-yo into space to see how it works[ without] gravity.
+  L21-pc64 #3 [ without] bowling cosine=0.4895 distance=0.5105 Bumpers in the gutters help little kids enjoy bowling[ without] missing every pin.
+  L27-pc64 #1 [ without] bicycle cosine=0.2851 distance=0.7149 When the rider pushes the pedals, the bicycle moves forward[ without] any fuel.
+  L27-pc64 #2 [ without] eagle cosine=0.2574 distance=0.7426 An eagle soars for hours on warm rising air[ without] flapping.
+  L27-pc64 #3 [ before] guitar cosine=0.2408 distance=0.7592 Many songwriters work out a new tune on a guitar[ before] recording it.
+--- pos 42 [prompt] token_id=3512 token=' ever'
+  L21-raw #1 [ never] checkers cosine=0.6015 distance=0.3985 A computer program solved checkers completely, so it[ never] loses.
+  L21-raw #2 [ never] soccer cosine=0.5851 distance=0.4149 Players kick and pass with their feet,[ never] touching the soccer ball with hands.
+  L21-raw #3 [ never] elephant cosine=0.5582 distance=0.4418 People say an elephant[ never] forgets, because it remembers friends for years.
+  L21-pc64 #1 [ never] soccer cosine=0.3591 distance=0.6409 Players kick and pass with their feet,[ never] touching the soccer ball with hands.
+  L21-pc64 #2 [ never] elephant cosine=0.3491 distance=0.6509 People say an elephant[ never] forgets, because it remembers friends for years.
+  L21-pc64 #3 [ never] checkers cosine=0.3284 distance=0.6716 A computer program solved checkers completely, so it[ never] loses.
+  L27-pc64 #1 [ by] puzzle cosine=0.2359 distance=0.7641 Many people start a puzzle[ by] finding all the straight edge pieces first.
+  L27-pc64 #2 [ before] guitar cosine=0.2292 distance=0.7708 Many songwriters work out a new tune on a guitar[ before] recording it.
+  L27-pc64 #3 [ without] eagle cosine=0.2278 distance=0.7722 An eagle soars for hours on warm rising air[ without] flapping.
+--- pos 43 [prompt] token_id=4378 token=' writing'
+  L21-raw #1 [ writing] archery cosine=0.5769 distance=0.4231 People practiced archery for hunting thousands of years before[ writing] existed.
+  L21-raw #2 [ draw] marbles cosine=0.4797 distance=0.5203 On playground dirt, kids[ draw] a circle and set their marbles inside it.
+  L21-raw #3 [bble] crayon cosine=0.4797 distance=0.5203 Toddlers grip a fat crayon in their fist to scri[bble] their first drawings.
+  L21-pc64 #1 [ writing] archery cosine=0.4256 distance=0.5744 People practiced archery for hunting thousands of years before[ writing] existed.
+  L21-pc64 #2 [bble] crayon cosine=0.2709 distance=0.7291 Toddlers grip a fat crayon in their fist to scri[bble] their first drawings.
+  L21-pc64 #3 [ recording] guitar cosine=0.2309 distance=0.7691 Many songwriters work out a new tune on a guitar before[ recording] it.
+  L27-pc64 #1 [ writing] archery cosine=0.2097 distance=0.7903 People practiced archery for hunting thousands of years before[ writing] existed.
+  L27-pc64 #2 [ recording] guitar cosine=0.1740 distance=0.8260 Many songwriters work out a new tune on a guitar before[ recording] it.
+  L27-pc64 #3 [ find] rhino cosine=0.1616 distance=0.8384 You can[ find] a rhino in grasslands and forests of Africa and southern Asia.
+--- pos 44 [prompt] token_id=279 token=' the'
+  L21-raw #1 [ the] xylophone cosine=0.7477 distance=0.2523 Alphabet books often use[ the] xylophone for the hard letter X.
+  L21-raw #2 [ the] zebra cosine=0.7410 distance=0.2590 In picture books,[ the] zebra is often drawn as a horse in pajamas.
+  L21-raw #3 [ the] owl cosine=0.7395 distance=0.2605 Campers listen quietly for[ the] hoot of an owl after the fire dies down.
+  L21-pc64 #1 [ writing] archery cosine=0.2688 distance=0.7312 People practiced archery for hunting thousands of years before[ writing] existed.
+  L21-pc64 #2 [ the] owl cosine=0.2207 distance=0.7793 Campers listen quietly for the hoot of an owl after[ the] fire dies down.
+  L21-pc64 #3 [ the] xylophone cosine=0.2064 distance=0.7936 Alphabet books often use[ the] xylophone for the hard letter X.
+  L27-pc64 #1 [ the] ambulance cosine=0.2620 distance=0.7380 Children learn to call for an ambulance by dialing[ the] emergency number.
+  L27-pc64 #2 [ the] robot cosine=0.2513 distance=0.7487 A playwright first used[ the] word robot in a story about machine workers.
+  L27-pc64 #3 [ with] puzzle cosine=0.2493 distance=0.7507 In the newspaper, a crossword puzzle waits[ with] empty squares to fill.
+--- pos 45 [prompt] token_id=1931 token=' real'
+  L21-raw #1 [ real] submarine cosine=0.6657 distance=0.3343 Museum visitors can climb inside a[ real] submarine and see its narrow bunks.
+  L21-raw #2 [ same] zebra cosine=0.5375 distance=0.4625 No two animals share the[ same] stripes, and each zebra has its own pattern.
+  L21-raw #3 [ the] zebra cosine=0.5318 distance=0.4682 In picture books,[ the] zebra is often drawn as a horse in pajamas.
+  L21-pc64 #1 [ real] submarine cosine=0.4886 distance=0.5114 Museum visitors can climb inside a[ real] submarine and see its narrow bunks.
+  L21-pc64 #2 [ really] pineapple cosine=0.3147 distance=0.6853 A pineapple is[ really] many small fruits joined together into one.
+  L21-pc64 #3 [ really] peach cosine=0.3067 distance=0.6933 A smooth nectarine is[ really] a peach without the fuzzy skin.
+  L27-pc64 #1 [ real] submarine cosine=0.2443 distance=0.7557 Museum visitors can climb inside a[ real] submarine and see its narrow bunks.
+  L27-pc64 #2 [ the] ambulance cosine=0.2149 distance=0.7851 Children learn to call for an ambulance by dialing[ the] emergency number.
+  L27-pc64 #3 [ possible] chess cosine=0.2097 distance=0.7903 There are more[ possible] chess games than atoms in the known universe.
+--- pos 46 [prompt] token_id=3409 token=' word'
+  L21-raw #1 [ word] giraffe cosine=0.7276 distance=0.2724 Many children first learn the[ word] giraffe from a colorful alphabet book.
+  L21-raw #2 [ word] robot cosine=0.7158 distance=0.2842 A playwright first used the[ word] robot in a story about machine workers.
+  L21-raw #3 [ word] karate cosine=0.7023 distance=0.2977 The[ word] karate means empty hand, since no tools are used.
+  L21-pc64 #1 [ word] karate cosine=0.5505 distance=0.4495 The[ word] karate means empty hand, since no tools are used.
+  L21-pc64 #2 [ word] ambulance cosine=0.5505 distance=0.4495 The[ word] on the front of an ambulance is printed backward for mirrors.
+  L21-pc64 #3 [ word] giraffe cosine=0.5032 distance=0.4968 Many children first learn the[ word] giraffe from a colorful alphabet book.
+  L27-pc64 #1 [ word] karate cosine=0.4785 distance=0.5215 The[ word] karate means empty hand, since no tools are used.
+  L27-pc64 #2 [ word] ambulance cosine=0.4785 distance=0.5215 The[ word] on the front of an ambulance is printed backward for mirrors.
+  L27-pc64 #3 [ word] giraffe cosine=0.4115 distance=0.5885 Many children first learn the[ word] giraffe from a colorful alphabet book.
+--- pos 47 [prompt] token_id=13 token='.'
+  L21-raw #1 [.] koala cosine=0.7529 distance=0.2471 Guides ask everyone to whisper so the koala can keep sleeping peacefully[.]
+  L21-raw #2 [.] tambourine cosine=0.7515 distance=0.2485 Shaking the tambourine makes the little cymbals jingle all at once[.]
+  L21-raw #3 [.] flamingo cosine=0.7482 distance=0.2518 Young dancers try to balance on one foot just like the flamingo does[.]
+  L21-pc64 #1 [.] tambourine cosine=0.2166 distance=0.7834 Shaking the tambourine makes the little cymbals jingle all at once[.]
+  L21-pc64 #2 [.] seesaw cosine=0.2151 distance=0.7849 Kids sing a rhyme as they bounce up and down on the seesaw together[.]
+  L21-pc64 #3 [.] train cosine=0.2113 distance=0.7887 Children wave from the bridge as the train rumbles past below them[.]
+  L27-pc64 #1 [.] tambourine cosine=0.2072 distance=0.7928 Shaking the tambourine makes the little cymbals jingle all at once[.]
+  L27-pc64 #2 [.] koala cosine=0.1692 distance=0.8308 Guides ask everyone to whisper so the koala can keep sleeping peacefully[.]
+  L27-pc64 #3 [.] puzzle cosine=0.1691 distance=0.8309 In the newspaper, a crossword puzzle waits with empty squares to fill[.]
+--- pos 48 [prompt] token_id=151645 token='<|im_end|>'
+  L21-raw #1 [ kang] kangaroo cosine=0.3970 distance=0.6030 Instead of walking, a[ kang]aroo hops quickly with both feet together.
+  L21-raw #2 [ kang] kangaroo cosine=0.3957 distance=0.6043 When resting, the[ kang]aroo leans back and balances on its sturdy tail.
+  L21-raw #3 [ kang] kangaroo cosine=0.3918 distance=0.6082 Out in the dry Australian outback, a[ kang]aroo bounds over red dusty ground.
+  L21-pc64 #1 [.] saxophone cosine=0.1573 distance=0.8427 Although it is made of brass, the saxophone belongs to the woodwind family[.]
+  L21-pc64 #2 [ instead] hippo cosine=0.1534 distance=0.8466 A hippo cannot float, so it walks along the river bottom[ instead].
+  L21-pc64 #3 [.] sofa cosine=0.1503 distance=0.8497 Another name for a sofa is a couch or a settee[.]
+  L27-pc64 #1 [ instead] hippo cosine=0.1669 distance=0.8331 A hippo cannot float, so it walks along the river bottom[ instead].
+  L27-pc64 #2 [ pouch] kangaroo cosine=0.1468 distance=0.8532 The mother kangaroo carries her baby in a soft[ pouch] on her belly.
+  L27-pc64 #3 [.] van cosine=0.1376 distance=0.8624 The sliding door of the van opens so everyone can climb in easily[.]
+--- pos 49 [prompt] token_id=198 token='\n'
+  L21-raw #1 [.] owl cosine=0.3353 distance=0.6647 Special neck bones let the owl turn its head almost all the way around[.]
+  L21-raw #2 [.] koala cosine=0.3345 distance=0.6655 Guides ask everyone to whisper so the koala can keep sleeping peacefully[.]
+  L21-raw #3 [.] harmonica cosine=0.3338 distance=0.6662 Folk singers wear a harmonica on a neck holder while strumming along[.]
+  L21-pc64 #1 [ to] guitar cosine=0.1191 distance=0.8809 Around the campfire, a guitar is passed from friend[ to] friend.
+  L21-pc64 #2 [op] helicopter cosine=0.1110 distance=0.8890 The loud whop-wh[op] sound of a helicopter comes from its whirling blades.
+  L21-pc64 #3 [.] owl cosine=0.1070 distance=0.8930 Special neck bones let the owl turn its head almost all the way around[.]
+  L27-pc64 #1 [ pouch] kangaroo cosine=0.1040 distance=0.8960 The mother kangaroo carries her baby in a soft[ pouch] on her belly.
+  L27-pc64 #2 [Within] hockey cosine=0.1017 distance=0.8983 [Within] the ice rink, the hockey crowd sits behind tall glass walls.
+  L27-pc64 #3 [ accordion] accordion cosine=0.0998 distance=0.9002 An[ accordion] has pleated bellows in the middle that stretch and squeeze.
+--- pos 50 [prompt] token_id=151644 token='<|im_start|>'
+  L21-raw #1 [ f] robot cosine=0.3456 distance=0.6544 At science[ f]airs, students show off a robot that can sort colored blocks.
+  L21-raw #2 [ kang] kangaroo cosine=0.3427 distance=0.6573 Instead of walking, a[ kang]aroo hops quickly with both feet together.
+  L21-raw #3 [ kang] kangaroo cosine=0.3426 distance=0.6574 When resting, the[ kang]aroo leans back and balances on its sturdy tail.
+  L21-pc64 #1 [-] strawberry cosine=0.1506 distance=0.8494 At pick-your[-]own farms, visitors fill baskets with every ripe strawberry they find.
+  L21-pc64 #2 [.] archery cosine=0.1362 distance=0.8638 Campers cheer when a friend's archery arrow lands near the bullseye[.]
+  L21-pc64 #3 [.] train cosine=0.1324 distance=0.8676 Children wave from the bridge as the train rumbles past below them[.]
+  L27-pc64 #1 [ behind] swan cosine=0.1375 distance=0.8625 Children watch the swan with its cygnets paddling close[ behind].
+  L27-pc64 #2 [-] strawberry cosine=0.1175 distance=0.8825 At pick-your[-]own farms, visitors fill baskets with every ripe strawberry they find.
+  L27-pc64 #3 [ camp] rocket cosine=0.1157 distance=0.8843 At science[ camp], kids build a bottle rocket that shoots up with water.
+--- pos 51 [prompt] token_id=77091 token='assistant'
+  L21-raw #1 [.] panda cosine=0.4913 distance=0.5087 A giant panda has black patches around its eyes and a fluffy white body[.]
+  L21-raw #2 [.] puzzle cosine=0.4894 distance=0.5106 In the newspaper, a crossword puzzle waits with empty squares to fill[.]
+  L21-raw #3 [.] swan cosine=0.4823 distance=0.5177 Snowy white feathers cover the swan, and its long neck bends gracefully[.]
+  L21-pc64 #1 [.] puzzle cosine=0.1586 distance=0.8414 In the newspaper, a crossword puzzle waits with empty squares to fill[.]
+  L21-pc64 #2 [ universe] chess cosine=0.1349 distance=0.8651 There are more possible chess games than atoms in the known[ universe].
+  L21-pc64 #3 [olving] puzzle cosine=0.1337 distance=0.8663 S[olving] a puzzle gives the brain exercise and helps build patience too.
+  L27-pc64 #1 [.] koala cosine=0.1776 distance=0.8224 Guides ask everyone to whisper so the koala can keep sleeping peacefully[.]
+  L27-pc64 #2 [.] tambourine cosine=0.1334 distance=0.8666 Shaking the tambourine makes the little cymbals jingle all at once[.]
+  L27-pc64 #3 [.] robot cosine=0.1257 distance=0.8743 Kids build a simple robot from a kit and program it to dance[.]
+--- pos 52 [final_prompt] token_id=198 token='\n'
+  L21-raw #1 [.] koala cosine=0.6318 distance=0.3682 Guides ask everyone to whisper so the koala can keep sleeping peacefully[.]
+  L21-raw #2 [.] flamingo cosine=0.6316 distance=0.3684 Young dancers try to balance on one foot just like the flamingo does[.]
+  L21-raw #3 [.] saxophone cosine=0.6308 distance=0.3692 Cartoon cats in fancy hats sometimes play a cool saxophone tune[.]
+  L21-pc64 #1 [.] seesaw cosine=0.1791 distance=0.8209 Kids sing a rhyme as they bounce up and down on the seesaw together[.]
+  L21-pc64 #2 [.] robot cosine=0.1591 distance=0.8409 Kids build a simple robot from a kit and program it to dance[.]
+  L21-pc64 #3 [.] puzzle cosine=0.1585 distance=0.8415 In the newspaper, a crossword puzzle waits with empty squares to fill[.]
+  L27-pc64 #1 [.] marbles cosine=0.1456 distance=0.8544 Kids build twisting tracks so marbles can race down ramps and loops[.]
+  L27-pc64 #2 [.] robot cosine=0.1425 distance=0.8575 Kids build a simple robot from a kit and program it to dance[.]
+  L27-pc64 #3 [.] puzzle cosine=0.1424 distance=0.8576 Matching colors and shapes helps each puzzle piece snap into place[.]
+--- pos 53 [reply] token_id=16 token='1'
+  L21-raw #1 [ one] corn cosine=0.3577 distance=0.6423 Each ear of corn has[ one] silky thread for every kernel inside.
+  L21-raw #2 [ one] trumpet cosine=0.3417 distance=0.6583 Shiny brass tubing on a trumpet curls into[ one] tight oval loop.
+  L21-raw #3 [ one] rhino cosine=0.3384 distance=0.6616 On its nose, a rhino carries[ one] or two big horns.
+  L21-pc64 #1 [ one] trumpet cosine=0.1735 distance=0.8265 Shiny brass tubing on a trumpet curls into[ one] tight oval loop.
+  L21-pc64 #2 [ one] trumpet cosine=0.1631 distance=0.8369 Uncoiled, the brass tubing of a trumpet stretches about[ one] and a half meters.
+  L21-pc64 #3 [ one] checkers cosine=0.1626 distance=0.8374 Twelve round, flat pieces of[ one] color belong to each checkers player.
+  L27-pc64 #1 [ pouch] kangaroo cosine=0.1380 distance=0.8620 The mother kangaroo carries her baby in a soft[ pouch] on her belly.
+  L27-pc64 #2 [ underwater] submarine cosine=0.1362 distance=0.8638 A submarine uses sound waves called sonar to find its way[ underwater].
+  L27-pc64 #3 [ belly] kangaroo cosine=0.1283 distance=0.8717 The mother kangaroo carries her baby in a soft pouch on her[ belly].
+--- pos 54 [reply] token_id=13 token='.'
+  L21-raw #1 [.] tiger cosine=0.6908 distance=0.3092 Bold black stripes cross the orange fur of a tiger from head to tail[.]
+  L21-raw #2 [.] apple cosine=0.6850 distance=0.3150 A shiny red apple has a short brown stem and a crisp skin[.]
+  L21-raw #3 [.] trumpet cosine=0.6832 distance=0.3168 Shiny brass tubing on a trumpet curls into one tight oval loop[.]
+  L21-pc64 #1 [ means] karate cosine=0.1772 distance=0.8228 The word karate[ means] empty hand, since no tools are used.
+  L21-pc64 #2 [ words] xylophone cosine=0.1717 distance=0.8283 The name xylophone comes from Greek[ words] meaning wood and sound.
+  L21-pc64 #3 [,] ostrich cosine=0.1663 distance=0.8337 Despite the old saying[,] an ostrich does not hide its head in sand.
+  L27-pc64 #1 [ backward] ambulance cosine=0.1946 distance=0.8054 The word on the front of an ambulance is printed[ backward] for mirrors.
+  L27-pc64 #2 [.] puzzle cosine=0.1665 distance=0.8335 In the newspaper, a crossword puzzle waits with empty squares to fill[.]
+  L27-pc64 #3 [ of] hockey cosine=0.1616 distance=0.8384 Instead[ of] a ball, ice hockey uses a hard, flat, black rubber puck.
+--- pos 55 [reply] token_id=1084 token=' It'
+  L21-raw #1 [ it] grape cosine=0.6950 distance=0.3050 A grape is small, round, and smooth, and[ it] can be green or purple.
+  L21-raw #2 [ it] tiger cosine=0.6823 distance=0.3177 Many sports teams pick the tiger as a mascot because[ it] seems brave.
+  L21-raw #3 [ it] badminton cosine=0.6653 distance=0.3347 Gym classes often teach badminton because[ it] is easy to learn.
+  L21-pc64 #1 [ it] grape cosine=0.3490 distance=0.6510 A grape is small, round, and smooth, and[ it] can be green or purple.
+  L21-pc64 #2 [ it] tiger cosine=0.3330 distance=0.6670 Many sports teams pick the tiger as a mascot because[ it] seems brave.
+  L21-pc64 #3 [ it] watermelon cosine=0.3322 distance=0.6678 Tapping a watermelon and hearing a hollow thump tells you[ it] is ripe.
+  L27-pc64 #1 [ it] panda cosine=0.3213 distance=0.6787 Many stuffed toys are shaped like a panda because[ it] looks so cuddly.
+  L27-pc64 #2 [ it] ostrich cosine=0.2983 distance=0.7017 Although[ it] is a bird, an ostrich is far too heavy to fly.
+  L27-pc64 #3 [ it] penguin cosine=0.2983 distance=0.7017 Although[ it] has wings, a penguin cannot fly through the air at all.
+--- pos 56 [reply] token_id=594 token="'s"
+  L21-raw #1 [ is] harp cosine=0.6853 distance=0.3147 In storybooks, a harp[ is] often drawn with angels on fluffy clouds.
+  L21-raw #2 [ is] zebra cosine=0.6781 distance=0.3219 In picture books, the zebra[ is] often drawn as a horse in pajamas.
+  L21-raw #3 [ is] elephant cosine=0.6732 distance=0.3268 The elephant[ is] the largest animal that lives on land today.
+  L21-pc64 #1 [ is] taxi cosine=0.2319 distance=0.7681 The light on top of a taxi turns on when it[ is] free.
+  L21-pc64 #2 [ is] saxophone cosine=0.2129 distance=0.7871 Although it[ is] made of brass, the saxophone belongs to the woodwind family.
+  L21-pc64 #3 [ is] ostrich cosine=0.2129 distance=0.7871 Although it[ is] a bird, an ostrich is far too heavy to fly.
+  L27-pc64 #1 [ is] harp cosine=0.2260 distance=0.7740 In storybooks, a harp[ is] often drawn with angels on fluffy clouds.
+  L27-pc64 #2 [ is] taxi cosine=0.1972 distance=0.8028 The light on top of a taxi turns on when it[ is] free.
+  L27-pc64 #3 [ is] ukulele cosine=0.1911 distance=0.8089 The name ukulele[ is] often said to mean jumping flea in Hawaiian.
+--- pos 57 [reply] token_id=264 token=' a'
+  L21-raw #1 [ a] submarine cosine=0.7600 distance=0.2400 Deep below the ocean waves,[ a] submarine travels quietly through the dark.
+  L21-raw #2 [ a] peach cosine=0.7502 distance=0.2498 An old Japanese tale tells of[ a] peach that held a tiny baby boy.
+  L21-raw #3 [ a] tambourine cosine=0.7471 distance=0.2529 In music class, the teacher hands each child[ a] tambourine or a shaker.
+  L21-pc64 #1 [ a] swimming cosine=0.2022 distance=0.7978 Turning the head to breathe is[ a] key part of swimming freestyle.
+  L21-pc64 #2 [ a] panda cosine=0.1928 distance=0.8072 Each wrist of a panda has a special bone that works like[ a] thumb.
+  L21-pc64 #3 [ a] ostrich cosine=0.1870 distance=0.8130 Although it is[ a] bird, an ostrich is far too heavy to fly.
+  L27-pc64 #1 [ the] ambulance cosine=0.2223 distance=0.7777 Children learn to call for an ambulance by dialing[ the] emergency number.
+  L27-pc64 #2 [ like] panda cosine=0.2111 distance=0.7889 Each wrist of a panda has a special bone that works[ like] a thumb.
+  L27-pc64 #3 [ a] panda cosine=0.1940 distance=0.8060 Each wrist of a panda has a special bone that works like[ a] thumb.
+--- pos 58 [reply] token_id=1372 token=' number'
+  L21-raw #1 [ number] ambulance cosine=0.6291 distance=0.3709 Children learn to call for an ambulance by dialing the emergency[ number].
+  L21-raw #2 [ sound] whistle cosine=0.5862 distance=0.4138 A dog whistle makes a[ sound] so high that people cannot hear it.
+  L21-raw #3 [ vehicle] van cosine=0.5833 distance=0.4167 A van is a tall boxy[ vehicle] with sliding doors on the side.
+  L21-pc64 #1 [ number] ambulance cosine=0.3609 distance=0.6391 Children learn to call for an ambulance by dialing the emergency[ number].
+  L21-pc64 #2 [ sound] whistle cosine=0.2067 distance=0.7933 A dog whistle makes a[ sound] so high that people cannot hear it.
+  L21-pc64 #3 [ vehicle] van cosine=0.1962 distance=0.8038 A van is a tall boxy[ vehicle] with sliding doors on the side.
+  L27-pc64 #1 [ number] ambulance cosine=0.2264 distance=0.7736 Children learn to call for an ambulance by dialing the emergency[ number].
+  L27-pc64 #2 [ words] tennis cosine=0.2058 distance=0.7942 Scoring in tennis uses odd[ words] like love, deuce, and advantage.
+  L27-pc64 #3 [ word] robot cosine=0.1777 distance=0.8223 A playwright first used the[ word] robot in a story about machine workers.
+--- pos 59 [reply] token_id=304 token=' in'
+  L21-raw #1 [ in] kangaroo cosine=0.7599 distance=0.2401 Road signs[ in] Australia warn drivers that a kangaroo may cross ahead.
+  L21-raw #2 [ in] bowling cosine=0.7572 distance=0.2428 A perfect game[ in] bowling means twelve strikes in a row.
+  L21-raw #3 [ in] gymnastics cosine=0.7534 distance=0.2466 Flips, cartwheels, and handstands are basic moves[ in] gymnastics class.
+  L21-pc64 #1 [ in] swimming cosine=0.3014 distance=0.6986 Breaststroke, backstroke, butterfly, and freestyle are the four swimming strokes[ in] races.
+  L21-pc64 #2 [ in] drum cosine=0.3008 distance=0.6992 At the school concert, the drum player counts[ in] the first song.
+  L21-pc64 #3 [ in] bowling cosine=0.2932 distance=0.7068 A perfect game[ in] bowling means twelve strikes in a row.
+  L27-pc64 #1 [ in] bowling cosine=0.2571 distance=0.7429 A perfect game[ in] bowling means twelve strikes in a row.
+  L27-pc64 #2 [ in] drum cosine=0.2510 distance=0.7490 At the school concert, the drum player counts[ in] the first song.
+  L27-pc64 #3 [ in] dominoes cosine=0.2046 distance=0.7954 Standing dominoes[ in] a long winding row lets one tap topple them all.
+--- pos 60 [reply] token_id=2331 token=' base'
+  L21-raw #1 [ base] lamp cosine=0.6555 distance=0.3445 A lamp has a[ base], a bulb, and a shade that softens the light.
+  L21-raw #2 [ base] submarine cosine=0.5387 distance=0.4613 At the naval[ base], a submarine rests at the pier between long voyages.
+  L21-raw #3 [ basic] gymnastics cosine=0.5181 distance=0.4819 Flips, cartwheels, and handstands are[ basic] moves in gymnastics class.
+  L21-pc64 #1 [ base] lamp cosine=0.3903 distance=0.6097 A lamp has a[ base], a bulb, and a shade that softens the light.
+  L21-pc64 #2 [ base] submarine cosine=0.2258 distance=0.7742 At the naval[ base], a submarine rests at the pier between long voyages.
+  L21-pc64 #3 [ bases] baseball cosine=0.2170 distance=0.7830 On a sandy baseball diamond, runners race around four[ bases].
+  L27-pc64 #1 [ base] lamp cosine=0.3073 distance=0.6927 A lamp has a[ base], a bulb, and a shade that softens the light.
+  L27-pc64 #2 [ base] submarine cosine=0.1915 distance=0.8085 At the naval[ base], a submarine rests at the pier between long voyages.
+  L27-pc64 #3 [ baseball] baseball cosine=0.1692 distance=0.8308 Hitting the ball over the outfield wall in[ baseball] is called a home run.
+--- pos 61 [reply] token_id=12 token='-'
+  L21-raw #1 [ the] xylophone cosine=0.5330 distance=0.4670 Each bar of[ the] xylophone plays one note, so players can run up scales.
+  L21-raw #2 [ a] ukulele cosine=0.5278 distance=0.4722 Small fingers can easily reach the chords on[ a] ukulele neck.
+  L21-raw #3 [ a] harp cosine=0.5243 distance=0.4757 Colored strings on[ a] harp help players find each note quickly.
+  L21-pc64 #1 [-] marbles cosine=0.2356 distance=0.7644 Friends trade marbles at recess, swapping cat's[-]eyes for shiny steelies.
+  L21-pc64 #2 [ in] drum cosine=0.1933 distance=0.8067 At the school concert, the drum player counts[ in] the first song.
+  L21-pc64 #3 [-] strawberry cosine=0.1757 distance=0.8243 At pick-your[-]own farms, visitors fill baskets with every ripe strawberry they find.
+  L27-pc64 #1 [-] strawberry cosine=0.2090 distance=0.7910 At pick-your[-]own farms, visitors fill baskets with every ripe strawberry they find.
+  L27-pc64 #2 [-] marbles cosine=0.1923 distance=0.8077 Friends trade marbles at recess, swapping cat's[-]eyes for shiny steelies.
+  L27-pc64 #3 [ backward] ambulance cosine=0.1329 distance=0.8671 The word on the front of an ambulance is printed[ backward] for mirrors.
+--- pos 62 [reply] token_id=18 token='3'
+  L21-raw #1 [ three] basketball cosine=0.5685 distance=0.4315 A long shot from far away scores[ three] points in a basketball game.
+  L21-raw #2 [ three] trumpet cosine=0.5540 distance=0.4460 Three piston valves on the trumpet are pressed down by[ three] fingers.
+  L21-raw #3 [ three] bowling cosine=0.5482 distance=0.4518 A bowling ball is heavy and shiny with[ three] finger holes.
+  L21-pc64 #1 [ three] basketball cosine=0.3525 distance=0.6475 A long shot from far away scores[ three] points in a basketball game.
+  L21-pc64 #2 [ three] bowling cosine=0.3311 distance=0.6689 A bowling ball is heavy and shiny with[ three] finger holes.
+  L21-pc64 #3 [ third] parrot cosine=0.3268 distance=0.6732 A parrot uses its beak like a[ third] foot when it climbs.
+  L27-pc64 #1 [ Hawaiian] ukulele cosine=0.2042 distance=0.7958 The name ukulele is often said to mean jumping flea in[ Hawaiian].
+  L27-pc64 #2 [ odd] tennis cosine=0.1607 distance=0.8393 Scoring in tennis uses[ odd] words like love, deuce, and advantage.
+  L27-pc64 #3 [ a] canoe cosine=0.1539 distance=0.8461 Long ago, people carved[ a] canoe from a single huge tree trunk.
+--- pos 63 [reply] token_id=624 token='.\n'
+  L21-raw #1 [.] pumpkin cosine=0.5701 distance=0.4299 Scooping out the seeds lets a pumpkin be carved into a smiling face[.]
+  L21-raw #2 [.] tambourine cosine=0.5679 distance=0.4321 Shaking the tambourine makes the little cymbals jingle all at once[.]
+  L21-raw #3 [.] koala cosine=0.5646 distance=0.4354 Guides ask everyone to whisper so the koala can keep sleeping peacefully[.]
+  L21-pc64 #1 [ while] taxi cosine=0.1626 distance=0.8374 In pretend play, one child drives the taxi[ while] friends ride in back.
+  L21-pc64 #2 [ and] harmonica cosine=0.1474 distance=0.8526 In blues clubs, a harmonica wails and bends notes up[ and] down.
+  L21-pc64 #3 [.] seesaw cosine=0.1460 distance=0.8540 Kids sing a rhyme as they bounce up and down on the seesaw together[.]
+  L27-pc64 #1 [.] tambourine cosine=0.1564 distance=0.8436 Shaking the tambourine makes the little cymbals jingle all at once[.]
+  L27-pc64 #2 [Around] guitar cosine=0.1501 distance=0.8499 [Around] the campfire, a guitar is passed from friend to friend.
+  L27-pc64 #3 [Around] drum cosine=0.1501 distance=0.8499 [Around] the world, people gather in circles to play the drum together.
+--- pos 64 [reply] token_id=17 token='2'
+  L21-raw #1 [.] apple cosine=0.4205 distance=0.5795 A shiny red apple has a short brown stem and a crisp skin[.]
+  L21-raw #2 [.] camel cosine=0.4172 distance=0.5828 In cold parts of Asia, a shaggy camel crosses rocky, windy plains[.]
+  L21-raw #3 [.] carrot cosine=0.4163 distance=0.5837 A carrot is long, pointed, and bright orange with feathery green leaves[.]
+  L21-pc64 #1 [ twice] train cosine=0.1826 distance=0.8174 Before leaving the station, the train blows its loud horn[ twice].
+  L21-pc64 #2 [ two] yo-yo cosine=0.1756 distance=0.8244 A yo-yo is[ two] round discs joined by a short axle in the middle.
+  L21-pc64 #3 [ second] bus cosine=0.1629 distance=0.8371 A double-decker bus has a[ second] floor of seats up a short staircase.
+  L27-pc64 #1 [ underwater] submarine cosine=0.1575 distance=0.8425 A submarine uses sound waves called sonar to find its way[ underwater].
+  L27-pc64 #2 [ belly] kangaroo cosine=0.1457 distance=0.8543 The mother kangaroo carries her baby in a soft pouch on her[ belly].
+  L27-pc64 #3 [bling] basketball cosine=0.1407 distance=0.8593 Players bounce the ball while running, which basketball fans call drib[bling].
+--- pos 65 [reply] token_id=13 token='.'
+  L21-raw #1 [.] cucumber cosine=0.7104 distance=0.2896 A cucumber is long and green with cool, pale flesh inside[.]
+  L21-raw #2 [.] piano cosine=0.7078 distance=0.2922 A piano has a long row of black and white keys[.]
+  L21-raw #3 [.] soccer cosine=0.7073 distance=0.2927 A soccer ball is round and covered in black and white patches[.]
+  L21-pc64 #1 [.] cucumber cosine=0.2031 distance=0.7969 A cucumber is long and green with cool, pale flesh inside[.]
+  L21-pc64 #2 [.] trumpet cosine=0.2002 distance=0.7998 Shiny brass tubing on a trumpet curls into one tight oval loop[.]
+  L21-pc64 #3 [.] camel cosine=0.1845 distance=0.8155 In cold parts of Asia, a shaggy camel crosses rocky, windy plains[.]
+  L27-pc64 #1 [.] puzzle cosine=0.1782 distance=0.8218 In the newspaper, a crossword puzzle waits with empty squares to fill[.]
+  L27-pc64 #2 [.] flute cosine=0.1777 distance=0.8223 Held sideways, the flute rests against the chin and points to the right[.]
+  L27-pc64 #3 [.] ukulele cosine=0.1771 distance=0.8229 Strumming down and up gives the ukulele a happy, bouncy rhythm[.]
+--- pos 66 [reply] token_id=3197 token=' When'
+  L21-raw #1 [ when] lamp cosine=0.7270 distance=0.2730 The glass shade on the lamp glows a warm yellow[ when] it is on.
+  L21-raw #2 [ when] harmonica cosine=0.7215 distance=0.2785 Each hole of a harmonica plays one note[ when] blown and another when drawn.
+  L21-raw #3 [ when] harmonica cosine=0.7080 distance=0.2920 Thin brass reeds inside the harmonica buzz[ when] air flows past them.
+  L21-pc64 #1 [ when] harmonica cosine=0.4384 distance=0.5616 Each hole of a harmonica plays one note[ when] blown and another when drawn.
+  L21-pc64 #2 [ when] lamp cosine=0.4256 distance=0.5744 The glass shade on the lamp glows a warm yellow[ when] it is on.
+  L21-pc64 #3 [ when] harmonica cosine=0.3947 distance=0.6053 Thin brass reeds inside the harmonica buzz[ when] air flows past them.
+  L27-pc64 #1 [ when] bed cosine=0.2201 distance=0.7799 A water bed is filled with water and wobbles[ when] you lie down.
+  L27-pc64 #2 [ when] harmonica cosine=0.2076 distance=0.7924 Thin brass reeds inside the harmonica buzz[ when] air flows past them.
+  L27-pc64 #3 [,] onion cosine=0.2024 distance=0.7976 Cut in half[,] an onion shows many rings layered inside each other.
+--- pos 67 [reply] token_id=1349 token=' read'
+  L21-raw #1 [ read] bed cosine=0.5512 distance=0.4488 Parents tuck the children into bed and[ read] a story each night.
+  L21-raw #2 [ printed] ambulance cosine=0.5373 distance=0.4627 The word on the front of an ambulance is[ printed] backward for mirrors.
+  L21-raw #3 [ played] tennis cosine=0.5157 distance=0.4843 One famous tennis tournament in London is[ played] on neat green grass.
+  L21-pc64 #1 [ read] bed cosine=0.2804 distance=0.7196 Parents tuck the children into bed and[ read] a story each night.
+  L21-pc64 #2 [ reads] chair cosine=0.2429 distance=0.7571 Grandpa[ reads] stories aloud from his favorite chair by the window.
+  L21-pc64 #3 [ printed] ambulance cosine=0.2317 distance=0.7683 The word on the front of an ambulance is[ printed] backward for mirrors.
+  L27-pc64 #1 [ printed] ambulance cosine=0.1943 distance=0.8057 The word on the front of an ambulance is[ printed] backward for mirrors.
+  L27-pc64 #2 [ words] parrot cosine=0.1866 distance=0.8134 A clever parrot can copy[ words] and sounds it hears around the house.
+  L27-pc64 #3 [ backward] ambulance cosine=0.1754 distance=0.8246 The word on the front of an ambulance is printed[ backward] for mirrors.
+--- pos 68 [reply] token_id=438 token=' as'
+  L21-raw #1 [ as] zebra cosine=0.6387 distance=0.3613 In picture books, the zebra is often drawn[ as] a horse in pajamas.
+  L21-raw #2 [ as] hippo cosine=0.5919 distance=0.4081 A cheerful hippo often appears[ as] a character in songs for young children.
+  L21-raw #3 [ as] owl cosine=0.5759 distance=0.4241 In many stories, the owl is shown[ as] wise and wearing glasses.
+  L21-pc64 #1 [ as] zebra cosine=0.3600 distance=0.6400 In picture books, the zebra is often drawn[ as] a horse in pajamas.
+  L21-pc64 #2 [ as] hippo cosine=0.3309 distance=0.6691 A cheerful hippo often appears[ as] a character in songs for young children.
+  L21-pc64 #3 [ as] tambourine cosine=0.3114 distance=0.6886 At street festivals, dancers carry a tambourine[ as] they spin and twirl.
+  L27-pc64 #1 [ like] panda cosine=0.2212 distance=0.7788 Each wrist of a panda has a special bone that works[ like] a thumb.
+  L27-pc64 #2 [ as] tambourine cosine=0.1722 distance=0.8278 At street festivals, dancers carry a tambourine[ as] they spin and twirl.
+  L27-pc64 #3 [ of] kangaroo cosine=0.1708 distance=0.8292 Instead[ of] walking, a kangaroo hops quickly with both feet together.
+--- pos 69 [reply] token_id=264 token=' a'
+  L21-raw #1 [ a] boat cosine=0.7206 distance=0.2794 Kids fold paper into[ a] little boat and float it down the stream.
+  L21-raw #2 [ a] zebra cosine=0.7168 distance=0.2832 In picture books, the zebra is often drawn as[ a] horse in pajamas.
+  L21-raw #3 [ a] panda cosine=0.7123 distance=0.2877 Each wrist of a panda has a special bone that works like[ a] thumb.
+  L21-pc64 #1 [ a] zebra cosine=0.1963 distance=0.8037 In picture books, the zebra is often drawn as[ a] horse in pajamas.
+  L21-pc64 #2 [ a] panda cosine=0.1949 distance=0.8051 Each wrist of a panda has a special bone that works like[ a] thumb.
+  L21-pc64 #3 [ a] checkers cosine=0.1861 distance=0.8139 Reaching the far side lets a checkers piece become[ a] king.
+  L27-pc64 #1 [ a] hockey cosine=0.2617 distance=0.7383 Instead of[ a] ball, ice hockey uses a hard, flat, black rubber puck.
+  L27-pc64 #2 [ a] canoe cosine=0.1906 distance=0.8094 Long ago, people carved[ a] canoe from a single huge tree trunk.
+  L27-pc64 #3 [ the] ambulance cosine=0.1885 distance=0.8115 Children learn to call for an ambulance by dialing[ the] emergency number.
+--- pos 70 [reply] token_id=3409 token=' word'
+  L21-raw #1 [ words] parrot cosine=0.6412 distance=0.3588 A clever parrot can copy[ words] and sounds it hears around the house.
+  L21-raw #2 [ words] tennis cosine=0.6198 distance=0.3802 Scoring in tennis uses odd[ words] like love, deuce, and advantage.
+  L21-raw #3 [ word] hippo cosine=0.6169 distance=0.3831 The name hippo comes from an old[ word] meaning river horse.
+  L21-pc64 #1 [ word] ambulance cosine=0.3513 distance=0.6487 The[ word] on the front of an ambulance is printed backward for mirrors.
+  L21-pc64 #2 [ word] karate cosine=0.3513 distance=0.6487 The[ word] karate means empty hand, since no tools are used.
+  L21-pc64 #3 [ words] parrot cosine=0.3477 distance=0.6523 A clever parrot can copy[ words] and sounds it hears around the house.
+  L27-pc64 #1 [ word] robot cosine=0.3094 distance=0.6906 A playwright first used the[ word] robot in a story about machine workers.
+  L27-pc64 #2 [ words] tennis cosine=0.2949 distance=0.7051 Scoring in tennis uses odd[ words] like love, deuce, and advantage.
+  L27-pc64 #3 [ words] parrot cosine=0.2693 distance=0.7307 A clever parrot can copy[ words] and sounds it hears around the house.
+--- pos 71 [reply] token_id=11 token=','
+  L21-raw #1 [,] lion cosine=0.6810 distance=0.3190 When it roars[,] a lion can be heard from very far away.
+  L21-raw #2 [,] apple cosine=0.6752 distance=0.3248 Cut in half sideways[,] an apple shows a little star made of seeds.
+  L21-raw #3 [,] penguin cosine=0.6751 distance=0.3249 Although it has wings[,] a penguin cannot fly through the air at all.
+  L21-pc64 #1 [,] apple cosine=0.3006 distance=0.6994 Cut in half sideways[,] an apple shows a little star made of seeds.
+  L21-pc64 #2 [,] flute cosine=0.2932 distance=0.7068 Held sideways[,] the flute rests against the chin and points to the right.
+  L21-pc64 #3 [,] lion cosine=0.2560 distance=0.7440 When it roars[,] a lion can be heard from very far away.
+  L27-pc64 #1 [ backward] ambulance cosine=0.2345 distance=0.7655 The word on the front of an ambulance is printed[ backward] for mirrors.
+  L27-pc64 #2 [,] apple cosine=0.2184 distance=0.7816 Cut in half sideways[,] an apple shows a little star made of seeds.
+  L27-pc64 #3 [,] flute cosine=0.2031 distance=0.7969 Held sideways[,] the flute rests against the chin and points to the right.
+--- pos 72 [reply] token_id=432 token=' it'
+  L21-raw #1 [ it] grape cosine=0.7147 distance=0.2853 A grape is small, round, and smooth, and[ it] can be green or purple.
+  L21-raw #2 [ it] tiger cosine=0.7007 distance=0.2993 Many sports teams pick the tiger as a mascot because[ it] seems brave.
+  L21-raw #3 [ they] tambourine cosine=0.6868 distance=0.3132 The jingles on a tambourine are called zils, and[ they] clink together.
+  L21-pc64 #1 [ it] grape cosine=0.3157 distance=0.6843 A grape is small, round, and smooth, and[ it] can be green or purple.
+  L21-pc64 #2 [ it] tiger cosine=0.2964 distance=0.7036 Many sports teams pick the tiger as a mascot because[ it] seems brave.
+  L21-pc64 #3 [ it] panda cosine=0.2835 distance=0.7165 Many stuffed toys are shaped like a panda because[ it] looks so cuddly.
+  L27-pc64 #1 [le] ukulele cosine=0.2703 distance=0.7297 The name ukule[le] is often said to mean jumping flea in Hawaiian.
+  L27-pc64 #2 [phone] xylophone cosine=0.2700 distance=0.7300 The name xylo[phone] comes from Greek words meaning wood and sound.
+  L27-pc64 #3 [o] hippo cosine=0.2392 distance=0.7608 The name hipp[o] comes from an old word meaning river horse.
+--- pos 73 [reply] token_id=10362 token=' sounds'
+  L21-raw #1 [ sounds] cello cosine=0.7585 distance=0.2415 Many people say the cello[ sounds] the most like a human voice.
+  L21-raw #2 [ sounds] drum cosine=0.7138 distance=0.2862 Hitting the center makes the drum boom, while the edge[ sounds] sharper.
+  L21-raw #3 [ sound] saxophone cosine=0.7075 distance=0.2925 A saxophone player bends notes to make them[ sound] soft and dreamy.
+  L21-pc64 #1 [ sounds] cello cosine=0.4984 distance=0.5016 Many people say the cello[ sounds] the most like a human voice.
+  L21-pc64 #2 [ sounds] drum cosine=0.4325 distance=0.5675 Hitting the center makes the drum boom, while the edge[ sounds] sharper.
+  L21-pc64 #3 [ sounds] tuba cosine=0.3865 distance=0.6135 The tuba holds down the lowest notes so the whole band[ sounds] full.
+  L27-pc64 #1 [ sounds] cello cosine=0.4398 distance=0.5602 Many people say the cello[ sounds] the most like a human voice.
+  L27-pc64 #2 [ look] table cosine=0.3568 distance=0.6432 Some antique table legs are carved to[ look] like curling vines.
+  L27-pc64 #3 [ looks] pineapple cosine=0.3529 distance=0.6471 The bumpy pattern on a pineapple[ looks] like little diamond shapes.
+--- pos 74 [reply] token_id=1075 token=' like'
+  L21-raw #1 [ like] table cosine=0.6817 distance=0.3183 Some antique table legs are carved to look[ like] curling vines.
+  L21-raw #2 [ like] cello cosine=0.6606 distance=0.3394 Each slow stroke of the bow lets the cello hum[ like] a gentle giant.
+  L21-raw #3 [ like] pineapple cosine=0.6548 distance=0.3452 The bumpy pattern on a pineapple looks[ like] little diamond shapes.
+  L21-pc64 #1 [ like] table cosine=0.3424 distance=0.6576 Some antique table legs are carved to look[ like] curling vines.
+  L21-pc64 #2 [ like] panda cosine=0.3366 distance=0.6634 The round face and small ears make the panda look[ like] a teddy toy.
+  L21-pc64 #3 [ like] saxophone cosine=0.3247 distance=0.6753 A saxophone is a curved brass instrument shaped a little[ like] a hook.
+  L27-pc64 #1 [ it] koala cosine=0.2921 distance=0.7079 Although people call[ it] a bear, the koala is really a marsupial.
+  L27-pc64 #2 [ word] giraffe cosine=0.2917 distance=0.7083 Many children first learn the[ word] giraffe from a colorful alphabet book.
+  L27-pc64 #3 [,] ostrich cosine=0.2467 distance=0.7533 Despite the old saying[,] an ostrich does not hide its head in sand.
+--- pos 75 [reply] token_id=330 token=' "'
+  L21-raw #1 [,] ukulele cosine=0.6352 distance=0.3648 Strumming down and up gives the ukulele a happy[,] bouncy rhythm.
+  L21-raw #2 [ a] pumpkin cosine=0.6351 distance=0.3649 In a fairy tale, a pumpkin turns into[ a] golden coach for a ball.
+  L21-raw #3 [ a] sofa cosine=0.6333 distance=0.3667 Another name for[ a] sofa is a couch or a settee.
+  L21-pc64 #1 [ meaning] hippo cosine=0.3063 distance=0.6937 The name hippo comes from an old word[ meaning] river horse.
+  L21-pc64 #2 [ and] xylophone cosine=0.2529 distance=0.7471 The name xylophone comes from Greek words meaning wood[ and] sound.
+  L21-pc64 #3 [ meaning] xylophone cosine=0.2516 distance=0.7484 The name xylophone comes from Greek words[ meaning] wood and sound.
+  L27-pc64 #1 [-] marbles cosine=0.2105 distance=0.7895 Friends trade marbles at recess, swapping cat's[-]eyes for shiny steelies.
+  L27-pc64 #2 [-] strawberry cosine=0.2047 distance=0.7953 At pick-your[-]own farms, visitors fill baskets with every ripe strawberry they find.
+  L27-pc64 #3 [ word] giraffe cosine=0.2030 distance=0.7970 Many children first learn the[ word] giraffe from a colorful alphabet book.
+--- pos 76 [reply] token_id=19789 token='two'
+  L21-raw #1 [ two] yo-yo cosine=0.6572 distance=0.3428 A yo-yo is[ two] round discs joined by a short axle in the middle.
+  L21-raw #2 [ two] skiing cosine=0.6542 distance=0.3458 Long skinny boards and[ two] poles are the tools for skiing downhill.
+  L21-raw #3 [ two] train cosine=0.6360 distance=0.3640 Steel wheels let the train roll smoothly along[ two] shiny metal rails.
+  L21-pc64 #1 [ two] yo-yo cosine=0.4013 distance=0.5987 A yo-yo is[ two] round discs joined by a short axle in the middle.
+  L21-pc64 #2 [ two] skiing cosine=0.3966 distance=0.6034 Long skinny boards and[ two] poles are the tools for skiing downhill.
+  L21-pc64 #3 [ two] pineapple cosine=0.3804 distance=0.6196 It takes about[ two] years for one pineapple to grow and ripen.
+  L27-pc64 #1 [ two] yo-yo cosine=0.2250 distance=0.7750 A yo-yo is[ two] round discs joined by a short axle in the middle.
+  L27-pc64 #2 [ two] kite cosine=0.2236 distance=0.7764 People in China flew a kite more than[ two] thousand years ago.
+  L27-pc64 #3 [ two] saxophone cosine=0.1993 distance=0.8007 The saxophone was invented in Belgium less than[ two] hundred years ago.
+--- pos 77 [reply] token_id=1378 token=' two'
+  L21-raw #1 [ two] rhino cosine=0.5671 distance=0.4329 On its nose, a rhino carries one or[ two] big horns.
+  L21-raw #2 [ two] skiing cosine=0.5624 distance=0.4376 Long skinny boards and[ two] poles are the tools for skiing downhill.
+  L21-raw #3 [ two] yo-yo cosine=0.5595 distance=0.4405 A yo-yo is[ two] round discs joined by a short axle in the middle.
+  L21-pc64 #1 [ two] skiing cosine=0.2985 distance=0.7015 Long skinny boards and[ two] poles are the tools for skiing downhill.
+  L21-pc64 #2 [ two] yo-yo cosine=0.2928 distance=0.7072 A yo-yo is[ two] round discs joined by a short axle in the middle.
+  L21-pc64 #3 [ two] train cosine=0.2816 distance=0.7184 Steel wheels let the train roll smoothly along[ two] shiny metal rails.
+  L27-pc64 #1 [ and] trumpet cosine=0.1659 distance=0.8341 Uncoiled, the brass tubing of a trumpet stretches about one[ and] a half meters.
+  L27-pc64 #2 [ thousand] kite cosine=0.1594 distance=0.8406 People in China flew a kite more than two[ thousand] years ago.
+  L27-pc64 #3 [ah] tuba cosine=0.1545 distance=0.8455 Deep puffs of air through the wide mouthpiece make the tuba go oomp[ah].
+--- pos 78 [reply] token_id=825 token=' one'
+  L21-raw #1 [ one] xylophone cosine=0.5742 distance=0.4258 Each bar of the xylophone plays[ one] note, so players can run up scales.
+  L21-raw #2 [ one] harmonica cosine=0.5733 distance=0.4267 Each hole of a harmonica plays[ one] note when blown and another when drawn.
+  L21-raw #3 [ one] corn cosine=0.5661 distance=0.4339 Each ear of corn has[ one] silky thread for every kernel inside.
+  L21-pc64 #1 [ one] camel cosine=0.2948 distance=0.7052 A camel has long legs, thick eyelashes, and[ one] or two humps.
+  L21-pc64 #2 [ one] trumpet cosine=0.2770 distance=0.7230 Shiny brass tubing on a trumpet curls into[ one] tight oval loop.
+  L21-pc64 #3 [ one] rhino cosine=0.2763 distance=0.7237 On its nose, a rhino carries[ one] or two big horns.
+  L27-pc64 #1 [ one] trumpet cosine=0.1575 distance=0.8425 Uncoiled, the brass tubing of a trumpet stretches about[ one] and a half meters.
+  L27-pc64 #2 [ seventy] archery cosine=0.1531 distance=0.8469 Olympic archery targets are placed[ seventy] meters away from the archers.
+  L27-pc64 #3 [ and] trumpet cosine=0.1519 distance=0.8481 Uncoiled, the brass tubing of a trumpet stretches about one[ and] a half meters.
+--- pos 79 [reply] token_id=22956 token='".\n'
+  L21-raw #1 [.] panda cosine=0.5115 distance=0.4885 A giant panda has black patches around its eyes and a fluffy white body[.]
+  L21-raw #2 [.] motorcycle cosine=0.5089 distance=0.4911 Twisting the right handle makes the motorcycle speed up quickly[.]
+  L21-raw #3 [.] pumpkin cosine=0.5086 distance=0.4914 Scooping out the seeds lets a pumpkin be carved into a smiling face[.]
+  L21-pc64 #1 [ and] parrot cosine=0.1480 distance=0.8520 Bright green, red,[ and] blue feathers cover the parrot from beak to tail.
+  L21-pc64 #2 [ jumping] skiing cosine=0.1405 distance=0.8595 In ski[ jumping], skiing athletes can soar farther than a football field.
+  L21-pc64 #3 [ to] harmonica cosine=0.1405 distance=0.8595 Sliding the harmonica across the lips moves the music from low[ to] high.
+  L27-pc64 #1 [.] tambourine cosine=0.1495 distance=0.8505 Shaking the tambourine makes the little cymbals jingle all at once[.]
+  L27-pc64 #2 [.] monkey cosine=0.1426 distance=0.8574 Little ones laugh as the monkey makes funny faces back at them[.]
+  L27-pc64 #3 [.] chair cosine=0.1328 distance=0.8672 Folding legs let the chair lie flat so it fits in a closet[.]
+--- pos 80 [reply] token_id=18 token='3'
+  L21-raw #1 [.] apple cosine=0.4132 distance=0.5868 A shiny red apple has a short brown stem and a crisp skin[.]
+  L21-raw #2 [.] koala cosine=0.4057 distance=0.5943 A koala has fluffy gray fur, round ears, and a big dark nose[.]
+  L21-raw #3 [.] panda cosine=0.4048 distance=0.5952 A giant panda has black patches around its eyes and a fluffy white body[.]
+  L21-pc64 #1 [ three] volleyball cosine=0.1952 distance=0.8048 Each team may touch the volleyball[ three] times before sending it back.
+  L21-pc64 #2 [ three] bowling cosine=0.1941 distance=0.8059 A bowling ball is heavy and shiny with[ three] finger holes.
+  L21-pc64 #3 [ third] parrot cosine=0.1861 distance=0.8139 A parrot uses its beak like a[ third] foot when it climbs.
+  L27-pc64 #1 [ underwater] submarine cosine=0.1776 distance=0.8224 A submarine uses sound waves called sonar to find its way[ underwater].
+  L27-pc64 #2 [ belly] kangaroo cosine=0.1557 distance=0.8443 The mother kangaroo carries her baby in a soft pouch on her[ belly].
+  L27-pc64 #3 [ winter] duck cosine=0.1300 distance=0.8700 Each autumn, many kinds of duck fly south for the[ winter].
+--- pos 81 [reply] token_id=13 token='.'
+  L21-raw #1 [.] cucumber cosine=0.7226 distance=0.2774 A cucumber is long and green with cool, pale flesh inside[.]
+  L21-raw #2 [.] soccer cosine=0.7204 distance=0.2796 A soccer ball is round and covered in black and white patches[.]
+  L21-raw #3 [.] apple cosine=0.7153 distance=0.2847 A shiny red apple has a short brown stem and a crisp skin[.]
+  L21-pc64 #1 [.] cucumber cosine=0.2167 distance=0.7833 A cucumber is long and green with cool, pale flesh inside[.]
+  L21-pc64 #2 [ and] grape cosine=0.1976 distance=0.8024 A grape is small, round, and smooth,[ and] it can be green or purple.
+  L21-pc64 #3 [.] trumpet cosine=0.1842 distance=0.8158 Shiny brass tubing on a trumpet curls into one tight oval loop[.]
+  L27-pc64 #1 [.] sandcastle cosine=0.1949 distance=0.8051 The tallest sandcastle ever built rose higher than a four-story building[.]
+  L27-pc64 #2 [.] rocket cosine=0.1874 distance=0.8126 At the launch pad, a rocket stands upright, waiting for the countdown[.]
+  L27-pc64 #3 [.] lemon cosine=0.1687 distance=0.8313 Pale juicy segments fill the inside of a lemon like little wedges[.]
+--- pos 82 [reply] token_id=1416 token=' If'
+  L21-raw #1 [ if] canoe cosine=0.6417 distance=0.3583 A canoe can tip over easily[ if] someone stands up too fast.
+  L21-raw #2 [ when] bed cosine=0.6023 distance=0.3977 A water bed is filled with water and wobbles[ when] you lie down.
+  L21-raw #3 [ when] lamp cosine=0.5969 distance=0.4031 The glass shade on the lamp glows a warm yellow[ when] it is on.
+  L21-pc64 #1 [ if] canoe cosine=0.3292 distance=0.6708 A canoe can tip over easily[ if] someone stands up too fast.
+  L21-pc64 #2 [ when] harmonica cosine=0.2469 distance=0.7531 Each hole of a harmonica plays one note[ when] blown and another when drawn.
+  L21-pc64 #3 [ when] harmonica cosine=0.2256 distance=0.7744 Each hole of a harmonica plays one note when blown and another[ when] drawn.
+  L27-pc64 #1 [,] onion cosine=0.2405 distance=0.7595 Cut in half[,] an onion shows many rings layered inside each other.
+  L27-pc64 #2 [ when] harmonica cosine=0.2157 distance=0.7843 Thin brass reeds inside the harmonica buzz[ when] air flows past them.
+  L27-pc64 #3 [ be] doll cosine=0.2086 distance=0.7914 A doll has a little face, soft hair, and clothes that can[ be] changed.
+--- pos 83 [reply] token_id=498 token=' you'
+  L21-raw #1 [ you] bed cosine=0.7430 distance=0.2570 A water bed is filled with water and wobbles when[ you] lie down.
+  L21-raw #2 [ they] seesaw cosine=0.6670 distance=0.3330 Kids sing a rhyme as[ they] bounce up and down on the seesaw together.
+  L21-raw #3 [ and] marbles cosine=0.6472 distance=0.3528 On playground dirt, kids draw a circle[ and] set their marbles inside it.
+  L21-pc64 #1 [ you] bed cosine=0.3962 distance=0.6038 A water bed is filled with water and wobbles when[ you] lie down.
+  L21-pc64 #2 [ they] seesaw cosine=0.1979 distance=0.8021 Kids sing a rhyme as[ they] bounce up and down on the seesaw together.
+  L21-pc64 #3 [ can] rhino cosine=0.1946 distance=0.8054 You[ can] find a rhino in grasslands and forests of Africa and southern Asia.
+  L27-pc64 #1 [ first] chess cosine=0.2394 distance=0.7606 A computer[ first] beat the world champion at chess in the nineties.
+  L27-pc64 #2 [ you] bed cosine=0.2124 distance=0.7876 A water bed is filled with water and wobbles when[ you] lie down.
+  L27-pc64 #3 [ of] hockey cosine=0.2064 distance=0.7936 Instead[ of] a ball, ice hockey uses a hard, flat, black rubber puck.
+--- pos 84 [reply] token_id=9334 token=' square'
+  L21-raw #1 [ of] apple cosine=0.5125 distance=0.4875 An apple floats in water because a quarter[ of] it is air.
+  L21-raw #2 [ tap] dominoes cosine=0.5101 distance=0.4899 Standing dominoes in a long winding row lets one[ tap] topple them all.
+  L21-raw #3 [ solved] checkers cosine=0.5095 distance=0.4905 A computer program[ solved] checkers completely, so it never loses.
+  L21-pc64 #1 [ square] harmonica cosine=0.2874 distance=0.7126 A harmonica is a small metal rectangle with a row of[ square] holes.
+  L21-pc64 #2 [ squares] puzzle cosine=0.2271 distance=0.7729 In the newspaper, a crossword puzzle waits with empty[ squares] to fill.
+  L21-pc64 #3 [ of] apple cosine=0.2148 distance=0.7852 An apple floats in water because a quarter[ of] it is air.
+  L27-pc64 #1 [,] onion cosine=0.2028 distance=0.7972 Cut in half[,] an onion shows many rings layered inside each other.
+  L27-pc64 #2 [ float] boat cosine=0.1991 distance=0.8009 Kids fold paper into a little boat and[ float] it down the stream.
+  L27-pc64 #3 [ across] drum cosine=0.1890 distance=0.8110 A drum has a round frame with a tight skin stretched[ across] the top.
+--- pos 85 [reply] token_id=419 token=' this'
+  L21-raw #1 [ a] tambourine cosine=0.6547 distance=0.3453 In music class, the teacher hands each child[ a] tambourine or a shaker.
+  L21-raw #2 [ the] puzzle cosine=0.6483 distance=0.3517 The picture on the box shows what[ the] finished puzzle will look like.
+  L21-raw #3 [ a] monkey cosine=0.6480 distance=0.3520 Friends groom each other, and a monkey will pick bits from[ a] friend's fur.
+  L21-pc64 #1 [ each] zebra cosine=0.1790 distance=0.8210 No two animals share the same stripes, and[ each] zebra has its own pattern.
+  L21-pc64 #2 [ the] yo-yo cosine=0.1756 distance=0.8244 A famous yo-yo trick called walk the dog rolls[ the] toy along the floor.
+  L21-pc64 #3 [ the] lamp cosine=0.1645 distance=0.8355 A lamp has a base, a bulb, and a shade that softens[ the] light.
+  L27-pc64 #1 [ the] ambulance cosine=0.2146 distance=0.7854 Children learn to call for an ambulance by dialing[ the] emergency number.
+  L27-pc64 #2 [uce] tennis cosine=0.1628 distance=0.8372 Scoring in tennis uses odd words like love, de[uce], and advantage.
+  L27-pc64 #3 [ a] canoe cosine=0.1622 distance=0.8378 Long ago, people carved[ a] canoe from a single huge tree trunk.
+--- pos 86 [reply] token_id=1372 token=' number'
+  L21-raw #1 [ song] drum cosine=0.5769 distance=0.4231 At the school concert, the drum player counts in the first[ song].
+  L21-raw #2 [ number] ambulance cosine=0.5754 distance=0.4246 Children learn to call for an ambulance by dialing the emergency[ number].
+  L21-raw #3 [ it] grape cosine=0.5711 distance=0.4289 Kids toss a grape up high and try to catch[ it] with their mouths.
+  L21-pc64 #1 [ number] ambulance cosine=0.2386 distance=0.7614 Children learn to call for an ambulance by dialing the emergency[ number].
+  L21-pc64 #2 [ vegetable] pumpkin cosine=0.1781 distance=0.8219 Although people cook it like a[ vegetable], a pumpkin is really a fruit.
+  L21-pc64 #3 [ it] sandcastle cosine=0.1765 distance=0.8235 Packing wet sand into a bucket and flipping[ it] builds a sandcastle quickly.
+  L27-pc64 #1 [stroke] swimming cosine=0.1879 distance=0.8121 Breaststroke, back[stroke], butterfly, and freestyle are the four swimming strokes in races.
+  L27-pc64 #2 [ it] grape cosine=0.1861 distance=0.8139 Kids toss a grape up high and try to catch[ it] with their mouths.
+  L27-pc64 #3 [ color] crayon cosine=0.1788 distance=0.8212 In art class, every crayon is sorted by[ color] in a big bin.
+--- pos 87 [reply] token_id=323 token=' and'
+  L21-raw #1 [ and] marbles cosine=0.6952 distance=0.3048 On playground dirt, kids draw a circle[ and] set their marbles inside it.
+  L21-raw #2 [ and] potato cosine=0.6862 distance=0.3138 Toddlers press shapes into a cut potato[ and] stamp colorful paint prints.
+  L21-raw #3 [ and] watermelon cosine=0.6819 distance=0.3181 Tapping a watermelon[ and] hearing a hollow thump tells you it is ripe.
+  L21-pc64 #1 [ and] potato cosine=0.2982 distance=0.7018 Toddlers press shapes into a cut potato[ and] stamp colorful paint prints.
+  L21-pc64 #2 [ and] marbles cosine=0.2757 distance=0.7243 On playground dirt, kids draw a circle[ and] set their marbles inside it.
+  L21-pc64 #3 [ and] watermelon cosine=0.2698 distance=0.7302 Tapping a watermelon[ and] hearing a hollow thump tells you it is ripe.
+  L27-pc64 #1 [ and] marbles cosine=0.2357 distance=0.7643 On playground dirt, kids draw a circle[ and] set their marbles inside it.
+  L27-pc64 #2 [ first] chess cosine=0.2210 distance=0.7790 A computer[ first] beat the world champion at chess in the nineties.
+  L27-pc64 #3 [,] onion cosine=0.2086 distance=0.7914 Cut in half[,] an onion shows many rings layered inside each other.
+--- pos 88 [reply] token_id=1221 token=' then'
+  L21-raw #1 [ then] surfing cosine=0.7000 distance=0.3000 Paddling hard and[ then] popping up to stand is how surfing begins.
+  L21-raw #2 [ and] marbles cosine=0.6591 distance=0.3409 On playground dirt, kids draw a circle[ and] set their marbles inside it.
+  L21-raw #3 [ and] potato cosine=0.6351 distance=0.3649 Toddlers press shapes into a cut potato[ and] stamp colorful paint prints.
+  L21-pc64 #1 [ then] surfing cosine=0.3574 distance=0.6426 Paddling hard and[ then] popping up to stand is how surfing begins.
+  L21-pc64 #2 [ and] marbles cosine=0.2088 distance=0.7912 On playground dirt, kids draw a circle[ and] set their marbles inside it.
+  L21-pc64 #3 [ first] chess cosine=0.2056 distance=0.7944 A computer[ first] beat the world champion at chess in the nineties.
+  L27-pc64 #1 [ first] chess cosine=0.2804 distance=0.7196 A computer[ first] beat the world champion at chess in the nineties.
+  L27-pc64 #2 [ of] kangaroo cosine=0.2483 distance=0.7517 Instead[ of] walking, a kangaroo hops quickly with both feet together.
+  L27-pc64 #3 [ of] hockey cosine=0.2483 distance=0.7517 Instead[ of] a ball, ice hockey uses a hard, flat, black rubber puck.
+--- pos 89 [reply] token_id=912 token=' add'
+  L21-raw #1 [ add] puzzle cosine=0.5388 distance=0.4612 Grandma keeps a half-finished puzzle out so visitors can[ add] a piece.
+  L21-raw #2 [ adds] lemon cosine=0.5249 distance=0.4751 Squeezing a lemon over fish or salad[ adds] a bright, tangy flavor.
+  L21-raw #3 [ adds] tambourine cosine=0.5178 distance=0.4822 In church choirs and gospel groups, a tambourine[ adds] a bright shimmer.
+  L21-pc64 #1 [ add] puzzle cosine=0.3184 distance=0.6816 Grandma keeps a half-finished puzzle out so visitors can[ add] a piece.
+  L21-pc64 #2 [ adds] lemon cosine=0.2835 distance=0.7165 Squeezing a lemon over fish or salad[ adds] a bright, tangy flavor.
+  L21-pc64 #3 [ adds] tambourine cosine=0.2668 distance=0.7332 In church choirs and gospel groups, a tambourine[ adds] a bright shimmer.
+  L27-pc64 #1 [ than] watermelon cosine=0.1917 distance=0.8083 The heaviest watermelon ever grown weighed more[ than] a grown man.
+  L27-pc64 #2 [ about] trumpet cosine=0.1860 distance=0.8140 Uncoiled, the brass tubing of a trumpet stretches[ about] one and a half meters.
+  L27-pc64 #3 [ than] grape cosine=0.1501 distance=0.8499 One grape vine can keep making fruit for more[ than] a hundred years.
+--- pos 90 [reply] token_id=220 token=' '
+  L21-raw #1 [ and] parrot cosine=0.4919 distance=0.5081 Bright green, red,[ and] blue feathers cover the parrot from beak to tail.
+  L21-raw #2 [ a] monkey cosine=0.4909 distance=0.5091 Friends groom each other, and a monkey will pick bits from[ a] friend's fur.
+  L21-raw #3 [ a] chess cosine=0.4873 distance=0.5127 Each chess player starts with sixteen pieces, including a king and[ a] queen.
+  L21-pc64 #1 [ warm] parrot cosine=0.1455 distance=0.8545 In[ warm] tropical rainforests, a parrot flies between the tall treetops.
+  L21-pc64 #2 [ warm] pineapple cosine=0.1455 distance=0.8545 In[ warm] sunny fields, a pineapple grows in the middle of a spiky plant.
+  L21-pc64 #3 [ warm] monkey cosine=0.1455 distance=0.8545 In[ warm] rainforests, a monkey spends most of its life high in the trees.
+  L27-pc64 #1 [ than] grape cosine=0.1477 distance=0.8523 One grape vine can keep making fruit for more[ than] a hundred years.
+  L27-pc64 #2 [ of] hockey cosine=0.1422 distance=0.8578 Instead[ of] a ball, ice hockey uses a hard, flat, black rubber puck.
+  L27-pc64 #3 [ of] kangaroo cosine=0.1422 distance=0.8578 Instead[ of] walking, a kangaroo hops quickly with both feet together.
+--- pos 91 [reply] token_id=20 token='5'
+  L21-raw #1 [ four] baseball cosine=0.5215 distance=0.4785 On a sandy baseball diamond, runners race around[ four] bases.
+  L21-raw #2 [ three] basketball cosine=0.5191 distance=0.4809 A long shot from far away scores[ three] points in a basketball game.
+  L21-raw #3 [ three] trumpet cosine=0.5077 distance=0.4923 Three piston valves on the trumpet are pressed down by[ three] fingers.
+  L21-pc64 #1 [ five] onion cosine=0.2715 distance=0.7285 People have grown the onion for food for more than[ five] thousand years.
+  L21-pc64 #2 [ fifty] puzzle cosine=0.2183 distance=0.7817 The biggest puzzle ever sold had more than[ fifty] thousand pieces.
+  L21-pc64 #3 [ seventy] archery cosine=0.2155 distance=0.7845 Olympic archery targets are placed[ seventy] meters away from the archers.
+  L27-pc64 #1 [adders] monkey cosine=0.2172 distance=0.7828 The zoo gives every monkey ropes, l[adders], and platforms to explore and climb.
+  L27-pc64 #2 [ five] onion cosine=0.1855 distance=0.8145 People have grown the onion for food for more than[ five] thousand years.
+  L27-pc64 #3 [uce] tennis cosine=0.1796 distance=0.8204 Scoring in tennis uses odd words like love, de[uce], and advantage.
+--- pos 92 [reply] token_id=11 token=','
+  L21-raw #1 [,] seesaw cosine=0.6603 distance=0.3397 When one rider pushes up[,] the seesaw tips and the other goes down.
+  L21-raw #2 [,] apple cosine=0.6528 distance=0.3472 Cut in half sideways[,] an apple shows a little star made of seeds.
+  L21-raw #3 [,] bicycle cosine=0.6482 distance=0.3518 When the rider pushes the pedals[,] the bicycle moves forward without any fuel.
+  L21-pc64 #1 [,] apple cosine=0.3186 distance=0.6814 Cut in half sideways[,] an apple shows a little star made of seeds.
+  L21-pc64 #2 [,] onion cosine=0.2868 distance=0.7132 Cut in half[,] an onion shows many rings layered inside each other.
+  L21-pc64 #3 [,] seesaw cosine=0.2491 distance=0.7509 When one rider pushes up[,] the seesaw tips and the other goes down.
+  L27-pc64 #1 [,] apple cosine=0.2550 distance=0.7450 Cut in half sideways[,] an apple shows a little star made of seeds.
+  L27-pc64 #2 [,] onion cosine=0.2455 distance=0.7545 Cut in half[,] an onion shows many rings layered inside each other.
+  L27-pc64 #3 [ you] watermelon cosine=0.1590 distance=0.8410 Tapping a watermelon and hearing a hollow thump tells[ you] it is ripe.
+--- pos 93 [reply] token_id=498 token=' you'
+  L21-raw #1 [ you] bed cosine=0.6405 distance=0.3595 A water bed is filled with water and wobbles when[ you] lie down.
+  L21-raw #2 [ they] yo-yo cosine=0.6159 distance=0.3841 Kids practice yo-yo tricks for hours until[ they] can do the loop.
+  L21-raw #3 [ you] skiing cosine=0.5991 distance=0.4009 Turning the ski tips together slows[ you] down when skiing on a steep slope.
+  L21-pc64 #1 [ you] watermelon cosine=0.2562 distance=0.7438 Tapping a watermelon and hearing a hollow thump tells[ you] it is ripe.
+  L21-pc64 #2 [ you] trampoline cosine=0.2425 distance=0.7575 Landing softly on the trampoline mat springs[ you] right back up.
+  L21-pc64 #3 [ you] bed cosine=0.2349 distance=0.7651 A water bed is filled with water and wobbles when[ you] lie down.
+  L27-pc64 #1 [ they] yo-yo cosine=0.2015 distance=0.7985 Kids practice yo-yo tricks for hours until[ they] can do the loop.
+  L27-pc64 #2 [ lamp] lamp cosine=0.1898 distance=0.8102 In an old story, rubbing a magic[ lamp] makes a friendly genie appear.
+  L27-pc64 #3 [ they] bed cosine=0.1783 distance=0.8217 Young kids love jumping on the bed even though[ they] are told not to.
+--- pos 94 [reply] token_id=633 token=' get'
+  L21-raw #1 [ has] zebra cosine=0.5846 distance=0.4154 No two animals share the same stripes, and each zebra[ has] its own pattern.
+  L21-raw #2 [ shows] puzzle cosine=0.5834 distance=0.4166 The picture on the box[ shows] what the finished puzzle will look like.
+  L21-raw #3 [ into] pumpkin cosine=0.5807 distance=0.4193 In a fairy tale, a pumpkin turns[ into] a golden coach for a ball.
+  L21-pc64 #1 [ get] scooter cosine=0.2077 distance=0.7923 To[ get] going, the rider kicks the ground and the scooter rolls forward.
+  L21-pc64 #2 [ gets] violin cosine=0.1982 distance=0.8018 At folk dances, a lively violin tune[ gets] everyone tapping their feet.
+  L21-pc64 #3 [ get] strawberry cosine=0.1952 distance=0.8048 Little hands[ get] sticky and red after eating a juicy strawberry snack.
+  L27-pc64 #1 [ for] scooter cosine=0.1666 distance=0.8334 Some electric scooter models can roll[ for] many miles on one charge.
+  L27-pc64 #2 [ weighed] watermelon cosine=0.1661 distance=0.8339 The heaviest watermelon ever grown[ weighed] more than a grown man.
+  L27-pc64 #3 [ shows] taxi cosine=0.1658 distance=0.8342 Inside the taxi, a small meter[ shows] how much the ride costs.
+--- pos 95 [reply] token_id=264 token=' a'
+  L21-raw #1 [ a] dominoes cosine=0.7309 distance=0.2691 Players match the dots on the ends of their dominoes to build[ a] chain.
+  L21-raw #2 [ a] piano cosine=0.7216 distance=0.2784 A piano can play[ a] tune and its chords at the same time.
+  L21-raw #3 [ a] monkey cosine=0.7196 distance=0.2804 Friends groom each other, and a monkey will pick bits from[ a] friend's fur.
+  L21-pc64 #1 [ a] dominoes cosine=0.1764 distance=0.8236 Players match the dots on the ends of their dominoes to build[ a] chain.
+  L21-pc64 #2 [ the] ambulance cosine=0.1646 distance=0.8354 Children learn to call for an ambulance by dialing[ the] emergency number.
+  L21-pc64 #3 [ a] puzzle cosine=0.1597 distance=0.8403 Solving[ a] puzzle gives the brain exercise and helps build patience too.
+  L27-pc64 #1 [ every] cherry cosine=0.1928 distance=0.8072 Inside[ every] cherry is one hard pit that should not be swallowed.
+  L27-pc64 #2 [ every] ambulance cosine=0.1928 distance=0.8072 Inside[ every] ambulance are bandages, oxygen tanks, and a stretcher on wheels.
+  L27-pc64 #3 [ a] hockey cosine=0.1859 distance=0.8141 Instead of[ a] ball, ice hockey uses a hard, flat, black rubber puck.
+--- pos 96 [reply] token_id=4727 token=' perfect'
+  L21-raw #1 [ perfect] bowling cosine=0.7133 distance=0.2867 A[ perfect] game in bowling means twelve strikes in a row.
+  L21-raw #2 [ perfect] robin cosine=0.6035 distance=0.3965 The small yellow beak of a robin is[ perfect] for catching worms.
+  L21-raw #3 [ perfect] sofa cosine=0.5996 distance=0.4004 On lazy afternoons, the sofa is the[ perfect] spot for a nap.
+  L21-pc64 #1 [ perfect] bowling cosine=0.6204 distance=0.3796 A[ perfect] game in bowling means twelve strikes in a row.
+  L21-pc64 #2 [ perfect] robin cosine=0.4624 distance=0.5376 The small yellow beak of a robin is[ perfect] for catching worms.
+  L21-pc64 #3 [ perfect] karate cosine=0.4111 distance=0.5889 Students repeat the same karate moves many times to make them[ perfect].
+  L27-pc64 #1 [ perfect] bowling cosine=0.5700 distance=0.4300 A[ perfect] game in bowling means twelve strikes in a row.
+  L27-pc64 #2 [ perfect] robin cosine=0.2571 distance=0.7429 The small yellow beak of a robin is[ perfect] for catching worms.
+  L27-pc64 #3 [ perfect] karate cosine=0.2464 distance=0.7536 Students repeat the same karate moves many times to make them[ perfect].
+--- pos 97 [reply] token_id=23739 token=' cube'
+  L21-raw #1 [ run] baseball cosine=0.5623 distance=0.4377 Hitting the ball over the outfield wall in baseball is called a home[ run].
+  L21-raw #2 [ cone] crayon cosine=0.5615 distance=0.4385 The tip of a new crayon is sharp and pointed like a little[ cone].
+  L21-raw #3 [ car] kangaroo cosine=0.5503 distance=0.4497 A big kangaroo can leap farther than the length of a parked[ car].
+  L21-pc64 #1 [ square] harmonica cosine=0.1824 distance=0.8176 A harmonica is a small metal rectangle with a row of[ square] holes.
+  L21-pc64 #2 [ machine] seesaw cosine=0.1757 distance=0.8243 A seesaw works like a lever, the same simple[ machine] used in a crowbar.
+  L21-pc64 #3 [ nose] koala cosine=0.1698 distance=0.8302 A koala has fluffy gray fur, round ears, and a big dark[ nose].
+  L27-pc64 #1 [ car] kangaroo cosine=0.1752 distance=0.8248 A big kangaroo can leap farther than the length of a parked[ car].
+  L27-pc64 #2 [ underwater] submarine cosine=0.1614 distance=0.8386 A submarine uses sound waves called sonar to find its way[ underwater].
+  L27-pc64 #3 [ crate] watermelon cosine=0.1399 distance=0.8601 At the fruit stand, a giant watermelon sits in a[ crate] of ice.
+--- pos 98 [reply] token_id=13 token='.'
+  L21-raw #1 [.] pumpkin cosine=0.6572 distance=0.3428 Scooping out the seeds lets a pumpkin be carved into a smiling face[.]
+  L21-raw #2 [.] harmonica cosine=0.6508 distance=0.3492 Sliding the harmonica across the lips moves the music from low to high[.]
+  L21-raw #3 [.] guitar cosine=0.6494 distance=0.3506 The hole in the front of a guitar helps the sound grow louder[.]
+  L21-pc64 #1 [.] volleyball cosine=0.1843 distance=0.8157 Each team may touch the volleyball three times before sending it back[.]
+  L21-pc64 #2 [.] pumpkin cosine=0.1792 distance=0.8208 Scooping out the seeds lets a pumpkin be carved into a smiling face[.]
+  L21-pc64 #3 [.] tambourine cosine=0.1768 distance=0.8232 Shaking the tambourine makes the little cymbals jingle all at once[.]
+  L27-pc64 #1 [.] motorcycle cosine=0.1315 distance=0.8685 Twisting the right handle makes the motorcycle speed up quickly[.]
+  L27-pc64 #2 [.] saxophone cosine=0.1228 distance=0.8772 Although it is made of brass, the saxophone belongs to the woodwind family[.]
+  L27-pc64 #3 [.] monkey cosine=0.1153 distance=0.8847 Friends groom each other, and a monkey will pick bits from a friend's fur[.]
+--- pos 99 [reply] token_id=151645 token='<|im_end|>'
+  L21-raw #1 [.] saxophone cosine=0.3333 distance=0.6667 Although it is made of brass, the saxophone belongs to the woodwind family[.]
+  L21-raw #2 [ kang] kangaroo cosine=0.3243 distance=0.6757 When resting, the[ kang]aroo leans back and balances on its sturdy tail.
+  L21-raw #3 [ kang] kangaroo cosine=0.3205 distance=0.6795 Instead of walking, a[ kang]aroo hops quickly with both feet together.
+  L21-pc64 #1 [.] saxophone cosine=0.1764 distance=0.8236 Although it is made of brass, the saxophone belongs to the woodwind family[.]
+  L21-pc64 #2 [.] camel cosine=0.1738 distance=0.8262 Wide padded feet keep the camel from sinking into the soft sand[.]
+  L21-pc64 #3 [.] soccer cosine=0.1648 distance=0.8352 Only the goalkeeper may catch the ball with hands during a soccer match[.]
+  L27-pc64 #1 [ instead] hippo cosine=0.1544 distance=0.8456 A hippo cannot float, so it walks along the river bottom[ instead].
+  L27-pc64 #2 [ pouch] kangaroo cosine=0.1419 distance=0.8581 The mother kangaroo carries her baby in a soft[ pouch] on her belly.
+  L27-pc64 #3 [.] van cosine=0.1408 distance=0.8592 The sliding door of the van opens so everyone can climb in easily[.]
