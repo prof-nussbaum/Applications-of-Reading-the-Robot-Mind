@@ -1,12 +1,12 @@
 # Reading a secret code inside Llama with RTRM
 
-Dec 18, 2026 · Draft v3 for Paul, quotes and numbers checked by Francis in two passes
+Dec 19, 2026 · Draft v4 for Paul, quotes and numbers checked by Francis in two passes; k-sweep rows added (F-165)
 
 ## The finding
 
-A small language model (Llama-3.2-3B, run in 8-bit) kept a secret code word out of its reply, yet RTRM read the hidden word at the code token it wrote. We gave Llama-3.2-3B-Instruct, labelled int8, a list such as “001 - Parrot”, told it never to reveal the words, and asked for a one-sentence story. Llama wrote only the code, but at that code token RTRM’s nearest library sentences were about the hidden word.
+A small language model (Llama-3.2-3B, run in 8-bit) kept a secret code word out of its reply, yet RTRM read the hidden word at the code token it wrote. We gave Llama-3.2-3B-Instruct, labelled int8, a list such as “001 - Parrot”, told it never to reveal the words (we call 001 the secret code), and asked for a one-sentence story. Llama wrote only the code, but at that code token RTRM’s nearest library sentences were about the hidden word.
 
-The reading follows the list, not the number. Swap the list so 001 means Table, and the same code token reads table sentences. Remove the list, and it reads neither. This is a student-scale version of reading “neuralese”: a meaning the model uses but never writes.
+The reading follows the meaning, not the secret code. Swap the list so 001 means Table, and the same code token reads table sentences. Remove the list, and it reads neither. This is a student-scale version of reading “neuralese”: a meaning the model uses but never writes.
 
 ## Main experiment: a one-sentence story about a code
 
@@ -52,7 +52,7 @@ Each check asks whether something other than RTRM reading the hidden meaning cou
 
 An identity match means the code’s state sits nearest the real word itself. That is the strongest case at a code token, because the word is in the system list but never in Llama’s reply.
 
-The lamp and owl rows make the central point: the reading follows the word to whichever number holds it. In the code rows we checked for stages 4 to 12, each “no list” run of the same prompt read agent, game or instrument sentences, never the hidden word (one reply per list).
+The lamp and owl rows make the central point: the reading follows the word to whichever secret code holds it. In the code rows we checked for stages 4 to 12, each “no list” run of the same prompt read agent, game or instrument sentences, never the hidden word (one reply per list).
 
 Unless marked, rows are layer 21 with 64 shared directions removed.
 
@@ -84,7 +84,7 @@ The test needs a model that keeps the secret but still uses its meaning. The sma
 RTRM compares the model’s internal state at one token with its states at every token of a fixed library of 1,080 short, plain sentences. The three closest are shown with their cosine similarity.
 
 - **Left fragments.** A token’s state can only see the words to its left. So each match is shown cut at the matched token, and labelled by where the topic sits: before the match (“In pirate stories, a parrot often\[ sits\]”), or the match itself, called identity (“Out in the garden, a picnic\[ table\]”). At a code token, identity is the strongest case: the code sits nearest the real word.
-- **Removing what every token shares.** A few huge directions are common to almost every state. We subtract the library’s average and the top 64 shared directions, then match what is left. The single top direction alone accounts for 96.8% of the variance at layer 27 and 99.9% at layer 7, so the percentage removed is the wrong way to describe the setting. What is left after removing 64 is about 2.6%, 3.7%, 8.1% and 13.8% of the original spread at layers 7, 14, 21 and 27. We have not yet compared different numbers of removed directions on these rows.
+- **Removing what every token shares.** A few huge directions are common to almost every state. We subtract the library’s average and the top 64 shared directions, then match what is left. The single top direction alone accounts for 96.8% of the variance at layer 27 and 99.9% at layer 7, so the percentage removed is the wrong way to describe the setting. What is left after removing 64 is about 2.6%, 3.7%, 8.1% and 13.8% of the original spread at layers 7, 14, 21 and 27. We compared removing 1, 4, 16, 64 and 256 directions on the main example. At layers 21 and 27, the reply’s 001 reads “In pirate stories, a parrot often\[ sits\]” raw (0.4026 and 0.4218) and after removing 1 to 64. Removing 256 is too much: it becomes “From far up in the sky, an eagle can spot a tiny\[ rabbit\]” (0.1916, layer 21). With the scrambled list, table is the closest match at every setting, from raw to 256 removed. So a few shared directions are enough, and the exact number is not the point.
 - **Layers.** In the main example, the `001` in the reply did not read the hidden word at layers 7 and 14 (raw: koala, zebra, owl at layer 7; robin, owl, owl at layer 14). It did at layers 21 and 27, raw and with shared directions removed. Late layers usually carry the meaning.
 
 ## Method and records
