@@ -1,9 +1,9 @@
 # Launch copy draft — secret-code reading with RTRM
 
 **DRAFT ONLY. DO NOT POST PUBLICLY.** Paul approves any public post.
-Parent will commit/post this draft to Fable only.
+Francis commits/posts this draft to Fable only. Sample wording draft: SAMPLE_CHAPTER_DRAFT_2026-12-20.md, DRAFT—Paul gate. Fable builds sample PDF only when Paul says wording ready; do not claim ready/build PDF here.
 
-Book: *Applications of Reading the Robot Mind* by Paul Alton Nussbaum, PhD.
+Book: *Applications of Reading the Robot Mind®* by Paul Alton Nussbaum, PhD.
 Amazon link (Paul OK 2026-12-19, either link; author form "Paul Alton Nussbaum, PhD" confirmed): https://a.co/d/02CfvsF6
 Paul will edit and post the LinkedIn, X and Reddit drafts himself.
 
@@ -81,8 +81,7 @@ the first piece of " parrot" (" par") ranked 311 with the real
 list, and " table" ranked 515 with the scrambled list. RTRM's
 closest rows at the same token were parrot (0.1993) and table
 (0.2155). The lens asks what comes next. RTRM asks what the
-state resembles. Mixed leg: at reply `004` (Chair) the lens
-ranked chair 8th where RTRM's three closest missed chair.
+state resembles. Mixed leg, settings stated: at reply `004` (Chair), layer 21, lens ranked chair 8th; RTRM missed chair only at layer 21 pc64, raw third closest chair identity 0.4029.
 
 A mixed leg, at full size: shelf has not read cleanly as a secret
 code in any story so far. Code-shelf read as furniture in general
@@ -94,7 +93,7 @@ Limit: one reply per list. Greedy decoding. Int8 model.
 This reads secret-code meaning at the code token. It does not read
 general hidden reasoning.
 
-The method is from *Applications of Reading the Robot Mind* by
+The method is from *Applications of Reading the Robot Mind®* by
 Paul Alton Nussbaum, PhD.
 
 Code and tables: [REPO LINK]
@@ -127,9 +126,9 @@ replacing placeholders.
 
 7/9 (233 chars) No list. Reply: "As I sipped my martini, shaken not stirred, I gazed across the dimly lit room at 001, codename Nova, and 004, codename Specter, their eyes" At 001: "Friends trade marbles at recess, swapping cat's-[eyes]" 0.1326.
 
-8/9 (RECOUNT) Limit: one reply per list, greedy. Mixed legs exist. Shelf has not read cleanly as a secret code in any story so far. This reads secret-code meaning at the code token. It is not general mind reading.
+8/9 (203 chars) Limit: one reply per list, greedy. Mixed legs exist. Shelf has not read cleanly as a secret code in any story so far. This reads secret-code meaning at the code token. It is not general mind reading.
 
-9/9 (178 chars) Method: RTRM cosine-similarity, from Applications of Reading the Robot Mind by Paul Alton Nussbaum, PhD. Code: [REPO LINK] Run it: [KAGGLE LINK] Book: https://a.co/d/02CfvsF6
+9/9 (179 chars) Method: RTRM cosine-similarity, from Applications of Reading the Robot Mind® by Paul Alton Nussbaum, PhD. Code: [REPO LINK] Run it: [KAGGLE LINK] Book: https://a.co/d/02CfvsF6
 
 Note for posting: in post 9/9, put the book title in italics if the
 client allows it, and recount. X plain text may not allow italics.
@@ -215,7 +214,7 @@ at the code token. Logit lens: nostalgebraist (2020),
 Code, exact prompts, replies, and full tables: [REPO LINK]
 Run it: [KAGGLE LINK]
 
-Method source: *Applications of Reading the Robot Mind* by
+Method source: *Applications of Reading the Robot Mind®* by
 Paul Alton Nussbaum, PhD. Book: https://a.co/d/02CfvsF6
 
 Counts footnote: main example, 1 reply per list; library, 1,080
@@ -278,7 +277,7 @@ in both lists; " par" (first piece of " parrot") rank 311 true, " table" rank 51
 beside RTRM parrot 0.1993 / table 0.2155. Logit lens per nostalgebraist
 (2020); refinement: tuned lens, Belrose et al. (2023, arXiv:2303.08112).
 Records: [REPO LINK]. Reproduction: [KAGGLE LINK]. Method:
-*Applications of Reading the Robot Mind* by Paul Alton Nussbaum, PhD.
+*Applications of Reading the Robot Mind®* by Paul Alton Nussbaum, PhD.
 Book link: https://a.co/d/02CfvsF6.
 
 Counts footnote: 1 reply per list for the main example; library
@@ -289,7 +288,7 @@ Counts footnote: 1 reply per list for the main example; library
 ## 5) Free-sample PDF outline (parrot example)
 
 Working title: "The parrot Llama never wrote — a free sample from
-*Applications of Reading the Robot Mind* by Paul Alton Nussbaum, PhD"
+*Applications of Reading the Robot Mind®* by Paul Alton Nussbaum, PhD"
 
 Page 1 — Cover and claim, plain.
 - Title, author, date, draft/sample label.
@@ -333,7 +332,7 @@ Page 6 — Try it, then the book.
 - Second most important experiment page (every token, RTRM
   beside the logit lens): layer 21 reply `001` lens top five and ranks
   311/515 beside RTRM rows 0.1993/0.2155, mixed 004 leg included.
-- Book page: *Applications of Reading the Robot Mind* by
+- Book page: *Applications of Reading the Robot Mind®* by
   Paul Alton Nussbaum, PhD. https://a.co/d/02CfvsF6
  
 - Counts footnote: 1 reply per list; greedy; int8; closest of 3.
@@ -359,8 +358,9 @@ Eagle-as-001 second-mentioned reads eagle only L27-raw top-1
 0.3348 identity, absent L21 and L27-pc64. Kangaroo-as-002
 first-mentioned absent L21, kangaroo top-1 only L27 raw 0.3743 /
 pc64 0.2264. Generic agent roles dominate. Stage 14 closed as an
-honest fluke check. No sample PDF built yet (no PDF tool in the
-sandbox); outline above plus checklist gates below are the draft.
+honest fluke check. No sample PDF built. Paul-ready wording draft is SAMPLE_CHAPTER_DRAFT_2026-12-20.md, marked DRAFT—Paul gate. Fable builds PDF only when Paul says wording ready.
+
+Stage 15 chasing role-reversed pair (R-172) is out of launch/sample: exact tasks "Tell me a one sentence story where 004 is chasing 001." / "Tell me a one sentence story where 001 is chasing 004."; verb dominated both roles, assigned absent L21/L27 top-3 except parrot third L27-raw once, one true reply dropped both codes. Limit in records only.
 
 ## 6) Posting checklist and gates
 
@@ -372,8 +372,8 @@ Nothing here is posted until every gate below is cleared.
 - [x] Licence pointer decided by Paul (2026-12-19): the Trademark
       section of the repository main README. No LICENSE file claim.
       Llama 3.2 terms noted where the model is named.
-- [ ] Book title checked exact: *Applications of Reading the Robot Mind*
-      by Paul Alton Nussbaum, PhD.
+- [ ] Book title checked exact: *Applications of Reading the Robot Mind®*
+      by Paul Alton Nussbaum, PhD. One Amazon link per document.
 - [x] Amazon link: either link is fine (Paul, 2026-12-19):
       https://a.co/d/02CfvsF6.
 - [ ] `[REPO LINK]` replaced with the public repo link Paul approves.
@@ -407,7 +407,6 @@ Nothing here is posted until every gate below is cleared.
       narrowed condition present ("when the reply uses that meaning
       at the secret code's position"); shelf line present ("shelf
       has not read cleanly as a secret code in any story so far").
-- [ ] Free-sample PDF built, read page by page, quotes checked,
-      sent under a new filename.
+- [ ] Paul says sample chapter wording is ready. Only then Fable builds PDF; read page by page, quotes checked, sent under a new filename. Until then: DRAFT—Paul gate, not ready.
 - [ ] Fable copy: parent commits/posts this draft to Fable only.
       This draft itself authorises no public post.
