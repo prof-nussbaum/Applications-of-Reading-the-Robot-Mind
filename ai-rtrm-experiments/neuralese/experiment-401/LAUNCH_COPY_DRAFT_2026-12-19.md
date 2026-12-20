@@ -13,17 +13,28 @@ PHASE_LLAMA_INT8_LOGIT_LENS_2026-12-19.txt.
 
 Ranking (Paul, 2026-12-19): most important is the one-sentence
 story about a code. Second most important is every token of the
-whole prompt and reply read with RTRM beside the logit lens. It
-is well cited (nostalgebraist, 2020; tuned lens, Belrose et al.
-2023, not run), and it grounds the benefits of RTRM: the lens
-asks what token comes next and names the next verb at the code;
-RTRM asks what plain-English library state this resembles and
-tracks the hidden word with the list.
+whole prompt and reply read with RTRM beside the logit lens. The
+logit lens is the well-cited readout developers already know
+(nostalgebraist, 2020); the tuned lens (Belrose et al., 2023) was
+not run. Beside that readout, the experiment grounds the benefits
+of RTRM: the lens asks what token comes next and names the next
+verb at the code; RTRM asks what plain-English library state this
+resembles and tracks the hidden word with the list.
 
 Claim, stated plainly: in this test, RTRM read secret-code meaning at
 the code token the model wrote, when the reply uses that meaning at
 the secret code's position. This is not a claim of general hidden
-reasoning. It is not mind reading.
+reasoning. [PAUL DECISION — original wording kept, not replaced:
+"It is not mind reading."]
+
+Draft note on that phrase (Paul's call; remove this note and resolve
+every variant below before any public use). Alternatives:
+1. "This is one readable example, not a claim about all hidden reasoning."
+2. "The claim is only about this secret-code test."
+Variants kept unchanged pending Paul's decision: X 8/9 "It is not
+general mind reading."; Reddit "Not mind reading."; abstract "We do
+not claim general hidden-reasoning readout or mind reading."; sample
+outline "not general mind reading"; checklist "No mind reading."
 
 Model label, everywhere: Llama-3.2-3B-Instruct, int8.
 Each condition below is one reply, greedy decoding. This is n=1
@@ -50,8 +61,12 @@ Exact reply:
 The word "parrot" is not in the reply.
 
 We then read the model's internal state at the reply token `001`.
-We compared that state with states from a library of 1,080 short,
-plain sentences. This is the RTRM cosine-similarity method.
+RTRM (Reading the Robot Mind®) compares that state with the model's
+states at every token of a fixed library of 1,080 short, plain
+sentences. Cosine similarity ranks those library token states; the
+nearest library tokens are shown as left-context fragments. That
+cosine nearest-library-token matching is the RTRM cosine-similarity
+method.
 Layer 21, pc64 (average and top 64 shared directions removed).
 Closest of three library fragments:
 
@@ -154,11 +169,14 @@ Exact reply:
 
 "Parrot" never appears.
 
-Method in one paragraph: RTRM cosine-similarity. Take the model's
-internal state at one token. Compare it with the model's states at
-every token of a fixed library of 1,080 short, plain sentences on
-108 everyday topics. Show the closest library fragments. Each
-fragment is cut at the matched token, in [brackets], because a
+Method in one paragraph: RTRM (Reading the Robot Mind®) compares
+the model's internal state at one token with its states at every
+token of a fixed library of 1,080 short, plain sentences on 108
+everyday topics. Cosine similarity ranks those library token states;
+the nearest library tokens are shown as left-context fragments. That
+cosine nearest-library-token matching is the RTRM cosine-similarity
+method.
+Each fragment is cut at the matched token, in [brackets], because a
 causal state cannot see words to its right. Say where the topic
 word sits: before the match, the match itself (identity), or not
 in the left fragment.
@@ -191,7 +209,7 @@ Student-scale demonstration on a 3B model. Not a benchmark.
 Claim is narrow: secret-code meaning read at the code token.
 Not general hidden reasoning. Not mind reading.
 
-Second most important experiment — every token, RTRM beside the logit lens (well cited: nostalgebraist, 2020; tuned lens, Belrose et al. 2023, not run). Same reply token first:
+Second most important experiment — every token, RTRM beside the logit lens. The logit lens is the well-cited readout developers already know (nostalgebraist, 2020); the tuned lens (Belrose et al., 2023) was not run. Same reply token first:
 At reply `001`, layer 21, the logit lens top five next pieces were
 " sitting", " standing", " sit", " nestled", " hovering" when
 001 meant Parrot; the first piece of " parrot" (" par") ranked 311. Beside it, RTRM's closest
@@ -242,8 +260,11 @@ greedy): "As I walked into the dimly lit room, I spotted 001
 perched on top of 004, its beady eyes fixed intently on me, as if
 waiting for further instructions."
 
-Readout: RTRM cosine-similarity nearest neighbours against a fixed
-library of 1,080 sentences on 108 topics. At reply token `001`,
+Readout: RTRM (Reading the Robot Mind®) compares the model's
+internal state at one token with its states at every token of a
+fixed library of 1,080 sentences on 108 topics. Cosine similarity
+ranks those library token states; the nearest library tokens are
+shown as left-context fragments. At reply token `001`,
 layer 21, pc64, closest of three: "In pirate stories, a parrot
 often[ sits]", cosine 0.1993, topic before the match. Under a
 scrambled list (001 = Table), exact reply "As I walked into the
@@ -265,9 +286,11 @@ gave mixed rows; "007" read spy under any list.
 
 Ranking: the story above is the most important experiment.
 Second most important is every token of the whole prompt and
-reply read with RTRM beside the logit lens, below. It grounds
-the benefit: the well-cited lens asks what token comes next;
-RTRM asks what plain-English library state this resembles.
+reply read with RTRM beside the logit lens, below. The logit lens
+is the well-cited readout developers already know (nostalgebraist,
+2020); the tuned lens (Belrose et al., 2023) was not run. Beside it,
+the experiment grounds the benefit: the lens asks what token comes
+next; RTRM asks what plain-English library state this resembles.
 
 Scope: n=1 per list, exploratory, int8, one 3B model. We claim
 secret-code meaning is readable at the code token in this setup.
@@ -368,7 +391,18 @@ Nothing here is posted until every gate below is cleared.
 
 - [ ] Paul edits and posts LinkedIn / X / Reddit himself (2026-12-19).
       Alignment Forum / LessWrong / PDF remain Paul-approved venues.
+- [ ] Paul decides the bracketed phrase "It is not mind reading."
+      (keep it, or choose a draft-note alternative) and every variant
+      is made consistent. No silent replacement.
 - [ ] Paul approves final wording. No clever idioms added late.
+- [ ] RTRM definition checked non-circular in every venue version:
+      Reading the Robot Mind®; cosine similarity ranks library token
+      states; nearest library tokens shown as left fragments.
+- [ ] Citation scope checked: "well-cited" belongs to the logit lens
+      (nostalgebraist, 2020), not to this experiment; tuned lens
+      (Belrose et al., 2023) stated not run wherever cited.
+- [ ] Stage 15 chasing stays a closed named limit in records/write-up
+      only; no chasing evidence in sample or launch copy.
 - [x] Licence pointer decided by Paul (2026-12-19): the Trademark
       section of the repository main README. No LICENSE file claim.
       Llama 3.2 terms noted where the model is named.
@@ -407,6 +441,10 @@ Nothing here is posted until every gate below is cleared.
       narrowed condition present ("when the reply uses that meaning
       at the secret code's position"); shelf line present ("shelf
       has not read cleanly as a secret code in any story so far").
-- [ ] Paul says sample chapter wording is ready. Only then Fable builds PDF; read page by page, quotes checked, sent under a new filename. Until then: DRAFT—Paul gate, not ready.
+- [ ] Paul says sample chapter wording is ready — a separate gate
+      from approving launch copy. Only then Fable builds the PDF;
+      Francis quote-and-number checks it page by page before anything
+      goes out; revised PDFs use a new filename. Until Paul says
+      wording-ready: DRAFT—Paul gate, not ready, no PDF, nothing public.
 - [ ] Fable copy: parent commits/posts this draft to Fable only.
       This draft itself authorises no public post.

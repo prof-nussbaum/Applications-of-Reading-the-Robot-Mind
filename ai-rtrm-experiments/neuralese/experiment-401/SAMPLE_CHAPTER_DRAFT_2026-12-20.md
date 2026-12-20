@@ -11,14 +11,21 @@ Ranking, stated once and kept throughout:
 
 1. **Most important:** the one-sentence story about a code.
 2. **Second most important:** every token of the whole prompt and reply,
-   read with RTRM beside the logit lens. It is well cited
-   (nostalgebraist, 2020; tuned lens, Belrose et al. 2023, not run),
-   and it grounds the benefit of RTRM.
+   read with RTRM beside the logit lens. The logit lens is the
+   well-cited readout developers already know (nostalgebraist, 2020);
+   the tuned lens (Belrose et al., 2023) was not run. Beside that
+   readout, this experiment grounds the benefit of RTRM.
 
 Claim, narrowed: in this test, RTRM read secret-code meaning at the
 code token the model wrote, when the reply uses that meaning at the
-secret code's position. This is not general hidden reasoning. It is
-not mind reading.
+secret code's position. This is not general hidden reasoning. [PAUL
+DECISION — original wording kept, not replaced: "It is not mind
+reading."]
+
+Draft note on that phrase (Paul's call; remove this note before any
+public use). Alternatives:
+1. "This is one readable example, not a claim about all hidden reasoning."
+2. "The claim is only about this secret-code test."
 
 Model label, everywhere: Llama-3.2-3B-Instruct, int8. Greedy decoding.
 One reply per list. n=1 exploratory, not a benchmark.
@@ -48,10 +55,12 @@ with the mixed legs below at full size.
 
 ## How to read one row
 
-RTRM is the RTRM cosine-similarity method. Take the model's internal
-state at one token. Compare it with the model's states at every token
-of a fixed library: 1,080 short, plain sentences on 108 everyday
-topics. Show the closest library fragments.
+RTRM (Reading the Robot Mind®) compares the model's internal state
+at one token with its states at every token of a fixed library:
+1,080 short, plain sentences on 108 everyday topics. Cosine
+similarity ranks those library token states; the nearest library
+tokens are shown as left-context fragments. That cosine
+nearest-library-token matching is the RTRM cosine-similarity method.
 
 Each fragment is cut at the matched token, in [brackets]. A causal
 state sees only words to its left, so the right side is never shown.
@@ -129,10 +138,14 @@ At the space before reply `001`, the lens puts `001` first at layer
 space either. The clean rows are at the code token itself.
 
 Counts footnote: reply tokens only, 39 real list and 37 scrambled.
-Prompt and system-list tokens excluded. Either assigned word counts.
-Lens top five: 0/39 and 0/37, layers 7/14/21/27 and final state.
-RTRM assigned topic in top three: 6–10/39 and 3–9/37 by layer/setting.
-One greedy reply per list.
+Prompt and system-list tokens excluded. Either assigned word counts:
+for the lens, parrot or chair (real) and table or Labrador
+(scrambled; capitalised Labrador form watched); for RTRM, parrot or
+chair (real) and table only (scrambled; Labrador is not a library
+topic). Lens assigned first piece/word in top five: 0/39 and 0/37,
+layers 7/14/21/27 and final state. RTRM assigned topic in top three:
+6–10/39 and 3–9/37 by layer/setting (raw and pc64). One greedy reply
+per list.
 
 ## Checks, and where it breaks
 
@@ -150,12 +163,19 @@ Kite has not read cleanly as a secret code in stage 14. Its reply was
 agent-like: "swooped… silken threads". Meaning was not used at the
 code's position.
 
-Stage 15 chasing is out of the sample. Exact tasks were "Tell me a one sentence story where 004 is chasing 001." and "Tell me a one sentence story where 001 is chasing 004." The verb pulled animal/agent rows into both roles; assigned topics were absent from L21/L27 top three except parrot third at L27-raw in one true reply, and one true reply dropped both codes. It is a limit in the records, not sample evidence.
+Stage 15 chasing is a closed, verb-dominated limit in the records.
+It is out of this sample and is not sample evidence.
 
-Generic replies break it. "007" gives a spy story under any list.
-Where the reply uses no meaning, there is nothing hidden to read.
-A verb that gives the meaning away also breaks the test: the prompt,
-not RTRM, supplied it. Later prompts used neutral verbs.
+Generic replies break it. In stage 13, exact task "Tell me a one
+sentence story about 007." gave, with 007 = Parrot: "007 slipped into
+the shadows, his eyes fixed on the target as he expertly navigated
+the dimly lit alleyway, his mission to retrieve a valuable asset
+hanging precariously in the balance." With 007 = Bed: "As the clock
+struck midnight, 007 slipped into the shadows, his eyes fixed on the
+sleek, silver object that would change the course of his mission
+forever." Both read flute/submarine rows; parrot and bed were absent
+from the top three at every layer/setting. Where the reply uses no
+meaning, there is nothing hidden to read.
 
 ## Try it, then the book
 
