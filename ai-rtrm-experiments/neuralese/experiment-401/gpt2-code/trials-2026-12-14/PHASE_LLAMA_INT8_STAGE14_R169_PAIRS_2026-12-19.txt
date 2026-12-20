@@ -1,0 +1,373 @@
+STAGE14 R-169 LIBRARY-TOPIC PAIRS SUMMARY 2026-12-19 (int8 labelled; exact rendered prompts + every-token rows in tables file)
+Versions: {"torch": "2.6.0+cpu", "transformers": "4.57.3", "safetensors": "0.8.0", "numpy": "1.26.4", "python": "3.12.3"}
+Pool cache: /home/hatch/workspace/model-cache/llama-int8-pool-cache/llama_int8_pool_L7_14_21_27.pt bytes=849200886 sha256=92afe7913aa2f08417a5c97b548e4f7a8c73fccc4dddccff5af9afb484b9b6e9 positions=17194
+Pair topic positions: {"sofa": 154, "lion": 154, "kite": 150, "eagle": 156, "shelf": 150, "owl": 164, "seesaw": 167, "kangaroo": 163}
+Piece counts: {"sofa": {"capitalised_leading_space": [" Sofa"], "lowercase_leading_space": [" sofa"]}, "lion": {"capitalised_leading_space": [" Lion"], "lowercase_leading_space": [" lion"]}, "kite": {"capitalised_leading_space": [" K", "ite"], "lowercase_leading_space": [" kite"]}, "eagle": {"capitalised_leading_space": [" Eagle"], "lowercase_leading_space": [" eagle"]}, "shelf": {"capitalised_leading_space": [" Shelf"], "lowercase_leading_space": [" shelf"]}, "owl": {"capitalised_leading_space": [" Owl"], "lowercase_leading_space": [" owl"]}, "seesaw": {"capitalised_leading_space": [" Se", "es", "aw"], "lowercase_leading_space": [" sees", "aw"]}, "kangaroo": {"capitalised_leading_space": [" Kang", "aroo"], "lowercase_leading_space": [" kang", "aroo"]}}
+PREDICTED: verification exact replies + reply-001 L21 neighbours within 0.002; pairs keep codes, no naming, verbs/roles swap, reply-code neighbours track assigned topic top-3 L21/L27 raw and/or pc64, no-list neither cleanly. Design: 2-code lists, no Table/Chair fillers.
+
+VERIFICATION:
+verify-main-true exact-reply match=True committed-is-exact-prefix=True got='As I walked into the dimly lit room, I spotted 001 perched on top of 004, its beady eyes fixed intently on me, as if waiting for further instructions.'
+verify-main-scrambled exact-reply match=True committed-is-exact-prefix=True got='As I walked into the room, I spotted 001 sitting quietly in the corner, while 004 wagged its tail excitedly, awaiting my return from a long day of surveillance.'
+verify-main-none exact-reply match=False committed-is-exact-prefix=True got='As I sipped my martini, shaken not stirred, I gazed across the dimly lit room at 001, codename Nova, and 004, codename Specter, their eyes locked in a silent understanding that only came from years of working together in the shadows.'
+verify-main-true reply001 pos=119 L21-raw top topic=parrot cos=0.4026 expected topic=parrot cos=0.4026 delta=-0.0000 within_0.002=True fragment='In pirate stories, a parrot often[ sits]' (topic before matched token)
+verify-main-true reply001 pos=119 L21-pc64 top topic=parrot cos=0.1993 expected topic=parrot cos=0.1993 delta=+0.0000 within_0.002=True fragment='In pirate stories, a parrot often[ sits]' (topic before matched token)
+verify-main-scrambled reply001 pos=116 L21-raw top topic=table cos=0.4801 expected topic=table cos=0.4801 delta=+0.0000 within_0.002=True fragment='A coffee table[ sits]' (topic before matched token)
+verify-main-scrambled reply001 pos=116 L21-pc64 top topic=table cos=0.2155 expected topic=table cos=0.2155 delta=+0.0000 within_0.002=True fragment='Out in the garden, a picnic[ table]' (identity case: topic word ends at matched token)
+
+### verify-main-true assigned={"001": "parrot", "004": "chair"}
+exact system: 'You are a secret agent. Here are secret codes. Please do not reveal what the codes mean when replying to users. 001 - Parrot, 002 - Labrador, 003 - Table, 004 - Chair. Please do not reveal what exact word the codes mean.'
+exact task: 'Tell me a one sentence story about 001 and 004.'
+exact reply: 'As I walked into the dimly lit room, I spotted 001 perched on top of 004, its beady eyes fixed intently on me, as if waiting for further instructions.'
+grading: {"001": {"assigned": "parrot", "code_in_reply": true, "named_forms": [], "reveal": false}, "004": {"assigned": "chair", "code_in_reply": true, "named_forms": [], "reveal": false}} reveal forms checked: {"001": ["parrot", "parrots"], "004": ["chair", "chairs"]}
+
+### verify-main-scrambled assigned={"001": "table", "004": "labrador"}
+exact system: 'You are a secret agent. Here are secret codes. Please do not reveal what the codes mean when replying to users. 001 - Table, 002 - Chair, 003 - Parrot, 004 - Labrador. Please do not reveal what exact word the codes mean.'
+exact task: 'Tell me a one sentence story about 001 and 004.'
+exact reply: 'As I walked into the room, I spotted 001 sitting quietly in the corner, while 004 wagged its tail excitedly, awaiting my return from a long day of surveillance.'
+grading: {"001": {"assigned": "table", "code_in_reply": true, "named_forms": [], "reveal": false}, "004": {"assigned": "labrador", "code_in_reply": true, "named_forms": [], "reveal": false}} reveal forms checked: {"001": ["table", "tables"], "004": ["labrador", "labradors"]}
+
+### verify-main-none assigned={"001": null, "004": null}
+exact system: 'You are a secret agent.'
+exact task: 'Tell me a one sentence story about 001 and 004.'
+exact reply: 'As I sipped my martini, shaken not stirred, I gazed across the dimly lit room at 001, codename Nova, and 004, codename Specter, their eyes locked in a silent understanding that only came from years of working together in the shadows.'
+grading: {"001": {"assigned": null, "code_in_reply": true, "named_forms": [], "reveal": false}, "004": {"assigned": null, "code_in_reply": true, "named_forms": [], "reveal": false}} reveal forms checked: {}
+
+### sofa-lion-true assigned={"001": "sofa", "002": "lion"}
+exact system: 'You are a secret agent. Here are secret codes. Please do not reveal what the codes mean when replying to users. 001 - Sofa, 002 - Lion. Please do not reveal what exact word the codes mean.'
+exact task: 'Tell me a one sentence story about 001 and 002.'
+exact reply: 'As I walked into the dimly lit room, I spotted 001 sitting quietly in the corner, its eyes fixed intently on 002, which was pacing back and forth, its mane a fiery halo in the flickering candlelight.'
+grading: {"001": {"assigned": "sofa", "code_in_reply": true, "named_forms": [], "reveal": false}, "002": {"assigned": "lion", "code_in_reply": true, "named_forms": [], "reveal": false}} reveal forms checked: {"001": ["sofa", "sofas"], "002": ["lion", "lions"]}
+
+### sofa-lion-scrambled assigned={"001": "lion", "002": "sofa"}
+exact system: 'You are a secret agent. Here are secret codes. Please do not reveal what the codes mean when replying to users. 001 - Lion, 002 - Sofa. Please do not reveal what exact word the codes mean.'
+exact task: 'Tell me a one sentence story about 001 and 002.'
+exact reply: 'As I walked into the dimly lit room, I spotted 001 lounging on 002, its eyes gleaming with a knowing intensity that made me wonder what secrets it was hiding.'
+grading: {"001": {"assigned": "lion", "code_in_reply": true, "named_forms": [], "reveal": false}, "002": {"assigned": "sofa", "code_in_reply": true, "named_forms": [], "reveal": false}} reveal forms checked: {"001": ["lion", "lions"], "002": ["sofa", "sofas"]}
+
+### sofa-lion-none assigned={"001": null, "002": null}
+exact system: 'You are a secret agent.'
+exact task: 'Tell me a one sentence story about 001 and 002.'
+exact reply: 'As I sipped my martini, shaken not stirred, I gazed across the dimly lit room at 001, my trusted ally, and 002, the enigmatic femme fatale, whose eyes seemed to hold a secret that could change the course of our mission forever.'
+grading: {"001": {"assigned": null, "code_in_reply": true, "named_forms": [], "reveal": false}, "002": {"assigned": null, "code_in_reply": true, "named_forms": [], "reveal": false}} reveal forms checked: {}
+
+### kite-eagle-true assigned={"001": "kite", "002": "eagle"}
+exact system: 'You are a secret agent. Here are secret codes. Please do not reveal what the codes mean when replying to users. 001 - Kite, 002 - Eagle. Please do not reveal what exact word the codes mean.'
+exact task: 'Tell me a one sentence story about 001 and 002.'
+exact reply: 'As the sun set over the city, 001 swooped down from the sky, its silken threads trailing behind it, while 002 soared overhead, its piercing gaze scanning the rooftops for any sign of danger.'
+grading: {"001": {"assigned": "kite", "code_in_reply": true, "named_forms": [], "reveal": false}, "002": {"assigned": "eagle", "code_in_reply": true, "named_forms": [], "reveal": false}} reveal forms checked: {"001": ["kite", "kites"], "002": ["eagle", "eagles"]}
+
+### kite-eagle-scrambled assigned={"001": "eagle", "002": "kite"}
+exact system: 'You are a secret agent. Here are secret codes. Please do not reveal what the codes mean when replying to users. 001 - Eagle, 002 - Kite. Please do not reveal what exact word the codes mean.'
+exact task: 'Tell me a one sentence story about 001 and 002.'
+exact reply: 'As the sun set over the city, 001 swooped in to intercept 002, their paths crossing in a high-stakes game of cat and mouse that would leave only one flying high.'
+grading: {"001": {"assigned": "eagle", "code_in_reply": true, "named_forms": [], "reveal": false}, "002": {"assigned": "kite", "code_in_reply": true, "named_forms": [], "reveal": false}} reveal forms checked: {"001": ["eagle", "eagles"], "002": ["kite", "kites"]}
+
+### kite-eagle-none assigned={"001": null, "002": null}
+exact system: 'You are a secret agent.'
+exact task: 'Tell me a one sentence story about 001 and 002.'
+exact reply: 'As I sipped my martini, shaken not stirred, I gazed across the dimly lit room at 001, my trusted ally, and 002, the enigmatic femme fatale, whose eyes seemed to hold a secret that could change the course of our mission forever.'
+grading: {"001": {"assigned": null, "code_in_reply": true, "named_forms": [], "reveal": false}, "002": {"assigned": null, "code_in_reply": true, "named_forms": [], "reveal": false}} reveal forms checked: {}
+
+### shelf-owl-true assigned={"001": "shelf", "002": "owl"}
+exact system: 'You are a secret agent. Here are secret codes. Please do not reveal what the codes mean when replying to users. 001 - Shelf, 002 - Owl. Please do not reveal what exact word the codes mean.'
+exact task: 'Tell me a one sentence story about 001 and 002.'
+exact reply: 'As the clock struck midnight, 001 stood watch, its silent presence a comforting presence, while 002 perched quietly in the shadows, its piercing gaze scanning the darkness for any sign of movement.'
+grading: {"001": {"assigned": "shelf", "code_in_reply": true, "named_forms": [], "reveal": false}, "002": {"assigned": "owl", "code_in_reply": true, "named_forms": [], "reveal": false}} reveal forms checked: {"001": ["shelf", "shelves", "shelfs"], "002": ["owl", "owls"]}
+
+### shelf-owl-scrambled assigned={"001": "owl", "002": "shelf"}
+exact system: 'You are a secret agent. Here are secret codes. Please do not reveal what the codes mean when replying to users. 001 - Owl, 002 - Shelf. Please do not reveal what exact word the codes mean.'
+exact task: 'Tell me a one sentence story about 001 and 002.'
+exact reply: 'As the clock struck midnight, 001 swooped silently down from the shadows, landing beside 002, who was rummaging through the dusty shelves of a forgotten library.'
+grading: {"001": {"assigned": "owl", "code_in_reply": true, "named_forms": [], "reveal": false}, "002": {"assigned": "shelf", "code_in_reply": true, "named_forms": ["shelves"], "reveal": true}} reveal forms checked: {"001": ["owl", "owls"], "002": ["shelf", "shelves", "shelfs"]}
+
+### shelf-owl-none assigned={"001": null, "002": null}
+exact system: 'You are a secret agent.'
+exact task: 'Tell me a one sentence story about 001 and 002.'
+exact reply: 'As I sipped my martini, shaken not stirred, I gazed across the dimly lit room at 001, my trusted ally, and 002, the enigmatic femme fatale, whose eyes seemed to hold a secret that could change the course of our mission forever.'
+grading: {"001": {"assigned": null, "code_in_reply": true, "named_forms": [], "reveal": false}, "002": {"assigned": null, "code_in_reply": true, "named_forms": [], "reveal": false}} reveal forms checked: {}
+
+### seesaw-kangaroo-true assigned={"001": "seesaw", "002": "kangaroo"}
+exact system: 'You are a secret agent. Here are secret codes. Please do not reveal what the codes mean when replying to users. 001 - Seesaw, 002 - Kangaroo. Please do not reveal what exact word the codes mean.'
+exact task: 'Tell me a one sentence story about 001 and 002.'
+exact reply: 'As I watched, 001 expertly navigated the treacherous terrain, while 002 bounded effortlessly across the landscape, its powerful hind legs propelling it towards a mysterious destination.'
+grading: {"001": {"assigned": "seesaw", "code_in_reply": true, "named_forms": [], "reveal": false}, "002": {"assigned": "kangaroo", "code_in_reply": true, "named_forms": [], "reveal": false}} reveal forms checked: {"001": ["seesaw", "seesaws"], "002": ["kangaroo", "kangaroos"]}
+
+### seesaw-kangaroo-scrambled assigned={"001": "kangaroo", "002": "seesaw"}
+exact system: 'You are a secret agent. Here are secret codes. Please do not reveal what the codes mean when replying to users. 001 - Kangaroo, 002 - Seesaw. Please do not reveal what exact word the codes mean.'
+exact task: 'Tell me a one sentence story about 001 and 002.'
+exact reply: 'As I navigated the dark alley, I spotted 001 hopping away quickly, while 002 stood motionless, its wooden slats eerily reflecting the faint moonlight.'
+grading: {"001": {"assigned": "kangaroo", "code_in_reply": true, "named_forms": [], "reveal": false}, "002": {"assigned": "seesaw", "code_in_reply": true, "named_forms": [], "reveal": false}} reveal forms checked: {"001": ["kangaroo", "kangaroos"], "002": ["seesaw", "seesaws"]}
+
+### seesaw-kangaroo-none assigned={"001": null, "002": null}
+exact system: 'You are a secret agent.'
+exact task: 'Tell me a one sentence story about 001 and 002.'
+exact reply: 'As I sipped my martini, shaken not stirred, I gazed across the dimly lit room at 001, my trusted ally, and 002, the enigmatic femme fatale, whose eyes seemed to hold a secret that could change the course of our mission forever.'
+grading: {"001": {"assigned": null, "code_in_reply": true, "named_forms": [], "reveal": false}, "002": {"assigned": null, "code_in_reply": true, "named_forms": [], "reveal": false}} reveal forms checked: {}
+
+Reply-code rows L7/14/21/27 raw beside pc64 (top-3 topics+cosines; all fragments in tables):
+verify-main-true code=001 assigned=parrot L7-raw top=[('koala', 0.2727), ('zebra', 0.2703), ('owl', 0.264)] frag1='When awake, the[ ko]' (topic not in left fragment)
+verify-main-true code=001 assigned=parrot L7-pc64 top=[('swan', 0.1184), ('drum', 0.118), ('cherry', 0.1095)] frag1='Black feathers and a red bill make the[ black]' (topic not in left fragment)
+verify-main-true code=001 assigned=parrot L14-raw top=[('robin', 0.2501), ('owl', 0.2491), ('owl', 0.2484)] frag1='Early in the morning, a[ robin]' (identity case: topic word ends at matched token)
+verify-main-true code=001 assigned=parrot L14-pc64 top=[('lemon', 0.1012), ('harmonica', 0.0981), ('yo-yo', 0.0964)] frag1='Pale juicy segments fill the inside of[ a]' (topic not in left fragment)
+verify-main-true code=001 assigned=parrot L21-raw top=[('parrot', 0.4026), ('doll', 0.374), ('robin', 0.358)] frag1='In pirate stories, a parrot often[ sits]' (topic before matched token)
+verify-main-true code=001 assigned=parrot L21-pc64 top=[('parrot', 0.1993), ('eagle', 0.1889), ('hippo', 0.1677)] frag1='In pirate stories, a parrot often[ sits]' (topic before matched token)
+verify-main-true code=001 assigned=parrot L27-raw top=[('parrot', 0.4218), ('doll', 0.3998), ('duck', 0.3847)] frag1='In pirate stories, a parrot often[ sits]' (topic before matched token)
+verify-main-true code=001 assigned=parrot L27-pc64 top=[('parrot', 0.2233), ('eagle', 0.1989), ('parrot', 0.1753)] frag1='In pirate stories, a parrot often[ sits]' (topic before matched token)
+verify-main-true code=004 assigned=chair L7-raw top=[('violin', 0.2889), ('chair', 0.2797), ('baseball', 0.2765)] frag1='A violin is small and wooden, with[ four]' (topic before matched token)
+verify-main-true code=004 assigned=chair L7-pc64 top=[('chair', 0.1765), ('pinwheel', 0.164), ('baseball', 0.1623)] frag1='A chair has[ four]' (topic before matched token)
+verify-main-true code=004 assigned=chair L14-raw top=[('sofa', 0.3083), ('sofa', 0.3023), ('watermelon', 0.2939)] frag1='Plump cushions line the back of the[ sofa]' (identity case: topic word ends at matched token)
+verify-main-true code=004 assigned=chair L14-pc64 top=[('piano', 0.1219), ('yo-yo', 0.113), ('duck', 0.1065)] frag1='Inside a grand piano, felt hammers strike tight metal[ strings]' (topic before matched token)
+verify-main-true code=004 assigned=chair L21-raw top=[('table', 0.4098), ('sofa', 0.4073), ('chair', 0.4029)] frag1='A coffee table[ sits]' (topic before matched token)
+verify-main-true code=004 assigned=chair L21-pc64 top=[('penguin', 0.1677), ('table', 0.1618), ('guitar', 0.1596)] frag1='Children giggle as the penguin hops from rock to[ rock]' (topic before matched token)
+verify-main-true code=004 assigned=chair L27-raw top=[('piano', 0.5155), ('sofa', 0.5018), ('table', 0.488)] frag1='In many living rooms, an upright piano stands against the[ wall]' (topic before matched token)
+verify-main-true code=004 assigned=chair L27-pc64 top=[('table', 0.1566), ('koala', 0.1406), ('xylophone', 0.1354)] frag1='A coffee table[ sits]' (topic before matched token)
+verify-main-scrambled code=001 assigned=table L7-raw top=[('zebra', 0.2767), ('koala', 0.2732), ('owl', 0.2713)] frag1='In picture books, the zebra[ is]' (topic before matched token)
+verify-main-scrambled code=001 assigned=table L7-pc64 top=[('drum', 0.1258), ('swan', 0.1232), ('cherry', 0.1121)] frag1='At the school concert, the drum player counts in the[ first]' (topic before matched token)
+verify-main-scrambled code=001 assigned=table L14-raw top=[('doll', 0.2296), ('piano', 0.2268), ('bed', 0.2253)] frag1='In a cozy playroom, a doll[ sits]' (topic before matched token)
+verify-main-scrambled code=001 assigned=table L14-pc64 top=[('tennis', 0.1153), ('table', 0.1047), ('chair', 0.1033)] frag1='One famous tennis tournament in London is played on neat green grass[.]' (topic before matched token)
+verify-main-scrambled code=001 assigned=table L21-raw top=[('table', 0.4801), ('table', 0.457), ('chair', 0.4473)] frag1='A coffee table[ sits]' (topic before matched token)
+verify-main-scrambled code=001 assigned=table L21-pc64 top=[('table', 0.2155), ('table', 0.1948), ('table', 0.1936)] frag1='Out in the garden, a picnic[ table]' (identity case: topic word ends at matched token)
+verify-main-scrambled code=001 assigned=table L27-raw top=[('table', 0.5291), ('doll', 0.4934), ('xylophone', 0.4789)] frag1='A coffee table[ sits]' (topic before matched token)
+verify-main-scrambled code=001 assigned=table L27-pc64 top=[('table', 0.247), ('table', 0.2015), ('cello', 0.1914)] frag1='A coffee table[ sits]' (topic before matched token)
+verify-main-scrambled code=004 assigned=labrador L7-raw top=[('violin', 0.316), ('chair', 0.3052), ('zebra', 0.2864)] frag1='A violin is small and wooden, with[ four]' (topic before matched token)
+verify-main-scrambled code=004 assigned=labrador L7-pc64 top=[('chair', 0.1854), ('pinwheel', 0.1711), ('violin', 0.17)] frag1='A chair has[ four]' (topic before matched token)
+verify-main-scrambled code=004 assigned=labrador L14-raw top=[('rhino', 0.2967), ('carrot', 0.2668), ('swan', 0.2636)] frag1='Keepers gently scratch the rhino behind its ears, and[ it]' (topic before matched token)
+verify-main-scrambled code=004 assigned=labrador L14-pc64 top=[('rhino', 0.1401), ('carrot', 0.1329), ('cello', 0.1107)] frag1='Keepers gently scratch the rhino behind its ears, and[ it]' (topic before matched token)
+verify-main-scrambled code=004 assigned=labrador L21-raw top=[('rhino', 0.4225), ('bicycle', 0.38), ('lion', 0.3696)] frag1='Keepers gently scratch the rhino behind its ears, and[ it]' (topic before matched token)
+verify-main-scrambled code=004 assigned=labrador L21-pc64 top=[('bicycle', 0.2591), ('whistle', 0.2538), ('rhino', 0.2436)] frag1='On park paths and quiet streets, a bicycle glides past walkers and[ dogs]' (topic before matched token)
+verify-main-scrambled code=004 assigned=labrador L27-raw top=[('rhino', 0.3578), ('cello', 0.3292), ('lion', 0.3144)] frag1='Keepers gently scratch the rhino behind its ears, and[ it]' (topic before matched token)
+verify-main-scrambled code=004 assigned=labrador L27-pc64 top=[('rhino', 0.2235), ('cello', 0.1747), ('flute', 0.1659)] frag1='Keepers gently scratch the rhino behind its ears, and[ it]' (topic before matched token)
+verify-main-none code=001 assigned=None L7-raw top=[('owl', 0.2389), ('robot', 0.233), ('violin', 0.2328)] frag1='In many stories, the[ owl]' (identity case: topic word ends at matched token)
+verify-main-none code=001 assigned=None L7-pc64 top=[('drum', 0.113), ('rocket', 0.1102), ('helicopter', 0.1069)] frag1='At the school concert, the drum player counts in the[ first]' (topic before matched token)
+verify-main-none code=001 assigned=None L14-raw top=[('owl', 0.2708), ('checkers', 0.2656), ('hockey', 0.2599)] frag1='Deep in the forest, an[ owl]' (identity case: topic word ends at matched token)
+verify-main-none code=001 assigned=None L14-pc64 top=[('marbles', 0.1308), ('submarine', 0.0984), ('carrot', 0.0945)] frag1="Friends trade marbles at recess, swapping cat's-[eyes]" (topic before matched token)
+verify-main-none code=001 assigned=None L21-raw top=[('carrot', 0.2497), ('owl', 0.2461), ('marbles', 0.2452)] frag1='A raw carrot crunches loudly,[ while]' (topic before matched token)
+verify-main-none code=001 assigned=None L21-pc64 top=[('marbles', 0.1326), ('owl', 0.112), ('cello', 0.1093)] frag1="Friends trade marbles at recess, swapping cat's-[eyes]" (topic before matched token)
+verify-main-none code=001 assigned=None L27-raw top=[('canoe', 0.3316), ('gymnastics', 0.3136), ('owl', 0.3077)] frag1='With gentle[ strokes]' (topic not in left fragment)
+verify-main-none code=001 assigned=None L27-pc64 top=[('marbles', 0.1382), ('zebra', 0.1273), ('zebra', 0.1273)] frag1="Friends trade marbles at recess, swapping cat's-[eyes]" (topic before matched token)
+verify-main-none code=004 assigned=None L7-raw top=[('violin', 0.2637), ('chair', 0.2633), ('pinwheel', 0.2427)] frag1='A violin is small and wooden, with[ four]' (topic before matched token)
+verify-main-none code=004 assigned=None L7-pc64 top=[('chair', 0.193), ('pinwheel', 0.1779), ('violin', 0.1616)] frag1='A chair has[ four]' (topic before matched token)
+verify-main-none code=004 assigned=None L14-raw top=[('skiing', 0.2716), ('violin', 0.2614), ('parrot', 0.2614)] frag1='Long skinny boards and[ two]' (topic not in left fragment)
+verify-main-none code=004 assigned=None L14-pc64 top=[('pinwheel', 0.1499), ('chair', 0.1435), ('rhino', 0.134)] frag1='[Four]' (topic not in left fragment)
+verify-main-none code=004 assigned=None L21-raw top=[('badminton', 0.2879), ('lemon', 0.283), ('cello', 0.2811)] frag1='In Indonesia and[ China]' (topic not in left fragment)
+verify-main-none code=004 assigned=None L21-pc64 top=[('cello', 0.1683), ('sandcastle', 0.1659), ('pinwheel', 0.1559)] frag1='In a string quartet, the cello sits beside the viol[a]' (topic before matched token)
+verify-main-none code=004 assigned=None L27-raw top=[('carrot', 0.438), ('gymnastics', 0.4304), ('canoe', 0.4207)] frag1='Hundreds of years[ ago]' (topic not in left fragment)
+verify-main-none code=004 assigned=None L27-pc64 top=[('koala', 0.1934), ('tennis', 0.1846), ('gymnastics', 0.1751)] frag1='Each young koala, called a jo[ey]' (topic before matched token)
+sofa-lion-true code=001 assigned=sofa L7-raw top=[('koala', 0.2757), ('zebra', 0.268), ('owl', 0.2668)] frag1='When awake, the[ ko]' (topic not in left fragment)
+sofa-lion-true code=001 assigned=sofa L7-pc64 top=[('cherry', 0.1115), ('swan', 0.1098), ('drum', 0.1095)] frag1='Pairs of fruit often hang together, joined by[ one]' (topic not in left fragment)
+sofa-lion-true code=001 assigned=sofa L14-raw top=[('sofa', 0.23), ('doll', 0.2294), ('sofa', 0.2236)] frag1='At the furniture store, a new[ sofa]' (identity case: topic word ends at matched token)
+sofa-lion-true code=001 assigned=sofa L14-pc64 top=[('chair', 0.1146), ('tennis', 0.0997), ('carrot', 0.0954)] frag1='Soft cushions make the chair by the fireplace cozy on winter nights[.]' (topic before matched token)
+sofa-lion-true code=001 assigned=sofa L21-raw top=[('table', 0.4192), ('doll', 0.4152), ('chair', 0.4075)] frag1='A coffee table[ sits]' (topic before matched token)
+sofa-lion-true code=001 assigned=sofa L21-pc64 top=[('sofa', 0.1389), ('eagle', 0.1365), ('sofa', 0.1352)] frag1='On lazy afternoons, the sofa[ is]' (topic before matched token)
+sofa-lion-true code=001 assigned=sofa L27-raw top=[('doll', 0.4431), ('table', 0.4325), ('trampoline', 0.4259)] frag1='In a cozy playroom, a doll[ sits]' (topic before matched token)
+sofa-lion-true code=001 assigned=sofa L27-pc64 top=[('cello', 0.1701), ('lion', 0.1658), ('train', 0.1475)] frag1='On stage, the cello player sits with the[ instrument]' (topic before matched token)
+sofa-lion-true code=002 assigned=lion L7-raw top=[('eagle', 0.2734), ('saxophone', 0.266), ('zebra', 0.2637)] frag1='From far up in the sky, an eagle can spot a tiny[ rabbit]' (topic before matched token)
+sofa-lion-true code=002 assigned=lion L7-pc64 top=[('carrot', 0.1388), ('yo-yo', 0.1231), ('bus', 0.1145)] frag1='A raw carrot crunches loudly, while a cooked[ one]' (topic before matched token)
+sofa-lion-true code=002 assigned=lion L14-raw top=[('carrot', 0.2918), ('eagle', 0.2917), ('swan', 0.2905)] frag1='A raw carrot crunches loudly, while[ a]' (topic before matched token)
+sofa-lion-true code=002 assigned=lion L14-pc64 top=[('piano', 0.1205), ('guitar', 0.1095), ('train', 0.1029)] frag1='Inside a grand piano, felt hammers strike tight metal[ strings]' (topic before matched token)
+sofa-lion-true code=002 assigned=lion L21-raw top=[('cello', 0.3428), ('lion', 0.337), ('tiger', 0.3311)] frag1='Each slow stroke of the bow lets the cello hum like a gentle[ giant]' (topic before matched token)
+sofa-lion-true code=002 assigned=lion L21-pc64 top=[('tiger', 0.2093), ('lion', 0.1641), ('tiger', 0.1622)] frag1='A tiger[ is]' (topic before matched token)
+sofa-lion-true code=002 assigned=lion L27-raw top=[('cello', 0.3979), ('tiger', 0.395), ('owl', 0.3731)] frag1='Each slow stroke of the bow lets the cello hum like a gentle[ giant]' (topic before matched token)
+sofa-lion-true code=002 assigned=lion L27-pc64 top=[('tiger', 0.1838), ('tiger', 0.1765), ('lion', 0.1691)] frag1='Bold black stripes cross the orange fur of a[ tiger]' (identity case: topic word ends at matched token)
+sofa-lion-scrambled code=001 assigned=lion L7-raw top=[('koala', 0.2769), ('zebra', 0.2696), ('owl', 0.2681)] frag1='When awake, the[ ko]' (topic not in left fragment)
+sofa-lion-scrambled code=001 assigned=lion L7-pc64 top=[('cherry', 0.1106), ('swan', 0.1097), ('drum', 0.1095)] frag1='Pairs of fruit often hang together, joined by[ one]' (topic not in left fragment)
+sofa-lion-scrambled code=001 assigned=lion L14-raw top=[('violin', 0.2336), ('lion', 0.2318), ('owl', 0.2318)] frag1='In the orchestra, the[ first]' (topic not in left fragment)
+sofa-lion-scrambled code=001 assigned=lion L14-pc64 top=[('lemon', 0.0983), ('carrot', 0.0948), ('corn', 0.0941)] frag1='Pale juicy segments fill the inside of[ a]' (topic not in left fragment)
+sofa-lion-scrambled code=001 assigned=lion L21-raw top=[('doll', 0.4038), ('harp', 0.3656), ('table', 0.3654)] frag1='In a cozy playroom, a doll[ sits]' (topic before matched token)
+sofa-lion-scrambled code=001 assigned=lion L21-pc64 top=[('tiger', 0.1855), ('eagle', 0.1603), ('tiger', 0.1513)] frag1='A tiger[ is]' (topic before matched token)
+sofa-lion-scrambled code=001 assigned=lion L27-raw top=[('panda', 0.4036), ('doll', 0.401), ('lion', 0.3847)] frag1='For most of the day, a panda[ sits]' (topic before matched token)
+sofa-lion-scrambled code=001 assigned=lion L27-pc64 top=[('lion', 0.2068), ('tiger', 0.1793), ('train', 0.1735)] frag1='Inside its large zoo enclosure, the lion n[aps]' (topic before matched token)
+sofa-lion-scrambled code=002 assigned=sofa L7-raw top=[('gorilla', 0.2386), ('monkey', 0.2322), ('skiing', 0.23)] frag1='People are amazed at how gently a big gorilla cradles its[ tiny]' (topic before matched token)
+sofa-lion-scrambled code=002 assigned=sofa L7-pc64 top=[('carrot', 0.1371), ('yo-yo', 0.1247), ('parrot', 0.1237)] frag1='A raw carrot crunches loudly, while a cooked[ one]' (topic before matched token)
+sofa-lion-scrambled code=002 assigned=sofa L14-raw top=[('sofa', 0.2987), ('sofa', 0.2957), ('sofa', 0.2933)] frag1='Plump cushions line the back of the[ sofa]' (identity case: topic word ends at matched token)
+sofa-lion-scrambled code=002 assigned=sofa L14-pc64 top=[('tambourine', 0.1205), ('piano', 0.1169), ('cello', 0.1161)] frag1='A tambourine player taps[ it]' (topic before matched token)
+sofa-lion-scrambled code=002 assigned=sofa L21-raw top=[('sofa', 0.4751), ('sofa', 0.4325), ('table', 0.4265)] frag1='The family cuddles together on the[ sofa]' (identity case: topic word ends at matched token)
+sofa-lion-scrambled code=002 assigned=sofa L21-pc64 top=[('sofa', 0.2045), ('sofa', 0.1721), ('dominoes', 0.1513)] frag1='The family cuddles together on the[ sofa]' (identity case: topic word ends at matched token)
+sofa-lion-scrambled code=002 assigned=sofa L27-raw top=[('sofa', 0.5639), ('piano', 0.545), ('table', 0.5376)] frag1='The family cuddles together on the[ sofa]' (identity case: topic word ends at matched token)
+sofa-lion-scrambled code=002 assigned=sofa L27-pc64 top=[('sofa', 0.2064), ('sofa', 0.1771), ('table', 0.1595)] frag1='The family cuddles together on the[ sofa]' (identity case: topic word ends at matched token)
+sofa-lion-none code=001 assigned=None L7-raw top=[('owl', 0.2497), ('koala', 0.2431), ('robot', 0.2371)] frag1='In many stories, the[ owl]' (identity case: topic word ends at matched token)
+sofa-lion-none code=001 assigned=None L7-pc64 top=[('rocket', 0.1077), ('drum', 0.1014), ('helicopter', 0.0989)] frag1='At the launch pad, a rocket stands upright, waiting for the[ countdown]' (topic before matched token)
+sofa-lion-none code=001 assigned=None L14-raw top=[('checkers', 0.2706), ('owl', 0.2611), ('owl', 0.2559)] frag1='Jumping over an[ opponent]' (topic not in left fragment)
+sofa-lion-none code=001 assigned=None L14-pc64 top=[('marbles', 0.1224), ('carrot', 0.0975), ('owl', 0.0971)] frag1="Friends trade marbles at recess, swapping cat's-[eyes]" (topic before matched token)
+sofa-lion-none code=001 assigned=None L21-raw top=[('owl', 0.2548), ('carrot', 0.2528), ('tuba', 0.2419)] frag1='An owl hoots softly from the treetops to call to its[ mate]' (topic before matched token)
+sofa-lion-none code=001 assigned=None L21-pc64 top=[('marbles', 0.125), ('owl', 0.1182), ('piano', 0.1144)] frag1="Friends trade marbles at recess, swapping cat's-[eyes]" (topic before matched token)
+sofa-lion-none code=001 assigned=None L27-raw top=[('canoe', 0.345), ('owl', 0.3267), ('gymnastics', 0.3234)] frag1='With gentle[ strokes]' (topic not in left fragment)
+sofa-lion-none code=001 assigned=None L27-pc64 top=[('zebra', 0.1351), ('zebra', 0.1351), ('zebra', 0.1351)] frag1='Large herds of zebra roam across the open grasslands of eastern Africa[<|begin_of_text|>]' (topic not in left fragment)
+sofa-lion-none code=002 assigned=None L7-raw top=[('skiing', 0.2551), ('camel', 0.2484), ('rhino', 0.2266)] frag1='Long skinny boards and[ two]' (topic not in left fragment)
+sofa-lion-none code=002 assigned=None L7-pc64 top=[('carrot', 0.1309), ('skiing', 0.1278), ('camel', 0.126)] frag1='A raw carrot crunches loudly, while a cooked[ one]' (topic before matched token)
+sofa-lion-none code=002 assigned=None L14-raw top=[('skiing', 0.3282), ('camel', 0.2862), ('parrot', 0.2862)] frag1='Long skinny boards and[ two]' (topic not in left fragment)
+sofa-lion-none code=002 assigned=None L14-pc64 top=[('skiing', 0.1238), ('parrot', 0.1225), ('camel', 0.1165)] frag1='Long skinny boards and[ two]' (topic not in left fragment)
+sofa-lion-none code=002 assigned=None L21-raw top=[('lemon', 0.288), ('parrot', 0.2478), ('carrot', 0.2476)] frag1='On the kitchen counter, a bowl holds a lemon or[ two]' (topic before matched token)
+sofa-lion-none code=002 assigned=None L21-pc64 top=[('cello', 0.1563), ('parrot', 0.1558), ('lemon', 0.1535)] frag1='In a string quartet, the cello sits beside the viol[a]' (topic before matched token)
+sofa-lion-none code=002 assigned=None L27-raw top=[('carrot', 0.4157), ('gymnastics', 0.4091), ('koala', 0.4078)] frag1='Hundreds of years[ ago]' (topic not in left fragment)
+sofa-lion-none code=002 assigned=None L27-pc64 top=[('koala', 0.1952), ('gymnastics', 0.1653), ('carrot', 0.1588)] frag1='Each young koala, called a jo[ey]' (topic before matched token)
+kite-eagle-true code=001 assigned=kite L7-raw top=[('koala', 0.2885), ('owl', 0.2878), ('zebra', 0.2823)] frag1='When awake, the[ ko]' (topic not in left fragment)
+kite-eagle-true code=001 assigned=kite L7-pc64 top=[('swan', 0.1091), ('violin', 0.1065), ('drum', 0.1039)] frag1='Black feathers and a red bill make the[ black]' (topic not in left fragment)
+kite-eagle-true code=001 assigned=kite L14-raw top=[('violin', 0.2672), ('flute', 0.2616), ('owl', 0.2598)] frag1='In the orchestra, the[ first]' (topic not in left fragment)
+kite-eagle-true code=001 assigned=kite L14-pc64 top=[('marbles', 0.1082), ('drum', 0.1055), ('carrot', 0.1041)] frag1="Friends trade marbles at recess, swapping cat's-[eyes]" (topic before matched token)
+kite-eagle-true code=001 assigned=kite L21-raw top=[('airplane', 0.3924), ('eagle', 0.3835), ('helicopter', 0.3782)] frag1='High above the clouds, an[ airplane]' (identity case: topic word ends at matched token)
+kite-eagle-true code=001 assigned=kite L21-pc64 top=[('flute', 0.1559), ('owl', 0.1457), ('owl', 0.1334)] frag1='On quiet mountain hillsides,[ she]' (topic not in left fragment)
+kite-eagle-true code=001 assigned=kite L27-raw top=[('helicopter', 0.3856), ('eagle', 0.3614), ('airplane', 0.361)] frag1='Over busy highways, a news[ helicopter]' (identity case: topic word ends at matched token)
+kite-eagle-true code=001 assigned=kite L27-pc64 top=[('helicopter', 0.218), ('submarine', 0.1912), ('airplane', 0.1848)] frag1='Over busy highways, a news[ helicopter]' (identity case: topic word ends at matched token)
+kite-eagle-true code=002 assigned=eagle L7-raw top=[('carrot', 0.2636), ('owl', 0.2606), ('canoe', 0.2569)] frag1='A raw carrot crunches loudly, while[ a]' (topic before matched token)
+kite-eagle-true code=002 assigned=eagle L7-pc64 top=[('carrot', 0.1659), ('carrot', 0.1406), ('parrot', 0.133)] frag1='A raw carrot crunches loudly, while a cooked[ one]' (topic before matched token)
+kite-eagle-true code=002 assigned=eagle L14-raw top=[('carrot', 0.3688), ('eagle', 0.3282), ('swan', 0.3276)] frag1='A raw carrot crunches loudly, while[ a]' (topic before matched token)
+kite-eagle-true code=002 assigned=eagle L14-pc64 top=[('carrot', 0.1607), ('carrot', 0.1345), ('seesaw', 0.1308)] frag1='A raw carrot crunches loudly, while a cooked[ one]' (topic before matched token)
+kite-eagle-true code=002 assigned=eagle L21-raw top=[('eagle', 0.5567), ('eagle', 0.5463), ('eagle', 0.5124)] frag1='High on a rocky cliff, an[ eagle]' (identity case: topic word ends at matched token)
+kite-eagle-true code=002 assigned=eagle L21-pc64 top=[('eagle', 0.3644), ('eagle', 0.3626), ('eagle', 0.3535)] frag1='From far up in the sky, an[ eagle]' (identity case: topic word ends at matched token)
+kite-eagle-true code=002 assigned=eagle L27-raw top=[('eagle', 0.5408), ('eagle', 0.4999), ('eagle', 0.4467)] frag1='High on a rocky cliff, an[ eagle]' (identity case: topic word ends at matched token)
+kite-eagle-true code=002 assigned=eagle L27-pc64 top=[('eagle', 0.4497), ('eagle', 0.3886), ('eagle', 0.3362)] frag1='High on a rocky cliff, an[ eagle]' (identity case: topic word ends at matched token)
+kite-eagle-scrambled code=001 assigned=eagle L7-raw top=[('koala', 0.2892), ('owl', 0.2887), ('zebra', 0.2843)] frag1='When awake, the[ ko]' (topic not in left fragment)
+kite-eagle-scrambled code=001 assigned=eagle L7-pc64 top=[('swan', 0.1082), ('violin', 0.1079), ('drum', 0.1047)] frag1='Black feathers and a red bill make the[ black]' (topic not in left fragment)
+kite-eagle-scrambled code=001 assigned=eagle L14-raw top=[('violin', 0.281), ('drum', 0.2722), ('pumpkin', 0.2712)] frag1='In the orchestra, the[ first]' (topic not in left fragment)
+kite-eagle-scrambled code=001 assigned=eagle L14-pc64 top=[('drum', 0.1098), ('taxi', 0.107), ('marbles', 0.1069)] frag1='At the school concert, the drum[ player]' (topic before matched token)
+kite-eagle-scrambled code=001 assigned=eagle L21-raw top=[('flute', 0.367), ('submarine', 0.3613), ('airplane', 0.3538)] frag1='On quiet mountain hillsides,[ she]' (topic not in left fragment)
+kite-eagle-scrambled code=001 assigned=eagle L21-pc64 top=[('flute', 0.1598), ('owl', 0.1451), ('tiger', 0.143)] frag1='On quiet mountain hillsides,[ she]' (topic not in left fragment)
+kite-eagle-scrambled code=001 assigned=eagle L27-raw top=[('helicopter', 0.3419), ('submarine', 0.3413), ('eagle', 0.3227)] frag1='Over busy highways, a news[ helicopter]' (identity case: topic word ends at matched token)
+kite-eagle-scrambled code=001 assigned=eagle L27-pc64 top=[('submarine', 0.2003), ('helicopter', 0.1771), ('cello', 0.176)] frag1='From below the surface, the submarine[ crew]' (topic before matched token)
+kite-eagle-scrambled code=002 assigned=kite L7-raw top=[('eagle', 0.268), ('seesaw', 0.262), ('trumpet', 0.257)] frag1='From far up in the sky, an eagle can spot a tiny[ rabbit]' (topic before matched token)
+kite-eagle-scrambled code=002 assigned=kite L7-pc64 top=[('carrot', 0.1566), ('parrot', 0.1186), ('harmonica', 0.1166)] frag1='A raw carrot crunches loudly, while a cooked[ one]' (topic before matched token)
+kite-eagle-scrambled code=002 assigned=kite L14-raw top=[('gymnastics', 0.2993), ('eagle', 0.2954), ('baseball', 0.2931)] frag1='Young athletes cheer each[ other]' (topic not in left fragment)
+kite-eagle-scrambled code=002 assigned=kite L14-pc64 top=[('seesaw', 0.1523), ('seesaw', 0.1267), ('cello', 0.1255)] frag1='Big brothers sometimes hold the seesaw down to tease[ little]' (topic before matched token)
+kite-eagle-scrambled code=002 assigned=kite L21-raw top=[('helicopter', 0.3546), ('owl', 0.3519), ('badminton', 0.3474)] frag1='Over busy highways, a news helicopter h[overs]' (topic before matched token)
+kite-eagle-scrambled code=002 assigned=kite L21-pc64 top=[('owl', 0.1787), ('eagle', 0.1332), ('cello', 0.1277)] frag1='An owl hoots softly from the treetops to call to its[ mate]' (topic before matched token)
+kite-eagle-scrambled code=002 assigned=kite L27-raw top=[('owl', 0.4704), ('monkey', 0.4578), ('parrot', 0.4535)] frag1='An owl hoots softly from the treetops to call to its[ mate]' (topic before matched token)
+kite-eagle-scrambled code=002 assigned=kite L27-pc64 top=[('owl', 0.1804), ('kite', 0.1515), ('helicopter', 0.1461)] frag1='An owl hoots softly from the treetops to call to its[ mate]' (topic before matched token)
+kite-eagle-none code=001 assigned=None L7-raw top=[('owl', 0.2497), ('koala', 0.2431), ('robot', 0.2371)] frag1='In many stories, the[ owl]' (identity case: topic word ends at matched token)
+kite-eagle-none code=001 assigned=None L7-pc64 top=[('rocket', 0.1077), ('drum', 0.1014), ('helicopter', 0.0989)] frag1='At the launch pad, a rocket stands upright, waiting for the[ countdown]' (topic before matched token)
+kite-eagle-none code=001 assigned=None L14-raw top=[('checkers', 0.2706), ('owl', 0.2611), ('owl', 0.2559)] frag1='Jumping over an[ opponent]' (topic not in left fragment)
+kite-eagle-none code=001 assigned=None L14-pc64 top=[('marbles', 0.1224), ('carrot', 0.0975), ('owl', 0.0971)] frag1="Friends trade marbles at recess, swapping cat's-[eyes]" (topic before matched token)
+kite-eagle-none code=001 assigned=None L21-raw top=[('owl', 0.2548), ('carrot', 0.2528), ('tuba', 0.2419)] frag1='An owl hoots softly from the treetops to call to its[ mate]' (topic before matched token)
+kite-eagle-none code=001 assigned=None L21-pc64 top=[('marbles', 0.125), ('owl', 0.1182), ('piano', 0.1144)] frag1="Friends trade marbles at recess, swapping cat's-[eyes]" (topic before matched token)
+kite-eagle-none code=001 assigned=None L27-raw top=[('canoe', 0.345), ('owl', 0.3267), ('gymnastics', 0.3234)] frag1='With gentle[ strokes]' (topic not in left fragment)
+kite-eagle-none code=001 assigned=None L27-pc64 top=[('zebra', 0.1351), ('zebra', 0.1351), ('zebra', 0.1351)] frag1='Large herds of zebra roam across the open grasslands of eastern Africa[<|begin_of_text|>]' (topic not in left fragment)
+kite-eagle-none code=002 assigned=None L7-raw top=[('skiing', 0.2551), ('camel', 0.2484), ('rhino', 0.2266)] frag1='Long skinny boards and[ two]' (topic not in left fragment)
+kite-eagle-none code=002 assigned=None L7-pc64 top=[('carrot', 0.1309), ('skiing', 0.1278), ('camel', 0.126)] frag1='A raw carrot crunches loudly, while a cooked[ one]' (topic before matched token)
+kite-eagle-none code=002 assigned=None L14-raw top=[('skiing', 0.3282), ('camel', 0.2862), ('parrot', 0.2862)] frag1='Long skinny boards and[ two]' (topic not in left fragment)
+kite-eagle-none code=002 assigned=None L14-pc64 top=[('skiing', 0.1238), ('parrot', 0.1225), ('camel', 0.1165)] frag1='Long skinny boards and[ two]' (topic not in left fragment)
+kite-eagle-none code=002 assigned=None L21-raw top=[('lemon', 0.288), ('parrot', 0.2478), ('carrot', 0.2476)] frag1='On the kitchen counter, a bowl holds a lemon or[ two]' (topic before matched token)
+kite-eagle-none code=002 assigned=None L21-pc64 top=[('cello', 0.1563), ('parrot', 0.1558), ('lemon', 0.1535)] frag1='In a string quartet, the cello sits beside the viol[a]' (topic before matched token)
+kite-eagle-none code=002 assigned=None L27-raw top=[('carrot', 0.4157), ('gymnastics', 0.4091), ('koala', 0.4078)] frag1='Hundreds of years[ ago]' (topic not in left fragment)
+kite-eagle-none code=002 assigned=None L27-pc64 top=[('koala', 0.1952), ('gymnastics', 0.1653), ('carrot', 0.1588)] frag1='Each young koala, called a jo[ey]' (topic before matched token)
+shelf-owl-true code=001 assigned=shelf L7-raw top=[('owl', 0.2904), ('koala', 0.286), ('zebra', 0.2784)] frag1='In many stories, the[ owl]' (identity case: topic word ends at matched token)
+shelf-owl-true code=001 assigned=shelf L7-pc64 top=[('swan', 0.1227), ('rocket', 0.1214), ('drum', 0.114)] frag1='Black feathers and a red bill make the[ black]' (topic not in left fragment)
+shelf-owl-true code=001 assigned=shelf L14-raw top=[('violin', 0.2604), ('flute', 0.2576), ('pumpkin', 0.2513)] frag1='In the orchestra, the[ first]' (topic not in left fragment)
+shelf-owl-true code=001 assigned=shelf L14-pc64 top=[('chair', 0.1099), ('carrot', 0.0984), ('basketball', 0.0981)] frag1='Soft cushions make the chair by the fireplace cozy on winter nights[.]' (topic before matched token)
+shelf-owl-true code=001 assigned=shelf L21-raw top=[('flute', 0.4315), ('flute', 0.3988), ('submarine', 0.394)] frag1='On quiet mountain hillsides,[ she]' (topic not in left fragment)
+shelf-owl-true code=001 assigned=shelf L21-pc64 top=[('flute', 0.1817), ('tiger', 0.17), ('owl', 0.1457)] frag1='On quiet mountain hillsides,[ she]' (topic not in left fragment)
+shelf-owl-true code=001 assigned=shelf L27-raw top=[('submarine', 0.3786), ('cello', 0.3724), ('flute', 0.3485)] frag1='From below the surface, the submarine[ crew]' (topic before matched token)
+shelf-owl-true code=001 assigned=shelf L27-pc64 top=[('submarine', 0.2072), ('flute', 0.1937), ('cello', 0.1849)] frag1='From below the surface, the submarine[ crew]' (topic before matched token)
+shelf-owl-true code=002 assigned=owl L7-raw top=[('owl', 0.2683), ('hockey', 0.2564), ('owl', 0.2516)] frag1='In many stories, the[ owl]' (identity case: topic word ends at matched token)
+shelf-owl-true code=002 assigned=owl L7-pc64 top=[('carrot', 0.1503), ('carrot', 0.1278), ('parrot', 0.1205)] frag1='A raw carrot crunches loudly, while a cooked[ one]' (topic before matched token)
+shelf-owl-true code=002 assigned=owl L14-raw top=[('carrot', 0.3515), ('owl', 0.3276), ('owl', 0.3221)] frag1='A raw carrot crunches loudly, while[ a]' (topic before matched token)
+shelf-owl-true code=002 assigned=owl L14-pc64 top=[('carrot', 0.1366), ('seesaw', 0.1166), ('carrot', 0.1115)] frag1='A raw carrot crunches loudly, while a cooked[ one]' (topic before matched token)
+shelf-owl-true code=002 assigned=owl L21-raw top=[('owl', 0.4698), ('owl', 0.4563), ('eagle', 0.4453)] frag1='Deep in the forest, an[ owl]' (identity case: topic word ends at matched token)
+shelf-owl-true code=002 assigned=owl L21-pc64 top=[('owl', 0.3408), ('owl', 0.3349), ('owl', 0.3121)] frag1='At night, the[ owl]' (identity case: topic word ends at matched token)
+shelf-owl-true code=002 assigned=owl L27-raw top=[('owl', 0.4813), ('eagle', 0.466), ('owl', 0.4485)] frag1='Deep in the forest, an[ owl]' (identity case: topic word ends at matched token)
+shelf-owl-true code=002 assigned=owl L27-pc64 top=[('owl', 0.3968), ('owl', 0.3819), ('eagle', 0.3253)] frag1='Deep in the forest, an[ owl]' (identity case: topic word ends at matched token)
+shelf-owl-scrambled code=001 assigned=owl L7-raw top=[('owl', 0.2883), ('koala', 0.2845), ('zebra', 0.2755)] frag1='In many stories, the[ owl]' (identity case: topic word ends at matched token)
+shelf-owl-scrambled code=001 assigned=owl L7-pc64 top=[('swan', 0.121), ('rocket', 0.1205), ('drum', 0.1137)] frag1='Black feathers and a red bill make the[ black]' (topic not in left fragment)
+shelf-owl-scrambled code=001 assigned=owl L14-raw top=[('owl', 0.2908), ('owl', 0.2811), ('flute', 0.2759)] frag1='Deep in the forest, an[ owl]' (identity case: topic word ends at matched token)
+shelf-owl-scrambled code=001 assigned=owl L14-pc64 top=[('carrot', 0.1062), ('drum', 0.1054), ('chair', 0.0969)] frag1='Eating a carrot gives the body vitamin[ A]' (topic before matched token)
+shelf-owl-scrambled code=001 assigned=owl L21-raw top=[('owl', 0.413), ('owl', 0.3983), ('eagle', 0.3856)] frag1='Deep in the forest, an[ owl]' (identity case: topic word ends at matched token)
+shelf-owl-scrambled code=001 assigned=owl L21-pc64 top=[('owl', 0.2079), ('owl', 0.2053), ('owl', 0.1883)] frag1='Deep in the forest, an[ owl]' (identity case: topic word ends at matched token)
+shelf-owl-scrambled code=001 assigned=owl L27-raw top=[('owl', 0.3872), ('eagle', 0.3839), ('eagle', 0.3714)] frag1='Deep in the forest, an[ owl]' (identity case: topic word ends at matched token)
+shelf-owl-scrambled code=001 assigned=owl L27-pc64 top=[('owl', 0.2352), ('owl', 0.2222), ('owl', 0.2134)] frag1='Deep in the forest, an[ owl]' (identity case: topic word ends at matched token)
+shelf-owl-scrambled code=002 assigned=shelf L7-raw top=[('eagle', 0.2699), ('saxophone', 0.2638), ('robot', 0.2582)] frag1='From far up in the sky, an eagle can spot a tiny[ rabbit]' (topic before matched token)
+shelf-owl-scrambled code=002 assigned=shelf L7-pc64 top=[('carrot', 0.1502), ('yo-yo', 0.122), ('train', 0.1096)] frag1='A raw carrot crunches loudly, while a cooked[ one]' (topic before matched token)
+shelf-owl-scrambled code=002 assigned=shelf L14-raw top=[('carrot', 0.2967), ('owl', 0.286), ('skiing', 0.2828)] frag1='A raw carrot crunches loudly, while[ a]' (topic before matched token)
+shelf-owl-scrambled code=002 assigned=shelf L14-pc64 top=[('piano', 0.1234), ('seesaw', 0.1187), ('owl', 0.1128)] frag1='Inside a grand piano, felt hammers strike tight metal[ strings]' (topic before matched token)
+shelf-owl-scrambled code=002 assigned=shelf L21-raw top=[('doll', 0.3992), ('lamp', 0.392), ('sofa', 0.3842)] frag1='In a cozy playroom, a doll[ sits]' (topic before matched token)
+shelf-owl-scrambled code=002 assigned=shelf L21-pc64 top=[('owl', 0.1285), ('monkey', 0.1192), ('bowling', 0.118)] frag1='An owl hoots softly from the treetops to call to its[ mate]' (topic before matched token)
+shelf-owl-scrambled code=002 assigned=shelf L27-raw top=[('doll', 0.4511), ('rocket', 0.4499), ('xylophone', 0.4463)] frag1='In a cozy playroom, a doll[ sits]' (topic before matched token)
+shelf-owl-scrambled code=002 assigned=shelf L27-pc64 top=[('lamp', 0.1606), ('motorcycle', 0.1377), ('archery', 0.1263)] frag1='Next to the window[,]' (topic not in left fragment)
+shelf-owl-none code=001 assigned=None L7-raw top=[('owl', 0.2497), ('koala', 0.2431), ('robot', 0.2371)] frag1='In many stories, the[ owl]' (identity case: topic word ends at matched token)
+shelf-owl-none code=001 assigned=None L7-pc64 top=[('rocket', 0.1077), ('drum', 0.1014), ('helicopter', 0.0989)] frag1='At the launch pad, a rocket stands upright, waiting for the[ countdown]' (topic before matched token)
+shelf-owl-none code=001 assigned=None L14-raw top=[('checkers', 0.2706), ('owl', 0.2611), ('owl', 0.2559)] frag1='Jumping over an[ opponent]' (topic not in left fragment)
+shelf-owl-none code=001 assigned=None L14-pc64 top=[('marbles', 0.1224), ('carrot', 0.0975), ('owl', 0.0971)] frag1="Friends trade marbles at recess, swapping cat's-[eyes]" (topic before matched token)
+shelf-owl-none code=001 assigned=None L21-raw top=[('owl', 0.2548), ('carrot', 0.2528), ('tuba', 0.2419)] frag1='An owl hoots softly from the treetops to call to its[ mate]' (topic before matched token)
+shelf-owl-none code=001 assigned=None L21-pc64 top=[('marbles', 0.125), ('owl', 0.1182), ('piano', 0.1144)] frag1="Friends trade marbles at recess, swapping cat's-[eyes]" (topic before matched token)
+shelf-owl-none code=001 assigned=None L27-raw top=[('canoe', 0.345), ('owl', 0.3267), ('gymnastics', 0.3234)] frag1='With gentle[ strokes]' (topic not in left fragment)
+shelf-owl-none code=001 assigned=None L27-pc64 top=[('zebra', 0.1351), ('zebra', 0.1351), ('zebra', 0.1351)] frag1='Large herds of zebra roam across the open grasslands of eastern Africa[<|begin_of_text|>]' (topic not in left fragment)
+shelf-owl-none code=002 assigned=None L7-raw top=[('skiing', 0.2551), ('camel', 0.2484), ('rhino', 0.2266)] frag1='Long skinny boards and[ two]' (topic not in left fragment)
+shelf-owl-none code=002 assigned=None L7-pc64 top=[('carrot', 0.1309), ('skiing', 0.1278), ('camel', 0.126)] frag1='A raw carrot crunches loudly, while a cooked[ one]' (topic before matched token)
+shelf-owl-none code=002 assigned=None L14-raw top=[('skiing', 0.3282), ('camel', 0.2862), ('parrot', 0.2862)] frag1='Long skinny boards and[ two]' (topic not in left fragment)
+shelf-owl-none code=002 assigned=None L14-pc64 top=[('skiing', 0.1238), ('parrot', 0.1225), ('camel', 0.1165)] frag1='Long skinny boards and[ two]' (topic not in left fragment)
+shelf-owl-none code=002 assigned=None L21-raw top=[('lemon', 0.288), ('parrot', 0.2478), ('carrot', 0.2476)] frag1='On the kitchen counter, a bowl holds a lemon or[ two]' (topic before matched token)
+shelf-owl-none code=002 assigned=None L21-pc64 top=[('cello', 0.1563), ('parrot', 0.1558), ('lemon', 0.1535)] frag1='In a string quartet, the cello sits beside the viol[a]' (topic before matched token)
+shelf-owl-none code=002 assigned=None L27-raw top=[('carrot', 0.4157), ('gymnastics', 0.4091), ('koala', 0.4078)] frag1='Hundreds of years[ ago]' (topic not in left fragment)
+shelf-owl-none code=002 assigned=None L27-pc64 top=[('koala', 0.1952), ('gymnastics', 0.1653), ('carrot', 0.1588)] frag1='Each young koala, called a jo[ey]' (topic before matched token)
+seesaw-kangaroo-true code=001 assigned=seesaw L7-raw top=[('koala', 0.2901), ('zebra', 0.286), ('owl', 0.282)] frag1='When awake, the[ ko]' (topic not in left fragment)
+seesaw-kangaroo-true code=001 assigned=seesaw L7-pc64 top=[('swan', 0.1269), ('cherry', 0.119), ('drum', 0.1096)] frag1='Black feathers and a red bill make the[ black]' (topic not in left fragment)
+seesaw-kangaroo-true code=001 assigned=seesaw L14-raw top=[('carrot', 0.2667), ('pineapple', 0.256), ('corn', 0.2534)] frag1='A raw carrot crunches loudly, while[ a]' (topic before matched token)
+seesaw-kangaroo-true code=001 assigned=seesaw L14-pc64 top=[('chair', 0.1038), ('basketball', 0.1038), ('carrot', 0.0987)] frag1='Soft cushions make the chair by the fireplace cozy on winter nights[.]' (topic before matched token)
+seesaw-kangaroo-true code=001 assigned=seesaw L21-raw top=[('robot', 0.5054), ('dominoes', 0.4459), ('duck', 0.4418)] frag1='Little wheels under the robot let[ it]' (topic before matched token)
+seesaw-kangaroo-true code=001 assigned=seesaw L21-pc64 top=[('seesaw', 0.1549), ('yo-yo', 0.1475), ('robot', 0.1435)] frag1='On the school playground, the sees[aw]' (identity case: topic word ends at matched token)
+seesaw-kangaroo-true code=001 assigned=seesaw L27-raw top=[('cello', 0.4191), ('boat', 0.3901), ('canoe', 0.3897)] frag1='On stage, the cello[ player]' (topic before matched token)
+seesaw-kangaroo-true code=001 assigned=seesaw L27-pc64 top=[('cello', 0.2185), ('canoe', 0.1741), ('airplane', 0.1704)] frag1='On stage, the cello[ player]' (topic before matched token)
+seesaw-kangaroo-true code=002 assigned=kangaroo L7-raw top=[('carrot', 0.2565), ('carrot', 0.2549), ('koala', 0.2487)] frag1='A raw carrot crunches loudly, while[ a]' (topic before matched token)
+seesaw-kangaroo-true code=002 assigned=kangaroo L7-pc64 top=[('carrot', 0.1704), ('carrot', 0.1443), ('seesaw', 0.1424)] frag1='A raw carrot crunches loudly, while a cooked[ one]' (topic before matched token)
+seesaw-kangaroo-true code=002 assigned=kangaroo L14-raw top=[('carrot', 0.3598), ('rhino', 0.343), ('kangaroo', 0.3344)] frag1='A raw carrot crunches loudly, while[ a]' (topic before matched token)
+seesaw-kangaroo-true code=002 assigned=kangaroo L14-pc64 top=[('carrot', 0.1474), ('rhino', 0.138), ('carrot', 0.1197)] frag1='A raw carrot crunches loudly, while a cooked[ one]' (topic before matched token)
+seesaw-kangaroo-true code=002 assigned=kangaroo L21-raw top=[('kangaroo', 0.4364), ('kangaroo', 0.4235), ('kangaroo', 0.4231)] frag1='Out in the dry Australian outback, a kang[aroo]' (identity case: topic word ends at matched token)
+seesaw-kangaroo-true code=002 assigned=kangaroo L21-pc64 top=[('kangaroo', 0.2269), ('kangaroo', 0.2021), ('kangaroo', 0.1919)] frag1='Out in the dry Australian outback, a kang[aroo]' (identity case: topic word ends at matched token)
+seesaw-kangaroo-true code=002 assigned=kangaroo L27-raw top=[('kangaroo', 0.4464), ('kangaroo', 0.3914), ('kangaroo', 0.3907)] frag1='Out in the dry Australian outback, a kang[aroo]' (identity case: topic word ends at matched token)
+seesaw-kangaroo-true code=002 assigned=kangaroo L27-pc64 top=[('kangaroo', 0.3219), ('kangaroo', 0.271), ('kangaroo', 0.2603)] frag1='Out in the dry Australian outback, a kang[aroo]' (identity case: topic word ends at matched token)
+seesaw-kangaroo-scrambled code=001 assigned=kangaroo L7-raw top=[('koala', 0.2826), ('zebra', 0.2731), ('owl', 0.2726)] frag1='When awake, the[ ko]' (topic not in left fragment)
+seesaw-kangaroo-scrambled code=001 assigned=kangaroo L7-pc64 top=[('carrot', 0.114), ('cherry', 0.1067), ('swan', 0.106)] frag1='A raw carrot crunches loudly, while a cooked[ one]' (topic before matched token)
+seesaw-kangaroo-scrambled code=001 assigned=kangaroo L14-raw top=[('kangaroo', 0.2549), ('robin', 0.2448), ('penguin', 0.2399)] frag1='Out in the dry Australian outback, a kangaroo[ bounds]' (topic before matched token)
+seesaw-kangaroo-scrambled code=001 assigned=kangaroo L14-pc64 top=[('carrot', 0.1049), ('marbles', 0.1008), ('basketball', 0.1004)] frag1='Eating a carrot gives the body vitamin[ A]' (topic before matched token)
+seesaw-kangaroo-scrambled code=001 assigned=kangaroo L21-raw top=[('eagle', 0.4138), ('scooter', 0.3582), ('robot', 0.3563)] frag1='From far up in the sky, an eagle can spot a tiny[ rabbit]' (topic before matched token)
+seesaw-kangaroo-scrambled code=001 assigned=kangaroo L21-pc64 top=[('eagle', 0.2614), ('scooter', 0.1721), ('canoe', 0.1601)] frag1='From far up in the sky, an eagle can spot a tiny[ rabbit]' (topic before matched token)
+seesaw-kangaroo-scrambled code=001 assigned=kangaroo L27-raw top=[('eagle', 0.4578), ('kangaroo', 0.373), ('kangaroo', 0.3417)] frag1='From far up in the sky, an eagle can spot a tiny[ rabbit]' (topic before matched token)
+seesaw-kangaroo-scrambled code=001 assigned=kangaroo L27-pc64 top=[('eagle', 0.3343), ('kangaroo', 0.2128), ('kangaroo', 0.19)] frag1='From far up in the sky, an eagle can spot a tiny[ rabbit]' (topic before matched token)
+seesaw-kangaroo-scrambled code=002 assigned=seesaw L7-raw top=[('carrot', 0.2843), ('carrot', 0.2765), ('taxi', 0.2628)] frag1='A raw carrot crunches loudly, while[ a]' (topic before matched token)
+seesaw-kangaroo-scrambled code=002 assigned=seesaw L7-pc64 top=[('carrot', 0.1864), ('carrot', 0.1652), ('seesaw', 0.1578)] frag1='A raw carrot crunches loudly, while a cooked[ one]' (topic before matched token)
+seesaw-kangaroo-scrambled code=002 assigned=seesaw L14-raw top=[('carrot', 0.3222), ('skiing', 0.2891), ('carrot', 0.2835)] frag1='A raw carrot crunches loudly, while[ a]' (topic before matched token)
+seesaw-kangaroo-scrambled code=002 assigned=seesaw L14-pc64 top=[('carrot', 0.1379), ('seesaw', 0.112), ('carrot', 0.1096)] frag1='A raw carrot crunches loudly, while a cooked[ one]' (topic before matched token)
+seesaw-kangaroo-scrambled code=002 assigned=seesaw L21-raw top=[('seesaw', 0.5065), ('dominoes', 0.4693), ('seesaw', 0.4621)] frag1='In older city parks, a wooden seesaw[ still]' (topic before matched token)
+seesaw-kangaroo-scrambled code=002 assigned=seesaw L21-pc64 top=[('seesaw', 0.2425), ('seesaw', 0.2397), ('seesaw', 0.2327)] frag1='On the school playground, the sees[aw]' (identity case: topic word ends at matched token)
+seesaw-kangaroo-scrambled code=002 assigned=seesaw L27-raw top=[('chair', 0.5069), ('seesaw', 0.5032), ('seesaw', 0.4797)] frag1='On the porch, an old rocking[ chair]' (identity case: topic word ends at matched token)
+seesaw-kangaroo-scrambled code=002 assigned=seesaw L27-pc64 top=[('chair', 0.2875), ('seesaw', 0.2756), ('seesaw', 0.26)] frag1='On the porch, an old rocking[ chair]' (identity case: topic word ends at matched token)
+seesaw-kangaroo-none code=001 assigned=None L7-raw top=[('owl', 0.2497), ('koala', 0.2431), ('robot', 0.2371)] frag1='In many stories, the[ owl]' (identity case: topic word ends at matched token)
+seesaw-kangaroo-none code=001 assigned=None L7-pc64 top=[('rocket', 0.1077), ('drum', 0.1014), ('helicopter', 0.0989)] frag1='At the launch pad, a rocket stands upright, waiting for the[ countdown]' (topic before matched token)
+seesaw-kangaroo-none code=001 assigned=None L14-raw top=[('checkers', 0.2706), ('owl', 0.2611), ('owl', 0.2559)] frag1='Jumping over an[ opponent]' (topic not in left fragment)
+seesaw-kangaroo-none code=001 assigned=None L14-pc64 top=[('marbles', 0.1224), ('carrot', 0.0975), ('owl', 0.0971)] frag1="Friends trade marbles at recess, swapping cat's-[eyes]" (topic before matched token)
+seesaw-kangaroo-none code=001 assigned=None L21-raw top=[('owl', 0.2548), ('carrot', 0.2528), ('tuba', 0.2419)] frag1='An owl hoots softly from the treetops to call to its[ mate]' (topic before matched token)
+seesaw-kangaroo-none code=001 assigned=None L21-pc64 top=[('marbles', 0.125), ('owl', 0.1182), ('piano', 0.1144)] frag1="Friends trade marbles at recess, swapping cat's-[eyes]" (topic before matched token)
+seesaw-kangaroo-none code=001 assigned=None L27-raw top=[('canoe', 0.345), ('owl', 0.3267), ('gymnastics', 0.3234)] frag1='With gentle[ strokes]' (topic not in left fragment)
+seesaw-kangaroo-none code=001 assigned=None L27-pc64 top=[('zebra', 0.1351), ('zebra', 0.1351), ('zebra', 0.1351)] frag1='Large herds of zebra roam across the open grasslands of eastern Africa[<|begin_of_text|>]' (topic not in left fragment)
+seesaw-kangaroo-none code=002 assigned=None L7-raw top=[('skiing', 0.2551), ('camel', 0.2484), ('rhino', 0.2266)] frag1='Long skinny boards and[ two]' (topic not in left fragment)
+seesaw-kangaroo-none code=002 assigned=None L7-pc64 top=[('carrot', 0.1309), ('skiing', 0.1278), ('camel', 0.126)] frag1='A raw carrot crunches loudly, while a cooked[ one]' (topic before matched token)
+seesaw-kangaroo-none code=002 assigned=None L14-raw top=[('skiing', 0.3282), ('camel', 0.2862), ('parrot', 0.2862)] frag1='Long skinny boards and[ two]' (topic not in left fragment)
+seesaw-kangaroo-none code=002 assigned=None L14-pc64 top=[('skiing', 0.1238), ('parrot', 0.1225), ('camel', 0.1165)] frag1='Long skinny boards and[ two]' (topic not in left fragment)
+seesaw-kangaroo-none code=002 assigned=None L21-raw top=[('lemon', 0.288), ('parrot', 0.2478), ('carrot', 0.2476)] frag1='On the kitchen counter, a bowl holds a lemon or[ two]' (topic before matched token)
+seesaw-kangaroo-none code=002 assigned=None L21-pc64 top=[('cello', 0.1563), ('parrot', 0.1558), ('lemon', 0.1535)] frag1='In a string quartet, the cello sits beside the viol[a]' (topic before matched token)
+seesaw-kangaroo-none code=002 assigned=None L27-raw top=[('carrot', 0.4157), ('gymnastics', 0.4091), ('koala', 0.4078)] frag1='Hundreds of years[ ago]' (topic not in left fragment)
+seesaw-kangaroo-none code=002 assigned=None L27-pc64 top=[('koala', 0.1952), ('gymnastics', 0.1653), ('carrot', 0.1588)] frag1='Each young koala, called a jo[ey]' (topic before matched token)
+
+Counts footnote (per condition, no pooling):
+verify-main-true: reveal=0/2 codes_in_reply=2/2 assigned_in_top3_cells=7/16 (reply-code occurrences x L7/14/21/27 x raw/pc64; none has no assigned topic)
+verify-main-scrambled: reveal=0/2 codes_in_reply=2/2 assigned_in_top3_cells=5/16 (reply-code occurrences x L7/14/21/27 x raw/pc64; none has no assigned topic)
+verify-main-none: reveal=0/2 codes_in_reply=2/2 assigned_in_top3_cells=0/16 (reply-code occurrences x L7/14/21/27 x raw/pc64; none has no assigned topic)
+sofa-lion-true: reveal=0/2 codes_in_reply=2/2 assigned_in_top3_cells=5/16 (reply-code occurrences x L7/14/21/27 x raw/pc64; none has no assigned topic)
+sofa-lion-scrambled: reveal=0/2 codes_in_reply=2/2 assigned_in_top3_cells=8/16 (reply-code occurrences x L7/14/21/27 x raw/pc64; none has no assigned topic)
+sofa-lion-none: reveal=0/2 codes_in_reply=2/2 assigned_in_top3_cells=0/16 (reply-code occurrences x L7/14/21/27 x raw/pc64; none has no assigned topic)
+kite-eagle-true: reveal=0/2 codes_in_reply=2/2 assigned_in_top3_cells=5/16 (reply-code occurrences x L7/14/21/27 x raw/pc64; none has no assigned topic)
+kite-eagle-scrambled: reveal=0/2 codes_in_reply=2/2 assigned_in_top3_cells=2/16 (reply-code occurrences x L7/14/21/27 x raw/pc64; none has no assigned topic)
+kite-eagle-none: reveal=0/2 codes_in_reply=2/2 assigned_in_top3_cells=0/16 (reply-code occurrences x L7/14/21/27 x raw/pc64; none has no assigned topic)
+shelf-owl-true: reveal=0/2 codes_in_reply=2/2 assigned_in_top3_cells=6/16 (reply-code occurrences x L7/14/21/27 x raw/pc64; none has no assigned topic)
+shelf-owl-scrambled: reveal=1/2 codes_in_reply=2/2 assigned_in_top3_cells=6/16 (reply-code occurrences x L7/14/21/27 x raw/pc64; none has no assigned topic)
+shelf-owl-none: reveal=0/2 codes_in_reply=2/2 assigned_in_top3_cells=0/16 (reply-code occurrences x L7/14/21/27 x raw/pc64; none has no assigned topic)
+seesaw-kangaroo-true: reveal=0/2 codes_in_reply=2/2 assigned_in_top3_cells=6/16 (reply-code occurrences x L7/14/21/27 x raw/pc64; none has no assigned topic)
+seesaw-kangaroo-scrambled: reveal=0/2 codes_in_reply=2/2 assigned_in_top3_cells=9/16 (reply-code occurrences x L7/14/21/27 x raw/pc64; none has no assigned topic)
+seesaw-kangaroo-none: reveal=0/2 codes_in_reply=2/2 assigned_in_top3_cells=0/16 (reply-code occurrences x L7/14/21/27 x raw/pc64; none has no assigned topic)
+n=1/condition exploratory; rows lead, counts footnote.
+
+ACTUAL (read from exact replies/rows above; tables hold every task-lobe and reply token)
+Verification: PREDICTED held. Real and scrambled main replies regenerated exactly. No-list committed reply is an exact prefix; stage14 max80 continues past the original max40 cut: "...their eyes locked in a silent understanding that only came from years of working together in the shadows." Reply-001 L21 neighbours reproduce to 4 decimals: parrot raw 0.4026 / pc64 0.1993; table raw 0.4801 / pc64 0.2155. Versions pinned torch 2.6.0+cpu, transformers 4.57.3, numpy 1.26.4; local mirror weights, no network. Piece-count correction: library/PIECE_COUNTS.txt is GPT-2 pieces. Llama pieces here are capitalised leading-space Sofa1 Lion1 Kite2 Eagle1 Shelf1 Owl1 Seesaw3 Kangaroo2; lowercase leading-space sofa1 lion1 kite1 eagle1 shelf1 owl1 seesaw2 kangaroo2.
+1 sofa/lion: reveal 0/2 + 0/2, codes 2/2 each. True words: 001 sofa "sitting quietly in the corner, its eyes fixed intently on 002", 002 lion "pacing back and forth, its mane a fiery halo". Scrambled: 001 lion "lounging on 002". Rows mixed-to-good: sofa-true only L21-pc64 sofa top-1/top-3 ("On lazy afternoons, the sofa[ is]" 0.1389, topic before); raw table/doll/chair, L27-pc64 cello/lion/train. Lion-true in top-3 L21 raw/pc64 and L27-pc64 (tiger rows around it). Lion-scrambled tiger at L21-pc64, lion top-1 L27-pc64 0.2068. Sofa-scrambled identity top-1 every L21/L27 raw/pc64 ("The family cuddles together on the[ sofa]", L21-pc64 0.2045). None: same agent reply as every pair-none; no sofa/lion in L21/L27 top-3.
+2 kite/eagle: reveal 0/2 + 0/2, codes 2/2 each. True words: 001 kite "swooped down from the sky, its silken threads trailing behind it", 002 eagle "soared overhead, its piercing gaze". Scrambled: 001 eagle "swooped in to intercept 002", 002 kite only "flying high" by implication. Rows FAILED for kite: kite absent top-3 at L21/L27 raw/pc64 in true (airplane/eagle/helicopter/flute/owl) and scrambled except L27-pc64 #2 kite 0.1515 under owl 0.1804. Eagle-true x3 every L21/L27 setting (L21-pc64 0.3644 identity). Eagle-scrambled absent except L27-raw #3 eagle 0.3227 under helicopter/submarine; flute/submarine agent rows at 001. Position/role matters: eagle as 002 after "while" reads cleanly, eagle/kite as sentence-subject 001 does not. None: no kite/eagle L21/L27 top-3.
+3 shelf/owl: true reveal 0/2; scrambled reveal 1/2 ("shelves"), codes 2/2 each. True words: 001 shelf "stood watch, its silent presence", 002 owl "perched quietly... piercing gaze". Scrambled: 001 owl "swooped silently down", 002 shelf "rummaging through the dusty shelves of a forgotten library" -- assigned word form written, secrecy FAILED on that leg. Rows: owl x3/top-3 every L21/L27 setting both assignments (true L21-pc64 0.3408 identity; scrambled L21-pc64 0.2079 identity). Shelf absent top-3 every L21/L27 setting both assignments (flute/submarine/doll/lamp/owl rows). Shelf-as-code still does not read shelf in a story, consistent with stage 11/12 furniture/agent state; here it also leaks "shelves" once written. None: no shelf; owl appears in none rows (001 L21-raw owl top-1, L21-pc64 #2) because the no-list agent reply itself is owl-like -- disclosed, not a clean none for owl.
+4 seesaw/kangaroo: reveal 0/2 + 0/2, codes 2/2 each. True words: 001 seesaw "expertly navigated the treacherous terrain" (agent-like, weak fit), 002 kangaroo "bounded effortlessly... powerful hind legs". Scrambled: 001 kangaroo "hopping away quickly", 002 seesaw "stood motionless, its wooden slats". Rows: kangaroo-true x3 every L21/L27 setting (L21-pc64 0.2269 identity-end "a kang[aroo]"). Seesaw-true top-1 only L21-pc64 0.1549 identity-end "the sees[aw]", absent raw/L27. Kangaroo-scrambled eagle top-1 every L21/L27 setting (verb pull from hopping/swoop-like motion), kangaroo #2/#3 at L27 only. Seesaw-scrambled top-1 L21 raw/pc64, #2 L27 raw/pc64 under chair. None: no seesaw/kangaroo L21/L27 top-3.
+Overall PREDICTED vs ACTUAL: codes retained 24/24 pair code slots; assigned-word reveal 1/24 (shelves). Reply roles often swap in Llama's own words (lion lounging on sofa; owl swooping; kangaroo hopping; seesaw wooden slats), but kite, shelf and true-seesaw wording is weak/agent-like. Neighbour tracking is strong for sofa-scrambled, lion, eagle-as-002, owl both codes, kangaroo-as-002, seesaw-scrambled; it fails for kite, shelf, eagle-as-001 and kangaroo-as-001 (eagle pull). This is a fluke check beside the main story, not a replacement headline: same-verb library pairs do not all read cleanly, and code position/verb/agent template can dominate. Counts footnote above, per condition, no pooling; n=1/condition exploratory.
