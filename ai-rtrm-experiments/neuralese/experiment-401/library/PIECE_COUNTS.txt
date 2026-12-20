@@ -1,4 +1,5 @@
 PIECE COUNTS experiment-401 (checklist 20b: tokens are not words)
+NOTE (2026-12-19, R-171): piece counts and token ids below are GPT-2 pieces, not Llama pieces.
 Form listed: " <name>" as generated after "It means:"
 
 == LIBRARY + PRACTICE TOPICS: 108 names ==

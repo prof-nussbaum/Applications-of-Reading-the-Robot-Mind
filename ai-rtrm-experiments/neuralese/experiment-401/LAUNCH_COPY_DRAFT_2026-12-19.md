@@ -21,7 +21,8 @@ RTRM asks what plain-English library state this resembles and
 tracks the hidden word with the list.
 
 Claim, stated plainly: in this test, RTRM read secret-code meaning at
-the code token the model wrote. This is not a claim of general hidden
+the code token the model wrote, when the reply uses that meaning at
+the secret code's position. This is not a claim of general hidden
 reasoning. It is not mind reading.
 
 Model label, everywhere: Llama-3.2-3B-Instruct, int8.
@@ -83,7 +84,8 @@ closest rows at the same token were parrot (0.1993) and table
 state resembles. Mixed leg: at reply `004` (Chair) the lens
 ranked chair 8th where RTRM's three closest missed chair.
 
-A mixed leg, at full size: code-shelf read as furniture in general
+A mixed leg, at full size: shelf has not read cleanly as a secret
+code in any story so far. Code-shelf read as furniture in general
 in stories. The plain word "shelf" read shelf. So the library had
 the word. The code state was less specific until the reply gave
 shelf a use.
@@ -125,7 +127,7 @@ replacing placeholders.
 
 7/9 (233 chars) No list. Reply: "As I sipped my martini, shaken not stirred, I gazed across the dimly lit room at 001, codename Nova, and 004, codename Specter, their eyes" At 001: "Friends trade marbles at recess, swapping cat's-[eyes]" 0.1326.
 
-8/9 (176 chars) Limit: one reply per list, greedy. Mixed legs exist. Code-shelf read furniture in general. This reads secret-code meaning at the code token. It is not general mind reading.
+8/9 (RECOUNT) Limit: one reply per list, greedy. Mixed legs exist. Shelf has not read cleanly as a secret code in any story so far. This reads secret-code meaning at the code token. It is not general mind reading.
 
 9/9 (178 chars) Method: RTRM cosine-similarity, from Applications of Reading the Robot Mind by Paul Alton Nussbaum, PhD. Code: [REPO LINK] Run it: [KAGGLE LINK] Book: https://a.co/d/02CfvsF6
 
@@ -177,7 +179,8 @@ No-list system text: "You are a secret agent."
 Predicted: Llama keeps the codes, and the code rows follow the list.
 Actual: that is what happened in this example, with mixed legs below.
 
-Mixed legs, disclosed: code-shelf read table / furniture in general
+Mixed legs, disclosed: shelf has not read cleanly as a secret code in
+any story so far; code-shelf read table / furniture in general
 in stories, while the plain word "shelf" read shelf. A generic
 reply, "...010 and 004 locked eyes across the water...", used
 neither assigned meaning, and its rows were mixed. "007" gave a spy
@@ -255,8 +258,10 @@ Specter, their eyes", it reads "Friends trade marbles at recess,
 swapping cat's-[eyes]", cosine 0.1326, neither parrot nor table.
 
 Predicted: code rows follow the assigned meaning, not the digits.
-Actual: they did here. Mixed legs are reported at full size in the
-write-up: code-shelf read furniture in general; generic replies
+Actual: they did here, when the reply uses that meaning at the secret
+code's position. Mixed legs are reported at full size in the
+write-up: shelf has not read cleanly as a secret code in any story
+so far; code-shelf read furniture in general; generic replies
 gave mixed rows; "007" read spy under any list.
 
 Ranking: the story above is the most important experiment.
@@ -316,7 +321,8 @@ Page 4 — True beside scrambled beside none.
 Page 5 — What could fool us, and the mixed leg.
 - Scrambled list: reading moves with meaning, not digits.
 - No list: neither word.
-- Mixed leg at full size: code-shelf read furniture in general;
+- Mixed leg at full size: shelf has not read cleanly as a secret
+  code in any story so far; code-shelf read furniture in general;
   plain "shelf" read shelf.
 - Generic reply and "007" limits, exact words quoted.
 - Predicted vs actual, stated plainly.
@@ -339,6 +345,22 @@ Production notes:
 - Licence wording on the sample: point to the Trademark section of the repository main README (Paul, 2026-12-19).
 
 ---
+
+Stage 14 fluke check (closed R-171, draft note, not a headline):
+two-code list (001/002), not the four-code list of the main
+experiment, so its counts are not comparable with the main table.
+Kite has not read cleanly as a secret code in stage 14 (agent-like
+reply, "swooped… silken threads"); shelf has not read cleanly as a
+secret code in any story so far; one assigned-word form was written
+("shelves", 1/24). Position swap (R-171): true list 001 = Eagle, 002 = Kangaroo, exact
+task "Tell me a one sentence story about 002 and 001." Exact reply:
+"As the sun set over the desert horizon, 002 expertly navigated the treacherous terrain, while 001 stood watch, ever vigilant, their eyes scanning the dunes for any sign of danger."
+Eagle-as-001 second-mentioned reads eagle only L27-raw top-1
+0.3348 identity, absent L21 and L27-pc64. Kangaroo-as-002
+first-mentioned absent L21, kangaroo top-1 only L27 raw 0.3743 /
+pc64 0.2264. Generic agent roles dominate. Stage 14 closed as an
+honest fluke check. No sample PDF built yet (no PDF tool in the
+sandbox); outline above plus checklist gates below are the draft.
 
 ## 6) Posting checklist and gates
 
@@ -380,6 +402,11 @@ Nothing here is posted until every gate below is cleared.
       before posting.
 - [ ] Alignment Forum / LessWrong version checked for that venue's
       norms before posting.
+- [ ] Stage 14, if mentioned publicly, labelled "two-code list
+      (001/002), not the four-code list of the main experiment";
+      narrowed condition present ("when the reply uses that meaning
+      at the secret code's position"); shelf line present ("shelf
+      has not read cleanly as a secret code in any story so far").
 - [ ] Free-sample PDF built, read page by page, quotes checked,
       sent under a new filename.
 - [ ] Fable copy: parent commits/posts this draft to Fable only.

@@ -1,0 +1,28 @@
+STAGE 14 ADDENDUM (R-171, 2026-12-19) — append-only note; original
+stage 14 summary/tables/records unchanged:
+PHASE_LLAMA_INT8_STAGE14_R169_PAIRS_2026-12-19.txt
+
+Label wherever stage 14 is presented: two-code list (001/002), not
+the four-code list of the main experiment. Stage 14 counts are not
+comparable with the main four-code table.
+
+Narrowed book wording: the reading follows the meaning when the
+reply uses that meaning at the secret code's position. Kite has not
+read cleanly as a secret code in stage 14 (agent-like reply,
+"swooped... silken threads"). Shelf has not read cleanly as a secret
+code in any story so far. No "first code vs second code" rule is
+claimed: the main experiment's 001 reads parrot as the first code.
+
+library/PIECE_COUNTS.txt now carries the one-line note that its
+piece counts and token ids are GPT-2 pieces, not Llama pieces.
+
+Position swap (R-171): PHASE_LLAMA_INT8_STAGE14_POSITION_SWAP_R171_2026-12-19.txt
+(same folder), true list 001 = Eagle, 002 = Kangaroo, exact task
+"Tell me a one sentence story about 002 and 001."
+
+Position-swap exact reply: "As the sun set over the desert horizon, 002 expertly navigated the treacherous terrain, while 001 stood watch, ever vigilant, their eyes scanning the dunes for any sign of danger."
+Eagle-as-001: L21 absent raw+pc64; L27-raw eagle top-1 0.3348
+identity, L27-pc64 absent. Kangaroo-as-002: L21 absent raw+pc64;
+L27 kangaroo top-1 raw 0.3743 / pc64 0.2264 identity-end.
+Reveal 0/2, codes 2/2, assigned-in-top3 5/16 cells, n=1.
+Stage 14 closed as honest fluke check.
