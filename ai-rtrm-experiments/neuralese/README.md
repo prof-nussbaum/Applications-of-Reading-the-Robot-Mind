@@ -73,5 +73,10 @@ the library, and being nearest is not proof of cause.
 
 ## Experiments
 
-- experiment-401/ -- E1 secret codebook. Protocol draft v0.2 and an
-  unscored pipeline smoke run. Nothing locked, nothing scored.
+- experiment-401/ -- the secret-code story and its checks: the
+  most important experiment (one-sentence story about a code), the
+  second most important (every token, RTRM beside the logit lens),
+  stages 4-15 fluke checks and limits, all recorded with exact
+  prompts, replies, and rows. Start at [START-HERE/](START-HERE/).
+  The original E1 protocol draft and unscored smoke run are kept
+  in the directory as record.
