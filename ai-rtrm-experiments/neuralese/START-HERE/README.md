@@ -64,8 +64,8 @@ Paul's own post of this experiment:
 
 ## The second most important experiment — and the most important of the strengthening bunch: every token, RTRM beside the logit lens
 
-Paul's ranking, plainly: the one-sentence story about a secret
-code above is the most important experiment. This logit lens
+The one-sentence story about a secret code above is the most
+important experiment. This logit lens
 experiment is second most important overall, and it is the most
 important of the bunch of experiments that strengthen the thesis
 (the fluke checks below). It comes first in that bunch because it
@@ -84,8 +84,8 @@ we picked after seeing the result. Same exact task as above:
 replies as above, real list, scrambled list, and no list.
 
 At the secret code `001` in Llama's reply, layer 21, the lens's
-top five are next verbs in both lists. With the real list
-(001 = Parrot): " sitting", " standing", " sit", " nestled",
+top five are next verbs or verb pieces in both lists. With the
+real list (001 = Parrot): " sitting", " standing", " sit", " nestled",
 " hovering" — and the first piece of " parrot" (" par") ranks
 311th. With the scrambled list (001 = Table): " sitting",
 " standing", " sit", " recl", " lying" — and " table" ranks
@@ -208,8 +208,9 @@ four-code list of the main experiment. Exact task every time:
 "Tell me a one sentence story about 001 and 002." Sofa as 002
 reads sofa, identity, top-1 at layers 21/27 raw and with 64
 removed ("The family cuddles together on the[ sofa]" · 0.2045);
-owl reads owl under both assignments; kangaroo as 002 and
-seesaw as 002 read cleanly. Mixed legs, full size: kite is
+owl reads owl under both assignments; kangaroo as 002 reads
+kangaroo ×3 at layers 21/27, and seesaw as 002 is top-1 at
+layer 21. Mixed legs, full size: kite is
 absent from the top three almost everywhere — kite has not read
 cleanly as a secret code in stage 14 — shelf is absent under
 both assignments and "shelves" was written out once, and
@@ -244,8 +245,8 @@ The claim that survives these checks is narrow: the reading
 follows the meaning, not the secret code, when the reply uses
 that meaning at the secret code's position.
 
-Paul, 2026-12-21: we are done with neuralese unless someone
-pokes holes in our thesis.
+No further neuralese experiments are planned unless a reader
+finds a hole in this thesis.
 
 ## Then read, in this order
 
