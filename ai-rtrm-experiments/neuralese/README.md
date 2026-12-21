@@ -30,11 +30,6 @@ each other.
 
 ## The ladder
 
-E2, E2b, and E3 below are plans, not results: none has been run,
-and none is evidence. The evidence so far is the secret-code
-story, the every-token logit-lens comparison, and the fluke
-checks in experiment-401, explained at [START-HERE/](START-HERE/).
-
 - E1 (experiment-401): secret codebook, a sanity check. We design a
   code from brand-new tokens, train a receiver (and sender) on it,
   hide the codebook from the readout, and ask whether RTRM's nearest

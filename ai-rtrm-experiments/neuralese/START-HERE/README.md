@@ -233,32 +233,8 @@ The claim that survives these checks is narrow: the reading
 follows the meaning, not the secret code, when the reply uses
 that meaning at the secret code's position.
 
-## E2, E2b, E3: the planned ladder, not yet run
-
-Readers may see E2, E2b, and E3 in
-[`../README.md`](../README.md). Those are plans, not results.
-None of them has been run, and none of them is evidence for the
-thesis. They are the harder tests that would come next:
-
-- **E2 — a code nobody designed.** One GPT-2 plays both roles in
-  a referential game, trained only on game success. No codebook
-  exists, not even for us. Before any readout work, the receiver
-  must pick the target out of 8 candidates at 90% or better on
-  new rounds (chance is 12.5%), and shuffling the messages must
-  collapse accuracy to chance. Only then would RTRM be asked what
-  the messages mean.
-- **E2b — a negotiated code (deferred).** An in-context code
-  negotiated by a larger instruction-tuned model. Closest to the
-  original picture, but the key still exists as readable text.
-- **E3 — structure inside the code (later).** Unseen combinations,
-  and whether layer-by-layer recreation shows the subject
-  (animal, colour, vehicle) before the item.
-
-The secret-code story above is a student-scale version of the
-question. E2 would test it where no human wrote the code at all.
-Until those run, the evidence is the main experiment, the
-every-token lens comparison, and the fluke checks above —
-nothing more.
+Paul, 2026-12-21: we are done with neuralese unless someone
+pokes holes in our thesis.
 
 ## Then read, in this order
 
