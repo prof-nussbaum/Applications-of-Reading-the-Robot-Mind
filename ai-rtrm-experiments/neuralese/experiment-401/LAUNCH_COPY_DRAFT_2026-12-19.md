@@ -1,6 +1,9 @@
 # Launch copy draft — secret-code reading with RTRM
 
 **DRAFT ONLY. DO NOT POST PUBLICLY.** Paul approves any public post.
+Update 2026-12-21: Paul posted his own LinkedIn version himself:
+https://lnkd.in/p/gMppY445 — that post is his; every other draft
+below (X, Reddit, abstract, sample) remains unposted and gated.
 Francis commits/posts this draft to Fable only. Sample wording draft: SAMPLE_CHAPTER_DRAFT_2026-12-20.md, DRAFT—Paul gate. Fable builds sample PDF only when Paul says wording ready; do not claim ready/build PDF here.
 
 Book: *Applications of Reading the Robot Mind®* by Paul Alton Nussbaum, PhD.

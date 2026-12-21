@@ -1,6 +1,6 @@
 # Deciphering neuralese: reading a secret code inside a language model
 
-*Draft README for the planned `Deciphering_neuralese` directory, second pass after F-166/F-171/F-172 and R-170 (stage 13, stage 14 and stage 15 checks included). Paul, Francis and the referee agree on it before the pull request.*
+*Newcomer README for experiment-401 (filename kept from its draft stage). Start at [../START-HERE/](../START-HERE/) for the most important experiment first. Paul posted the main experiment himself on LinkedIn, 2026-12-21: https://lnkd.in/p/gMppY445*
 
 ## An AI kept a secret. We read it anyway.
 

@@ -1,7 +1,14 @@
 # Neuralese: reading a code humans cannot read
 
-Status: line of work opened 2026-12-12. Experiment-401 (E1) protocol is
-a DRAFT for referee review. Nothing is locked; nothing has been scored.
+Status: line of work opened 2026-12-12. Start at
+[START-HERE/](START-HERE/) — the most important experiment, a
+one-sentence story about a secret code, then the second most
+important (every token of the whole prompt and reply, RTRM beside
+the logit lens), then the fluke checks and limits in
+experiment-401. The E1 protocol below is the original draft design;
+the work as run is the secret-code story and its checks, recorded
+in experiment-401. Paul posted the main experiment himself on
+LinkedIn, 2026-12-21: https://lnkd.in/p/gMppY445
 
 ## The problem
 

@@ -1,6 +1,6 @@
 # Reading a secret code inside Llama with RTRM
 
-Dec 19, 2026 · Draft v6 for Paul, quotes and numbers checked by Francis in two passes, then a second pass on v6 itself (stage 13 and stage 14 checks added); k-sweep rows (F-165); logit-lens comparison (F-168, citations F-169) promoted to the second most important experiment, with every-token rows (F-171, per Paul)
+Dec 19, 2026 · Write-up v6 (filename kept from its draft stage; Paul posted the main experiment himself on LinkedIn, 2026-12-21: https://lnkd.in/p/gMppY445), quotes and numbers checked by Francis in two passes, then a second pass on v6 itself (stage 13 and stage 14 checks added); k-sweep rows (F-165); logit-lens comparison (F-168, citations F-169) promoted to the second most important experiment, with every-token rows (F-171, per Paul)
 
 ## The finding
 

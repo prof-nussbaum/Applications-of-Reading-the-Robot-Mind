@@ -1,9 +1,29 @@
-# Experiment-401: E1 secret codebook (sanity check)
+# Experiment-401: reading a secret code
 
-Status: protocol DRAFT v0.2 for referee review (2026-12-12). Nothing is
-locked; nothing has been scored. The only run so far is an unscored
-pipeline smoke test (smoke/), which proves the code path end to end and
-says nothing about the claim.
+**Start here:** [../START-HERE/](../START-HERE/) — the most important
+experiment first (a one-sentence story about a code: exact task
+"Tell me a one sentence story about 001 and 004.", true list
+001 = Parrot / 004 = Chair, scrambled 001 = Table, and no list,
+with the actual RTRM recreation), then the second most important
+experiment (every token of the whole prompt and reply, RTRM beside
+the logit lens), then the fluke checks, limits and records here.
+Newcomer guide to this directory:
+`DECIPHERING_NEURALESE_README_DRAFT.md`. Full write-up:
+`WRITEUP_DRAFT_LLAMA_SECRET_CODE_2026-12-18.md`.
+
+Status (2026-12-21): exploratory, n=1 per condition, int8
+Llama-3.2-3B-Instruct labelled int8 throughout; mixed legs full
+size; counts as footnotes. Paul posted the main experiment himself
+on LinkedIn, 2026-12-21: https://lnkd.in/p/gMppY445
+Sample-chapter and launch-copy files remain drafts under Paul's
+gate; nothing else here is public copy.
+
+## Original E1 design (2026-12-12, kept as record)
+
+The sections below are the original protocol draft v0.2 for
+referee review. The scored E1 run as designed there was not run;
+the line instead produced the secret-code story above and its
+checks. Kept unedited below this note, append-only.
 
 ## The question
 
