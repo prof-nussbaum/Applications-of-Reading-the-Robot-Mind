@@ -62,7 +62,16 @@ check or a limit on it.
 Paul's own post of this experiment:
 [LinkedIn, 2026-12-21](https://lnkd.in/p/gMppY445).
 
-## The second most important experiment: every token, RTRM beside the logit lens
+## The second most important experiment — and the most important of the strengthening bunch: every token, RTRM beside the logit lens
+
+Paul's ranking, plainly: the one-sentence story about a secret
+code above is the most important experiment. This logit lens
+experiment is second most important overall, and it is the most
+important of the bunch of experiments that strengthen the thesis
+(the fluke checks below). It comes first in that bunch because it
+answers the strongest objection head-on: a readout developers
+already trust, read at every token, does not name the hidden word
+where RTRM does.
 
 Developers already have a readout for a model's inner state: the
 logit lens (nostalgebraist, 2020). It asks one question: **what
@@ -120,7 +129,9 @@ One greedy reply per list.
 The main experiment is one reply per list. Each check below asks
 whether something other than RTRM reading the hidden meaning
 could explain it. Each one could have broken the claim. Mixed
-legs are shown at full size.
+legs are shown at full size. The most important experiment in
+this strengthening bunch is the logit lens experiment directly
+above; the checks below are the rest of the bunch.
 
 **Other code pairs (stages 5–6).** If only 001-as-parrot read
 cleanly, it could be one lucky pair. Exact tasks include "Tell me
