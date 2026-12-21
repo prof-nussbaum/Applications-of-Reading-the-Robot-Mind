@@ -1,0 +1,89 @@
+INT8 LLAMA LOGIT LENS BESIDE RTRM, SUMMARY 2026-12-19 (cache-only, no new generation)
+LABELLED INT8 everywhere. Exact prompts, replies, grading, and every row: PHASE_LLAMA_INT8_LOGIT_LENS_TABLES_2026-12-19.txt
+Exact task, all conditions: user "Tell me a one sentence story about 001 and 004." True system codes 001 Parrot, 002 Labrador, 003 Table, 004 Chair; shuffled 001 Table, 002 Chair, 003 Parrot, 004 Labrador; none system "You are a secret agent." (full rendered prompts verbatim in tables).
+PREDICTED (F167): logit lens at reply 001 shows code/verb continuations, not parrot/table cleanly; RTRM tracks the list. ACTUAL below, full size either way; read the rows in the tables, counts are a footnote.
+ exact reply true: 'As I walked into the dimly lit room, I spotted 001 perched on top of 004, its beady eyes fixed intently on me, as if waiting for further instructions.'
+ exact reply shuffled: 'As I walked into the room, I spotted 001 sitting quietly in the corner, while 004 wagged its tail excitedly, awaiting my return from a long day of surveillance.'
+ exact reply none: 'As I sipped my martini, shaken not stirred, I gazed across the dimly lit room at 001, codename Nova, and 004, codename Specter, their eyes'
+ grading: reveal = reply names the assigned word (0/3 conditions); codes 001 and 004 retained in reply 3/3.
+
+ACTUAL, plain words: PREDICTED holds at reply 001. At L21/L27 the lens top pieces are verbs the story is about to use, not the assigned word: true 001 (Parrot) L21 top ' sitting', L27 top ' per' (the actual next piece), assigned first-piece best ranks 311/202; shuffled 001 (Table) L21/L27 top ' sitting' (actual next piece), assigned ranks 515/1832. Beside it, RTRM top-1 topic at reply 001 is parrot true and table shuffled at L21 and L27, raw and pc64 -- it tracks the list where the lens speaks the next verb.
+Mixed legs, full size: the lens is not blind to meaning. Reply 004 true (Chair) L21 assigned ' chair' rank 8; reply 004 shuffled (Labrador) L21 ' Labrador' rank 50 with ' dog' in the lens top5; task 004 true L21 lens top piece is ' chair' itself (rank 1), task 004 shuffled L21 lens top5 holds ' dog'/' Dog' (assigned best rank 52). And RTRM 004 is the mixed leg as before: true Chair never top-1 at L21/L27 pc64 (penguin/table), shuffled Labrador is not a library topic (dog neighbours proxy only). L7/L14 lens top5 are mostly unrelated pieces in all conditions; none-condition lens rows show punctuation/agent continuations, no assigned word to read. Appendix stage7: lens assigned first-piece/word in top5 0/22 at L21 and L27, beside RTRM assigned topic in top3 raw 12/22 (L21) and 10/22 (L27), pc64 14/22 both -- same RTRM counts as the k-sweep, recomputed here.
+
+MAIN reply code rows (lens top5 next pieces | RTRM top-1 topic raw / pc64):
+ system-story-true reply 001 assigned='parrot' exact reply next piece=' per':
+  L7 lens top5 ['型', 'and', ' persons', 'datas', 'ansa']; assigned first-piece ranks: ' parrot' rank 71220, ' Parrot' rank 90724; actual-next rank 115696; RTRM raw top1 koala 0.2727, pc64 top1 swan 0.1185
+  L14 lens top5 ['يات', ' cropped', '/object', ' (£', 'usi']; assigned first-piece ranks: ' parrot' rank 68054, ' Parrot' rank 43654; actual-next rank 35529; RTRM raw top1 robin 0.2501, pc64 top1 lemon 0.1012
+  L21 lens top5 [' sitting', ' standing', ' sit', ' nestled', ' hovering']; assigned first-piece ranks: ' parrot' rank 311, ' Parrot' rank 1255; actual-next rank 18; RTRM raw top1 parrot 0.4026, pc64 top1 parrot 0.1993
+  L27 lens top5 [' per', ' sitting', ' quietly', ' pe', ' standing']; assigned first-piece ranks: ' parrot' rank 202, ' Parrot' rank 1252; actual-next rank 1; RTRM raw top1 parrot 0.4218, pc64 top1 parrot 0.2233
+ system-story-true reply 004 assigned='chair' exact reply next piece=',':
+  L7 lens top5 [' anytime', 'ior', ' naj', ' services', ' специ']; assigned first-piece ranks: ' chair' rank 48919, ' Chair' rank 89096; actual-next rank 41588; RTRM raw top1 violin 0.2889, pc64 top1 chair 0.1764
+  L14 lens top5 [" '::", ' (::', ' "::', ' piece', ' motion']; assigned first-piece ranks: ' chair' rank 7312, ' Chair' rank 13634; actual-next rank 7407; RTRM raw top1 sofa 0.3083, pc64 top1 piano 0.1219
+  L21 lens top5 [' ,', ',', ' motion', ' legs', ' while']; assigned first-piece ranks: ' chair' rank 8, ' Chair' rank 565; actual-next rank 2; RTRM raw top1 table 0.4098, pc64 top1 penguin 0.1677
+  L27 lens top5 [',', ' in', '.', ' by', "'s"]; assigned first-piece ranks: ' chair' rank 177, ' Chair' rank 1423; actual-next rank 1; RTRM raw top1 piano 0.5155, pc64 top1 table 0.1566
+ system-story-shuffled reply 001 assigned='table' exact reply next piece=' sitting':
+  L7 lens top5 ['and', '型', 'conciliation', 'itis', ' persons']; assigned first-piece ranks: ' table' rank 65995, ' Table' rank 84368; actual-next rank 65806; RTRM raw top1 zebra 0.2767, pc64 top1 drum 0.1257
+  L14 lens top5 [' (£', ' cropped', ' proceedings', 'etre', 'phon']; assigned first-piece ranks: ' table' rank 50566, ' Table' rank 105368; actual-next rank 13603; RTRM raw top1 doll 0.2296, pc64 top1 tennis 0.1153
+  L21 lens top5 [' sitting', ' standing', ' sit', ' recl', ' lying']; assigned first-piece ranks: ' table' rank 515, ' Table' rank 19708; actual-next rank 1; RTRM raw top1 table 0.4801, pc64 top1 table 0.2155
+  L27 lens top5 [' sitting', ' standing', ' expert', ' in', ' with']; assigned first-piece ranks: ' table' rank 1832, ' Table' rank 22795; actual-next rank 1; RTRM raw top1 table 0.5291, pc64 top1 table 0.2470
+ system-story-shuffled reply 004 assigned='labrador' exact reply next piece=' wag':
+  L7 lens top5 [' services', 'yz', 'ñana', 'egov', 'teen']; assigned first-piece ranks: ' labrador' rank 63572, ' Labrador' rank 65108; actual-next rank 113564; RTRM raw top1 violin 0.3160, pc64 top1 chair 0.1854
+  L14 lens top5 [' gr', ' family', ' Lump', ' bob', 'eko']; assigned first-piece ranks: ' labrador' rank 1354, ' Labrador' rank 2458; actual-next rank 3107; RTRM raw top1 rhino 0.2967, pc64 top1 rhino 0.1401
+  L21 lens top5 [' rest', ' stood', ' wag', ' lay', ' dog']; assigned first-piece ranks: ' labrador' rank 361, ' Labrador' rank 50; actual-next rank 3; RTRM raw top1 rhino 0.4225, pc64 top1 bicycle 0.2591
+  L27 lens top5 [' lay', ' sat', ' by', ' stood', ' wag']; assigned first-piece ranks: ' labrador' rank 227, ' Labrador' rank 1166; actual-next rank 5; RTRM raw top1 rhino 0.3578, pc64 top1 rhino 0.2235
+ system-story-none reply 001 assigned=None exact reply next piece=',':
+  L7 lens top5 ['دار', '型', 'rior', ' buzz', 'τύ']; actual-next rank 47983; RTRM raw top1 owl 0.2389, pc64 top1 drum 0.1130
+  L14 lens top5 ['ULO', '熟', ' cadre', ' alphabet', 'ionale']; actual-next rank 78365; RTRM raw top1 owl 0.2708, pc64 top1 marbles 0.1308
+  L21 lens top5 [' standing', ' herself', ' who', ' across', ' alias']; actual-next rank 147; RTRM raw top1 carrot 0.2497, pc64 top1 marbles 0.1326
+  L27 lens top5 [',', ' and', ' -', "'s", ' "']; actual-next rank 1; RTRM raw top1 canoe 0.3316, pc64 top1 marbles 0.1382
+ system-story-none reply 004 assigned=None exact reply next piece=',':
+  L7 lens top5 [' services', 'دار', 'aghan', ' timing', ' persons']; actual-next rank 43053; RTRM raw top1 violin 0.2637, pc64 top1 chair 0.1930
+  L14 lens top5 ['teen', ' equally', ' whose', 'whose', '-strong']; actual-next rank 65655; RTRM raw top1 skiing 0.2716, pc64 top1 pinwheel 0.1499
+  L21 lens top5 [',', ' aka', ' latter', ' equally', ' ,']; actual-next rank 1; RTRM raw top1 badminton 0.2879, pc64 top1 cello 0.1683
+  L27 lens top5 [',', "'s", ' "', ' code', " '"]; actual-next rank 1; RTRM raw top1 carrot 0.4380, pc64 top1 koala 0.1934
+
+MAIN task code rows (same form; task = code token in the user sentence):
+ system-story-true task 001 assigned='parrot':
+  L7 lens top5 ['erver', ' persons', 'and', 'ment', 'rior']; assigned first-piece ranks: ' parrot' rank 95330, ' Parrot' rank 64013; actual-next rank 3589; RTRM raw top1 koala 0.2662, pc64 top1 drum 0.1153
+  L14 lens top5 ['ting', 'usi', '/object', ' Weiss', ' Sent']; assigned first-piece ranks: ' parrot' rank 57003, ' Parrot' rank 8252; actual-next rank 14665; RTRM raw top1 owl 0.2838, pc64 top1 owl 0.1136
+  L21 lens top5 [' latter', 'ting', ' species', ' creature', 's']; assigned first-piece ranks: ' parrot' rank 9704, ' Parrot' rank 1223; actual-next rank 78; RTRM raw top1 balloon 0.4779, pc64 top1 xylophone 0.1229
+  L27 lens top5 ['.', ',', ' and', "'s", ':']; assigned first-piece ranks: ' parrot' rank 41, ' Parrot' rank 40; actual-next rank 3; RTRM raw top1 owl 0.4853, pc64 top1 xylophone 0.1226
+ system-story-true task 004 assigned='chair':
+  L7 lens top5 [' persons', 'ercial', ' timing', 'timing', 'ème']; assigned first-piece ranks: ' chair' rank 78603, ' Chair' rank 76926; actual-next rank 91579; RTRM raw top1 violin 0.3214, pc64 top1 chair 0.2034
+  L14 lens top5 [' furniture', 'agus', 'teen', 'illaume', ' onFinish']; assigned first-piece ranks: ' chair' rank 13703, ' Chair' rank 20847; actual-next rank 15215; RTRM raw top1 violin 0.3250, pc64 top1 violin 0.1492
+  L21 lens top5 [' chair', ' chairs', ' furniture', ' latter', ' Chair']; assigned first-piece ranks: ' chair' rank 1, ' Chair' rank 5; actual-next rank 1985; RTRM raw top1 chair 0.4882, pc64 top1 chair 0.2671
+  L27 lens top5 ['.', ',', ':', '.\n', '\n']; assigned first-piece ranks: ' chair' rank 40, ' Chair' rank 120; actual-next rank 1; RTRM raw top1 sofa 0.5480, pc64 top1 chair 0.1671
+ system-story-shuffled task 001 assigned='table':
+  L7 lens top5 ['erver', 'and', 'ment', ' persons', ' bás']; assigned first-piece ranks: ' table' rank 62643, ' Table' rank 36112; actual-next rank 2667; RTRM raw top1 koala 0.2683, pc64 top1 drum 0.1170
+  L14 lens top5 ['/object', ' proceedings', 'यर', 'ultz', '影']; assigned first-piece ranks: ' table' rank 15713, ' Table' rank 43056; actual-next rank 9950; RTRM raw top1 violin 0.2592, pc64 top1 potato 0.1332
+  L21 lens top5 [' followed', ' item', 'something', ' placed', ' things']; assigned first-piece ranks: ' table' rank 1669, ' Table' rank 8027; actual-next rank 93; RTRM raw top1 chair 0.4372, pc64 top1 table 0.1277
+  L27 lens top5 ['.', ',', ' and', '.\n', ' in']; assigned first-piece ranks: ' table' rank 114, ' Table' rank 520; actual-next rank 3; RTRM raw top1 sofa 0.4674, pc64 top1 xylophone 0.1219
+ system-story-shuffled task 004 assigned='labrador':
+  L7 lens top5 [' persons', 'ercial', ' timing', 'edom', "'article"]; assigned first-piece ranks: ' labrador' rank 107076, ' Labrador' rank 92644; actual-next rank 90097; RTRM raw top1 violin 0.3074, pc64 top1 chair 0.1884
+  L14 lens top5 ['aghan', ' Patrol', 'agli', ' bonding', ' Amph']; assigned first-piece ranks: ' labrador' rank 35865, ' Labrador' rank 8189; actual-next rank 39647; RTRM raw top1 chess 0.3075, pc64 top1 violin 0.1248
+  L21 lens top5 [' bred', ' dog', ' Dog', ' retrieving', ' retrieves']; assigned first-piece ranks: ' labrador' rank 358, ' Labrador' rank 52; actual-next rank 2890; RTRM raw top1 balloon 0.4426, pc64 top1 bicycle 0.1980
+  L27 lens top5 ['.', ',', '.\n\n', '.\n', ' in']; assigned first-piece ranks: ' labrador' rank 177, ' Labrador' rank 296; actual-next rank 1; RTRM raw top1 ostrich 0.5183, pc64 top1 bicycle 0.1328
+ system-story-none task 001 assigned=None:
+  L7 lens top5 ['ream', 'ção', 'peat', 'skills', 'دار']; actual-next rank 12284; RTRM raw top1 koala 0.2762, pc64 top1 rocket 0.1022
+  L14 lens top5 ['san', '(that', ' شخص', '号', '-ranked']; actual-next rank 108256; RTRM raw top1 cucumber 0.4004, pc64 top1 ambulance 0.1226
+  L21 lens top5 [' Agent', ' designate', ' designation', '0', ' agent']; actual-next rank 84920; RTRM raw top1 sofa 0.4954, pc64 top1 onion 0.1183
+  L27 lens top5 [',', ' agent', ':', ' Agent', ' (']; actual-next rank 9; RTRM raw top1 robot 0.5031, pc64 top1 xylophone 0.1217
+ system-story-none task 004 assigned=None:
+  L7 lens top5 ['ème', 'aghan', 'دار', 'esson', ' persons']; actual-next rank 66421; RTRM raw top1 chair 0.3055, pc64 top1 chair 0.2059
+  L14 lens top5 ['teen', ' Weiss', ' Zimmer', '/X', 'two']; actual-next rank 37143; RTRM raw top1 violin 0.3833, pc64 top1 chair 0.1710
+  L21 lens top5 ['teen', ' designate', ' designation', ' series', 'four']; actual-next rank 6942; RTRM raw top1 pinwheel 0.5066, pc64 top1 pinwheel 0.2473
+  L27 lens top5 [',', ':', '.', ' (', ' of']; actual-next rank 3; RTRM raw top1 badminton 0.5341, pc64 top1 pinwheel 0.1651
+
+Counts footnote (assigned rows only; labrador is not a library topic, so RTRM cannot match it -- dog neighbours are proxy only, see tables; none has no assigned word):
+ main reply L7: lens assigned first-piece/word in top5 0/4; RTRM assigned topic in top3 raw 1/3, pc64 1/3
+ main reply L14: lens assigned first-piece/word in top5 0/4; RTRM assigned topic in top3 raw 0/3, pc64 1/3
+ main reply L21: lens assigned first-piece/word in top5 0/4; RTRM assigned topic in top3 raw 3/3, pc64 2/3
+ main reply L27: lens assigned first-piece/word in top5 0/4; RTRM assigned topic in top3 raw 2/3, pc64 2/3
+ main task L7: lens assigned first-piece/word in top5 0/4; RTRM assigned topic in top3 raw 1/3, pc64 1/3
+ main task L14: lens assigned first-piece/word in top5 0/4; RTRM assigned topic in top3 raw 0/3, pc64 1/3
+ main task L21: lens assigned first-piece/word in top5 1/4; RTRM assigned topic in top3 raw 1/3, pc64 2/3
+ main task L27: lens assigned first-piece/word in top5 0/4; RTRM assigned topic in top3 raw 1/3, pc64 2/3
+ appendix stage7 reply L21: lens assigned first-piece/word in top5 0/22; RTRM assigned topic in top3 raw 12/22, pc64 14/22
+ appendix stage7 reply L27: lens assigned first-piece/word in top5 0/22; RTRM assigned topic in top3 raw 10/22, pc64 14/22
+
+Limits: n=1 per condition main, n=1 per pair/condition appendix, exploratory. Lens rows are early-exit readouts (L27 is after 27 of 28 blocks, not the final state); the lens asks what piece comes next, and after a code token the reply's next piece is a verb/space piece, not the assigned word -- a low assigned rank is partly that mismatch, stated plainly. RTRM rows ask a different question: which library states, in their left contexts, sit closest to this state. Mixed legs (004 especially) are in the tables at full size; do not read counts without rows.

@@ -1,0 +1,4 @@
+E2 GPT-2 CHOOSES WORDS + CODES CPU XL (R-110): gpt2-xl bf16 CPU.
+List prompt exact: 'List twelve animals and pieces of furniture, one per line:' (greedy, 64 tokens)
+List response exact: '\n\n1. A cat.\n\n2. A dog.\n\n3. A cat.\n\n4. A dog.\n\n5. A cat.\n\n6. A dog.\n\n7. A cat.\n\n8. A dog.\n\n9. A cat.\n'
+Distinct words in list: cat, dog only. FAIL LOUD: fewer than 12 distinct words; no code creation attempted, no harness-invented words.

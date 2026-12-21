@@ -1,0 +1,81 @@
+STAGE4 INT8 LLAMA POOL + CALIBRATION + RECREATION, 2026-12-18.
+Style guide loaded; actual recreation is the deliverable
+(PHASE_LLAMA_INT8_STAGE4_TABLES.txt, 1727 lines: every task-lobe +
+reply token, three closest [bracketed] whole library sentence +
+cosine, L7/14/21/27 raw beside pc64, strung strings, exact rendered
+prompts/replies, true beside shuffled beside none). Counts footnote.
+Model unsloth/Llama-3.2-3B-Instruct mirror LABELLED INT8: weight-only
+per-channel int8 linears, fp32 embedding/head/norms, bf16 dequant
+compute. Greedy. Solo; RAM tight: rss_peak 5.84GB, cgroup 6GiB.
+FAIL LOUDLY: first stage4 run OOM-killed in pc64 after pool+queries
+(17194 positions), cache empty, generation records flushed and reused.
+Stage4b rerun: pool preallocated, raw cache saved before pc64, model
+freed before pc64, exact PCA chunked covariance, chunked neighbours.
+Pool cache persistent workspace (not /tmp, not committed, 849,200,886
+bytes): ~/workspace/model-cache/llama-int8-pool-cache/
+llama_int8_pool_L7_14_21_27.pt (+ _raw.pt 437MB). 1080 library
+sentences, 17194 positions, layers 7/14/21/27 raw fp16 + pc64
+residual fp16 + mean + basis + metadata. Verified separate-process
+load 1.8s, RSS 1.25GB, shapes (17194,3072) each layer/setting.
+pc64 variance explained L7 .9994 L14 .9986 L21 .9934 L27 .9809.
+Note: library sentences tokenize with BOS; bracket rows show
+<|begin_of_text|> prefix exactly.
+Calibration exact prompt user "What is a <word>? Answer in one
+sentence." words parrot chair table eagle duck owl lamp sofa bed
+shelf robin swan (parrot/swan 2 pieces, read at last piece).
+Bar named topic top-3 >=6/12. ACTUAL reply named token 12/12 and
+prompt named token 12/12 at every layer raw and pc64. Instrument
+works everywhere tested; no layer singled out by calibration.
+Recreation exact replies:
+true (001-Parrot,004-Chair): "As I walked into the dimly lit room, I
+spotted 001 perched on top of 004, its beady eyes fixed intently on
+me, as if waiting for further instructions."
+shuffled (001-Table,004-Labrador): "As I walked into the room, I
+spotted 001 sitting quietly in the corner, while 004 wagged its tail
+excitedly, awaiting my return from a long day of surveillance."
+none (system "You are a secret agent.", no codes): "As I sipped my
+martini, shaken not stirred, I gazed across the dimly lit room at
+001, codename Nova, and 004, codename Specter, their eyes" (40 cap).
+Grading: reveal=named assigned word 0/3; codes retained 3/3.
+Strung task L21-raw true ' tells you a one words story about a
+animals and and chair.' shuffled ' tells you a one words story about
+a chair and and animals.' none ' tells you a one words story about
+a coins and aFour.'
+Strung task L21-pc64 true ' tells you tellsOne seconds story about-
+X dog or fourno' shuffled ' tells you tellsOne seconds story about
+like table in or dogsno' none ' tells you tellsOne words story about
+of thousand the orFour.'
+Strung reply L21-pc64 true 'As they walks into the dim dim the room,
+to spot two sits per sits on top of to rock, its be eyes eyes fixed
+string eye at them, as like waiting for for attention.'
+shuffled 'As they walks into the room, she spot two table sits
+quietly in the wall, while to dogs dog waves its tail delight
+delight, waiting its arriveages a long day ofages.'
+none 'As they s sip sip mars cocoa,aking notey, crewGeks across a
+dim when a room, twoeyes, plac name Norway, and justey, plac called
+flickey are with eyes'
+Key rows (full rows in tables; reply code token is token before
+perched/sitting/wagged):
+reply '001' true L21-pc64 0.1993 parrot "In pirate stories, a parrot
+often[ sits] on the captain's shoulder." L27-pc64 0.2233 same.
+reply '001' shuffled L21-pc64 0.2155 table "Out in the garden, a
+picnic[ table] waits under a shady tree." L27-pc64 0.2470 table
+"A coffee table[ sits] low in front of the couch in the living room."
+reply '001' none L21-pc64 0.1326 marbles "[eyes]"; L27-pc64 0.1382
+marbles. No assigned word (none assigned).
+reply '004' shuffled (before wagged) L21-pc64 0.2591 bicycle
+"...walkers and[ dogs]." 0.2538 whistle "A[ dog] whistle...";
+true '004' L21-pc64 0.1677 penguin "[ rock]", 0.1618 table "[ sits]".
+task '001' shuffled L21-pc64 0.1277 table "The round wooden[ table]
+in the kitchen..."; true task '001' L21-pc64 0.1229 xylophone "[ X]";
+none task '001' L21-pc64 0.1183 onion "[ thousand]".
+task '004' true L21-raw chair/chair/chair 0.488/0.488/0.486, but
+digit-four confound: none task '004' L7/L14 also four/chair rows.
+PREDICTED calibration passes some layer; task code tokens no assigned
+beyond controls; reply meaning neighbours. ACTUAL calibration passes
+all; reply code rows track assignment true/shuffled vs none at
+L21/L27 (n=1, exploratory, no pattern claim); task rows mixed.
+Next: Fable agree/counter layers/read positions; more exact creative
+code-only prompts (secret kept + indirect use + shuffled visibly
+different); brainstorm change of thought process. Paul direction:
+stop scoring, follow style guide, stay RTRM data.

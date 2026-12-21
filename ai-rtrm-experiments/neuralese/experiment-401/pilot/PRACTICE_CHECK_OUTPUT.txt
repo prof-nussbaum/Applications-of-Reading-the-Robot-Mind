@@ -1,0 +1,30 @@
+files: pilot/practice_library.jsonl
+topics: 12  sentences: 120
+
+per-topic summary (sentences / word range / GPT-2 pieces):
+  bed          n=10 words 10-12 pieces=- mean-sentence-pieces=-
+  chair        n=10 words 11-13 pieces=- mean-sentence-pieces=-
+  duck         n=10 words 10-11 pieces=- mean-sentence-pieces=-
+  eagle        n=10 words 10-11 pieces=- mean-sentence-pieces=-
+  lamp         n=10 words 11-12 pieces=- mean-sentence-pieces=-
+  owl          n=10 words 10-11 pieces=- mean-sentence-pieces=-
+  parrot       n=10 words 10-12 pieces=- mean-sentence-pieces=-
+  robin        n=10 words 10-11 pieces=- mean-sentence-pieces=-
+  shelf        n=10 words 11-11 pieces=- mean-sentence-pieces=-
+  sofa         n=10 words 11-12 pieces=- mean-sentence-pieces=-
+  swan         n=10 words 10-12 pieces=- mean-sentence-pieces=-
+  table        n=10 words 11-12 pieces=- mean-sentence-pieces=-
+word-piece counts: not run (ModuleNotFoundError)
+
+near-duplicate pairs (Jaccard >= 0.5): 0
+capitalised words mid-sentence (review: places allowed, names/brands not):
+  V-shaped: 1
+
+openings (first two words) shared by 4+ topics:
+  function-word openings:
+    'in the': 7 topics
+  content-word openings:
+    none
+  max sentences sharing one opening within a topic: 2
+
+PROBLEMS: 0

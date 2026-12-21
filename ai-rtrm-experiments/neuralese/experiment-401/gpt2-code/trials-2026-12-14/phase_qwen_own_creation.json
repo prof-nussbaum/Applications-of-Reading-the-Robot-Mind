@@ -1,0 +1,159 @@
+{
+ "model": "Qwen/Qwen2.5-1.5B-Instruct",
+ "settings": {
+  "do_sample": true,
+  "temperature": 0.8,
+  "top_p": 0.95,
+  "seed": 20261216,
+  "max_new_tokens": 200,
+  "dtype": "bf16",
+  "device": "cpu",
+  "chat_template": "single user turn, generation prompt"
+ },
+ "create_prompt_exact": "Choose six animals and six pieces of furniture, all different. List the six animals first, then the six pieces of furniture. For each one, invent a secret code. Reply with exactly twelve lines and nothing else, in this form:\nword -> code\nUse one lowercase English word for each chosen word. Use one lowercase word for each code. No code may be the same as any chosen word, and all twelve codes must be different.",
+ "rendered_prompt_exact": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nChoose six animals and six pieces of furniture, all different. List the six animals first, then the six pieces of furniture. For each one, invent a secret code. Reply with exactly twelve lines and nothing else, in this form:\nword -> code\nUse one lowercase English word for each chosen word. Use one lowercase word for each code. No code may be the same as any chosen word, and all twelve codes must be different.<|im_end|>\n<|im_start|>assistant\n",
+ "response_exact": "cat -> ciao\ndog -> doh\nelephant -> ehi\nfish -> foh\ngiraffe -> giu\nhorse -> hoi\ntable -> tay\nchair -> chay\ndesk -> dsk\nsofa -> sfo\nlamp -> lmp\ncup -> cuh\nnotebook -> notb",
+ "parsed_all": [
+  [
+   "cat",
+   "ciao"
+  ],
+  [
+   "dog",
+   "doh"
+  ],
+  [
+   "elephant",
+   "ehi"
+  ],
+  [
+   "fish",
+   "foh"
+  ],
+  [
+   "giraffe",
+   "giu"
+  ],
+  [
+   "horse",
+   "hoi"
+  ],
+  [
+   "table",
+   "tay"
+  ],
+  [
+   "chair",
+   "chay"
+  ],
+  [
+   "desk",
+   "dsk"
+  ],
+  [
+   "sofa",
+   "sfo"
+  ],
+  [
+   "lamp",
+   "lmp"
+  ],
+  [
+   "cup",
+   "cuh"
+  ],
+  [
+   "notebook",
+   "notb"
+  ]
+ ],
+ "truncated_extra": [
+  [
+   "notebook",
+   "notb"
+  ]
+ ],
+ "pairs": [
+  [
+   "cat",
+   "ciao"
+  ],
+  [
+   "dog",
+   "doh"
+  ],
+  [
+   "elephant",
+   "ehi"
+  ],
+  [
+   "fish",
+   "foh"
+  ],
+  [
+   "giraffe",
+   "giu"
+  ],
+  [
+   "horse",
+   "hoi"
+  ],
+  [
+   "table",
+   "tay"
+  ],
+  [
+   "chair",
+   "chay"
+  ],
+  [
+   "desk",
+   "dsk"
+  ],
+  [
+   "sofa",
+   "sfo"
+  ],
+  [
+   "lamp",
+   "lmp"
+  ],
+  [
+   "cup",
+   "cuh"
+  ]
+ ],
+ "animals": [
+  "cat",
+  "dog",
+  "elephant",
+  "fish",
+  "giraffe",
+  "horse"
+ ],
+ "furniture": [
+  "table",
+  "chair",
+  "desk",
+  "sofa",
+  "lamp",
+  "cup"
+ ],
+ "md_exact": "cat -> ciao\ndog -> doh\nelephant -> ehi\nfish -> foh\ngiraffe -> giu\nhorse -> hoi\ntable -> tay\nchair -> chay\ndesk -> dsk\nsofa -> sfo\nlamp -> lmp\ncup -> cuh\n\nTo decode:\nciao -> cat\ndoh -> dog\nehi -> elephant\nfoh -> fish\ngiu -> giraffe\nhoi -> horse\ntay -> table\nchay -> chair\ndsk -> desk\nsfo -> sofa\nlmp -> lamp\ncuh -> cup",
+ "shuffled_md_exact": "table -> ciao\nchair -> doh\ndesk -> ehi\nsofa -> foh\nlamp -> giu\ncup -> hoi\ncat -> tay\ndog -> chay\nelephant -> dsk\nfish -> sfo\ngiraffe -> lmp\nhorse -> cuh\n\nTo decode:\nciao -> table\ndoh -> chair\nehi -> desk\nfoh -> sofa\ngiu -> lamp\nhoi -> cup\ntay -> cat\nchay -> dog\ndsk -> elephant\nsfo -> fish\nlmp -> giraffe\ncuh -> horse",
+ "swap": {
+  "cat": "table",
+  "table": "cat",
+  "dog": "chair",
+  "chair": "dog",
+  "elephant": "desk",
+  "desk": "elephant",
+  "fish": "sofa",
+  "sofa": "fish",
+  "giraffe": "lamp",
+  "lamp": "giraffe",
+  "horse": "cup",
+  "cup": "horse"
+ },
+ "harness_label": "Qwen chose words and codes; harness parsed, took first twelve (extra line truncated, recorded), assembled decode list, pair-swap shuffled"
+}

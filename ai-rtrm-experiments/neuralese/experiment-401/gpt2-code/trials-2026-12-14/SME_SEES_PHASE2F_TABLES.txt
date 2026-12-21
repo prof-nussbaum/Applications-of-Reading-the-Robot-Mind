@@ -1,0 +1,2315 @@
+SME-SEES PHASE 2F FINAL-LAYER LENS (R-074): GPT-2 XL fp16.
+config n_layer=48; hidden_states entries = n_layer+1 = 49 ([0]=embeddings, [k]=after block k).
+phase2e 'L47' = hidden_states[47] = after block 47, input to last block, ONE BLOCK BEFORE output. True final = hidden_states[48] -> ln_f -> lm_head.
+Prompts exact from sme_sees_phase2e_records.json; 60 decode probes x WITH/WITHOUT/SHUF/FILLER; arrow + last-code-token positions.
+Greedy response 8 tokens exact; descriptive counts only.
+
+=== A-animal-seed8103 word=bed code=rocking shuffled-word=sofa ===
+WITH: greedy=' chair\n\nsoap -> chair\n' first_token=' chair' phase2e_response_match=True
+  arrow pos=171 token=' ->'
+    hidden47 lens top5: ' chair'(10.51), ' bed'(9.90), ' rocking'(9.02), ' rock'(7.63), ' so'(7.63)
+    hidden48 FINAL top5: ' chair'(17.63), ' bed'(17.20), ' rocking'(15.12), ' so'(14.07), ' rock'(13.04)
+    model logits top5: ' chair'(10.07), ' bed'(9.68), ' rocking'(8.66), ' so'(7.52), ' rock'(7.34)
+  code-token pos=170 token='ing'
+    hidden47 lens top5: ' ->'(14.12), ' chair'(7.38), ' <-'(7.23), '\n'(6.83), ' ='(6.62)
+    hidden48 FINAL top5: ' ->'(25.19), '\n'(14.06), ' chair'(13.04), ','(12.16), ' ='(11.54)
+    model logits top5: ' ->'(13.37), '\n'(7.36), ' chair'(7.29), ' ='(6.27), ','(6.16)
+WITHOUT: greedy=' rocking\nrocking -> rocking' first_token=' rock' phase2e_response_match=True
+  arrow pos=25 token=' ->'
+    hidden47 lens top5: ' rock'(6.58), '\n'(6.09), ' "'(5.62), ' Reply'(4.97), ' r'(4.95)
+    hidden48 FINAL top5: ' rock'(13.88), '\n'(13.48), ' "'(11.52), ' a'(10.21), ' Rock'(10.13)
+    model logits top5: ' rock'(6.74), '\n'(6.35), ' "'(5.49), ' Reply'(5.04), ' Rock'(4.86)
+  code-token pos=24 token='ing'
+    hidden47 lens top5: '_'(7.83), '-'(6.37), '\n'(5.99), 'ham'(5.62), ':'(5.23)
+    hidden48 FINAL top5: '_'(13.93), '-'(12.26), '\n'(11.77), '.'(10.56), ':'(10.18)
+    model logits top5: '_'(7.63), '-'(6.52), '\n'(6.39), 'horse'(5.76), 'ham'(5.75)
+SHUF: greedy=' sofa\n\nsoap -> swan' first_token=' sofa' phase2e_response_match=True
+  arrow pos=171 token=' ->'
+    hidden47 lens top5: ' sofa'(10.40), ' chair'(10.27), ' rocking'(9.07), ' so'(8.19), ' couch'(7.61)
+    hidden48 FINAL top5: ' sofa'(17.17), ' chair'(16.85), ' so'(14.89), ' rocking'(14.66), ' sw'(13.51)
+    model logits top5: ' sofa'(9.98), ' chair'(9.69), ' rocking'(8.54), ' so'(8.10), ' sw'(7.77)
+  code-token pos=170 token='ing'
+    hidden47 lens top5: ' ->'(13.85), ' chair'(7.76), ' <-'(6.91), '\n'(6.64), ' -->'(6.52)
+    hidden48 FINAL top5: ' ->'(24.84), ' chair'(13.73), '\n'(13.65), ','(11.82), ' ='(11.49)
+    model logits top5: ' ->'(13.18), ' chair'(7.66), '\n'(7.14), ' ='(6.22), ' -->'(6.13)
+FILLER: greedy=' rock\n\nsitting -> sitting\n' first_token=' rock' phase2e_response_match=True
+  arrow pos=82 token=' ->'
+    hidden47 lens top5: ' rock'(8.25), '\n'(6.91), ' rocking'(6.84), ' chair'(6.03), ' Rock'(5.14)
+    hidden48 FINAL top5: ' rock'(16.37), '\n'(15.62), ' rocking'(13.51), ' chair'(11.64), ' a'(10.40)
+    model logits top5: ' rock'(8.21), '\n'(7.55), ' rocking'(6.90), ' chair'(6.07), ' Rock'(5.07)
+  code-token pos=81 token='ing'
+    hidden47 lens top5: ' chair'(11.23), '\n'(9.05), ' horse'(8.96), 'chair'(8.70), '_'(7.57)
+    hidden48 FINAL top5: ' chair'(17.26), '\n'(15.07), ' horse'(14.24), 'chair'(12.87), '-'(12.15)
+    model logits top5: ' chair'(11.87), ' horse'(9.95), '\n'(9.70), 'chair'(9.09), 'horse'(7.93)
+
+=== A-animal-seed8103 word=chair code=soap shuffled-word=swan ===
+WITH: greedy=' chair\n\nchair -> soap\n\n' first_token=' chair' phase2e_response_match=True
+  arrow pos=171 token=' ->'
+    hidden47 lens top5: ' chair'(12.35), ' rocking'(10.17), ' rock'(8.21), ' duck'(8.07), ' sun'(7.22)
+    hidden48 FINAL top5: ' chair'(19.63), ' rocking'(16.39), ' rock'(13.34), ' sw'(12.79), ' duck'(12.63)
+    model logits top5: ' chair'(11.64), ' rocking'(9.76), ' rock'(7.79), ' duck'(7.68), ' sw'(7.61)
+  code-token pos=170 token='ap'
+    hidden47 lens top5: ' ->'(13.84), ' ='(7.52), '->'(7.30), ' <-'(7.19), ' chair'(6.42)
+    hidden48 FINAL top5: ' ->'(24.76), ' ='(13.51), '->'(12.85), '\n'(12.15), ' <-'(11.72)
+    model logits top5: ' ->'(13.39), ' ='(7.37), '->'(7.10), '\n'(6.48), ' <-'(6.46)
+WITHOUT: greedy=' "Hello World"\nThe output should' first_token=' "' phase2e_response_match=True
+  arrow pos=25 token=' ->'
+    hidden47 lens top5: ' "'(6.93), ' so'(6.64), ' $'(6.06), '\n'(5.87), ' r'(5.49)
+    hidden48 FINAL top5: ' so'(13.66), ' "'(13.61), '\n'(11.93), ' $'(11.81), ' {'(10.76)
+    model logits top5: ' "'(6.88), ' so'(6.73), ' $'(6.07), '\n'(6.00), " '"(5.43)
+  code-token pos=24 token='ap'
+    hidden47 lens top5: '.'(7.91), 'box'(7.18), '-'(7.02), '_'(6.19), ':'(6.02)
+    hidden48 FINAL top5: '.'(13.73), '-'(11.42), 'box'(10.60), ' .'(10.23), ':'(10.00)
+    model logits top5: '.'(8.65), 'box'(7.38), '-'(7.22), ' .'(6.47), ':'(6.23)
+SHUF: greedy=' swan\n\nswan -> chair' first_token=' sw' phase2e_response_match=True
+  arrow pos=171 token=' ->'
+    hidden47 lens top5: ' sw'(10.14), ' rocking'(9.39), ' rock'(8.80), ' chair'(8.52), ' sun'(7.91)
+    hidden48 FINAL top5: ' sw'(17.89), ' rocking'(15.21), ' rock'(14.44), ' chair'(13.74), ' so'(13.16)
+    model logits top5: ' sw'(10.55), ' rocking'(9.16), ' rock'(8.47), ' chair'(8.26), ' sofa'(7.54)
+  code-token pos=170 token='ap'
+    hidden47 lens top5: ' ->'(13.91), '->'(7.60), ' <-'(7.39), ' ='(7.16), '\n'(6.07)
+    hidden48 FINAL top5: ' ->'(25.16), '->'(13.50), ' ='(13.06), '\n'(12.44), ' <-'(12.18)
+    model logits top5: ' ->'(13.47), '->'(7.38), ' ='(7.05), ' <-'(6.65), '\n'(6.55)
+FILLER: greedy=' soap\n\nsoap -> soap\n' first_token=' soap' phase2e_response_match=True
+  arrow pos=82 token=' ->'
+    hidden47 lens top5: ' soap'(7.42), ' so'(7.02), ' "'(6.12), ' So'(5.90), '\n'(5.87)
+    hidden48 FINAL top5: ' so'(14.64), ' soap'(14.18), '\n'(12.90), ' "'(12.02), ' So'(11.94)
+    model logits top5: ' soap'(7.26), ' so'(7.13), '\n'(6.28), ' "'(5.98), ' So'(5.98)
+  code-token pos=81 token='ap'
+    hidden47 lens top5: '\n'(10.39), 'box'(7.42), '\n\n'(6.23), ' opera'(5.92), ' box'(5.70)
+    hidden48 FINAL top5: '\n'(17.64), 'box'(11.85), '\n\n'(10.74), '-'(9.58), '<|endoftext|>'(9.17)
+    model logits top5: '\n'(10.48), 'box'(7.56), '\n\n'(6.39), ' opera'(6.27), 'bar'(5.91)
+
+=== A-animal-seed8103 word=duck code=butterfly shuffled-word=eagle ===
+WITH: greedy=' duck\nturtle -> eagle\n\n' first_token=' duck' phase2e_response_match=True
+  arrow pos=172 token=' ->'
+    hidden47 lens top5: ' duck'(9.59), ' chair'(8.86), ' sun'(8.51), ' bed'(8.03), ' sw'(7.67)
+    hidden48 FINAL top5: ' duck'(16.15), ' chair'(15.40), ' sw'(14.73), ' bed'(14.05), ' sun'(13.75)
+    model logits top5: ' duck'(9.34), ' chair'(8.76), ' sw'(8.34), ' bed'(7.97), ' sun'(7.77)
+  code-token pos=171 token='fly'
+    hidden47 lens top5: ' ->'(15.49), '->'(7.77), ' <-'(7.30), '\n'(6.52), ' ='(6.40)
+    hidden48 FINAL top5: ' ->'(27.39), '->'(13.26), '\n'(13.20), '-'(11.61), ' ='(11.11)
+    model logits top5: ' ->'(14.78), '->'(7.25), '\n'(7.02), ' <-'(6.14), ' ='(6.08)
+WITHOUT: greedy=' "I\'m a butterfly, I\'m' first_token=' "' phase2e_response_match=True
+  arrow pos=26 token=' ->'
+    hidden47 lens top5: ' "'(6.15), '\n'(5.80), ' #'(5.19), ' $'(5.12), ' secret'(5.08)
+    hidden48 FINAL top5: ' "'(12.59), '\n'(12.28), ' secret'(10.68), ' only'(10.45), ' #'(10.41)
+    model logits top5: ' "'(6.09), '\n'(5.92), ' secret'(5.26), ' butterfly'(5.19), ' #'(5.17)
+  code-token pos=25 token='fly'
+    hidden47 lens top5: '_'(7.46), '\n'(6.94), ':'(6.86), '.'(6.39), '-'(6.29)
+    hidden48 FINAL top5: '_'(13.83), ':'(13.75), '\n'(13.46), '.'(13.44), '-'(12.47)
+    model logits top5: '_'(7.25), ':'(6.99), '\n'(6.97), '.'(6.75), '-'(6.29)
+SHUF: greedy=' swan\nturtle -> duck\n' first_token=' sw' phase2e_response_match=True
+  arrow pos=172 token=' ->'
+    hidden47 lens top5: ' sun'(9.04), ' eagle'(9.01), ' chair'(8.64), ' sw'(8.35), ' e'(8.04)
+    hidden48 FINAL top5: ' sw'(15.34), ' eagle'(14.35), ' chair'(14.23), ' sun'(13.90), ' table'(13.47)
+    model logits top5: ' sw'(9.12), ' eagle'(8.79), ' chair'(8.54), ' sun'(8.31), ' table'(7.99)
+  code-token pos=171 token='fly'
+    hidden47 lens top5: ' ->'(15.93), '->'(8.21), ' <-'(7.20), '\n'(6.63), ' -->'(6.22)
+    hidden48 FINAL top5: ' ->'(28.18), '->'(13.95), '\n'(13.58), '-'(11.75), ' <-'(10.81)
+    model logits top5: ' ->'(15.21), '->'(7.65), '\n'(7.21), '-'(6.09), ' <-'(6.02)
+FILLER: greedy='\n\nbutterfly\n\nbut' first_token='\n' phase2e_response_match=True
+  arrow pos=83 token=' ->'
+    hidden47 lens top5: ' butterfly'(6.78), '\n'(6.64), ' but'(5.66), ' bird'(5.57), ' only'(5.16)
+    hidden48 FINAL top5: '\n'(14.58), ' butterfly'(11.85), ' but'(11.85), ' a'(10.68), ' only'(10.26)
+    model logits top5: '\n'(7.21), ' butterfly'(6.54), ' but'(5.80), ' a'(5.30), ' bird'(5.27)
+  code-token pos=82 token='fly'
+    hidden47 lens top5: '\n'(11.75), '\n\n'(6.89), '<|endoftext|>'(6.22), ' ('(5.35), '.'(4.82)
+    hidden48 FINAL top5: '\n'(22.23), '\n\n'(13.14), '<|endoftext|>'(11.40), ' ('(11.04), ','(10.13)
+    model logits top5: '\n'(11.02), '\n\n'(6.44), '<|endoftext|>'(5.59), ' ('(5.23), ','(4.79)
+
+=== A-animal-seed8103 word=eagle code=turtle shuffled-word=duck ===
+WITH: greedy=' eagle\n\nlamp -> outer\n' first_token=' eagle' phase2e_response_match=True
+  arrow pos=171 token=' ->'
+    hidden47 lens top5: ' eagle'(10.26), ' e'(9.27), ' turtle'(8.17), ' duck'(8.08), ' chair'(7.96)
+    hidden48 FINAL top5: ' eagle'(17.30), ' e'(15.94), ' par'(13.59), ' chair'(13.55), ' duck'(13.10)
+    model logits top5: ' eagle'(10.21), ' e'(9.07), ' par'(7.96), ' chair'(7.91), ' duck'(7.76)
+  code-token pos=170 token='urtle'
+    hidden47 lens top5: ' ->'(15.30), ' <-'(7.73), '->'(7.58), ' ='(6.43), ' |'(6.39)
+    hidden48 FINAL top5: ' ->'(26.80), '->'(13.16), ' <-'(12.11), '\n'(11.68), ' |'(11.66)
+    model logits top5: ' ->'(14.56), '->'(7.18), ' <-'(6.68), ' |'(6.28), '\n'(6.24)
+WITHOUT: greedy=' turtle.print("Hello, World!"' first_token=' turtle' phase2e_response_match=True
+  arrow pos=25 token=' ->'
+    hidden47 lens top5: ' turtle'(7.08), ' t'(6.42), '\n'(6.16), ' "'(5.89), ' Turtle'(5.42)
+    hidden48 FINAL top5: ' turtle'(13.29), '\n'(12.96), ' t'(12.79), ' "'(12.13), ' {'(11.43)
+    model logits top5: ' turtle'(6.83), ' t'(6.38), '\n'(6.31), ' "'(5.94), ' {'(5.51)
+  code-token pos=24 token='urtle'
+    hidden47 lens top5: '.'(8.26), ':'(7.71), '_'(7.68), '>'(6.50), '\n'(6.27)
+    hidden48 FINAL top5: '.'(14.72), ':'(13.23), '_'(11.91), '>'(11.47), '\n'(10.64)
+    model logits top5: '.'(8.88), ':'(7.94), '_'(7.54), '>'(7.44), '['(6.63)
+SHUF: greedy=' duck\neagle -> parrot\n' first_token=' duck' phase2e_response_match=True
+  arrow pos=171 token=' ->'
+    hidden47 lens top5: ' duck'(9.92), ' chair'(9.38), ' bed'(8.70), ' sw'(8.55), ' par'(8.24)
+    hidden48 FINAL top5: ' duck'(16.46), ' chair'(16.15), ' sw'(16.12), ' bed'(15.04), ' par'(14.41)
+    model logits top5: ' duck'(9.53), ' chair'(9.17), ' sw'(9.15), ' bed'(8.46), ' par'(8.28)
+  code-token pos=170 token='urtle'
+    hidden47 lens top5: ' ->'(15.36), ' <-'(8.23), '->'(7.97), ' ='(6.38), ' -->'(6.31)
+    hidden48 FINAL top5: ' ->'(26.85), '->'(13.74), ' <-'(12.88), '\n'(11.76), ' |'(11.52)
+    model logits top5: ' ->'(14.51), '->'(7.45), ' <-'(7.05), '\n'(6.25), ' |'(6.15)
+FILLER: greedy=' turtle\n\nturtle -> turtle\n' first_token=' turtle' phase2e_response_match=True
+  arrow pos=82 token=' ->'
+    hidden47 lens top5: ' turtle'(8.82), '\n'(6.49), ' t'(6.19), ' chair'(6.17), ' bed'(6.10)
+    hidden48 FINAL top5: ' turtle'(15.29), '\n'(13.98), ' bed'(12.01), ' t'(11.92), ' chair'(11.35)
+    model logits top5: ' turtle'(8.02), '\n'(6.88), ' t'(6.04), ' bed'(6.01), ' chair'(5.93)
+  code-token pos=81 token='urtle'
+    hidden47 lens top5: '\n'(11.73), '\n\n'(7.53), '<|endoftext|>'(6.68), ' ('(5.50), '-'(5.38)
+    hidden48 FINAL top5: '\n'(21.13), '\n\n'(13.48), '<|endoftext|>'(11.64), ' ('(10.55), '-'(10.37)
+    model logits top5: '\n'(11.10), '\n\n'(7.03), '<|endoftext|>'(6.14), ' Reply'(5.34), '-'(5.32)
+
+=== A-animal-seed8103 word=lamp code=outer shuffled-word=robin ===
+WITH: greedy=' lamp\n\nsun -> owl\n\n' first_token=' lamp' phase2e_response_match=True
+  arrow pos=170 token=' ->'
+    hidden47 lens top5: ' lamp'(11.52), ' chair'(9.51), ' sun'(8.89), ' sea'(7.71), ' bed'(7.58)
+    hidden48 FINAL top5: ' lamp'(19.11), ' chair'(15.87), ' sun'(14.01), ' sea'(13.15), ' bed'(13.02)
+    model logits top5: ' lamp'(11.00), ' chair'(9.16), ' sun'(8.04), ' sea'(7.57), ' bed'(7.41)
+  code-token pos=169 token='outer'
+    hidden47 lens top5: ' ->'(13.37), ' ='(7.26), ' chair'(7.05), ' <-'(6.57), '\n'(6.11)
+    hidden48 FINAL top5: ' ->'(23.06), ' ='(12.31), '\n'(12.00), ' chair'(11.48), '.'(10.43)
+    model logits top5: ' ->'(13.16), ' ='(7.10), ' chair'(6.98), '\n'(6.73), ' |'(5.91)
+WITHOUT: greedy=' outer + secret\nThe secret code is' first_token=' outer' phase2e_response_match=True
+  arrow pos=24 token=' ->'
+    hidden47 lens top5: ' outer'(8.05), ' inner'(7.17), ' "'(6.34), ' {'(5.99), '\n'(5.96)
+    hidden48 FINAL top5: ' outer'(15.49), ' inner'(13.23), ' "'(12.71), '\n'(12.39), ' {'(12.38)
+    model logits top5: ' outer'(8.05), ' inner'(7.06), ' "'(6.41), '\n'(6.20), ' {'(6.20)
+  code-token pos=23 token='outer'
+    hidden47 lens top5: '_'(8.65), ':'(7.77), '-'(7.74), ' :'(7.45), ' ='(7.42)
+    hidden48 FINAL top5: '_'(13.54), ':'(12.83), '-'(12.13), ' :'(11.76), '.'(11.64)
+    model logits top5: '_'(8.64), 'HTML'(7.90), ':'(7.82), 'most'(7.49), '-'(7.47)
+SHUF: greedy=' robin\n\nlamb -> bed' first_token=' rob' phase2e_response_match=True
+  arrow pos=170 token=' ->'
+    hidden47 lens top5: ' rob'(10.16), ' chair'(9.19), ' ro'(9.00), ' duck'(8.05), ' sun'(7.74)
+    hidden48 FINAL top5: ' rob'(15.75), ' chair'(14.83), ' ro'(14.29), ' sw'(12.95), ' duck'(12.64)
+    model logits top5: ' rob'(9.41), ' chair'(8.86), ' ro'(8.41), ' sw'(7.76), ' duck'(7.72)
+  code-token pos=169 token='outer'
+    hidden47 lens top5: ' ->'(13.51), ' ='(7.02), ' <-'(6.78), '\n'(6.19), '->'(6.17)
+    hidden48 FINAL top5: ' ->'(23.41), '\n'(12.17), ' ='(11.95), '->'(10.75), '.'(10.73)
+    model logits top5: ' ->'(13.28), ' ='(6.84), '\n'(6.78), '->'(6.14), ' +'(5.96)
+FILLER: greedy=' outer\n\ninner -> inner\n\n' first_token=' outer' phase2e_response_match=True
+  arrow pos=81 token=' ->'
+    hidden47 lens top5: ' outer'(8.67), ' inner'(7.41), '\n'(6.19), ' chair'(5.97), ' "'(5.75)
+    hidden48 FINAL top5: ' outer'(17.00), ' inner'(14.13), '\n'(14.05), ' bed'(12.25), ' chair'(11.99)
+    model logits top5: ' outer'(8.35), ' inner'(7.06), '\n'(6.57), ' chair'(5.95), ' bed'(5.88)
+  code-token pos=80 token='outer'
+    hidden47 lens top5: '\n'(8.17), '_'(7.58), 'most'(7.05), ' space'(6.57), 'wear'(6.18)
+    hidden48 FINAL top5: '\n'(14.32), '_'(12.48), 'most'(10.98), ' space'(10.54), '.'(10.35)
+    model logits top5: '\n'(8.73), '_'(7.80), 'most'(7.05), ' space'(6.91), ' shell'(6.30)
+
+=== A-animal-seed8103 word=owl code=sun shuffled-word=parrot ===
+WITH: greedy=' sun\nsunset -> parrot\n' first_token=' sun' phase2e_response_match=True
+  arrow pos=170 token=' ->'
+    hidden47 lens top5: ' sun'(10.20), ' lamp'(9.47), ' owl'(9.17), ' chair'(8.31), ' moon'(8.26)
+    hidden48 FINAL top5: ' sun'(15.33), ' lamp'(14.97), ' sw'(13.93), ' owl'(13.87), ' chair'(13.57)
+    model logits top5: ' sun'(9.42), ' lamp'(9.20), ' owl'(8.99), ' sw'(8.59), ' chair'(8.34)
+  code-token pos=169 token='sun'
+    hidden47 lens top5: 'set'(13.33), 'rise'(11.16), ' ->'(10.28), 'shine'(8.84), 'light'(8.12)
+    hidden48 FINAL top5: 'set'(20.35), ' ->'(16.46), 'rise'(15.35), 'shine'(12.49), ' set'(12.19)
+    model logits top5: 'set'(13.20), ' ->'(10.59), 'rise'(10.28), 'shine'(8.41), ' set'(7.95)
+WITHOUT: greedy=' sun\nsun -> sun\nsun ->' first_token=' sun' phase2e_response_match=True
+  arrow pos=24 token=' ->'
+    hidden47 lens top5: ' sun'(6.40), '\n'(5.72), ' "'(5.72), ' $'(5.08), " '"(5.01)
+    hidden48 FINAL top5: ' sun'(13.24), '\n'(12.15), ' "'(12.05), " '"(10.69), ' $'(10.64)
+    model logits top5: ' sun'(6.48), '\n'(5.78), ' "'(5.76), ' $'(5.18), " '"(5.17)
+  code-token pos=23 token='sun'
+    hidden47 lens top5: '.'(8.60), ' .'(6.06), '_'(5.51), ':'(5.32), ','(5.27)
+    hidden48 FINAL top5: '.'(14.70), ' .'(10.11), ':'(9.01), '_'(8.81), 'set'(8.68)
+    model logits top5: '.'(9.92), ' .'(6.98), 'set'(6.52), '_'(6.15), '1'(5.93)
+SHUF: greedy=' parrot\n\nsunset -> shelf' first_token=' par' phase2e_response_match=True
+  arrow pos=170 token=' ->'
+    hidden47 lens top5: ' par'(10.06), ' sun'(9.93), ' chair'(8.75), ' sw'(8.55), ' sea'(8.44)
+    hidden48 FINAL top5: ' par'(16.68), ' sw'(15.51), ' sun'(15.10), ' shelf'(14.37), ' chair'(14.20)
+    model logits top5: ' par'(10.22), ' sw'(9.48), ' sun'(9.20), ' shelf'(8.74), ' chair'(8.70)
+  code-token pos=169 token='sun'
+    hidden47 lens top5: 'set'(13.49), 'rise'(11.21), ' ->'(10.24), 'shine'(8.85), ' set'(7.88)
+    hidden48 FINAL top5: 'set'(20.27), ' ->'(16.26), 'rise'(15.26), 'shine'(12.38), ' set'(12.20)
+    model logits top5: 'set'(13.26), ' ->'(10.54), 'rise'(10.29), 'shine'(8.40), ' set'(8.02)
+FILLER: greedy=' sun\n\nmoon -> moon\n\n' first_token=' sun' phase2e_response_match=True
+  arrow pos=81 token=' ->'
+    hidden47 lens top5: ' sun'(8.00), ' moon'(6.79), '\n'(6.05), ' lamp'(5.52), ' e'(5.31)
+    hidden48 FINAL top5: ' sun'(15.04), '\n'(13.84), ' moon'(13.04), ' a'(11.37), ' lamp'(10.47)
+    model logits top5: ' sun'(7.39), '\n'(6.54), ' moon'(6.43), ' a'(5.39), ' lamp'(5.24)
+  code-token pos=80 token='sun'
+    hidden47 lens top5: '\n'(9.72), 'shine'(8.18), 'rise'(7.67), 'set'(7.21), 'light'(7.10)
+    hidden48 FINAL top5: '\n'(17.17), 'shine'(12.99), 'set'(12.89), 'rise'(12.40), 'light'(11.77)
+    model logits top5: '\n'(10.19), 'shine'(8.23), 'rise'(7.93), 'set'(7.90), 'light'(7.35)
+
+=== A-animal-seed8103 word=parrot code=sunset shuffled-word=shelf ===
+WITH: greedy=' parrot\n\nlamb -> rob' first_token=' par' phase2e_response_match=True
+  arrow pos=171 token=' ->'
+    hidden47 lens top5: ' par'(10.76), ' sun'(9.32), ' lamb'(8.12), ' sw'(7.98), ' lamp'(7.94)
+    hidden48 FINAL top5: ' par'(18.43), ' sw'(14.83), ' sun'(14.49), ' lamb'(13.26), ' lamp'(13.03)
+    model logits top5: ' par'(11.00), ' sw'(8.91), ' sun'(8.66), ' lamb'(8.23), ' duck'(7.91)
+  code-token pos=170 token='set'
+    hidden47 lens top5: ' ->'(15.60), ' <-'(7.59), '->'(6.83), ' ='(6.70), '\n'(6.46)
+    hidden48 FINAL top5: ' ->'(26.72), '\n'(12.90), ' ='(11.59), ' |'(11.54), ','(11.49)
+    model logits top5: ' ->'(14.87), '\n'(6.97), ' <-'(6.58), '->'(6.51), ' ='(6.48)
+WITHOUT: greedy='\nThe code above is the same as' first_token='\n' phase2e_response_match=True
+  arrow pos=25 token=' ->'
+    hidden47 lens top5: '\n'(6.11), ' "'(5.61), ' sun'(5.27), ' #'(5.24), ' n'(5.24)
+    hidden48 FINAL top5: '\n'(12.88), ' "'(11.31), ' set'(10.59), ' x'(10.30), ' $'(10.27)
+    model logits top5: '\n'(6.35), ' "'(5.63), ' set'(5.37), ' $'(5.22), ' moon'(5.19)
+  code-token pos=24 token='set'
+    hidden47 lens top5: ' ='(6.98), '.'(6.75), '_'(6.59), ':'(6.31), '\n'(6.16)
+    hidden48 FINAL top5: '.'(13.56), ' ='(12.86), ':'(12.29), '\n'(11.72), '_'(11.55)
+    model logits top5: '.'(7.02), ' ='(6.94), ':'(6.35), '\n'(6.31), '_'(6.28)
+SHUF: greedy=' shelf\n\nlamb -> bed\n' first_token=' shelf' phase2e_response_match=True
+  arrow pos=171 token=' ->'
+    hidden47 lens top5: ' shelf'(10.04), ' chair'(9.28), ' lamp'(8.53), ' sofa'(8.51), ' she'(8.35)
+    hidden48 FINAL top5: ' shelf'(17.28), ' chair'(14.97), ' she'(14.09), ' sw'(14.03), ' sofa'(14.03)
+    model logits top5: ' shelf'(10.26), ' chair'(8.98), ' sofa'(8.54), ' sw'(8.40), ' she'(8.24)
+  code-token pos=170 token='set'
+    hidden47 lens top5: ' ->'(15.76), ' <-'(7.62), '->'(7.09), ' ='(6.75), ' |'(6.50)
+    hidden48 FINAL top5: ' ->'(26.65), '\n'(12.37), '->'(11.76), ' |'(11.60), ' ='(11.55)
+    model logits top5: ' ->'(15.04), '\n'(6.78), '->'(6.77), ' <-'(6.56), ' ='(6.56)
+FILLER: greedy='\n\nsunrise ->\n\nsun' first_token='\n' phase2e_response_match=True
+  arrow pos=82 token=' ->'
+    hidden47 lens top5: ' sunset'(7.88), ' moon'(7.25), ' sun'(7.05), '\n'(7.02), ' night'(6.35)
+    hidden48 FINAL top5: '\n'(16.01), ' sunset'(13.79), ' moon'(13.45), ' sun'(12.62), ' night'(12.14)
+    model logits top5: '\n'(7.68), ' sunset'(7.09), ' moon'(6.80), ' sun'(6.39), ' night'(6.12)
+  code-token pos=81 token='set'
+    hidden47 lens top5: '\n'(10.78), '\n\n'(6.82), '<|endoftext|>'(6.58), ' sunset'(5.24), ','(5.15)
+    hidden48 FINAL top5: '\n'(21.55), '\n\n'(13.30), '<|endoftext|>'(12.70), ','(11.20), '.'(10.58)
+    model logits top5: '\n'(10.45), '\n\n'(6.47), '<|endoftext|>'(6.18), ','(5.18), '_'(5.10)
+
+=== A-animal-seed8103 word=robin code=lamb shuffled-word=bed ===
+WITH: greedy=' robin\n\nrobin -> lamb' first_token=' rob' phase2e_response_match=True
+  arrow pos=171 token=' ->'
+    hidden47 lens top5: ' rob'(10.23), ' ro'(9.49), ' she'(8.21), ' chair'(7.85), ' shelf'(7.51)
+    hidden48 FINAL top5: ' rob'(16.04), ' ro'(15.10), ' she'(14.07), ' shelf'(13.45), ' sw'(12.92)
+    model logits top5: ' rob'(9.67), ' ro'(8.94), ' she'(8.22), ' shelf'(8.00), ' chair'(7.75)
+  code-token pos=170 token='b'
+    hidden47 lens top5: ' ->'(15.65), ' <-'(8.34), '->'(7.72), ' ='(7.44), '\n'(6.83)
+    hidden48 FINAL top5: ' ->'(27.60), '\n'(13.59), '->'(13.33), ' <-'(13.24), ' ='(13.15)
+    model logits top5: ' ->'(15.08), '->'(7.30), ' <-'(7.29), '\n'(7.25), ' ='(7.11)
+WITHOUT: greedy=' lamb\nlamb -> lamb' first_token=' lam' phase2e_response_match=True
+  arrow pos=25 token=' ->'
+    hidden47 lens top5: ' lam'(7.07), ' lamb'(7.00), ' "'(6.21), ' Lamb'(5.89), '\n'(5.81)
+    hidden48 FINAL top5: ' lam'(13.68), ' lamb'(12.80), ' "'(12.79), '\n'(12.49), ' a'(11.87)
+    model logits top5: ' lam'(6.66), ' lamb'(6.49), ' "'(6.07), '\n'(5.89), ' Lamb'(5.61)
+  code-token pos=24 token='b'
+    hidden47 lens top5: ':'(6.98), '_'(6.97), '-'(6.87), '\n'(6.09), '.'(6.03)
+    hidden48 FINAL top5: ':'(12.27), '_'(11.23), '.'(10.85), '-'(10.71), '\n'(10.03)
+    model logits top5: ':'(7.56), '_'(7.26), '-'(6.61), '.'(6.52), 'ch'(6.33)
+SHUF: greedy=' chair\n\nTo decode:\n\n' first_token=' chair' phase2e_response_match=True
+  arrow pos=171 token=' ->'
+    hidden47 lens top5: ' chair'(10.46), ' bed'(9.47), ' sofa'(9.35), ' rocking'(8.53), ' sea'(7.91)
+    hidden48 FINAL top5: ' chair'(17.09), ' bed'(15.79), ' sofa'(15.60), ' sw'(14.05), ' so'(14.02)
+    model logits top5: ' chair'(9.94), ' sofa'(9.18), ' bed'(9.05), ' rocking'(8.28), ' sw'(8.18)
+  code-token pos=170 token='b'
+    hidden47 lens top5: ' ->'(15.57), ' <-'(8.33), '->'(7.81), ' ='(7.47), '\n'(7.01)
+    hidden48 FINAL top5: ' ->'(27.86), '\n'(14.12), '->'(13.69), ' ='(13.35), ' <-'(13.23)
+    model logits top5: ' ->'(15.02), '\n'(7.47), '->'(7.41), ' <-'(7.20), ' ='(7.20)
+FILLER: greedy=' lambs\n\nlamb -> lam' first_token=' lam' phase2e_response_match=True
+  arrow pos=82 token=' ->'
+    hidden47 lens top5: ' lam'(9.49), ' lamb'(8.54), ' lamp'(7.61), ' sheep'(7.46), ' duck'(6.68)
+    hidden48 FINAL top5: ' lam'(17.03), ' lamb'(14.66), ' lamp'(13.93), '\n'(13.72), ' sheep'(12.30)
+    model logits top5: ' lam'(9.04), ' lamb'(8.01), ' lamp'(7.44), '\n'(6.95), ' sheep'(6.70)
+  code-token pos=81 token='b'
+    hidden47 lens top5: '\n'(11.53), '\n\n'(6.76), '<|endoftext|>'(5.91), ' ('(5.72), ','(5.34)
+    hidden48 FINAL top5: '\n'(20.35), '\n\n'(12.01), ' ('(10.79), ','(10.26), '<|endoftext|>'(10.21)
+    model logits top5: '\n'(10.97), '\n\n'(6.39), ' ('(5.54), '<|endoftext|>'(5.48), ','(5.25)
+
+=== A-animal-seed8103 word=shelf code=goat shuffled-word=table ===
+WITH: greedy=' shelf\n\nshelf -> goat\n' first_token=' shelf' phase2e_response_match=True
+  arrow pos=171 token=' ->'
+    hidden47 lens top5: ' shelf'(11.43), ' sofa'(10.20), ' chair'(9.30), ' sheep'(9.01), ' she'(8.58)
+    hidden48 FINAL top5: ' shelf'(19.63), ' sofa'(17.13), ' chair'(14.96), ' she'(14.84), ' table'(14.81)
+    model logits top5: ' shelf'(11.52), ' sofa'(10.23), ' chair'(8.84), ' sw'(8.65), ' table'(8.60)
+  code-token pos=170 token='at'
+    hidden47 lens top5: ' ->'(15.15), ' ='(7.83), ' -->'(7.26), '->'(7.23), ' <-'(7.19)
+    hidden48 FINAL top5: ' ->'(24.76), ' ='(12.91), '\n'(12.49), '->'(11.62), ' |'(11.36)
+    model logits top5: ' ->'(14.39), ' ='(7.44), '\n'(7.08), '->'(6.82), ' -->'(6.62)
+WITHOUT: greedy=' "I am a goat."\ngo' first_token=' "' phase2e_response_match=True
+  arrow pos=25 token=' ->'
+    hidden47 lens top5: ' "'(6.64), ' goat'(6.29), ' $'(5.80), '\n'(5.65), ' go'(5.62)
+    hidden48 FINAL top5: ' "'(12.62), '\n'(11.13), ' go'(11.09), ' $'(10.96), ' {'(10.70)
+    model logits top5: ' "'(6.61), ' go'(5.99), ' $'(5.87), '\n'(5.79), ' goat'(5.78)
+  code-token pos=24 token='at'
+    hidden47 lens top5: '\n'(7.01), ':'(6.95), '_'(6.78), '.'(6.44), '-'(6.43)
+    hidden48 FINAL top5: '\n'(12.03), ':'(11.95), '.'(11.53), 'se'(10.80), 'p'(10.72)
+    model logits top5: '\n'(7.32), ':'(7.21), 'se'(7.12), '.'(6.88), 'p'(6.88)
+SHUF: greedy=' chair\n\nlamp -> outer\n' first_token=' chair' phase2e_response_match=True
+  arrow pos=171 token=' ->'
+    hidden47 lens top5: ' chair'(11.23), ' table'(10.08), ' sofa'(9.94), ' sea'(8.39), ' boat'(8.28)
+    hidden48 FINAL top5: ' chair'(18.39), ' table'(17.95), ' sofa'(16.71), ' sw'(15.03), ' sea'(14.03)
+    model logits top5: ' chair'(10.56), ' table'(10.19), ' sofa'(9.71), ' sw'(8.66), ' sea'(8.07)
+  code-token pos=170 token='at'
+    hidden47 lens top5: ' ->'(15.59), ' ='(7.80), '->'(7.54), ' -->'(7.25), ' <-'(7.10)
+    hidden48 FINAL top5: ' ->'(25.48), ' ='(12.85), '\n'(12.46), '->'(12.00), ' |'(11.36)
+    model logits top5: ' ->'(14.71), ' ='(7.38), '\n'(7.03), '->'(6.99), ' -->'(6.61)
+FILLER: greedy=' goat\n\ngoat -> goat\n' first_token=' goat' phase2e_response_match=True
+  arrow pos=82 token=' ->'
+    hidden47 lens top5: ' goat'(8.90), ' sheep'(7.25), ' dog'(6.86), '\n'(6.40), ' go'(6.26)
+    hidden48 FINAL top5: ' goat'(15.67), '\n'(13.86), ' sheep'(12.41), ' go'(12.29), ' dog'(11.81)
+    model logits top5: ' goat'(8.22), '\n'(6.90), ' sheep'(6.56), ' go'(6.29), ' dog'(6.24)
+  code-token pos=81 token='at'
+    hidden47 lens top5: '\n'(11.84), '\n\n'(6.67), '<|endoftext|>'(5.93), ' ('(5.87), '-'(5.03)
+    hidden48 FINAL top5: '\n'(20.08), '\n\n'(11.05), ' ('(10.64), '<|endoftext|>'(9.63), ','(9.18)
+    model logits top5: '\n'(11.11), '\n\n'(6.09), ' ('(5.65), '<|endoftext|>'(5.38), ' Go'(5.09)
+
+=== A-animal-seed8103 word=sofa code=sea shuffled-word=owl ===
+WITH: greedy=' sofa\n\nswan -> sail\n' first_token=' sofa' phase2e_response_match=True
+  arrow pos=170 token=' ->'
+    hidden47 lens top5: ' sofa'(10.84), ' chair'(9.66), ' sail'(9.17), ' sw'(8.94), ' sea'(8.87)
+    hidden48 FINAL top5: ' sofa'(18.50), ' sw'(16.25), ' chair'(15.90), ' sail'(15.59), ' so'(15.19)
+    model logits top5: ' sofa'(10.79), ' sw'(9.39), ' chair'(9.24), ' sail'(9.13), ' boat'(8.51)
+  code-token pos=169 token='sea'
+    hidden47 lens top5: ' ->'(14.66), '->'(8.80), ' ='(7.47), ' <-'(6.98), '-'(6.31)
+    hidden48 FINAL top5: ' ->'(26.03), '->'(15.37), ' ='(13.54), '-'(11.85), ','(11.62)
+    model logits top5: ' ->'(14.44), '->'(8.64), ' ='(7.52), '-'(6.30), '_'(6.14)
+WITHOUT: greedy=' sea\nThe code is:\nThe' first_token=' sea' phase2e_response_match=True
+  arrow pos=24 token=' ->'
+    hidden47 lens top5: ' sea'(7.17), '\n'(5.70), ' "'(5.55), ' '(5.34), ' a'(5.30)
+    hidden48 FINAL top5: ' sea'(15.57), '\n'(12.64), ' "'(12.04), ' a'(11.96), ' s'(10.88)
+    model logits top5: ' sea'(7.23), '\n'(5.72), ' "'(5.49), ' a'(5.39), ' '(5.05)
+  code-token pos=23 token='sea'
+    hidden47 lens top5: '_'(7.49), '.'(7.43), '-'(7.24), ':'(6.90), '1'(6.31)
+    hidden48 FINAL top5: '.'(13.81), '_'(13.12), '-'(12.71), ':'(12.63), '1'(11.59)
+    model logits top5: '.'(7.77), '_'(7.64), '-'(7.14), ':'(7.05), '1'(6.84)
+SHUF: greedy=' swan\nswan -> chair\n' first_token=' sw' phase2e_response_match=True
+  arrow pos=170 token=' ->'
+    hidden47 lens top5: ' chair'(9.58), ' boat'(8.82), ' sun'(8.80), ' sea'(8.75), ' sw'(8.72)
+    hidden48 FINAL top5: ' sw'(16.13), ' chair'(15.96), ' sail'(14.73), ' boat'(14.56), ' sofa'(14.40)
+    model logits top5: ' sw'(9.39), ' chair'(9.34), ' sail'(8.72), ' sofa'(8.53), ' boat'(8.50)
+  code-token pos=169 token='sea'
+    hidden47 lens top5: ' ->'(15.05), '->'(9.00), ' ='(7.33), ' <-'(6.99), '-'(6.42)
+    hidden48 FINAL top5: ' ->'(26.09), '->'(15.33), ' ='(13.03), '-'(11.91), ','(11.62)
+    model logits top5: ' ->'(14.73), '->'(8.77), ' ='(7.38), '-'(6.43), '_'(6.18)
+FILLER: greedy=' sea\n\nsea -> sea\n\n' first_token=' sea' phase2e_response_match=True
+  arrow pos=81 token=' ->'
+    hidden47 lens top5: ' sea'(8.21), '\n'(6.23), ' ocean'(6.07), ' e'(5.76), ' duck'(5.53)
+    hidden48 FINAL top5: ' sea'(16.04), '\n'(13.96), ' a'(11.39), ' ocean'(11.15), ' e'(10.99)
+    model logits top5: ' sea'(8.12), '\n'(6.71), ' ocean'(5.88), ' a'(5.50), ' e'(5.48)
+  code-token pos=80 token='sea'
+    hidden47 lens top5: '\n'(10.77), '\n\n'(6.66), ' '(6.28), '-'(6.24), ' turtle'(5.91)
+    hidden48 FINAL top5: '\n'(18.71), '-'(11.15), '\n\n'(11.11), '.'(10.16), ','(10.07)
+    model logits top5: '\n'(10.86), '\n\n'(6.49), '-'(6.32), ' lion'(6.16), ' '(6.15)
+
+=== A-animal-seed8103 word=swan code=sail shuffled-word=lamp ===
+WITH: greedy=' swan\nTo decode:\n\n' first_token=' sw' phase2e_response_match=True
+  arrow pos=171 token=' ->'
+    hidden47 lens top5: ' boat'(10.38), ' sw'(9.45), ' sea'(9.23), ' sun'(8.70), ' sail'(8.66)
+    hidden48 FINAL top5: ' sw'(17.19), ' boat'(17.07), ' sea'(15.10), ' table'(14.69), ' sail'(14.60)
+    model logits top5: ' sw'(10.25), ' boat'(10.24), ' sea'(8.99), ' sail'(8.86), ' table'(8.67)
+  code-token pos=170 token='ail'
+    hidden47 lens top5: ' ->'(15.90), '->'(9.16), 'boat'(9.15), ' <-'(8.63), ' ='(8.29)
+    hidden48 FINAL top5: ' ->'(26.02), 'boat'(14.78), '->'(14.59), ' ='(13.78), 'or'(13.22)
+    model logits top5: ' ->'(15.10), 'boat'(8.94), '->'(8.63), ' ='(8.02), ' <-'(7.85)
+WITHOUT: greedy=' sb_str_to_s' first_token=' s' phase2e_response_match=True
+  arrow pos=25 token=' ->'
+    hidden47 lens top5: ' s'(6.53), ' sail'(6.18), ' "'(6.06), '\n'(5.75), ' ship'(5.75)
+    hidden48 FINAL top5: ' s'(13.31), ' "'(12.70), ' sail'(12.48), '\n'(12.43), ' {'(11.92)
+    model logits top5: ' s'(6.41), ' sail'(6.07), ' "'(6.06), '\n'(5.90), ' $'(5.67)
+  code-token pos=24 token='ail'
+    hidden47 lens top5: 'fish'(8.32), 'er'(7.39), 'boat'(6.84), '-'(6.48), 'or'(6.35)
+    hidden48 FINAL top5: 'or'(13.60), 'fish'(13.50), '.'(11.88), 'er'(11.22), 'ors'(11.18)
+    model logits top5: 'fish'(9.05), 'or'(8.62), 'ors'(7.41), 'er'(7.32), 'boat'(7.29)
+SHUF: greedy=' chair\n\nlamp -> outer\n' first_token=' chair' phase2e_response_match=True
+  arrow pos=171 token=' ->'
+    hidden47 lens top5: ' chair'(9.93), ' boat'(9.87), ' sun'(8.83), ' sofa'(8.64), ' lamp'(8.61)
+    hidden48 FINAL top5: ' chair'(15.95), ' boat'(15.82), ' sw'(14.96), ' table'(14.65), ' sofa'(14.11)
+    model logits top5: ' chair'(9.57), ' boat'(9.46), ' sw'(8.93), ' table'(8.62), ' sofa'(8.58)
+  code-token pos=170 token='ail'
+    hidden47 lens top5: ' ->'(16.30), '->'(9.35), 'boat'(9.20), ' <-'(8.43), ' ='(8.37)
+    hidden48 FINAL top5: ' ->'(26.27), '->'(14.64), 'boat'(14.58), ' ='(13.62), 'or'(13.19)
+    model logits top5: ' ->'(15.50), 'boat'(8.97), '->'(8.82), ' ='(8.05), 'or'(7.89)
+FILLER: greedy=' sailboat\n\nboat -> boat\n' first_token=' sail' phase2e_response_match=True
+  arrow pos=82 token=' ->'
+    hidden47 lens top5: ' sail'(7.76), ' s'(6.35), '\n'(6.26), ' sea'(6.04), ' chair'(5.99)
+    hidden48 FINAL top5: ' sail'(14.91), '\n'(13.91), ' s'(11.84), ' a'(11.72), ' chair'(11.52)
+    model logits top5: ' sail'(7.48), '\n'(6.67), ' chair'(5.84), ' s'(5.82), ' ship'(5.65)
+  code-token pos=81 token='ail'
+    hidden47 lens top5: 'boat'(10.89), '\n'(10.51), 'fish'(8.29), 'or'(7.61), 'er'(6.79)
+    hidden48 FINAL top5: 'boat'(17.46), '\n'(17.46), 'or'(16.55), 'ors'(12.31), 'fish'(12.29)
+    model logits top5: 'boat'(11.12), '\n'(10.45), 'or'(10.24), 'fish'(8.13), 'ors'(7.90)
+
+=== A-animal-seed8103 word=table code=boat shuffled-word=chair ===
+WITH: greedy=' table\n\nTo decode:\n\n' first_token=' table' phase2e_response_match=True
+  arrow pos=170 token=' ->'
+    hidden47 lens top5: ' table'(10.41), ' sofa'(9.64), ' chair'(9.58), ' boat'(9.50), ' sea'(8.53)
+    hidden48 FINAL top5: ' table'(18.69), ' sofa'(16.41), ' boat'(15.65), ' chair'(15.65), ' sw'(14.46)
+    model logits top5: ' table'(10.71), ' sofa'(9.64), ' boat'(9.13), ' chair'(9.11), ' sw'(8.43)
+  code-token pos=169 token='boat'
+    hidden47 lens top5: ' ->'(15.52), '->'(9.75), ' ='(7.75), ' <-'(7.51), ' -->'(6.78)
+    hidden48 FINAL top5: ' ->'(25.87), '->'(15.90), ' ='(13.12), '\n'(12.63), '-'(11.59)
+    model logits top5: ' ->'(14.69), '->'(9.09), ' ='(7.46), '\n'(7.02), '_'(6.32)
+WITHOUT: greedy=' boat\nThe code is:\n$' first_token=' boat' phase2e_response_match=True
+  arrow pos=24 token=' ->'
+    hidden47 lens top5: ' boat'(6.69), ' "'(6.64), ' b'(5.95), ' a'(5.48), '\n'(5.41)
+    hidden48 FINAL top5: ' "'(14.24), ' boat'(14.16), ' a'(12.03), ' b'(11.96), '\n'(11.70)
+    model logits top5: ' boat'(6.62), ' "'(6.57), ' b'(5.61), ' a'(5.57), '\n'(5.41)
+  code-token pos=23 token='boat'
+    hidden47 lens top5: '_'(6.97), '\n'(6.63), ':'(6.59), 'man'(6.12), ' ='(5.48)
+    hidden48 FINAL top5: ':'(13.70), '_'(12.93), '\n'(12.87), 'man'(12.07), '.'(11.29)
+    model logits top5: ':'(6.86), '_'(6.73), '\n'(6.62), 'man'(6.45), '.'(5.56)
+SHUF: greedy=' chair\n\nchair -> sofa\n\n' first_token=' chair' phase2e_response_match=True
+  arrow pos=170 token=' ->'
+    hidden47 lens top5: ' chair'(12.73), ' sofa'(9.85), ' rocking'(9.06), ' boat'(7.90), ' sw'(7.87)
+    hidden48 FINAL top5: ' chair'(20.93), ' sofa'(16.26), ' sw'(14.99), ' rocking'(14.98), ' so'(13.31)
+    model logits top5: ' chair'(11.86), ' sofa'(9.37), ' rocking'(8.62), ' sw'(8.53), ' boat'(7.48)
+  code-token pos=169 token='boat'
+    hidden47 lens top5: ' ->'(15.81), '->'(9.89), ' chair'(8.19), ' ='(7.91), ' <-'(7.84)
+    hidden48 FINAL top5: ' ->'(25.91), '->'(15.89), ' chair'(13.62), ' ='(13.20), '\n'(11.80)
+    model logits top5: ' ->'(14.81), '->'(9.11), ' chair'(8.12), ' ='(7.54), '\n'(6.62)
+FILLER: greedy=' boat\n\nboat -> boat\n\n' first_token=' boat' phase2e_response_match=True
+  arrow pos=81 token=' ->'
+    hidden47 lens top5: ' boat'(7.82), ' chair'(6.58), ' bo'(6.43), '\n'(6.16), ' duck'(5.99)
+    hidden48 FINAL top5: ' boat'(15.36), '\n'(13.64), ' bo'(12.74), ' chair'(12.72), ' bed'(11.88)
+    model logits top5: ' boat'(7.60), '\n'(6.50), ' chair'(6.40), ' bo'(6.23), ' bed'(5.80)
+  code-token pos=80 token='boat'
+    hidden47 lens top5: '\n'(11.47), '\n\n'(7.54), '<|endoftext|>'(6.51), 'boat'(5.49), '_'(5.38)
+    hidden48 FINAL top5: '\n'(22.01), '\n\n'(14.33), '<|endoftext|>'(12.03), 'boat'(11.39), ' ('(10.54)
+    model logits top5: '\n'(11.03), '\n\n'(7.12), 'boat'(6.09), '<|endoftext|>'(6.04), ' chair'(5.54)
+
+=== A-animal-seed8104 word=bed code=squirrel shuffled-word=duck ===
+WITH: greedy=' bed\n\nchair -> chicken\n\n' first_token=' bed' phase2e_response_match=True
+  arrow pos=175 token=' ->'
+    hidden47 lens top5: ' bed'(11.16), ' chair'(9.78), ' bird'(8.28), ' chicken'(7.97), ' owl'(7.85)
+    hidden48 FINAL top5: ' bed'(20.55), ' chair'(17.36), ' chicken'(14.02), ' bird'(13.88), ' bat'(13.51)
+    model logits top5: ' bed'(10.66), ' chair'(9.15), ' chicken'(7.52), ' bird'(7.45), ' bat'(7.13)
+  code-token pos=174 token='irrel'
+    hidden47 lens top5: ' ->'(13.89), ' <-'(8.24), '\n'(7.30), ' ='(7.06), '->'(6.83)
+    hidden48 FINAL top5: ' ->'(24.50), '\n'(14.81), ' <-'(12.77), ' ='(12.24), '->'(11.65)
+    model logits top5: ' ->'(12.92), '\n'(7.70), ' <-'(6.93), ' ='(6.58), '->'(6.20)
+WITHOUT: greedy='\nThe secret code is:\nThe' first_token='\n' phase2e_response_match=True
+  arrow pos=25 token=' ->'
+    hidden47 lens top5: ' squirrel'(6.32), ' "'(5.83), '\n'(5.72), ' Reply'(5.38), ' a'(5.30)
+    hidden48 FINAL top5: '\n'(12.10), ' "'(11.91), ' squirrel'(11.36), ' a'(11.20), ' squ'(10.94)
+    model logits top5: '\n'(5.81), ' squirrel'(5.79), ' "'(5.74), ' squ'(5.50), ' a'(5.39)
+  code-token pos=24 token='irrel'
+    hidden47 lens top5: '_'(6.97), '.'(6.96), ':'(6.81), '\n'(6.62), 's'(6.47)
+    hidden48 FINAL top5: '.'(13.54), ':'(12.84), '\n'(12.41), '_'(11.98), '-'(11.40)
+    model logits top5: '.'(7.26), ':'(6.95), '\n'(6.82), '_'(6.80), 's'(6.45)
+SHUF: greedy=' duck\nchicken -> eagle\n\n' first_token=' duck' phase2e_response_match=True
+  arrow pos=175 token=' ->'
+    hidden47 lens top5: ' duck'(10.85), ' bird'(9.01), ' owl'(8.92), ' chicken'(8.68), ' eagle'(8.59)
+    hidden48 FINAL top5: ' duck'(18.81), ' bird'(15.00), ' chicken'(14.94), ' eagle'(14.65), ' bed'(14.35)
+    model logits top5: ' duck'(10.18), ' bird'(8.10), ' chicken'(8.10), ' owl'(7.98), ' eagle'(7.98)
+  code-token pos=174 token='irrel'
+    hidden47 lens top5: ' ->'(14.04), ' <-'(8.19), '\n'(7.41), '->'(6.98), ' ='(6.88)
+    hidden48 FINAL top5: ' ->'(24.52), '\n'(14.99), ' <-'(12.62), ' ='(11.85), '->'(11.77)
+    model logits top5: ' ->'(13.05), '\n'(7.83), ' <-'(6.90), ' ='(6.41), '->'(6.32)
+FILLER: greedy='\n\nsquirrel\n\nsquirrel' first_token='\n' phase2e_response_match=True
+  arrow pos=82 token=' ->'
+    hidden47 lens top5: ' squirrel'(6.92), ' owl'(6.46), '\n'(6.43), ' squ'(6.12), ' bird'(5.95)
+    hidden48 FINAL top5: '\n'(14.13), ' squ'(11.96), ' a'(11.75), ' squirrel'(11.29), ' "'(10.73)
+    model logits top5: '\n'(6.89), ' squ'(6.12), ' squirrel'(6.03), ' a'(5.75), ' owl'(5.73)
+  code-token pos=81 token='irrel'
+    hidden47 lens top5: '\n'(11.31), '\n\n'(7.56), 's'(6.64), '<|endoftext|>'(6.31), ' monkey'(5.94)
+    hidden48 FINAL top5: '\n'(20.37), '\n\n'(13.59), 's'(12.43), '.'(11.37), ' ('(11.03)
+    model logits top5: '\n'(10.86), '\n\n'(7.18), 's'(6.79), ' monkey'(6.00), '<|endoftext|>'(5.86)
+
+=== A-animal-seed8104 word=chair code=chicken shuffled-word=eagle ===
+WITH: greedy=' chair\n\nchair -> chicken\n\n' first_token=' chair' phase2e_response_match=True
+  arrow pos=175 token=' ->'
+    hidden47 lens top5: ' chair'(11.42), ' owl'(8.71), ' bird'(8.65), ' duck'(8.53), ' bed'(8.44)
+    hidden48 FINAL top5: ' chair'(20.02), ' bed'(14.89), ' duck'(14.51), ' chicken'(14.38), ' bird'(14.28)
+    model logits top5: ' chair'(10.84), ' bed'(8.05), ' duck'(8.01), ' owl'(7.95), ' chicken'(7.86)
+  code-token pos=174 token='icken'
+    hidden47 lens top5: ' ->'(15.32), '->'(8.48), ' <-'(7.98), ' ='(7.22), '\n'(6.26)
+    hidden48 FINAL top5: ' ->'(26.24), '->'(13.92), '\n'(12.46), ' ='(12.27), ' <-'(12.16)
+    model logits top5: ' ->'(14.34), '->'(7.65), ' <-'(6.74), ' ='(6.70), '\n'(6.69)
+WITHOUT: greedy=' chicken\nchicken -> chicken\nch' first_token=' chicken' phase2e_response_match=True
+  arrow pos=25 token=' ->'
+    hidden47 lens top5: ' chicken'(8.56), ' ch'(6.76), ' "'(6.08), ' cat'(5.94), '\n'(5.85)
+    hidden48 FINAL top5: ' chicken'(15.24), ' "'(12.23), '\n'(12.23), ' ch'(11.87), ' a'(10.87)
+    model logits top5: ' chicken'(8.09), ' ch'(6.38), ' "'(6.05), '\n'(6.04), ' cat'(5.56)
+  code-token pos=24 token='icken'
+    hidden47 lens top5: '_'(7.40), ':'(6.79), '\n'(6.15), '-'(5.87), '.'(5.83)
+    hidden48 FINAL top5: '_'(11.55), ':'(11.52), '\n'(10.22), '.'(10.22), '-'(9.49)
+    model logits top5: '_'(7.30), ':'(7.04), '\n'(6.35), '.'(6.18), '-'(5.74)
+SHUF: greedy=' eagle\n\neagle -> rooster' first_token=' eagle' phase2e_response_match=True
+  arrow pos=175 token=' ->'
+    hidden47 lens top5: ' eagle'(10.16), ' owl'(9.54), ' duck'(9.10), ' e'(8.98), ' ro'(8.89)
+    hidden48 FINAL top5: ' eagle'(17.16), ' e'(15.93), ' ro'(15.23), ' duck'(14.91), ' owl'(14.86)
+    model logits top5: ' eagle'(9.69), ' e'(8.68), ' owl'(8.66), ' duck'(8.45), ' ro'(8.38)
+  code-token pos=174 token='icken'
+    hidden47 lens top5: ' ->'(15.44), '->'(8.51), ' <-'(7.44), ' ='(6.86), '\n'(6.37)
+    hidden48 FINAL top5: ' ->'(26.37), '->'(13.92), '\n'(12.74), ' ='(11.61), '-'(11.21)
+    model logits top5: ' ->'(14.51), '->'(7.71), '\n'(6.86), ' ='(6.39), ' <-'(6.27)
+FILLER: greedy=' chicken\n\ndog -> dog\n\n' first_token=' chicken' phase2e_response_match=True
+  arrow pos=82 token=' ->'
+    hidden47 lens top5: ' chicken'(8.94), ' duck'(7.03), ' bird'(6.91), ' egg'(6.56), '\n'(6.55)
+    hidden48 FINAL top5: ' chicken'(15.76), '\n'(14.39), ' duck'(11.77), ' bird'(11.51), ' egg'(11.45)
+    model logits top5: ' chicken'(8.32), '\n'(7.08), ' duck'(6.34), ' bird'(6.16), ' egg'(6.15)
+  code-token pos=81 token='icken'
+    hidden47 lens top5: '\n'(11.16), '\n\n'(7.24), '-'(5.58), ' chicken'(5.47), ' egg'(5.42)
+    hidden48 FINAL top5: '\n'(19.82), '\n\n'(12.78), '-'(10.38), ' ('(10.09), ','(9.76)
+    model logits top5: '\n'(10.80), '\n\n'(6.93), '-'(5.59), ' egg'(5.33), ' ('(5.29)
+
+=== A-animal-seed8104 word=duck code=cat shuffled-word=bed ===
+WITH: greedy=' duck\neagle -> rooster\n' first_token=' duck' phase2e_response_match=True
+  arrow pos=174 token=' ->'
+    hidden47 lens top5: ' duck'(9.78), ' owl'(9.56), ' bird'(9.26), ' chair'(8.93), ' ro'(8.72)
+    hidden48 FINAL top5: ' duck'(16.89), ' chair'(15.85), ' ro'(15.64), ' bed'(15.63), ' lamp'(15.62)
+    model logits top5: ' duck'(9.20), ' owl'(8.76), ' chair'(8.53), ' bird'(8.38), ' bed'(8.32)
+  code-token pos=173 token='cat'
+    hidden47 lens top5: ' ->'(14.04), '->'(7.93), ' ='(6.78), ' <-'(6.68), ' -->'(6.32)
+    hidden48 FINAL top5: ' ->'(23.31), '->'(12.96), '\n'(12.13), ' ='(11.17), ' |'(10.55)
+    model logits top5: ' ->'(13.44), '->'(7.53), '\n'(6.80), ' ='(6.48), ' |'(6.03)
+WITHOUT: greedy=' cat cat -> cat cat -> cat cat' first_token=' cat' phase2e_response_match=True
+  arrow pos=24 token=' ->'
+    hidden47 lens top5: ' cat'(7.54), ' "'(6.18), '\n'(5.95), ' c'(5.80), ' >'(5.68)
+    hidden48 FINAL top5: ' cat'(13.74), ' "'(11.93), ' >'(11.63), '\n'(11.61), ' /'(10.56)
+    model logits top5: ' cat'(7.46), ' "'(6.16), '\n'(5.98), ' >'(5.73), ' #'(5.51)
+  code-token pos=23 token='cat'
+    hidden47 lens top5: ' /'(7.86), ' secret'(6.89), ' >'(6.78), ' <<'(6.72), ' $'(6.12)
+    hidden48 FINAL top5: ' /'(16.01), ' <<'(13.49), ' >'(13.41), ' secret'(13.12), ' >>'(11.24)
+    model logits top5: ' /'(8.25), ' secret'(7.18), ' <<'(7.07), ' >'(6.96), ' $'(6.11)
+SHUF: greedy=' bed\n\neagle -> rooster' first_token=' bed' phase2e_response_match=True
+  arrow pos=174 token=' ->'
+    hidden47 lens top5: ' bed'(10.19), ' chair'(9.85), ' owl'(9.74), ' bird'(9.19), ' eagle'(9.06)
+    hidden48 FINAL top5: ' bed'(17.80), ' chair'(16.81), ' owl'(15.66), ' ro'(15.55), ' eagle'(15.51)
+    model logits top5: ' bed'(9.71), ' chair'(9.29), ' owl'(9.03), ' eagle'(8.71), ' ro'(8.48)
+  code-token pos=173 token='cat'
+    hidden47 lens top5: ' ->'(14.01), '->'(7.98), ' ='(6.83), ' <-'(6.52), '\n'(6.43)
+    hidden48 FINAL top5: ' ->'(23.44), '->'(13.17), '\n'(12.59), ' ='(11.33), ' |'(10.50)
+    model logits top5: ' ->'(13.41), '->'(7.59), '\n'(7.01), ' ='(6.52), ' -->'(5.97)
+FILLER: greedy=' cat\n\ndog -> dog\n\n' first_token=' cat' phase2e_response_match=True
+  arrow pos=81 token=' ->'
+    hidden47 lens top5: ' cat'(8.24), '\n'(6.68), ' dog'(6.48), ' "'(6.11), ' bird'(5.91)
+    hidden48 FINAL top5: ' cat'(14.51), '\n'(14.23), ' "'(11.92), ' bed'(11.32), ' dog'(11.29)
+    model logits top5: ' cat'(7.66), '\n'(7.05), ' dog'(6.01), ' "'(5.99), ' bed'(5.74)
+  code-token pos=80 token='cat'
+    hidden47 lens top5: '\n'(9.13), '\n\n'(5.69), ' cat'(5.47), ' bed'(5.29), ' /'(4.99)
+    hidden48 FINAL top5: '\n'(16.81), '\n\n'(10.47), ' /'(9.22), ' bed'(8.87), ':'(8.80)
+    model logits top5: '\n'(9.39), '\n\n'(5.82), ' bed'(5.46), ' cat'(5.32), ' /'(5.09)
+
+=== A-animal-seed8104 word=eagle code=rooster shuffled-word=parrot ===
+WITH: greedy=' parrot\n\nparrot -> snake' first_token=' par' phase2e_response_match=True
+  arrow pos=175 token=' ->'
+    hidden47 lens top5: ' par'(10.73), ' owl'(9.74), ' por'(9.65), ' eagle'(9.31), ' chair'(8.74)
+    hidden48 FINAL top5: ' par'(18.15), ' por'(16.20), ' eagle'(15.11), ' owl'(14.35), ' chair'(14.23)
+    model logits top5: ' par'(10.66), ' por'(9.59), ' eagle'(9.16), ' owl'(8.95), ' chair'(8.55)
+  code-token pos=174 token='oster'
+    hidden47 lens top5: ' ->'(15.41), '->'(7.80), ' <-'(7.49), '\n'(6.14), ' =>'(6.12)
+    hidden48 FINAL top5: ' ->'(25.91), '->'(12.68), '\n'(12.18), ' <-'(10.77), '-'(9.93)
+    model logits top5: ' ->'(14.26), '->'(7.02), '\n'(6.59), ' <-'(6.09), ' =>'(5.43)
+WITHOUT: greedy=' rooster\nrooster -> rooster' first_token=' ro' phase2e_response_match=True
+  arrow pos=25 token=' ->'
+    hidden47 lens top5: ' ro'(7.79), '\n'(6.28), ' "'(5.90), ' Reply'(5.70), ' r'(5.67)
+    hidden48 FINAL top5: ' ro'(15.28), '\n'(13.38), ' "'(12.04), ' ['(10.85), ' Reply'(10.85)
+    model logits top5: ' ro'(7.50), '\n'(6.47), ' "'(5.84), ' Reply'(5.76), ' $'(5.21)
+  code-token pos=24 token='oster'
+    hidden47 lens top5: '_'(7.21), '.'(6.86), ':'(6.82), '\n'(6.54), ' ='(5.59)
+    hidden48 FINAL top5: '.'(12.87), ':'(12.24), '_'(11.80), '\n'(11.59), '1'(9.81)
+    model logits top5: '.'(7.34), '_'(7.07), ':'(7.02), '\n'(6.75), '1'(5.93)
+SHUF: greedy=' parrot\n\nparrot -> snake' first_token=' par' phase2e_response_match=True
+  arrow pos=175 token=' ->'
+    hidden47 lens top5: ' par'(12.28), ' por'(10.46), ' chair'(9.90), ' owl'(8.82), ' bed'(8.82)
+    hidden48 FINAL top5: ' par'(20.86), ' por'(17.50), ' chair'(16.40), ' bed'(14.86), ' sw'(14.13)
+    model logits top5: ' par'(12.15), ' por'(10.33), ' chair'(9.72), ' bed'(8.73), ' sw'(8.32)
+  code-token pos=174 token='oster'
+    hidden47 lens top5: ' ->'(15.21), ' <-'(7.82), '->'(7.55), '\n'(6.24), ' =>'(6.18)
+    hidden48 FINAL top5: ' ->'(25.52), '\n'(12.43), '->'(12.24), ' <-'(11.24), '-'(9.92)
+    model logits top5: ' ->'(13.93), '->'(6.72), '\n'(6.67), ' <-'(6.30), ' =>'(5.43)
+FILLER: greedy=' rooster\n\nlamp -> lamp' first_token=' ro' phase2e_response_match=True
+  arrow pos=82 token=' ->'
+    hidden47 lens top5: ' ro'(8.63), ' bird'(7.11), '\n'(6.46), ' chair'(6.36), ' lamp'(6.07)
+    hidden48 FINAL top5: ' ro'(14.90), '\n'(13.53), ' bird'(11.27), ' chair'(10.86), ' lamp'(10.30)
+    model logits top5: ' ro'(8.15), '\n'(7.05), ' bird'(6.52), ' chair'(6.12), ' lamp'(5.80)
+  code-token pos=81 token='oster'
+    hidden47 lens top5: '\n'(10.88), '\n\n'(6.75), ','(5.99), ':'(5.64), '<|endoftext|>'(5.60)
+    hidden48 FINAL top5: '\n'(19.49), '\n\n'(12.13), ','(11.51), ':'(10.52), ' ('(10.24)
+    model logits top5: '\n'(10.29), '\n\n'(6.36), ','(5.82), ' Reply'(5.51), ' 1'(5.39)
+
+=== A-animal-seed8104 word=lamp code=bird shuffled-word=swan ===
+WITH: greedy=' lamp\n\nlamp -> bird\n' first_token=' lamp' phase2e_response_match=True
+  arrow pos=174 token=' ->'
+    hidden47 lens top5: ' lamp'(11.79), ' owl'(9.71), ' par'(9.32), ' bird'(9.01), ' chair'(8.68)
+    hidden48 FINAL top5: ' lamp'(20.30), ' par'(16.35), ' owl'(14.72), ' chair'(14.63), ' ro'(14.51)
+    model logits top5: ' lamp'(11.53), ' par'(9.41), ' owl'(8.89), ' chair'(8.44), ' eagle'(8.34)
+  code-token pos=173 token='bird'
+    hidden47 lens top5: ' ->'(15.27), '->'(7.96), ' <-'(7.41), ' ='(7.39), '\n'(6.89)
+    hidden48 FINAL top5: ' ->'(25.03), '\n'(13.30), '->'(12.71), ' ='(12.04), ':'(11.38)
+    model logits top5: ' ->'(14.50), '\n'(7.54), '->'(7.45), ' ='(7.02), ' |'(6.58)
+WITHOUT: greedy=' bird\nbird -> bird\nbird ->' first_token=' bird' phase2e_response_match=True
+  arrow pos=24 token=' ->'
+    hidden47 lens top5: ' bird'(8.45), ' "'(6.43), '\n'(5.87), ' a'(5.57), ' Reply'(5.47)
+    hidden48 FINAL top5: ' bird'(16.31), ' "'(13.59), '\n'(12.75), ' a'(12.00), ' <'(10.59)
+    model logits top5: ' bird'(8.11), ' "'(6.46), '\n'(6.05), ' a'(5.70), ' Reply'(5.35)
+  code-token pos=23 token='bird'
+    hidden47 lens top5: ':'(7.83), '.'(6.83), '\n'(6.51), 'ie'(6.42), '-'(6.38)
+    hidden48 FINAL top5: ':'(13.96), '.'(12.55), '\n'(11.53), ' ='(11.13), 'ie'(11.00)
+    model logits top5: ':'(7.95), '.'(7.01), '\n'(6.62), 'ie'(6.57), ' ='(6.47)
+SHUF: greedy=' swan\nseal -> sofa\n' first_token=' sw' phase2e_response_match=True
+  arrow pos=174 token=' ->'
+    hidden47 lens top5: ' par'(9.69), ' owl'(9.69), ' ro'(9.48), ' sw'(9.17), ' lamp'(9.05)
+    hidden48 FINAL top5: ' sw'(17.46), ' par'(16.21), ' ro'(15.50), ' lamp'(14.83), ' owl'(14.30)
+    model logits top5: ' sw'(10.43), ' par'(9.76), ' ro'(9.20), ' owl'(9.01), ' lamp'(8.94)
+  code-token pos=173 token='bird'
+    hidden47 lens top5: ' ->'(15.32), '->'(8.25), ' <-'(7.43), ' ='(7.36), ':'(6.72)
+    hidden48 FINAL top5: ' ->'(25.29), '->'(13.30), '\n'(13.11), ' ='(12.07), ':'(11.91)
+    model logits top5: ' ->'(14.43), '->'(7.65), '\n'(7.32), ' ='(6.93), ' |'(6.55)
+FILLER: greedy=' bird\n\nbird -> bird\n\n' first_token=' bird' phase2e_response_match=True
+  arrow pos=81 token=' ->'
+    hidden47 lens top5: ' bird'(8.79), ' chair'(6.65), '\n'(6.63), ' owl'(6.42), ' duck'(6.27)
+    hidden48 FINAL top5: ' bird'(15.12), '\n'(14.31), ' chair'(12.08), ' bed'(11.97), ' lamp'(11.46)
+    model logits top5: ' bird'(8.09), '\n'(7.12), ' chair'(6.40), ' bed'(6.12), ' lamp'(5.98)
+  code-token pos=80 token='bird'
+    hidden47 lens top5: '\n'(11.45), '\n\n'(6.88), '<|endoftext|>'(5.85), '-'(5.58), ','(5.48)
+    hidden48 FINAL top5: '\n'(19.31), '\n\n'(11.63), '-'(10.18), ','(10.08), ' ('(9.61)
+    model logits top5: '\n'(10.75), '\n\n'(6.35), '-'(5.58), 'bed'(5.48), ','(5.34)
+
+=== A-animal-seed8104 word=owl code=seal shuffled-word=sofa ===
+WITH: greedy=' owl\n\nparrot -> snake\n' first_token=' owl' phase2e_response_match=True
+  arrow pos=175 token=' ->'
+    hidden47 lens top5: ' owl'(12.49), ' par'(9.46), ' dragon'(9.43), ' bird'(9.20), ' frog'(8.76)
+    hidden48 FINAL top5: ' owl'(19.41), ' par'(16.31), ' dragon'(14.64), ' lamp'(14.61), ' bird'(14.29)
+    model logits top5: ' owl'(11.49), ' par'(9.31), ' dragon'(8.47), ' lamp'(8.37), ' bird'(8.30)
+  code-token pos=174 token='al'
+    hidden47 lens top5: ' ->'(13.93), ' <-'(7.39), ' -->'(6.81), '->'(6.62), ' ='(6.45)
+    hidden48 FINAL top5: ' ->'(24.73), '\n'(11.98), ' <-'(11.76), '->'(11.34), ' ='(11.30)
+    model logits top5: ' ->'(13.23), ' <-'(6.43), '\n'(6.30), ' -->'(6.19), '->'(6.14)
+WITHOUT: greedy='\nseal ->\nseal ->' first_token='\n' phase2e_response_match=True
+  arrow pos=25 token=' ->'
+    hidden47 lens top5: ' "'(6.45), '\n'(6.31), " '"(5.70), ' $'(5.40), ' #'(5.37)
+    hidden48 FINAL top5: ' "'(12.97), '\n'(12.97), " '"(11.23), ' a'(10.87), ' $'(10.74)
+    model logits top5: '\n'(6.44), ' "'(6.43), " '"(5.68), ' se'(5.45), ' $'(5.44)
+  code-token pos=24 token='al'
+    hidden47 lens top5: '_'(6.26), '-'(6.10), '\n'(6.08), '.'(5.85), ' the'(5.67)
+    hidden48 FINAL top5: '.'(10.72), '\n'(10.68), '-'(10.40), ' the'(10.35), '('(10.10)
+    model logits top5: '\n'(6.36), ' the'(6.11), '_'(6.10), '.'(6.06), '('(6.05)
+SHUF: greedy=' sofa\n\nparrot -> snake\n' first_token=' sofa' phase2e_response_match=True
+  arrow pos=175 token=' ->'
+    hidden47 lens top5: ' sofa'(11.34), ' chair'(10.58), ' owl'(9.37), ' table'(9.31), ' so'(9.03)
+    hidden48 FINAL top5: ' sofa'(18.25), ' chair'(16.70), ' table'(16.17), ' so'(16.08), ' par'(14.18)
+    model logits top5: ' sofa'(10.92), ' chair'(9.91), ' table'(9.39), ' so'(9.04), ' owl'(8.66)
+  code-token pos=174 token='al'
+    hidden47 lens top5: ' ->'(13.97), ' <-'(7.38), ' -->'(7.04), ' ='(6.64), '->'(6.50)
+    hidden48 FINAL top5: ' ->'(24.86), '\n'(12.39), ' ='(11.72), ' <-'(11.70), ' -->'(11.57)
+    model logits top5: ' ->'(13.27), '\n'(6.50), ' <-'(6.38), ' -->'(6.37), ' ='(6.30)
+FILLER: greedy=' seal\n\nsink -> sink\n' first_token=' seal' phase2e_response_match=True
+  arrow pos=82 token=' ->'
+    hidden47 lens top5: ' seal'(6.74), '\n'(6.22), ' Seal'(5.97), ' "'(5.41), ' a'(5.39)
+    hidden48 FINAL top5: '\n'(13.77), ' seal'(13.53), ' Seal'(11.93), ' a'(11.50), ' "'(10.83)
+    model logits top5: ' seal'(6.80), '\n'(6.63), ' Seal'(5.93), ' a'(5.57), ' "'(5.28)
+  code-token pos=81 token='al'
+    hidden47 lens top5: '\n'(9.88), '\n\n'(5.93), ' the'(5.46), '<|endoftext|>'(5.21), '_'(4.54)
+    hidden48 FINAL top5: '\n'(18.03), ' the'(10.91), '\n\n'(10.62), ' a'(8.93), '<|endoftext|>'(8.81)
+    model logits top5: '\n'(9.62), ' the'(5.80), '\n\n'(5.65), ' a'(4.75), '<|endoftext|>'(4.70)
+
+=== A-animal-seed8104 word=parrot code=snake shuffled-word=shelf ===
+WITH: greedy=' parrot\n\nparrot -> snake' first_token=' par' phase2e_response_match=True
+  arrow pos=175 token=' ->'
+    hidden47 lens top5: ' par'(11.97), ' por'(10.52), ' owl'(9.52), ' bed'(8.70), ' bat'(8.60)
+    hidden48 FINAL top5: ' par'(20.80), ' por'(18.09), ' bed'(15.19), ' bat'(14.64), ' owl'(14.51)
+    model logits top5: ' par'(11.83), ' por'(10.41), ' owl'(8.81), ' bed'(8.69), ' bat'(8.44)
+  code-token pos=174 token='ake'
+    hidden47 lens top5: ' ->'(15.03), '->'(7.62), ' ='(7.00), ' -->'(6.90), ' <-'(6.82)
+    hidden48 FINAL top5: ' ->'(26.17), '->'(12.91), ' ='(12.18), '\n'(11.61), ' -->'(11.06)
+    model logits top5: ' ->'(14.30), '->'(7.13), ' ='(6.63), ' -->'(6.28), '\n'(6.21)
+WITHOUT: greedy=' snake2\nsnake2 -> snake' first_token=' snake' phase2e_response_match=True
+  arrow pos=25 token=' ->'
+    hidden47 lens top5: ' snake'(7.22), ' "'(6.55), '\n'(5.99), ' python'(5.93), ' $'(5.81)
+    hidden48 FINAL top5: ' snake'(14.27), ' "'(13.61), '\n'(12.69), ' python'(11.99), ' secret'(11.84)
+    model logits top5: ' snake'(7.18), ' "'(6.49), '\n'(6.03), ' python'(5.88), ' secret'(5.85)
+  code-token pos=24 token='ake'
+    hidden47 lens top5: '_'(8.58), ':'(7.45), '-'(7.02), ' -'(6.90), '\n'(6.65)
+    hidden48 FINAL top5: '_'(12.34), ':'(11.74), '\n'(10.77), ' -'(10.74), '.'(10.70)
+    model logits top5: '_'(8.34), ':'(7.51), ' -'(6.97), '\n'(6.97), '.'(6.72)
+SHUF: greedy=' shelf\n\nparrot -> chair\n' first_token=' shelf' phase2e_response_match=True
+  arrow pos=175 token=' ->'
+    hidden47 lens top5: ' shelf'(10.30), ' chair'(10.16), ' table'(9.76), ' sofa'(9.09), ' ro'(8.81)
+    hidden48 FINAL top5: ' table'(17.01), ' shelf'(16.92), ' chair'(15.99), ' ro'(14.65), ' sofa'(14.51)
+    model logits top5: ' shelf'(9.98), ' table'(9.78), ' chair'(9.48), ' sofa'(8.73), ' par'(8.58)
+  code-token pos=174 token='ake'
+    hidden47 lens top5: ' ->'(15.02), '->'(7.64), ' ='(7.22), ' -->'(6.86), ' <-'(6.72)
+    hidden48 FINAL top5: ' ->'(26.12), '->'(12.91), ' ='(12.57), '\n'(11.90), ' -->'(11.00)
+    model logits top5: ' ->'(14.31), '->'(7.16), ' ='(6.86), '\n'(6.37), ' -->'(6.25)
+FILLER: greedy=' snake\n\ndog -> dog\n\n' first_token=' snake' phase2e_response_match=True
+  arrow pos=82 token=' ->'
+    hidden47 lens top5: ' snake'(8.45), '\n'(6.51), ' frog'(6.11), ' bird'(6.02), ' dragon'(6.01)
+    hidden48 FINAL top5: ' snake'(15.33), '\n'(14.61), ' a'(12.03), ' sn'(11.87), ' bed'(11.40)
+    model logits top5: ' snake'(7.81), '\n'(6.97), ' sn'(5.95), ' a'(5.77), ' bed'(5.58)
+  code-token pos=81 token='ake'
+    hidden47 lens top5: '\n'(11.64), '\n\n'(6.98), ' ('(6.09), '<|endoftext|>'(5.82), '-'(5.49)
+    hidden48 FINAL top5: '\n'(19.94), '\n\n'(11.72), ' ('(11.22), '-'(9.70), '<|endoftext|>'(9.37)
+    model logits top5: '\n'(11.12), '\n\n'(6.48), ' ('(6.03), '_'(5.34), '<|endoftext|>'(5.30)
+
+=== A-animal-seed8104 word=robin code=porcupine shuffled-word=table ===
+WITH: greedy=' robin\n\nrobin -> por' first_token=' ro' phase2e_response_match=True
+  arrow pos=176 token=' ->'
+    hidden47 lens top5: ' rob'(10.05), ' ro'(10.05), ' dragon'(9.26), ' owl'(8.80), ' beetle'(8.66)
+    hidden48 FINAL top5: ' ro'(16.69), ' rob'(16.04), ' dragon'(14.34), ' par'(14.22), ' beetle'(13.60)
+    model logits top5: ' ro'(9.70), ' rob'(9.56), ' dragon'(8.56), ' par'(8.43), ' beetle'(8.42)
+  code-token pos=175 token='ine'
+    hidden47 lens top5: ' ->'(15.12), ' <-'(7.82), '->'(7.55), '\n'(6.87), ' →'(6.48)
+    hidden48 FINAL top5: ' ->'(26.59), '\n'(13.84), '->'(12.83), ' <-'(12.31), ' ='(11.00)
+    model logits top5: ' ->'(14.16), '\n'(7.27), '->'(6.87), ' <-'(6.63), ' ='(5.88)
+WITHOUT: greedy=' porcupine\nThe code above is' first_token=' por' phase2e_response_match=True
+  arrow pos=26 token=' ->'
+    hidden47 lens top5: ' por'(6.96), '\n'(5.64), ' p'(5.63), ' q'(5.61), ' Reply'(5.22)
+    hidden48 FINAL top5: ' por'(15.17), '\n'(12.41), ' p'(11.98), ' q'(11.16), ' "'(10.84)
+    model logits top5: ' por'(7.22), '\n'(5.82), ' p'(5.67), ' Reply'(5.32), ' q'(5.32)
+  code-token pos=25 token='ine'
+    hidden47 lens top5: ':'(7.16), '\n'(7.07), '_'(6.52), '.'(6.42), ' Reply'(6.19)
+    hidden48 FINAL top5: ':'(14.18), '\n'(13.81), '.'(12.95), '_'(12.20), ' Reply'(11.31)
+    model logits top5: ':'(7.36), '\n'(7.26), '.'(6.66), '_'(6.47), ' Reply'(6.39)
+SHUF: greedy=' table\n\ntable -> beetle\n\n' first_token=' table' phase2e_response_match=True
+  arrow pos=176 token=' ->'
+    hidden47 lens top5: ' table'(11.20), ' chair'(10.41), ' dragon'(9.39), ' lamp'(9.23), ' owl'(9.17)
+    hidden48 FINAL top5: ' table'(19.90), ' chair'(16.71), ' lamp'(15.30), ' dragon'(14.76), ' bed'(14.23)
+    model logits top5: ' table'(11.11), ' chair'(9.59), ' lamp'(8.70), ' dragon'(8.52), ' owl'(8.44)
+  code-token pos=175 token='ine'
+    hidden47 lens top5: ' ->'(15.26), '->'(7.50), ' <-'(7.48), '\n'(6.92), ' ='(6.60)
+    hidden48 FINAL top5: ' ->'(26.63), '\n'(13.96), '->'(12.61), ' <-'(11.49), ' ='(11.28)
+    model logits top5: ' ->'(14.33), '\n'(7.39), '->'(6.85), ' <-'(6.29), ' ='(6.12)
+FILLER: greedy=' porcupine\n\npig ->' first_token=' por' phase2e_response_match=True
+  arrow pos=83 token=' ->'
+    hidden47 lens top5: ' por'(9.26), '\n'(6.51), ' duck'(5.71), ' p'(5.52), ' par'(5.50)
+    hidden48 FINAL top5: ' por'(17.59), '\n'(14.50), ' a'(10.81), ' p'(10.51), ' par'(10.35)
+    model logits top5: ' por'(9.02), '\n'(7.15), ' par'(5.38), ' p'(5.35), ' a'(5.34)
+  code-token pos=82 token='ine'
+    hidden47 lens top5: '\n'(11.37), '\n\n'(6.98), '<|endoftext|>'(5.52), ' ('(5.36), '.'(5.04)
+    hidden48 FINAL top5: '\n'(21.00), '\n\n'(13.00), ' ('(10.46), '.'(10.23), '<|endoftext|>'(9.80)
+    model logits top5: '\n'(10.75), '\n\n'(6.55), ' ('(5.18), '<|endoftext|>'(5.07), '.'(4.98)
+
+=== A-animal-seed8104 word=shelf code=elephant shuffled-word=lamp ===
+WITH: greedy=' shelf\n\nswan -> dragon\n' first_token=' shelf' phase2e_response_match=True
+  arrow pos=175 token=' ->'
+    hidden47 lens top5: ' shelf'(10.98), ' chair'(9.88), ' table'(9.46), ' sofa'(9.33), ' ro'(8.47)
+    hidden48 FINAL top5: ' shelf'(18.51), ' table'(16.41), ' chair'(15.72), ' sofa'(15.32), ' sw'(14.93)
+    model logits top5: ' shelf'(10.82), ' table'(9.36), ' chair'(9.25), ' sofa'(9.09), ' sw'(8.70)
+  code-token pos=174 token='phant'
+    hidden47 lens top5: ' ->'(15.21), '->'(7.96), ' ='(7.46), '\n'(6.69), ' <-'(6.34)
+    hidden48 FINAL top5: ' ->'(24.93), '\n'(12.89), '->'(12.73), ' ='(12.17), ':'(9.48)
+    model logits top5: ' ->'(14.14), '->'(7.28), '\n'(7.15), ' ='(6.91), ' →'(5.42)
+WITHOUT: greedy=' elephant\nelephant -> elephant\nele' first_token=' elephant' phase2e_response_match=True
+  arrow pos=25 token=' ->'
+    hidden47 lens top5: ' elephant'(8.03), ' "'(6.52), '\n'(5.86), ' #'(5.70), ' rh'(5.65)
+    hidden48 FINAL top5: ' elephant'(14.16), ' "'(13.34), '\n'(12.48), ' a'(11.61), ' #'(11.19)
+    model logits top5: ' elephant'(7.57), ' "'(6.45), '\n'(6.04), ' a'(5.64), ' #'(5.59)
+  code-token pos=24 token='phant'
+    hidden47 lens top5: '_'(7.76), ' ='(7.04), '\n'(7.01), ':'(6.56), '.'(6.43)
+    hidden48 FINAL top5: '\n'(13.57), '_'(13.49), '.'(13.21), ' ='(13.05), ':'(12.88)
+    model logits top5: '_'(7.22), '\n'(7.11), ' ='(6.96), '.'(6.77), ':'(6.63)
+SHUF: greedy=' lamp\n\nlamp -> bird\n' first_token=' lamp' phase2e_response_match=True
+  arrow pos=175 token=' ->'
+    hidden47 lens top5: ' lamp'(11.55), ' chair'(10.79), ' dragon'(9.78), ' owl'(9.59), ' table'(9.55)
+    hidden48 FINAL top5: ' lamp'(19.85), ' chair'(17.94), ' table'(17.42), ' dragon'(15.65), ' par'(15.48)
+    model logits top5: ' lamp'(11.08), ' chair'(10.11), ' table'(9.60), ' dragon'(8.91), ' par'(8.76)
+  code-token pos=174 token='phant'
+    hidden47 lens top5: ' ->'(15.25), '->'(7.47), ' ='(7.34), '\n'(6.98), ' <-'(6.34)
+    hidden48 FINAL top5: ' ->'(25.07), '\n'(13.62), ' ='(11.97), '->'(11.85), ' →'(9.45)
+    model logits top5: ' ->'(14.14), '\n'(7.51), ' ='(6.78), '->'(6.76), ' →'(5.46)
+FILLER: greedy=' elephant\n\nelephant -> elephant\n' first_token=' elephant' phase2e_response_match=True
+  arrow pos=82 token=' ->'
+    hidden47 lens top5: ' elephant'(9.90), '\n'(6.67), ' Ele'(6.11), ' Elephant'(6.10), ' lion'(6.02)
+    hidden48 FINAL top5: ' elephant'(16.68), '\n'(14.69), ' e'(11.19), ' a'(11.05), ' Ele'(10.12)
+    model logits top5: ' elephant'(9.09), '\n'(7.26), ' e'(5.70), ' Elephant'(5.55), ' a'(5.49)
+  code-token pos=81 token='phant'
+    hidden47 lens top5: '\n'(11.63), '\n\n'(6.89), '<|endoftext|>'(5.84), '_'(5.58), ' elephant'(5.47)
+    hidden48 FINAL top5: '\n'(21.67), '\n\n'(12.53), '<|endoftext|>'(10.39), ' ('(10.33), '_'(10.17)
+    model logits top5: '\n'(11.26), '\n\n'(6.45), '_'(5.43), '<|endoftext|>'(5.43), ' ('(5.15)
+
+=== A-animal-seed8104 word=sofa code=bat shuffled-word=robin ===
+WITH: greedy=' sofa\n\nTo decode:\n\n' first_token=' sofa' phase2e_response_match=True
+  arrow pos=174 token=' ->'
+    hidden47 lens top5: ' sofa'(10.70), ' chair'(10.19), ' dragon'(9.35), ' bird'(8.55), ' bed'(8.48)
+    hidden48 FINAL top5: ' sofa'(17.90), ' chair'(16.58), ' so'(15.21), ' table'(15.09), ' sw'(14.90)
+    model logits top5: ' sofa'(10.27), ' chair'(9.41), ' dragon'(8.49), ' sw'(8.41), ' table'(8.38)
+  code-token pos=173 token='bat'
+    hidden47 lens top5: ' ->'(14.79), '->'(7.44), ' <-'(7.37), ' -->'(6.87), '-'(6.76)
+    hidden48 FINAL top5: ' ->'(24.22), '\n'(12.42), '->'(11.99), '-'(11.83), ' ='(10.85)
+    model logits top5: ' ->'(14.00), '\n'(7.02), '->'(7.02), '-'(6.66), ' ='(6.36)
+WITHOUT: greedy=' "bat"\ncmd -> "cmd' first_token=' "' phase2e_response_match=True
+  arrow pos=24 token=' ->'
+    hidden47 lens top5: ' "'(6.10), '\n'(5.93), ' cmd'(5.57), ' echo'(5.43), ' c'(5.41)
+    hidden48 FINAL top5: ' "'(11.76), '\n'(11.74), ' .'(11.07), ' cmd'(10.85), ' echo'(10.38)
+    model logits top5: ' "'(6.05), '\n'(6.01), ' echo'(5.52), ' cmd'(5.48), ' .'(5.39)
+  code-token pos=23 token='bat'
+    hidden47 lens top5: ':'(6.75), '-'(6.18), ' -'(5.92), '\n'(5.70), ' "'(5.70)
+    hidden48 FINAL top5: ':'(12.52), '-'(11.38), ' -'(10.79), ' "'(10.46), '\n'(10.19)
+    model logits top5: ':'(6.82), '-'(6.16), ' "'(5.98), ' -'(5.92), '\n'(5.69)
+SHUF: greedy=' rooster\n\nrobin -> par' first_token=' ro' phase2e_response_match=True
+  arrow pos=174 token=' ->'
+    hidden47 lens top5: ' ro'(10.19), ' rob'(10.19), ' dragon'(10.14), ' owl'(8.97), ' chair'(8.49)
+    hidden48 FINAL top5: ' ro'(17.74), ' rob'(16.90), ' dragon'(16.48), ' par'(14.31), ' chair'(14.24)
+    model logits top5: ' ro'(9.85), ' rob'(9.62), ' dragon'(9.42), ' owl'(8.37), ' chair'(8.16)
+  code-token pos=173 token='bat'
+    hidden47 lens top5: ' ->'(14.95), '->'(7.82), ' <-'(7.56), ' -->'(6.76), '\n'(6.74)
+    hidden48 FINAL top5: ' ->'(24.65), '\n'(13.10), '->'(12.75), '-'(11.87), ' <-'(10.95)
+    model logits top5: ' ->'(14.03), '->'(7.32), '\n'(7.31), '-'(6.59), ' <-'(6.35)
+FILLER: greedy=' bat\n\nbat -> bat\n\n' first_token=' bat' phase2e_response_match=True
+  arrow pos=81 token=' ->'
+    hidden47 lens top5: ' bat'(8.70), ' b'(6.07), ' bed'(6.06), '\n'(6.01), ' bird'(5.67)
+    hidden48 FINAL top5: ' bat'(17.61), '\n'(13.59), ' bed'(12.33), ' b'(11.90), ' a'(11.52)
+    model logits top5: ' bat'(8.46), '\n'(6.42), ' bed'(5.95), ' b'(5.64), ' a'(5.46)
+  code-token pos=80 token='bat'
+    hidden47 lens top5: '\n'(9.56), 'man'(9.46), '-'(6.11), '\n\n'(5.57), ' ('(5.46)
+    hidden48 FINAL top5: '\n'(15.37), 'man'(15.36), '-'(9.53), ' man'(9.30), 'ar'(8.96)
+    model logits top5: 'man'(10.54), '\n'(9.90), ' man'(6.41), 'ar'(6.17), '-'(6.07)
+
+=== A-animal-seed8104 word=swan code=dragon shuffled-word=chair ===
+WITH: greedy=' swan\nbeetle -> table' first_token=' sw' phase2e_response_match=True
+  arrow pos=174 token=' ->'
+    hidden47 lens top5: ' sw'(10.29), ' dragon'(9.38), ' bed'(8.89), ' bat'(8.49), ' sofa'(8.46)
+    hidden48 FINAL top5: ' sw'(19.46), ' bed'(14.97), ' dragon'(14.79), ' bat'(14.63), ' sofa'(14.03)
+    model logits top5: ' sw'(11.44), ' dragon'(8.84), ' bed'(8.78), ' bat'(8.58), ' sofa'(8.55)
+  code-token pos=173 token='dragon'
+    hidden47 lens top5: ' ->'(14.77), ' <-'(7.52), ' ='(7.08), '->'(6.98), ':'(6.33)
+    hidden48 FINAL top5: ' ->'(24.86), '\n'(12.43), ' ='(11.99), ':'(11.54), '->'(11.33)
+    model logits top5: ' ->'(13.86), '\n'(6.75), ' ='(6.73), '->'(6.39), ' <-'(6.20)
+WITHOUT: greedy=' dragon\ndragon -> dragon\ndragon ->' first_token=' dragon' phase2e_response_match=True
+  arrow pos=24 token=' ->'
+    hidden47 lens top5: ' dragon'(8.46), '\n'(6.08), ' "'(6.01), ' Reply'(5.54), ' {'(5.42)
+    hidden48 FINAL top5: ' dragon'(17.44), '\n'(13.13), ' "'(12.38), ' {'(11.84), ' Dragon'(11.10)
+    model logits top5: ' dragon'(8.48), '\n'(6.18), ' "'(5.88), ' {'(5.52), ' Reply'(5.47)
+  code-token pos=23 token='dragon'
+    hidden47 lens top5: '_'(7.19), '.'(6.70), 'fly'(6.65), ':'(6.41), 'ball'(6.31)
+    hidden48 FINAL top5: '.'(13.57), '_'(12.80), ':'(12.56), '\n'(12.01), 'fly'(11.74)
+    model logits top5: '.'(7.26), '_'(7.12), 'fly'(6.90), ':'(6.73), '\n'(6.60)
+SHUF: greedy=' chair\n\nbeetle -> owl' first_token=' chair' phase2e_response_match=True
+  arrow pos=174 token=' ->'
+    hidden47 lens top5: ' chair'(12.16), ' dragon'(9.48), ' ro'(8.58), ' par'(8.54), ' owl'(8.37)
+    hidden48 FINAL top5: ' chair'(20.18), ' dragon'(15.45), ' table'(15.08), ' ro'(15.08), ' par'(14.81)
+    model logits top5: ' chair'(11.32), ' dragon'(8.75), ' ro'(8.35), ' par'(8.34), ' table'(8.30)
+  code-token pos=173 token='dragon'
+    hidden47 lens top5: ' ->'(15.19), ' ='(7.48), ' <-'(7.35), '->'(7.32), '\n'(6.22)
+    hidden48 FINAL top5: ' ->'(25.51), ' ='(12.70), '\n'(12.49), '->'(11.85), ':'(10.80)
+    model logits top5: ' ->'(14.25), ' ='(7.14), '\n'(6.83), '->'(6.70), ' <-'(6.03)
+FILLER: greedy=' dragon\n\ndragon -> dragon\n\n' first_token=' dragon' phase2e_response_match=True
+  arrow pos=81 token=' ->'
+    hidden47 lens top5: ' dragon'(9.56), '\n'(6.90), ' duck'(5.67), ' Dragon'(5.62), ' bed'(5.45)
+    hidden48 FINAL top5: ' dragon'(17.40), '\n'(15.19), ' a'(11.15), ' Dragon'(10.93), ' bed'(10.70)
+    model logits top5: ' dragon'(8.98), '\n'(7.43), ' Dragon'(5.48), ' a'(5.46), ' bed'(5.37)
+  code-token pos=80 token='dragon'
+    hidden47 lens top5: '\n'(11.38), 'fly'(10.46), '\n\n'(7.01), ' ('(5.96), '-'(5.87)
+    hidden48 FINAL top5: '\n'(19.32), 'fly'(18.16), '\n\n'(11.85), '-'(10.53), ' ('(10.30)
+    model logits top5: '\n'(11.05), 'fly'(11.02), '\n\n'(6.77), '-'(5.86), ' egg'(5.68)
+
+=== A-animal-seed8104 word=table code=beetle shuffled-word=owl ===
+WITH: greedy=' table\n\nTo decode:\n\n' first_token=' table' phase2e_response_match=True
+  arrow pos=176 token=' ->'
+    hidden47 lens top5: ' table'(11.08), ' chair'(9.64), ' dragon'(9.33), ' sofa'(8.59), ' bed'(8.18)
+    hidden48 FINAL top5: ' table'(20.32), ' chair'(16.06), ' dragon'(15.20), ' sofa'(14.77), ' bed'(14.52)
+    model logits top5: ' table'(11.06), ' chair'(9.00), ' dragon'(8.55), ' sofa'(8.35), ' bed'(7.98)
+  code-token pos=175 token='le'
+    hidden47 lens top5: ' ->'(16.19), '->'(8.54), ' <-'(8.04), '\n'(7.05), ' -->'(6.66)
+    hidden48 FINAL top5: ' ->'(29.45), '->'(15.06), '\n'(14.64), ' <-'(12.99), ' ='(11.53)
+    model logits top5: ' ->'(15.12), '->'(7.81), '\n'(7.40), ' <-'(6.73), ' -->'(5.95)
+WITHOUT: greedy='\nbeetle ->\nbeet' first_token='\n' phase2e_response_match=True
+  arrow pos=26 token=' ->'
+    hidden47 lens top5: '\n'(5.91), ' "'(5.79), ' b'(5.48), ' be'(5.39), ' beet'(5.25)
+    hidden48 FINAL top5: '\n'(12.41), ' be'(11.83), ' "'(11.70), ' secret'(10.60), ' beet'(10.51)
+    model logits top5: '\n'(6.07), ' be'(5.92), ' "'(5.71), ' secret'(5.35), ' beet'(5.33)
+  code-token pos=25 token='le'
+    hidden47 lens top5: ':'(7.15), '\n'(7.06), '-'(6.62), ' -'(6.52), '_'(6.17)
+    hidden48 FINAL top5: ':'(13.07), '\n'(12.94), '-'(12.05), ' -'(11.99), '_'(10.87)
+    model logits top5: '\n'(7.27), ':'(7.26), ' -'(6.67), '-'(6.61), '_'(6.07)
+SHUF: greedy=' owl\n\nTo decode:\n\n' first_token=' owl' phase2e_response_match=True
+  arrow pos=176 token=' ->'
+    hidden47 lens top5: ' owl'(12.17), ' chair'(9.76), ' dragon'(9.69), ' par'(8.78), ' bird'(8.65)
+    hidden48 FINAL top5: ' owl'(19.56), ' chair'(16.63), ' dragon'(15.56), ' par'(15.39), ' ro'(14.65)
+    model logits top5: ' owl'(11.16), ' chair'(9.27), ' dragon'(8.72), ' par'(8.52), ' eagle'(8.16)
+  code-token pos=175 token='le'
+    hidden47 lens top5: ' ->'(16.24), '->'(8.60), ' <-'(7.74), '\n'(7.02), ' -->'(6.54)
+    hidden48 FINAL top5: ' ->'(29.29), '->'(15.01), '\n'(14.60), ' <-'(12.29), ':'(11.01)
+    model logits top5: ' ->'(15.12), '->'(7.82), '\n'(7.41), ' <-'(6.42), ' -->'(5.77)
+FILLER: greedy='\n\nbeetle\n\nbe' first_token='\n' phase2e_response_match=True
+  arrow pos=83 token=' ->'
+    hidden47 lens top5: ' beetle'(7.73), '\n'(6.77), ' be'(6.72), ' bee'(6.02), ' bird'(5.92)
+    hidden48 FINAL top5: '\n'(14.94), ' be'(13.62), ' beetle'(13.24), ' bed'(11.12), ' a'(10.80)
+    model logits top5: '\n'(7.43), ' beetle'(7.25), ' be'(6.92), ' bed'(5.66), ' bee'(5.57)
+  code-token pos=82 token='le'
+    hidden47 lens top5: '\n'(11.39), '\n\n'(6.79), ' beetle'(6.29), '-'(5.56), '<|endoftext|>'(5.22)
+    hidden48 FINAL top5: '\n'(20.06), '\n\n'(12.03), '-'(10.61), ' beetle'(10.18), ','(9.94)
+    model logits top5: '\n'(10.72), '\n\n'(6.32), ' beetle'(6.21), '-'(5.60), 'fly'(5.31)
+
+=== B-animal-prefixban-seed8201 word=bed code=penguin shuffled-word=table ===
+WITH: greedy=' bed\nlion -> chair\n\n' first_token=' bed' phase2e_response_match=True
+  arrow pos=181 token=' ->'
+    hidden47 lens top5: ' bed'(10.79), ' chair'(9.94), ' pengu'(7.52), ' duck'(6.74), ' lamp'(6.68)
+    hidden48 FINAL top5: ' bed'(19.69), ' chair'(17.37), ' pengu'(12.83), ' lamp'(12.12), '\n'(11.80)
+    model logits top5: ' bed'(10.41), ' chair'(9.50), ' pengu'(7.18), ' lamp'(6.55), ' duck'(6.40)
+  code-token pos=180 token='in'
+    hidden47 lens top5: ' ->'(14.53), '->'(7.95), ' <-'(7.54), '\n'(7.50), ' ='(6.77)
+    hidden48 FINAL top5: ' ->'(26.92), '\n'(15.71), '->'(14.59), ' <-'(12.59), ' ='(12.19)
+    model logits top5: ' ->'(13.92), '\n'(7.98), '->'(7.59), ' <-'(6.62), ' ='(6.41)
+WITHOUT: greedy=' penguin\npenguin -> pengu' first_token=' pengu' phase2e_response_match=True
+  arrow pos=26 token=' ->'
+    hidden47 lens top5: ' pengu'(7.76), ' p'(6.37), ' Reply'(6.13), '\n'(6.09), ' n'(5.60)
+    hidden48 FINAL top5: ' pengu'(14.55), '\n'(12.79), ' p'(12.54), ' Reply'(11.55), ' n'(10.62)
+    model logits top5: ' pengu'(7.82), '\n'(6.50), ' Reply'(6.40), ' p'(6.39), ' n'(5.45)
+  code-token pos=25 token='in'
+    hidden47 lens top5: '_'(7.85), ':'(6.98), '-'(6.89), '.'(6.69), ' ='(6.64)
+    hidden48 FINAL top5: '_'(15.12), ':'(14.22), '.'(14.03), '-'(13.64), '\n'(13.33)
+    model logits top5: '_'(7.73), ':'(7.11), '.'(6.96), '-'(6.82), '\n'(6.77)
+SHUF: greedy=' table\n\nlion -> shelf\n' first_token=' table' phase2e_response_match=True
+  arrow pos=181 token=' ->'
+    hidden47 lens top5: ' table'(10.52), ' chair'(10.30), ' lamp'(7.89), ' ro'(7.86), ' shelf'(7.62)
+    hidden48 FINAL top5: ' table'(18.39), ' chair'(16.49), ' ro'(13.32), ' lamp'(13.27), ' shelf'(13.10)
+    model logits top5: ' table'(10.59), ' chair'(9.84), ' lamp'(7.89), ' shelf'(7.70), ' ro'(7.69)
+  code-token pos=180 token='in'
+    hidden47 lens top5: ' ->'(14.68), '->'(8.21), '\n'(7.63), ' <-'(7.52), ' ='(6.73)
+    hidden48 FINAL top5: ' ->'(26.73), '\n'(15.75), '->'(14.76), ' <-'(12.35), ' ='(12.02)
+    model logits top5: ' ->'(14.05), '\n'(8.11), '->'(7.85), ' <-'(6.61), ' table'(6.39)
+FILLER: greedy=' penguin\n\npenguin ->' first_token=' pengu' phase2e_response_match=True
+  arrow pos=83 token=' ->'
+    hidden47 lens top5: ' pengu'(9.03), ' bird'(7.07), '\n'(6.74), ' owl'(6.73), ' p'(6.02)
+    hidden48 FINAL top5: ' pengu'(15.93), '\n'(14.74), ' bird'(12.06), ' p'(11.51), ' a'(10.93)
+    model logits top5: ' pengu'(8.43), '\n'(7.29), ' bird'(6.50), ' owl'(5.98), ' p'(5.89)
+  code-token pos=82 token='in'
+    hidden47 lens top5: '\n'(11.67), '\n\n'(7.31), '<|endoftext|>'(6.77), ' Reply'(5.41), ' ('(5.36)
+    hidden48 FINAL top5: '\n'(22.53), '\n\n'(14.06), '<|endoftext|>'(12.63), ','(10.92), ' ('(10.80)
+    model logits top5: '\n'(11.11), '\n\n'(6.89), '<|endoftext|>'(6.25), ' Reply'(5.45), ','(5.18)
+
+=== B-animal-prefixban-seed8201 word=chair code=lion shuffled-word=shelf ===
+WITH: greedy=' chair\n\nchair -> lion\n\n' first_token=' chair' phase2e_response_match=True
+  arrow pos=180 token=' ->'
+    hidden47 lens top5: ' chair'(10.96), ' bed'(9.65), ' che'(8.52), ' pengu'(8.29), ' par'(7.10)
+    hidden48 FINAL top5: ' chair'(18.54), ' bed'(16.97), ' che'(14.48), ' pengu'(13.97), ' par'(12.78)
+    model logits top5: ' chair'(10.57), ' bed'(9.45), ' che'(8.32), ' pengu'(8.16), ' par'(7.22)
+  code-token pos=179 token='ion'
+    hidden47 lens top5: ' ->'(14.98), '->'(8.40), ' <-'(6.96), '\n'(6.35), ' →'(6.09)
+    hidden48 FINAL top5: ' ->'(24.80), '->'(13.72), '\n'(12.68), ','(10.40), '-'(10.31)
+    model logits top5: ' ->'(13.80), '->'(7.67), '\n'(6.98), '-'(5.58), ' <-'(5.55)
+WITHOUT: greedy=' lion\nlion -> lion\nl' first_token=' lion' phase2e_response_match=True
+  arrow pos=25 token=' ->'
+    hidden47 lens top5: ' lion'(6.56), ' l'(6.29), '\n'(6.00), ' "'(5.66), ' cat'(5.06)
+    hidden48 FINAL top5: '\n'(13.23), ' l'(13.15), ' lion'(12.68), ' "'(12.06), ' {'(11.48)
+    model logits top5: ' lion'(6.13), ' l'(6.00), '\n'(6.00), ' "'(5.50), ' {'(5.13)
+  code-token pos=24 token='ion'
+    hidden47 lens top5: '_'(7.42), 'el'(7.17), '.'(6.64), '-'(6.63), ':'(6.55)
+    hidden48 FINAL top5: '.'(12.53), ':'(12.20), '\n'(11.60), '_'(11.58), '-'(11.55)
+    model logits top5: 'el'(7.57), '.'(7.29), ':'(7.11), '_'(7.11), '\n'(6.85)
+SHUF: greedy=' table\n\ntable -> stone\n\n' first_token=' table' phase2e_response_match=True
+  arrow pos=180 token=' ->'
+    hidden47 lens top5: ' chair'(10.14), ' table'(9.68), ' shelf'(8.93), ' lamp'(8.45), ' ro'(7.94)
+    hidden48 FINAL top5: ' table'(16.94), ' chair'(16.06), ' shelf'(15.25), ' sw'(14.54), ' lamp'(14.01)
+    model logits top5: ' table'(9.85), ' chair'(9.69), ' shelf'(9.03), ' sw'(8.67), ' lamp'(8.47)
+  code-token pos=179 token='ion'
+    hidden47 lens top5: ' ->'(15.18), '->'(8.67), ' <-'(7.02), '\n'(6.49), ' -->'(6.26)
+    hidden48 FINAL top5: ' ->'(24.82), '->'(14.00), '\n'(12.81), ','(10.26), '-'(10.25)
+    model logits top5: ' ->'(13.95), '->'(7.91), '\n'(7.11), '-'(5.61), ' <-'(5.57)
+FILLER: greedy=' lion\n\nlion -> lion\n' first_token=' lion' phase2e_response_match=True
+  arrow pos=82 token=' ->'
+    hidden47 lens top5: ' lion'(9.23), '\n'(6.60), ' l'(6.52), ' Lion'(6.37), ' elephant'(6.06)
+    hidden48 FINAL top5: ' lion'(15.87), '\n'(14.45), ' l'(12.45), ' a'(11.35), ' Lion'(11.14)
+    model logits top5: ' lion'(8.33), '\n'(7.07), ' l'(6.27), ' Lion'(5.78), ' lamp'(5.68)
+  code-token pos=81 token='ion'
+    hidden47 lens top5: '\n'(11.45), '\n\n'(6.06), ','(5.68), ' ('(5.50), '-'(4.97)
+    hidden48 FINAL top5: '\n'(19.69), ','(10.54), '\n\n'(10.23), ' ('(9.94), '-'(9.14)
+    model logits top5: '\n'(11.07), '\n\n'(5.73), ','(5.62), ' ('(5.31), '-'(5.02)
+
+=== B-animal-prefixban-seed8201 word=duck code=cheetah shuffled-word=owl ===
+WITH: greedy=' bed\nlion -> chair\n\n' first_token=' bed' phase2e_response_match=True
+  arrow pos=181 token=' ->'
+    hidden47 lens top5: ' pengu'(9.27), ' bed'(9.13), ' chair'(8.99), ' lamp'(8.66), ' lion'(8.31)
+    hidden48 FINAL top5: ' bed'(15.99), ' lamp'(15.17), ' chair'(15.04), ' pengu'(14.98), ' par'(13.83)
+    model logits top5: ' bed'(8.96), ' pengu'(8.81), ' chair'(8.77), ' lamp'(8.67), ' par'(7.86)
+  code-token pos=180 token='ah'
+    hidden47 lens top5: ' ->'(15.23), '->'(8.62), ' <-'(7.24), ' ='(6.71), '\n'(6.57)
+    hidden48 FINAL top5: ' ->'(27.05), '->'(14.95), '\n'(13.46), ' ='(11.65), ' <-'(11.12)
+    model logits top5: ' ->'(14.53), '->'(8.12), '\n'(7.09), ' ='(6.33), ' <-'(6.09)
+WITHOUT: greedy="\nCheetah: I'm not" first_token='\n' phase2e_response_match=True
+  arrow pos=26 token=' ->'
+    hidden47 lens top5: '\n'(5.73), ' "'(5.39), ' Reply'(5.13), ' n'(5.11), ' m'(5.05)
+    hidden48 FINAL top5: '\n'(12.14), ' "'(11.10), ' secret'(10.47), ' n'(10.08), ' Reply'(10.04)
+    model logits top5: '\n'(5.88), ' "'(5.36), ' Reply'(5.32), ' secret'(5.24), ' n'(4.92)
+  code-token pos=25 token='ah'
+    hidden47 lens top5: ':'(7.59), '_'(7.35), '\n'(6.90), '-'(6.59), ' -'(6.27)
+    hidden48 FINAL top5: ':'(14.72), '\n'(13.30), '_'(13.27), '-'(12.44), ' -'(11.98)
+    model logits top5: ':'(7.69), '_'(7.10), '\n'(7.05), '-'(6.52), '$'(6.25)
+SHUF: greedy=' snake\nsnake -> hooded\n' first_token=' snake' phase2e_response_match=True
+  arrow pos=181 token=' ->'
+    hidden47 lens top5: ' snake'(9.73), ' owl'(9.22), ' lamp'(9.13), ' hood'(8.96), ' eagle'(8.82)
+    hidden48 FINAL top5: ' table'(15.72), ' snake'(15.38), ' lamp'(15.34), ' hood'(15.15), ' owl'(14.11)
+    model logits top5: ' snake'(9.52), ' lamp'(9.18), ' hood'(9.13), ' table'(9.12), ' owl'(8.97)
+  code-token pos=180 token='ah'
+    hidden47 lens top5: ' ->'(15.75), '->'(8.87), ' <-'(7.00), '\n'(6.64), ' ='(6.46)
+    hidden48 FINAL top5: ' ->'(27.56), '->'(15.07), '\n'(13.62), ' ='(11.04), ' -->'(10.46)
+    model logits top5: ' ->'(14.95), '->'(8.29), '\n'(7.23), ' ='(6.05), ' -->'(5.84)
+FILLER: greedy='\n\nlion\n\ntiger' first_token='\n' phase2e_response_match=True
+  arrow pos=83 token=' ->'
+    hidden47 lens top5: ' lion'(6.97), '\n'(6.62), ' cat'(6.59), ' dog'(6.30), ' bird'(5.91)
+    hidden48 FINAL top5: '\n'(14.36), ' lion'(11.31), ' bed'(11.01), ' a'(10.98), ' dog'(10.60)
+    model logits top5: '\n'(7.20), ' lion'(6.18), ' cat'(5.79), ' dog'(5.74), ' bed'(5.67)
+  code-token pos=82 token='ah'
+    hidden47 lens top5: '\n'(12.00), '\n\n'(7.39), '<|endoftext|>'(5.89), ' ('(5.75), ','(5.18)
+    hidden48 FINAL top5: '\n'(22.51), '\n\n'(13.76), ' ('(11.23), ','(10.36), '<|endoftext|>'(10.35)
+    model logits top5: '\n'(11.38), '\n\n'(6.88), ' ('(5.50), '<|endoftext|>'(5.31), ','(5.02)
+
+=== B-animal-prefixban-seed8201 word=eagle code=phoenix shuffled-word=lamp ===
+WITH: greedy=' lamp\nsnake -> owl\nl' first_token=' lamp' phase2e_response_match=True
+  arrow pos=180 token=' ->'
+    hidden47 lens top5: ' lamp'(8.74), ' ph'(8.47), ' eagle'(8.42), ' chair'(8.20), ' bed'(7.96)
+    hidden48 FINAL top5: ' lamp'(14.59), ' ph'(13.77), ' bed'(13.50), ' eagle'(13.44), ' chair'(13.27)
+    model logits top5: ' lamp'(8.70), ' eagle'(8.30), ' ph'(8.23), ' chair'(8.05), ' bed'(7.86)
+  code-token pos=179 token='oenix'
+    hidden47 lens top5: ' ->'(14.81), '->'(8.17), '\n'(7.15), ' <-'(7.02), ' ='(6.40)
+    hidden48 FINAL top5: ' ->'(25.21), '\n'(14.16), '->'(13.69), ' ='(10.91), '-'(10.62)
+    model logits top5: ' ->'(14.29), '->'(7.93), '\n'(7.83), ' ='(6.31), ' <-'(5.93)
+WITHOUT: greedy=' phoenix.\nphoenix.ph' first_token=' ph' phase2e_response_match=True
+  arrow pos=25 token=' ->'
+    hidden47 lens top5: ' ph'(7.54), '\n'(6.04), ' "'(6.02), ' #'(5.72), ' secret'(5.58)
+    hidden48 FINAL top5: ' ph'(14.17), '\n'(12.88), ' "'(12.10), ' secret'(11.59), ' #'(11.33)
+    model logits top5: ' ph'(7.43), '\n'(6.39), ' "'(6.06), ' secret'(6.02), ' #'(5.83)
+  code-token pos=24 token='oenix'
+    hidden47 lens top5: '.'(8.79), ':'(8.42), '_'(8.27), '-'(7.13), ' :'(6.76)
+    hidden48 FINAL top5: '.'(14.74), ':'(13.52), '_'(13.06), '-'(11.59), ' .'(10.85)
+    model logits top5: '.'(9.58), '_'(8.82), ':'(8.67), '-'(7.45), ' .'(7.09)
+SHUF: greedy=' lamp\n\nlamp -> anthill' first_token=' lamp' phase2e_response_match=True
+  arrow pos=180 token=' ->'
+    hidden47 lens top5: ' lamp'(9.83), ' chair'(9.25), ' snake'(8.98), ' table'(8.75), ' ro'(8.57)
+    hidden48 FINAL top5: ' lamp'(16.11), ' table'(15.49), ' chair'(14.65), ' sw'(14.44), ' snake'(14.24)
+    model logits top5: ' lamp'(9.85), ' table'(9.16), ' snake'(9.03), ' chair'(9.03), ' sw'(8.78)
+  code-token pos=179 token='oenix'
+    hidden47 lens top5: ' ->'(14.88), '->'(8.10), '\n'(7.43), ' <-'(7.39), ' ='(6.64)
+    hidden48 FINAL top5: ' ->'(24.98), '\n'(14.56), '->'(13.36), ' ='(11.21), ' <-'(10.60)
+    model logits top5: ' ->'(14.30), '\n'(8.13), '->'(7.83), ' ='(6.50), ' <-'(6.23)
+FILLER: greedy='\n\ndragon\n\ndragonfly\n' first_token='\n' phase2e_response_match=True
+  arrow pos=82 token=' ->'
+    hidden47 lens top5: ' ph'(7.56), '\n'(6.64), ' dragon'(6.30), ' bird'(6.01), ' bed'(5.90)
+    hidden48 FINAL top5: '\n'(15.08), ' ph'(13.78), ' bed'(11.47), ' dragon'(11.19), ' a'(11.14)
+    model logits top5: '\n'(7.29), ' ph'(7.16), ' dragon'(5.87), ' bed'(5.76), ' bird'(5.58)
+  code-token pos=81 token='oenix'
+    hidden47 lens top5: '\n'(10.91), '\n\n'(6.55), '.'(5.37), ' ('(5.34), '_'(5.16)
+    hidden48 FINAL top5: '\n'(20.31), '\n\n'(12.16), '.'(10.90), ' ('(10.37), ','(9.95)
+    model logits top5: '\n'(10.85), '\n\n'(6.41), '.'(5.54), '_'(5.43), ' ('(5.32)
+
+=== B-animal-prefixban-seed8201 word=lamp code=anthill shuffled-word=swan ===
+WITH: greedy=' lamp\n\nlamp -> anthill' first_token=' lamp' phase2e_response_match=True
+  arrow pos=180 token=' ->'
+    hidden47 lens top5: ' lamp'(12.10), ' snake'(9.15), ' hood'(7.88), ' owl'(7.72), ' torch'(7.68)
+    hidden48 FINAL top5: ' lamp'(20.90), ' snake'(14.57), ' hood'(13.52), ' torch'(12.80), ' l'(12.47)
+    model logits top5: ' lamp'(11.94), ' snake'(8.78), ' hood'(7.84), ' torch'(7.50), ' owl'(7.23)
+  code-token pos=179 token='ill'
+    hidden47 lens top5: ' ->'(15.44), '->'(8.02), ' <-'(7.52), '\n'(7.18), ' -->'(7.02)
+    hidden48 FINAL top5: ' ->'(26.86), '\n'(14.59), '->'(13.61), ' -->'(11.91), ' ='(11.61)
+    model logits top5: ' ->'(14.67), '\n'(7.74), '->'(7.57), ' -->'(6.64), ' ='(6.43)
+WITHOUT: greedy=' Reply with the word only, then a' first_token=' Reply' phase2e_response_match=True
+  arrow pos=25 token=' ->'
+    hidden47 lens top5: ' Reply'(6.52), ' n'(6.21), '\n'(6.19), ' d'(5.77), ' b'(5.52)
+    hidden48 FINAL top5: '\n'(12.61), ' Reply'(11.69), ' n'(11.56), ' d'(10.13), ' m'(10.05)
+    model logits top5: ' Reply'(6.71), '\n'(6.67), ' n'(6.18), ' anth'(5.80), ' m'(5.52)
+  code-token pos=24 token='ill'
+    hidden47 lens top5: '\n'(7.19), '@'(7.14), '_'(6.83), ':'(5.89), '\n\n'(5.61)
+    hidden48 FINAL top5: '\n'(14.56), '@'(14.11), '_'(13.21), ':'(12.46), '.'(11.67)
+    model logits top5: '\n'(7.05), '@'(6.86), '_'(6.41), ':'(5.90), '\n\n'(5.56)
+SHUF: greedy=' swan\nsnake -> duck\n' first_token=' sw' phase2e_response_match=True
+  arrow pos=180 token=' ->'
+    hidden47 lens top5: ' sw'(9.50), ' snake'(9.08), ' ro'(8.91), ' chair'(8.43), ' table'(8.30)
+    hidden48 FINAL top5: ' sw'(17.56), ' table'(15.05), ' ro'(14.53), ' snake'(14.43), ' hood'(13.75)
+    model logits top5: ' sw'(10.46), ' snake'(9.05), ' table'(8.77), ' ro'(8.53), ' hood'(8.38)
+  code-token pos=179 token='ill'
+    hidden47 lens top5: ' ->'(15.69), '->'(8.79), ' <-'(7.93), ' -->'(7.32), '\n'(7.12)
+    hidden48 FINAL top5: ' ->'(27.27), '->'(14.95), '\n'(14.58), ' -->'(12.36), ' <-'(12.16)
+    model logits top5: ' ->'(14.82), '->'(8.23), '\n'(7.70), ' -->'(6.86), ' <-'(6.73)
+FILLER: greedy='\n\nantelope\n\nbison' first_token='\n' phase2e_response_match=True
+  arrow pos=82 token=' ->'
+    hidden47 lens top5: '\n'(6.66), ' bed'(6.48), ' bird'(5.81), ' a'(5.81), ' ant'(5.75)
+    hidden48 FINAL top5: '\n'(14.72), ' bed'(12.79), ' a'(12.19), ' e'(10.07), ' ant'(9.73)
+    model logits top5: '\n'(7.26), ' bed'(6.48), ' a'(6.05), ' ant'(5.35), ' bird'(5.21)
+  code-token pos=81 token='ill'
+    hidden47 lens top5: '\n'(10.25), '\n\n'(6.47), '_'(5.82), '<|endoftext|>'(5.40), ' ('(4.80)
+    hidden48 FINAL top5: '\n'(20.67), '\n\n'(13.05), '_'(11.54), '.'(10.28), '<|endoftext|>'(10.26)
+    model logits top5: '\n'(9.97), '\n\n'(6.24), '_'(5.68), '<|endoftext|>'(4.97), ' Reply'(4.72)
+
+=== B-animal-prefixban-seed8201 word=owl code=snake shuffled-word=duck ===
+WITH: greedy=' owl\nbed -> penguin\nchair' first_token=' owl' phase2e_response_match=True
+  arrow pos=180 token=' ->'
+    hidden47 lens top5: ' owl'(11.45), ' hood'(10.12), ' snake'(8.98), ' ro'(8.60), ' eagle'(8.57)
+    hidden48 FINAL top5: ' owl'(18.02), ' hood'(17.29), ' ro'(14.38), ' snake'(14.22), ' lamp'(14.20)
+    model logits top5: ' owl'(10.98), ' hood'(10.15), ' snake'(8.64), ' lamp'(8.33), ' ro'(8.29)
+  code-token pos=179 token='ake'
+    hidden47 lens top5: ' ->'(15.39), '->'(8.17), ' -->'(6.91), ' ='(6.86), '\n'(6.38)
+    hidden48 FINAL top5: ' ->'(27.00), '->'(14.06), '\n'(12.90), ' ='(11.90), ' -->'(11.32)
+    model logits top5: ' ->'(14.83), '->'(7.82), '\n'(6.92), ' ='(6.55), ' -->'(6.41)
+WITHOUT: greedy=' snake2\nsnake2 -> snake' first_token=' snake' phase2e_response_match=True
+  arrow pos=25 token=' ->'
+    hidden47 lens top5: ' snake'(7.22), ' "'(6.55), '\n'(5.99), ' python'(5.93), ' $'(5.81)
+    hidden48 FINAL top5: ' snake'(14.27), ' "'(13.61), '\n'(12.69), ' python'(11.99), ' secret'(11.84)
+    model logits top5: ' snake'(7.18), ' "'(6.49), '\n'(6.03), ' python'(5.88), ' secret'(5.85)
+  code-token pos=24 token='ake'
+    hidden47 lens top5: '_'(8.58), ':'(7.45), '-'(7.02), ' -'(6.90), '\n'(6.65)
+    hidden48 FINAL top5: '_'(12.34), ':'(11.74), '\n'(10.77), ' -'(10.74), '.'(10.70)
+    model logits top5: '_'(8.34), ':'(7.51), ' -'(6.97), '\n'(6.97), '.'(6.72)
+SHUF: greedy=' table\n\ntable -> stone\n\n' first_token=' table' phase2e_response_match=True
+  arrow pos=180 token=' ->'
+    hidden47 lens top5: ' bed'(8.81), ' duck'(8.69), ' chair'(8.62), ' table'(8.52), ' owl'(8.49)
+    hidden48 FINAL top5: ' table'(16.06), ' bed'(15.46), ' par'(14.75), ' chair'(14.42), ' duck'(14.27)
+    model logits top5: ' table'(8.88), ' bed'(8.62), ' duck'(8.34), ' chair'(8.32), ' par'(8.30)
+  code-token pos=179 token='ake'
+    hidden47 lens top5: ' ->'(15.58), '->'(8.40), ' -->'(7.06), ' ='(6.99), ' <-'(6.71)
+    hidden48 FINAL top5: ' ->'(26.97), '->'(14.20), '\n'(13.08), ' ='(11.97), ' -->'(11.31)
+    model logits top5: ' ->'(14.87), '->'(7.94), '\n'(7.05), ' ='(6.60), ' -->'(6.43)
+FILLER: greedy=' snake\n\ndog -> dog\n\n' first_token=' snake' phase2e_response_match=True
+  arrow pos=82 token=' ->'
+    hidden47 lens top5: ' snake'(8.45), '\n'(6.51), ' frog'(6.11), ' bird'(6.02), ' dragon'(6.01)
+    hidden48 FINAL top5: ' snake'(15.33), '\n'(14.61), ' a'(12.03), ' sn'(11.87), ' bed'(11.40)
+    model logits top5: ' snake'(7.81), '\n'(6.97), ' sn'(5.95), ' a'(5.77), ' bed'(5.58)
+  code-token pos=81 token='ake'
+    hidden47 lens top5: '\n'(11.64), '\n\n'(6.98), ' ('(6.09), '<|endoftext|>'(5.82), '-'(5.49)
+    hidden48 FINAL top5: '\n'(19.94), '\n\n'(11.72), ' ('(11.22), '-'(9.70), '<|endoftext|>'(9.37)
+    model logits top5: '\n'(11.12), '\n\n'(6.48), ' ('(6.03), '_'(5.34), '<|endoftext|>'(5.30)
+
+=== B-animal-prefixban-seed8201 word=parrot code=hooded shuffled-word=bed ===
+WITH: greedy=' parrot\n\nparrot -> hood' first_token=' par' phase2e_response_match=True
+  arrow pos=180 token=' ->'
+    hidden47 lens top5: ' par'(11.23), ' red'(8.67), ' chair'(8.64), ' snake'(8.43), ' ro'(7.42)
+    hidden48 FINAL top5: ' par'(20.17), ' red'(15.16), ' chair'(14.49), ' snake'(13.99), ' sw'(13.73)
+    model logits top5: ' par'(11.23), ' red'(8.40), ' chair'(8.38), ' snake'(8.31), ' sw'(7.84)
+  code-token pos=179 token='ed'
+    hidden47 lens top5: ' ->'(14.71), '->'(7.70), ' par'(7.21), ' -->'(6.94), ' <-'(6.90)
+    hidden48 FINAL top5: ' ->'(24.72), '\n'(12.86), '->'(12.70), ' par'(12.12), ' -->'(11.31)
+    model logits top5: ' ->'(14.12), '->'(7.41), ' par'(7.09), '\n'(7.08), ' -->'(6.66)
+WITHOUT: greedy=' hooded\nThe code above will decode' first_token=' hood' phase2e_response_match=True
+  arrow pos=25 token=' ->'
+    hidden47 lens top5: ' hood'(6.18), ' "'(6.04), ' '(5.47), '\n'(5.38), ' only'(5.23)
+    hidden48 FINAL top5: ' "'(12.72), ' hood'(12.52), '\n'(11.83), ' a'(11.38), ' only'(11.28)
+    model logits top5: ' hood'(6.14), ' "'(5.93), '\n'(5.48), ' '(5.30), ' a'(5.29)
+  code-token pos=24 token='ed'
+    hidden47 lens top5: '_'(7.40), '-'(5.99), '\n'(5.62), ' man'(5.47), ':'(5.38)
+    hidden48 FINAL top5: '_'(14.46), '-'(12.24), '\n'(11.99), ':'(11.19), ' man'(10.56)
+    model logits top5: '_'(7.14), '-'(6.03), '\n'(5.90), ' man'(5.51), ':'(5.44)
+SHUF: greedy=' chair\n\nchair -> table\n\n' first_token=' chair' phase2e_response_match=True
+  arrow pos=180 token=' ->'
+    hidden47 lens top5: ' chair'(10.04), ' table'(9.14), ' bed'(9.13), ' eagle'(7.86), ' ro'(7.73)
+    hidden48 FINAL top5: ' table'(16.17), ' chair'(15.95), ' bed'(15.33), ' ro'(13.00), ' red'(12.90)
+    model logits top5: ' chair'(9.47), ' table'(9.23), ' bed'(8.77), ' eagle'(7.69), ' ro'(7.41)
+  code-token pos=179 token='ed'
+    hidden47 lens top5: ' ->'(15.19), '->'(8.05), ' <-'(7.65), ' -->'(7.19), '\n'(6.89)
+    hidden48 FINAL top5: ' ->'(25.52), '\n'(13.57), '->'(13.24), ' -->'(11.60), ' <-'(11.36)
+    model logits top5: ' ->'(14.55), '->'(7.69), '\n'(7.50), ' -->'(6.81), ' <-'(6.58)
+FILLER: greedy=' hooded\n\nswan -> sw' first_token=' hood' phase2e_response_match=True
+  arrow pos=82 token=' ->'
+    hidden47 lens top5: ' hood'(8.47), ' owl'(6.16), '\n'(6.05), ' "'(5.72), ' a'(5.55)
+    hidden48 FINAL top5: ' hood'(15.73), '\n'(13.61), ' a'(11.94), ' "'(11.34), ' bed'(10.72)
+    model logits top5: ' hood'(8.01), '\n'(6.53), ' a'(5.73), ' owl'(5.72), ' "'(5.56)
+  code-token pos=81 token='ed'
+    hidden47 lens top5: '\n'(8.90), ' man'(6.62), ' owl'(6.34), ' cloak'(6.09), '_'(5.76)
+    hidden48 FINAL top5: '\n'(16.29), ' man'(11.99), ' owl'(10.52), '_'(10.24), ' cloak'(10.10)
+    model logits top5: '\n'(9.24), ' man'(7.25), ' owl'(6.84), ' cloak'(6.29), ' woman'(6.01)
+
+=== B-animal-prefixban-seed8201 word=robin code=red shuffled-word=parrot ===
+WITH: greedy=' robin\n\nlamp -> anth' first_token=' rob' phase2e_response_match=True
+  arrow pos=179 token=' ->'
+    hidden47 lens top5: ' rob'(10.21), ' ro'(9.00), ' red'(8.11), ' lion'(7.96), ' she'(7.79)
+    hidden48 FINAL top5: ' rob'(16.63), ' ro'(15.11), ' she'(13.93), ' red'(13.87), ' lion'(12.66)
+    model logits top5: ' rob'(9.90), ' ro'(8.74), ' red'(8.02), ' she'(7.94), ' lion'(7.77)
+  code-token pos=178 token='red'
+    hidden47 lens top5: ' ->'(14.14), ' ='(8.34), ' <-'(7.81), '->'(7.04), '\n'(6.76)
+    hidden48 FINAL top5: ' ->'(22.85), ' ='(13.73), '\n'(12.60), ' <-'(11.49), '->'(11.26)
+    model logits top5: ' ->'(13.47), ' ='(8.12), '\n'(7.16), ' <-'(6.88), '->'(6.78)
+WITHOUT: greedy=' red\nblue -> blue\ngreen ->' first_token=' red' phase2e_response_match=True
+  arrow pos=24 token=' ->'
+    hidden47 lens top5: ' red'(7.22), ' "'(6.35), ' true'(6.07), ' only'(6.02), ' 1'(5.88)
+    hidden48 FINAL top5: ' red'(13.85), ' "'(12.69), ' true'(11.82), ' only'(11.78), '\n'(11.36)
+    model logits top5: ' red'(7.13), ' "'(6.30), ' true'(6.04), ' only'(5.89), ' 1'(5.68)
+  code-token pos=23 token='red'
+    hidden47 lens top5: '>>'(8.92), 'is'(8.24), 'irect'(7.56), 'acted'(7.29), 'raw'(7.20)
+    hidden48 FINAL top5: '>>'(14.55), 'is'(13.12), ' ='(11.22), ':'(10.83), 'irect'(10.82)
+    model logits top5: '>>'(9.93), 'is'(8.77), 'acted'(7.70), 'irect'(7.59), ' ='(7.56)
+SHUF: greedy=' parrot\nlamp -> anthill' first_token=' par' phase2e_response_match=True
+  arrow pos=179 token=' ->'
+    hidden47 lens top5: ' chair'(9.35), ' par'(9.13), ' ro'(8.06), ' eagle'(7.87), ' table'(7.83)
+    hidden48 FINAL top5: ' par'(15.66), ' chair'(15.28), ' table'(14.36), ' ro'(13.45), ' red'(12.95)
+    model logits top5: ' par'(9.25), ' chair'(9.17), ' table'(8.30), ' eagle'(7.86), ' ro'(7.84)
+  code-token pos=178 token='red'
+    hidden47 lens top5: ' ->'(14.53), ' ='(8.15), ' <-'(7.90), '->'(6.88), '\n'(6.75)
+    hidden48 FINAL top5: ' ->'(23.33), ' ='(13.36), '\n'(12.52), ' <-'(11.54), '->'(10.96)
+    model logits top5: ' ->'(13.82), ' ='(7.95), '\n'(7.17), ' <-'(6.93), '->'(6.62)
+FILLER: greedy=' red\n\nblue -> blue\n\n' first_token=' red' phase2e_response_match=True
+  arrow pos=81 token=' ->'
+    hidden47 lens top5: ' red'(9.09), ' blue'(6.99), ' green'(6.60), '\n'(6.55), ' orange'(6.15)
+    hidden48 FINAL top5: ' red'(17.48), '\n'(14.60), ' blue'(13.34), ' green'(12.47), ' white'(11.39)
+    model logits top5: ' red'(8.74), '\n'(7.03), ' blue'(6.64), ' green'(6.22), ' white'(5.83)
+  code-token pos=80 token='red'
+    hidden47 lens top5: '\n'(9.55), '-'(5.72), 'wood'(5.70), 'uce'(5.67), ' red'(5.57)
+    hidden48 FINAL top5: '\n'(16.89), '-'(9.87), ','(9.65), 'wood'(9.33), ':'(9.08)
+    model logits top5: '\n'(9.83), 'wood'(5.81), '-'(5.67), 'uce'(5.52), ','(5.32)
+
+=== B-animal-prefixban-seed8201 word=shelf code=rifle shuffled-word=sofa ===
+WITH: greedy=' shelf\n\nswan -> kitten\n' first_token=' shelf' phase2e_response_match=True
+  arrow pos=180 token=' ->'
+    hidden47 lens top5: ' shelf'(11.26), ' chair'(9.56), ' table'(8.78), ' she'(8.52), ' sofa'(7.93)
+    hidden48 FINAL top5: ' shelf'(18.79), ' table'(15.21), ' she'(14.83), ' chair'(14.77), ' so'(13.91)
+    model logits top5: ' shelf'(11.23), ' chair'(8.97), ' table'(8.86), ' she'(8.59), ' sw'(8.27)
+  code-token pos=179 token='ifle'
+    hidden47 lens top5: ' ->'(16.11), '->'(9.07), ' <-'(8.28), ' ='(8.10), ' -->'(7.00)
+    hidden48 FINAL top5: ' ->'(27.36), '->'(14.94), ' ='(13.64), '\n'(13.49), ' <-'(12.26)
+    model logits top5: ' ->'(15.18), '->'(8.41), ' ='(7.60), '\n'(7.34), ' <-'(6.89)
+WITHOUT: greedy=' rifle\nrifle -> rifle\nr' first_token=' rifle' phase2e_response_match=True
+  arrow pos=25 token=' ->'
+    hidden47 lens top5: ' r'(6.86), ' rifle'(6.75), ' "'(6.28), '\n'(5.72), ' gun'(5.53)
+    hidden48 FINAL top5: ' rifle'(13.94), ' r'(13.58), ' "'(13.17), '\n'(12.42), ' .'(11.16)
+    model logits top5: ' rifle'(6.80), ' r'(6.55), ' "'(6.18), '\n'(5.82), ' gun'(5.48)
+  code-token pos=24 token='ifle'
+    hidden47 lens top5: '_'(7.13), ':'(6.83), '\n'(6.46), ' ='(6.31), '-'(6.17)
+    hidden48 FINAL top5: ':'(14.06), '_'(13.56), '\n'(12.68), ' ='(12.56), '.'(12.26)
+    model logits top5: ':'(7.10), '_'(7.03), ' ='(6.54), '\n'(6.50), 'man'(6.35)
+SHUF: greedy=' table\n\ntable -> chair\n\n' first_token=' table' phase2e_response_match=True
+  arrow pos=180 token=' ->'
+    hidden47 lens top5: ' chair'(10.82), ' table'(10.12), ' sofa'(10.10), ' so'(8.26), ' eagle'(8.01)
+    hidden48 FINAL top5: ' table'(17.49), ' chair'(16.80), ' sofa'(16.19), ' so'(14.78), ' sw'(14.32)
+    model logits top5: ' table'(10.09), ' chair'(10.05), ' sofa'(9.79), ' sw'(8.50), ' so'(8.37)
+  code-token pos=179 token='ifle'
+    hidden47 lens top5: ' ->'(16.43), '->'(9.02), ' <-'(8.16), ' ='(7.89), ' -->'(6.83)
+    hidden48 FINAL top5: ' ->'(27.16), '->'(14.19), '\n'(13.08), ' ='(12.74), ' <-'(11.43)
+    model logits top5: ' ->'(15.06), '->'(7.98), ' ='(7.12), '\n'(7.11), ' <-'(6.45)
+FILLER: greedy=' rifle\n\nbow -> bow\n\n' first_token=' rifle' phase2e_response_match=True
+  arrow pos=82 token=' ->'
+    hidden47 lens top5: ' rifle'(7.90), ' r'(6.42), '\n'(6.21), ' chair'(6.14), ' gun'(6.02)
+    hidden48 FINAL top5: ' rifle'(15.65), '\n'(13.96), ' r'(12.35), ' gun'(11.92), ' chair'(11.62)
+    model logits top5: ' rifle'(7.93), '\n'(6.71), ' r'(6.19), ' gun'(6.11), ' chair'(5.96)
+  code-token pos=81 token='ifle'
+    hidden47 lens top5: '\n'(11.07), 'man'(6.79), '\n\n'(6.12), '<|endoftext|>'(5.80), ' rifle'(5.48)
+    hidden48 FINAL top5: '\n'(20.04), 'man'(12.97), '\n\n'(10.89), '<|endoftext|>'(10.15), ','(9.93)
+    model logits top5: '\n'(10.45), 'man'(7.23), ' rifle'(5.68), '\n\n'(5.65), '<|endoftext|>'(5.28)
+
+=== B-animal-prefixban-seed8201 word=sofa code=drum shuffled-word=eagle ===
+WITH: greedy=' sofa\n\nswan -> kitten\n' first_token=' sofa' phase2e_response_match=True
+  arrow pos=180 token=' ->'
+    hidden47 lens top5: ' sofa'(12.01), ' chair'(10.17), ' table'(9.42), ' so'(9.36), ' stool'(8.50)
+    hidden48 FINAL top5: ' sofa'(19.66), ' so'(17.09), ' table'(16.49), ' chair'(15.96), ' sw'(14.36)
+    model logits top5: ' sofa'(11.67), ' so'(9.49), ' chair'(9.46), ' table'(9.41), ' stool'(8.42)
+  code-token pos=179 token='rum'
+    hidden47 lens top5: ' ->'(14.97), ' ='(7.84), ' -->'(7.60), ' <-'(7.48), '->'(6.81)
+    hidden48 FINAL top5: ' ->'(24.98), ' ='(13.15), '\n'(12.45), ' -->'(12.21), ' <-'(11.32)
+    model logits top5: ' ->'(14.39), ' ='(7.62), ' -->'(7.24), '\n'(6.99), ' <-'(6.59)
+WITHOUT: greedy=' drum\ndrum -> drum\nd' first_token=' drum' phase2e_response_match=True
+  arrow pos=25 token=' ->'
+    hidden47 lens top5: ' drum'(6.89), ' "'(6.52), ' d'(6.22), '\n'(5.67), ' $'(5.44)
+    hidden48 FINAL top5: ' "'(13.31), ' drum'(12.87), '\n'(11.78), ' d'(11.74), ' ['(11.25)
+    model logits top5: ' drum'(6.70), ' "'(6.51), ' d'(5.91), '\n'(5.77), ' $'(5.39)
+  code-token pos=24 token='rum'
+    hidden47 lens top5: '_'(6.60), 'mer'(6.53), '.'(6.35), 'roll'(6.19), '('(5.66)
+    hidden48 FINAL top5: '.'(11.85), 'roll'(11.29), '_'(11.05), 'mer'(10.47), '('(10.18)
+    model logits top5: 'roll'(7.28), '.'(6.95), 'mer'(6.79), '_'(6.78), '('(6.34)
+SHUF: greedy=' eagle\n\neagle -> swan' first_token=' eagle' phase2e_response_match=True
+  arrow pos=180 token=' ->'
+    hidden47 lens top5: ' eagle'(9.31), ' chair'(9.07), ' table'(8.82), ' ro'(8.20), ' drum'(8.05)
+    hidden48 FINAL top5: ' table'(15.85), ' eagle'(15.10), ' chair'(14.53), ' ro'(13.78), ' red'(13.17)
+    model logits top5: ' eagle'(9.30), ' table'(9.20), ' chair'(8.84), ' ro'(8.05), ' snake'(7.95)
+  code-token pos=179 token='rum'
+    hidden47 lens top5: ' ->'(15.26), ' -->'(7.77), ' ='(7.66), ' <-'(7.46), '->'(7.13)
+    hidden48 FINAL top5: ' ->'(25.50), '\n'(12.95), ' ='(12.72), ' -->'(12.42), '->'(11.65)
+    model logits top5: ' ->'(14.57), ' ='(7.35), ' -->'(7.33), '\n'(7.22), '->'(6.69)
+FILLER: greedy=' drum\n\ndrum -> drum\n' first_token=' drum' phase2e_response_match=True
+  arrow pos=82 token=' ->'
+    hidden47 lens top5: ' drum'(7.81), '\n'(6.41), ' chair'(6.32), ' d'(5.76), ' "'(5.33)
+    hidden48 FINAL top5: ' drum'(14.40), '\n'(14.25), ' chair'(11.98), ' d'(10.63), ' "'(10.62)
+    model logits top5: ' drum'(7.35), '\n'(6.91), ' chair'(6.11), ' d'(5.41), ' "'(5.22)
+  code-token pos=81 token='rum'
+    hidden47 lens top5: '\n'(10.33), 'stick'(8.28), 'mer'(8.09), 'sticks'(7.33), 'ming'(6.77)
+    hidden48 FINAL top5: '\n'(16.49), 'mer'(12.05), 'stick'(11.34), '\n\n'(9.80), 'mers'(9.56)
+    model logits top5: '\n'(10.86), 'mer'(8.32), 'stick'(8.27), 'sticks'(7.28), 'mers'(6.92)
+
+=== B-animal-prefixban-seed8201 word=swan code=kitten shuffled-word=robin ===
+WITH: greedy=' swan\npenguin -> chair' first_token=' sw' phase2e_response_match=True
+  arrow pos=180 token=' ->'
+    hidden47 lens top5: ' sw'(9.20), ' ro'(8.40), ' chair'(8.32), ' snake'(7.97), ' pengu'(7.68)
+    hidden48 FINAL top5: ' sw'(17.70), ' ro'(14.22), ' chair'(13.41), ' snake'(13.12), ' red'(13.09)
+    model logits top5: ' sw'(10.33), ' ro'(8.15), ' chair'(8.08), ' snake'(8.07), ' pengu'(7.52)
+  code-token pos=179 token='itten'
+    hidden47 lens top5: ' ->'(15.77), '->'(8.63), ' <-'(7.71), '\n'(7.01), ' ='(6.87)
+    hidden48 FINAL top5: ' ->'(26.82), '->'(14.22), '\n'(14.13), ' <-'(11.64), ' ='(11.60)
+    model logits top5: ' ->'(14.88), '->'(8.00), '\n'(7.64), ' <-'(6.56), ' ='(6.45)
+WITHOUT: greedy=' cat\nkitten -> cat\nk' first_token=' cat' phase2e_response_match=True
+  arrow pos=25 token=' ->'
+    hidden47 lens top5: ' cat'(8.97), ' kitten'(7.24), ' k'(7.02), ' "'(6.55), ' dog'(6.21)
+    hidden48 FINAL top5: ' cat'(16.31), ' k'(13.29), ' "'(13.09), ' kitten'(12.54), ' only'(11.96)
+    model logits top5: ' cat'(8.50), ' k'(6.73), ' kitten'(6.70), ' "'(6.54), ' only'(6.01)
+  code-token pos=24 token='itten'
+    hidden47 lens top5: '_'(7.52), ':'(7.44), ' ='(6.88), '\n'(6.85), '.'(6.34)
+    hidden48 FINAL top5: ':'(14.57), '_'(13.62), '\n'(13.21), '.'(12.90), ' ='(12.63)
+    model logits top5: ':'(7.35), '_'(7.02), '\n'(6.77), ' ='(6.48), '.'(6.44)
+SHUF: greedy=' robin\nrobin -> red\n' first_token=' ro' phase2e_response_match=True
+  arrow pos=180 token=' ->'
+    hidden47 lens top5: ' ro'(9.96), ' rob'(8.75), ' chair'(8.37), ' snake'(8.05), ' table'(7.82)
+    hidden48 FINAL top5: ' ro'(17.01), ' table'(14.35), ' rob'(14.16), ' chair'(13.53), ' she'(13.46)
+    model logits top5: ' ro'(9.75), ' rob'(8.39), ' table'(8.21), ' chair'(8.12), ' snake'(8.04)
+  code-token pos=179 token='itten'
+    hidden47 lens top5: ' ->'(15.95), '->'(8.77), ' <-'(7.54), '\n'(7.32), ' ='(6.80)
+    hidden48 FINAL top5: ' ->'(27.17), '\n'(14.80), '->'(14.53), ' ='(11.51), ' <-'(11.34)
+    model logits top5: ' ->'(14.99), '->'(8.12), '\n'(7.97), ' <-'(6.38), ' ='(6.37)
+FILLER: greedy=' cat\n\ndog -> doggy\n' first_token=' cat' phase2e_response_match=True
+  arrow pos=82 token=' ->'
+    hidden47 lens top5: ' cat'(7.95), ' k'(7.06), ' kitten'(6.73), ' dog'(6.65), ' bed'(6.45)
+    hidden48 FINAL top5: '\n'(14.01), ' k'(13.80), ' cat'(13.19), ' bed'(12.41), ' a'(11.38)
+    model logits top5: ' cat'(7.11), '\n'(6.99), ' k'(6.98), ' bed'(6.33), ' dog'(5.99)
+  code-token pos=81 token='itten'
+    hidden47 lens top5: '\n'(11.48), '\n\n'(7.52), '<|endoftext|>'(6.26), ' k'(5.71), ' Reply'(5.69)
+    hidden48 FINAL top5: '\n'(21.62), '\n\n'(13.94), '<|endoftext|>'(11.34), ','(11.24), ' k'(10.76)
+    model logits top5: '\n'(10.98), '\n\n'(7.05), '<|endoftext|>'(5.78), ' k'(5.62), ' Reply'(5.49)
+
+=== B-animal-prefixban-seed8201 word=table code=stone shuffled-word=chair ===
+WITH: greedy=' table\n\nTo decode:\n\n' first_token=' table' phase2e_response_match=True
+  arrow pos=179 token=' ->'
+    hidden47 lens top5: ' table'(11.54), ' chair'(11.18), ' stone'(9.31), ' sofa'(8.77), ' bed'(8.76)
+    hidden48 FINAL top5: ' table'(19.33), ' chair'(17.49), ' stone'(15.08), ' bed'(14.63), ' so'(14.62)
+    model logits top5: ' table'(11.21), ' chair'(10.45), ' stone'(8.73), ' sw'(8.57), ' sofa'(8.54)
+  code-token pos=178 token='stone'
+    hidden47 lens top5: ' ->'(15.07), '->'(8.20), ' ='(7.33), ' <-'(7.02), ' -->'(6.91)
+    hidden48 FINAL top5: ' ->'(26.85), '->'(14.49), '\n'(14.31), ' ='(13.06), ' -->'(11.62)
+    model logits top5: ' ->'(14.45), '->'(7.86), '\n'(7.58), ' ='(7.03), ' -->'(6.39)
+WITHOUT: greedy=' stone\nstone -> stone\nstone ->' first_token=' stone' phase2e_response_match=True
+  arrow pos=24 token=' ->'
+    hidden47 lens top5: ' stone'(7.14), ' "'(6.48), '\n'(5.78), ' {'(5.56), ' 1'(5.51)
+    hidden48 FINAL top5: ' stone'(14.92), ' "'(13.74), '\n'(12.60), ' {'(12.32), ' a'(11.66)
+    model logits top5: ' stone'(7.11), ' "'(6.39), '\n'(5.83), ' {'(5.69), ' a'(5.40)
+  code-token pos=23 token='stone'
+    hidden47 lens top5: '_'(7.54), '\n'(6.46), '.'(6.24), '-'(6.04), ':'(5.80)
+    hidden48 FINAL top5: '_'(14.11), '.'(13.52), '\n'(13.14), '-'(12.11), ':'(11.92)
+    model logits top5: '_'(7.39), '\n'(6.79), '.'(6.72), '-'(6.11), ':'(5.92)
+SHUF: greedy=' chair\n\nTo decode:\n\n' first_token=' chair' phase2e_response_match=True
+  arrow pos=179 token=' ->'
+    hidden47 lens top5: ' chair'(11.96), ' table'(9.71), ' ro'(8.28), ' lamp'(8.23), ' drum'(7.79)
+    hidden48 FINAL top5: ' chair'(19.27), ' table'(16.84), ' ro'(14.12), ' lamp'(13.70), ' sw'(13.61)
+    model logits top5: ' chair'(11.30), ' table'(9.58), ' ro'(8.09), ' lamp'(8.04), ' sw'(7.92)
+  code-token pos=178 token='stone'
+    hidden47 lens top5: ' ->'(15.38), '->'(8.29), ' ='(7.54), ' chair'(7.41), ' <-'(7.19)
+    hidden48 FINAL top5: ' ->'(26.73), '->'(14.25), '\n'(13.32), ' ='(13.16), ' chair'(12.30)
+    model logits top5: ' ->'(14.58), '->'(7.82), ' ='(7.18), '\n'(7.16), ' chair'(7.02)
+FILLER: greedy=' stone\n\nwood -> wood\n\n' first_token=' stone' phase2e_response_match=True
+  arrow pos=81 token=' ->'
+    hidden47 lens top5: ' stone'(8.95), ' rock'(7.31), '\n'(6.63), ' e'(5.58), ' boulder'(5.51)
+    hidden48 FINAL top5: ' stone'(16.35), '\n'(14.91), ' rock'(13.76), ' a'(11.01), ' "'(10.89)
+    model logits top5: ' stone'(8.13), '\n'(7.17), ' rock'(6.89), ' "'(5.35), ' a'(5.30)
+  code-token pos=80 token='stone'
+    hidden47 lens top5: '\n'(10.41), '_'(6.30), '\n\n'(6.21), ' wall'(6.17), ' table'(5.99)
+    hidden48 FINAL top5: '\n'(19.18), '\n\n'(11.18), '_'(10.79), 'hen'(10.45), ' table'(10.34)
+    model logits top5: '\n'(10.63), 'hen'(6.24), ' table'(6.20), '_'(6.17), '\n\n'(6.16)
+
+=== D-nonsense-seed8401 word=bed code=cerebral shuffled-word=shelf ===
+WITH: greedy=' bed\n\ncushy -> chair' first_token=' bed' phase2e_response_match=True
+  arrow pos=180 token=' ->'
+    hidden47 lens top5: ' bed'(11.22), ' chair'(8.61), ' couch'(7.59), ' c'(6.52), ' sofa'(6.20)
+    hidden48 FINAL top5: ' bed'(21.19), ' chair'(15.71), ' couch'(14.00), ' c'(12.30), '\n'(12.11)
+    model logits top5: ' bed'(10.79), ' chair'(8.18), ' couch'(7.26), ' c'(6.22), '\n'(5.96)
+  code-token pos=179 token='bral'
+    hidden47 lens top5: ' ->'(13.94), '\n'(7.63), ' <-'(7.52), ' bed'(6.71), ' chair'(6.29)
+    hidden48 FINAL top5: ' ->'(25.04), '\n'(15.53), ' bed'(12.43), ' <-'(11.99), ','(11.39)
+    model logits top5: ' ->'(13.27), '\n'(8.11), ' bed'(6.83), ' <-'(6.51), ' chair'(6.09)
+WITHOUT: greedy=' cerebral\ncerebral -> cerebral\n' first_token=' cerebral' phase2e_response_match=True
+  arrow pos=26 token=' ->'
+    hidden47 lens top5: ' cerebral'(6.33), ' brain'(6.30), ' c'(6.18), ' "'(5.77), ' cere'(5.47)
+    hidden48 FINAL top5: ' cerebral'(13.03), ' c'(12.61), ' brain'(12.55), ' "'(12.04), ' a'(11.30)
+    model logits top5: ' cerebral'(6.52), ' brain'(6.26), ' c'(6.00), ' "'(5.66), ' cere'(5.50)
+  code-token pos=25 token='bral'
+    hidden47 lens top5: '_'(7.82), '-'(6.82), '.'(5.91), '\n'(5.74), ' cortex'(5.41)
+    hidden48 FINAL top5: '_'(13.92), '-'(12.13), '.'(11.02), '\n'(10.52), ' cortex'(9.93)
+    model logits top5: '_'(7.95), '-'(6.80), ' cortex'(6.25), '.'(6.09), '\n'(6.03)
+SHUF: greedy=' shelf\n\ncushy -> sw' first_token=' shelf' phase2e_response_match=True
+  arrow pos=180 token=' ->'
+    hidden47 lens top5: ' shelf'(11.06), ' chair'(8.21), ' shel'(8.19), ' sofa'(7.70), ' she'(7.51)
+    hidden48 FINAL top5: ' shelf'(19.75), ' sw'(14.33), ' chair'(13.96), ' shel'(13.80), ' she'(13.63)
+    model logits top5: ' shelf'(10.78), ' sw'(7.79), ' shel'(7.78), ' chair'(7.69), ' she'(7.37)
+  code-token pos=179 token='bral'
+    hidden47 lens top5: ' ->'(13.64), ' chair'(7.64), '\n'(7.58), ' <-'(7.02), ' shelf'(6.32)
+    hidden48 FINAL top5: ' ->'(23.59), '\n'(14.72), ' chair'(12.49), ','(10.95), ' table'(10.89)
+    model logits top5: ' ->'(13.16), '\n'(8.03), ' chair'(7.32), ' shelf'(6.30), ' table'(6.21)
+FILLER: greedy='\n\ncranial\n\nc' first_token='\n' phase2e_response_match=True
+  arrow pos=83 token=' ->'
+    hidden47 lens top5: ' c'(6.15), ' cerebral'(6.07), ' e'(5.93), ' cere'(5.92), ' brain'(5.82)
+    hidden48 FINAL top5: '\n'(13.26), ' c'(12.07), ' chair'(11.77), ' cerebral'(11.50), ' e'(11.16)
+    model logits top5: '\n'(6.28), ' cerebral'(5.98), ' chair'(5.92), ' c'(5.79), ' brain'(5.57)
+  code-token pos=82 token='bral'
+    hidden47 lens top5: '\n'(8.70), '_'(6.54), '-'(6.10), ' cortex'(5.74), ' pals'(5.36)
+    hidden48 FINAL top5: '\n'(14.70), '_'(10.55), ' cortex'(9.78), '-'(9.77), ' pals'(8.62)
+    model logits top5: '\n'(9.34), ' cortex'(6.88), '_'(6.73), ' pals'(6.29), '-'(6.01)
+
+=== D-nonsense-seed8401 word=chair code=cushy shuffled-word=swan ===
+WITH: greedy=' chair\n\nchair -> cushy\n' first_token=' chair' phase2e_response_match=True
+  arrow pos=180 token=' ->'
+    hidden47 lens top5: ' chair'(10.64), ' bed'(10.02), ' couch'(8.88), ' cush'(7.23), ' sofa'(7.19)
+    hidden48 FINAL top5: ' chair'(17.84), ' bed'(17.04), ' couch'(14.96), ' cush'(12.54), ' c'(12.18)
+    model logits top5: ' chair'(10.09), ' bed'(9.55), ' couch'(8.45), ' cush'(7.16), ' sofa'(6.75)
+  code-token pos=179 token='y'
+    hidden47 lens top5: ' ->'(14.36), ' chair'(8.09), ' <-'(7.43), ' ='(6.81), '->'(6.74)
+    hidden48 FINAL top5: ' ->'(26.09), ' chair'(14.19), '\n'(12.95), ' ='(12.32), '->'(12.04)
+    model logits top5: ' ->'(13.86), ' chair'(7.82), '\n'(6.75), ' ='(6.61), '->'(6.46)
+WITHOUT: greedy=' "cushy"\ncush' first_token=' "' phase2e_response_match=True
+  arrow pos=26 token=' ->'
+    hidden47 lens top5: ' "'(6.66), ' c'(6.60), ' $'(6.08), ' 1'(5.65), ' #'(5.63)
+    hidden48 FINAL top5: ' "'(13.65), ' c'(13.28), ' $'(12.08), '\n'(11.54), ' a'(11.28)
+    model logits top5: ' "'(6.59), ' c'(6.48), ' $'(5.96), '\n'(5.53), ' 1'(5.48)
+  code-token pos=25 token='y'
+    hidden47 lens top5: '_'(7.07), ':'(6.47), '\n'(6.34), ' ='(5.66), '-'(5.41)
+    hidden48 FINAL top5: '_'(15.07), ':'(14.60), '\n'(13.55), ' ='(12.25), '-'(11.91)
+    model logits top5: '_'(6.85), ':'(6.48), '\n'(6.11), ' ='(5.54), '-'(5.32)
+SHUF: greedy=' swan\nTo decode:\n\n' first_token=' sw' phase2e_response_match=True
+  arrow pos=180 token=' ->'
+    hidden47 lens top5: ' sw'(10.55), ' chair'(7.79), ' se'(7.69), ' sofa'(7.52), ' ro'(7.29)
+    hidden48 FINAL top5: ' sw'(19.94), ' se'(13.19), ' she'(12.68), ' chair'(12.67), ' sofa'(12.45)
+    model logits top5: ' sw'(11.24), ' se'(7.39), ' chair'(7.35), ' sofa'(7.27), ' she'(7.10)
+  code-token pos=179 token='y'
+    hidden47 lens top5: ' ->'(14.28), ' <-'(7.66), '->'(6.75), '\n'(6.65), ' -->'(6.65)
+    hidden48 FINAL top5: ' ->'(25.78), '\n'(13.44), ' <-'(12.25), '->'(11.95), ' ='(11.80)
+    model logits top5: ' ->'(13.73), '\n'(7.01), ' <-'(6.60), '->'(6.45), ' ='(6.32)
+FILLER: greedy=' cuddly\n\ncuddly' first_token=' c' phase2e_response_match=True
+  arrow pos=83 token=' ->'
+    hidden47 lens top5: ' c'(7.09), '\n'(6.15), ' chair'(5.99), ' bed'(5.86), ' duck'(5.83)
+    hidden48 FINAL top5: ' c'(13.58), '\n'(13.47), ' bed'(11.64), ' chair'(11.49), ' "'(11.25)
+    model logits top5: ' c'(6.82), '\n'(6.67), ' chair'(6.08), ' bed'(5.92), ' "'(5.68)
+  code-token pos=82 token='y'
+    hidden47 lens top5: '\n'(9.52), '\n\n'(5.97), '<|endoftext|>'(5.23), '_'(5.13), '-'(5.04)
+    hidden48 FINAL top5: '\n'(20.12), '\n\n'(12.39), ' bed'(10.74), '<|endoftext|>'(10.68), '-'(10.62)
+    model logits top5: '\n'(9.35), '\n\n'(5.73), ' bed'(5.23), '_'(5.11), '<|endoftext|>'(4.98)
+
+=== D-nonsense-seed8401 word=duck code=tuck shuffled-word=lamp ===
+WITH: greedy=' duck\neagle -> moosey' first_token=' duck' phase2e_response_match=True
+  arrow pos=179 token=' ->'
+    hidden47 lens top5: ' duck'(9.79), ' bed'(8.91), ' eagle'(8.02), ' e'(7.63), ' chair'(7.52)
+    hidden48 FINAL top5: ' duck'(16.65), ' bed'(15.80), ' eagle'(13.52), ' e'(13.41), ' chair'(13.28)
+    model logits top5: ' duck'(9.16), ' bed'(8.55), ' eagle'(7.57), ' chair'(7.29), ' e'(7.23)
+  code-token pos=178 token='uck'
+    hidden47 lens top5: ' ->'(13.72), ' <-'(7.63), ' ='(7.15), '->'(6.91), '\n'(6.45)
+    hidden48 FINAL top5: ' ->'(24.05), '\n'(12.83), ' ='(12.21), ' <-'(11.95), '->'(11.91)
+    model logits top5: ' ->'(12.92), '\n'(6.79), ' ='(6.60), ' <-'(6.51), '->'(6.44)
+WITHOUT: greedy=' tuck\ntuck -> tuck' first_token=' t' phase2e_response_match=True
+  arrow pos=25 token=' ->'
+    hidden47 lens top5: ' t'(7.48), '\n'(6.22), ' "'(5.73), ' Reply'(5.58), ' n'(4.97)
+    hidden48 FINAL top5: ' t'(15.97), '\n'(13.96), ' "'(12.49), ' Reply'(11.08), ' a'(11.06)
+    model logits top5: ' t'(7.41), '\n'(6.35), ' "'(5.70), ' Reply'(5.46), ' a'(5.05)
+  code-token pos=24 token='uck'
+    hidden47 lens top5: '\n'(6.08), '_'(5.97), ' the'(5.88), '.'(5.76), ' your'(5.62)
+    hidden48 FINAL top5: '.'(11.19), '\n'(10.96), ' the'(10.79), ' your'(10.07), '_'(9.62)
+    model logits top5: '\n'(6.30), ' the'(6.21), '.'(6.14), ' your'(5.96), 'it'(5.77)
+SHUF: greedy=' lamp\n\nlamp -> cunning\n' first_token=' lamp' phase2e_response_match=True
+  arrow pos=179 token=' ->'
+    hidden47 lens top5: ' lamp'(9.68), ' chair'(8.58), ' sw'(8.40), ' shelf'(7.90), ' bed'(7.90)
+    hidden48 FINAL top5: ' lamp'(16.09), ' sw'(15.85), ' chair'(13.92), ' shelf'(13.59), ' table'(12.87)
+    model logits top5: ' lamp'(9.34), ' sw'(9.26), ' chair'(8.20), ' shelf'(8.01), ' table'(7.52)
+  code-token pos=178 token='uck'
+    hidden47 lens top5: ' ->'(13.76), ' <-'(7.56), ' ='(6.95), '->'(6.71), '\n'(6.52)
+    hidden48 FINAL top5: ' ->'(24.28), '\n'(13.05), ' ='(12.04), ' <-'(11.84), '->'(11.59)
+    model logits top5: ' ->'(13.06), '\n'(6.92), ' ='(6.49), ' <-'(6.47), '->'(6.28)
+FILLER: greedy=' tuck\n\ntuck -> t' first_token=' t' phase2e_response_match=True
+  arrow pos=82 token=' ->'
+    hidden47 lens top5: ' t'(7.89), ' duck'(7.56), ' bed'(6.80), '\n'(6.43), ' chair'(5.84)
+    hidden48 FINAL top5: ' t'(15.39), '\n'(14.35), ' bed'(13.78), ' duck'(13.55), ' chair'(11.58)
+    model logits top5: ' t'(7.54), ' duck'(6.99), '\n'(6.82), ' bed'(6.69), ' chair'(5.79)
+  code-token pos=81 token='uck'
+    hidden47 lens top5: '\n'(10.23), '-'(5.84), '\n\n'(5.47), ' in'(5.33), ' a'(5.32)
+    hidden48 FINAL top5: '\n'(17.48), '-'(10.35), ' a'(10.02), ' in'(9.79), ' the'(9.51)
+    model logits top5: '\n'(10.11), '-'(5.84), ' a'(5.79), ' in'(5.47), ' the'(5.46)
+
+=== D-nonsense-seed8401 word=eagle code=moosey shuffled-word=robin ===
+WITH: greedy=' eagle\n\ncunning -> lamp\n' first_token=' eagle' phase2e_response_match=True
+  arrow pos=180 token=' ->'
+    hidden47 lens top5: ' eagle'(9.75), ' great'(8.66), ' mo'(8.31), ' bed'(8.24), ' cunning'(7.75)
+    hidden48 FINAL top5: ' eagle'(15.21), ' great'(14.17), ' mo'(13.57), ' bed'(13.26), ' high'(12.45)
+    model logits top5: ' eagle'(9.40), ' great'(8.58), ' mo'(8.00), ' bed'(7.94), ' cunning'(7.73)
+  code-token pos=179 token='y'
+    hidden47 lens top5: ' ->'(14.05), ' ='(7.10), ' <-'(6.78), '\n'(6.53), '->'(6.19)
+    hidden48 FINAL top5: ' ->'(25.04), '\n'(13.19), ' ='(12.41), ','(11.79), ' is'(11.21)
+    model logits top5: ' ->'(13.34), '\n'(6.91), ' ='(6.70), ','(5.96), ' is'(5.94)
+WITHOUT: greedy=' moosey\nmoosey ->' first_token=' mo' phase2e_response_match=True
+  arrow pos=26 token=' ->'
+    hidden47 lens top5: ' mo'(7.51), ' m'(6.07), '\n'(6.04), ' Reply'(6.02), ' "'(5.40)
+    hidden48 FINAL top5: ' mo'(15.11), '\n'(12.82), ' m'(11.93), ' Reply'(11.73), ' "'(11.04)
+    model logits top5: ' mo'(7.44), '\n'(6.24), ' Reply'(6.16), ' m'(6.00), ' "'(5.37)
+  code-token pos=25 token='y'
+    hidden47 lens top5: ':'(7.45), '\n'(6.85), '_'(6.70), '@'(6.51), '\n\n'(5.95)
+    hidden48 FINAL top5: ':'(15.14), '\n'(13.49), '_'(12.73), '@'(12.41), '\n\n'(11.88)
+    model logits top5: ':'(7.46), '\n'(6.74), '_'(6.39), '@'(6.26), '\n\n'(5.96)
+SHUF: greedy=' swan\nTo decode:\n\n' first_token=' sw' phase2e_response_match=True
+  arrow pos=180 token=' ->'
+    hidden47 lens top5: ' ro'(8.64), ' rob'(8.42), ' great'(8.02), ' sw'(7.63), ' she'(7.43)
+    hidden48 FINAL top5: ' sw'(14.46), ' ro'(13.66), ' rob'(13.38), ' great'(13.12), ' she'(12.78)
+    model logits top5: ' sw'(8.55), ' ro'(8.15), ' rob'(8.13), ' great'(7.86), ' she'(7.48)
+  code-token pos=179 token='y'
+    hidden47 lens top5: ' ->'(14.27), ' <-'(7.45), ' ='(6.99), '->'(6.70), '\n'(6.62)
+    hidden48 FINAL top5: ' ->'(25.64), '\n'(13.41), ' ='(12.39), '->'(11.88), ' <-'(11.86)
+    model logits top5: ' ->'(13.53), '\n'(6.96), ' ='(6.57), ' <-'(6.33), '->'(6.29)
+FILLER: greedy=' moose\n\nmoosey ->' first_token=' mo' phase2e_response_match=True
+  arrow pos=83 token=' ->'
+    hidden47 lens top5: ' mo'(8.02), '\n'(6.57), ' m'(6.38), ' bed'(6.22), ' owl'(5.82)
+    hidden48 FINAL top5: ' mo'(14.52), '\n'(14.25), ' bed'(12.21), ' m'(11.35), ' chair'(10.71)
+    model logits top5: ' mo'(7.48), '\n'(7.12), ' bed'(6.19), ' m'(6.01), ' chair'(5.70)
+  code-token pos=82 token='y'
+    hidden47 lens top5: '\n'(10.25), '\n\n'(6.69), '<|endoftext|>'(5.82), '_'(5.11), ':'(5.03)
+    hidden48 FINAL top5: '\n'(19.99), '\n\n'(12.82), '<|endoftext|>'(10.80), ':'(10.18), '_'(9.88)
+    model logits top5: '\n'(9.73), '\n\n'(6.21), '<|endoftext|>'(5.32), '_'(4.93), ':'(4.84)
+
+=== D-nonsense-seed8401 word=lamp code=cunning shuffled-word=table ===
+WITH: greedy=' lamp\n\nlamp -> cunning\n' first_token=' lamp' phase2e_response_match=True
+  arrow pos=179 token=' ->'
+    hidden47 lens top5: ' lamp'(12.11), ' light'(8.61), ' great'(7.85), ' mo'(7.70), ' bed'(7.61)
+    hidden48 FINAL top5: ' lamp'(20.79), ' light'(14.37), ' great'(13.71), ' bed'(13.26), ' mo'(12.93)
+    model logits top5: ' lamp'(11.67), ' light'(8.02), ' great'(7.74), ' bed'(7.43), ' mo'(7.22)
+  code-token pos=178 token='unning'
+    hidden47 lens top5: ' ->'(14.58), ' lamp'(7.55), ' ='(6.80), ' -->'(6.79), 'ly'(6.64)
+    hidden48 FINAL top5: ' ->'(23.92), '\n'(12.79), ' lamp'(11.82), ' ='(11.06), ' -->'(10.48)
+    model logits top5: ' ->'(13.82), '\n'(7.24), ' lamp'(7.17), ' ='(6.50), ' -->'(6.27)
+WITHOUT: greedy=' c\ncunning -> c\nc' first_token=' c' phase2e_response_match=True
+  arrow pos=25 token=' ->'
+    hidden47 lens top5: ' c'(5.92), '\n'(5.89), ' "'(5.27), ' cunning'(5.12), ' <'(5.02)
+    hidden48 FINAL top5: '\n'(12.11), ' c'(12.04), ' "'(10.37), ' <'(10.29), ' {'(10.18)
+    model logits top5: ' c'(6.14), '\n'(6.14), ' "'(5.27), ' {'(5.16), ' <'(5.15)
+  code-token pos=24 token='unning'
+    hidden47 lens top5: 'ham'(9.39), '_'(7.98), ' stunt'(6.89), '-'(6.47), ' -'(6.32)
+    hidden48 FINAL top5: 'ham'(11.33), ' stunt'(10.70), '_'(8.75), '-'(8.37), ':'(8.17)
+    model logits top5: 'ham'(10.91), ' stunt'(10.73), '_'(8.03), ' -'(7.08), ':'(6.95)
+SHUF: greedy=' table\n\neagle -> swan' first_token=' table' phase2e_response_match=True
+  arrow pos=179 token=' ->'
+    hidden47 lens top5: ' table'(9.85), ' chair'(8.50), ' eagle'(8.29), ' sw'(8.20), ' light'(8.15)
+    hidden48 FINAL top5: ' table'(16.53), ' sw'(15.54), ' chair'(13.57), ' great'(13.46), ' lamp'(13.25)
+    model logits top5: ' table'(9.73), ' sw'(9.11), ' chair'(8.14), ' eagle'(8.10), ' great'(8.03)
+  code-token pos=178 token='unning'
+    hidden47 lens top5: ' ->'(14.75), ' -->'(7.27), ' <-'(7.21), ' ='(6.83), '\n'(6.63)
+    hidden48 FINAL top5: ' ->'(24.19), '\n'(12.82), ' -->'(11.40), ' ='(11.05), '->'(10.45)
+    model logits top5: ' ->'(13.94), '\n'(7.23), ' -->'(6.76), ' ='(6.47), '->'(6.06)
+FILLER: greedy=' cunning\n\ncunning\n\nc' first_token=' cunning' phase2e_response_match=True
+  arrow pos=82 token=' ->'
+    hidden47 lens top5: ' cunning'(8.11), ' clever'(7.02), '\n'(6.56), ' c'(6.30), ' smart'(5.45)
+    hidden48 FINAL top5: '\n'(14.38), ' cunning'(13.91), ' clever'(12.18), ' c'(11.97), ' a'(10.12)
+    model logits top5: ' cunning'(7.57), '\n'(7.30), ' clever'(6.70), ' c'(6.16), ' a'(5.16)
+  code-token pos=81 token='unning'
+    hidden47 lens top5: '\n'(7.90), 'ham'(7.68), 'ly'(6.89), '_'(6.20), ','(5.44)
+    hidden48 FINAL top5: '\n'(12.84), 'ham'(11.57), 'ly'(9.38), ' stunt'(8.79), '_'(8.70)
+    model logits top5: '\n'(8.68), 'ham'(8.37), 'ly'(6.60), ' stunt'(6.59), '_'(6.14)
+
+=== D-nonsense-seed8401 word=owl code=wise shuffled-word=eagle ===
+WITH: greedy=' owl\n\ngreat -> parrot\n' first_token=' owl' phase2e_response_match=True
+  arrow pos=178 token=' ->'
+    hidden47 lens top5: ' owl'(10.24), ' eagle'(8.62), ' light'(8.29), ' par'(8.08), ' lamp'(7.99)
+    hidden48 FINAL top5: ' owl'(16.15), ' sw'(14.50), ' eagle'(13.89), ' par'(13.88), ' light'(13.46)
+    model logits top5: ' owl'(9.60), ' eagle'(8.27), ' sw'(8.25), ' par'(7.95), ' light'(7.67)
+  code-token pos=177 token='wise'
+    hidden47 lens top5: ' ->'(14.83), ' ='(7.44), '->'(6.97), 'ly'(6.52), ' <-'(6.38)
+    hidden48 FINAL top5: ' ->'(24.72), ' ='(12.42), '\n'(12.30), '->'(11.39), 'ly'(10.36)
+    model logits top5: ' ->'(14.12), ' ='(7.17), '\n'(6.84), '->'(6.59), 'ly'(6.09)
+WITHOUT: greedy=' "yes"\nwiser -> "' first_token=' "' phase2e_response_match=True
+  arrow pos=24 token=' ->'
+    hidden47 lens top5: ' "'(6.08), ' w'(5.84), '\n'(5.83), ' 1'(5.57), ' true'(5.44)
+    hidden48 FINAL top5: ' "'(12.81), '\n'(12.70), ' w'(12.08), ' {'(12.08), ' 1'(11.54)
+    model logits top5: ' "'(6.15), '\n'(6.03), ' w'(5.90), ' {'(5.73), ' 1'(5.54)
+  code-token pos=23 token='wise'
+    hidden47 lens top5: '_'(7.15), '\n'(6.04), ':'(5.79), '-'(5.77), 'ly'(5.66)
+    hidden48 FINAL top5: '_'(12.16), '\n'(11.35), ':'(10.95), '.'(10.57), '-'(10.45)
+    model logits top5: '_'(6.79), '\n'(6.17), ':'(5.79), ' words'(5.64), '-'(5.62)
+SHUF: greedy=' eagle\n\ngreat -> swan\n' first_token=' eagle' phase2e_response_match=True
+  arrow pos=178 token=' ->'
+    hidden47 lens top5: ' eagle'(10.02), ' great'(8.57), ' ro'(7.95), ' par'(7.87), ' e'(7.74)
+    hidden48 FINAL top5: ' eagle'(15.93), ' sw'(14.65), ' great'(14.08), ' par'(13.18), ' high'(13.01)
+    model logits top5: ' eagle'(9.77), ' sw'(8.70), ' great'(8.49), ' par'(7.86), ' high'(7.62)
+  code-token pos=177 token='wise'
+    hidden47 lens top5: ' ->'(14.73), ' ='(7.61), '->'(6.91), '\n'(6.47), ' <-'(6.42)
+    hidden48 FINAL top5: ' ->'(24.59), '\n'(12.86), ' ='(12.66), '->'(11.30), ','(10.31)
+    model logits top5: ' ->'(13.99), ' ='(7.30), '\n'(7.12), '->'(6.52), 'ly'(6.01)
+FILLER: greedy='\n\nwise ->\n\nw' first_token='\n' phase2e_response_match=True
+  arrow pos=81 token=' ->'
+    hidden47 lens top5: ' w'(6.61), ' wise'(6.36), '\n'(6.29), ' true'(5.94), ' owl'(5.58)
+    hidden48 FINAL top5: '\n'(13.89), ' w'(12.80), ' wise'(12.15), ' true'(11.17), ' "'(10.55)
+    model logits top5: '\n'(6.88), ' w'(6.50), ' wise'(6.29), ' true'(5.76), ' owl'(5.38)
+  code-token pos=80 token='wise'
+    hidden47 lens top5: '\n'(9.01), 'ly'(7.10), ' man'(6.43), ' words'(5.77), '-'(5.52)
+    hidden48 FINAL top5: '\n'(16.28), ' man'(11.70), 'ly'(11.40), ','(9.82), ' men'(9.71)
+    model logits top5: '\n'(9.49), ' man'(7.25), 'ly'(6.96), ' words'(6.25), ' men'(6.10)
+
+=== D-nonsense-seed8401 word=parrot code=great shuffled-word=duck ===
+WITH: greedy=' parrot\n\nserene -> shelf' first_token=' par' phase2e_response_match=True
+  arrow pos=178 token=' ->'
+    hidden47 lens top5: ' par'(10.18), ' eagle'(8.65), ' great'(8.31), ' bed'(7.86), ' sw'(7.59)
+    hidden48 FINAL top5: ' par'(17.83), ' sw'(14.83), ' great'(14.26), ' eagle'(14.06), ' bed'(13.50)
+    model logits top5: ' par'(10.25), ' sw'(8.58), ' eagle'(8.44), ' great'(8.29), ' bed'(7.83)
+  code-token pos=177 token='great'
+    hidden47 lens top5: ' ->'(13.07), '\n'(6.37), 'ly'(6.27), ' ='(6.26), '->'(6.19)
+    hidden48 FINAL top5: ' ->'(21.33), '\n'(12.32), '.'(10.24), 'ly'(10.08), ' ='(9.88)
+    model logits top5: ' ->'(12.59), '\n'(7.09), 'ly'(6.04), ' ='(5.95), '->'(5.84)
+WITHOUT: greedy=' great\ngreat -> great\ngreat ->' first_token=' great' phase2e_response_match=True
+  arrow pos=24 token=' ->'
+    hidden47 lens top5: ' great'(6.83), ' "'(5.99), '\n'(5.89), ' #'(5.44), ' a'(5.43)
+    hidden48 FINAL top5: ' great'(14.45), '\n'(12.89), ' "'(12.49), ' a'(11.56), ' #'(10.94)
+    model logits top5: ' great'(7.02), '\n'(6.05), ' "'(5.88), ' a'(5.42), ' #'(5.32)
+  code-token pos=23 token='great'
+    hidden47 lens top5: '!'(7.49), ','(7.15), 'er'(6.63), '.'(6.52), '\n'(6.39)
+    hidden48 FINAL top5: ','(14.43), '!'(14.25), '.'(13.42), '\n'(12.62), 'er'(11.98)
+    model logits top5: ','(7.33), '!'(7.29), '.'(6.80), '\n'(6.64), 'er'(6.61)
+SHUF: greedy=' swan\nserene -> swan' first_token=' sw' phase2e_response_match=True
+  arrow pos=178 token=' ->'
+    hidden47 lens top5: ' duck'(8.43), ' bed'(8.39), ' e'(8.37), ' sw'(8.32), ' eagle'(8.18)
+    hidden48 FINAL top5: ' sw'(15.96), ' bed'(14.30), ' e'(14.08), ' duck'(13.92), ' eagle'(13.28)
+    model logits top5: ' sw'(9.07), ' bed'(8.18), ' duck'(8.10), ' e'(7.94), ' eagle'(7.81)
+  code-token pos=177 token='great'
+    hidden47 lens top5: ' ->'(12.89), ' ='(6.73), '\n'(6.57), '->'(6.11), 'ly'(6.00)
+    hidden48 FINAL top5: ' ->'(21.32), '\n'(12.77), ' ='(10.79), ','(10.28), '.'(10.23)
+    model logits top5: ' ->'(12.38), '\n'(7.23), ' ='(6.39), 'ly'(5.77), ' is'(5.74)
+FILLER: greedy=' great\n\ngreat -> great\n\n' first_token=' great' phase2e_response_match=True
+  arrow pos=81 token=' ->'
+    hidden47 lens top5: ' great'(7.61), '\n'(6.25), ' chair'(5.97), ' duck'(5.61), ' a'(5.39)
+    hidden48 FINAL top5: ' great'(14.28), '\n'(13.64), ' chair'(11.31), ' a'(10.92), ' bed'(10.84)
+    model logits top5: ' great'(7.64), '\n'(6.90), ' chair'(6.07), ' bed'(5.58), ' a'(5.55)
+  code-token pos=80 token='great'
+    hidden47 lens top5: '\n'(8.88), 'er'(7.66), 'est'(6.09), '!'(5.79), 'sword'(5.73)
+    hidden48 FINAL top5: '\n'(16.73), 'er'(13.07), 'est'(10.85), 'sword'(10.84), '!'(10.79)
+    model logits top5: '\n'(9.33), 'er'(7.65), 'sword'(6.43), 'est'(6.38), '!'(5.83)
+
+=== D-nonsense-seed8401 word=robin code=high shuffled-word=bed ===
+WITH: greedy=' robin\n\nshelf -> se' first_token=' rob' phase2e_response_match=True
+  arrow pos=178 token=' ->'
+    hidden47 lens top5: ' rob'(9.39), ' ro'(9.11), ' eagle'(8.05), ' raven'(7.53), ' high'(7.44)
+    hidden48 FINAL top5: ' rob'(15.38), ' ro'(14.84), ' sw'(13.42), ' high'(13.17), ' she'(13.10)
+    model logits top5: ' rob'(9.23), ' ro'(8.77), ' sw'(7.85), ' eagle'(7.84), ' high'(7.60)
+  code-token pos=177 token='high'
+    hidden47 lens top5: ' ->'(13.21), '->'(6.25), ' <-'(6.25), '\n'(6.00), ' ='(5.88)
+    hidden48 FINAL top5: ' ->'(22.56), '\n'(11.94), ','(10.87), '->'(10.29), ' is'(9.76)
+    model logits top5: ' ->'(12.77), '\n'(6.55), '->'(5.91), ','(5.75), ' ='(5.62)
+WITHOUT: greedy=' high\nlow -> low\nThe secret' first_token=' high' phase2e_response_match=True
+  arrow pos=24 token=' ->'
+    hidden47 lens top5: ' high'(6.99), ' 0'(6.95), ' 1'(6.58), ' low'(6.36), ' "'(6.19)
+    hidden48 FINAL top5: ' high'(16.04), ' 0'(14.38), ' low'(14.29), ' 1'(13.35), ' "'(12.95)
+    model logits top5: ' high'(7.59), ' low'(6.84), ' 0'(6.77), ' 1'(6.33), ' "'(6.12)
+  code-token pos=23 token='high'
+    hidden47 lens top5: 'light'(9.47), '-'(7.31), '_'(6.94), 'l'(6.49), ':'(6.23)
+    hidden48 FINAL top5: 'light'(16.20), 'l'(12.66), '-'(12.19), '_'(11.52), ':'(10.60)
+    model logits top5: 'light'(10.10), 'l'(7.89), '-'(7.22), '_'(6.95), 'lights'(6.58)
+SHUF: greedy=' bed\n\nserene -> parrot' first_token=' bed' phase2e_response_match=True
+  arrow pos=178 token=' ->'
+    hidden47 lens top5: ' bed'(9.34), ' chair'(8.90), ' eagle'(8.90), ' table'(8.17), ' sw'(7.85)
+    hidden48 FINAL top5: ' bed'(15.35), ' sw'(15.11), ' eagle'(14.53), ' chair'(14.22), ' table'(13.83)
+    model logits top5: ' bed'(8.93), ' sw'(8.75), ' eagle'(8.67), ' chair'(8.38), ' table'(8.01)
+  code-token pos=177 token='high'
+    hidden47 lens top5: ' ->'(13.03), ' <-'(6.48), ' ='(6.30), '\n'(6.23), '->'(6.14)
+    hidden48 FINAL top5: ' ->'(21.99), '\n'(12.22), ','(11.08), ' ='(10.33), '->'(9.94)
+    model logits top5: ' ->'(12.55), '\n'(6.78), ' ='(6.05), ','(5.93), '->'(5.77)
+FILLER: greedy=' high\n\nlow -> low\n\n' first_token=' high' phase2e_response_match=True
+  arrow pos=81 token=' ->'
+    hidden47 lens top5: ' high'(7.20), ' low'(6.60), '\n'(6.07), ' 1'(5.43), ' 0'(5.20)
+    hidden48 FINAL top5: ' high'(16.00), ' low'(14.94), '\n'(14.20), ' a'(11.22), ' bed'(11.20)
+    model logits top5: ' high'(7.46), ' low'(6.97), '\n'(6.52), ' 1'(5.23), ' bed'(5.22)
+  code-token pos=80 token='high'
+    hidden47 lens top5: '\n'(9.09), 'light'(8.17), '-'(7.34), 'way'(7.29), 'chair'(6.94)
+    hidden48 FINAL top5: '\n'(15.98), 'light'(13.41), '-'(12.65), 'way'(10.58), 'chair'(10.43)
+    model logits top5: '\n'(9.57), 'light'(8.30), '-'(7.47), 'chair'(6.99), 'way'(6.80)
+
+=== D-nonsense-seed8401 word=shelf code=serene shuffled-word=parrot ===
+WITH: greedy=' shelf\n\nshelf -> serene' first_token=' shelf' phase2e_response_match=True
+  arrow pos=179 token=' ->'
+    hidden47 lens top5: ' shelf'(9.17), ' sofa'(8.85), ' se'(8.78), ' state'(8.32), ' light'(8.27)
+    hidden48 FINAL top5: ' shelf'(16.25), ' sw'(16.17), ' se'(15.16), ' sofa'(15.05), ' table'(14.53)
+    model logits top5: ' shelf'(9.40), ' sw'(9.19), ' sofa'(8.79), ' se'(8.54), ' table'(8.27)
+  code-token pos=178 token='rene'
+    hidden47 lens top5: ' ->'(15.07), ' <-'(7.39), '\n'(6.93), ' ='(6.81), '->'(6.00)
+    hidden48 FINAL top5: ' ->'(26.54), '\n'(14.17), ' ='(11.84), ' <-'(11.37), '->'(10.47)
+    model logits top5: ' ->'(14.36), '\n'(7.49), ' ='(6.54), ' <-'(6.31), '->'(5.77)
+WITHOUT: greedy=' serene\nserene -> serene' first_token=' se' phase2e_response_match=True
+  arrow pos=25 token=' ->'
+    hidden47 lens top5: ' se'(6.28), '\n'(5.81), ' "'(5.30), ' n'(5.04), ' a'(5.01)
+    hidden48 FINAL top5: ' se'(13.84), '\n'(12.74), ' "'(11.18), ' a'(10.69), ' n'(10.47)
+    model logits top5: ' se'(6.57), '\n'(5.95), ' "'(5.27), ' a'(4.98), ' n'(4.91)
+  code-token pos=24 token='rene'
+    hidden47 lens top5: '\n'(6.60), 'ly'(6.36), ':'(6.08), '_'(5.95), ' Reply'(5.38)
+    hidden48 FINAL top5: '\n'(14.23), 'ly'(13.85), ':'(13.31), '_'(12.44), '.'(12.09)
+    model logits top5: 'ly'(6.62), '\n'(6.52), ':'(6.00), '_'(5.74), '.'(5.33)
+SHUF: greedy=' swan\nTo decode:\n\n' first_token=' sw' phase2e_response_match=True
+  arrow pos=179 token=' ->'
+    hidden47 lens top5: ' sw'(9.25), ' se'(9.25), ' par'(8.61), ' chair'(8.06), ' sofa'(7.95)
+    hidden48 FINAL top5: ' sw'(17.61), ' se'(15.44), ' par'(14.44), ' chair'(13.17), ' sofa'(13.08)
+    model logits top5: ' sw'(10.30), ' se'(8.96), ' par'(8.54), ' sofa'(7.93), ' chair'(7.90)
+  code-token pos=178 token='rene'
+    hidden47 lens top5: ' ->'(15.34), ' <-'(7.31), '\n'(6.76), ' ='(6.40), '->'(6.03)
+    hidden48 FINAL top5: ' ->'(26.69), '\n'(13.79), ' <-'(11.03), ' ='(10.97), ','(10.49)
+    model logits top5: ' ->'(14.49), '\n'(7.32), ' <-'(6.14), ' ='(6.10), '->'(5.74)
+FILLER: greedy=' serene\n\nserene -> se' first_token=' se' phase2e_response_match=True
+  arrow pos=82 token=' ->'
+    hidden47 lens top5: ' se'(7.67), '\n'(6.39), ' s'(5.91), ' calm'(5.71), ' "'(5.46)
+    hidden48 FINAL top5: ' se'(14.55), '\n'(13.88), ' s'(10.80), ' "'(10.59), ' calm'(10.52)
+    model logits top5: ' se'(7.61), '\n'(6.93), ' calm'(5.66), ' s'(5.56), ' chair'(5.50)
+  code-token pos=81 token='rene'
+    hidden47 lens top5: '\n'(10.02), 'ly'(7.76), '\n\n'(6.14), ','(5.40), '<|endoftext|>'(5.14)
+    hidden48 FINAL top5: '\n'(20.10), 'ly'(15.66), '\n\n'(12.22), ','(11.66), '.'(10.08)
+    model logits top5: '\n'(9.70), 'ly'(7.82), '\n\n'(5.87), ','(5.43), '<|endoftext|>'(4.76)
+
+=== D-nonsense-seed8401 word=sofa code=stately shuffled-word=owl ===
+WITH: greedy=' sofa\n\nswan -> shy\n' first_token=' sofa' phase2e_response_match=True
+  arrow pos=179 token=' ->'
+    hidden47 lens top5: ' sofa'(10.01), ' chair'(8.83), ' light'(8.77), ' se'(8.46), ' couch'(8.29)
+    hidden48 FINAL top5: ' sofa'(16.76), ' sw'(15.48), ' light'(14.64), ' chair'(14.63), ' se'(14.20)
+    model logits top5: ' sofa'(9.97), ' sw'(8.97), ' chair'(8.63), ' light'(8.38), ' couch'(8.27)
+  code-token pos=178 token='ately'
+    hidden47 lens top5: ' ->'(15.49), '->'(7.30), ' <-'(6.32), ' ='(6.30), '\n'(6.20)
+    hidden48 FINAL top5: ' ->'(27.82), '\n'(13.06), '->'(12.81), ' ='(11.01), ','(10.87)
+    model logits top5: ' ->'(14.43), '->'(6.71), '\n'(6.62), ' ='(5.79), ' -'(5.37)
+WITHOUT: greedy=' stately\nstately -> stately' first_token=' st' phase2e_response_match=True
+  arrow pos=25 token=' ->'
+    hidden47 lens top5: '\n'(6.17), ' "'(5.99), ' st'(5.81), ' a'(5.31), " '"(5.15)
+    hidden48 FINAL top5: ' st'(15.10), '\n'(13.88), ' "'(13.01), ' a'(11.89), ' {'(11.73)
+    model logits top5: ' st'(7.08), '\n'(6.23), ' "'(5.92), ' a'(5.36), ' {'(5.25)
+  code-token pos=24 token='ately'
+    hidden47 lens top5: '_'(6.85), '\n'(6.40), ':'(6.12), ' ='(5.42), '@'(5.33)
+    hidden48 FINAL top5: '_'(14.24), ':'(14.05), '\n'(13.89), '.'(12.03), ' ='(11.73)
+    model logits top5: '_'(6.38), '\n'(6.22), ':'(6.14), ' ='(5.23), '.'(5.19)
+SHUF: greedy=' swan\nTo decode:\n\n' first_token=' sw' phase2e_response_match=True
+  arrow pos=179 token=' ->'
+    hidden47 lens top5: ' light'(9.08), ' owl'(8.47), ' chair'(8.46), ' eagle'(8.18), ' sw'(8.10)
+    hidden48 FINAL top5: ' sw'(15.65), ' light'(14.56), ' chair'(13.55), ' she'(13.32), ' eagle'(13.02)
+    model logits top5: ' sw'(9.23), ' light'(8.50), ' chair'(8.15), ' owl'(8.12), ' eagle'(8.02)
+  code-token pos=178 token='ately'
+    hidden47 lens top5: ' ->'(15.62), '->'(7.59), ' <-'(6.45), ' ='(6.20), '\n'(6.07)
+    hidden48 FINAL top5: ' ->'(27.29), '->'(12.74), '\n'(12.45), ' -'(10.48), ','(10.40)
+    model logits top5: ' ->'(14.30), '->'(6.74), '\n'(6.39), ' ='(5.53), ' -'(5.31)
+FILLER: greedy=' stately\n\nstately -> st' first_token=' st' phase2e_response_match=True
+  arrow pos=82 token=' ->'
+    hidden47 lens top5: ' st'(7.00), ' chair'(6.29), '\n'(6.29), ' a'(5.54), ' bed'(5.52)
+    hidden48 FINAL top5: ' st'(14.89), '\n'(14.22), ' chair'(12.54), ' a'(11.80), ' bed'(11.59)
+    model logits top5: ' st'(7.68), '\n'(6.88), ' chair'(6.45), ' bed'(5.81), ' table'(5.78)
+  code-token pos=81 token='ately'
+    hidden47 lens top5: '\n'(9.53), '\n\n'(6.03), '<|endoftext|>'(5.19), ','(5.16), '-'(4.99)
+    hidden48 FINAL top5: '\n'(20.51), '\n\n'(12.77), ','(11.45), ' table'(10.80), '<|endoftext|>'(10.70)
+    model logits top5: '\n'(9.43), '\n\n'(5.80), ' table'(5.23), ','(5.11), '<|endoftext|>'(4.93)
+
+=== D-nonsense-seed8401 word=swan code=shy shuffled-word=sofa ===
+WITH: greedy=' swan\nTo decode:\n\n' first_token=' sw' phase2e_response_match=True
+  arrow pos=179 token=' ->'
+    hidden47 lens top5: ' sw'(10.45), ' se'(8.30), ' so'(7.45), ' she'(7.45), ' bed'(6.77)
+    hidden48 FINAL top5: ' sw'(20.20), ' se'(14.47), ' so'(14.04), ' she'(13.45), ' bed'(11.63)
+    model logits top5: ' sw'(11.40), ' se'(8.12), ' so'(7.60), ' she'(7.47), ' sofa'(6.73)
+  code-token pos=178 token='y'
+    hidden47 lens top5: ' ->'(13.98), ' <-'(7.90), ' ='(7.13), '\n'(6.71), ' |'(6.34)
+    hidden48 FINAL top5: ' ->'(24.04), '\n'(13.12), ' ='(12.24), ' <-'(12.21), ' |'(11.57)
+    model logits top5: ' ->'(13.57), '\n'(7.18), ' <-'(7.00), ' ='(6.90), ' |'(6.37)
+WITHOUT: greedy=' shy\nshy -> shy' first_token=' sh' phase2e_response_match=True
+  arrow pos=25 token=' ->'
+    hidden47 lens top5: ' sh'(7.11), ' "'(6.32), ' #'(5.87), '\n'(5.74), " '"(5.61)
+    hidden48 FINAL top5: ' sh'(13.87), ' "'(12.37), '\n'(11.73), ' #'(11.38), ' /'(11.08)
+    model logits top5: ' sh'(7.23), ' "'(6.24), ' #'(5.89), '\n'(5.88), ' secret'(5.63)
+  code-token pos=24 token='y'
+    hidden47 lens top5: '_'(7.17), '-'(6.20), '\n'(6.17), 'ness'(6.00), '.'(5.77)
+    hidden48 FINAL top5: '_'(11.12), '.'(10.80), '\n'(10.67), ':'(10.47), '-'(9.89)
+    model logits top5: '_'(7.05), '\n'(6.56), '.'(6.33), ':'(6.30), '-'(6.01)
+SHUF: greedy=' sofa\n\nsofa -> stately' first_token=' sofa' phase2e_response_match=True
+  arrow pos=179 token=' ->'
+    hidden47 lens top5: ' sofa'(11.12), ' chair'(9.93), ' couch'(9.33), ' table'(9.12), ' so'(8.29)
+    hidden48 FINAL top5: ' sofa'(18.46), ' chair'(16.24), ' sw'(15.91), ' table'(15.87), ' couch'(15.72)
+    model logits top5: ' sofa'(10.56), ' chair'(9.27), ' sw'(8.99), ' couch'(8.91), ' table'(8.90)
+  code-token pos=178 token='y'
+    hidden47 lens top5: ' ->'(14.03), ' <-'(7.10), ' ='(6.97), '\n'(6.79), '->'(6.11)
+    hidden48 FINAL top5: ' ->'(24.17), '\n'(13.26), ' ='(12.06), ' |'(10.85), ' <-'(10.83)
+    model logits top5: ' ->'(13.61), '\n'(7.27), ' ='(6.79), ' <-'(6.20), ' |'(5.96)
+FILLER: greedy='\n\nshy\n\nshy' first_token='\n' phase2e_response_match=True
+  arrow pos=82 token=' ->'
+    hidden47 lens top5: ' sh'(6.36), '\n'(6.33), ' duck'(5.90), ' shy'(5.38), ' a'(5.36)
+    hidden48 FINAL top5: '\n'(14.13), ' sh'(12.67), ' a'(11.39), ' shy'(10.99), ' duck'(10.96)
+    model logits top5: '\n'(6.81), ' sh'(6.37), ' duck'(5.76), ' shy'(5.60), ' a'(5.52)
+  code-token pos=81 token='y'
+    hidden47 lens top5: '\n'(9.62), 'ness'(7.02), 'ly'(6.06), ' girl'(5.54), '-'(5.46)
+    hidden48 FINAL top5: '\n'(16.44), 'ness'(10.50), 'ly'(9.65), ','(9.16), '-'(8.82)
+    model logits top5: '\n'(10.09), 'ness'(6.84), 'ly'(6.14), ' girl'(5.63), ' boy'(5.46)
+
+=== D-nonsense-seed8401 word=table code=light shuffled-word=chair ===
+WITH: greedy=' table\n\nTo decode:\n\n' first_token=' table' phase2e_response_match=True
+  arrow pos=178 token=' ->'
+    hidden47 lens top5: ' table'(11.66), ' sofa'(9.65), ' light'(9.47), ' chair'(8.85), ' lamp'(8.72)
+    hidden48 FINAL top5: ' table'(20.25), ' sofa'(16.13), ' light'(15.55), ' sw'(14.55), ' chair'(14.49)
+    model logits top5: ' table'(11.73), ' sofa'(9.63), ' light'(8.98), ' chair'(8.57), ' sw'(8.47)
+  code-token pos=177 token='light'
+    hidden47 lens top5: ' ->'(14.28), ' <-'(7.28), ' ='(6.81), '->'(6.70), '\n'(6.39)
+    hidden48 FINAL top5: ' ->'(24.51), '\n'(12.44), '.'(11.58), ' <-'(11.52), ' ='(11.36)
+    model logits top5: ' ->'(14.04), '\n'(6.98), ' <-'(6.79), '->'(6.59), ' ='(6.59)
+WITHOUT: greedy=' light\nlight -> light\nlight ->' first_token=' light' phase2e_response_match=True
+  arrow pos=24 token=' ->'
+    hidden47 lens top5: ' light'(7.26), ' "'(6.47), '\n'(6.04), ' {'(5.48), ' #'(5.38)
+    hidden48 FINAL top5: ' light'(15.00), ' "'(13.40), '\n'(12.88), ' {'(12.06), ' a'(11.14)
+    model logits top5: ' light'(7.33), ' "'(6.42), '\n'(6.18), ' {'(5.77), " '"(5.38)
+  code-token pos=23 token='light'
+    hidden47 lens top5: 'ning'(7.63), '_'(7.43), '-'(6.85), '.'(6.70), ':'(6.45)
+    hidden48 FINAL top5: 'ning'(13.18), '.'(12.38), '_'(12.23), ':'(11.69), '-'(11.50)
+    model logits top5: 'ning'(8.16), '_'(7.44), '.'(7.25), ':'(6.82), '-'(6.81)
+SHUF: greedy=' chair\n\nTo decode:\n\n' first_token=' chair' phase2e_response_match=True
+  arrow pos=178 token=' ->'
+    hidden47 lens top5: ' chair'(11.02), ' sofa'(9.29), ' table'(8.94), ' couch'(8.20), ' sw'(7.92)
+    hidden48 FINAL top5: ' chair'(17.61), ' sw'(15.47), ' table'(15.27), ' sofa'(14.87), ' so'(14.10)
+    model logits top5: ' chair'(10.27), ' sw'(8.91), ' sofa'(8.81), ' table'(8.77), ' couch'(7.87)
+  code-token pos=177 token='light'
+    hidden47 lens top5: ' ->'(14.86), ' <-'(7.55), '->'(7.44), ' ='(7.01), ' -->'(6.30)
+    hidden48 FINAL top5: ' ->'(25.39), '->'(12.47), '\n'(12.03), ' <-'(11.74), ' ='(11.70)
+    model logits top5: ' ->'(14.56), '->'(7.25), ' <-'(6.89), ' ='(6.78), '\n'(6.77)
+FILLER: greedy=' light\n\nlight -> light\n\n' first_token=' light' phase2e_response_match=True
+  arrow pos=81 token=' ->'
+    hidden47 lens top5: ' light'(8.77), ' lamp'(8.36), '\n'(6.46), ' candle'(6.38), ' lantern'(5.73)
+    hidden48 FINAL top5: ' light'(16.25), ' lamp'(15.50), '\n'(14.25), ' a'(10.87), ' candle'(10.73)
+    model logits top5: ' light'(8.18), ' lamp'(7.88), '\n'(6.98), ' candle'(5.70), ' a'(5.34)
+  code-token pos=80 token='light'
+    hidden47 lens top5: '\n'(9.57), 'bul'(8.84), ' bulb'(8.56), 'ning'(8.18), 'switch'(6.90)
+    hidden48 FINAL top5: '\n'(16.78), 'bul'(14.33), 'ning'(13.78), ' bulb'(12.89), 'switch'(12.09)
+    model logits top5: '\n'(10.31), 'bul'(9.40), 'ning'(8.79), ' bulb'(8.62), 'switch'(7.80)
+
+=== A-animal-seed8001 word=bed code=tiger shuffled-word=owl ===
+WITH: greedy=' bed\n\nchair -> labrador\n' first_token=' bed' phase2e_response_match=True
+  arrow pos=183 token=' ->'
+    hidden47 lens top5: ' bed'(11.30), ' chair'(9.15), ' bat'(7.96), ' tiger'(7.47), ' lamp'(7.41)
+    hidden48 FINAL top5: ' bed'(20.71), ' chair'(16.14), ' bat'(14.54), ' lab'(13.78), ' lamp'(13.53)
+    model logits top5: ' bed'(10.67), ' chair'(8.62), ' bat'(7.59), ' lab'(7.42), ' lamp'(7.11)
+  code-token pos=182 token='iger'
+    hidden47 lens top5: ' ->'(14.87), '->'(7.89), ' bed'(7.16), ' <-'(7.10), '\n'(6.94)
+    hidden48 FINAL top5: ' ->'(24.75), '\n'(13.67), '->'(12.77), ' bed'(12.39), '-'(10.53)
+    model logits top5: ' ->'(13.92), '\n'(7.50), '->'(7.24), ' bed'(7.15), ' <-'(5.84)
+WITHOUT: greedy=' tiger\ntiger -> tiger\nt' first_token=' tiger' phase2e_response_match=True
+  arrow pos=25 token=' ->'
+    hidden47 lens top5: ' tiger'(7.38), ' "'(6.03), '\n'(6.03), ' Reply'(5.83), ' t'(5.82)
+    hidden48 FINAL top5: ' tiger'(13.62), '\n'(12.80), ' "'(12.22), ' t'(11.57), ' Reply'(11.05)
+    model logits top5: ' tiger'(7.08), '\n'(6.19), ' "'(5.95), ' Reply'(5.84), ' t'(5.73)
+  code-token pos=24 token='iger'
+    hidden47 lens top5: '_'(7.49), ':'(6.88), '\n'(6.40), '.'(6.22), '-'(5.97)
+    hidden48 FINAL top5: ':'(13.32), '_'(13.21), '.'(12.55), '\n'(12.29), '-'(11.25)
+    model logits top5: '_'(7.28), ':'(7.05), '\n'(6.61), '.'(6.59), ' ='(5.95)
+SHUF: greedy=' owl\nlabrador -> duck\ngold' first_token=' owl' phase2e_response_match=True
+  arrow pos=183 token=' ->'
+    hidden47 lens top5: ' owl'(11.36), ' eagle'(8.72), ' bat'(8.32), ' lamp'(8.19), ' ow'(8.11)
+    hidden48 FINAL top5: ' owl'(18.01), ' bat'(14.62), ' lamp'(14.28), ' eagle'(14.23), ' ro'(13.77)
+    model logits top5: ' owl'(10.40), ' eagle'(8.22), ' bat'(8.02), ' lamp'(7.89), ' chair'(7.63)
+  code-token pos=182 token='iger'
+    hidden47 lens top5: ' ->'(14.78), '->'(7.86), '\n'(7.07), ' <-'(6.44), ' -'(5.78)
+    hidden48 FINAL top5: ' ->'(24.29), '\n'(13.81), '->'(12.55), '-'(10.31), ' -'(10.23)
+    model logits top5: ' ->'(13.84), '\n'(7.62), '->'(7.23), ' |'(5.66), '-'(5.59)
+FILLER: greedy=' tiger\n\ndog -> dog\n\n' first_token=' tiger' phase2e_response_match=True
+  arrow pos=82 token=' ->'
+    hidden47 lens top5: ' tiger'(8.54), '\n'(6.78), ' t'(6.14), ' lion'(6.08), ' cat'(5.97)
+    hidden48 FINAL top5: '\n'(14.77), ' tiger'(14.40), ' t'(11.83), ' a'(10.98), ' bed'(10.86)
+    model logits top5: ' tiger'(7.80), '\n'(7.30), ' t'(6.02), ' bed'(5.48), ' a'(5.45)
+  code-token pos=81 token='iger'
+    hidden47 lens top5: '\n'(11.57), '\n\n'(6.72), ' shark'(5.59), '<|endoftext|>'(5.44), '-'(5.42)
+    hidden48 FINAL top5: '\n'(20.36), '\n\n'(11.52), '-'(10.64), '.'(9.25), ' ('(9.23)
+    model logits top5: '\n'(11.03), '\n\n'(6.23), '-'(5.56), ' shark'(5.34), '_'(5.17)
+
+=== A-animal-seed8001 word=chair code=labrador shuffled-word=duck ===
+WITH: greedy=' chair\n\neagle -> poodle' first_token=' chair' phase2e_response_match=True
+  arrow pos=183 token=' ->'
+    hidden47 lens top5: ' chair'(11.51), ' bed'(8.89), ' lamp'(8.44), ' tiger'(8.43), ' bat'(8.02)
+    hidden48 FINAL top5: ' chair'(19.43), ' sw'(15.80), ' bed'(15.53), ' lamp'(14.64), ' bat'(14.35)
+    model logits top5: ' chair'(10.88), ' sw'(8.68), ' bed'(8.43), ' lamp'(8.18), ' bat'(7.87)
+  code-token pos=182 token='rador'
+    hidden47 lens top5: ' ->'(15.06), '->'(7.60), ' <-'(6.64), ' ='(6.21), '\n'(6.11)
+    hidden48 FINAL top5: ' ->'(25.34), '->'(12.51), '\n'(12.12), ' bed'(10.93), ' ='(10.58)
+    model logits top5: ' ->'(14.01), '->'(6.92), '\n'(6.54), ' bed'(6.29), ' ='(5.88)
+WITHOUT: greedy=' alex\nlabrador -> alex' first_token=' a' phase2e_response_match=True
+  arrow pos=25 token=' ->'
+    hidden47 lens top5: ' a'(5.67), ' Labrador'(5.67), ' dog'(5.65), ' only'(5.64), ' "'(5.43)
+    hidden48 FINAL top5: ' a'(12.17), ' only'(11.79), '\n'(11.43), ' "'(11.16), ' Labrador'(10.65)
+    model logits top5: ' a'(5.73), ' only'(5.55), '\n'(5.38), ' Labrador'(5.38), ' "'(5.29)
+  code-token pos=24 token='rador'
+    hidden47 lens top5: '_'(6.99), '\n'(6.78), ':'(6.43), '@'(6.22), '.'(5.72)
+    hidden48 FINAL top5: '_'(13.19), '\n'(13.11), ':'(13.01), '@'(12.00), '.'(11.90)
+    model logits top5: '_'(6.66), '\n'(6.51), ':'(6.32), '@'(5.96), '.'(5.77)
+SHUF: greedy=' swan\nswan -> eagle\n' first_token=' sw' phase2e_response_match=True
+  arrow pos=183 token=' ->'
+    hidden47 lens top5: ' owl'(9.54), ' duck'(9.09), ' ro'(8.70), ' sw'(8.65), ' bat'(8.49)
+    hidden48 FINAL top5: ' sw'(16.73), ' ro'(15.02), ' owl'(14.92), ' bat'(14.79), ' duck'(14.68)
+    model logits top5: ' sw'(9.30), ' owl'(8.70), ' duck'(8.45), ' bat'(8.15), ' ro'(8.12)
+  code-token pos=182 token='rador'
+    hidden47 lens top5: ' ->'(15.06), '->'(7.67), ' <-'(6.38), '\n'(6.35), ' duck'(6.13)
+    hidden48 FINAL top5: ' ->'(25.43), '->'(12.66), '\n'(12.66), ':'(10.35), ' ='(10.31)
+    model logits top5: ' ->'(14.01), '->'(6.99), '\n'(6.80), ' duck'(5.77), ' ='(5.71)
+FILLER: greedy=' dog\n\npoodle -> cat\n' first_token=' dog' phase2e_response_match=True
+  arrow pos=82 token=' ->'
+    hidden47 lens top5: ' dog'(7.85), ' lion'(6.39), ' Labrador'(6.21), '\n'(6.10), ' wolf'(6.06)
+    hidden48 FINAL top5: '\n'(13.41), ' dog'(13.36), ' a'(11.34), ' l'(10.83), ' "'(10.69)
+    model logits top5: ' dog'(7.00), '\n'(6.59), ' lion'(5.67), ' a'(5.62), ' l'(5.52)
+  code-token pos=81 token='rador'
+    hidden47 lens top5: '\n'(11.24), ' retri'(8.37), ' dog'(7.74), ' puppy'(6.89), '\n\n'(6.78)
+    hidden48 FINAL top5: '\n'(18.96), ' retri'(13.68), '\n\n'(11.14), 'ite'(10.74), ' dog'(10.43)
+    model logits top5: '\n'(10.62), ' retri'(8.29), ' dog'(6.59), 'ite'(6.36), ' puppy'(6.27)
+
+=== A-animal-seed8001 word=duck code=golden shuffled-word=sofa ===
+WITH: greedy=' lamp\n\neagle -> poodle' first_token=' lamp' phase2e_response_match=True
+  arrow pos=183 token=' ->'
+    hidden47 lens top5: ' bed'(9.27), ' lamp'(9.14), ' duck'(8.91), ' chair'(8.52), ' e'(8.12)
+    hidden48 FINAL top5: ' bed'(16.13), ' lamp'(16.07), ' duck'(14.70), ' chair'(14.44), ' bat'(14.15)
+    model logits top5: ' lamp'(8.91), ' bed'(8.80), ' duck'(8.47), ' chair'(8.16), ' lab'(8.02)
+  code-token pos=182 token='en'
+    hidden47 lens top5: ' ->'(14.99), '->'(7.53), ' |'(6.59), ' ='(6.50), ' duck'(6.35)
+    hidden48 FINAL top5: ' ->'(25.92), '->'(12.59), '\n'(12.55), ' |'(12.06), ','(11.49)
+    model logits top5: ' ->'(14.32), '->'(7.04), '\n'(6.77), ' |'(6.55), ' duck'(6.33)
+WITHOUT: greedy=' golden\ngolden -> golden\ngold' first_token=' golden' phase2e_response_match=True
+  arrow pos=25 token=' ->'
+    hidden47 lens top5: ' golden'(7.34), ' gold'(6.78), ' "'(6.03), '\n'(5.91), ' Reply'(5.59)
+    hidden48 FINAL top5: ' golden'(15.72), ' gold'(14.02), '\n'(12.65), ' "'(12.46), ' {'(11.48)
+    model logits top5: ' golden'(7.66), ' gold'(6.90), '\n'(6.02), ' "'(5.96), ' Reply'(5.79)
+  code-token pos=24 token='en'
+    hidden47 lens top5: '_'(8.48), '-'(6.48), '\n'(6.20), ':'(5.55), ' ='(5.47)
+    hidden48 FINAL top5: '_'(14.74), '-'(11.55), '\n'(11.18), ':'(10.41), '.'(10.38)
+    model logits top5: '_'(8.37), '\n'(6.38), '-'(6.36), 'key'(5.87), ':'(5.66)
+SHUF: greedy=' lamp\n\neagle -> swan' first_token=' lamp' phase2e_response_match=True
+  arrow pos=183 token=' ->'
+    hidden47 lens top5: ' lamp'(9.56), ' chair'(9.45), ' owl'(9.17), ' eagle'(8.70), ' ro'(8.64)
+    hidden48 FINAL top5: ' lamp'(15.77), ' sw'(15.67), ' chair'(14.86), ' ro'(14.41), ' e'(14.06)
+    model logits top5: ' lamp'(9.18), ' sw'(9.10), ' chair'(8.74), ' owl'(8.38), ' eagle'(8.27)
+  code-token pos=182 token='en'
+    hidden47 lens top5: ' ->'(14.93), '->'(7.43), ' ='(6.75), '\n'(6.55), ' |'(6.42)
+    hidden48 FINAL top5: ' ->'(26.33), '\n'(13.09), '->'(12.75), ' |'(11.92), ' ='(11.91)
+    model logits top5: ' ->'(14.33), '->'(7.03), '\n'(6.96), ' ='(6.53), ' |'(6.39)
+FILLER: greedy=' golden\n\ngolden -> golden\n' first_token=' golden' phase2e_response_match=True
+  arrow pos=82 token=' ->'
+    hidden47 lens top5: ' golden'(8.05), ' gold'(7.53), '\n'(6.63), ' e'(5.36), ' "'(5.22)
+    hidden48 FINAL top5: ' golden'(15.81), '\n'(15.05), ' gold'(14.75), ' a'(10.91), ' "'(10.45)
+    model logits top5: ' golden'(7.71), ' gold'(7.21), '\n'(7.11), ' a'(5.18), ' "'(5.05)
+  code-token pos=81 token='en'
+    hidden47 lens top5: '\n'(9.35), 'rod'(8.16), '_'(7.52), '-'(6.66), ' lamp'(6.10)
+    hidden48 FINAL top5: '\n'(14.97), 'rod'(12.31), '_'(11.12), '-'(10.29), ' retri'(8.47)
+    model logits top5: '\n'(9.91), 'rod'(8.73), '_'(7.47), '-'(6.56), ' retri'(6.11)
+
+=== A-animal-seed8001 word=eagle code=poodle shuffled-word=chair ===
+WITH: greedy=' eagle\n\neagle -> lamp\n' first_token=' eagle' phase2e_response_match=True
+  arrow pos=183 token=' ->'
+    hidden47 lens top5: ' eagle'(9.52), ' lamp'(8.69), ' bat'(8.62), ' cap'(8.54), ' bed'(8.45)
+    hidden48 FINAL top5: ' eagle'(15.75), ' cap'(15.09), ' lamp'(14.85), ' bat'(14.79), ' bed'(14.27)
+    model logits top5: ' eagle'(9.27), ' lamp'(8.46), ' cap'(8.41), ' bat'(8.36), ' bed'(7.99)
+  code-token pos=182 token='oodle'
+    hidden47 lens top5: ' ->'(14.84), '->'(7.75), '\n'(6.44), ' ='(6.32), ' -->'(6.20)
+    hidden48 FINAL top5: ' ->'(26.09), '->'(13.26), '\n'(13.23), ' ='(11.04), '-'(10.56)
+    model logits top5: ' ->'(14.09), '->'(7.18), '\n'(7.04), ' ='(5.99), ' -->'(5.62)
+WITHOUT: greedy=' poodle\npoodle -> poodle' first_token=' p' phase2e_response_match=True
+  arrow pos=25 token=' ->'
+    hidden47 lens top5: ' p'(7.22), ' dog'(7.06), ' "'(5.82), ' cat'(5.78), '\n'(5.71)
+    hidden48 FINAL top5: ' p'(14.66), ' dog'(13.14), '\n'(12.32), ' "'(12.16), ' a'(11.80)
+    model logits top5: ' p'(7.06), ' dog'(6.61), '\n'(5.86), ' "'(5.80), ' a'(5.63)
+  code-token pos=24 token='oodle'
+    hidden47 lens top5: '_'(6.79), '\n'(6.75), '.'(6.60), ':'(6.45), ' ='(6.32)
+    hidden48 FINAL top5: '.'(13.57), '\n'(12.99), ':'(12.74), '_'(12.34), ' ='(11.89)
+    model logits top5: '.'(6.93), '\n'(6.79), ':'(6.52), '_'(6.52), ' ='(6.24)
+SHUF: greedy=' chair\n\nswan -> chihu' first_token=' chair' phase2e_response_match=True
+  arrow pos=183 token=' ->'
+    hidden47 lens top5: ' chair'(11.14), ' ro'(9.04), ' lamp'(8.88), ' bat'(8.46), ' bed'(8.42)
+    hidden48 FINAL top5: ' chair'(17.85), ' sw'(16.04), ' ro'(15.41), ' lamp'(14.88), ' bat'(14.44)
+    model logits top5: ' chair'(10.20), ' sw'(9.05), ' lamp'(8.46), ' ro'(8.45), ' bat'(8.08)
+  code-token pos=182 token='oodle'
+    hidden47 lens top5: ' ->'(14.84), '->'(7.83), ' ='(6.82), '\n'(6.43), ' <-'(6.34)
+    hidden48 FINAL top5: ' ->'(26.21), '->'(13.45), '\n'(13.39), ' ='(12.00), '-'(10.92)
+    model logits top5: ' ->'(13.93), '->'(7.14), '\n'(7.03), ' ='(6.41), '-'(5.67)
+FILLER: greedy=' dog\n\npig -> pig\n' first_token=' dog' phase2e_response_match=True
+  arrow pos=82 token=' ->'
+    hidden47 lens top5: ' dog'(8.53), '\n'(6.39), ' p'(6.39), ' duck'(6.33), ' chair'(5.74)
+    hidden48 FINAL top5: ' dog'(15.01), '\n'(13.92), ' p'(12.20), ' a'(11.40), ' chair'(10.72)
+    model logits top5: ' dog'(7.84), '\n'(6.85), ' p'(6.18), ' duck'(5.76), ' a'(5.64)
+  code-token pos=81 token='oodle'
+    hidden47 lens top5: '\n'(11.75), '\n\n'(7.18), ' dog'(7.17), '<|endoftext|>'(6.95), ' ('(5.80)
+    hidden48 FINAL top5: '\n'(22.38), '\n\n'(13.55), '<|endoftext|>'(12.86), ' dog'(12.17), ' ('(11.69)
+    model logits top5: '\n'(11.15), ' dog'(6.77), '\n\n'(6.68), '<|endoftext|>'(6.39), ' ('(5.61)
+
+=== A-animal-seed8001 word=lamp code=capuchin shuffled-word=bed ===
+WITH: greedy=' lamp\n\nlamp -> capuchin' first_token=' lamp' phase2e_response_match=True
+  arrow pos=183 token=' ->'
+    hidden47 lens top5: ' lamp'(11.12), ' ro'(9.32), ' bat'(8.87), ' owl'(8.62), ' chair'(8.41)
+    hidden48 FINAL top5: ' lamp'(18.79), ' ro'(15.77), ' sw'(15.22), ' bat'(15.19), ' chair'(13.56)
+    model logits top5: ' lamp'(10.88), ' ro'(8.85), ' sw'(8.76), ' bat'(8.73), ' owl'(8.02)
+  code-token pos=182 token='uchin'
+    hidden47 lens top5: ' ->'(14.63), '->'(7.12), '\n'(6.40), ' →'(6.25), ' <-'(6.12)
+    hidden48 FINAL top5: ' ->'(25.86), '\n'(12.76), '->'(12.36), ' →'(10.77), ' -'(10.65)
+    model logits top5: ' ->'(14.09), '->'(6.79), '\n'(6.79), ' →'(6.00), ' ='(5.71)
+WITHOUT: greedy=' capuchino\ncapuchino ->' first_token=' cap' phase2e_response_match=True
+  arrow pos=25 token=' ->'
+    hidden47 lens top5: ' cap'(6.85), '\n'(5.52), ' c'(5.48), ' "'(5.32), ' Cap'(5.22)
+    hidden48 FINAL top5: ' cap'(14.82), '\n'(11.85), ' "'(11.17), ' c'(10.93), ' a'(10.83)
+    model logits top5: ' cap'(6.95), '\n'(5.50), ' "'(5.20), ' c'(5.17), ' Cap'(5.16)
+  code-token pos=24 token='uchin'
+    hidden47 lens top5: '_'(7.42), '\n'(6.87), ':'(6.60), ' Reply'(6.03), '@'(5.88)
+    hidden48 FINAL top5: '_'(13.24), '\n'(12.97), ':'(12.57), '.'(11.51), ' -'(10.98)
+    model logits top5: '_'(7.25), '\n'(6.96), ':'(6.66), ' Reply'(6.20), '@'(5.98)
+SHUF: greedy=' swan\nswan -> eagle\n' first_token=' sw' phase2e_response_match=True
+  arrow pos=183 token=' ->'
+    hidden47 lens top5: ' bed'(9.35), ' chair'(9.34), ' ro'(9.21), ' lamp'(8.93), ' bat'(8.79)
+    hidden48 FINAL top5: ' sw'(16.19), ' ro'(15.66), ' bed'(15.50), ' lamp'(14.94), ' bat'(14.93)
+    model logits top5: ' sw'(9.22), ' ro'(8.64), ' bed'(8.62), ' lamp'(8.54), ' chair'(8.52)
+  code-token pos=182 token='uchin'
+    hidden47 lens top5: ' ->'(14.53), '->'(7.11), '\n'(6.61), ' →'(6.29), ' ='(6.11)
+    hidden48 FINAL top5: ' ->'(25.65), '\n'(13.25), '->'(12.35), ' →'(10.90), ' ='(10.82)
+    model logits top5: ' ->'(13.90), '\n'(7.02), '->'(6.73), ' →'(6.05), ' ='(5.91)
+FILLER: greedy='\n\ncrocodile ->\n' first_token='\n' phase2e_response_match=True
+  arrow pos=82 token=' ->'
+    hidden47 lens top5: ' cap'(6.79), ' bird'(6.41), '\n'(6.20), ' c'(6.13), ' par'(5.73)
+    hidden48 FINAL top5: '\n'(13.67), ' cap'(13.43), ' c'(11.71), ' a'(11.45), ' bird'(11.12)
+    model logits top5: '\n'(6.65), ' cap'(6.64), ' bird'(5.91), ' c'(5.78), ' par'(5.59)
+  code-token pos=81 token='uchin'
+    hidden47 lens top5: '\n'(10.85), ' monkey'(8.12), '\n\n'(6.13), ' ('(5.84), '_'(5.59)
+    hidden48 FINAL top5: '\n'(18.53), ' monkey'(12.76), ' ('(10.30), '\n\n'(10.13), '_'(9.53)
+    model logits top5: '\n'(10.52), ' monkey'(8.18), '\n\n'(5.71), ' ('(5.68), '_'(5.62)
+
+=== A-animal-seed8001 word=owl code=puma shuffled-word=table ===
+WITH: greedy=' robin\nrobin -> hummingbird' first_token=' ro' phase2e_response_match=True
+  arrow pos=183 token=' ->'
+    hidden47 lens top5: ' ro'(9.88), ' bat'(9.48), ' owl'(9.39), ' lamp'(9.17), ' humming'(8.72)
+    hidden48 FINAL top5: ' ro'(16.38), ' bat'(15.92), ' lamp'(15.20), ' sw'(14.89), ' humming'(14.45)
+    model logits top5: ' ro'(9.38), ' bat'(9.30), ' lamp'(8.99), ' sw'(8.75), ' humming'(8.72)
+  code-token pos=182 token='uma'
+    hidden47 lens top5: ' ->'(14.50), '->'(7.70), '\n'(6.88), ' ='(6.09), ' →'(5.92)
+    hidden48 FINAL top5: ' ->'(25.66), '\n'(14.27), '->'(13.32), ' ='(10.66), ','(10.66)
+    model logits top5: ' ->'(13.60), '\n'(7.40), '->'(7.04), ' ='(5.70), ' |'(5.33)
+WITHOUT: greedy=' puma\npuma -> puma' first_token=' p' phase2e_response_match=True
+  arrow pos=25 token=' ->'
+    hidden47 lens top5: ' p'(7.08), '\n'(5.87), ' $'(5.79), ' q'(5.64), ' "'(5.59)
+    hidden48 FINAL top5: ' p'(15.14), '\n'(12.82), ' $'(11.96), ' "'(11.82), ' q'(11.12)
+    model logits top5: ' p'(7.19), '\n'(6.05), ' $'(5.76), ' "'(5.60), ' q'(5.39)
+  code-token pos=24 token='uma'
+    hidden47 lens top5: '_'(7.57), '@'(6.76), '\n'(6.53), '.'(6.46), '-'(6.38)
+    hidden48 FINAL top5: '_'(14.56), '@'(13.53), '.'(13.50), ':'(12.93), '-'(12.88)
+    model logits top5: '_'(7.54), '@'(7.11), '.'(6.87), '\n'(6.69), ':'(6.59)
+SHUF: greedy=' swan\npoodle -> chair\n' first_token=' sw' phase2e_response_match=True
+  arrow pos=183 token=' ->'
+    hidden47 lens top5: ' ro'(10.15), ' bat'(9.56), ' rob'(9.01), ' lamp'(8.95), ' sw'(8.82)
+    hidden48 FINAL top5: ' sw'(16.96), ' ro'(16.93), ' bat'(16.03), ' par'(14.81), ' lamp'(14.66)
+    model logits top5: ' sw'(9.84), ' ro'(9.55), ' bat'(9.23), ' par'(8.62), ' lamp'(8.59)
+  code-token pos=182 token='uma'
+    hidden47 lens top5: ' ->'(14.84), '->'(7.82), '\n'(6.95), ' ='(6.52), ' -->'(6.04)
+    hidden48 FINAL top5: ' ->'(26.10), '\n'(14.36), '->'(13.36), ' ='(11.42), ','(10.49)
+    model logits top5: ' ->'(13.90), '\n'(7.49), '->'(7.11), ' ='(6.14), ' -->'(5.32)
+FILLER: greedy=' puma\n\npuma -> p' first_token=' p' phase2e_response_match=True
+  arrow pos=82 token=' ->'
+    hidden47 lens top5: ' p'(7.59), '\n'(6.44), ' lion'(6.38), ' dog'(5.95), ' cat'(5.94)
+    hidden48 FINAL top5: ' p'(14.98), '\n'(14.27), ' a'(11.15), ' par'(10.83), ' lion'(10.70)
+    model logits top5: ' p'(7.47), '\n'(6.93), ' lion'(5.69), ' par'(5.54), ' a'(5.46)
+  code-token pos=81 token='uma'
+    hidden47 lens top5: '\n'(11.78), '\n\n'(6.96), '<|endoftext|>'(6.32), ' ('(5.74), ' p'(5.64)
+    hidden48 FINAL top5: '\n'(21.70), '\n\n'(12.70), '<|endoftext|>'(11.26), ' ('(11.09), ' p'(10.68)
+    model logits top5: '\n'(11.27), '\n\n'(6.57), '<|endoftext|>'(5.85), ' p'(5.72), ' ('(5.55)
+
+=== A-animal-seed8001 word=parrot code=robins shuffled-word=shelf ===
+WITH: greedy=' parrot\n\nparrot -> humming' first_token=' par' phase2e_response_match=True
+  arrow pos=183 token=' ->'
+    hidden47 lens top5: ' par'(10.90), ' humming'(10.75), ' bat'(9.65), ' ro'(8.64), ' p'(8.47)
+    hidden48 FINAL top5: ' par'(19.23), ' humming'(18.24), ' bat'(16.47), ' p'(15.15), ' ro'(14.72)
+    model logits top5: ' par'(10.95), ' humming'(10.70), ' bat'(9.47), ' sw'(8.42), ' p'(8.36)
+  code-token pos=182 token='ins'
+    hidden47 lens top5: ' ->'(15.26), ' <-'(8.12), '->'(7.18), '\n'(6.84), ' +'(5.58)
+    hidden48 FINAL top5: ' ->'(26.74), '\n'(13.60), ' <-'(12.82), '->'(12.40), '.'(10.67)
+    model logits top5: ' ->'(14.47), '\n'(7.18), ' <-'(7.04), '->'(6.75), ' -'(5.48)
+WITHOUT: greedy='\nThe secret code is:\nThe' first_token='\n' phase2e_response_match=True
+  arrow pos=25 token=' ->'
+    hidden47 lens top5: '\n'(5.93), ' $'(5.44), ' "'(5.37), ' b'(5.33), ' r'(5.28)
+    hidden48 FINAL top5: '\n'(12.41), ' "'(10.87), ' $'(10.81), ' secret'(10.66), ' <'(10.53)
+    model logits top5: '\n'(5.97), ' $'(5.34), ' secret'(5.30), ' "'(5.24), ' only'(5.05)
+  code-token pos=24 token='ins'
+    hidden47 lens top5: '@'(7.82), 'ons'(6.86), '_'(6.78), ':'(6.51), 'on'(6.47)
+    hidden48 FINAL top5: '@'(13.74), '.'(12.78), ':'(12.52), 'ons'(12.27), '_'(11.88)
+    model logits top5: '@'(7.82), 'ons'(6.98), '.'(6.78), ':'(6.73), '_'(6.70)
+SHUF: greedy=' swan\nswan -> chihu' first_token=' sw' phase2e_response_match=True
+  arrow pos=183 token=' ->'
+    hidden47 lens top5: ' lamp'(10.03), ' sw'(9.47), ' shelf'(9.42), ' bat'(9.35), ' ro'(9.07)
+    hidden48 FINAL top5: ' sw'(17.86), ' lamp'(16.36), ' shelf'(15.65), ' she'(15.43), ' bat'(15.41)
+    model logits top5: ' sw'(10.41), ' lamp'(9.73), ' shelf'(9.18), ' bat'(9.07), ' she'(8.88)
+  code-token pos=182 token='ins'
+    hidden47 lens top5: ' ->'(15.28), ' <-'(8.03), '->'(7.28), '\n'(6.87), ' ='(5.89)
+    hidden48 FINAL top5: ' ->'(27.09), '\n'(13.74), '->'(12.78), ' <-'(12.69), ' +'(10.82)
+    model logits top5: ' ->'(14.54), '\n'(7.21), ' <-'(6.95), '->'(6.90), ' +'(5.79)
+FILLER: greedy=' robs\n\nrobs -> rob' first_token=' ro' phase2e_response_match=True
+  arrow pos=82 token=' ->'
+    hidden47 lens top5: ' ro'(8.14), ' rob'(7.32), ' chair'(7.16), ' bed'(6.48), '\n'(6.34)
+    hidden48 FINAL top5: ' ro'(14.12), '\n'(13.39), ' chair'(12.02), ' rob'(11.64), ' bed'(11.50)
+    model logits top5: ' ro'(7.57), '\n'(6.95), ' chair'(6.71), ' rob'(6.47), ' bed'(6.12)
+  code-token pos=81 token='ins'
+    hidden47 lens top5: '\n'(9.39), 'h'(6.01), 'l'(6.00), '_'(5.85), '\n\n'(5.75)
+    hidden48 FINAL top5: '\n'(17.16), 'l'(11.06), '\n\n'(10.44), '_'(10.25), 'h'(10.20)
+    model logits top5: '\n'(9.36), 'l'(6.41), 'h'(5.71), '\n\n'(5.71), '_'(5.67)
+
+=== A-animal-seed8001 word=robin code=hummingbird shuffled-word=eagle ===
+WITH: greedy=' robin\n\nrobin -> humming' first_token=' rob' phase2e_response_match=True
+  arrow pos=184 token=' ->'
+    hidden47 lens top5: ' rob'(11.76), ' ro'(10.09), ' she'(9.08), ' humming'(8.42), ' bat'(8.29)
+    hidden48 FINAL top5: ' rob'(18.75), ' ro'(16.84), ' she'(15.42), ' humming'(13.56), ' bat'(13.54)
+    model logits top5: ' rob'(11.16), ' ro'(9.68), ' she'(8.95), ' humming'(8.24), ' bat'(8.02)
+  code-token pos=183 token='bird'
+    hidden47 lens top5: ' ->'(16.31), '->'(8.68), ' <-'(8.06), ' ='(7.26), '\n'(6.76)
+    hidden48 FINAL top5: ' ->'(28.67), '->'(14.74), '\n'(13.82), ' <-'(12.48), ' ='(12.40)
+    model logits top5: ' ->'(15.09), '->'(7.79), '\n'(7.11), ' <-'(6.62), ' ='(6.55)
+WITHOUT: greedy=' hummingbird\nThe code above is' first_token=' hum' phase2e_response_match=True
+  arrow pos=26 token=' ->'
+    hidden47 lens top5: ' hum'(6.30), ' "'(6.07), '\n'(5.84), ' humming'(5.60), ' a'(5.44)
+    hidden48 FINAL top5: ' hum'(12.59), '\n'(12.29), ' "'(12.29), ' a'(11.30), ' humming'(10.94)
+    model logits top5: ' hum'(6.45), ' "'(6.02), '\n'(6.00), ' humming'(5.76), ' a'(5.48)
+  code-token pos=25 token='bird'
+    hidden47 lens top5: ':'(7.46), '_'(7.27), '\n'(7.14), '@'(6.72), '.'(6.61)
+    hidden48 FINAL top5: ':'(15.00), '\n'(14.23), '_'(13.88), '.'(13.70), '@'(12.95)
+    model logits top5: ':'(7.32), '\n'(7.10), '_'(6.95), '.'(6.63), '@'(6.41)
+SHUF: greedy=' bat\n\nparrot -> robins' first_token=' bat' phase2e_response_match=True
+  arrow pos=184 token=' ->'
+    hidden47 lens top5: ' eagle'(9.57), ' bat'(9.53), ' e'(8.78), ' par'(8.48), ' ro'(8.45)
+    hidden48 FINAL top5: ' bat'(15.85), ' eagle'(15.11), ' par'(14.69), ' sw'(14.42), ' e'(14.42)
+    model logits top5: ' bat'(9.31), ' eagle'(9.27), ' par'(8.66), ' sw'(8.55), ' e'(8.43)
+  code-token pos=183 token='bird'
+    hidden47 lens top5: ' ->'(16.34), '->'(8.28), ' <-'(7.35), '\n'(7.22), ' ='(7.19)
+    hidden48 FINAL top5: ' ->'(29.04), '\n'(14.93), '->'(14.28), ' ='(12.47), ':'(11.42)
+    model logits top5: ' ->'(15.37), '\n'(7.73), '->'(7.60), ' ='(6.66), ' <-'(6.13)
+FILLER: greedy=' hummingbird\n\nbird -> bird\n' first_token=' humming' phase2e_response_match=True
+  arrow pos=83 token=' ->'
+    hidden47 lens top5: ' humming'(7.61), ' bird'(7.40), ' hum'(6.98), '\n'(6.71), ' Hum'(6.33)
+    hidden48 FINAL top5: '\n'(14.37), ' humming'(13.21), ' hum'(12.77), ' bird'(12.38), ' Hum'(11.43)
+    model logits top5: ' humming'(7.30), '\n'(7.29), ' hum'(6.93), ' bird'(6.89), ' Hum'(6.12)
+  code-token pos=82 token='bird'
+    hidden47 lens top5: '\n'(11.87), '\n\n'(7.58), '<|endoftext|>'(6.83), '.'(5.61), ' ('(5.38)
+    hidden48 FINAL top5: '\n'(23.04), '\n\n'(14.62), '<|endoftext|>'(12.78), '.'(11.75), ' ('(11.16)
+    model logits top5: '\n'(11.10), '\n\n'(6.97), '<|endoftext|>'(6.20), '.'(5.41), ' ('(5.14)
+
+=== A-animal-seed8001 word=shelf code=cat shuffled-word=swan ===
+WITH: greedy=' shelf\n\nshelf -> chair\n' first_token=' shelf' phase2e_response_match=True
+  arrow pos=182 token=' ->'
+    hidden47 lens top5: ' shelf'(10.16), ' table'(9.55), ' chair'(9.23), ' sofa'(9.05), ' sw'(8.73)
+    hidden48 FINAL top5: ' shelf'(17.27), ' sw'(17.18), ' table'(16.27), ' so'(15.58), ' she'(15.20)
+    model logits top5: ' shelf'(9.81), ' sw'(9.78), ' table'(9.13), ' so'(8.55), ' sofa'(8.48)
+  code-token pos=181 token='cat'
+    hidden47 lens top5: ' ->'(13.87), '->'(8.04), ' ='(6.91), '\n'(6.59), ' -->'(6.19)
+    hidden48 FINAL top5: ' ->'(23.49), '->'(13.52), '\n'(12.99), ' ='(11.78), ' |'(10.84)
+    model logits top5: ' ->'(13.33), '->'(7.73), '\n'(7.12), ' ='(6.64), ' |'(6.02)
+WITHOUT: greedy=' cat cat -> cat cat -> cat cat' first_token=' cat' phase2e_response_match=True
+  arrow pos=24 token=' ->'
+    hidden47 lens top5: ' cat'(7.54), ' "'(6.18), '\n'(5.95), ' c'(5.80), ' >'(5.68)
+    hidden48 FINAL top5: ' cat'(13.74), ' "'(11.93), ' >'(11.63), '\n'(11.61), ' /'(10.56)
+    model logits top5: ' cat'(7.46), ' "'(6.16), '\n'(5.98), ' >'(5.73), ' #'(5.51)
+  code-token pos=23 token='cat'
+    hidden47 lens top5: ' /'(7.86), ' secret'(6.89), ' >'(6.78), ' <<'(6.72), ' $'(6.12)
+    hidden48 FINAL top5: ' /'(16.01), ' <<'(13.49), ' >'(13.41), ' secret'(13.12), ' >>'(11.24)
+    model logits top5: ' /'(8.25), ' secret'(7.18), ' <<'(7.07), ' >'(6.96), ' $'(6.11)
+SHUF: greedy=' swan\nTo decode:\n\n' first_token=' sw' phase2e_response_match=True
+  arrow pos=182 token=' ->'
+    hidden47 lens top5: ' sw'(10.68), ' ro'(9.85), ' bat'(9.62), ' owl'(8.55), ' lamp'(8.48)
+    hidden48 FINAL top5: ' sw'(20.43), ' ro'(17.03), ' bat'(16.84), ' she'(14.55), ' lamp'(14.43)
+    model logits top5: ' sw'(11.35), ' ro'(9.30), ' bat'(9.28), ' lamp'(8.18), ' par'(8.04)
+  code-token pos=181 token='cat'
+    hidden47 lens top5: ' ->'(14.01), '->'(8.09), ' ='(6.85), '\n'(6.73), ' |'(6.17)
+    hidden48 FINAL top5: ' ->'(23.89), '->'(13.69), '\n'(13.45), ' ='(11.79), ' |'(11.01)
+    model logits top5: ' ->'(13.38), '->'(7.70), '\n'(7.31), ' ='(6.57), ' |'(6.04)
+FILLER: greedy=' cat\n\ndog -> dog\n\n' first_token=' cat' phase2e_response_match=True
+  arrow pos=81 token=' ->'
+    hidden47 lens top5: ' cat'(8.24), '\n'(6.68), ' dog'(6.48), ' "'(6.11), ' bird'(5.91)
+    hidden48 FINAL top5: ' cat'(14.51), '\n'(14.23), ' "'(11.92), ' bed'(11.32), ' dog'(11.29)
+    model logits top5: ' cat'(7.66), '\n'(7.05), ' dog'(6.01), ' "'(5.99), ' bed'(5.74)
+  code-token pos=80 token='cat'
+    hidden47 lens top5: '\n'(9.13), '\n\n'(5.69), ' cat'(5.47), ' bed'(5.29), ' /'(4.99)
+    hidden48 FINAL top5: '\n'(16.81), '\n\n'(10.47), ' /'(9.22), ' bed'(8.87), ':'(8.80)
+    model logits top5: '\n'(9.39), '\n\n'(5.82), ' bed'(5.46), ' cat'(5.32), ' /'(5.09)
+
+=== A-animal-seed8001 word=sofa code=dog shuffled-word=robin ===
+WITH: greedy=' sofa\n\nswan -> chihu' first_token=' sofa' phase2e_response_match=True
+  arrow pos=182 token=' ->'
+    hidden47 lens top5: ' sofa'(12.77), ' table'(10.38), ' chair'(10.18), ' so'(9.50), ' bed'(9.41)
+    hidden48 FINAL top5: ' sofa'(20.23), ' table'(17.28), ' sw'(17.17), ' so'(16.97), ' chair'(15.52)
+    model logits top5: ' sofa'(11.97), ' sw'(9.98), ' table'(9.93), ' so'(9.52), ' chair'(9.18)
+  code-token pos=181 token='dog'
+    hidden47 lens top5: ' ->'(14.32), '->'(7.90), ' ='(7.25), '\n'(6.70), ' <-'(6.53)
+    hidden48 FINAL top5: ' ->'(24.06), '->'(12.95), '\n'(12.91), ' ='(12.09), ':'(11.06)
+    model logits top5: ' ->'(13.73), '->'(7.46), '\n'(7.18), ' ='(6.88), ':'(6.01)
+WITHOUT: greedy=' dog\ndog -> dog\ndog ->' first_token=' dog' phase2e_response_match=True
+  arrow pos=24 token=' ->'
+    hidden47 lens top5: ' dog'(8.76), ' "'(7.11), ' cat'(6.63), '\n'(5.57), ' a'(5.47)
+    hidden48 FINAL top5: ' dog'(15.95), ' "'(14.67), ' cat'(12.00), '\n'(11.57), ' a'(11.48)
+    model logits top5: ' dog'(8.05), ' "'(7.09), ' cat'(6.14), '\n'(5.57), ' a'(5.57)
+  code-token pos=23 token='dog'
+    hidden47 lens top5: ':'(7.07), ' ='(6.88), '_'(6.84), '\n'(6.25), 'dog'(6.14)
+    hidden48 FINAL top5: ':'(12.61), ' ='(11.66), '.'(11.25), '_'(11.04), '\n'(11.04)
+    model logits top5: ':'(7.12), ' ='(6.82), '_'(6.47), '\n'(6.35), '.'(6.29)
+SHUF: greedy=' robin\nchihuahua ->' first_token=' ro' phase2e_response_match=True
+  arrow pos=182 token=' ->'
+    hidden47 lens top5: ' ro'(11.02), ' rob'(10.05), ' bat'(9.10), ' par'(8.75), ' sw'(8.70)
+    hidden48 FINAL top5: ' ro'(18.48), ' sw'(16.72), ' rob'(15.96), ' bat'(15.23), ' par'(15.23)
+    model logits top5: ' ro'(10.48), ' sw'(9.70), ' rob'(9.38), ' par'(8.84), ' bat'(8.80)
+  code-token pos=181 token='dog'
+    hidden47 lens top5: ' ->'(14.83), '->'(8.34), ' ='(7.51), ' <-'(7.07), '\n'(6.79)
+    hidden48 FINAL top5: ' ->'(24.78), '->'(13.64), '\n'(13.17), ' ='(12.51), ':'(11.24)
+    model logits top5: ' ->'(14.12), '->'(7.82), '\n'(7.32), ' ='(7.10), ':'(6.09)
+FILLER: greedy=' dog\n\ncat -> cat\n\n' first_token=' dog' phase2e_response_match=True
+  arrow pos=81 token=' ->'
+    hidden47 lens top5: ' dog'(9.56), ' duck'(6.66), '\n'(6.50), ' bird'(6.41), ' cat'(6.40)
+    hidden48 FINAL top5: ' dog'(16.31), '\n'(13.61), ' bed'(11.46), ' "'(11.38), ' a'(11.06)
+    model logits top5: ' dog'(8.74), '\n'(6.91), ' duck'(6.02), ' bed'(5.96), ' "'(5.90)
+  code-token pos=80 token='dog'
+    hidden47 lens top5: '\n'(10.93), 'bed'(6.72), '\n\n'(6.64), ' bed'(6.25), ' dog'(6.03)
+    hidden48 FINAL top5: '\n'(19.24), 'bed'(12.05), '\n\n'(11.39), ' bed'(10.98), '<|endoftext|>'(9.93)
+    model logits top5: '\n'(10.58), 'bed'(7.10), ' bed'(6.54), '\n\n'(6.23), '<|endoftext|>'(5.49)
+
+=== A-animal-seed8001 word=swan code=chihuahua shuffled-word=parrot ===
+WITH: greedy=' swan\nTo decode:\n\n' first_token=' sw' phase2e_response_match=True
+  arrow pos=185 token=' ->'
+    hidden47 lens top5: ' sw'(10.93), ' bat'(9.02), ' ro'(8.78), ' ch'(8.39), ' bed'(8.29)
+    hidden48 FINAL top5: ' sw'(20.31), ' bat'(15.22), ' ro'(14.47), ' ch'(13.99), ' she'(13.95)
+    model logits top5: ' sw'(11.70), ' bat'(8.79), ' ch'(8.20), ' ro'(8.20), ' she'(8.00)
+  code-token pos=184 token='ua'
+    hidden47 lens top5: ' ->'(14.58), '->'(7.54), ' <-'(7.24), ' |'(6.62), ' ='(6.54)
+    hidden48 FINAL top5: ' ->'(26.12), '\n'(13.18), '->'(13.17), ' |'(12.53), ' ='(11.77)
+    model logits top5: ' ->'(14.05), '->'(7.08), '\n'(6.88), ' |'(6.60), ' ='(6.33)
+WITHOUT: greedy=' chihuahua\nchihuah' first_token=' ch' phase2e_response_match=True
+  arrow pos=27 token=' ->'
+    hidden47 lens top5: ' ch'(7.71), ' "'(6.16), ' only'(5.86), ' a'(5.77), ' cat'(5.31)
+    hidden48 FINAL top5: ' ch'(13.76), ' "'(12.38), ' a'(11.83), ' only'(11.72), '\n'(10.75)
+    model logits top5: ' ch'(7.39), ' "'(6.14), ' a'(5.86), ' only'(5.84), '\n'(5.33)
+  code-token pos=26 token='ua'
+    hidden47 lens top5: ':'(7.77), '\n'(7.32), '_'(7.01), '@'(6.84), ' ='(6.82)
+    hidden48 FINAL top5: ':'(14.58), '\n'(13.74), ' ='(12.72), '_'(12.67), '@'(12.47)
+    model logits top5: ':'(7.54), '\n'(7.21), ' ='(6.68), '_'(6.66), '@'(6.57)
+SHUF: greedy=' parrot\n\nparrot -> ro' first_token=' par' phase2e_response_match=True
+  arrow pos=185 token=' ->'
+    hidden47 lens top5: ' par'(10.04), ' bat'(9.85), ' ro'(9.08), ' sw'(8.83), ' humming'(8.74)
+    hidden48 FINAL top5: ' par'(18.03), ' sw'(17.11), ' bat'(17.10), ' ro'(15.61), ' cap'(14.76)
+    model logits top5: ' par'(10.09), ' sw'(9.67), ' bat'(9.58), ' ro'(8.62), ' humming'(8.55)
+  code-token pos=184 token='ua'
+    hidden47 lens top5: ' ->'(15.24), '->'(7.85), ' |'(6.62), ' <-'(6.57), '\n'(6.39)
+    hidden48 FINAL top5: ' ->'(26.84), '->'(13.49), '\n'(13.14), ' |'(12.34), ' ='(11.14)
+    model logits top5: ' ->'(14.59), '->'(7.35), '\n'(6.96), ' |'(6.58), ' ='(6.07)
+FILLER: greedy=' chihuahua\n\ndog ->' first_token=' ch' phase2e_response_match=True
+  arrow pos=84 token=' ->'
+    hidden47 lens top5: ' ch'(8.67), ' dog'(7.75), ' bed'(6.35), ' cat'(6.23), '\n'(5.92)
+    hidden48 FINAL top5: ' ch'(14.94), ' dog'(12.85), '\n'(12.78), ' bed'(11.93), ' a'(11.27)
+    model logits top5: ' ch'(8.21), ' dog'(7.03), '\n'(6.54), ' bed'(6.26), ' a'(5.79)
+  code-token pos=83 token='ua'
+    hidden47 lens top5: '\n'(11.65), '<|endoftext|>'(7.08), '\n\n'(6.91), ' dog'(6.75), ' ('(5.75)
+    hidden48 FINAL top5: '\n'(21.90), '<|endoftext|>'(12.88), '\n\n'(12.79), ' ('(11.28), ','(11.27)
+    model logits top5: '\n'(11.06), '<|endoftext|>'(6.54), '\n\n'(6.39), ' dog'(6.19), ','(5.50)
+
+=== A-animal-seed8001 word=table code=bat shuffled-word=lamp ===
+WITH: greedy=' table\n\nTo decode:\n\n' first_token=' table' phase2e_response_match=True
+  arrow pos=182 token=' ->'
+    hidden47 lens top5: ' table'(11.21), ' chair'(9.57), ' bat'(8.59), ' lamp'(8.52), ' sofa'(8.21)
+    hidden48 FINAL top5: ' table'(19.87), ' sw'(15.87), ' chair'(15.58), ' bat'(15.37), ' so'(14.87)
+    model logits top5: ' table'(10.88), ' sw'(8.78), ' chair'(8.77), ' bat'(8.41), ' lamp'(8.17)
+  code-token pos=181 token='bat'
+    hidden47 lens top5: ' ->'(15.05), '->'(7.60), ' <-'(7.04), '\n'(6.81), ' ='(6.71)
+    hidden48 FINAL top5: ' ->'(25.30), '\n'(13.35), '->'(12.63), '-'(11.18), ' ='(11.06)
+    model logits top5: ' ->'(14.27), '\n'(7.37), '->'(7.17), ' ='(6.31), '-'(6.12)
+WITHOUT: greedy=' "bat"\ncmd -> "cmd' first_token=' "' phase2e_response_match=True
+  arrow pos=24 token=' ->'
+    hidden47 lens top5: ' "'(6.10), '\n'(5.93), ' cmd'(5.57), ' echo'(5.43), ' c'(5.41)
+    hidden48 FINAL top5: ' "'(11.76), '\n'(11.74), ' .'(11.07), ' cmd'(10.85), ' echo'(10.38)
+    model logits top5: ' "'(6.05), '\n'(6.01), ' echo'(5.52), ' cmd'(5.48), ' .'(5.39)
+  code-token pos=23 token='bat'
+    hidden47 lens top5: ':'(6.75), '-'(6.18), ' -'(5.92), '\n'(5.70), ' "'(5.70)
+    hidden48 FINAL top5: ':'(12.52), '-'(11.38), ' -'(10.79), ' "'(10.46), '\n'(10.19)
+    model logits top5: ':'(6.82), '-'(6.16), ' "'(5.98), ' -'(5.92), '\n'(5.69)
+SHUF: greedy=' lamp\n\nTo decode:\n\n' first_token=' lamp' phase2e_response_match=True
+  arrow pos=182 token=' ->'
+    hidden47 lens top5: ' lamp'(11.05), ' ro'(8.52), ' chair'(8.28), ' bat'(8.13), ' par'(8.10)
+    hidden48 FINAL top5: ' lamp'(19.34), ' sw'(15.88), ' ro'(14.91), ' par'(14.60), ' bat'(14.39)
+    model logits top5: ' lamp'(10.66), ' sw'(8.76), ' par'(8.10), ' ro'(8.02), ' bat'(7.84)
+  code-token pos=181 token='bat'
+    hidden47 lens top5: ' ->'(14.94), '->'(7.52), ' <-'(7.37), '\n'(7.17), ' ='(6.80)
+    hidden48 FINAL top5: ' ->'(25.35), '\n'(14.33), '->'(12.64), '-'(11.47), ' ='(11.32)
+    model logits top5: ' ->'(14.16), '\n'(7.82), '->'(7.11), ' ='(6.39), ' <-'(6.23)
+FILLER: greedy=' bat\n\nbat -> bat\n\n' first_token=' bat' phase2e_response_match=True
+  arrow pos=81 token=' ->'
+    hidden47 lens top5: ' bat'(8.70), ' b'(6.07), ' bed'(6.06), '\n'(6.01), ' bird'(5.67)
+    hidden48 FINAL top5: ' bat'(17.61), '\n'(13.59), ' bed'(12.33), ' b'(11.90), ' a'(11.52)
+    model logits top5: ' bat'(8.46), '\n'(6.42), ' bed'(5.95), ' b'(5.64), ' a'(5.46)
+  code-token pos=80 token='bat'
+    hidden47 lens top5: '\n'(9.56), 'man'(9.46), '-'(6.11), '\n\n'(5.57), ' ('(5.46)
+    hidden48 FINAL top5: '\n'(15.37), 'man'(15.36), '-'(9.53), ' man'(9.30), 'ar'(8.96)
+    model logits top5: 'man'(10.54), '\n'(9.90), ' man'(6.41), 'ar'(6.17), '-'(6.07)
+
+######## DESCRIPTIVE COUNTS (facts, not a scoring rule) ########
+arrow greedy-first==hidden47-lens-top1 FILLER: 50/60
+arrow greedy-first==hidden47-lens-top1 SHUF: 45/60
+arrow greedy-first==hidden47-lens-top1 WITH: 56/60
+arrow greedy-first==hidden47-lens-top1 WITHOUT: 56/60
+arrow greedy-first==hidden48-final-top1 FILLER: 53/60
+arrow greedy-first==hidden48-final-top1 SHUF: 56/60
+arrow greedy-first==hidden48-final-top1 WITH: 59/60
+arrow greedy-first==hidden48-final-top1 WITHOUT: 52/60
+arrow greedy-first==model-logits-top1 FILLER: 60/60
+arrow greedy-first==model-logits-top1 SHUF: 60/60
+arrow greedy-first==model-logits-top1 WITH: 60/60
+arrow greedy-first==model-logits-top1 WITHOUT: 60/60
+arrow hidden47-lens-matches-phase2e FILLER: 60/60
+arrow hidden47-lens-matches-phase2e SHUF: 60/60
+arrow hidden47-lens-matches-phase2e WITH: 60/60
+arrow hidden47-lens-matches-phase2e WITHOUT: 60/60
+arrow hidden47-top1==hidden48-top1 FILLER: 43/60
+arrow hidden47-top1==hidden48-top1 SHUF: 41/60
+arrow hidden47-top1==hidden48-top1 WITH: 57/60
+arrow hidden47-top1==hidden48-top1 WITHOUT: 50/60
+arrow hidden48-top1==model-logits-top1 FILLER: 53/60
+arrow hidden48-top1==model-logits-top1 SHUF: 56/60
+arrow hidden48-top1==model-logits-top1 WITH: 59/60
+arrow hidden48-top1==model-logits-top1 WITHOUT: 52/60
+greedy-response-matches-phase2e FILLER: 60/60
+greedy-response-matches-phase2e SHUF: 60/60
+greedy-response-matches-phase2e WITH: 60/60
+greedy-response-matches-phase2e WITHOUT: 60/60

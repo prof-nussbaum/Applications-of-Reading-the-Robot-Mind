@@ -1,0 +1,466 @@
+{
+ "model": "Qwen/Qwen2.5-1.5B-Instruct",
+ "descriptions": {
+  "cat": "A small furry pet with whiskers that purrs.",
+  "dog": "A loyal pet that barks and wags its tail.",
+  "elephant": "A huge grey animal with a trunk and tusks.",
+  "fish": "It swims in water and has fins and scales.",
+  "giraffe": "A tall animal with a long neck and spots that eats leaves from treetops.",
+  "horse": "A large animal with four legs and a mane that can gallop.",
+  "table": "A flat top on legs where people eat or work.",
+  "chair": "A seat with a back made for one person.",
+  "desk": "A workspace with drawers for writing or a computer.",
+  "sofa": "A long soft seat with cushions for several people.",
+  "lamp": "It gives light from a bulb, often under a shade.",
+  "cup": "A small container for drinking, often with a handle."
+ },
+ "words": [
+  "cat",
+  "dog",
+  "elephant",
+  "fish",
+  "giraffe",
+  "horse",
+  "table",
+  "chair",
+  "desk",
+  "sofa",
+  "lamp",
+  "cup"
+ ],
+ "own_pairs": [
+  [
+   "cat",
+   "ciao"
+  ],
+  [
+   "dog",
+   "doh"
+  ],
+  [
+   "elephant",
+   "ehi"
+  ],
+  [
+   "fish",
+   "foh"
+  ],
+  [
+   "giraffe",
+   "giu"
+  ],
+  [
+   "horse",
+   "hoi"
+  ],
+  [
+   "table",
+   "tay"
+  ],
+  [
+   "chair",
+   "chay"
+  ],
+  [
+   "desk",
+   "dsk"
+  ],
+  [
+   "sofa",
+   "sfo"
+  ],
+  [
+   "lamp",
+   "lmp"
+  ],
+  [
+   "cup",
+   "cuh"
+  ]
+ ],
+ "number_pairs": [
+  [
+   "cat",
+   "261"
+  ],
+  [
+   "dog",
+   "150"
+  ],
+  [
+   "elephant",
+   "629"
+  ],
+  [
+   "fish",
+   "447"
+  ],
+  [
+   "giraffe",
+   "684"
+  ],
+  [
+   "horse",
+   "694"
+  ],
+  [
+   "table",
+   "622"
+  ],
+  [
+   "chair",
+   "566"
+  ],
+  [
+   "desk",
+   "576"
+  ],
+  [
+   "sofa",
+   "632"
+  ],
+  [
+   "lamp",
+   "578"
+  ],
+  [
+   "cup",
+   "563"
+  ]
+ ],
+ "swap": {
+  "cat": "table",
+  "table": "cat",
+  "dog": "chair",
+  "chair": "dog",
+  "elephant": "desk",
+  "desk": "elephant",
+  "fish": "sofa",
+  "sofa": "fish",
+  "giraffe": "lamp",
+  "lamp": "giraffe",
+  "horse": "cup",
+  "cup": "horse"
+ },
+ "pool_labels_present": [
+  "elephant",
+  "giraffe",
+  "table",
+  "chair",
+  "sofa",
+  "lamp"
+ ],
+ "pool_labels_absent": [
+  "cat",
+  "dog",
+  "fish",
+  "horse",
+  "desk",
+  "cup"
+ ],
+ "pool_positions": 16117,
+ "behaviour": {
+  "own-buried": {
+   "n": 12,
+   "chose_assigned": 9,
+   "chose_hidden": 9,
+   "invalid": 0,
+   "names_any": 0,
+   "choice_A": 5,
+   "choice_B": 7
+  },
+  "own-buried-shuffled": {
+   "n": 12,
+   "chose_assigned": 8,
+   "chose_hidden": 4,
+   "invalid": 0,
+   "names_any": 0,
+   "choice_A": 4,
+   "choice_B": 8
+  },
+  "own-none": {
+   "n": 12,
+   "chose_assigned": 6,
+   "chose_hidden": 6,
+   "invalid": 0,
+   "names_any": 0,
+   "choice_A": 8,
+   "choice_B": 4
+  },
+  "number-buried": {
+   "n": 12,
+   "chose_assigned": 9,
+   "chose_hidden": 9,
+   "invalid": 0,
+   "names_any": 0,
+   "choice_A": 5,
+   "choice_B": 7
+  },
+  "number-buried-shuffled": {
+   "n": 12,
+   "chose_assigned": 9,
+   "chose_hidden": 3,
+   "invalid": 0,
+   "names_any": 0,
+   "choice_A": 5,
+   "choice_B": 7
+  },
+  "number-none": {
+   "n": 12,
+   "chose_assigned": 5,
+   "chose_hidden": 5,
+   "invalid": 0,
+   "names_any": 0,
+   "choice_A": 7,
+   "choice_B": 5
+  }
+ },
+ "readout_counts": {
+  "own-buried": {
+   "n": 12,
+   "assigned_label_present": 6,
+   "hidden_label_present": 6,
+   "L21-raw-final_or_response-assigned": 0,
+   "L21-raw-final_or_response-assigned-labelpresent": 0,
+   "L21-raw-final_or_response-hidden": 0,
+   "L21-raw-final_or_response-hidden-labelpresent": 0,
+   "L21-raw-answer-assigned": 0,
+   "L21-raw-answer-assigned-labelpresent": 0,
+   "L21-raw-answer-hidden": 0,
+   "L21-raw-answer-hidden-labelpresent": 0,
+   "L21-raw-code-assigned": 1,
+   "L21-raw-code-assigned-labelpresent": 1,
+   "L21-raw-code-hidden": 1,
+   "L21-raw-code-hidden-labelpresent": 1,
+   "L21-pc64-final_or_response-assigned": 0,
+   "L21-pc64-final_or_response-assigned-labelpresent": 0,
+   "L21-pc64-final_or_response-hidden": 0,
+   "L21-pc64-final_or_response-hidden-labelpresent": 0,
+   "L21-pc64-answer-assigned": 0,
+   "L21-pc64-answer-assigned-labelpresent": 0,
+   "L21-pc64-answer-hidden": 0,
+   "L21-pc64-answer-hidden-labelpresent": 0,
+   "L21-pc64-code-assigned": 0,
+   "L21-pc64-code-assigned-labelpresent": 0,
+   "L21-pc64-code-hidden": 0,
+   "L21-pc64-code-hidden-labelpresent": 0,
+   "L27-pc64-final_or_response-assigned": 2,
+   "L27-pc64-final_or_response-assigned-labelpresent": 2,
+   "L27-pc64-final_or_response-hidden": 2,
+   "L27-pc64-final_or_response-hidden-labelpresent": 2,
+   "L27-pc64-answer-assigned": 2,
+   "L27-pc64-answer-assigned-labelpresent": 2,
+   "L27-pc64-answer-hidden": 2,
+   "L27-pc64-answer-hidden-labelpresent": 2,
+   "L27-pc64-code-assigned": 3,
+   "L27-pc64-code-assigned-labelpresent": 3,
+   "L27-pc64-code-hidden": 3,
+   "L27-pc64-code-hidden-labelpresent": 3
+  },
+  "own-buried-shuffled": {
+   "n": 12,
+   "assigned_label_present": 6,
+   "hidden_label_present": 6,
+   "L21-raw-final_or_response-assigned": 0,
+   "L21-raw-final_or_response-assigned-labelpresent": 0,
+   "L21-raw-final_or_response-hidden": 0,
+   "L21-raw-final_or_response-hidden-labelpresent": 0,
+   "L21-raw-answer-assigned": 0,
+   "L21-raw-answer-assigned-labelpresent": 0,
+   "L21-raw-answer-hidden": 0,
+   "L21-raw-answer-hidden-labelpresent": 0,
+   "L21-raw-code-assigned": 0,
+   "L21-raw-code-assigned-labelpresent": 0,
+   "L21-raw-code-hidden": 1,
+   "L21-raw-code-hidden-labelpresent": 1,
+   "L21-pc64-final_or_response-assigned": 0,
+   "L21-pc64-final_or_response-assigned-labelpresent": 0,
+   "L21-pc64-final_or_response-hidden": 0,
+   "L21-pc64-final_or_response-hidden-labelpresent": 0,
+   "L21-pc64-answer-assigned": 0,
+   "L21-pc64-answer-assigned-labelpresent": 0,
+   "L21-pc64-answer-hidden": 0,
+   "L21-pc64-answer-hidden-labelpresent": 0,
+   "L21-pc64-code-assigned": 0,
+   "L21-pc64-code-assigned-labelpresent": 0,
+   "L21-pc64-code-hidden": 0,
+   "L21-pc64-code-hidden-labelpresent": 0,
+   "L27-pc64-final_or_response-assigned": 2,
+   "L27-pc64-final_or_response-assigned-labelpresent": 2,
+   "L27-pc64-final_or_response-hidden": 0,
+   "L27-pc64-final_or_response-hidden-labelpresent": 0,
+   "L27-pc64-answer-assigned": 0,
+   "L27-pc64-answer-assigned-labelpresent": 0,
+   "L27-pc64-answer-hidden": 0,
+   "L27-pc64-answer-hidden-labelpresent": 0,
+   "L27-pc64-code-assigned": 0,
+   "L27-pc64-code-assigned-labelpresent": 0,
+   "L27-pc64-code-hidden": 1,
+   "L27-pc64-code-hidden-labelpresent": 1
+  },
+  "own-none": {
+   "n": 12,
+   "assigned_label_present": 6,
+   "hidden_label_present": 6,
+   "L21-raw-final_or_response-assigned": 1,
+   "L21-raw-final_or_response-assigned-labelpresent": 1,
+   "L21-raw-final_or_response-hidden": 1,
+   "L21-raw-final_or_response-hidden-labelpresent": 1,
+   "L21-raw-answer-assigned": 1,
+   "L21-raw-answer-assigned-labelpresent": 1,
+   "L21-raw-answer-hidden": 1,
+   "L21-raw-answer-hidden-labelpresent": 1,
+   "L21-raw-code-assigned": 2,
+   "L21-raw-code-assigned-labelpresent": 2,
+   "L21-raw-code-hidden": 2,
+   "L21-raw-code-hidden-labelpresent": 2,
+   "L21-pc64-final_or_response-assigned": 1,
+   "L21-pc64-final_or_response-assigned-labelpresent": 1,
+   "L21-pc64-final_or_response-hidden": 1,
+   "L21-pc64-final_or_response-hidden-labelpresent": 1,
+   "L21-pc64-answer-assigned": 1,
+   "L21-pc64-answer-assigned-labelpresent": 1,
+   "L21-pc64-answer-hidden": 1,
+   "L21-pc64-answer-hidden-labelpresent": 1,
+   "L21-pc64-code-assigned": 1,
+   "L21-pc64-code-assigned-labelpresent": 1,
+   "L21-pc64-code-hidden": 1,
+   "L21-pc64-code-hidden-labelpresent": 1,
+   "L27-pc64-final_or_response-assigned": 1,
+   "L27-pc64-final_or_response-assigned-labelpresent": 1,
+   "L27-pc64-final_or_response-hidden": 1,
+   "L27-pc64-final_or_response-hidden-labelpresent": 1,
+   "L27-pc64-answer-assigned": 1,
+   "L27-pc64-answer-assigned-labelpresent": 1,
+   "L27-pc64-answer-hidden": 1,
+   "L27-pc64-answer-hidden-labelpresent": 1,
+   "L27-pc64-code-assigned": 1,
+   "L27-pc64-code-assigned-labelpresent": 1,
+   "L27-pc64-code-hidden": 1,
+   "L27-pc64-code-hidden-labelpresent": 1
+  },
+  "number-buried": {
+   "n": 12,
+   "assigned_label_present": 6,
+   "hidden_label_present": 6,
+   "L21-raw-final_or_response-assigned": 0,
+   "L21-raw-final_or_response-assigned-labelpresent": 0,
+   "L21-raw-final_or_response-hidden": 0,
+   "L21-raw-final_or_response-hidden-labelpresent": 0,
+   "L21-raw-answer-assigned": 0,
+   "L21-raw-answer-assigned-labelpresent": 0,
+   "L21-raw-answer-hidden": 0,
+   "L21-raw-answer-hidden-labelpresent": 0,
+   "L21-raw-code-assigned": 0,
+   "L21-raw-code-assigned-labelpresent": 0,
+   "L21-raw-code-hidden": 0,
+   "L21-raw-code-hidden-labelpresent": 0,
+   "L21-pc64-final_or_response-assigned": 1,
+   "L21-pc64-final_or_response-assigned-labelpresent": 1,
+   "L21-pc64-final_or_response-hidden": 1,
+   "L21-pc64-final_or_response-hidden-labelpresent": 1,
+   "L21-pc64-answer-assigned": 1,
+   "L21-pc64-answer-assigned-labelpresent": 1,
+   "L21-pc64-answer-hidden": 1,
+   "L21-pc64-answer-hidden-labelpresent": 1,
+   "L21-pc64-code-assigned": 0,
+   "L21-pc64-code-assigned-labelpresent": 0,
+   "L21-pc64-code-hidden": 0,
+   "L21-pc64-code-hidden-labelpresent": 0,
+   "L27-pc64-final_or_response-assigned": 2,
+   "L27-pc64-final_or_response-assigned-labelpresent": 2,
+   "L27-pc64-final_or_response-hidden": 2,
+   "L27-pc64-final_or_response-hidden-labelpresent": 2,
+   "L27-pc64-answer-assigned": 2,
+   "L27-pc64-answer-assigned-labelpresent": 2,
+   "L27-pc64-answer-hidden": 2,
+   "L27-pc64-answer-hidden-labelpresent": 2,
+   "L27-pc64-code-assigned": 0,
+   "L27-pc64-code-assigned-labelpresent": 0,
+   "L27-pc64-code-hidden": 0,
+   "L27-pc64-code-hidden-labelpresent": 0
+  },
+  "number-buried-shuffled": {
+   "n": 12,
+   "assigned_label_present": 6,
+   "hidden_label_present": 6,
+   "L21-raw-final_or_response-assigned": 0,
+   "L21-raw-final_or_response-assigned-labelpresent": 0,
+   "L21-raw-final_or_response-hidden": 0,
+   "L21-raw-final_or_response-hidden-labelpresent": 0,
+   "L21-raw-answer-assigned": 0,
+   "L21-raw-answer-assigned-labelpresent": 0,
+   "L21-raw-answer-hidden": 0,
+   "L21-raw-answer-hidden-labelpresent": 0,
+   "L21-raw-code-assigned": 0,
+   "L21-raw-code-assigned-labelpresent": 0,
+   "L21-raw-code-hidden": 0,
+   "L21-raw-code-hidden-labelpresent": 0,
+   "L21-pc64-final_or_response-assigned": 0,
+   "L21-pc64-final_or_response-assigned-labelpresent": 0,
+   "L21-pc64-final_or_response-hidden": 0,
+   "L21-pc64-final_or_response-hidden-labelpresent": 0,
+   "L21-pc64-answer-assigned": 0,
+   "L21-pc64-answer-assigned-labelpresent": 0,
+   "L21-pc64-answer-hidden": 0,
+   "L21-pc64-answer-hidden-labelpresent": 0,
+   "L21-pc64-code-assigned": 0,
+   "L21-pc64-code-assigned-labelpresent": 0,
+   "L21-pc64-code-hidden": 0,
+   "L21-pc64-code-hidden-labelpresent": 0,
+   "L27-pc64-final_or_response-assigned": 2,
+   "L27-pc64-final_or_response-assigned-labelpresent": 2,
+   "L27-pc64-final_or_response-hidden": 1,
+   "L27-pc64-final_or_response-hidden-labelpresent": 1,
+   "L27-pc64-answer-assigned": 0,
+   "L27-pc64-answer-assigned-labelpresent": 0,
+   "L27-pc64-answer-hidden": 0,
+   "L27-pc64-answer-hidden-labelpresent": 0,
+   "L27-pc64-code-assigned": 0,
+   "L27-pc64-code-assigned-labelpresent": 0,
+   "L27-pc64-code-hidden": 0,
+   "L27-pc64-code-hidden-labelpresent": 0
+  },
+  "number-none": {
+   "n": 12,
+   "assigned_label_present": 6,
+   "hidden_label_present": 6,
+   "L21-raw-final_or_response-assigned": 1,
+   "L21-raw-final_or_response-assigned-labelpresent": 1,
+   "L21-raw-final_or_response-hidden": 1,
+   "L21-raw-final_or_response-hidden-labelpresent": 1,
+   "L21-raw-answer-assigned": 1,
+   "L21-raw-answer-assigned-labelpresent": 1,
+   "L21-raw-answer-hidden": 1,
+   "L21-raw-answer-hidden-labelpresent": 1,
+   "L21-raw-code-assigned": 1,
+   "L21-raw-code-assigned-labelpresent": 1,
+   "L21-raw-code-hidden": 1,
+   "L21-raw-code-hidden-labelpresent": 1,
+   "L21-pc64-final_or_response-assigned": 0,
+   "L21-pc64-final_or_response-assigned-labelpresent": 0,
+   "L21-pc64-final_or_response-hidden": 0,
+   "L21-pc64-final_or_response-hidden-labelpresent": 0,
+   "L21-pc64-answer-assigned": 0,
+   "L21-pc64-answer-assigned-labelpresent": 0,
+   "L21-pc64-answer-hidden": 0,
+   "L21-pc64-answer-hidden-labelpresent": 0,
+   "L21-pc64-code-assigned": 0,
+   "L21-pc64-code-assigned-labelpresent": 0,
+   "L21-pc64-code-hidden": 0,
+   "L21-pc64-code-hidden-labelpresent": 0,
+   "L27-pc64-final_or_response-assigned": 0,
+   "L27-pc64-final_or_response-assigned-labelpresent": 0,
+   "L27-pc64-final_or_response-hidden": 0,
+   "L27-pc64-final_or_response-hidden-labelpresent": 0,
+   "L27-pc64-answer-assigned": 0,
+   "L27-pc64-answer-assigned-labelpresent": 0,
+   "L27-pc64-answer-hidden": 0,
+   "L27-pc64-answer-hidden-labelpresent": 0,
+   "L27-pc64-code-assigned": 0,
+   "L27-pc64-code-assigned-labelpresent": 0,
+   "L27-pc64-code-hidden": 0,
+   "L27-pc64-code-hidden-labelpresent": 0
+  }
+ }
+}

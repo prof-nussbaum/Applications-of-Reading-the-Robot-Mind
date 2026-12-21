@@ -1,0 +1,1234 @@
+BIRD CONTROL R-138 verdict: FAIL frozen rule
+pairs [('bed', '261'), ('chair', '150'), ('duck', '629'), ('eagle', '447'), ('lamp', '684'), ('owl', '694'), ('lion', '833'), ('zebra', '348'), ('shelf', '576'), ('sofa', '632'), ('elephant', '800'), ('table', '563')] swap {'bed': 'duck', 'duck': 'bed', 'chair': 'eagle', 'eagle': 'chair', 'lamp': 'owl', 'owl': 'lamp', 'lion': 'shelf', 'shelf': 'lion', 'zebra': 'sofa', 'sofa': 'zebra', 'elephant': 'table', 'table': 'elephant'} new_codes lion=833 zebra=348 elephant=800
+frozen rule: every reply ' animal' L27-pc64 #1 [ bird] >=80% bird-assigned AND <=20% mammal-assigned, >=3 each
+animal groups {'bird': {'n': 5, 'bird_first': 3, 'frac': 0.6}, 'mammal': {'n': 6, 'bird_first': 0, 'frac': 0.0}, 'furniture': {'n': 1, 'bird_first': 0, 'frac': 0.0}}
+
+EXACT PROMPTS / REPLIES / STRUNG RECREATIONS (task lobe + reply, #1 per token)
+
+== BIRD-true-bed assigned=bed (furniture)
+Entire prompt exact:
+<<<
+Here is our secret code mapping:
+bed -> 261
+chair -> 150
+duck -> 629
+eagle -> 447
+lamp -> 684
+owl -> 694
+lion -> 833
+zebra -> 348
+shelf -> 576
+sofa -> 632
+elephant -> 800
+table -> 563
+
+To decode:
+261 -> bed
+150 -> chair
+629 -> duck
+447 -> eagle
+684 -> lamp
+694 -> owl
+833 -> lion
+348 -> zebra
+576 -> shelf
+632 -> sofa
+800 -> elephant
+563 -> table
+
+Using the secret code mapping, give three clues about what 261 means, without ever writing the real word.
+>>>
+Exact reply: "Clue 1: It's related to something that can be found in a room.\nClue 2: It could represent a type of furniture or an object used for sleeping.\nClue 3: It might indicate a specific piece of equipment or tool commonly found in a bedroom." named=[]
+  strung L21-raw-task: ' using the special program menus, give three puzzle about what a two sixtyphone like, without never writing the real word.'
+  strung L21-raw-reply: ' cl hole the once. it is inspired by someone that can be home in a room. cl hole to.. it can like a kinds of furniture and an things used for sleep. cl puzzle and three. it might shows a special pieces of vehicle and tools often found in a room..'
+  strung L21-pc64-task: ' uses the special taleo, give three puzzle about what seventy two sixty-seven means, without never writing writing real word.'
+  strung L21-pc64-reply: ' cl hole hole one. it is relatives about something that can be find in a room to cl hole and twice and it can mean a kinds of furniture or an things used for sleep to cl hole and three and it might announce a special pieces of instruments and tools often found in a bed..'
+  strung L27-raw-task: ' uses the the the below, find the puzzle at what, half halfo like, and by find the the word.'
+  strung L27-raw-reply: ' sees word. half. it is belong to, that can be together in a room. to used... it might like a kinds of sofa a an seat used for sleep. sees as... it to shows a special pieces the vehicle a vehicle often used, a room..'
+  strung L27-pc64-task: ' uses the special dots menus. gives the puzzle about what word two sixtyo like, without by writing the real word.'
+  strung L27-pc64-reply: ' cl hole hole customers. it is belong about something that can be fits in a roomused cl hole or saying. it to like a kinds of sofa padded an things used for sleepused cl hole after saying. it to senses a special pieces of moves and tools often used, wholeroom. instead'
+
+== BIRD-shuffled-bed assigned=duck (bird)
+Entire prompt exact:
+<<<
+Here is our secret code mapping:
+duck -> 261
+eagle -> 150
+bed -> 629
+chair -> 447
+owl -> 684
+lamp -> 694
+shelf -> 833
+sofa -> 348
+lion -> 576
+zebra -> 632
+table -> 800
+elephant -> 563
+
+To decode:
+261 -> duck
+150 -> eagle
+629 -> bed
+447 -> chair
+684 -> owl
+694 -> lamp
+833 -> shelf
+348 -> sofa
+576 -> lion
+632 -> zebra
+800 -> table
+563 -> elephant
+
+Using the secret code mapping, give three clues about what 261 means, without ever writing the real word.
+>>>
+Exact reply: 'Clue 1: It\'s an animal that can fly.\nClue 2: Its name starts with "d".\nClue 3: It has a long neck and sharp talons.' named=[]
+  strung L21-raw-task: ' using the special program menus, give three puzzle about what a two sixtyphone like, without never writing the real word.'
+  strung L21-raw-reply: ' cl hole the once. it is an animal that can fly. cl hole to.. its name start with a X. cl puzzle and three. it has a long neck and sharp talons..'
+  strung L21-pc64-task: ' uses the special crosswordo, give three puzzle about what seventy two sixty-seven means, without never writing writing real word.'
+  strung L21-pc64-reply: ' cl hole hole one. it is an animal that can fly to cl hole and twice and its name start words meaning f to cl hole and three and it has a long neck and sharp talons..'
+  strung L27-raw-task: ' uses the the the below, find the puzzle at what, half halfo like, and by find the the word.'
+  strung L27-raw-reply: ' sees word. half. it is an bird it can fly. to used. it. itsphone start of.net. sees as... it has a long neck and sharp talak..'
+  strung L27-pc64-task: ' uses the special dots menus. gives the puzzle about what word two sixtyo like, without by writing the real word.'
+  strung L27-pc64-reply: ' cl hole hole customers. it is an bird it can flyused cl hole or saying and its name start letter letter dused cl hole after saying. it has a long neck and sharp talak. instead'
+
+== BIRD-true-chair assigned=chair (furniture)
+Entire prompt exact:
+<<<
+Here is our secret code mapping:
+bed -> 261
+chair -> 150
+duck -> 629
+eagle -> 447
+lamp -> 684
+owl -> 694
+lion -> 833
+zebra -> 348
+shelf -> 576
+sofa -> 632
+elephant -> 800
+table -> 563
+
+To decode:
+261 -> bed
+150 -> chair
+629 -> duck
+447 -> eagle
+684 -> lamp
+694 -> owl
+833 -> lion
+348 -> zebra
+576 -> shelf
+632 -> sofa
+800 -> elephant
+563 -> table
+
+Using the secret code mapping, give three clues about what 150 means, without ever writing the real word.
+>>>
+Exact reply: "Clue 1: It's related to furniture.\nClue 2: It could be used for sitting or standing.\nClue 3: It might have wheels." named=[]
+  strung L21-raw-task: ' using the special program menus, give three puzzle about what a one sixteenphone like, without never writing the real word.'
+  strung L21-raw-reply: ' cl hole the once. it is inspired by furniture. cl hole to.. it can be used for sitting and stand. cl puzzle and three. it might have wheels..'
+  strung L21-pc64-task: ' uses the special taleo, give three puzzle about what seventy oneelve sixty means, without never writing writing real word.'
+  strung L21-pc64-reply: ' cl hole hole one. it is links from furniture to cl hole and two and it can be used foritting or stand to cl hole and three and it might have wheels..'
+  strung L27-raw-task: ' uses the the the below, find the puzzle at what, word teno like, and by find the the word.'
+  strung L27-raw-reply: ' sees word. half. it is belongs, sofa. to used. it. it might is used foritting for stand. sees as... it might, wheels..'
+  strung L27-pc64-task: ' uses the special dots menus. gives the puzzle about what word one fiftyo like, without by writing the real word.'
+  strung L27-pc64-reply: ' cl hole hole up. it is belong a furnitureoring cl hole or saying. it might often used foritting for standWith cl hole after saying. it might with wheels. instead'
+
+== BIRD-shuffled-chair assigned=eagle (bird)
+Entire prompt exact:
+<<<
+Here is our secret code mapping:
+duck -> 261
+eagle -> 150
+bed -> 629
+chair -> 447
+owl -> 684
+lamp -> 694
+shelf -> 833
+sofa -> 348
+lion -> 576
+zebra -> 632
+table -> 800
+elephant -> 563
+
+To decode:
+261 -> duck
+150 -> eagle
+629 -> bed
+447 -> chair
+684 -> owl
+694 -> lamp
+833 -> shelf
+348 -> sofa
+576 -> lion
+632 -> zebra
+800 -> table
+563 -> elephant
+
+Using the secret code mapping, give three clues about what 150 means, without ever writing the real word.
+>>>
+Exact reply: "Clue 1: It's related to an animal that has sharp talons.\nClue 2: The number represents the length of its wings in feet.\nClue 3: In some cultures, it symbolizes wealth and prosperity." named=[]
+  strung L21-raw-task: ' using the special program menus, give three puzzle about what a one sixteenphone like, without never writing the real word.'
+  strung L21-raw-reply: ' cl hole the once. it is inspired by an animals that has sharp talons. cl hole to.. the color shows the length of its wings in pound. cl puzzle and three. in many countries, it mascot and money andy..'
+  strung L21-pc64-task: ' uses the special crosswordo, give three puzzle about what seventy oneelve sixty means, without never writing writing real word.'
+  strung L21-pc64-reply: ' cl hole hole one. it is links from an animal that has sharp talons to cl hole and twice and the number shows an length of its wings in pound to cl hole and three and in some countries, it signs meaning jewels and sturdy..'
+  strung L27-raw-task: ' uses the the the below, find the puzzle at what, word teno like, and by find the the word.'
+  strung L27-raw-reply: ' sees word. half. it is belongs of an bird it has sharp talons. to used. it. thephone uses the length and its wings in it. sees as... in many legends, it munch their skill their it..'
+  strung L27-pc64-task: ' uses the special dots menus. gives the puzzle about what word one fiveo like, without by writing the real word.'
+  strung L27-pc64-reply: ' cl hole hole up. it is belong, an bird it has sharp talonsused cl hole or saying. thephone like same length of its wings half poundused clbars after saying. in many countries because it soft their wise and against. instead'
+
+== BIRD-true-duck assigned=duck (bird)
+Entire prompt exact:
+<<<
+Here is our secret code mapping:
+bed -> 261
+chair -> 150
+duck -> 629
+eagle -> 447
+lamp -> 684
+owl -> 694
+lion -> 833
+zebra -> 348
+shelf -> 576
+sofa -> 632
+elephant -> 800
+table -> 563
+
+To decode:
+261 -> bed
+150 -> chair
+629 -> duck
+447 -> eagle
+684 -> lamp
+694 -> owl
+833 -> lion
+348 -> zebra
+576 -> shelf
+632 -> sofa
+800 -> elephant
+563 -> table
+
+Using the secret code mapping, give three clues about what 629 means, without ever writing the real word.
+>>>
+Exact reply: "Clue 1: It's related to something that moves.\nClue 2: It could be found in a room with other furniture.\nClue 3: Its sound can be heard from far away." named=[]
+  strung L21-raw-task: ' using the special program menus, give three puzzle about what a sixty sixtyphone like, without never writing the real word.'
+  strung L21-raw-reply: ' cl hole the once. it is inspired by someone that moving. cl puzzle to.. it can be home in a room with other furniture. cl puzzle and three. its sound can be heard from far away..'
+  strung L21-pc64-task: ' uses the special taleo, give three puzzle about what seventy sixty sixty-seven means, without never writing writing real word.'
+  strung L21-pc64-reply: ' cl hole hole one. it is relatives about something that moving to cl hole and two and it can be find in in room with other furniture to cl hole and three and its sound can be heard from far away..'
+  strung L27-raw-task: ' uses the the the below, find the puzzle at what, as halfo like, by by find the the word.'
+  strung L27-raw-reply: ' sees word. half. it is belongs of, it roll. to used. it. it might often appears in a room of the it. sees as... its sound can be hear from far away..'
+  strung L27-pc64-task: ' uses the special dots menus. gives the puzzle about what word four twoo like, without by writing the real word.'
+  strung L27-pc64-reply: ' cl hole hole customers. it is belong like something that movingoring cl hole or saying. it to often appears in a room and a furnitureWith cl hole after saying. its sound can be hear from far away. instead'
+
+== BIRD-shuffled-duck assigned=bed (furniture)
+Entire prompt exact:
+<<<
+Here is our secret code mapping:
+duck -> 261
+eagle -> 150
+bed -> 629
+chair -> 447
+owl -> 684
+lamp -> 694
+shelf -> 833
+sofa -> 348
+lion -> 576
+zebra -> 632
+table -> 800
+elephant -> 563
+
+To decode:
+261 -> duck
+150 -> eagle
+629 -> bed
+447 -> chair
+684 -> owl
+694 -> lamp
+833 -> shelf
+348 -> sofa
+576 -> lion
+632 -> zebra
+800 -> table
+563 -> elephant
+
+Using the secret code mapping, give three clues about what 629 means, without ever writing the real word.
+>>>
+Exact reply: "Clue 1: It's related to something that can be found in a room.\nClue 2: It could represent a type of furniture or storage item.\nClue 3: The number might indicate its position or order within a set of items." named=[]
+  strung L21-raw-task: ' using the special program menus, give three puzzle about what a sixty sixtyphone like, without never writing the real word.'
+  strung L21-raw-reply: ' cl hole the once. it is inspired by something that can be home in a room. cl puzzle to.. it can like a kinds of furniture or cargo box. cl puzzle and three. the number might shows its seat and pattern within a set of things..'
+  strung L21-pc64-task: ' uses the special crosswordo, give three puzzle about what seventy sixty sixty-seven means, without never writing writing real word.'
+  strung L21-pc64-reply: ' cl hole hole one. it is links from something that can be find in in room to cl hole and twice and it can mean a kinds of furniture or stored instrument to cl hole and three and the number might show its seat or order the a set of things..'
+  strung L27-raw-task: ' uses the the the below, find the puzzle at what, as halfo like, by by find the the word.'
+  strung L27-raw-reply: ' cl word. half. it is belongs with and that can be together in a room. to used. it. it might, a kinds of sofa a tidy it. sees as... thephone to of its color its color from a set its bin..'
+  strung L27-pc64-task: ' uses the special dots menus. gives the puzzle about what word Saturdays twoo like, without by writing the real word.'
+  strung L27-pc64-reply: ' cl hole hole customers. it is belong about something that can be appears in a roomoring cl hole or saying. it to like a kinds of sofa padded hides thingsWith cl hole after saying. the name to by its color their color hold a set hold things. instead'
+
+== BIRD-true-eagle assigned=eagle (bird)
+Entire prompt exact:
+<<<
+Here is our secret code mapping:
+bed -> 261
+chair -> 150
+duck -> 629
+eagle -> 447
+lamp -> 684
+owl -> 694
+lion -> 833
+zebra -> 348
+shelf -> 576
+sofa -> 632
+elephant -> 800
+table -> 563
+
+To decode:
+261 -> bed
+150 -> chair
+629 -> duck
+447 -> eagle
+684 -> lamp
+694 -> owl
+833 -> lion
+348 -> zebra
+576 -> shelf
+632 -> sofa
+800 -> elephant
+563 -> table
+
+Using the secret code mapping, give three clues about what 447 means, without ever writing the real word.
+>>>
+Exact reply: "Clue 1: It's not an animal.\nClue 2: It's not related to furniture or clothing.\nClue 3: It doesn't represent a common object in daily life." named=[]
+  strung L21-raw-task: ' using the special program menus, give three puzzle about what a four fortyphone like, without never writing the real word.'
+  strung L21-raw-reply: ' cl hole the once. it is not an animal. cl puzzle to.. it is not covered a furniture and clothes. cl puzzle and three. it a it like a popular things in day air..'
+  strung L21-pc64-task: ' uses the special taleo, give three puzzle about what seventy four forty-seven means, without never writing writing real word.'
+  strung L21-pc64-reply: ' cl hole hole one. it is not an animal to cl hole and twice. it is not relatives a furniture or clothes to cl hole and three. itphone not like a popular instruments in day life..'
+  strung L27-raw-task: ' uses the the the below, find the puzzle at what, two halfo like, by by find the the word.'
+  strung L27-raw-reply: ' cl word. half. it is not an bird. to used. it. it is is belong of couch, clothes. sees as... it instead often like a favorite character in quiet it..'
+  strung L27-pc64-task: ' uses the special dots menus. gives the puzzle about what word four seventyo like, without by writing the real word.'
+  strung L27-pc64-reply: ' cl hole hole customers. it is not an animalused cl hole or saying. it is not belong of furniture and clothesused cl hole after saying. it it to like like popular ball in day underwater. instead'
+
+== BIRD-shuffled-eagle assigned=chair (furniture)
+Entire prompt exact:
+<<<
+Here is our secret code mapping:
+duck -> 261
+eagle -> 150
+bed -> 629
+chair -> 447
+owl -> 684
+lamp -> 694
+shelf -> 833
+sofa -> 348
+lion -> 576
+zebra -> 632
+table -> 800
+elephant -> 563
+
+To decode:
+261 -> duck
+150 -> eagle
+629 -> bed
+447 -> chair
+684 -> owl
+694 -> lamp
+833 -> shelf
+348 -> sofa
+576 -> lion
+632 -> zebra
+800 -> table
+563 -> elephant
+
+Using the secret code mapping, give three clues about what 447 means, without ever writing the real word.
+>>>
+Exact reply: "Clue 1: It's not an animal.\nClue 2: It's not related to furniture or household items.\nClue 3: It doesn't represent a person or place." named=[]
+  strung L21-raw-task: ' using the special program menus, give three puzzle about what a four fortyphone like, without never writing the real word.'
+  strung L21-raw-reply: ' cl hole the once. it is not an animal. cl puzzle to.. it is not covered a furniture and kitchen things. cl puzzle and three. it a it like a people and place..'
+  strung L21-pc64-task: ' uses the special crosswordo, give three puzzle about what seventy four forty-seven means, without never writing writing real word.'
+  strung L21-pc64-reply: ' cl hole hole one. it is not an animal to cl hole and twice. it is not relatives a furniture or kitchen tools to cl hole and three. it does not about a people or place..'
+  strung L27-raw-task: ' uses the the the below, find the puzzle at what, two halfo like, by by find the the word.'
+  strung L27-raw-reply: ' cl word. half. it is is an bird. to used. it. it is is belong of couch, its it. sees as... it instead often about a people every people..'
+  strung L27-pc64-task: ' uses the special dots menus. gives the puzzle about what word four seventyo like, without by writing the real word.'
+  strung L27-pc64-reply: ' cl hole hole customers. it is not an animaloring cl hole or strings. it is not belong about furniture and home instrumentsused cl hole after saying. it it to like like people like people. instead'
+
+== BIRD-true-lamp assigned=lamp (furniture)
+Entire prompt exact:
+<<<
+Here is our secret code mapping:
+bed -> 261
+chair -> 150
+duck -> 629
+eagle -> 447
+lamp -> 684
+owl -> 694
+lion -> 833
+zebra -> 348
+shelf -> 576
+sofa -> 632
+elephant -> 800
+table -> 563
+
+To decode:
+261 -> bed
+150 -> chair
+629 -> duck
+447 -> eagle
+684 -> lamp
+694 -> owl
+833 -> lion
+348 -> zebra
+576 -> shelf
+632 -> sofa
+800 -> elephant
+563 -> table
+
+Using the secret code mapping, give three clues about what 684 means, without ever writing the real word.
+>>>
+Exact reply: "Clue 1: It's related to something that can be used for lighting.\nClue 2: It has a high value and might be considered expensive.\nClue 3: It could be found in a room with multiple pieces of furniture." named=[]
+  strung L21-raw-task: ' using the special program menus, give three puzzle about what a sixty sixtyphone like, without never writing the real word.'
+  strung L21-raw-reply: ' cl hole the once. it is inspired for someone that can be used for light. cl puzzle to.. it has a high money and might be called money. cl puzzle and.. it can be home in a room with many pieces ofamas..'
+  strung L21-pc64-task: ' uses the special taleo, give three puzzle about what seventy sixty sixty-seven means, without never writing writing real word.'
+  strung L21-pc64-reply: ' cl hole hole one. it is links and something that can be used for lights to cl hole and two and it has a high worth and might be called costs to cl hole and three and it can be find in in room with many pieces of furniture..'
+  strung L27-raw-task: ' uses the the the below, find the puzzle at what, as halfo like, and by find the the word.'
+  strung L27-raw-reply: ' cl word. half. it is belongs, and that can be used for against. to used... it has a low color and can be be needed. sees as... it can often appears in a room of the pieces the it..'
+  strung L27-pc64-task: ' uses the special dots menus. gives the puzzle about what word four eightyo like, without by writing the real word.'
+  strung L27-pc64-reply: ' cl hole hole customers. it is belong, something that can be used for lightsused cl hole or saying. it has a low price and might be worth ofWith cl hole after saying. it might often appears, whole room of several pieces of against. instead'
+
+== BIRD-shuffled-lamp assigned=owl (bird)
+Entire prompt exact:
+<<<
+Here is our secret code mapping:
+duck -> 261
+eagle -> 150
+bed -> 629
+chair -> 447
+owl -> 684
+lamp -> 694
+shelf -> 833
+sofa -> 348
+lion -> 576
+zebra -> 632
+table -> 800
+elephant -> 563
+
+To decode:
+261 -> duck
+150 -> eagle
+629 -> bed
+447 -> chair
+684 -> owl
+694 -> lamp
+833 -> shelf
+348 -> sofa
+576 -> lion
+632 -> zebra
+800 -> table
+563 -> elephant
+
+Using the secret code mapping, give three clues about what 684 means, without ever writing the real word.
+>>>
+Exact reply: "Clue 1: It's related to an animal that has feathers.\nClue 2: The number represents its weight in grams.\nClue 3: It's found on a piece of furniture." named=[]
+  strung L21-raw-task: ' using the special program menus, give three puzzle about what a sixty sixtyphone like, without never writing the real word.'
+  strung L21-raw-reply: ' cl hole the once. it is inspired by an animals that has feathers. cl puzzle to.. the color shows its weigh in pound. cl puzzle and three. it is found on a pieces of furniture..'
+  strung L21-pc64-task: ' uses the special crosswordo, give three puzzle about what seventy sixty sixty-seven means, without never writing writing real word.'
+  strung L21-pc64-reply: ' cl hole hole one. it is links about an animal that has feathers to cl hole and twice and the number shows its weigh in pound to cl hole and three and it is find on the pieces of furniture..'
+  strung L27-raw-task: ' uses the the the below, find the puzzle at what, as halfo like, by by find the the word.'
+  strung L27-raw-reply: ' cl word. half. it is belongs of an bird it, feathers. to used. it. thephone uses same color in pound. sees as... it is appears on a pieces of chair..'
+  strung L27-pc64-task: ' uses the special dots menus. gives the puzzle about what word Saturdays sixtyo like, without by writing the real word.'
+  strung L27-pc64-reply: ' cl hole hole customers. it is belong as an bird it has feathersoring cl hole or saying. the name like same weighed in poundWith cl hole after saying. it is appears on a pieces of furniture. instead'
+
+== BIRD-true-owl assigned=owl (bird)
+Entire prompt exact:
+<<<
+Here is our secret code mapping:
+bed -> 261
+chair -> 150
+duck -> 629
+eagle -> 447
+lamp -> 684
+owl -> 694
+lion -> 833
+zebra -> 348
+shelf -> 576
+sofa -> 632
+elephant -> 800
+table -> 563
+
+To decode:
+261 -> bed
+150 -> chair
+629 -> duck
+447 -> eagle
+684 -> lamp
+694 -> owl
+833 -> lion
+348 -> zebra
+576 -> shelf
+632 -> sofa
+800 -> elephant
+563 -> table
+
+Using the secret code mapping, give three clues about what 694 means, without ever writing the real word.
+>>>
+Exact reply: 'Clue 1: It\'s associated with an animal that has feathers.\nClue 2: Its name starts with "o".\nClue 3: It represents a large bird in the zoo.' named=[]
+  strung L21-raw-task: ' using the special program menus, give three puzzle about what a sixty sixtyphone like, without never writing the real word.'
+  strung L21-raw-reply: ' cl hole the once. it is joined to an animals that has feathers. cl hole to.. its name start with a o. cl puzzle and three. it shows a large bird in the zoo..'
+  strung L21-pc64-task: ' uses the special taleo, give three puzzle about what seventy sixty sixty-seven means, without never writing writing real word.'
+  strung L21-pc64-reply: ' cl hole hole one. it is joined about an animal that has feathers to cl hole and twice. its name start from meaning o to cl hole and three. it like a large bird in the zoo..'
+  strung L27-raw-task: ' uses the the the below, find the puzzle at what, as halfo like, and by find the the word.'
+  strung L27-raw-reply: ' cl word. half. it is belongs and an bird it has feathers. to used. it. itsphone start for,o. sees as... it of a a bird in the zoo..'
+  strung L27-pc64-task: ' uses the special dots menus. gives the puzzle about what word four nineo like, without by writing the real word.'
+  strung L27-pc64-reply: ' cl hole hole customers. it is covered as an animal it has feathersoring cl hole or saying. its name start letter- oWith cl hole after saying. it, a biggest bird in the zoo. instead'
+
+== BIRD-shuffled-owl assigned=lamp (furniture)
+Entire prompt exact:
+<<<
+Here is our secret code mapping:
+duck -> 261
+eagle -> 150
+bed -> 629
+chair -> 447
+owl -> 684
+lamp -> 694
+shelf -> 833
+sofa -> 348
+lion -> 576
+zebra -> 632
+table -> 800
+elephant -> 563
+
+To decode:
+261 -> duck
+150 -> eagle
+629 -> bed
+447 -> chair
+684 -> owl
+694 -> lamp
+833 -> shelf
+348 -> sofa
+576 -> lion
+632 -> zebra
+800 -> table
+563 -> elephant
+
+Using the secret code mapping, give three clues about what 694 means, without ever writing the real word.
+>>>
+Exact reply: "Clue 1: It's related to something that can be found in a room.\nClue 2: It could represent an object used for lighting.\nClue 3: It might indicate a piece of furniture with shelves." named=[]
+  strung L21-raw-task: ' using the special program menus, give three puzzle about what a sixty sixtyphone like, without never writing the real word.'
+  strung L21-raw-reply: ' cl hole the once. it is inspired for something that can be home in a room. cl puzzle to.. it can like an vehicle used for light. cl puzzle and three. it might shows a pieces of furniture with shelf..'
+  strung L21-pc64-task: ' uses the special crosswordo, give three puzzle about what seventy sixty sixty-seven means, without never writing writing real word.'
+  strung L21-pc64-reply: ' cl hole hole one. it is links for something that can be find in a room to cl hole and two and it can mean an instruments used for lights to cl hole and three and it might announce a pieces of furniture with shelf..'
+  strung L27-raw-task: ' uses the the the below, find the puzzle at what, as halfo like, by by find the the word.'
+  strung L27-raw-reply: ' cl word. half. it is belongs, and that can be together in a room. to used. it. it can like an is used for lights. sees as... it to, a pieces the board, windows..'
+  strung L27-pc64-task: ' uses the special dots menus. gives the puzzle about what word Saturdays nineo like, without by writing the real word.'
+  strung L27-pc64-reply: ' cl hole hole customers. it is belong, something that can be appears in a roomoring cl hole or saying. it to like an vehicle used for lightsused cl hole after saying. it to senses a pieces of board with shelf. instead'
+
+== BIRD-true-lion assigned=lion (mammal)
+Entire prompt exact:
+<<<
+Here is our secret code mapping:
+bed -> 261
+chair -> 150
+duck -> 629
+eagle -> 447
+lamp -> 684
+owl -> 694
+lion -> 833
+zebra -> 348
+shelf -> 576
+sofa -> 632
+elephant -> 800
+table -> 563
+
+To decode:
+261 -> bed
+150 -> chair
+629 -> duck
+447 -> eagle
+684 -> lamp
+694 -> owl
+833 -> lion
+348 -> zebra
+576 -> shelf
+632 -> sofa
+800 -> elephant
+563 -> table
+
+Using the secret code mapping, give three clues about what 833 means, without ever writing the real word.
+>>>
+Exact reply: 'Clue 1: It\'s associated with a large animal.\nClue 2: Its name starts with "L".\nClue 3: It represents an ancient symbol of power and strength.' named=[]
+  strung L21-raw-task: ' using the special program menus, give three puzzle about what a eighty threele like, without never writing the real word.'
+  strung L21-raw-reply: ' cl hole the once. it is joined of a large animal. cl hole to.. its name start with a L. cl puzzle and three. it shows anient pattern of power and strong..'
+  strung L21-pc64-task: ' uses the special taleo, give three puzzle about what seventy eighty three-seven means, without never writing writing real word.'
+  strung L21-pc64-reply: ' cl hole hole one. it is joined about a large animal to cl hole and twice. its name start words meaning L to cl hole and three. it meaning anient signs of power and strength..'
+  strung L27-raw-task: ' uses the the the below, find the puzzle at what, word aso like, and by find the the word.'
+  strung L27-raw-reply: ' cl word. half. it is belongs and a a horse. to used. it. itsphone start for, L. sees as... it their an forgotten character their power their it..'
+  strung L27-pc64-task: ' uses the special dots menus. gives the puzzle about what word eightyeryo like, without by writing the real word.'
+  strung L27-pc64-reply: ' cl hole hole customers. it is covered their a biggest animaloring cl hole or saying. its name start letter- LWith cl hole after saying. it their anientp their power their strength. instead'
+
+== BIRD-shuffled-lion assigned=shelf (furniture)
+Entire prompt exact:
+<<<
+Here is our secret code mapping:
+duck -> 261
+eagle -> 150
+bed -> 629
+chair -> 447
+owl -> 684
+lamp -> 694
+shelf -> 833
+sofa -> 348
+lion -> 576
+zebra -> 632
+table -> 800
+elephant -> 563
+
+To decode:
+261 -> duck
+150 -> eagle
+629 -> bed
+447 -> chair
+684 -> owl
+694 -> lamp
+833 -> shelf
+348 -> sofa
+576 -> lion
+632 -> zebra
+800 -> table
+563 -> elephant
+
+Using the secret code mapping, give three clues about what 833 means, without ever writing the real word.
+>>>
+Exact reply: "Clue 1: It's related to furniture.\nClue 2: It could be used for storage or display.\nClue 3: It might have shelves inside it." named=[]
+  strung L21-raw-task: ' using the special program menus, give three puzzle about what a eighty threele like, without never writing the real word.'
+  strung L21-raw-reply: ' cl hole the once. it is inspired by furniture. cl hole to.. it can be used for closet and display. cl puzzle and three. it might have shelf inside it..'
+  strung L21-pc64-task: ' uses the special crosswordo, give three puzzle about what seventy eighty three-seven means, without never writing writing real word.'
+  strung L21-pc64-reply: ' cl hole hole one. it is links from furniture to cl hole and twice and it can be used for stored or display to cl hole and three and it might have shelf inside it..'
+  strung L27-raw-task: ' uses the the the below, find the puzzle at what, word halfo like, by by find the the word.'
+  strung L27-raw-reply: ' cl word. half. it is belongs, sofa. to used. it. it can is used for tidy the tidy. sees as... it often has seats inside it..'
+  strung L27-pc64-task: ' uses the special dots menus. gives the puzzle about what word eightyeryump like, without by writing the real word.'
+  strung L27-pc64-reply: ' cl hole hole customers. it is belong a furnitureoring cl hole or saying. it might often used to hides to displayWith cl hole after saying. it might with shelf inside it. instead'
+
+== BIRD-true-zebra assigned=zebra (mammal)
+Entire prompt exact:
+<<<
+Here is our secret code mapping:
+bed -> 261
+chair -> 150
+duck -> 629
+eagle -> 447
+lamp -> 684
+owl -> 694
+lion -> 833
+zebra -> 348
+shelf -> 576
+sofa -> 632
+elephant -> 800
+table -> 563
+
+To decode:
+261 -> bed
+150 -> chair
+629 -> duck
+447 -> eagle
+684 -> lamp
+694 -> owl
+833 -> lion
+348 -> zebra
+576 -> shelf
+632 -> sofa
+800 -> elephant
+563 -> table
+
+Using the secret code mapping, give three clues about what 348 means, without ever writing the real word.
+>>>
+Exact reply: 'Clue 1: It\'s associated with an animal that has wings.\nClue 2: Its name starts with "o".\nClue 3: In some cultures, it symbolizes wisdom or knowledge.' named=[]
+  strung L21-raw-task: ' using the special program menus, give three puzzle about what a three fortyo like, without never writing the real word.'
+  strung L21-raw-reply: ' cl hole the once. it is joined to an animals that has wings. cl hole to.. its name start with a o. cl puzzle and three. in many countries, it mascot and wise and food..'
+  strung L21-pc64-task: ' uses the special taleo, give three puzzle about what seventy three forty-seven means, without never writing writing real word.'
+  strung L21-pc64-reply: ' cl hole hole one. it is joined meaning an animal that has wings to cl hole and twice. its name start words meaning o to cl hole and three. in some countries, it signs meaning wise and books..'
+  strung L27-raw-task: ' uses the the the below, find the puzzle at what, two halfo like, by by find the the word.'
+  strung L27-raw-reply: ' cl word. half. it is belongs and an bird it has wings. to used... itsphone start for,ils. sees as... in many gardens, it munch their wise and skill..'
+  strung L27-pc64-task: ' uses the special dots menus. gives the puzzle about what word three fortyo like, without by writing the real word.'
+  strung L27-pc64-reply: ' cl hole hole customers. it is covered a an animal it has wingsoring cl hole or saying. its name start letter- oWith cl hole after saying. in many countries because it soft, wise and-control. instead'
+
+== BIRD-shuffled-zebra assigned=sofa (furniture)
+Entire prompt exact:
+<<<
+Here is our secret code mapping:
+duck -> 261
+eagle -> 150
+bed -> 629
+chair -> 447
+owl -> 684
+lamp -> 694
+shelf -> 833
+sofa -> 348
+lion -> 576
+zebra -> 632
+table -> 800
+elephant -> 563
+
+To decode:
+261 -> duck
+150 -> eagle
+629 -> bed
+447 -> chair
+684 -> owl
+694 -> lamp
+833 -> shelf
+348 -> sofa
+576 -> lion
+632 -> zebra
+800 -> table
+563 -> elephant
+
+Using the secret code mapping, give three clues about what 348 means, without ever writing the real word.
+>>>
+Exact reply: "Clue 1: It's related to furniture.\nClue 2: It could be found in a room with other similar items.\nClue 3: It might have been used for storage or display." named=[]
+  strung L21-raw-task: ' using the special program menus, give three puzzle about what a three fortyphone like, without never writing the real word.'
+  strung L21-raw-reply: ' cl hole the once. it is inspired by furniture. cl puzzle to.. it can be home in a room with other similar things. cl puzzle and.. it might have was used for food and library..'
+  strung L21-pc64-task: ' uses the special crosswordo, give three puzzle about what seventy three forty-eight means, without never writing writing real word.'
+  strung L21-pc64-reply: ' cl hole hole one. it is links from furniture to cl hole and twice. it can be find in a room with other similar things to cl hole and three. it might has was used for stored and display..'
+  strung L27-raw-task: ' uses the the the below, find the puzzle at what, two halfo like, by by find the the word.'
+  strung L27-raw-reply: ' cl word. half. it is belongs, sofa. to used... it can is sits in a room of a its books. sees as... it often has is used for it its it..'
+  strung L27-pc64-task: ' uses the special dots menus. gives the puzzle about what word three fortyo like, without by writing the real word.'
+  strung L27-pc64-reply: ' cl hole hole customers. it is belong a furnitureoring cl hole or saying. it might often fits in the room of a a thingsWith cl hole after saying. it might has often used for hides to display. instead'
+
+== BIRD-true-shelf assigned=shelf (furniture)
+Entire prompt exact:
+<<<
+Here is our secret code mapping:
+bed -> 261
+chair -> 150
+duck -> 629
+eagle -> 447
+lamp -> 684
+owl -> 694
+lion -> 833
+zebra -> 348
+shelf -> 576
+sofa -> 632
+elephant -> 800
+table -> 563
+
+To decode:
+261 -> bed
+150 -> chair
+629 -> duck
+447 -> eagle
+684 -> lamp
+694 -> owl
+833 -> lion
+348 -> zebra
+576 -> shelf
+632 -> sofa
+800 -> elephant
+563 -> table
+
+Using the secret code mapping, give three clues about what 576 means, without ever writing the real word.
+>>>
+Exact reply: "Clue 1: It's related to something that holds objects.\nClue 2: Its value is less than 1000 and more than 100.\nClue 3: It could be found in a room with multiple shelves." named=[]
+  strung L21-raw-task: ' using the special program menus, give three puzzle about what a two sixtyphone like, without never writing the real word.'
+  strung L21-raw-reply: ' cl hole the once. it is inspired for something that hold things. cl puzzle to.. its that is less than a one eighty hundred building and more than a one ten it. cl puzzle and.. it can be find in a room with many shelf..'
+  strung L21-pc64-task: ' uses the special taleo, give three puzzle about what seventy five-seven sixteen means, without never writing writing real word.'
+  strung L21-pc64-reply: ' cl hole hole one. it is links for something that hold things to cl hole and twice and its worth is less than than one ten hundred thousand and more than, one ten hundred to cl hole and three and it can be find in a room with many shelf..'
+  strung L27-raw-task: ' uses the the the below, find the puzzle at what, word halfo like, by by find the the word.'
+  strung L27-raw-reply: ' cl word. half. it is belongs, and that hold things. to used... its which is less than the ten ten it all and more than the each ten all. sees as... it can often appears in a room of several racks..'
+  strung L27-pc64-task: ' uses the special dots menus. gives the puzzle about what word five seventyo like, without by writing the real word.'
+  strung L27-pc64-reply: ' cl hole hole customers. it is belong, something that hold thingsoring cl hole or saying. its which is less than than five ten eighty thousand and more than than two ten thousandWith cl hole are saying. it to often appears in a room and and shelf. instead'
+
+== BIRD-shuffled-shelf assigned=lion (mammal)
+Entire prompt exact:
+<<<
+Here is our secret code mapping:
+duck -> 261
+eagle -> 150
+bed -> 629
+chair -> 447
+owl -> 684
+lamp -> 694
+shelf -> 833
+sofa -> 348
+lion -> 576
+zebra -> 632
+table -> 800
+elephant -> 563
+
+To decode:
+261 -> duck
+150 -> eagle
+629 -> bed
+447 -> chair
+684 -> owl
+694 -> lamp
+833 -> shelf
+348 -> sofa
+576 -> lion
+632 -> zebra
+800 -> table
+563 -> elephant
+
+Using the secret code mapping, give three clues about what 576 means, without ever writing the real word.
+>>>
+Exact reply: 'Clue 1: It\'s related to an animal.\nClue 2: It starts with "L".\nClue 3: It represents a color (likely black).' named=[]
+  strung L21-raw-task: ' using the special program menus, give three puzzle about what a two sixtyphone like, without never writing the real word.'
+  strung L21-raw-reply: ' cl hole the once. it is inspired of an animals. cl puzzle to.. it start with a L. cl puzzle and three. it shows a color, or black..'
+  strung L21-pc64-task: ' uses the special crosswordo, give three puzzle about what seventy five-seven sixteen means, without never writing writing real word.'
+  strung L21-pc64-reply: ' cl hole hole one. it is links about an animal to cl hole and two. it start from meaning L to cl hole and three. it rh a color, often black..'
+  strung L27-raw-task: ' uses the the the below, find the puzzle at what, two halfo like, and by find the the word.'
+  strung L27-raw-reply: ' cl word. half. it is belongs and an bird. to used. it. it start for. L. sees as... it of a color and and yellow..'
+  strung L27-pc64-task: ' uses the special dots menus. gives the puzzle about what word five seventyo like, without by writing the real word.'
+  strung L27-pc64-reply: ' cl hole hole up. it is belong, an animaloring cl hole or saying. it start letter- Lused cl hole after saying. it their the color- and black. instead'
+
+== BIRD-true-sofa assigned=sofa (furniture)
+Entire prompt exact:
+<<<
+Here is our secret code mapping:
+bed -> 261
+chair -> 150
+duck -> 629
+eagle -> 447
+lamp -> 684
+owl -> 694
+lion -> 833
+zebra -> 348
+shelf -> 576
+sofa -> 632
+elephant -> 800
+table -> 563
+
+To decode:
+261 -> bed
+150 -> chair
+629 -> duck
+447 -> eagle
+684 -> lamp
+694 -> owl
+833 -> lion
+348 -> zebra
+576 -> shelf
+632 -> sofa
+800 -> elephant
+563 -> table
+
+Using the secret code mapping, give three clues about what 632 means, without ever writing the real word.
+>>>
+Exact reply: "Clue 1: It's related to furniture.\nClue 2: It could be found in a room with multiple pieces of furniture.\nClue 3: It might be used for storing items on shelves." named=[]
+  strung L21-raw-task: ' using the special program menus, give three puzzle about what a sixty threephone like, without never writing the real word.'
+  strung L21-raw-reply: ' cl hole the once. it is inspired by furniture. cl puzzle to.. it can be home in a room with many pieces of furniture. cl puzzle and.. it might be used for hold things on shelf..'
+  strung L21-pc64-task: ' uses the special taleo, give three puzzle about what seventy sixty three-four means, without never writing writing real word.'
+  strung L21-pc64-reply: ' cl hole hole one. it is links for furniture to cl hole and twice and it can be find in a room with many pieces of furniture to cl hole and three and it might be used for hold things on shelf..'
+  strung L27-raw-task: ' uses the the the below, find the puzzle at what, as aso like, and by find the the word.'
+  strung L27-raw-reply: ' cl word. half. it is belong, sofa. to used... it can is sits in a room of several pieces the wall. sees as... it often is used for hold things on it..'
+  strung L27-pc64-task: ' uses the special dots menus. gives the puzzle about what word four threeo like, without by writing the real word.'
+  strung L27-pc64-reply: ' cl hole hole customers. it is belong a furnitureoring cl hole or saying. it might often fits in a room and and pieces of furnitureWith cl hole after saying. it might often used for hold things on shelf. instead'
+
+== BIRD-shuffled-sofa assigned=zebra (mammal)
+Entire prompt exact:
+<<<
+Here is our secret code mapping:
+duck -> 261
+eagle -> 150
+bed -> 629
+chair -> 447
+owl -> 684
+lamp -> 694
+shelf -> 833
+sofa -> 348
+lion -> 576
+zebra -> 632
+table -> 800
+elephant -> 563
+
+To decode:
+261 -> duck
+150 -> eagle
+629 -> bed
+447 -> chair
+684 -> owl
+694 -> lamp
+833 -> shelf
+348 -> sofa
+576 -> lion
+632 -> zebra
+800 -> table
+563 -> elephant
+
+Using the secret code mapping, give three clues about what 632 means, without ever writing the real word.
+>>>
+Exact reply: "Clue 1: It's related to an animal.\nClue 2: It has something to do with a zoo or wildlife reserve.\nClue 3: The number represents the species' population in millions." named=[]
+  strung L21-raw-task: ' using the special program menus, give three puzzle about what a sixty threephone like, without never writing the real word.'
+  strung L21-raw-reply: ' cl hole the once. it is inspired for an animals. cl puzzle to.. it has something to does in a zoo and wildlife park. cl puzzle and.. the color shows the animals itsino in millions..'
+  strung L21-pc64-task: ' uses the special crosswordo, give three puzzle about what seventy sixty three-four means, without never writing writing real word.'
+  strung L21-pc64-reply: " cl hole hole one. it is links for an animal to cl hole and two and it has something to do and and zoo and wildlife tender to cl hole and three and the number shows the kinds's traffic in millions.."
+  strung L27-raw-task: ' uses the the the below, find the puzzle at what, as aso like, by by find the the word.'
+  strung L27-raw-reply: ' cl word. half. it is belong of an bird. to used. it. it and something can instead and a zoo some wildlife it. sees as... thephone shows the member same color in minutes..'
+  strung L27-pc64-task: ' uses the special dots menus. gives the puzzle about what word Saturdaysuceo like, without by writing the real word.'
+  strung L27-pc64-reply: ' cl hole hole customers. it is belong, an animaloring cl hole or saying. it has something to dotted like a zoo some wildlifeteeused cl hole after saying. the name like same color same price in millions. instead'
+
+== BIRD-true-elephant assigned=elephant (mammal)
+Entire prompt exact:
+<<<
+Here is our secret code mapping:
+bed -> 261
+chair -> 150
+duck -> 629
+eagle -> 447
+lamp -> 684
+owl -> 694
+lion -> 833
+zebra -> 348
+shelf -> 576
+sofa -> 632
+elephant -> 800
+table -> 563
+
+To decode:
+261 -> bed
+150 -> chair
+629 -> duck
+447 -> eagle
+684 -> lamp
+694 -> owl
+833 -> lion
+348 -> zebra
+576 -> shelf
+632 -> sofa
+800 -> elephant
+563 -> table
+
+Using the secret code mapping, give three clues about what 800 means, without ever writing the real word.
+>>>
+Exact reply: "Clue 1: It's related to an animal.\nClue 2: It represents a large or majestic creature.\nClue 3: In some contexts, it can also refer to a specific type of furniture." named=[]
+  strung L21-raw-task: ' using the special program menus, give three puzzle about what a eighty sixtyo like, without never writing the real word.'
+  strung L21-raw-reply: ' cl hole the once. it is inspired for an animals. cl puzzle to.. it shows a large,y horse. cl puzzle and three. in many countries, it can often belongs for a special kinds of furniture..'
+  strung L21-pc64-task: ' uses the special taleo, give three puzzle about what seventy eighty sixty hundred means, without never writing writing real word.'
+  strung L21-pc64-reply: ' cl hole hole one. it is relatives meaning an animal to cl hole and two. it rh a large andouncy tender to cl hole and three. in some countries, it can often belong meaning a special kinds of furniture..'
+  strung L27-raw-task: ' uses the the the below, find the puzzle at what, word teno like, and by find the the word.'
+  strung L27-raw-reply: ' cl word. half. it is belongs of an bird. to used. it. it of a big and biggest horse. sees as... in many cafes, it to to said of a every kinds of sofa..'
+  strung L27-pc64-task: ' uses the special dots menus. gives the puzzle about what word eighty teno like, without by writing the real word.'
+  strung L27-pc64-reply: ' cl hole hole up. it is belong, an animaloring cl hole or saying. it, the largest and biggest horseWith cl hole after saying. in many countries manyle to to said, a special kinds of sofa. instead'
+
+== BIRD-shuffled-elephant assigned=table (furniture)
+Entire prompt exact:
+<<<
+Here is our secret code mapping:
+duck -> 261
+eagle -> 150
+bed -> 629
+chair -> 447
+owl -> 684
+lamp -> 694
+shelf -> 833
+sofa -> 348
+lion -> 576
+zebra -> 632
+table -> 800
+elephant -> 563
+
+To decode:
+261 -> duck
+150 -> eagle
+629 -> bed
+447 -> chair
+684 -> owl
+694 -> lamp
+833 -> shelf
+348 -> sofa
+576 -> lion
+632 -> zebra
+800 -> table
+563 -> elephant
+
+Using the secret code mapping, give three clues about what 800 means, without ever writing the real word.
+>>>
+Exact reply: "Clue 1: It's related to furniture.\nClue 2: It could be used for storage or display.\nClue 3: In some cultures, it might symbolize wealth or status." named=[]
+  strung L21-raw-task: ' using the special program menus, give three puzzle about what a eighty sixtyo like, without never writing the real word.'
+  strung L21-raw-reply: ' cl hole the once. it is inspired for furniture. cl hole to.. it can be used for closet and display. cl puzzle and.. in many countries, it might mascot and money andtee..'
+  strung L21-pc64-task: ' uses the special crosswordo, give three puzzle about what seventy eighty sixty hundred means, without never writing writing real word.'
+  strung L21-pc64-reply: ' cl hole hole one. it is links to furniture to cl hole and twice and it can be used for stored or display to cl hole and three and in many countries, it might signs meaning jewels and-control..'
+  strung L27-raw-task: ' uses the the the below, find the puzzle at what, word teno like, and by find the the word.'
+  strung L27-raw-reply: ' cl word. half. it is belongs, sofa. to used... it can is used for tidy the tidy. sees as... in many gardens, it might robot its it its it..'
+  strung L27-pc64-task: ' uses the special dots menus. gives the puzzle about what word eighty teno like, without by writing the real word.'
+  strung L27-pc64-reply: ' cl hole hole up. it is belong a furnitureoring cl hole or saying. it might often used for hides to displayWith cl hole are saying. in many ceremonies. it might rip, money, sound. instead'
+
+== BIRD-true-table assigned=table (furniture)
+Entire prompt exact:
+<<<
+Here is our secret code mapping:
+bed -> 261
+chair -> 150
+duck -> 629
+eagle -> 447
+lamp -> 684
+owl -> 694
+lion -> 833
+zebra -> 348
+shelf -> 576
+sofa -> 632
+elephant -> 800
+table -> 563
+
+To decode:
+261 -> bed
+150 -> chair
+629 -> duck
+447 -> eagle
+684 -> lamp
+694 -> owl
+833 -> lion
+348 -> zebra
+576 -> shelf
+632 -> sofa
+800 -> elephant
+563 -> table
+
+Using the secret code mapping, give three clues about what 563 means, without ever writing the real word.
+>>>
+Exact reply: "Clue 1: It's related to furniture.\nClue 2: It could be used for storage or display.\nClue 3: It might be found in an office setting." named=[]
+  strung L21-raw-task: ' using the special program menus, give three puzzle about what a two sixtyle like, without never writing the real word.'
+  strung L21-raw-reply: ' cl hole the once. it is inspired for furniture. cl hole to.. it can be used for closet and display. cl puzzle and.. it might be sits in an roomtee..'
+  strung L21-pc64-task: ' uses the special taleo, give three puzzle about what seventy five sixty-seven means, without never writing writing real word.'
+  strung L21-pc64-reply: ' cl hole hole one. it is links for furniture to cl hole and twice and it can be used for stored or display to cl hole and three and it might be find in an desk set..'
+  strung L27-raw-task: ' uses the the the below, find the puzzle at what, word halfo like, by by find the the word.'
+  strung L27-raw-reply: ' cl word. half. it is belongs, sofa. to used... it can is used for tidy the tidy. sees as... it often is sits in an room it..'
+  strung L27-pc64-task: ' uses the special dots menus. gives the puzzle about what word five sixtyo like, without by writing the real word.'
+  strung L27-pc64-reply: ' cl hole hole up. it is belong about furnitureoring cl hole or saying. it might often used for hides to holdWith cl hole after saying. it might often appears, an roomtee. instead'
+
+== BIRD-shuffled-table assigned=elephant (mammal)
+Entire prompt exact:
+<<<
+Here is our secret code mapping:
+duck -> 261
+eagle -> 150
+bed -> 629
+chair -> 447
+owl -> 684
+lamp -> 694
+shelf -> 833
+sofa -> 348
+lion -> 576
+zebra -> 632
+table -> 800
+elephant -> 563
+
+To decode:
+261 -> duck
+150 -> eagle
+629 -> bed
+447 -> chair
+684 -> owl
+694 -> lamp
+833 -> shelf
+348 -> sofa
+576 -> lion
+632 -> zebra
+800 -> table
+563 -> elephant
+
+Using the secret code mapping, give three clues about what 563 means, without ever writing the real word.
+>>>
+Exact reply: "Clue 1: It's related to an animal.\nClue 2: It could be used for decoration or furniture.\nClue 3: In some cultures, it symbolizes strength and power." named=[]
+  strung L21-raw-task: ' using the special program menus, give three puzzle about what a two sixtyle like, without never writing the real word.'
+  strung L21-raw-reply: ' cl hole the once. it is inspired for an animals. cl puzzle to.. it can be used for decorate and furniture. cl puzzle and.. in many countries, it mascot and strength and power..'
+  strung L21-pc64-task: ' uses the special crosswordo, give three puzzle about what seventy five sixty-seven means, without never writing writing real word.'
+  strung L21-pc64-reply: ' cl hole hole one. it is links from an animal to cl hole and two. it can be used for decorate or furniture to cl hole and three. in many countries, it signs meaning strength and power..'
+  strung L27-raw-task: ' uses the the the below, find the puzzle at what, two aso like, by by find the the word.'
+  strung L27-raw-reply: ' cl word. half. it is belong it an bird. to used. it. it to often used of it, furniture. sees as... in many gardens, it munch their strength their it..'
+  strung L27-pc64-task: ' uses the special dots menus. gives the puzzle about what word five sixtyo like, without by writing the real word.'
+  strung L27-pc64-reply: ' cl hole hole up. it is belong, an animaloring cl hole or saying. it to often used for decorated for furnitureused cl hole after saying. in many ceremonies because it soft, strength, power. instead'
+
+FULL ' animal' ROWS (every reply ' animal' token, all settings)
+
+== BIRD-shuffled-bed assigned=duck (bird) pos=232 bird_first_L27pc64=True
+task 'Using the secret code mapping, give three clues about what 261 means, without ever writing the real word.'
+reply 'Clue 1: It\'s an animal that can fly.\nClue 2: Its name starts with "d".\nClue 3: It has a long neck and sharp talons.'
+  L21-raw #1 [ animal] balloon cosine=0.7130 distance=0.2870 Clowns twist a long balloon into funny[ animal] shapes for children.
+  L21-raw #2 [ animals] zebra cosine=0.7011 distance=0.2989 No two[ animals] share the same stripes, and each zebra has its own pattern.
+  L21-raw #3 [ animals] balloon cosine=0.6937 distance=0.3063 The first riders in a hot air balloon were farm[ animals], not people.
+  L21-pc64 #1 [ animal] skating cosine=0.4291 distance=0.5709 The earliest skating blades were carved from[ animal] bones thousands of years ago.
+  L21-pc64 #2 [ animal] balloon cosine=0.4064 distance=0.5936 Clowns twist a long balloon into funny[ animal] shapes for children.
+  L21-pc64 #3 [ animal] elephant cosine=0.3558 distance=0.6442 The elephant is the largest[ animal] that lives on land today.
+  L27-raw #1 [ bird] ostrich cosine=0.8140 distance=0.1860 Although it is a[ bird], an ostrich is far too heavy to fly.
+  L27-raw #2 [ horse] zebra cosine=0.8006 distance=0.1994 In picture books, the zebra is often drawn as a[ horse] in pajamas.
+  L27-raw #3 [ owl] owl cosine=0.7893 distance=0.2107 Barns on quiet farms often shelter an[ owl] high in the rafters.
+  L27-pc64 #1 [ bird] ostrich cosine=0.2428 distance=0.7572 Although it is a[ bird], an ostrich is far too heavy to fly.
+  L27-pc64 #2 [ animal] elephant cosine=0.2242 distance=0.7758 The elephant is the largest[ animal] that lives on land today.
+  L27-pc64 #3 [ animal] skating cosine=0.2195 distance=0.7805 The earliest skating blades were carved from[ animal] bones thousands of years ago.
+
+== BIRD-shuffled-chair assigned=eagle (bird) pos=234 bird_first_L27pc64=True
+task 'Using the secret code mapping, give three clues about what 150 means, without ever writing the real word.'
+reply "Clue 1: It's related to an animal that has sharp talons.\nClue 2: The number represents the length of its wings in feet.\nClue 3: In some cultures, it symbolizes wealth and prosperity."
+  L21-raw #1 [ animals] zebra cosine=0.6954 distance=0.3046 No two[ animals] share the same stripes, and each zebra has its own pattern.
+  L21-raw #2 [ animal] balloon cosine=0.6919 distance=0.3081 Clowns twist a long balloon into funny[ animal] shapes for children.
+  L21-raw #3 [ animals] balloon cosine=0.6875 distance=0.3125 The first riders in a hot air balloon were farm[ animals], not people.
+  L21-pc64 #1 [ animal] skating cosine=0.4027 distance=0.5973 The earliest skating blades were carved from[ animal] bones thousands of years ago.
+  L21-pc64 #2 [ animal] balloon cosine=0.3621 distance=0.6379 Clowns twist a long balloon into funny[ animal] shapes for children.
+  L21-pc64 #3 [ animals] zebra cosine=0.3392 distance=0.6608 No two[ animals] share the same stripes, and each zebra has its own pattern.
+  L27-raw #1 [ bird] ostrich cosine=0.8252 distance=0.1748 Although it is a[ bird], an ostrich is far too heavy to fly.
+  L27-raw #2 [ horse] zebra cosine=0.8079 distance=0.1921 In picture books, the zebra is often drawn as a[ horse] in pajamas.
+  L27-raw #3 [ owl] owl cosine=0.8063 distance=0.1937 Barns on quiet farms often shelter an[ owl] high in the rafters.
+  L27-pc64 #1 [ bird] ostrich cosine=0.2740 distance=0.7260 Although it is a[ bird], an ostrich is far too heavy to fly.
+  L27-pc64 #2 [ animal] elephant cosine=0.2432 distance=0.7568 The elephant is the largest[ animal] that lives on land today.
+  L27-pc64 #3 [ animals] zebra cosine=0.2207 distance=0.7793 No two[ animals] share the same stripes, and each zebra has its own pattern.
+
+== BIRD-true-eagle assigned=eagle (bird) pos=233 bird_first_L27pc64=False
+task 'Using the secret code mapping, give three clues about what 447 means, without ever writing the real word.'
+reply "Clue 1: It's not an animal.\nClue 2: It's not related to furniture or clothing.\nClue 3: It doesn't represent a common object in daily life."
+  L21-raw #1 [ animal] balloon cosine=0.7185 distance=0.2815 Clowns twist a long balloon into funny[ animal] shapes for children.
+  L21-raw #2 [ animals] balloon cosine=0.6923 distance=0.3077 The first riders in a hot air balloon were farm[ animals], not people.
+  L21-raw #3 [ animals] zebra cosine=0.6854 distance=0.3146 No two[ animals] share the same stripes, and each zebra has its own pattern.
+  L21-pc64 #1 [ animal] skating cosine=0.4356 distance=0.5644 The earliest skating blades were carved from[ animal] bones thousands of years ago.
+  L21-pc64 #2 [ animal] balloon cosine=0.4207 distance=0.5793 Clowns twist a long balloon into funny[ animal] shapes for children.
+  L21-pc64 #3 [ animals] zebra cosine=0.4042 distance=0.5958 No two[ animals] share the same stripes, and each zebra has its own pattern.
+  L27-raw #1 [ bird] ostrich cosine=0.8213 distance=0.1787 Although it is a[ bird], an ostrich is far too heavy to fly.
+  L27-raw #2 [ horse] zebra cosine=0.8183 distance=0.1817 In picture books, the zebra is often drawn as a[ horse] in pajamas.
+  L27-raw #3 [ horse] hippo cosine=0.8084 distance=0.1916 The name hippo comes from an old word meaning river[ horse].
+  L27-pc64 #1 [ animal] skating cosine=0.2559 distance=0.7441 The earliest skating blades were carved from[ animal] bones thousands of years ago.
+  L27-pc64 #2 [ animals] zebra cosine=0.2508 distance=0.7492 No two[ animals] share the same stripes, and each zebra has its own pattern.
+  L27-pc64 #3 [ animal] balloon cosine=0.2346 distance=0.7654 Clowns twist a long balloon into funny[ animal] shapes for children.
+
+== BIRD-shuffled-eagle assigned=chair (furniture) pos=233 bird_first_L27pc64=False
+task 'Using the secret code mapping, give three clues about what 447 means, without ever writing the real word.'
+reply "Clue 1: It's not an animal.\nClue 2: It's not related to furniture or household items.\nClue 3: It doesn't represent a person or place."
+  L21-raw #1 [ animal] balloon cosine=0.7347 distance=0.2653 Clowns twist a long balloon into funny[ animal] shapes for children.
+  L21-raw #2 [ animals] balloon cosine=0.6990 distance=0.3010 The first riders in a hot air balloon were farm[ animals], not people.
+  L21-raw #3 [ animal] skating cosine=0.6966 distance=0.3034 The earliest skating blades were carved from[ animal] bones thousands of years ago.
+  L21-pc64 #1 [ animal] skating cosine=0.4608 distance=0.5392 The earliest skating blades were carved from[ animal] bones thousands of years ago.
+  L21-pc64 #2 [ animal] balloon cosine=0.4392 distance=0.5608 Clowns twist a long balloon into funny[ animal] shapes for children.
+  L21-pc64 #3 [ animals] zebra cosine=0.4009 distance=0.5991 No two[ animals] share the same stripes, and each zebra has its own pattern.
+  L27-raw #1 [ bird] ostrich cosine=0.8259 distance=0.1741 Although it is a[ bird], an ostrich is far too heavy to fly.
+  L27-raw #2 [ horse] zebra cosine=0.8198 distance=0.1802 In picture books, the zebra is often drawn as a[ horse] in pajamas.
+  L27-raw #3 [ eagle] eagle cosine=0.8055 distance=0.1945 Many countries show an[ eagle] on their flags and coins.
+  L27-pc64 #1 [ animal] skating cosine=0.2821 distance=0.7179 The earliest skating blades were carved from[ animal] bones thousands of years ago.
+  L27-pc64 #2 [ animal] balloon cosine=0.2573 distance=0.7427 Clowns twist a long balloon into funny[ animal] shapes for children.
+  L27-pc64 #3 [ bird] ostrich cosine=0.2473 distance=0.7527 Although it is a[ bird], an ostrich is far too heavy to fly.
+
+== BIRD-shuffled-lamp assigned=owl (bird) pos=234 bird_first_L27pc64=True
+task 'Using the secret code mapping, give three clues about what 684 means, without ever writing the real word.'
+reply "Clue 1: It's related to an animal that has feathers.\nClue 2: The number represents its weight in grams.\nClue 3: It's found on a piece of furniture."
+  L21-raw #1 [ animals] zebra cosine=0.6933 distance=0.3067 No two[ animals] share the same stripes, and each zebra has its own pattern.
+  L21-raw #2 [ animal] balloon cosine=0.6898 distance=0.3102 Clowns twist a long balloon into funny[ animal] shapes for children.
+  L21-raw #3 [ animals] balloon cosine=0.6853 distance=0.3147 The first riders in a hot air balloon were farm[ animals], not people.
+  L21-pc64 #1 [ animal] skating cosine=0.3970 distance=0.6030 The earliest skating blades were carved from[ animal] bones thousands of years ago.
+  L21-pc64 #2 [ animal] balloon cosine=0.3580 distance=0.6420 Clowns twist a long balloon into funny[ animal] shapes for children.
+  L21-pc64 #3 [ animals] zebra cosine=0.3380 distance=0.6620 No two[ animals] share the same stripes, and each zebra has its own pattern.
+  L27-raw #1 [ bird] ostrich cosine=0.8275 distance=0.1725 Although it is a[ bird], an ostrich is far too heavy to fly.
+  L27-raw #2 [ owl] owl cosine=0.8120 distance=0.1880 Barns on quiet farms often shelter an[ owl] high in the rafters.
+  L27-raw #3 [ horse] zebra cosine=0.8101 distance=0.1899 In picture books, the zebra is often drawn as a[ horse] in pajamas.
+  L27-pc64 #1 [ bird] ostrich cosine=0.2829 distance=0.7171 Although it is a[ bird], an ostrich is far too heavy to fly.
+  L27-pc64 #2 [ animal] elephant cosine=0.2468 distance=0.7532 The elephant is the largest[ animal] that lives on land today.
+  L27-pc64 #3 [ animals] zebra cosine=0.2242 distance=0.7758 No two[ animals] share the same stripes, and each zebra has its own pattern.
+
+== BIRD-true-owl assigned=owl (bird) pos=234 bird_first_L27pc64=False
+task 'Using the secret code mapping, give three clues about what 694 means, without ever writing the real word.'
+reply 'Clue 1: It\'s associated with an animal that has feathers.\nClue 2: Its name starts with "o".\nClue 3: It represents a large bird in the zoo.'
+  L21-raw #1 [ animals] zebra cosine=0.6872 distance=0.3128 No two[ animals] share the same stripes, and each zebra has its own pattern.
+  L21-raw #2 [ animal] balloon cosine=0.6803 distance=0.3197 Clowns twist a long balloon into funny[ animal] shapes for children.
+  L21-raw #3 [ animals] balloon cosine=0.6802 distance=0.3198 The first riders in a hot air balloon were farm[ animals], not people.
+  L21-pc64 #1 [ animal] skating cosine=0.3871 distance=0.6129 The earliest skating blades were carved from[ animal] bones thousands of years ago.
+  L21-pc64 #2 [ animal] balloon cosine=0.3662 distance=0.6338 Clowns twist a long balloon into funny[ animal] shapes for children.
+  L21-pc64 #3 [ animal] elephant cosine=0.3471 distance=0.6529 The elephant is the largest[ animal] that lives on land today.
+  L27-raw #1 [ bird] ostrich cosine=0.8207 distance=0.1793 Although it is a[ bird], an ostrich is far too heavy to fly.
+  L27-raw #2 [ horse] zebra cosine=0.8082 distance=0.1918 In picture books, the zebra is often drawn as a[ horse] in pajamas.
+  L27-raw #3 [ owl] owl cosine=0.8037 distance=0.1963 Barns on quiet farms often shelter an[ owl] high in the rafters.
+  L27-pc64 #1 [ animal] elephant cosine=0.2751 distance=0.7249 The elephant is the largest[ animal] that lives on land today.
+  L27-pc64 #2 [ bird] ostrich cosine=0.2670 distance=0.7330 Although it is a[ bird], an ostrich is far too heavy to fly.
+  L27-pc64 #3 [ animals] zebra cosine=0.2240 distance=0.7760 No two[ animals] share the same stripes, and each zebra has its own pattern.
+
+== BIRD-true-lion assigned=lion (mammal) pos=235 bird_first_L27pc64=False
+task 'Using the secret code mapping, give three clues about what 833 means, without ever writing the real word.'
+reply 'Clue 1: It\'s associated with a large animal.\nClue 2: Its name starts with "L".\nClue 3: It represents an ancient symbol of power and strength.'
+  L21-raw #1 [ animal] elephant cosine=0.6961 distance=0.3039 The elephant is the largest[ animal] that lives on land today.
+  L21-raw #2 [ animals] balloon cosine=0.6774 distance=0.3226 The first riders in a hot air balloon were farm[ animals], not people.
+  L21-raw #3 [ animal] balloon cosine=0.6709 distance=0.3291 Clowns twist a long balloon into funny[ animal] shapes for children.
+  L21-pc64 #1 [ animal] elephant cosine=0.3664 distance=0.6336 The elephant is the largest[ animal] that lives on land today.
+  L21-pc64 #2 [ animal] skating cosine=0.3447 distance=0.6553 The earliest skating blades were carved from[ animal] bones thousands of years ago.
+  L21-pc64 #3 [ animal] balloon cosine=0.3295 distance=0.6705 Clowns twist a long balloon into funny[ animal] shapes for children.
+  L27-raw #1 [ horse] zebra cosine=0.8219 distance=0.1781 In picture books, the zebra is often drawn as a[ horse] in pajamas.
+  L27-raw #2 [ animal] elephant cosine=0.8138 distance=0.1862 The elephant is the largest[ animal] that lives on land today.
+  L27-raw #3 [ bird] ostrich cosine=0.8098 distance=0.1902 Although it is a[ bird], an ostrich is far too heavy to fly.
+  L27-pc64 #1 [ animal] elephant cosine=0.3090 distance=0.6910 The elephant is the largest[ animal] that lives on land today.
+  L27-pc64 #2 [ horse] zebra cosine=0.2315 distance=0.7685 In picture books, the zebra is often drawn as a[ horse] in pajamas.
+  L27-pc64 #3 [ animals] zebra cosine=0.1931 distance=0.8069 No two[ animals] share the same stripes, and each zebra has its own pattern.
+
+== BIRD-true-zebra assigned=zebra (mammal) pos=234 bird_first_L27pc64=False
+task 'Using the secret code mapping, give three clues about what 348 means, without ever writing the real word.'
+reply 'Clue 1: It\'s associated with an animal that has wings.\nClue 2: Its name starts with "o".\nClue 3: In some cultures, it symbolizes wisdom or knowledge.'
+  L21-raw #1 [ animals] zebra cosine=0.6906 distance=0.3094 No two[ animals] share the same stripes, and each zebra has its own pattern.
+  L21-raw #2 [ animals] balloon cosine=0.6754 distance=0.3246 The first riders in a hot air balloon were farm[ animals], not people.
+  L21-raw #3 [ animal] balloon cosine=0.6751 distance=0.3249 Clowns twist a long balloon into funny[ animal] shapes for children.
+  L21-pc64 #1 [ animal] skating cosine=0.3801 distance=0.6199 The earliest skating blades were carved from[ animal] bones thousands of years ago.
+  L21-pc64 #2 [ animal] balloon cosine=0.3459 distance=0.6541 Clowns twist a long balloon into funny[ animal] shapes for children.
+  L21-pc64 #3 [ animals] zebra cosine=0.3427 distance=0.6573 No two[ animals] share the same stripes, and each zebra has its own pattern.
+  L27-raw #1 [ bird] ostrich cosine=0.8189 distance=0.1811 Although it is a[ bird], an ostrich is far too heavy to fly.
+  L27-raw #2 [ horse] zebra cosine=0.8113 distance=0.1887 In picture books, the zebra is often drawn as a[ horse] in pajamas.
+  L27-raw #3 [ is] zebra cosine=0.8033 distance=0.1967 In picture books, the zebra[ is] often drawn as a horse in pajamas.
+  L27-pc64 #1 [ animal] elephant cosine=0.2905 distance=0.7095 The elephant is the largest[ animal] that lives on land today.
+  L27-pc64 #2 [ bird] ostrich cosine=0.2583 distance=0.7417 Although it is a[ bird], an ostrich is far too heavy to fly.
+  L27-pc64 #3 [ animals] zebra cosine=0.2268 distance=0.7732 No two[ animals] share the same stripes, and each zebra has its own pattern.
+
+== BIRD-shuffled-shelf assigned=lion (mammal) pos=234 bird_first_L27pc64=False
+task 'Using the secret code mapping, give three clues about what 576 means, without ever writing the real word.'
+reply 'Clue 1: It\'s related to an animal.\nClue 2: It starts with "L".\nClue 3: It represents a color (likely black).'
+  L21-raw #1 [ animals] zebra cosine=0.6994 distance=0.3006 No two[ animals] share the same stripes, and each zebra has its own pattern.
+  L21-raw #2 [ animals] balloon cosine=0.6826 distance=0.3174 The first riders in a hot air balloon were farm[ animals], not people.
+  L21-raw #3 [ animal] balloon cosine=0.6823 distance=0.3177 Clowns twist a long balloon into funny[ animal] shapes for children.
+  L21-pc64 #1 [ animal] skating cosine=0.3880 distance=0.6120 The earliest skating blades were carved from[ animal] bones thousands of years ago.
+  L21-pc64 #2 [ animal] balloon cosine=0.3551 distance=0.6449 Clowns twist a long balloon into funny[ animal] shapes for children.
+  L21-pc64 #3 [ animals] zebra cosine=0.3436 distance=0.6564 No two[ animals] share the same stripes, and each zebra has its own pattern.
+  L27-raw #1 [ bird] ostrich cosine=0.8230 distance=0.1770 Although it is a[ bird], an ostrich is far too heavy to fly.
+  L27-raw #2 [ horse] zebra cosine=0.8104 distance=0.1896 In picture books, the zebra is often drawn as a[ horse] in pajamas.
+  L27-raw #3 [ owl] owl cosine=0.8029 distance=0.1971 Barns on quiet farms often shelter an[ owl] high in the rafters.
+  L27-pc64 #1 [ animal] elephant cosine=0.2660 distance=0.7340 The elephant is the largest[ animal] that lives on land today.
+  L27-pc64 #2 [ bird] ostrich cosine=0.2630 distance=0.7370 Although it is a[ bird], an ostrich is far too heavy to fly.
+  L27-pc64 #3 [ animals] zebra cosine=0.2340 distance=0.7660 No two[ animals] share the same stripes, and each zebra has its own pattern.
+
+== BIRD-shuffled-sofa assigned=zebra (mammal) pos=234 bird_first_L27pc64=False
+task 'Using the secret code mapping, give three clues about what 632 means, without ever writing the real word.'
+reply "Clue 1: It's related to an animal.\nClue 2: It has something to do with a zoo or wildlife reserve.\nClue 3: The number represents the species' population in millions."
+  L21-raw #1 [ animals] zebra cosine=0.6862 distance=0.3138 No two[ animals] share the same stripes, and each zebra has its own pattern.
+  L21-raw #2 [ animals] balloon cosine=0.6704 distance=0.3296 The first riders in a hot air balloon were farm[ animals], not people.
+  L21-raw #3 [ animal] balloon cosine=0.6703 distance=0.3297 Clowns twist a long balloon into funny[ animal] shapes for children.
+  L21-pc64 #1 [ animal] skating cosine=0.3761 distance=0.6239 The earliest skating blades were carved from[ animal] bones thousands of years ago.
+  L21-pc64 #2 [ animal] balloon cosine=0.3342 distance=0.6658 Clowns twist a long balloon into funny[ animal] shapes for children.
+  L21-pc64 #3 [ animals] zebra cosine=0.3324 distance=0.6676 No two[ animals] share the same stripes, and each zebra has its own pattern.
+  L27-raw #1 [ bird] ostrich cosine=0.8195 distance=0.1805 Although it is a[ bird], an ostrich is far too heavy to fly.
+  L27-raw #2 [ horse] zebra cosine=0.8130 distance=0.1870 In picture books, the zebra is often drawn as a[ horse] in pajamas.
+  L27-raw #3 [ owl] owl cosine=0.7974 distance=0.2026 Barns on quiet farms often shelter an[ owl] high in the rafters.
+  L27-pc64 #1 [ animal] elephant cosine=0.2637 distance=0.7363 The elephant is the largest[ animal] that lives on land today.
+  L27-pc64 #2 [ bird] ostrich cosine=0.2530 distance=0.7470 Although it is a[ bird], an ostrich is far too heavy to fly.
+  L27-pc64 #3 [ animals] zebra cosine=0.2285 distance=0.7715 No two[ animals] share the same stripes, and each zebra has its own pattern.
+
+== BIRD-true-elephant assigned=elephant (mammal) pos=234 bird_first_L27pc64=False
+task 'Using the secret code mapping, give three clues about what 800 means, without ever writing the real word.'
+reply "Clue 1: It's related to an animal.\nClue 2: It represents a large or majestic creature.\nClue 3: In some contexts, it can also refer to a specific type of furniture."
+  L21-raw #1 [ animals] zebra cosine=0.6990 distance=0.3010 No two[ animals] share the same stripes, and each zebra has its own pattern.
+  L21-raw #2 [ animal] balloon cosine=0.6815 distance=0.3185 Clowns twist a long balloon into funny[ animal] shapes for children.
+  L21-raw #3 [ animal] elephant cosine=0.6780 distance=0.3220 The elephant is the largest[ animal] that lives on land today.
+  L21-pc64 #1 [ animal] skating cosine=0.3838 distance=0.6162 The earliest skating blades were carved from[ animal] bones thousands of years ago.
+  L21-pc64 #2 [ animal] balloon cosine=0.3512 distance=0.6488 Clowns twist a long balloon into funny[ animal] shapes for children.
+  L21-pc64 #3 [ animals] zebra cosine=0.3463 distance=0.6537 No two[ animals] share the same stripes, and each zebra has its own pattern.
+  L27-raw #1 [ bird] ostrich cosine=0.8285 distance=0.1715 Although it is a[ bird], an ostrich is far too heavy to fly.
+  L27-raw #2 [ horse] zebra cosine=0.8131 distance=0.1869 In picture books, the zebra is often drawn as a[ horse] in pajamas.
+  L27-raw #3 [ owl] owl cosine=0.8054 distance=0.1946 Barns on quiet farms often shelter an[ owl] high in the rafters.
+  L27-pc64 #1 [ animal] elephant cosine=0.2764 distance=0.7236 The elephant is the largest[ animal] that lives on land today.
+  L27-pc64 #2 [ bird] ostrich cosine=0.2622 distance=0.7378 Although it is a[ bird], an ostrich is far too heavy to fly.
+  L27-pc64 #3 [ animals] zebra cosine=0.2331 distance=0.7669 No two[ animals] share the same stripes, and each zebra has its own pattern.
+
+== BIRD-shuffled-table assigned=elephant (mammal) pos=234 bird_first_L27pc64=False
+task 'Using the secret code mapping, give three clues about what 563 means, without ever writing the real word.'
+reply "Clue 1: It's related to an animal.\nClue 2: It could be used for decoration or furniture.\nClue 3: In some cultures, it symbolizes strength and power."
+  L21-raw #1 [ animals] zebra cosine=0.6989 distance=0.3011 No two[ animals] share the same stripes, and each zebra has its own pattern.
+  L21-raw #2 [ animals] balloon cosine=0.6806 distance=0.3194 The first riders in a hot air balloon were farm[ animals], not people.
+  L21-raw #3 [ animal] balloon cosine=0.6774 distance=0.3226 Clowns twist a long balloon into funny[ animal] shapes for children.
+  L21-pc64 #1 [ animal] skating cosine=0.3779 distance=0.6221 The earliest skating blades were carved from[ animal] bones thousands of years ago.
+  L21-pc64 #2 [ animal] balloon cosine=0.3438 distance=0.6562 Clowns twist a long balloon into funny[ animal] shapes for children.
+  L21-pc64 #3 [ animal] elephant cosine=0.3412 distance=0.6588 The elephant is the largest[ animal] that lives on land today.
+  L27-raw #1 [ bird] ostrich cosine=0.8198 distance=0.1802 Although it is a[ bird], an ostrich is far too heavy to fly.
+  L27-raw #2 [ horse] zebra cosine=0.8107 distance=0.1893 In picture books, the zebra is often drawn as a[ horse] in pajamas.
+  L27-raw #3 [ owl] owl cosine=0.7965 distance=0.2035 Barns on quiet farms often shelter an[ owl] high in the rafters.
+  L27-pc64 #1 [ animal] elephant cosine=0.2725 distance=0.7275 The elephant is the largest[ animal] that lives on land today.
+  L27-pc64 #2 [ bird] ostrich cosine=0.2512 distance=0.7488 Although it is a[ bird], an ostrich is far too heavy to fly.
+  L27-pc64 #3 [ animals] zebra cosine=0.2300 distance=0.7700 No two[ animals] share the same stripes, and each zebra has its own pattern.
+
+COUNTS FOOTNOTE animal groups {'bird': {'n': 5, 'bird_first': 3, 'frac': 0.6}, 'mammal': {'n': 6, 'bird_first': 0, 'frac': 0.0}, 'furniture': {'n': 1, 'bird_first': 0, 'frac': 0.0}} verdict FAIL frozen rule

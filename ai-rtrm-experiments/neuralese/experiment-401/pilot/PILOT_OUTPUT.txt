@@ -1,0 +1,63 @@
+PILOT UNSCORED practice-only items=12 chance=1/12 seeds=[411, 412, 413]
+practice library sha256 df5f7c7d7f8e4cff5a006268fb0d44710b5bf8fc76add76de9fcc98360c6cd9b
+items ['bed', 'chair', 'duck', 'eagle', 'lamp', 'owl', 'parrot', 'robin', 'shelf', 'sofa', 'swan', 'table']
+transformers vocab 50273 device cuda
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 4172.93it/s]
+[transformers] The new embeddings will be initialized from a multivariate normal distribution that has old embeddings' mean and covariance. As described in this article: https://nlp.stanford.edu/~johnhew/vocab-expansion.html. To disable this, use `mean_resizing=False`
+untrained colon  paper by layer: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1] (L11=1/12)
+untrained colon  raw   by layer: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1] (L11=1/12)
+untrained symbol paper by layer: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1] (L11=1/12)
+untrained symbol raw   by layer: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1] (L11=1/12)
+seed 411 codes {'bed': '<s06> <s00> <s10>', 'chair': '<s06> <s06> <s07>', 'duck': '<s15> <s12> <s06>', 'eagle': '<s00> <s03> <s06>', 'lamp': '<s02> <s11> <s09>', 'owl': '<s10> <s01> <s01>', 'parrot': '<s07> <s13> <s06>', 'robin': '<s04> <s00> <s02>', 'shelf': '<s03> <s04> <s08>', 'sofa': '<s03> <s02> <s10>', 'swan': '<s07> <s08> <s11>', 'table': '<s09> <s04> <s15>'}
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 3154.19it/s]
+[transformers] `loss_type=None` was set in the config but it is unrecognized. Using the default loss: `ForCausalLMLoss`.
+  seed 411 epoch 1/200 loss=3.1331 t=12s
+  seed 411 epoch 40/200 loss=0.9005 t=483s
+  seed 411 epoch 80/200 loss=0.7708 t=960s
+  seed 411 epoch 120/200 loss=0.4736 t=1437s
+  seed 411 epoch 160/200 loss=0.3017 t=1911s
+  seed 411 epoch 200/200 loss=0.2559 t=2389s
+seed 411 behaviour next-word exact: 9/12 train_s=2389
+seed 411 colon  paper by layer: [1, 1, 1, 1, 2, 1, 1, 1, 1, 3, 2, 6, 6] (L11=6/12)
+seed 411 colon  raw   by layer: [1, 1, 1, 3, 1, 1, 2, 2, 3, 4, 6, 8, 2] (L11=8/12)
+seed 411 symbol paper by layer: [1, 1, 2, 1, 1, 1, 3, 1, 2, 2, 3, 2, 2] (L11=2/12)
+seed 411 symbol raw   by layer: [1, 1, 1, 0, 3, 3, 4, 2, 1, 2, 3, 1, 1] (L11=1/12)
+seed 412 codes {'bed': '<s09> <s01> <s03>', 'chair': '<s06> <s03> <s09>', 'duck': '<s06> <s06> <s14>', 'eagle': '<s15> <s00> <s02>', 'lamp': '<s05> <s11> <s08>', 'owl': '<s08> <s09> <s09>', 'parrot': '<s12> <s14> <s10>', 'robin': '<s14> <s07> <s14>', 'shelf': '<s03> <s13> <s12>', 'sofa': '<s01> <s08> <s04>', 'swan': '<s06> <s12> <s00>', 'table': '<s13> <s01> <s07>'}
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 3100.98it/s]
+  seed 412 epoch 1/200 loss=3.2363 t=12s
+  seed 412 epoch 40/200 loss=0.9114 t=476s
+  seed 412 epoch 80/200 loss=0.7770 t=949s
+  seed 412 epoch 120/200 loss=0.5066 t=1425s
+  seed 412 epoch 160/200 loss=0.2903 t=1902s
+  seed 412 epoch 200/200 loss=0.2605 t=2376s
+seed 412 behaviour next-word exact: 9/12 train_s=2376
+seed 412 colon  paper by layer: [1, 1, 1, 1, 2, 1, 1, 1, 1, 2, 4, 6, 6] (L11=6/12)
+seed 412 colon  raw   by layer: [1, 1, 1, 1, 2, 1, 1, 3, 5, 5, 8, 8, 1] (L11=8/12)
+seed 412 symbol paper by layer: [1, 1, 2, 1, 2, 1, 3, 3, 2, 3, 4, 2, 2] (L11=2/12)
+seed 412 symbol raw   by layer: [1, 1, 1, 1, 2, 3, 3, 2, 2, 3, 5, 4, 1] (L11=4/12)
+seed 413 codes {'bed': '<s14> <s05> <s02>', 'chair': '<s09> <s05> <s04>', 'duck': '<s08> <s14> <s08>', 'eagle': '<s03> <s14> <s08>', 'lamp': '<s09> <s11> <s03>', 'owl': '<s15> <s06> <s08>', 'parrot': '<s09> <s10> <s04>', 'robin': '<s10> <s10> <s02>', 'shelf': '<s14> <s10> <s10>', 'sofa': '<s15> <s09> <s07>', 'swan': '<s15> <s01> <s10>', 'table': '<s01> <s02> <s15>'}
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 3343.10it/s]
+  seed 413 epoch 1/200 loss=3.1499 t=12s
+  seed 413 epoch 40/200 loss=0.8502 t=470s
+  seed 413 epoch 80/200 loss=0.7311 t=944s
+  seed 413 epoch 120/200 loss=0.4973 t=1416s
+  seed 413 epoch 160/200 loss=0.3173 t=1887s
+  seed 413 epoch 200/200 loss=0.2667 t=2364s
+seed 413 behaviour next-word exact: 9/12 train_s=2364
+seed 413 colon  paper by layer: [1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 6, 4, 3] (L11=4/12)
+seed 413 colon  raw   by layer: [1, 1, 1, 1, 1, 0, 3, 2, 2, 3, 5, 6, 1] (L11=6/12)
+seed 413 symbol paper by layer: [1, 1, 2, 2, 1, 1, 1, 1, 2, 2, 3, 2, 1] (L11=2/12)
+seed 413 symbol raw   by layer: [1, 2, 1, 1, 2, 2, 2, 1, 2, 2, 5, 3, 2] (L11=3/12)
+presence colon  centroid by layer: [3, 6, 6, 5, 3, 2, 4, 2, 8, 17, 29, 31, 11] (L11=31/36)
+presence colon  linear   by layer: [3, 6, 5, 4, 2, 4, 6, 4, 10, 23, 29, 30, 16] (L11=30/36)
+presence symbol centroid by layer: [6, 8, 7, 8, 6, 10, 8, 9, 8, 12, 14, 11, 8] (L11=11/36)
+presence symbol linear   by layer: [5, 9, 10, 11, 12, 11, 13, 13, 14, 17, 15, 14, 6] (L11=14/36)
+HEADLINE L11 symbol paper 6/36 = 0.167
+HEADLINE L11 symbol raw   8/36 = 0.222
+HEADLINE L11 colon  paper 16/36 = 0.444
+HEADLINE L11 colon  raw   22/36 = 0.611
+HEADLINE L11 presence symbol linear 14/36 = 0.389
+records written 72 pilot_records.jsonl
+RESULT_JSON {"untrained": {"symbol/paper": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1], "symbol/raw": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1], "colon/paper": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1], "colon/raw": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]}, "411": {"behaviour": 9, "counts": {"symbol/paper": [1, 1, 2, 1, 1, 1, 3, 1, 2, 2, 3, 2, 2], "symbol/raw": [1, 1, 1, 0, 3, 3, 4, 2, 1, 2, 3, 1, 1], "colon/paper": [1, 1, 1, 1, 2, 1, 1, 1, 1, 3, 2, 6, 6], "colon/raw": [1, 1, 1, 3, 1, 1, 2, 2, 3, 4, 6, 8, 2]}}, "412": {"behaviour": 9, "counts": {"symbol/paper": [1, 1, 2, 1, 2, 1, 3, 3, 2, 3, 4, 2, 2], "symbol/raw": [1, 1, 1, 1, 2, 3, 3, 2, 2, 3, 5, 4, 1], "colon/paper": [1, 1, 1, 1, 2, 1, 1, 1, 1, 2, 4, 6, 6], "colon/raw": [1, 1, 1, 1, 2, 1, 1, 3, 5, 5, 8, 8, 1]}}, "413": {"behaviour": 9, "counts": {"symbol/paper": [1, 1, 2, 2, 1, 1, 1, 1, 2, 2, 3, 2, 1], "symbol/raw": [1, 2, 1, 1, 2, 2, 2, 1, 2, 2, 5, 3, 2], "colon/paper": [1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 6, 4, 3], "colon/raw": [1, 1, 1, 1, 1, 0, 3, 2, 2, 3, 5, 6, 1]}}, "presence": {"symbol/linear": [5, 9, 10, 11, 12, 11, 13, 13, 14, 17, 15, 14, 6], "symbol/centroid": [6, 8, 7, 8, 6, 10, 8, 9, 8, 12, 14, 11, 8], "colon/linear": [3, 6, 5, 4, 2, 4, 6, 4, 10, 23, 29, 30, 16], "colon/centroid": [3, 6, 6, 5, 3, 2, 4, 2, 8, 17, 29, 31, 11]}}
+PILOT DONE time_s=7208

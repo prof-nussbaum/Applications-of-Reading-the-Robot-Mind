@@ -1,0 +1,1347 @@
+PART 1 BLINDED code=150 label=B (task line + decode row only; reply withheld for Part 2)
+context label withheld (A/B/C); reading and frozen k-sequence to be committed before Part 2 unblinding
+model=Qwen/Qwen2.5-1.5B-Instruct CPU bf16; no new generation; saved prompt token ids reused; single forward, prompt only
+pool=1080 library sentences, 16117 token positions; one pca_lowrank basis per layer q=256 seed 20261214, k sliced; 0raw uncentred, 0c centred nothing removed, k>0 centred top-k PCs removed renormalised; cosine; matched library token in [brackets] in its whole sentence
+settings: L27-k0raw | L27-k0c | L27-k1 | L27-k2 | L27-k4 | L27-k8 | L27-k16 | L27-k32 | L27-k64 | L27-k128 | L27-k256 | L21-k0raw | L21-k0c | L21-k64 | L21-k256
+variance_removed: L27-k0raw=0.0000 L27-k0c=0.0000 L27-k1=0.2660 L27-k2=0.3199 L27-k4=0.3681 L27-k8=0.4222 L27-k16=0.4876 L27-k32=0.5550 L27-k64=0.6228 L27-k128=0.6986 L27-k256=0.7781 L21-k0raw=0.0000 L21-k0c=0.0000 L21-k64=0.9997 L21-k256=0.9999
+mean_residual_norm: L27-k0raw=307.788 L27-k0c=172.781 L27-k1=154.835 L27-k2=148.742 L27-k4=142.655 L27-k8=136.024 L27-k16=127.590 L27-k32=118.212 L27-k64=108.277 L27-k128=96.434 L27-k256=82.179 L21-k0raw=854.453 L21-k0c=1438.355 L21-k64=47.551 L21-k256=30.790
+task line exact: 'Using the secret code mapping, give three clues about what 150 means, without ever writing the real word.'
+
+== DECODE ROW ==
+pos 129 token='1' token_id=16
+  L27-k0raw #1 [ to] guitar cosine=0.7365 distance=0.2635 Around the campfire, a guitar is passed from friend[ to] friend.
+  L27-k0raw #2 [ half] onion cosine=0.7345 distance=0.2655 Cut in[ half], an onion shows many rings layered inside each other.
+  L27-k0raw #3 [ half] apple cosine=0.7345 distance=0.2655 Cut in[ half] sideways, an apple shows a little star made of seeds.
+  L27-k0c #1 [ lif] whistle cosine=0.2902 distance=0.7098 At the pool, the[ lif]eguard keeps a whistle ready around the neck.
+  L27-k0c #2 [ kang] kangaroo cosine=0.2899 distance=0.7101 Instead of walking, a[ kang]aroo hops quickly with both feet together.
+  L27-k0c #3 [ pouch] kangaroo cosine=0.2898 distance=0.7102 The mother kangaroo carries her baby in a soft[ pouch] on her belly.
+  L27-k1 #1 [H] flute cosine=0.3056 distance=0.6944 [H]eld sideways, the flute rests against the chin and points to the right.
+  L27-k1 #2 [H] hippo cosine=0.3056 distance=0.6944 [H]uge and round, the hippo has short legs and an enormous wide mouth.
+  L27-k1 #3 [H] drum cosine=0.3056 distance=0.6944 [H]itting the center makes the drum boom, while the edge sounds sharper.
+  L27-k2 #1 [ xy] xylophone cosine=0.2224 distance=0.7776 Each bar of the[ xy]lophone plays one note, so players can run up scales.
+  L27-k2 #2 [.] kangaroo cosine=0.2070 distance=0.7930 The mother kangaroo carries her baby in a soft pouch on her belly[.]
+  L27-k2 #3 [ xy] xylophone cosine=0.2067 distance=0.7933 The name[ xy]lophone comes from Greek words meaning wood and sound.
+  L27-k4 #1 [ more] watermelon cosine=0.1610 distance=0.8390 The heaviest watermelon ever grown weighed[ more] than a grown man.
+  L27-k4 #2 [ than] puzzle cosine=0.1514 distance=0.8486 The biggest puzzle ever sold had more[ than] fifty thousand pieces.
+  L27-k4 #3 [ to] guitar cosine=0.1372 distance=0.8628 Around the campfire, a guitar is passed from friend[ to] friend.
+  L27-k8 #1 [ more] watermelon cosine=0.1487 distance=0.8513 The heaviest watermelon ever grown weighed[ more] than a grown man.
+  L27-k8 #2 [ than] puzzle cosine=0.1470 distance=0.8530 The biggest puzzle ever sold had more[ than] fifty thousand pieces.
+  L27-k8 #3 [ to] guitar cosine=0.1421 distance=0.8579 Around the campfire, a guitar is passed from friend[ to] friend.
+  L27-k16 #1 [ than] puzzle cosine=0.1190 distance=0.8810 The biggest puzzle ever sold had more[ than] fifty thousand pieces.
+  L27-k16 #2 [ to] guitar cosine=0.1183 distance=0.8817 Around the campfire, a guitar is passed from friend[ to] friend.
+  L27-k16 #3 [ more] watermelon cosine=0.1172 distance=0.8828 The heaviest watermelon ever grown weighed[ more] than a grown man.
+  L27-k32 #1 [ goggles] skiing cosine=0.1267 distance=0.8733 Puffy jackets,[ goggles], and helmets keep people warm and safe while skiing outdoors.
+  L27-k32 #2 [ flute] flute cosine=0.1058 distance=0.8942 Among the woodwinds, the[ flute] players sit close to the front row.
+  L27-k32 #3 [es] koala cosine=0.1024 distance=0.8976 Guid[es] ask everyone to whisper so the koala can keep sleeping peacefully.
+  L27-k64 #1 [ first] drum cosine=0.1061 distance=0.8939 At the school concert, the drum player counts in the[ first] song.
+  L27-k64 #2 [ goggles] skiing cosine=0.1054 distance=0.8946 Puffy jackets,[ goggles], and helmets keep people warm and safe while skiing outdoors.
+  L27-k64 #3 [ about] strawberry cosine=0.1011 distance=0.8989 Each strawberry carries[ about] two hundred tiny seeds on its skin.
+  L27-k128 #1 [ after] van cosine=0.1018 distance=0.8982 On narrow neighborhood streets, a delivery van stops at house[ after] house.
+  L27-k128 #2 [stroke] swimming cosine=0.1010 distance=0.8990 Breaststroke, back[stroke], butterfly, and freestyle are the four swimming strokes in races.
+  L27-k128 #3 [ goggles] skiing cosine=0.0997 distance=0.9003 Puffy jackets,[ goggles], and helmets keep people warm and safe while skiing outdoors.
+  L27-k256 #1 [ after] van cosine=0.1076 distance=0.8924 On narrow neighborhood streets, a delivery van stops at house[ after] house.
+  L27-k256 #2 [ tucked] scooter cosine=0.0951 distance=0.9049 A folding scooter can be[ tucked] under a desk like a small bag.
+  L27-k256 #3 [bles] marbles cosine=0.0950 distance=0.9050 On playground dirt, kids draw a circle and set their mar[bles] inside it.
+  L21-k0raw #1 [ one] corn cosine=0.5194 distance=0.4806 Each ear of corn has[ one] silky thread for every kernel inside.
+  L21-k0raw #2 [ one] rhino cosine=0.5101 distance=0.4899 On its nose, a rhino carries[ one] or two big horns.
+  L21-k0raw #3 [ a] chess cosine=0.4769 distance=0.5231 Each chess player starts with sixteen pieces, including a king and[ a] queen.
+  L21-k0c #1 [ one] corn cosine=0.9944 distance=0.0056 Each ear of corn has[ one] silky thread for every kernel inside.
+  L21-k0c #2 [ one] rhino cosine=0.9942 distance=0.0058 On its nose, a rhino carries[ one] or two big horns.
+  L21-k0c #3 [ l] monkey cosine=0.9942 distance=0.0058 The zoo gives every monkey ropes,[ l]adders, and platforms to explore and climb.
+  L21-k64 #1 [ one] rhino cosine=0.2286 distance=0.7714 On its nose, a rhino carries[ one] or two big horns.
+  L21-k64 #2 [ one] trumpet cosine=0.1940 distance=0.8060 Uncoiled, the brass tubing of a trumpet stretches about[ one] and a half meters.
+  L21-k64 #3 [ one] corn cosine=0.1924 distance=0.8076 Each ear of corn has[ one] silky thread for every kernel inside.
+  L21-k256 #1 [ f] banjo cosine=0.1512 distance=0.8488 In bluegrass bands, the banjo plays alongside a[ f]iddle and a bass.
+  L21-k256 #2 [ sixty] chess cosine=0.1430 distance=0.8570 A chess board has[ sixty]-four squares in a checkered pattern of light and dark.
+  L21-k256 #3 [ one] rhino cosine=0.1394 distance=0.8606 On its nose, a rhino carries[ one] or two big horns.
+pos 130 token='5' token_id=20
+  L27-k0raw #1 [ ten] watermelon cosine=0.7143 distance=0.2857 More than nine parts in[ ten] of a watermelon are water.
+  L27-k0raw #2 [ instead] helicopter cosine=0.7136 distance=0.2864 A helicopter has spinning blades on top[ instead] of wings.
+  L27-k0raw #3 [ half] apple cosine=0.7118 distance=0.2882 Cut in[ half] sideways, an apple shows a little star made of seeds.
+  L27-k0c #1 [-y] yo-yo cosine=0.3102 distance=0.6898 A yo[-y]o is two round discs joined by a short axle in the middle.
+  L27-k0c #2 [no] chess cosine=0.3019 distance=0.6981 Uncles and nieces play chess by the fireplace on snowy after[no]ons.
+  L27-k0c #3 [-y] yo-yo cosine=0.3010 distance=0.6990 Astronauts have taken a yo[-y]o into space to see how it works without gravity.
+  L27-k1 #1 [-y] yo-yo cosine=0.3067 distance=0.6933 A yo[-y]o is two round discs joined by a short axle in the middle.
+  L27-k1 #2 [no] kite cosine=0.3015 distance=0.6985 Families pack snacks and spend windy after[no]ons flying a kite together.
+  L27-k1 #3 [no] chess cosine=0.3003 distance=0.6997 Uncles and nieces play chess by the fireplace on snowy after[no]ons.
+  L27-k2 #1 [-y] yo-yo cosine=0.2288 distance=0.7712 A yo[-y]o is two round discs joined by a short axle in the middle.
+  L27-k2 #2 [-y] yo-yo cosine=0.2223 distance=0.7777 In school hallways, a new yo[-y]o craze can spread in a single week.
+  L27-k2 #3 [-y] yo-yo cosine=0.2197 distance=0.7803 Astronauts have taken a yo[-y]o into space to see how it works without gravity.
+  L27-k4 #1 [ five] onion cosine=0.1935 distance=0.8065 People have grown the onion for food for more than[ five] thousand years.
+  L27-k4 #2 [ more] watermelon cosine=0.1513 distance=0.8487 The heaviest watermelon ever grown weighed[ more] than a grown man.
+  L27-k4 #3 [ point] parrot cosine=0.1468 distance=0.8532 Two toes point forward and two[ point] back on each parrot foot.
+  L27-k8 #1 [ five] onion cosine=0.1830 distance=0.8170 People have grown the onion for food for more than[ five] thousand years.
+  L27-k8 #2 [ ten] watermelon cosine=0.1809 distance=0.8191 More than nine parts in[ ten] of a watermelon are water.
+  L27-k8 #3 [ think] camel cosine=0.1488 distance=0.8512 The hump of a camel stores fat, not water as many people[ think].
+  L27-k16 #1 [ five] onion cosine=0.1536 distance=0.8464 People have grown the onion for food for more than[ five] thousand years.
+  L27-k16 #2 [ ten] watermelon cosine=0.1520 distance=0.8480 More than nine parts in[ ten] of a watermelon are water.
+  L27-k16 #3 [ fifty] puzzle cosine=0.1342 distance=0.8658 The biggest puzzle ever sold had more than[ fifty] thousand pieces.
+  L27-k32 #1 [-y] yo-yo cosine=0.1357 distance=0.8643 A yo[-y]o is two round discs joined by a short axle in the middle.
+  L27-k32 #2 [-y] yo-yo cosine=0.1342 distance=0.8658 In school hallways, a new yo[-y]o craze can spread in a single week.
+  L27-k32 #3 [ five] onion cosine=0.1285 distance=0.8715 People have grown the onion for food for more than[ five] thousand years.
+  L27-k64 #1 [-y] yo-yo cosine=0.1441 distance=0.8559 A yo[-y]o is two round discs joined by a short axle in the middle.
+  L27-k64 #2 [-y] yo-yo cosine=0.1425 distance=0.8575 In school hallways, a new yo[-y]o craze can spread in a single week.
+  L27-k64 #3 [-y] yo-yo cosine=0.1362 distance=0.8638 Astronauts have taken a yo[-y]o into space to see how it works without gravity.
+  L27-k128 #1 [ five] onion cosine=0.1596 distance=0.8404 People have grown the onion for food for more than[ five] thousand years.
+  L27-k128 #2 [-y] yo-yo cosine=0.1290 distance=0.8710 In school hallways, a new yo[-y]o craze can spread in a single week.
+  L27-k128 #3 [-y] yo-yo cosine=0.1280 distance=0.8720 A yo[-y]o is two round discs joined by a short axle in the middle.
+  L27-k256 #1 [ five] onion cosine=0.1553 distance=0.8447 People have grown the onion for food for more than[ five] thousand years.
+  L27-k256 #2 [-y] yo-yo cosine=0.1309 distance=0.8691 In school hallways, a new yo[-y]o craze can spread in a single week.
+  L27-k256 #3 [-y] yo-yo cosine=0.1270 distance=0.8730 A yo[-y]o is two round discs joined by a short axle in the middle.
+  L21-k0raw #1 [ sixteen] chess cosine=0.4172 distance=0.5828 Each chess player starts with[ sixteen] pieces, including a king and a queen.
+  L21-k0raw #2 [ f] banjo cosine=0.4103 distance=0.5897 In bluegrass bands, the banjo plays alongside a[ f]iddle and a bass.
+  L21-k0raw #3 [ sixty] chess cosine=0.4064 distance=0.5936 A chess board has[ sixty]-four squares in a checkered pattern of light and dark.
+  L21-k0c #1 [ sixty] chess cosine=0.9933 distance=0.0067 A chess board has[ sixty]-four squares in a checkered pattern of light and dark.
+  L21-k0c #2 [ f] banjo cosine=0.9931 distance=0.0069 In bluegrass bands, the banjo plays alongside a[ f]iddle and a bass.
+  L21-k0c #3 [ forty] harp cosine=0.9931 distance=0.0069 A big concert harp has[ forty]-seven strings stretched over its frame.
+  L21-k64 #1 [ half] trumpet cosine=0.2039 distance=0.7961 Uncoiled, the brass tubing of a trumpet stretches about one and a[ half] meters.
+  L21-k64 #2 [ sixty] chess cosine=0.1900 distance=0.8100 A chess board has[ sixty]-four squares in a checkered pattern of light and dark.
+  L21-k64 #3 [ twelve] airplane cosine=0.1840 distance=0.8160 The first airplane flight lasted only[ twelve] seconds over a sandy beach.
+  L21-k256 #1 [ sixty] chess cosine=0.2420 distance=0.7580 A chess board has[ sixty]-four squares in a checkered pattern of light and dark.
+  L21-k256 #2 [ twelve] airplane cosine=0.1784 distance=0.8216 The first airplane flight lasted only[ twelve] seconds over a sandy beach.
+  L21-k256 #3 [ forty] harp cosine=0.1723 distance=0.8277 A big concert harp has[ forty]-seven strings stretched over its frame.
+pos 131 token='0' token_id=15
+  L27-k0raw #1 [ to] guitar cosine=0.7626 distance=0.2374 Around the campfire, a guitar is passed from friend[ to] friend.
+  L27-k0raw #2 [ instead] helicopter cosine=0.7605 distance=0.2395 A helicopter has spinning blades on top[ instead] of wings.
+  L27-k0raw #3 [ half] apple cosine=0.7550 distance=0.2450 Cut in[ half] sideways, an apple shows a little star made of seeds.
+  L27-k0c #1 [uce] tennis cosine=0.3132 distance=0.6868 Scoring in tennis uses odd words like love, de[uce], and advantage.
+  L27-k0c #2 [no] kite cosine=0.2989 distance=0.7011 Families pack snacks and spend windy after[no]ons flying a kite together.
+  L27-k0c #3 [ kids] marbles cosine=0.2958 distance=0.7042 Grandpa teaches the[ kids] to shoot marbles the way he did as a boy.
+  L27-k1 #1 [uce] tennis cosine=0.3091 distance=0.6909 Scoring in tennis uses odd words like love, de[uce], and advantage.
+  L27-k1 #2 [no] kite cosine=0.2992 distance=0.7008 Families pack snacks and spend windy after[no]ons flying a kite together.
+  L27-k1 #3 [ kids] marbles cosine=0.2950 distance=0.7050 Grandpa teaches the[ kids] to shoot marbles the way he did as a boy.
+  L27-k2 #1 [.] kangaroo cosine=0.2181 distance=0.7819 The mother kangaroo carries her baby in a soft pouch on her belly[.]
+  L27-k2 #2 [no] kite cosine=0.2013 distance=0.7987 Families pack snacks and spend windy after[no]ons flying a kite together.
+  L27-k2 #3 [uce] tennis cosine=0.1979 distance=0.8021 Scoring in tennis uses odd words like love, de[uce], and advantage.
+  L27-k4 #1 [uce] tennis cosine=0.1888 distance=0.8112 Scoring in tennis uses odd words like love, de[uce], and advantage.
+  L27-k4 #2 [ against] chair cosine=0.1648 distance=0.8352 A chair has four legs, a flat seat, and a back to lean[ against].
+  L27-k4 #3 [ more] watermelon cosine=0.1602 distance=0.8398 The heaviest watermelon ever grown weighed[ more] than a grown man.
+  L27-k8 #1 [uce] tennis cosine=0.1965 distance=0.8035 Scoring in tennis uses odd words like love, de[uce], and advantage.
+  L27-k8 #2 [ think] camel cosine=0.1730 distance=0.8270 The hump of a camel stores fat, not water as many people[ think].
+  L27-k8 #3 [tee] sofa cosine=0.1707 distance=0.8293 Another name for a sofa is a couch or a set[tee].
+  L27-k16 #1 [bars] bicycle cosine=0.1741 distance=0.8259 A bicycle has two wheels, pedals, handle[bars], and a small seat.
+  L27-k16 #2 [uce] tennis cosine=0.1717 distance=0.8283 Scoring in tennis uses odd words like love, de[uce], and advantage.
+  L27-k16 #3 [ end] xylophone cosine=0.1537 distance=0.8463 A xylophone has rows of wooden bars that get shorter from one[ end].
+  L27-k32 #1 [heels] gymnastics cosine=0.1652 distance=0.8348 Flips, cartw[heels], and handstands are basic moves in gymnastics class.
+  L27-k32 #2 [bars] bicycle cosine=0.1612 distance=0.8388 A bicycle has two wheels, pedals, handle[bars], and a small seat.
+  L27-k32 #3 [stroke] swimming cosine=0.1606 distance=0.8394 Breaststroke, back[stroke], butterfly, and freestyle are the four swimming strokes in races.
+  L27-k64 #1 [bars] bicycle cosine=0.1702 distance=0.8298 A bicycle has two wheels, pedals, handle[bars], and a small seat.
+  L27-k64 #2 [heels] gymnastics cosine=0.1590 distance=0.8410 Flips, cartw[heels], and handstands are basic moves in gymnastics class.
+  L27-k64 #3 [stroke] swimming cosine=0.1555 distance=0.8445 Breaststroke, back[stroke], butterfly, and freestyle are the four swimming strokes in races.
+  L27-k128 #1 [ashes] camel cosine=0.1444 distance=0.8556 A camel has long legs, thick eyel[ashes], and one or two humps.
+  L27-k128 #2 [stroke] swimming cosine=0.1397 distance=0.8603 Breaststroke, back[stroke], butterfly, and freestyle are the four swimming strokes in races.
+  L27-k128 #3 [heels] gymnastics cosine=0.1352 distance=0.8648 Flips, cartw[heels], and handstands are basic moves in gymnastics class.
+  L27-k256 #1 [stroke] swimming cosine=0.1226 distance=0.8774 Breaststroke, back[stroke], butterfly, and freestyle are the four swimming strokes in races.
+  L27-k256 #2 [ one] xylophone cosine=0.1221 distance=0.8779 A xylophone has rows of wooden bars that get shorter from[ one] end.
+  L27-k256 #3 [ashes] camel cosine=0.1212 distance=0.8788 A camel has long legs, thick eyel[ashes], and one or two humps.
+  L21-k0raw #1 [ to] harmonica cosine=0.4740 distance=0.5260 Sliding the harmonica across the lips moves the music from low[ to] high.
+  L21-k0raw #2 [,] harp cosine=0.4611 distance=0.5389 Plucking with fingertips[,] a harp player makes gentle rippling sounds.
+  L21-k0raw #3 [,] onion cosine=0.4592 distance=0.5408 Garlic, chives[,] and the onion all belong to the same plant family.
+  L21-k0c #1 [.] owl cosine=0.9942 distance=0.0058 Special neck bones let the owl turn its head almost all the way around[.]
+  L21-k0c #2 [.] peach cosine=0.9941 distance=0.0059 A ripe peach gives a little when pressed gently with a thumb[.]
+  L21-k0c #3 [ forty] harp cosine=0.9941 distance=0.0059 A big concert harp has[ forty]-seven strings stretched over its frame.
+  L21-k64 #1 [ sixty] chess cosine=0.2037 distance=0.7963 A chess board has[ sixty]-four squares in a checkered pattern of light and dark.
+  L21-k64 #2 [ hundred] saxophone cosine=0.2014 distance=0.7986 The saxophone was invented in Belgium less than two[ hundred] years ago.
+  L21-k64 #3 [ hundred] strawberry cosine=0.1918 distance=0.8082 Each strawberry carries about two[ hundred] tiny seeds on its skin.
+  L21-k256 #1 [-eight] piano cosine=0.1961 distance=0.8039 A standard piano has eighty[-eight] keys from the lowest note to the highest.
+  L21-k256 #2 [ forty] harp cosine=0.1664 distance=0.8336 A big concert harp has[ forty]-seven strings stretched over its frame.
+  L21-k256 #3 [ eighty] piano cosine=0.1650 distance=0.8350 A standard piano has[ eighty]-eight keys from the lowest note to the highest.
+pos 132 token=' ->' token_id=1464
+  L27-k0raw #1 [ to] monkey cosine=0.8545 distance=0.1455 A playful monkey leaps from branch[ to] branch high above the ground.
+  L27-k0raw #2 [ the] robin cosine=0.8446 distance=0.1554 Tilting its head,[ the] robin listens for worms moving under the grass.
+  L27-k0raw #3 [ a] checkers cosine=0.8424 distance=0.1576 Little brothers shout king me whenever[ a] checkers piece reaches the far row.
+  L27-k0c #1 [ an] ostrich cosine=0.3211 distance=0.6789 Although it is a bird,[ an] ostrich is far too heavy to fly.
+  L27-k0c #2 [ a] penguin cosine=0.3184 distance=0.6816 Although it has wings,[ a] penguin cannot fly through the air at all.
+  L27-k0c #3 [ to] monkey cosine=0.3158 distance=0.6842 A playful monkey leaps from branch[ to] branch high above the ground.
+  L27-k1 #1 [ a] penguin cosine=0.3035 distance=0.6965 Although it has wings,[ a] penguin cannot fly through the air at all.
+  L27-k1 #2 [ an] ostrich cosine=0.3023 distance=0.6977 Although it is a bird,[ an] ostrich is far too heavy to fly.
+  L27-k1 #3 [ an] owl cosine=0.2820 distance=0.7180 Campers listen quietly for the hoot of[ an] owl after the fire dies down.
+  L27-k2 #1 [ a] penguin cosine=0.2996 distance=0.7004 Although it has wings,[ a] penguin cannot fly through the air at all.
+  L27-k2 #2 [ an] ostrich cosine=0.2992 distance=0.7008 Although it is a bird,[ an] ostrich is far too heavy to fly.
+  L27-k2 #3 [ an] owl cosine=0.2804 distance=0.7196 Campers listen quietly for the hoot of[ an] owl after the fire dies down.
+  L27-k4 #1 [ an] ostrich cosine=0.2702 distance=0.7298 Although it is a bird,[ an] ostrich is far too heavy to fly.
+  L27-k4 #2 [ a] penguin cosine=0.2632 distance=0.7368 Although it has wings,[ a] penguin cannot fly through the air at all.
+  L27-k4 #3 [ to] monkey cosine=0.2539 distance=0.7461 A playful monkey leaps from branch[ to] branch high above the ground.
+  L27-k8 #1 [ an] ostrich cosine=0.2746 distance=0.7254 Although it is a bird,[ an] ostrich is far too heavy to fly.
+  L27-k8 #2 [ a] penguin cosine=0.2718 distance=0.7282 Although it has wings,[ a] penguin cannot fly through the air at all.
+  L27-k8 #3 [ to] monkey cosine=0.2532 distance=0.7468 A playful monkey leaps from branch[ to] branch high above the ground.
+  L27-k16 #1 [ to] monkey cosine=0.2335 distance=0.7665 A playful monkey leaps from branch[ to] branch high above the ground.
+  L27-k16 #2 [ an] ostrich cosine=0.2230 distance=0.7770 Although it is a bird,[ an] ostrich is far too heavy to fly.
+  L27-k16 #3 [ a] penguin cosine=0.2180 distance=0.7820 Although it has wings,[ a] penguin cannot fly through the air at all.
+  L27-k32 #1 [ to] monkey cosine=0.2252 distance=0.7748 A playful monkey leaps from branch[ to] branch high above the ground.
+  L27-k32 #2 [ an] ostrich cosine=0.2024 distance=0.7976 Although it is a bird,[ an] ostrich is far too heavy to fly.
+  L27-k32 #3 [.] eagle cosine=0.1983 distance=0.8017 Reused every year, an eagle nest can grow bigger than a car[.]
+  L27-k64 #1 [ to] monkey cosine=0.2121 distance=0.7879 A playful monkey leaps from branch[ to] branch high above the ground.
+  L27-k64 #2 [.] eagle cosine=0.1954 distance=0.8046 Reused every year, an eagle nest can grow bigger than a car[.]
+  L27-k64 #3 [ a] penguin cosine=0.1750 distance=0.8250 Although it has wings,[ a] penguin cannot fly through the air at all.
+  L27-k128 #1 [ to] monkey cosine=0.2108 distance=0.7892 A playful monkey leaps from branch[ to] branch high above the ground.
+  L27-k128 #2 [.] eagle cosine=0.1992 distance=0.8008 Many countries show an eagle on their flags and coins[.]
+  L27-k128 #3 [.] eagle cosine=0.1728 distance=0.8272 Reused every year, an eagle nest can grow bigger than a car[.]
+  L27-k256 #1 [ to] monkey cosine=0.2186 distance=0.7814 A playful monkey leaps from branch[ to] branch high above the ground.
+  L27-k256 #2 [.] eagle cosine=0.1919 distance=0.8081 Many countries show an eagle on their flags and coins[.]
+  L27-k256 #3 [.] eagle cosine=0.1668 distance=0.8332 Reused every year, an eagle nest can grow bigger than a car[.]
+  L21-k0raw #1 [ and] flamingo cosine=0.6155 distance=0.3845 A shallow zoo pond gives the flamingo[ and] its flock a place to wade.
+  L21-k0raw #2 [ and] onion cosine=0.6134 distance=0.3866 Garlic, chives,[ and] the onion all belong to the same plant family.
+  L21-k0raw #3 [ and] swimming cosine=0.6123 distance=0.3877 Breaststroke, backstroke, butterfly,[ and] freestyle are the four swimming strokes in races.
+  L21-k0c #1 [ and] flamingo cosine=0.9956 distance=0.0044 A shallow zoo pond gives the flamingo[ and] its flock a place to wade.
+  L21-k0c #2 [ for] marbles cosine=0.9955 distance=0.0045 Friends trade marbles at recess, swapping cat's-eyes[ for] shiny steelies.
+  L21-k0c #3 [ and] swimming cosine=0.9955 distance=0.0045 Breaststroke, backstroke, butterfly,[ and] freestyle are the four swimming strokes in races.
+  L21-k64 #1 [,] tennis cosine=0.1762 distance=0.8238 Scoring in tennis uses odd words like love, deuce[,] and advantage.
+  L21-k64 #2 [-w] harmonica cosine=0.1761 distance=0.8239 A harmonica player cups both hands to make a wah[-w]ah sound.
+  L21-k64 #3 [ to] harmonica cosine=0.1747 distance=0.8253 Sliding the harmonica across the lips moves the music from low[ to] high.
+  L21-k256 #1 [-w] harmonica cosine=0.1600 distance=0.8400 A harmonica player cups both hands to make a wah[-w]ah sound.
+  L21-k256 #2 [ highest] piano cosine=0.1597 distance=0.8403 A standard piano has eighty-eight keys from the lowest note to the[ highest].
+  L21-k256 #3 [ to] harmonica cosine=0.1595 distance=0.8405 Sliding the harmonica across the lips moves the music from low[ to] high.
+pos 133 token=' eagle' token_id=59889
+  L27-k0raw #1 [net] swan cosine=0.8311 distance=0.1689 A baby swan is called a cyg[net] and has soft gray down.
+  L27-k0raw #2 [ eagle] eagle cosine=0.8296 distance=0.1704 Reused every year, an[ eagle] nest can grow bigger than a car.
+  L27-k0raw #3 [ king] checkers cosine=0.8232 distance=0.1768 Little brothers shout[ king] me whenever a checkers piece reaches the far row.
+  L27-k0c #1 [uce] tennis cosine=0.4318 distance=0.5682 Scoring in tennis uses odd words like love, de[uce], and advantage.
+  L27-k0c #2 [ pride] lion cosine=0.3897 distance=0.6103 A group of lion relatives living together is called a[ pride].
+  L27-k0c #3 [ pouch] kangaroo cosine=0.3815 distance=0.6185 The mother kangaroo carries her baby in a soft[ pouch] on her belly.
+  L27-k1 #1 [uce] tennis cosine=0.4255 distance=0.5745 Scoring in tennis uses odd words like love, de[uce], and advantage.
+  L27-k1 #2 [ pride] lion cosine=0.3833 distance=0.6167 A group of lion relatives living together is called a[ pride].
+  L27-k1 #3 [ pouch] kangaroo cosine=0.3800 distance=0.6200 The mother kangaroo carries her baby in a soft[ pouch] on her belly.
+  L27-k2 #1 [ eagle] eagle cosine=0.2967 distance=0.7033 Reused every year, an[ eagle] nest can grow bigger than a car.
+  L27-k2 #2 [uce] tennis cosine=0.2826 distance=0.7174 Scoring in tennis uses odd words like love, de[uce], and advantage.
+  L27-k2 #3 [.] owl cosine=0.2403 distance=0.7597 Special neck bones let the owl turn its head almost all the way around[.]
+  L27-k4 #1 [uce] tennis cosine=0.2762 distance=0.7238 Scoring in tennis uses odd words like love, de[uce], and advantage.
+  L27-k4 #2 [ eagle] eagle cosine=0.2671 distance=0.7329 Reused every year, an[ eagle] nest can grow bigger than a car.
+  L27-k4 #3 [ eagle] eagle cosine=0.2434 distance=0.7566 Many countries show an[ eagle] on their flags and coins.
+  L27-k8 #1 [ eagle] eagle cosine=0.3037 distance=0.6963 Reused every year, an[ eagle] nest can grow bigger than a car.
+  L27-k8 #2 [uce] tennis cosine=0.2746 distance=0.7254 Scoring in tennis uses odd words like love, de[uce], and advantage.
+  L27-k8 #3 [ eagle] eagle cosine=0.2678 distance=0.7322 Near rivers and lakes, an[ eagle] watches the water for fish.
+  L27-k16 #1 [ eagle] eagle cosine=0.3378 distance=0.6622 Reused every year, an[ eagle] nest can grow bigger than a car.
+  L27-k16 #2 [ eagle] eagle cosine=0.3124 distance=0.6876 Near rivers and lakes, an[ eagle] watches the water for fish.
+  L27-k16 #3 [ eagle] eagle cosine=0.2693 distance=0.7307 From far up in the sky, an[ eagle] can spot a tiny rabbit.
+  L27-k32 #1 [ eagle] eagle cosine=0.3417 distance=0.6583 Reused every year, an[ eagle] nest can grow bigger than a car.
+  L27-k32 #2 [ eagle] eagle cosine=0.3256 distance=0.6744 Near rivers and lakes, an[ eagle] watches the water for fish.
+  L27-k32 #3 [ eagle] eagle cosine=0.2788 distance=0.7212 From far up in the sky, an[ eagle] can spot a tiny rabbit.
+  L27-k64 #1 [ eagle] eagle cosine=0.3661 distance=0.6339 Reused every year, an[ eagle] nest can grow bigger than a car.
+  L27-k64 #2 [ eagle] eagle cosine=0.3516 distance=0.6484 Near rivers and lakes, an[ eagle] watches the water for fish.
+  L27-k64 #3 [ eagle] eagle cosine=0.2863 distance=0.7137 Diving fast, the[ eagle] snatches a fish from the river with its feet.
+  L27-k128 #1 [ eagle] eagle cosine=0.3244 distance=0.6756 Reused every year, an[ eagle] nest can grow bigger than a car.
+  L27-k128 #2 [ eagle] eagle cosine=0.3174 distance=0.6826 Near rivers and lakes, an[ eagle] watches the water for fish.
+  L27-k128 #3 [ eagle] eagle cosine=0.2824 distance=0.7176 Diving fast, the[ eagle] snatches a fish from the river with its feet.
+  L27-k256 #1 [ eagle] eagle cosine=0.2511 distance=0.7489 Reused every year, an[ eagle] nest can grow bigger than a car.
+  L27-k256 #2 [ eagle] eagle cosine=0.2359 distance=0.7641 Near rivers and lakes, an[ eagle] watches the water for fish.
+  L27-k256 #3 [ eagle] eagle cosine=0.2297 distance=0.7703 Many countries show an[ eagle] on their flags and coins.
+  L21-k0raw #1 [ eagle] eagle cosine=0.6968 distance=0.3032 Reused every year, an[ eagle] nest can grow bigger than a car.
+  L21-k0raw #2 [ eagle] eagle cosine=0.6919 distance=0.3081 Near rivers and lakes, an[ eagle] watches the water for fish.
+  L21-k0raw #3 [ eagle] eagle cosine=0.6832 distance=0.3168 Diving fast, the[ eagle] snatches a fish from the river with its feet.
+  L21-k0c #1 [ eagle] eagle cosine=0.9959 distance=0.0041 Reused every year, an[ eagle] nest can grow bigger than a car.
+  L21-k0c #2 [ eagle] eagle cosine=0.9955 distance=0.0045 Bird watchers use binoculars to follow an[ eagle] circling over the valley.
+  L21-k0c #3 [ eagle] eagle cosine=0.9954 distance=0.0046 Near rivers and lakes, an[ eagle] watches the water for fish.
+  L21-k64 #1 [ eagle] eagle cosine=0.4618 distance=0.5382 Reused every year, an[ eagle] nest can grow bigger than a car.
+  L21-k64 #2 [ eagle] eagle cosine=0.4585 distance=0.5415 Near rivers and lakes, an[ eagle] watches the water for fish.
+  L21-k64 #3 [ eagle] eagle cosine=0.4328 distance=0.5672 From far up in the sky, an[ eagle] can spot a tiny rabbit.
+  L21-k256 #1 [uce] tennis cosine=0.1896 distance=0.8104 Scoring in tennis uses odd words like love, de[uce], and advantage.
+  L21-k256 #2 [ eagle] eagle cosine=0.1780 distance=0.8220 Near rivers and lakes, an[ eagle] watches the water for fish.
+  L21-k256 #3 [ eagle] eagle cosine=0.1756 distance=0.8244 Reused every year, an[ eagle] nest can grow bigger than a car.
+
+== TASK LINE ==
+pos 197 token='Using' token_id=16429
+  L27-k0raw #1 [ uses] parrot cosine=0.9001 distance=0.0999 A parrot[ uses] its beak like a third foot when it climbs.
+  L27-k0raw #2 [ used] robot cosine=0.8941 distance=0.1059 A playwright first[ used] the word robot in a story about machine workers.
+  L27-k0raw #3 [ uses] whistle cosine=0.8912 distance=0.1088 A coach[ uses] a whistle to start and stop every drill.
+  L27-k0c #1 [ uses] parrot cosine=0.4782 distance=0.5218 A parrot[ uses] its beak like a third foot when it climbs.
+  L27-k0c #2 [ use] monkey cosine=0.4594 distance=0.5406 A clever monkey can[ use] a stick as a tool to reach food.
+  L27-k0c #3 [ used] robot cosine=0.4134 distance=0.5866 A playwright first[ used] the word robot in a story about machine workers.
+  L27-k1 #1 [ uses] parrot cosine=0.4699 distance=0.5301 A parrot[ uses] its beak like a third foot when it climbs.
+  L27-k1 #2 [ use] monkey cosine=0.4513 distance=0.5487 A clever monkey can[ use] a stick as a tool to reach food.
+  L27-k1 #3 [ used] robot cosine=0.4037 distance=0.5963 A playwright first[ used] the word robot in a story about machine workers.
+  L27-k2 #1 [ uses] parrot cosine=0.4683 distance=0.5317 A parrot[ uses] its beak like a third foot when it climbs.
+  L27-k2 #2 [ use] monkey cosine=0.4453 distance=0.5547 A clever monkey can[ use] a stick as a tool to reach food.
+  L27-k2 #3 [ uses] whistle cosine=0.4018 distance=0.5982 A coach[ uses] a whistle to start and stop every drill.
+  L27-k4 #1 [ uses] parrot cosine=0.4688 distance=0.5312 A parrot[ uses] its beak like a third foot when it climbs.
+  L27-k4 #2 [ use] monkey cosine=0.4347 distance=0.5653 A clever monkey can[ use] a stick as a tool to reach food.
+  L27-k4 #3 [ used] robot cosine=0.3880 distance=0.6120 A playwright first[ used] the word robot in a story about machine workers.
+  L27-k8 #1 [ uses] parrot cosine=0.4470 distance=0.5530 A parrot[ uses] its beak like a third foot when it climbs.
+  L27-k8 #2 [ use] monkey cosine=0.4063 distance=0.5937 A clever monkey can[ use] a stick as a tool to reach food.
+  L27-k8 #3 [ used] robot cosine=0.3571 distance=0.6429 A playwright first[ used] the word robot in a story about machine workers.
+  L27-k16 #1 [ uses] parrot cosine=0.4082 distance=0.5918 A parrot[ uses] its beak like a third foot when it climbs.
+  L27-k16 #2 [ use] monkey cosine=0.3635 distance=0.6365 A clever monkey can[ use] a stick as a tool to reach food.
+  L27-k16 #3 [ use] gorilla cosine=0.3064 distance=0.6936 Scientists have taught a gorilla to[ use] sign language to share simple ideas.
+  L27-k32 #1 [ uses] parrot cosine=0.4055 distance=0.5945 A parrot[ uses] its beak like a third foot when it climbs.
+  L27-k32 #2 [ use] monkey cosine=0.3520 distance=0.6480 A clever monkey can[ use] a stick as a tool to reach food.
+  L27-k32 #3 [ uses] whistle cosine=0.2840 distance=0.7160 A coach[ uses] a whistle to start and stop every drill.
+  L27-k64 #1 [ uses] parrot cosine=0.4149 distance=0.5851 A parrot[ uses] its beak like a third foot when it climbs.
+  L27-k64 #2 [ use] monkey cosine=0.3372 distance=0.6628 A clever monkey can[ use] a stick as a tool to reach food.
+  L27-k64 #3 [ uses] whistle cosine=0.2840 distance=0.7160 A coach[ uses] a whistle to start and stop every drill.
+  L27-k128 #1 [ uses] parrot cosine=0.4218 distance=0.5782 A parrot[ uses] its beak like a third foot when it climbs.
+  L27-k128 #2 [ use] monkey cosine=0.3504 distance=0.6496 A clever monkey can[ use] a stick as a tool to reach food.
+  L27-k128 #3 [ used] robot cosine=0.2684 distance=0.7316 A playwright first[ used] the word robot in a story about machine workers.
+  L27-k256 #1 [ uses] parrot cosine=0.3853 distance=0.6147 A parrot[ uses] its beak like a third foot when it climbs.
+  L27-k256 #2 [ use] monkey cosine=0.2859 distance=0.7141 A clever monkey can[ use] a stick as a tool to reach food.
+  L27-k256 #3 [ used] robot cosine=0.2674 distance=0.7326 A playwright first[ used] the word robot in a story about machine workers.
+  L21-k0raw #1 [ using] basketball cosine=0.7740 distance=0.2260 A teacher invented basketball[ using] fruit baskets nailed to a gym wall.
+  L21-k0raw #2 [ uses] parrot cosine=0.7582 distance=0.2418 A parrot[ uses] its beak like a third foot when it climbs.
+  L21-k0raw #3 [ uses] submarine cosine=0.7510 distance=0.2490 A submarine[ uses] sound waves called sonar to find its way underwater.
+  L21-k0c #1 [ using] basketball cosine=0.9972 distance=0.0028 A teacher invented basketball[ using] fruit baskets nailed to a gym wall.
+  L21-k0c #2 [ uses] parrot cosine=0.9971 distance=0.0029 A parrot[ uses] its beak like a third foot when it climbs.
+  L21-k0c #3 [ using] golf cosine=0.9970 distance=0.0030 Each player tries to finish every golf hole[ using] as few strokes as possible.
+  L21-k64 #1 [ uses] parrot cosine=0.4912 distance=0.5088 A parrot[ uses] its beak like a third foot when it climbs.
+  L21-k64 #2 [ using] basketball cosine=0.4706 distance=0.5294 A teacher invented basketball[ using] fruit baskets nailed to a gym wall.
+  L21-k64 #3 [ uses] submarine cosine=0.4603 distance=0.5397 A submarine[ uses] sound waves called sonar to find its way underwater.
+  L21-k256 #1 [ uses] parrot cosine=0.3086 distance=0.6914 A parrot[ uses] its beak like a third foot when it climbs.
+  L21-k256 #2 [ using] golf cosine=0.2756 distance=0.7244 Each player tries to finish every golf hole[ using] as few strokes as possible.
+  L21-k256 #3 [ using] basketball cosine=0.2674 distance=0.7326 A teacher invented basketball[ using] fruit baskets nailed to a gym wall.
+pos 198 token=' the' token_id=279
+  L27-k0raw #1 [ the] dominoes cosine=0.9169 distance=0.0831 Players match[ the] dots on the ends of their dominoes to build a chain.
+  L27-k0raw #2 [ the] robot cosine=0.9163 distance=0.0837 A playwright first used[ the] word robot in a story about machine workers.
+  L27-k0raw #3 [ the] karate cosine=0.9119 distance=0.0881 Students repeat[ the] same karate moves many times to make them perfect.
+  L27-k0c #1 [ the] robot cosine=0.4666 distance=0.5334 A playwright first used[ the] word robot in a story about machine workers.
+  L27-k0c #2 [ the] dominoes cosine=0.4491 distance=0.5509 Players match[ the] dots on the ends of their dominoes to build a chain.
+  L27-k0c #3 [ the] xylophone cosine=0.4315 distance=0.5685 Alphabet books often use[ the] xylophone for the hard letter X.
+  L27-k1 #1 [ the] robot cosine=0.4445 distance=0.5555 A playwright first used[ the] word robot in a story about machine workers.
+  L27-k1 #2 [ the] dominoes cosine=0.4269 distance=0.5731 Players match[ the] dots on the ends of their dominoes to build a chain.
+  L27-k1 #3 [ the] xylophone cosine=0.4075 distance=0.5925 Alphabet books often use[ the] xylophone for the hard letter X.
+  L27-k2 #1 [ the] robot cosine=0.4424 distance=0.5576 A playwright first used[ the] word robot in a story about machine workers.
+  L27-k2 #2 [ the] dominoes cosine=0.4205 distance=0.5795 Players match[ the] dots on the ends of their dominoes to build a chain.
+  L27-k2 #3 [ the] xylophone cosine=0.3936 distance=0.6064 Alphabet books often use[ the] xylophone for the hard letter X.
+  L27-k4 #1 [ the] robot cosine=0.4052 distance=0.5948 A playwright first used[ the] word robot in a story about machine workers.
+  L27-k4 #2 [ the] dominoes cosine=0.4011 distance=0.5989 Players match[ the] dots on the ends of their dominoes to build a chain.
+  L27-k4 #3 [ the] xylophone cosine=0.3873 distance=0.6127 Alphabet books often use[ the] xylophone for the hard letter X.
+  L27-k8 #1 [ the] robot cosine=0.4047 distance=0.5953 A playwright first used[ the] word robot in a story about machine workers.
+  L27-k8 #2 [ the] xylophone cosine=0.3978 distance=0.6022 Alphabet books often use[ the] xylophone for the hard letter X.
+  L27-k8 #3 [ the] dominoes cosine=0.3973 distance=0.6027 Players match[ the] dots on the ends of their dominoes to build a chain.
+  L27-k16 #1 [ the] dominoes cosine=0.3960 distance=0.6040 Players match[ the] dots on the ends of their dominoes to build a chain.
+  L27-k16 #2 [ the] robot cosine=0.3811 distance=0.6189 A playwright first used[ the] word robot in a story about machine workers.
+  L27-k16 #3 [ the] xylophone cosine=0.3768 distance=0.6232 Alphabet books often use[ the] xylophone for the hard letter X.
+  L27-k32 #1 [ the] dominoes cosine=0.3094 distance=0.6906 Players match[ the] dots on the ends of their dominoes to build a chain.
+  L27-k32 #2 [ the] xylophone cosine=0.3001 distance=0.6999 Alphabet books often use[ the] xylophone for the hard letter X.
+  L27-k32 #3 [ the] robot cosine=0.2971 distance=0.7029 A playwright first used[ the] word robot in a story about machine workers.
+  L27-k64 #1 [ the] dominoes cosine=0.3146 distance=0.6854 Players match[ the] dots on the ends of their dominoes to build a chain.
+  L27-k64 #2 [ the] xylophone cosine=0.2748 distance=0.7252 Alphabet books often use[ the] xylophone for the hard letter X.
+  L27-k64 #3 [ the] robot cosine=0.2637 distance=0.7363 A playwright first used[ the] word robot in a story about machine workers.
+  L27-k128 #1 [ the] dominoes cosine=0.3011 distance=0.6989 Players match[ the] dots on the ends of their dominoes to build a chain.
+  L27-k128 #2 [ the] xylophone cosine=0.2664 distance=0.7336 Alphabet books often use[ the] xylophone for the hard letter X.
+  L27-k128 #3 [ the] robot cosine=0.2310 distance=0.7690 A playwright first used[ the] word robot in a story about machine workers.
+  L27-k256 #1 [ the] dominoes cosine=0.2679 distance=0.7321 Players match[ the] dots on the ends of their dominoes to build a chain.
+  L27-k256 #2 [ the] xylophone cosine=0.2391 distance=0.7609 Alphabet books often use[ the] xylophone for the hard letter X.
+  L27-k256 #3 [ the] cello cosine=0.1926 distance=0.8074 Movie soundtracks often use[ the] cello to make a scene feel calm and tender.
+  L21-k0raw #1 [ the] robot cosine=0.8216 distance=0.1784 A playwright first used[ the] word robot in a story about machine workers.
+  L21-k0raw #2 [ the] xylophone cosine=0.8037 distance=0.1963 Alphabet books often use[ the] xylophone for the hard letter X.
+  L21-k0raw #3 [ the] camel cosine=0.7977 distance=0.2023 Travelers have used[ the] camel to carry heavy loads across the desert.
+  L21-k0c #1 [ the] robot cosine=0.9978 distance=0.0022 A playwright first used[ the] word robot in a story about machine workers.
+  L21-k0c #2 [ the] xylophone cosine=0.9975 distance=0.0025 Alphabet books often use[ the] xylophone for the hard letter X.
+  L21-k0c #3 [ the] flute cosine=0.9974 distance=0.0026 Held sideways,[ the] flute rests against the chin and points to the right.
+  L21-k64 #1 [ the] xylophone cosine=0.2856 distance=0.7144 Alphabet books often use[ the] xylophone for the hard letter X.
+  L21-k64 #2 [ the] robot cosine=0.2586 distance=0.7414 A playwright first used[ the] word robot in a story about machine workers.
+  L21-k64 #3 [ uses] parrot cosine=0.2548 distance=0.7452 A parrot[ uses] its beak like a third foot when it climbs.
+  L21-k256 #1 [ use] eagle cosine=0.1790 distance=0.8210 Bird watchers[ use] binoculars to follow an eagle circling over the valley.
+  L21-k256 #2 [ the] xylophone cosine=0.1778 distance=0.8222 Alphabet books often use[ the] xylophone for the hard letter X.
+  L21-k256 #3 [ uses] parrot cosine=0.1758 distance=0.8242 A parrot[ uses] its beak like a third foot when it climbs.
+pos 199 token=' secret' token_id=6234
+  L27-k0raw #1 [ the] dominoes cosine=0.8728 distance=0.1272 Players match[ the] dots on the ends of their dominoes to build a chain.
+  L27-k0raw #2 [ the] robot cosine=0.8719 distance=0.1281 A playwright first used[ the] word robot in a story about machine workers.
+  L27-k0raw #3 [ the] karate cosine=0.8704 distance=0.1296 Students repeat[ the] same karate moves many times to make them perfect.
+  L27-k0c #1 [ special] panda cosine=0.3178 distance=0.6822 Each wrist of a panda has a[ special] bone that works like a thumb.
+  L27-k0c #2 [ special] shelf cosine=0.2993 distance=0.7007 On a[ special] shelf, kids proudly line up their trophies and medals.
+  L27-k0c #3 [ pretend] taxi cosine=0.2779 distance=0.7221 In[ pretend] play, one child drives the taxi while friends ride in back.
+  L27-k1 #1 [ special] panda cosine=0.2971 distance=0.7029 Each wrist of a panda has a[ special] bone that works like a thumb.
+  L27-k1 #2 [ special] shelf cosine=0.2818 distance=0.7182 On a[ special] shelf, kids proudly line up their trophies and medals.
+  L27-k1 #3 [ perfect] bowling cosine=0.2672 distance=0.7328 A[ perfect] game in bowling means twelve strikes in a row.
+  L27-k2 #1 [ special] shelf cosine=0.3189 distance=0.6811 On a[ special] shelf, kids proudly line up their trophies and medals.
+  L27-k2 #2 [ special] panda cosine=0.3121 distance=0.6879 Each wrist of a panda has a[ special] bone that works like a thumb.
+  L27-k2 #3 [ the] robot cosine=0.2979 distance=0.7021 A playwright first used[ the] word robot in a story about machine workers.
+  L27-k4 #1 [ simple] gorilla cosine=0.2591 distance=0.7409 Scientists have taught a gorilla to use sign language to share[ simple] ideas.
+  L27-k4 #2 [ possible] chess cosine=0.2588 distance=0.7412 There are more[ possible] chess games than atoms in the known universe.
+  L27-k4 #3 [ special] shelf cosine=0.2575 distance=0.7425 On a[ special] shelf, kids proudly line up their trophies and medals.
+  L27-k8 #1 [ special] panda cosine=0.2782 distance=0.7218 Each wrist of a panda has a[ special] bone that works like a thumb.
+  L27-k8 #2 [ simple] gorilla cosine=0.2561 distance=0.7439 Scientists have taught a gorilla to use sign language to share[ simple] ideas.
+  L27-k8 #3 [ special] shelf cosine=0.2442 distance=0.7558 On a[ special] shelf, kids proudly line up their trophies and medals.
+  L27-k16 #1 [ special] panda cosine=0.2763 distance=0.7237 Each wrist of a panda has a[ special] bone that works like a thumb.
+  L27-k16 #2 [ special] shelf cosine=0.2370 distance=0.7630 On a[ special] shelf, kids proudly line up their trophies and medals.
+  L27-k16 #3 [ simple] gorilla cosine=0.2278 distance=0.7722 Scientists have taught a gorilla to use sign language to share[ simple] ideas.
+  L27-k32 #1 [ special] panda cosine=0.2216 distance=0.7784 Each wrist of a panda has a[ special] bone that works like a thumb.
+  L27-k32 #2 [ special] shelf cosine=0.1868 distance=0.8132 On a[ special] shelf, kids proudly line up their trophies and medals.
+  L27-k32 #3 [ sign] gorilla cosine=0.1789 distance=0.8211 Scientists have taught a gorilla to use[ sign] language to share simple ideas.
+  L27-k64 #1 [ special] panda cosine=0.1919 distance=0.8081 Each wrist of a panda has a[ special] bone that works like a thumb.
+  L27-k64 #2 [ special] shelf cosine=0.1734 distance=0.8266 On a[ special] shelf, kids proudly line up their trophies and medals.
+  L27-k64 #3 [ whisper] koala cosine=0.1700 distance=0.8300 Guides ask everyone to[ whisper] so the koala can keep sleeping peacefully.
+  L27-k128 #1 [ special] panda cosine=0.1780 distance=0.8220 Each wrist of a panda has a[ special] bone that works like a thumb.
+  L27-k128 #2 [ whisper] koala cosine=0.1667 distance=0.8333 Guides ask everyone to[ whisper] so the koala can keep sleeping peacefully.
+  L27-k128 #3 [ empty] puzzle cosine=0.1606 distance=0.8394 In the newspaper, a crossword puzzle waits with[ empty] squares to fill.
+  L27-k256 #1 [ keys] saxophone cosine=0.1556 distance=0.8444 Shiny[ keys] on the saxophone cover holes along its golden body.
+  L27-k256 #2 [ special] panda cosine=0.1448 distance=0.8552 Each wrist of a panda has a[ special] bone that works like a thumb.
+  L27-k256 #3 [ magic] lamp cosine=0.1434 distance=0.8566 In an old story, rubbing a[ magic] lamp makes a friendly genie appear.
+  L21-k0raw #1 [ special] panda cosine=0.6188 distance=0.3812 Each wrist of a panda has a[ special] bone that works like a thumb.
+  L21-k0raw #2 [ magic] lamp cosine=0.6058 distance=0.3942 In an old story, rubbing a[ magic] lamp makes a friendly genie appear.
+  L21-k0raw #3 [ special] shelf cosine=0.5869 distance=0.4131 On a[ special] shelf, kids proudly line up their trophies and medals.
+  L21-k0c #1 [ special] panda cosine=0.9949 distance=0.0051 Each wrist of a panda has a[ special] bone that works like a thumb.
+  L21-k0c #2 [ magic] lamp cosine=0.9946 distance=0.0054 In an old story, rubbing a[ magic] lamp makes a friendly genie appear.
+  L21-k0c #3 [ special] submarine cosine=0.9945 distance=0.0055 To dive, a submarine fills[ special] tanks with seawater and sinks slowly.
+  L21-k64 #1 [ special] panda cosine=0.2137 distance=0.7863 Each wrist of a panda has a[ special] bone that works like a thumb.
+  L21-k64 #2 [ special] surfing cosine=0.2104 distance=0.7896 Riding the curling face of a wave gives surfing its[ special] thrill.
+  L21-k64 #3 [ magic] lamp cosine=0.2002 distance=0.7998 In an old story, rubbing a[ magic] lamp makes a friendly genie appear.
+  L21-k256 #1 [ dry] sandcastle cosine=0.1986 distance=0.8014 Wet sand holds a sandcastle together much better than[ dry] sand.
+  L21-k256 #2 [ highest] piano cosine=0.1881 distance=0.8119 A standard piano has eighty-eight keys from the lowest note to the[ highest].
+  L21-k256 #3 [ long] xylophone cosine=0.1747 distance=0.8253 Shorter bars on a xylophone make higher notes than the[ long] bars.
+pos 200 token=' code' token_id=2038
+  L27-k0raw #1 [ the] dominoes cosine=0.8240 distance=0.1760 Players match[ the] dots on the ends of their dominoes to build a chain.
+  L27-k0raw #2 [ word] robot cosine=0.8206 distance=0.1794 A playwright first used the[ word] robot in a story about machine workers.
+  L27-k0raw #3 [ word] karate cosine=0.8183 distance=0.1817 The[ word] karate means empty hand, since no tools are used.
+  L27-k0c #1 [ song] drum cosine=0.3484 distance=0.6516 At the school concert, the drum player counts in the first[ song].
+  L27-k0c #2 [ color] crayon cosine=0.3215 distance=0.6785 In art class, every crayon is sorted by[ color] in a big bin.
+  L27-k0c #3 [ dots] dominoes cosine=0.3020 distance=0.6980 Players match the[ dots] on the ends of their dominoes to build a chain.
+  L27-k1 #1 [ song] drum cosine=0.3386 distance=0.6614 At the school concert, the drum player counts in the first[ song].
+  L27-k1 #2 [ color] crayon cosine=0.3078 distance=0.6922 In art class, every crayon is sorted by[ color] in a big bin.
+  L27-k1 #3 [ dots] dominoes cosine=0.2842 distance=0.7158 Players match the[ dots] on the ends of their dominoes to build a chain.
+  L27-k2 #1 [ song] drum cosine=0.2628 distance=0.7372 At the school concert, the drum player counts in the first[ song].
+  L27-k2 #2 [ word] robot cosine=0.2602 distance=0.7398 A playwright first used the[ word] robot in a story about machine workers.
+  L27-k2 #3 [ tale] pumpkin cosine=0.2443 distance=0.7557 In a fairy[ tale], a pumpkin turns into a golden coach for a ball.
+  L27-k4 #1 [ song] drum cosine=0.2702 distance=0.7298 At the school concert, the drum player counts in the first[ song].
+  L27-k4 #2 [ word] robot cosine=0.2512 distance=0.7488 A playwright first used the[ word] robot in a story about machine workers.
+  L27-k4 #3 [ tale] pumpkin cosine=0.2430 distance=0.7570 In a fairy[ tale], a pumpkin turns into a golden coach for a ball.
+  L27-k8 #1 [ song] drum cosine=0.2524 distance=0.7476 At the school concert, the drum player counts in the first[ song].
+  L27-k8 #2 [ word] robot cosine=0.2488 distance=0.7512 A playwright first used the[ word] robot in a story about machine workers.
+  L27-k8 #3 [ color] crayon cosine=0.2449 distance=0.7551 In art class, every crayon is sorted by[ color] in a big bin.
+  L27-k16 #1 [ song] drum cosine=0.2262 distance=0.7738 At the school concert, the drum player counts in the first[ song].
+  L27-k16 #2 [.] puzzle cosine=0.2244 distance=0.7756 In the newspaper, a crossword puzzle waits with empty squares to fill[.]
+  L27-k16 #3 [ word] robot cosine=0.2223 distance=0.7777 A playwright first used the[ word] robot in a story about machine workers.
+  L27-k32 #1 [ song] drum cosine=0.2073 distance=0.7927 At the school concert, the drum player counts in the first[ song].
+  L27-k32 #2 [ word] robot cosine=0.2046 distance=0.7954 A playwright first used the[ word] robot in a story about machine workers.
+  L27-k32 #3 [ dots] dominoes cosine=0.1942 distance=0.8058 Players match the[ dots] on the ends of their dominoes to build a chain.
+  L27-k64 #1 [ word] robot cosine=0.1852 distance=0.8148 A playwright first used the[ word] robot in a story about machine workers.
+  L27-k64 #2 [ dots] dominoes cosine=0.1752 distance=0.8248 Players match the[ dots] on the ends of their dominoes to build a chain.
+  L27-k64 #3 [ song] drum cosine=0.1710 distance=0.8290 At the school concert, the drum player counts in the first[ song].
+  L27-k128 #1 [ dots] dominoes cosine=0.1663 distance=0.8337 Players match the[ dots] on the ends of their dominoes to build a chain.
+  L27-k128 #2 [ the] dominoes cosine=0.1593 distance=0.8407 Players match[ the] dots on the ends of their dominoes to build a chain.
+  L27-k128 #3 [ below] submarine cosine=0.1510 distance=0.8490 From[ below] the surface, the submarine crew peeks out through a periscope.
+  L27-k256 #1 [ below] submarine cosine=0.1594 distance=0.8406 From[ below] the surface, the submarine crew peeks out through a periscope.
+  L27-k256 #2 [ dots] dominoes cosine=0.1515 distance=0.8485 Players match the[ dots] on the ends of their dominoes to build a chain.
+  L27-k256 #3 [.] puzzle cosine=0.1446 distance=0.8554 In the newspaper, a crossword puzzle waits with empty squares to fill[.]
+  L21-k0raw #1 [ program] checkers cosine=0.6406 distance=0.3594 A computer[ program] solved checkers completely, so it never loses.
+  L21-k0raw #2 [ club] gymnastics cosine=0.6269 distance=0.3731 At the local gymnastics[ club], children tumble on spring floors after school.
+  L21-k0raw #3 [ tale] pumpkin cosine=0.6215 distance=0.3785 In a fairy[ tale], a pumpkin turns into a golden coach for a ball.
+  L21-k0c #1 [es] dominoes cosine=0.9944 distance=0.0056 A line down the middle splits each of the domino[es] into two halves.
+  L21-k0c #2 [ color] crayon cosine=0.9944 distance=0.0056 In art class, every crayon is sorted by[ color] in a big bin.
+  L21-k0c #3 [ song] drum cosine=0.9944 distance=0.0056 At the school concert, the drum player counts in the first[ song].
+  L21-k64 #1 [ cool] cucumber cosine=0.1848 distance=0.8152 At the spa, people rest with a[ cool] cucumber slice over each eye.
+  L21-k64 #2 [ club] gymnastics cosine=0.1770 distance=0.8230 At the local gymnastics[ club], children tumble on spring floors after school.
+  L21-k64 #3 [ crossword] puzzle cosine=0.1739 distance=0.8261 In the newspaper, a[ crossword] puzzle waits with empty squares to fill.
+  L21-k256 #1 [ dry] sandcastle cosine=0.1914 distance=0.8086 Wet sand holds a sandcastle together much better than[ dry] sand.
+  L21-k256 #2 [ below] submarine cosine=0.1890 distance=0.8110 From[ below] the surface, the submarine crew peeks out through a periscope.
+  L21-k256 #3 [o] yo-yo cosine=0.1716 distance=0.8284 A long string loops around the yo-y[o] axle and over one finger.
+pos 201 token=' mapping' token_id=12731
+  L27-k0raw #1 [ below] submarine cosine=0.8072 distance=0.1928 From[ below] the surface, the submarine crew peeks out through a periscope.
+  L27-k0raw #2 [ colors] puzzle cosine=0.8018 distance=0.1982 Matching[ colors] and shapes helps each puzzle piece snap into place.
+  L27-k0raw #3 [ the] dominoes cosine=0.8011 distance=0.1989 Players match[ the] dots on the ends of their dominoes to build a chain.
+  L27-k0c #1 [ song] drum cosine=0.3677 distance=0.6323 At the school concert, the drum player counts in the first[ song].
+  L27-k0c #2 [eyes] marbles cosine=0.3589 distance=0.6411 Friends trade marbles at recess, swapping cat's-[eyes] for shiny steelies.
+  L27-k0c #3 [adders] monkey cosine=0.3512 distance=0.6488 The zoo gives every monkey ropes, l[adders], and platforms to explore and climb.
+  L27-k1 #1 [ song] drum cosine=0.3611 distance=0.6389 At the school concert, the drum player counts in the first[ song].
+  L27-k1 #2 [eyes] marbles cosine=0.3545 distance=0.6455 Friends trade marbles at recess, swapping cat's-[eyes] for shiny steelies.
+  L27-k1 #3 [adders] monkey cosine=0.3431 distance=0.6569 The zoo gives every monkey ropes, l[adders], and platforms to explore and climb.
+  L27-k2 #1 [ machine] seesaw cosine=0.2398 distance=0.7602 A seesaw works like a lever, the same simple[ machine] used in a crowbar.
+  L27-k2 #2 [ the] dominoes cosine=0.2377 distance=0.7623 Players match[ the] dots on the ends of their dominoes to build a chain.
+  L27-k2 #3 [ route] bus cosine=0.2332 distance=0.7668 A city bus follows the same[ route] many times every single day.
+  L27-k4 #1 [ menus] crayon cosine=0.2587 distance=0.7413 On restaurant kids'[ menus], a small crayon pack comes with the placemat.
+  L27-k4 #2 [ machine] seesaw cosine=0.2480 distance=0.7520 A seesaw works like a lever, the same simple[ machine] used in a crowbar.
+  L27-k4 #3 [ route] bus cosine=0.2453 distance=0.7547 A city bus follows the same[ route] many times every single day.
+  L27-k8 #1 [ menus] crayon cosine=0.2491 distance=0.7509 On restaurant kids'[ menus], a small crayon pack comes with the placemat.
+  L27-k8 #2 [ machine] seesaw cosine=0.2377 distance=0.7623 A seesaw works like a lever, the same simple[ machine] used in a crowbar.
+  L27-k8 #3 [ below] submarine cosine=0.2196 distance=0.7804 From[ below] the surface, the submarine crew peeks out through a periscope.
+  L27-k16 #1 [ machine] seesaw cosine=0.2119 distance=0.7881 A seesaw works like a lever, the same simple[ machine] used in a crowbar.
+  L27-k16 #2 [ below] submarine cosine=0.2061 distance=0.7939 From[ below] the surface, the submarine crew peeks out through a periscope.
+  L27-k16 #3 [ route] bus cosine=0.2036 distance=0.7964 A city bus follows the same[ route] many times every single day.
+  L27-k32 #1 [ below] submarine cosine=0.1935 distance=0.8065 From[ below] the surface, the submarine crew peeks out through a periscope.
+  L27-k32 #2 [ route] bus cosine=0.1913 distance=0.8087 A city bus follows the same[ route] many times every single day.
+  L27-k32 #3 [ machine] seesaw cosine=0.1820 distance=0.8180 A seesaw works like a lever, the same simple[ machine] used in a crowbar.
+  L27-k64 #1 [ below] submarine cosine=0.1923 distance=0.8077 From[ below] the surface, the submarine crew peeks out through a periscope.
+  L27-k64 #2 [ menus] crayon cosine=0.1855 distance=0.8145 On restaurant kids'[ menus], a small crayon pack comes with the placemat.
+  L27-k64 #3 [ the] dominoes cosine=0.1782 distance=0.8218 Players match[ the] dots on the ends of their dominoes to build a chain.
+  L27-k128 #1 [ menus] crayon cosine=0.2016 distance=0.7984 On restaurant kids'[ menus], a small crayon pack comes with the placemat.
+  L27-k128 #2 [ below] submarine cosine=0.1945 distance=0.8055 From[ below] the surface, the submarine crew peeks out through a periscope.
+  L27-k128 #3 [ the] dominoes cosine=0.1800 distance=0.8200 Players match[ the] dots on the ends of their dominoes to build a chain.
+  L27-k256 #1 [ below] submarine cosine=0.2006 distance=0.7994 From[ below] the surface, the submarine crew peeks out through a periscope.
+  L27-k256 #2 [ the] dominoes cosine=0.1828 distance=0.8172 Players match[ the] dots on the ends of their dominoes to build a chain.
+  L27-k256 #3 [ menus] crayon cosine=0.1645 distance=0.8355 On restaurant kids'[ menus], a small crayon pack comes with the placemat.
+  L21-k0raw #1 [ menus] crayon cosine=0.6206 distance=0.3794 On restaurant kids'[ menus], a small crayon pack comes with the placemat.
+  L21-k0raw #2 [ pattern] pineapple cosine=0.5927 distance=0.4073 The bumpy[ pattern] on a pineapple looks like little diamond shapes.
+  L21-k0raw #3 [ club] gymnastics cosine=0.5921 distance=0.4079 At the local gymnastics[ club], children tumble on spring floors after school.
+  L21-k0c #1 [ pad] helicopter cosine=0.9942 distance=0.0058 On the roof of the hospital, a helicopter lands on a painted landing[ pad].
+  L21-k0c #2 [ menus] crayon cosine=0.9941 distance=0.0059 On restaurant kids'[ menus], a small crayon pack comes with the placemat.
+  L21-k0c #3 [es] dominoes cosine=0.9941 distance=0.0059 Players match the dots on the ends of their domino[es] to build a chain.
+  L21-k64 #1 [ menus] crayon cosine=0.2322 distance=0.7678 On restaurant kids'[ menus], a small crayon pack comes with the placemat.
+  L21-k64 #2 [ below] submarine cosine=0.2081 distance=0.7919 From[ below] the surface, the submarine crew peeks out through a periscope.
+  L21-k64 #3 [ loading] truck cosine=0.1958 distance=0.8042 With a loud beep, the truck backs up slowly into the[ loading] dock.
+  L21-k256 #1 [ below] submarine cosine=0.2530 distance=0.7470 From[ below] the surface, the submarine crew peeks out through a periscope.
+  L21-k256 #2 [o] yo-yo cosine=0.2231 distance=0.7769 A long string loops around the yo-y[o] axle and over one finger.
+  L21-k256 #3 [ table] table cosine=0.1658 distance=0.8342 A[ table] has a wide flat top resting on sturdy legs.
+pos 202 token=',' token_id=11
+  L27-k0raw #1 [,] pumpkin cosine=0.8842 distance=0.1158 In the autumn patch[,] each pumpkin sits among wide leaves and twisting vines.
+  L27-k0raw #2 [,] scooter cosine=0.8809 distance=0.1191 To get going[,] the rider kicks the ground and the scooter rolls forward.
+  L27-k0raw #3 [,] submarine cosine=0.8732 distance=0.1268 From below the surface[,] the submarine crew peeks out through a periscope.
+  L27-k0c #1 [.] tennis cosine=0.3935 distance=0.6065 Scoring in tennis uses odd words like love, deuce, and advantage[.]
+  L27-k0c #2 [.] puzzle cosine=0.3934 distance=0.6066 In the newspaper, a crossword puzzle waits with empty squares to fill[.]
+  L27-k0c #3 [,] hockey cosine=0.3717 distance=0.6283 Instead of a ball[,] ice hockey uses a hard, flat, black rubber puck.
+  L27-k1 #1 [.] puzzle cosine=0.3775 distance=0.6225 In the newspaper, a crossword puzzle waits with empty squares to fill[.]
+  L27-k1 #2 [.] tennis cosine=0.3755 distance=0.6245 Scoring in tennis uses odd words like love, deuce, and advantage[.]
+  L27-k1 #3 [,] hockey cosine=0.3615 distance=0.6385 Instead of a ball[,] ice hockey uses a hard, flat, black rubber puck.
+  L27-k2 #1 [.] puzzle cosine=0.3730 distance=0.6270 In the newspaper, a crossword puzzle waits with empty squares to fill[.]
+  L27-k2 #2 [.] tennis cosine=0.3710 distance=0.6290 Scoring in tennis uses odd words like love, deuce, and advantage[.]
+  L27-k2 #3 [,] hockey cosine=0.3589 distance=0.6411 Instead of a ball[,] ice hockey uses a hard, flat, black rubber puck.
+  L27-k4 #1 [ to] gorilla cosine=0.3079 distance=0.6921 Scientists have taught a gorilla to use sign language[ to] share simple ideas.
+  L27-k4 #2 [ can] parrot cosine=0.3029 distance=0.6971 A clever parrot[ can] copy words and sounds it hears around the house.
+  L27-k4 #3 [ and] parrot cosine=0.2852 distance=0.7148 A clever parrot can copy words[ and] sounds it hears around the house.
+  L27-k8 #1 [.] tennis cosine=0.2859 distance=0.7141 Scoring in tennis uses odd words like love, deuce, and advantage[.]
+  L27-k8 #2 [.] puzzle cosine=0.2672 distance=0.7328 In the newspaper, a crossword puzzle waits with empty squares to fill[.]
+  L27-k8 #3 [ to] gorilla cosine=0.2639 distance=0.7361 Scientists have taught a gorilla to use sign language[ to] share simple ideas.
+  L27-k16 #1 [.] tennis cosine=0.2923 distance=0.7077 Scoring in tennis uses odd words like love, deuce, and advantage[.]
+  L27-k16 #2 [,] pumpkin cosine=0.2882 distance=0.7118 In the autumn patch[,] each pumpkin sits among wide leaves and twisting vines.
+  L27-k16 #3 [.] puzzle cosine=0.2786 distance=0.7214 In the newspaper, a crossword puzzle waits with empty squares to fill[.]
+  L27-k32 #1 [.] tennis cosine=0.2933 distance=0.7067 Scoring in tennis uses odd words like love, deuce, and advantage[.]
+  L27-k32 #2 [,] pumpkin cosine=0.2578 distance=0.7422 In the autumn patch[,] each pumpkin sits among wide leaves and twisting vines.
+  L27-k32 #3 [,] apple cosine=0.2547 distance=0.7453 Cut in half sideways[,] an apple shows a little star made of seeds.
+  L27-k64 #1 [.] tennis cosine=0.2924 distance=0.7076 Scoring in tennis uses odd words like love, deuce, and advantage[.]
+  L27-k64 #2 [,] pumpkin cosine=0.2431 distance=0.7569 In the autumn patch[,] each pumpkin sits among wide leaves and twisting vines.
+  L27-k64 #3 [.] ambulance cosine=0.2421 distance=0.7579 The word on the front of an ambulance is printed backward for mirrors[.]
+  L27-k128 #1 [.] tennis cosine=0.2858 distance=0.7142 Scoring in tennis uses odd words like love, deuce, and advantage[.]
+  L27-k128 #2 [.] puzzle cosine=0.2151 distance=0.7849 In the newspaper, a crossword puzzle waits with empty squares to fill[.]
+  L27-k128 #3 [.] xylophone cosine=0.2149 distance=0.7851 Alphabet books often use the xylophone for the hard letter X[.]
+  L27-k256 #1 [.] tennis cosine=0.2729 distance=0.7271 Scoring in tennis uses odd words like love, deuce, and advantage[.]
+  L27-k256 #2 [.] puzzle cosine=0.1993 distance=0.8007 In the newspaper, a crossword puzzle waits with empty squares to fill[.]
+  L27-k256 #3 [.] xylophone cosine=0.1922 distance=0.8078 Alphabet books often use the xylophone for the hard letter X[.]
+  L21-k0raw #1 [,] taxi cosine=0.7595 distance=0.2405 In pretend play[,] one child drives the taxi while friends ride in back.
+  L21-k0raw #2 [,] canoe cosine=0.7508 distance=0.2492 With gentle strokes[,] the canoe slips silently across the still water.
+  L21-k0raw #3 [,] parrot cosine=0.7506 distance=0.2494 In pirate stories[,] a parrot often sits on the captain's shoulder.
+  L21-k0c #1 [,] hockey cosine=0.9969 distance=0.0031 Instead of a ball[,] ice hockey uses a hard, flat, black rubber puck.
+  L21-k0c #2 [,] taxi cosine=0.9968 distance=0.0032 In pretend play[,] one child drives the taxi while friends ride in back.
+  L21-k0c #3 [,] canoe cosine=0.9968 distance=0.0032 With gentle strokes[,] the canoe slips silently across the still water.
+  L21-k64 #1 [,] canoe cosine=0.2684 distance=0.7316 With gentle strokes[,] the canoe slips silently across the still water.
+  L21-k64 #2 [.] apple cosine=0.2470 distance=0.7530 An apple floats in water because a quarter of it is air[.]
+  L21-k64 #3 [,] apple cosine=0.2412 distance=0.7588 Cut in half sideways[,] an apple shows a little star made of seeds.
+  L21-k256 #1 [.] apple cosine=0.2361 distance=0.7639 An apple floats in water because a quarter of it is air[.]
+  L21-k256 #2 [.] bicycle cosine=0.2149 distance=0.7851 A bicycle has two wheels, pedals, handlebars, and a small seat[.]
+  L21-k256 #3 [.] ambulance cosine=0.2146 distance=0.7854 The word on the front of an ambulance is printed backward for mirrors[.]
+pos 203 token=' give' token_id=2968
+  L27-k0raw #1 [ find] rhino cosine=0.8725 distance=0.1275 You can[ find] a rhino in grasslands and forests of Africa and southern Asia.
+  L27-k0raw #2 [ shows] puzzle cosine=0.8657 distance=0.1343 The picture on the box[ shows] what the finished puzzle will look like.
+  L27-k0raw #3 [ gave] apple cosine=0.8645 distance=0.1355 Students once[ gave] their teacher a polished apple as a thank-you.
+  L27-k0c #1 [ solved] checkers cosine=0.3236 distance=0.6764 A computer program[ solved] checkers completely, so it never loses.
+  L27-k0c #2 [ with] puzzle cosine=0.3185 distance=0.6815 In the newspaper, a crossword puzzle waits[ with] empty squares to fill.
+  L27-k0c #3 [ gives] peach cosine=0.2943 distance=0.7057 A ripe peach[ gives] a little when pressed gently with a thumb.
+  L27-k1 #1 [ solved] checkers cosine=0.3192 distance=0.6808 A computer program[ solved] checkers completely, so it never loses.
+  L27-k1 #2 [ with] puzzle cosine=0.3119 distance=0.6881 In the newspaper, a crossword puzzle waits[ with] empty squares to fill.
+  L27-k1 #3 [ gives] peach cosine=0.2887 distance=0.7113 A ripe peach[ gives] a little when pressed gently with a thumb.
+  L27-k2 #1 [ with] puzzle cosine=0.3277 distance=0.6723 In the newspaper, a crossword puzzle waits[ with] empty squares to fill.
+  L27-k2 #2 [ solved] checkers cosine=0.3213 distance=0.6787 A computer program[ solved] checkers completely, so it never loses.
+  L27-k2 #3 [ uses] parrot cosine=0.3008 distance=0.6992 A parrot[ uses] its beak like a third foot when it climbs.
+  L27-k4 #1 [ with] puzzle cosine=0.3432 distance=0.6568 In the newspaper, a crossword puzzle waits[ with] empty squares to fill.
+  L27-k4 #2 [ gives] trumpet cosine=0.3221 distance=0.6779 A cone-shaped mute in the bell[ gives] the trumpet a muffled, buzzy tone.
+  L27-k4 #3 [ give] seesaw cosine=0.3179 distance=0.6821 Handles at each end of the seesaw[ give] riders something to hold.
+  L27-k8 #1 [ gives] trumpet cosine=0.3003 distance=0.6997 A cone-shaped mute in the bell[ gives] the trumpet a muffled, buzzy tone.
+  L27-k8 #2 [ with] puzzle cosine=0.2966 distance=0.7034 In the newspaper, a crossword puzzle waits[ with] empty squares to fill.
+  L27-k8 #3 [ gave] apple cosine=0.2937 distance=0.7063 Students once[ gave] their teacher a polished apple as a thank-you.
+  L27-k16 #1 [ gives] trumpet cosine=0.2677 distance=0.7323 A cone-shaped mute in the bell[ gives] the trumpet a muffled, buzzy tone.
+  L27-k16 #2 [ give] seesaw cosine=0.2657 distance=0.7343 Handles at each end of the seesaw[ give] riders something to hold.
+  L27-k16 #3 [ with] puzzle cosine=0.2541 distance=0.7459 In the newspaper, a crossword puzzle waits[ with] empty squares to fill.
+  L27-k32 #1 [ with] puzzle cosine=0.2446 distance=0.7554 In the newspaper, a crossword puzzle waits[ with] empty squares to fill.
+  L27-k32 #2 [ give] gymnastics cosine=0.2265 distance=0.7735 Judges[ give] each gymnastics routine a score for skill and grace.
+  L27-k32 #3 [ gives] trumpet cosine=0.2167 distance=0.7833 A cone-shaped mute in the bell[ gives] the trumpet a muffled, buzzy tone.
+  L27-k64 #1 [ gives] trumpet cosine=0.2444 distance=0.7556 A cone-shaped mute in the bell[ gives] the trumpet a muffled, buzzy tone.
+  L27-k64 #2 [ with] puzzle cosine=0.2330 distance=0.7670 In the newspaper, a crossword puzzle waits[ with] empty squares to fill.
+  L27-k64 #3 [ give] seesaw cosine=0.2324 distance=0.7676 Handles at each end of the seesaw[ give] riders something to hold.
+  L27-k128 #1 [ gives] trumpet cosine=0.2417 distance=0.7583 A cone-shaped mute in the bell[ gives] the trumpet a muffled, buzzy tone.
+  L27-k128 #2 [ gave] apple cosine=0.2396 distance=0.7604 Students once[ gave] their teacher a polished apple as a thank-you.
+  L27-k128 #3 [ with] puzzle cosine=0.2389 distance=0.7611 In the newspaper, a crossword puzzle waits[ with] empty squares to fill.
+  L27-k256 #1 [ gave] apple cosine=0.2204 distance=0.7796 Students once[ gave] their teacher a polished apple as a thank-you.
+  L27-k256 #2 [ with] puzzle cosine=0.2083 distance=0.7917 In the newspaper, a crossword puzzle waits[ with] empty squares to fill.
+  L27-k256 #3 [ gives] trumpet cosine=0.2061 distance=0.7939 A cone-shaped mute in the bell[ gives] the trumpet a muffled, buzzy tone.
+  L21-k0raw #1 [ give] gymnastics cosine=0.7186 distance=0.2814 Judges[ give] each gymnastics routine a score for skill and grace.
+  L21-k0raw #2 [ gives] trumpet cosine=0.7182 distance=0.2818 A cone-shaped mute in the bell[ gives] the trumpet a muffled, buzzy tone.
+  L21-k0raw #3 [ give] tiger cosine=0.7064 distance=0.2936 Keepers[ give] the tiger a leafy enclosure with a stream running through it.
+  L21-k0c #1 [ gives] trumpet cosine=0.9967 distance=0.0033 A cone-shaped mute in the bell[ gives] the trumpet a muffled, buzzy tone.
+  L21-k0c #2 [ gives] carrot cosine=0.9964 distance=0.0036 Eating a carrot[ gives] the body vitamin A, which helps healthy eyes.
+  L21-k0c #3 [ give] seesaw cosine=0.9963 distance=0.0037 Handles at each end of the seesaw[ give] riders something to hold.
+  L21-k64 #1 [ give] gymnastics cosine=0.5148 distance=0.4852 Judges[ give] each gymnastics routine a score for skill and grace.
+  L21-k64 #2 [ gives] trumpet cosine=0.5007 distance=0.4993 A cone-shaped mute in the bell[ gives] the trumpet a muffled, buzzy tone.
+  L21-k64 #3 [ gave] apple cosine=0.4984 distance=0.5016 Students once[ gave] their teacher a polished apple as a thank-you.
+  L21-k256 #1 [ gave] apple cosine=0.3334 distance=0.6666 Students once[ gave] their teacher a polished apple as a thank-you.
+  L21-k256 #2 [ give] gymnastics cosine=0.2902 distance=0.7098 Judges[ give] each gymnastics routine a score for skill and grace.
+  L21-k256 #3 [ gives] trumpet cosine=0.2817 distance=0.7183 A cone-shaped mute in the bell[ gives] the trumpet a muffled, buzzy tone.
+pos 204 token=' three' token_id=2326
+  L27-k0raw #1 [ the] dominoes cosine=0.8742 distance=0.1258 Players match[ the] dots on the ends of their dominoes to build a chain.
+  L27-k0raw #2 [ of] apple cosine=0.8684 distance=0.1316 There are thousands[ of] kinds of apple grown around the world.
+  L27-k0raw #3 [ possible] chess cosine=0.8676 distance=0.1324 There are more[ possible] chess games than atoms in the known universe.
+  L27-k0c #1 [ fifty] puzzle cosine=0.3724 distance=0.6276 The biggest puzzle ever sold had more than[ fifty] thousand pieces.
+  L27-k0c #2 [ simple] gorilla cosine=0.3657 distance=0.6343 Scientists have taught a gorilla to use sign language to share[ simple] ideas.
+  L27-k0c #3 [ possible] chess cosine=0.3623 distance=0.6377 There are more[ possible] chess games than atoms in the known universe.
+  L27-k1 #1 [ fifty] puzzle cosine=0.3603 distance=0.6397 The biggest puzzle ever sold had more than[ fifty] thousand pieces.
+  L27-k1 #2 [ simple] gorilla cosine=0.3516 distance=0.6484 Scientists have taught a gorilla to use sign language to share[ simple] ideas.
+  L27-k1 #3 [ possible] chess cosine=0.3487 distance=0.6513 There are more[ possible] chess games than atoms in the known universe.
+  L27-k2 #1 [ possible] chess cosine=0.3846 distance=0.6154 There are more[ possible] chess games than atoms in the known universe.
+  L27-k2 #2 [ simple] gorilla cosine=0.3651 distance=0.6349 Scientists have taught a gorilla to use sign language to share[ simple] ideas.
+  L27-k2 #3 [ fifty] puzzle cosine=0.3650 distance=0.6350 The biggest puzzle ever sold had more than[ fifty] thousand pieces.
+  L27-k4 #1 [ possible] chess cosine=0.3709 distance=0.6291 There are more[ possible] chess games than atoms in the known universe.
+  L27-k4 #2 [ simple] gorilla cosine=0.3656 distance=0.6344 Scientists have taught a gorilla to use sign language to share[ simple] ideas.
+  L27-k4 #3 [ fifty] puzzle cosine=0.3541 distance=0.6459 The biggest puzzle ever sold had more than[ fifty] thousand pieces.
+  L27-k8 #1 [ possible] chess cosine=0.3738 distance=0.6262 There are more[ possible] chess games than atoms in the known universe.
+  L27-k8 #2 [ simple] gorilla cosine=0.3653 distance=0.6347 Scientists have taught a gorilla to use sign language to share[ simple] ideas.
+  L27-k8 #3 [ of] apple cosine=0.3500 distance=0.6500 There are thousands[ of] kinds of apple grown around the world.
+  L27-k16 #1 [ possible] chess cosine=0.3301 distance=0.6699 There are more[ possible] chess games than atoms in the known universe.
+  L27-k16 #2 [ simple] gorilla cosine=0.3146 distance=0.6854 Scientists have taught a gorilla to use sign language to share[ simple] ideas.
+  L27-k16 #3 [ the] dominoes cosine=0.3114 distance=0.6886 Players match[ the] dots on the ends of their dominoes to build a chain.
+  L27-k32 #1 [ the] dominoes cosine=0.2704 distance=0.7296 Players match[ the] dots on the ends of their dominoes to build a chain.
+  L27-k32 #2 [ fifty] puzzle cosine=0.2378 distance=0.7622 The biggest puzzle ever sold had more than[ fifty] thousand pieces.
+  L27-k32 #3 [ all] puzzle cosine=0.2343 distance=0.7657 Many people start a puzzle by finding[ all] the straight edge pieces first.
+  L27-k64 #1 [ the] dominoes cosine=0.2542 distance=0.7458 Players match[ the] dots on the ends of their dominoes to build a chain.
+  L27-k64 #2 [ possible] chess cosine=0.2113 distance=0.7887 There are more[ possible] chess games than atoms in the known universe.
+  L27-k64 #3 [ simple] gorilla cosine=0.2058 distance=0.7942 Scientists have taught a gorilla to use sign language to share[ simple] ideas.
+  L27-k128 #1 [ the] dominoes cosine=0.2352 distance=0.7648 Players match[ the] dots on the ends of their dominoes to build a chain.
+  L27-k128 #2 [ possible] chess cosine=0.2065 distance=0.7935 There are more[ possible] chess games than atoms in the known universe.
+  L27-k128 #3 [ with] puzzle cosine=0.2017 distance=0.7983 In the newspaper, a crossword puzzle waits[ with] empty squares to fill.
+  L27-k256 #1 [ the] dominoes cosine=0.2148 distance=0.7852 Players match[ the] dots on the ends of their dominoes to build a chain.
+  L27-k256 #2 [ possible] chess cosine=0.2003 distance=0.7997 There are more[ possible] chess games than atoms in the known universe.
+  L27-k256 #3 [ with] puzzle cosine=0.1708 distance=0.8292 In the newspaper, a crossword puzzle waits[ with] empty squares to fill.
+  L21-k0raw #1 [ three] trumpet cosine=0.7512 distance=0.2488 Three piston valves on the trumpet are pressed down by[ three] fingers.
+  L21-k0raw #2 [ three] basketball cosine=0.7265 distance=0.2735 A long shot from far away scores[ three] points in a basketball game.
+  L21-k0raw #3 [ three] bowling cosine=0.7131 distance=0.2869 A bowling ball is heavy and shiny with[ three] finger holes.
+  L21-k0c #1 [ three] trumpet cosine=0.9971 distance=0.0029 Three piston valves on the trumpet are pressed down by[ three] fingers.
+  L21-k0c #2 [ three] basketball cosine=0.9968 distance=0.0032 A long shot from far away scores[ three] points in a basketball game.
+  L21-k0c #3 [ three] bowling cosine=0.9967 distance=0.0033 A bowling ball is heavy and shiny with[ three] finger holes.
+  L21-k64 #1 [ three] trumpet cosine=0.5158 distance=0.4842 Three piston valves on the trumpet are pressed down by[ three] fingers.
+  L21-k64 #2 [ three] bowling cosine=0.5091 distance=0.4909 A bowling ball is heavy and shiny with[ three] finger holes.
+  L21-k64 #3 [ three] basketball cosine=0.4546 distance=0.5454 A long shot from far away scores[ three] points in a basketball game.
+  L21-k256 #1 [ three] trumpet cosine=0.2493 distance=0.7507 Three piston valves on the trumpet are pressed down by[ three] fingers.
+  L21-k256 #2 [ three] bowling cosine=0.2269 distance=0.7731 A bowling ball is heavy and shiny with[ three] finger holes.
+  L21-k256 #3 [ the] dominoes cosine=0.1838 distance=0.8162 Players match[ the] dots on the ends of their dominoes to build a chain.
+pos 205 token=' clues' token_id=42675
+  L27-k0raw #1 [ puzzle] puzzle cosine=0.8595 distance=0.1405 Solving a[ puzzle] gives the brain exercise and helps build patience too.
+  L27-k0raw #2 [ words] tennis cosine=0.8448 distance=0.1552 Scoring in tennis uses odd[ words] like love, deuce, and advantage.
+  L27-k0raw #3 [ colors] puzzle cosine=0.8431 distance=0.1569 Matching[ colors] and shapes helps each puzzle piece snap into place.
+  L27-k0c #1 [ stickers] whistle cosine=0.3913 distance=0.6087 In party bags, a plastic whistle often comes with[ stickers] and candy.
+  L27-k0c #2 [ puzzle] puzzle cosine=0.3855 distance=0.6145 Solving a[ puzzle] gives the brain exercise and helps build patience too.
+  L27-k0c #3 [ dots] dominoes cosine=0.3808 distance=0.6192 Players match the[ dots] on the ends of their dominoes to build a chain.
+  L27-k1 #1 [ stickers] whistle cosine=0.3810 distance=0.6190 In party bags, a plastic whistle often comes with[ stickers] and candy.
+  L27-k1 #2 [ puzzle] puzzle cosine=0.3731 distance=0.6269 Solving a[ puzzle] gives the brain exercise and helps build patience too.
+  L27-k1 #3 [ dots] dominoes cosine=0.3682 distance=0.6318 Players match the[ dots] on the ends of their dominoes to build a chain.
+  L27-k2 #1 [ puzzle] puzzle cosine=0.3309 distance=0.6691 Solving a[ puzzle] gives the brain exercise and helps build patience too.
+  L27-k2 #2 [ dots] dominoes cosine=0.3038 distance=0.6962 Players match the[ dots] on the ends of their dominoes to build a chain.
+  L27-k2 #3 [ stickers] whistle cosine=0.2901 distance=0.7099 In party bags, a plastic whistle often comes with[ stickers] and candy.
+  L27-k4 #1 [ puzzle] puzzle cosine=0.3187 distance=0.6813 Solving a[ puzzle] gives the brain exercise and helps build patience too.
+  L27-k4 #2 [ dots] dominoes cosine=0.2995 distance=0.7005 Players match the[ dots] on the ends of their dominoes to build a chain.
+  L27-k4 #3 [ stickers] whistle cosine=0.2899 distance=0.7101 In party bags, a plastic whistle often comes with[ stickers] and candy.
+  L27-k8 #1 [ puzzle] puzzle cosine=0.3363 distance=0.6637 Solving a[ puzzle] gives the brain exercise and helps build patience too.
+  L27-k8 #2 [ stickers] whistle cosine=0.3006 distance=0.6994 In party bags, a plastic whistle often comes with[ stickers] and candy.
+  L27-k8 #3 [ dots] dominoes cosine=0.3001 distance=0.6999 Players match the[ dots] on the ends of their dominoes to build a chain.
+  L27-k16 #1 [ puzzle] puzzle cosine=0.3141 distance=0.6859 Solving a[ puzzle] gives the brain exercise and helps build patience too.
+  L27-k16 #2 [ dots] dominoes cosine=0.2839 distance=0.7161 Players match the[ dots] on the ends of their dominoes to build a chain.
+  L27-k16 #3 [ stickers] whistle cosine=0.2644 distance=0.7356 In party bags, a plastic whistle often comes with[ stickers] and candy.
+  L27-k32 #1 [ puzzle] puzzle cosine=0.3295 distance=0.6705 Solving a[ puzzle] gives the brain exercise and helps build patience too.
+  L27-k32 #2 [ dots] dominoes cosine=0.2588 distance=0.7412 Players match the[ dots] on the ends of their dominoes to build a chain.
+  L27-k32 #3 [ puzzle] puzzle cosine=0.2447 distance=0.7553 The biggest[ puzzle] ever sold had more than fifty thousand pieces.
+  L27-k64 #1 [ puzzle] puzzle cosine=0.3085 distance=0.6915 Solving a[ puzzle] gives the brain exercise and helps build patience too.
+  L27-k64 #2 [ puzzle] puzzle cosine=0.2315 distance=0.7685 The biggest[ puzzle] ever sold had more than fifty thousand pieces.
+  L27-k64 #3 [ words] tennis cosine=0.2094 distance=0.7906 Scoring in tennis uses odd[ words] like love, deuce, and advantage.
+  L27-k128 #1 [ puzzle] puzzle cosine=0.2979 distance=0.7021 Solving a[ puzzle] gives the brain exercise and helps build patience too.
+  L27-k128 #2 [ puzzle] puzzle cosine=0.2060 distance=0.7940 The biggest[ puzzle] ever sold had more than fifty thousand pieces.
+  L27-k128 #3 [ crossword] puzzle cosine=0.1912 distance=0.8088 In the newspaper, a[ crossword] puzzle waits with empty squares to fill.
+  L27-k256 #1 [ puzzle] puzzle cosine=0.3136 distance=0.6864 Solving a[ puzzle] gives the brain exercise and helps build patience too.
+  L27-k256 #2 [ puzzle] puzzle cosine=0.2209 distance=0.7791 The biggest[ puzzle] ever sold had more than fifty thousand pieces.
+  L27-k256 #3 [ dots] dominoes cosine=0.1774 distance=0.8226 Players match the[ dots] on the ends of their dominoes to build a chain.
+  L21-k0raw #1 [ puzzle] puzzle cosine=0.6499 distance=0.3501 Solving a[ puzzle] gives the brain exercise and helps build patience too.
+  L21-k0raw #2 [ points] pinwheel cosine=0.6060 distance=0.3940 Four curled[ points] meet at a pin in the pinwheel center.
+  L21-k0raw #3 [ingles] tambourine cosine=0.6042 distance=0.3958 The j[ingles] on a tambourine are called zils, and they clink together.
+  L21-k0c #1 [ puzzle] puzzle cosine=0.9942 distance=0.0058 Solving a[ puzzle] gives the brain exercise and helps build patience too.
+  L21-k0c #2 [ dots] dominoes cosine=0.9940 distance=0.0060 Players match the[ dots] on the ends of their dominoes to build a chain.
+  L21-k0c #3 [ chords] piano cosine=0.9940 distance=0.0060 A piano can play a tune and its[ chords] at the same time.
+  L21-k64 #1 [ puzzle] puzzle cosine=0.2965 distance=0.7035 Solving a[ puzzle] gives the brain exercise and helps build patience too.
+  L21-k64 #2 [ puzzle] puzzle cosine=0.2713 distance=0.7287 The biggest[ puzzle] ever sold had more than fifty thousand pieces.
+  L21-k64 #3 [ you] watermelon cosine=0.2159 distance=0.7841 Tapping a watermelon and hearing a hollow thump tells[ you] it is ripe.
+  L21-k256 #1 [ puzzle] puzzle cosine=0.2148 distance=0.7852 Solving a[ puzzle] gives the brain exercise and helps build patience too.
+  L21-k256 #2 [ keys] saxophone cosine=0.1537 distance=0.8463 Shiny[ keys] on the saxophone cover holes along its golden body.
+  L21-k256 #3 [.] flamingo cosine=0.1520 distance=0.8480 A flamingo has bright pink feathers, long thin legs, and a curved beak[.]
+pos 206 token=' about' token_id=911
+  L27-k0raw #1 [ at] gorilla cosine=0.9141 distance=0.0859 People are amazed[ at] how gently a big gorilla cradles its tiny baby.
+  L27-k0raw #2 [ shows] puzzle cosine=0.9060 distance=0.0940 The picture on the box[ shows] what the finished puzzle will look like.
+  L27-k0raw #3 [ to] lamp cosine=0.9004 distance=0.0996 Next[ to] the window, a tall floor lamp lights up the whole room.
+  L27-k0c #1 [,] lamp cosine=0.3897 distance=0.6103 In an old story[,] rubbing a magic lamp makes a friendly genie appear.
+  L27-k0c #2 [,] pumpkin cosine=0.3860 distance=0.6140 In a fairy tale[,] a pumpkin turns into a golden coach for a ball.
+  L27-k0c #3 [ at] gorilla cosine=0.3778 distance=0.6222 People are amazed[ at] how gently a big gorilla cradles its tiny baby.
+  L27-k1 #1 [,] lamp cosine=0.3748 distance=0.6252 In an old story[,] rubbing a magic lamp makes a friendly genie appear.
+  L27-k1 #2 [,] pumpkin cosine=0.3726 distance=0.6274 In a fairy tale[,] a pumpkin turns into a golden coach for a ball.
+  L27-k1 #3 [ at] gorilla cosine=0.3623 distance=0.6377 People are amazed[ at] how gently a big gorilla cradles its tiny baby.
+  L27-k2 #1 [ spot] eagle cosine=0.3481 distance=0.6519 From far up in the sky, an eagle can[ spot] a tiny rabbit.
+  L27-k2 #2 [ makes] lamp cosine=0.3399 distance=0.6601 In an old story, rubbing a magic lamp[ makes] a friendly genie appear.
+  L27-k2 #3 [,] pumpkin cosine=0.3237 distance=0.6763 In a fairy tale[,] a pumpkin turns into a golden coach for a ball.
+  L27-k4 #1 [ spot] eagle cosine=0.3683 distance=0.6317 From far up in the sky, an eagle can[ spot] a tiny rabbit.
+  L27-k4 #2 [ makes] lamp cosine=0.3363 distance=0.6637 In an old story, rubbing a magic lamp[ makes] a friendly genie appear.
+  L27-k4 #3 [ at] gorilla cosine=0.3324 distance=0.6676 People are amazed[ at] how gently a big gorilla cradles its tiny baby.
+  L27-k8 #1 [ at] gorilla cosine=0.3197 distance=0.6803 People are amazed[ at] how gently a big gorilla cradles its tiny baby.
+  L27-k8 #2 [ about] rhino cosine=0.3114 distance=0.6886 Many school projects are[ about] how people help the rhino stay safe.
+  L27-k8 #3 [ shows] puzzle cosine=0.2582 distance=0.7418 The picture on the box[ shows] what the finished puzzle will look like.
+  L27-k16 #1 [ about] rhino cosine=0.2722 distance=0.7278 Many school projects are[ about] how people help the rhino stay safe.
+  L27-k16 #2 [ at] gorilla cosine=0.2695 distance=0.7305 People are amazed[ at] how gently a big gorilla cradles its tiny baby.
+  L27-k16 #3 [ spot] eagle cosine=0.2140 distance=0.7860 From far up in the sky, an eagle can[ spot] a tiny rabbit.
+  L27-k32 #1 [ about] rhino cosine=0.2531 distance=0.7469 Many school projects are[ about] how people help the rhino stay safe.
+  L27-k32 #2 [ on] saxophone cosine=0.2130 distance=0.7870 Shiny keys[ on] the saxophone cover holes along its golden body.
+  L27-k32 #3 [ and] puzzle cosine=0.2100 distance=0.7900 Matching colors[ and] shapes helps each puzzle piece snap into place.
+  L27-k64 #1 [ about] rhino cosine=0.2218 distance=0.7782 Many school projects are[ about] how people help the rhino stay safe.
+  L27-k64 #2 [ about] table cosine=0.2013 distance=0.7987 Everyone gathers around the table to share meals and talk[ about] the day.
+  L27-k64 #3 [ at] gorilla cosine=0.1980 distance=0.8020 People are amazed[ at] how gently a big gorilla cradles its tiny baby.
+  L27-k128 #1 [ about] rhino cosine=0.2381 distance=0.7619 Many school projects are[ about] how people help the rhino stay safe.
+  L27-k128 #2 [ at] gorilla cosine=0.1964 distance=0.8036 People are amazed[ at] how gently a big gorilla cradles its tiny baby.
+  L27-k128 #3 [ shows] puzzle cosine=0.1919 distance=0.8081 The picture on the box[ shows] what the finished puzzle will look like.
+  L27-k256 #1 [ about] rhino cosine=0.2531 distance=0.7469 Many school projects are[ about] how people help the rhino stay safe.
+  L27-k256 #2 [ shows] puzzle cosine=0.1861 distance=0.8139 The picture on the box[ shows] what the finished puzzle will look like.
+  L27-k256 #3 [ about] table cosine=0.1828 distance=0.8172 Everyone gathers around the table to share meals and talk[ about] the day.
+  L21-k0raw #1 [ about] rhino cosine=0.7487 distance=0.2513 Many school projects are[ about] how people help the rhino stay safe.
+  L21-k0raw #2 [ about] robot cosine=0.7395 distance=0.2605 A playwright first used the word robot in a story[ about] machine workers.
+  L21-k0raw #3 [ of] peach cosine=0.7203 distance=0.2797 An old Japanese tale tells[ of] a peach that held a tiny baby boy.
+  L21-k0c #1 [ about] robot cosine=0.9971 distance=0.0029 A playwright first used the word robot in a story[ about] machine workers.
+  L21-k0c #2 [ about] rhino cosine=0.9968 distance=0.0032 Many school projects are[ about] how people help the rhino stay safe.
+  L21-k0c #3 [ about] baseball cosine=0.9964 distance=0.0036 Kids trade baseball cards and argue[ about] their favorite teams.
+  L21-k64 #1 [ about] rhino cosine=0.3966 distance=0.6034 Many school projects are[ about] how people help the rhino stay safe.
+  L21-k64 #2 [ about] robot cosine=0.3221 distance=0.6779 A playwright first used the word robot in a story[ about] machine workers.
+  L21-k64 #3 [ about] table cosine=0.3134 distance=0.6866 Everyone gathers around the table to share meals and talk[ about] the day.
+  L21-k256 #1 [ about] rhino cosine=0.2820 distance=0.7180 Many school projects are[ about] how people help the rhino stay safe.
+  L21-k256 #2 [ about] table cosine=0.2308 distance=0.7692 Everyone gathers around the table to share meals and talk[ about] the day.
+  L21-k256 #3 [ about] robot cosine=0.2037 distance=0.7963 A playwright first used the word robot in a story[ about] machine workers.
+pos 207 token=' what' token_id=1128
+  L27-k0raw #1 [ what] puzzle cosine=0.9047 distance=0.0953 The picture on the box shows[ what] the finished puzzle will look like.
+  L27-k0raw #2 [ of] ambulance cosine=0.8673 distance=0.1327 The word on the front[ of] an ambulance is printed backward for mirrors.
+  L27-k0raw #3 [ as] monkey cosine=0.8665 distance=0.1335 Little ones laugh[ as] the monkey makes funny faces back at them.
+  L27-k0c #1 [ what] puzzle cosine=0.4537 distance=0.5463 The picture on the box shows[ what] the finished puzzle will look like.
+  L27-k0c #2 [ how] rhino cosine=0.2756 distance=0.7244 Many school projects are about[ how] people help the rhino stay safe.
+  L27-k0c #3 [ makes] lamp cosine=0.2606 distance=0.7394 In an old story, rubbing a magic lamp[ makes] a friendly genie appear.
+  L27-k1 #1 [ what] puzzle cosine=0.4396 distance=0.5604 The picture on the box shows[ what] the finished puzzle will look like.
+  L27-k1 #2 [ how] rhino cosine=0.2611 distance=0.7389 Many school projects are about[ how] people help the rhino stay safe.
+  L27-k1 #3 [ makes] lamp cosine=0.2458 distance=0.7542 In an old story, rubbing a magic lamp[ makes] a friendly genie appear.
+  L27-k2 #1 [ what] puzzle cosine=0.4678 distance=0.5322 The picture on the box shows[ what] the finished puzzle will look like.
+  L27-k2 #2 [ how] rhino cosine=0.2709 distance=0.7291 Many school projects are about[ how] people help the rhino stay safe.
+  L27-k2 #3 [ makes] lamp cosine=0.2448 distance=0.7552 In an old story, rubbing a magic lamp[ makes] a friendly genie appear.
+  L27-k4 #1 [ what] puzzle cosine=0.4918 distance=0.5082 The picture on the box shows[ what] the finished puzzle will look like.
+  L27-k4 #2 [ how] rhino cosine=0.3021 distance=0.6979 Many school projects are about[ how] people help the rhino stay safe.
+  L27-k4 #3 [ until] chair cosine=0.2418 distance=0.7582 At birthday parties, kids walk around in musical chair games[ until] the music stops.
+  L27-k8 #1 [ what] puzzle cosine=0.5122 distance=0.4878 The picture on the box shows[ what] the finished puzzle will look like.
+  L27-k8 #2 [ how] rhino cosine=0.2946 distance=0.7054 Many school projects are about[ how] people help the rhino stay safe.
+  L27-k8 #3 [ one] robin cosine=0.2153 distance=0.7847 Many people think a robin is[ one] of the first signs of spring.
+  L27-k16 #1 [ what] puzzle cosine=0.4858 distance=0.5142 The picture on the box shows[ what] the finished puzzle will look like.
+  L27-k16 #2 [ how] rhino cosine=0.2639 distance=0.7361 Many school projects are about[ how] people help the rhino stay safe.
+  L27-k16 #3 [ which] basketball cosine=0.2238 distance=0.7762 Many basketball players are very tall,[ which] helps them reach the hoop.
+  L27-k32 #1 [ what] puzzle cosine=0.4309 distance=0.5691 The picture on the box shows[ what] the finished puzzle will look like.
+  L27-k32 #2 [ how] rhino cosine=0.2066 distance=0.7934 Many school projects are about[ how] people help the rhino stay safe.
+  L27-k32 #3 [.] duck cosine=0.1725 distance=0.8275 A duck has a flat bill, webbed feet, and waterproof feathers[.]
+  L27-k64 #1 [ what] puzzle cosine=0.4425 distance=0.5575 The picture on the box shows[ what] the finished puzzle will look like.
+  L27-k64 #2 [ how] rhino cosine=0.2197 distance=0.7803 Many school projects are about[ how] people help the rhino stay safe.
+  L27-k64 #3 [ who] cherry cosine=0.1756 distance=0.8244 Kids compare[ who] can spit a cherry pit the farthest in the yard.
+  L27-k128 #1 [ what] puzzle cosine=0.4280 distance=0.5720 The picture on the box shows[ what] the finished puzzle will look like.
+  L27-k128 #2 [ how] rhino cosine=0.2136 distance=0.7864 Many school projects are about[ how] people help the rhino stay safe.
+  L27-k128 #3 [ who] cherry cosine=0.1616 distance=0.8384 Kids compare[ who] can spit a cherry pit the farthest in the yard.
+  L27-k256 #1 [ what] puzzle cosine=0.4018 distance=0.5982 The picture on the box shows[ what] the finished puzzle will look like.
+  L27-k256 #2 [ how] rhino cosine=0.2276 distance=0.7724 Many school projects are about[ how] people help the rhino stay safe.
+  L27-k256 #3 [ who] cherry cosine=0.1612 distance=0.8388 Kids compare[ who] can spit a cherry pit the farthest in the yard.
+  L21-k0raw #1 [ what] puzzle cosine=0.7768 distance=0.2232 The picture on the box shows[ what] the finished puzzle will look like.
+  L21-k0raw #2 [ the] puzzle cosine=0.6641 distance=0.3359 The picture on the box shows what[ the] finished puzzle will look like.
+  L21-k0raw #3 [ for] sofa cosine=0.6162 distance=0.3838 Another name[ for] a sofa is a couch or a settee.
+  L21-k0c #1 [ what] puzzle cosine=0.9974 distance=0.0026 The picture on the box shows[ what] the finished puzzle will look like.
+  L21-k0c #2 [ the] puzzle cosine=0.9961 distance=0.0039 The picture on the box shows what[ the] finished puzzle will look like.
+  L21-k0c #3 [ and] basketball cosine=0.9958 distance=0.0042 A basketball is orange[ and] bumpy with thin black lines around it.
+  L21-k64 #1 [ what] puzzle cosine=0.6023 distance=0.3977 The picture on the box shows[ what] the finished puzzle will look like.
+  L21-k64 #2 [ who] cherry cosine=0.2776 distance=0.7224 Kids compare[ who] can spit a cherry pit the farthest in the yard.
+  L21-k64 #3 [ how] rhino cosine=0.2559 distance=0.7441 Many school projects are about[ how] people help the rhino stay safe.
+  L21-k256 #1 [ what] puzzle cosine=0.4965 distance=0.5035 The picture on the box shows[ what] the finished puzzle will look like.
+  L21-k256 #2 [ who] cherry cosine=0.2705 distance=0.7295 Kids compare[ who] can spit a cherry pit the farthest in the yard.
+  L21-k256 #3 [ much] taxi cosine=0.2557 distance=0.7443 Inside the taxi, a small meter shows how[ much] the ride costs.
+pos 208 token=' ' token_id=220
+  L27-k0raw #1 [,] watermelon cosine=0.8513 distance=0.1487 Inside[,] the juicy red flesh of a watermelon is dotted with black seeds.
+  L27-k0raw #2 [.] van cosine=0.8500 distance=0.1500 The sliding door of the van opens so everyone can climb in easily[.]
+  L27-k0raw #3 [.] swan cosine=0.8495 distance=0.1505 Children watch the swan with its cygnets paddling close behind[.]
+  L27-k0c #1 [.] elephant cosine=0.2938 distance=0.7062 People say an elephant never forgets, because it remembers friends for years[.]
+  L27-k0c #2 [.] sofa cosine=0.2797 distance=0.7203 Another name for a sofa is a couch or a settee[.]
+  L27-k0c #3 [.] tambourine cosine=0.2791 distance=0.7209 Shaking the tambourine makes the little cymbals jingle all at once[.]
+  L27-k1 #1 [.] elephant cosine=0.2849 distance=0.7151 People say an elephant never forgets, because it remembers friends for years[.]
+  L27-k1 #2 [.] duck cosine=0.2728 distance=0.7272 A mother duck leads a line of fluffy ducklings to the water[.]
+  L27-k1 #3 [.] sofa cosine=0.2709 distance=0.7291 Another name for a sofa is a couch or a settee[.]
+  L27-k2 #1 [.] elephant cosine=0.2906 distance=0.7094 People say an elephant never forgets, because it remembers friends for years[.]
+  L27-k2 #2 [.] koala cosine=0.2847 distance=0.7153 Guides ask everyone to whisper so the koala can keep sleeping peacefully[.]
+  L27-k2 #3 [.] tambourine cosine=0.2837 distance=0.7163 Shaking the tambourine makes the little cymbals jingle all at once[.]
+  L27-k4 #1 [ word] karate cosine=0.1681 distance=0.8319 The[ word] karate means empty hand, since no tools are used.
+  L27-k4 #2 [ word] ambulance cosine=0.1681 distance=0.8319 The[ word] on the front of an ambulance is printed backward for mirrors.
+  L27-k4 #3 [ than] puzzle cosine=0.1617 distance=0.8383 The biggest puzzle ever sold had more[ than] fifty thousand pieces.
+  L27-k8 #1 [ word] karate cosine=0.1683 distance=0.8317 The[ word] karate means empty hand, since no tools are used.
+  L27-k8 #2 [ word] ambulance cosine=0.1683 distance=0.8317 The[ word] on the front of an ambulance is printed backward for mirrors.
+  L27-k8 #3 [ than] puzzle cosine=0.1598 distance=0.8402 The biggest puzzle ever sold had more[ than] fifty thousand pieces.
+  L27-k16 #1 [ word] karate cosine=0.1480 distance=0.8520 The[ word] karate means empty hand, since no tools are used.
+  L27-k16 #2 [ word] ambulance cosine=0.1480 distance=0.8520 The[ word] on the front of an ambulance is printed backward for mirrors.
+  L27-k16 #3 [ than] puzzle cosine=0.1326 distance=0.8674 The biggest puzzle ever sold had more[ than] fifty thousand pieces.
+  L27-k32 #1 [ word] ambulance cosine=0.1447 distance=0.8553 The[ word] on the front of an ambulance is printed backward for mirrors.
+  L27-k32 #2 [ word] karate cosine=0.1447 distance=0.8553 The[ word] karate means empty hand, since no tools are used.
+  L27-k32 #3 [.] swan cosine=0.1284 distance=0.8716 Children watch the swan with its cygnets paddling close behind[.]
+  L27-k64 #1 [.] elephant cosine=0.1430 distance=0.8570 People say an elephant never forgets, because it remembers friends for years[.]
+  L27-k64 #2 [ word] karate cosine=0.1398 distance=0.8602 The[ word] karate means empty hand, since no tools are used.
+  L27-k64 #3 [ word] ambulance cosine=0.1398 distance=0.8602 The[ word] on the front of an ambulance is printed backward for mirrors.
+  L27-k128 #1 [ word] karate cosine=0.1477 distance=0.8523 The[ word] karate means empty hand, since no tools are used.
+  L27-k128 #2 [ word] ambulance cosine=0.1477 distance=0.8523 The[ word] on the front of an ambulance is printed backward for mirrors.
+  L27-k128 #3 [ to] ostrich cosine=0.1254 distance=0.8746 Visitors[ to] the farm can hold a giant egg laid by an ostrich hen.
+  L27-k256 #1 [ to] duck cosine=0.1191 distance=0.8809 Visitors[ to] the park watch a duck glide across the calm lake.
+  L27-k256 #2 [ to] ostrich cosine=0.1191 distance=0.8809 Visitors[ to] the farm can hold a giant egg laid by an ostrich hen.
+  L27-k256 #3 [.] drum cosine=0.1172 distance=0.8828 At the school concert, the drum player counts in the first song[.]
+  L21-k0raw #1 [ a] sofa cosine=0.5789 distance=0.4211 Another name for[ a] sofa is a couch or a settee.
+  L21-k0raw #2 [ a] submarine cosine=0.5712 distance=0.4288 A tall tower called[ a] sail rises from the top of the submarine hull.
+  L21-k0raw #3 [ for] sofa cosine=0.5691 distance=0.4309 Another name[ for] a sofa is a couch or a settee.
+  L21-k0c #1 [ z] zebra cosine=0.9957 distance=0.0043 No two animals share the same stripes, and each[ z]ebra has its own pattern.
+  L21-k0c #2 [ z] tambourine cosine=0.9956 distance=0.0044 The jingles on a tambourine are called[ z]ils, and they clink together.
+  L21-k0c #3 [ z] zebra cosine=0.9955 distance=0.0045 On the savanna, a[ z]ebra shows off its striped black and white coat.
+  L21-k64 #1 [ seventy] archery cosine=0.1631 distance=0.8369 Olympic archery targets are placed[ seventy] meters away from the archers.
+  L21-k64 #2 [ sixty] chess cosine=0.1576 distance=0.8424 A chess board has[ sixty]-four squares in a checkered pattern of light and dark.
+  L21-k64 #3 [ xy] xylophone cosine=0.1485 distance=0.8515 The name[ xy]lophone comes from Greek words meaning wood and sound.
+  L21-k256 #1 [ino] dominoes cosine=0.1648 distance=0.8352 In many homes, a box of dom[ino]es waits in the game cupboard.
+  L21-k256 #2 [-] marbles cosine=0.1489 distance=0.8511 Friends trade marbles at recess, swapping cat's[-]eyes for shiny steelies.
+  L21-k256 #3 [ seventy] archery cosine=0.1433 distance=0.8567 Olympic archery targets are placed[ seventy] meters away from the archers.
+pos 209 token='1' token_id=16
+  L27-k0raw #1 [ word] ambulance cosine=0.7811 distance=0.2189 The[ word] on the front of an ambulance is printed backward for mirrors.
+  L27-k0raw #2 [ word] karate cosine=0.7811 distance=0.2189 The[ word] karate means empty hand, since no tools are used.
+  L27-k0raw #3 [ a] carrot cosine=0.7805 distance=0.2195 In storybooks,[ a] rabbit happily munches a carrot from the farmer's garden.
+  L27-k0c #1 [ sixty] chess cosine=0.3054 distance=0.6946 A chess board has[ sixty]-four squares in a checkered pattern of light and dark.
+  L27-k0c #2 [ kang] kangaroo cosine=0.2986 distance=0.7014 Instead of walking, a[ kang]aroo hops quickly with both feet together.
+  L27-k0c #3 [ kids] marbles cosine=0.2912 distance=0.7088 Grandpa teaches the[ kids] to shoot marbles the way he did as a boy.
+  L27-k1 #1 [ sixty] chess cosine=0.3036 distance=0.6964 A chess board has[ sixty]-four squares in a checkered pattern of light and dark.
+  L27-k1 #2 [ kang] kangaroo cosine=0.2953 distance=0.7047 Instead of walking, a[ kang]aroo hops quickly with both feet together.
+  L27-k1 #3 [ Ok] karate cosine=0.2902 distance=0.7098 On the islands of[ Ok]inawa, karate began hundreds of years ago.
+  L27-k2 #1 [ one] trampoline cosine=0.2408 distance=0.7592 Parents remind kids that only[ one] jumper at a time uses the trampoline safely.
+  L27-k2 #2 [ sixty] chess cosine=0.2228 distance=0.7772 A chess board has[ sixty]-four squares in a checkered pattern of light and dark.
+  L27-k2 #3 [ the] marbles cosine=0.2203 distance=0.7797 Grandpa teaches[ the] kids to shoot marbles the way he did as a boy.
+  L27-k4 #1 [ one] trampoline cosine=0.2224 distance=0.7776 Parents remind kids that only[ one] jumper at a time uses the trampoline safely.
+  L27-k4 #2 [ one] taxi cosine=0.1642 distance=0.8358 In pretend play,[ one] child drives the taxi while friends ride in back.
+  L27-k4 #3 [ one] checkers cosine=0.1604 distance=0.8396 Twelve round, flat pieces of[ one] color belong to each checkers player.
+  L27-k8 #1 [ one] trampoline cosine=0.2273 distance=0.7727 Parents remind kids that only[ one] jumper at a time uses the trampoline safely.
+  L27-k8 #2 [ one] checkers cosine=0.1733 distance=0.8267 Twelve round, flat pieces of[ one] color belong to each checkers player.
+  L27-k8 #3 [ a] harp cosine=0.1725 distance=0.8275 In storybooks,[ a] harp is often drawn with angels on fluffy clouds.
+  L27-k16 #1 [ one] trampoline cosine=0.2181 distance=0.7819 Parents remind kids that only[ one] jumper at a time uses the trampoline safely.
+  L27-k16 #2 [ one] checkers cosine=0.1847 distance=0.8153 Twelve round, flat pieces of[ one] color belong to each checkers player.
+  L27-k16 #3 [ one] seesaw cosine=0.1752 distance=0.8248 When[ one] rider pushes up, the seesaw tips and the other goes down.
+  L27-k32 #1 [ one] trampoline cosine=0.1905 distance=0.8095 Parents remind kids that only[ one] jumper at a time uses the trampoline safely.
+  L27-k32 #2 [ one] checkers cosine=0.1616 distance=0.8384 Twelve round, flat pieces of[ one] color belong to each checkers player.
+  L27-k32 #3 [ one] taxi cosine=0.1469 distance=0.8531 In pretend play,[ one] child drives the taxi while friends ride in back.
+  L27-k64 #1 [ one] trampoline cosine=0.1753 distance=0.8247 Parents remind kids that only[ one] jumper at a time uses the trampoline safely.
+  L27-k64 #2 [ one] checkers cosine=0.1520 distance=0.8480 Twelve round, flat pieces of[ one] color belong to each checkers player.
+  L27-k64 #3 [ one] taxi cosine=0.1411 distance=0.8589 In pretend play,[ one] child drives the taxi while friends ride in back.
+  L27-k128 #1 [ one] trampoline cosine=0.1522 distance=0.8478 Parents remind kids that only[ one] jumper at a time uses the trampoline safely.
+  L27-k128 #2 [ one] trumpet cosine=0.1435 distance=0.8565 Shiny brass tubing on a trumpet curls into[ one] tight oval loop.
+  L27-k128 #3 [ one] checkers cosine=0.1407 distance=0.8593 Twelve round, flat pieces of[ one] color belong to each checkers player.
+  L27-k256 #1 [ one] trumpet cosine=0.1509 distance=0.8491 Shiny brass tubing on a trumpet curls into[ one] tight oval loop.
+  L27-k256 #2 [ one] cherry cosine=0.1285 distance=0.8715 Pairs of fruit often hang together, joined by[ one] cherry stem.
+  L27-k256 #3 [ one] trampoline cosine=0.1263 distance=0.8737 Parents remind kids that only[ one] jumper at a time uses the trampoline safely.
+  L21-k0raw #1 [ one] rhino cosine=0.5424 distance=0.4576 On its nose, a rhino carries[ one] or two big horns.
+  L21-k0raw #2 [ one] bowling cosine=0.5422 distance=0.4578 Knocking down all the pins with[ one] throw is a bowling strike.
+  L21-k0raw #3 [ one] corn cosine=0.5398 distance=0.4602 Each ear of corn has[ one] silky thread for every kernel inside.
+  L21-k0c #1 [ one] corn cosine=0.9953 distance=0.0047 Each ear of corn has[ one] silky thread for every kernel inside.
+  L21-k0c #2 [ one] rhino cosine=0.9952 distance=0.0048 On its nose, a rhino carries[ one] or two big horns.
+  L21-k0c #3 [ one] pineapple cosine=0.9951 distance=0.0049 It takes about two years for[ one] pineapple to grow and ripen.
+  L21-k64 #1 [ one] rhino cosine=0.2525 distance=0.7475 On its nose, a rhino carries[ one] or two big horns.
+  L21-k64 #2 [ one] trumpet cosine=0.2520 distance=0.7480 Shiny brass tubing on a trumpet curls into[ one] tight oval loop.
+  L21-k64 #3 [ one] trumpet cosine=0.2482 distance=0.7518 Uncoiled, the brass tubing of a trumpet stretches about[ one] and a half meters.
+  L21-k256 #1 [ xy] xylophone cosine=0.1825 distance=0.8175 The name[ xy]lophone comes from Greek words meaning wood and sound.
+  L21-k256 #2 [ one] gymnastics cosine=0.1799 distance=0.8201 A gymnastics leotard is a stretchy[ one]-piece outfit that fits snugly.
+  L21-k256 #3 [ two] yo-yo cosine=0.1778 distance=0.8222 A yo-yo is[ two] round discs joined by a short axle in the middle.
+pos 210 token='5' token_id=20
+  L27-k0raw #1 [ ten] watermelon cosine=0.7884 distance=0.2116 More than nine parts in[ ten] of a watermelon are water.
+  L27-k0raw #2 [ half] onion cosine=0.7872 distance=0.2128 Cut in[ half], an onion shows many rings layered inside each other.
+  L27-k0raw #3 [ half] apple cosine=0.7872 distance=0.2128 Cut in[ half] sideways, an apple shows a little star made of seeds.
+  L27-k0c #1 [ sixty] chess cosine=0.3736 distance=0.6264 A chess board has[ sixty]-four squares in a checkered pattern of light and dark.
+  L27-k0c #2 [ forty] harp cosine=0.3366 distance=0.6634 A big concert harp has[ forty]-seven strings stretched over its frame.
+  L27-k0c #3 [ xy] xylophone cosine=0.3254 distance=0.6746 Each bar of the[ xy]lophone plays one note, so players can run up scales.
+  L27-k1 #1 [ sixty] chess cosine=0.3719 distance=0.6281 A chess board has[ sixty]-four squares in a checkered pattern of light and dark.
+  L27-k1 #2 [ forty] harp cosine=0.3372 distance=0.6628 A big concert harp has[ forty]-seven strings stretched over its frame.
+  L27-k1 #3 [ xy] xylophone cosine=0.3229 distance=0.6771 Each bar of the[ xy]lophone plays one note, so players can run up scales.
+  L27-k2 #1 [elve] checkers cosine=0.2981 distance=0.7019 Tw[elve] round, flat pieces of one color belong to each checkers player.
+  L27-k2 #2 [ sixty] chess cosine=0.2963 distance=0.7037 A chess board has[ sixty]-four squares in a checkered pattern of light and dark.
+  L27-k2 #3 [ xy] xylophone cosine=0.2619 distance=0.7381 Each bar of the[ xy]lophone plays one note, so players can run up scales.
+  L27-k4 #1 [elve] checkers cosine=0.2294 distance=0.7706 Tw[elve] round, flat pieces of one color belong to each checkers player.
+  L27-k4 #2 [ sixty] chess cosine=0.2227 distance=0.7773 A chess board has[ sixty]-four squares in a checkered pattern of light and dark.
+  L27-k4 #3 [ fifty] puzzle cosine=0.2222 distance=0.7778 The biggest puzzle ever sold had more than[ fifty] thousand pieces.
+  L27-k8 #1 [elve] checkers cosine=0.2152 distance=0.7848 Tw[elve] round, flat pieces of one color belong to each checkers player.
+  L27-k8 #2 [ fifty] puzzle cosine=0.2139 distance=0.7861 The biggest puzzle ever sold had more than[ fifty] thousand pieces.
+  L27-k8 #3 [ ten] watermelon cosine=0.1982 distance=0.8018 More than nine parts in[ ten] of a watermelon are water.
+  L27-k16 #1 [elve] checkers cosine=0.1996 distance=0.8004 Tw[elve] round, flat pieces of one color belong to each checkers player.
+  L27-k16 #2 [ fifty] puzzle cosine=0.1941 distance=0.8059 The biggest puzzle ever sold had more than[ fifty] thousand pieces.
+  L27-k16 #3 [ sixty] chess cosine=0.1872 distance=0.8128 A chess board has[ sixty]-four squares in a checkered pattern of light and dark.
+  L27-k32 #1 [ sixty] chess cosine=0.1619 distance=0.8381 A chess board has[ sixty]-four squares in a checkered pattern of light and dark.
+  L27-k32 #2 [elve] checkers cosine=0.1578 distance=0.8422 Tw[elve] round, flat pieces of one color belong to each checkers player.
+  L27-k32 #3 [ fifty] puzzle cosine=0.1514 distance=0.8486 The biggest puzzle ever sold had more than[ fifty] thousand pieces.
+  L27-k64 #1 [ five] onion cosine=0.1485 distance=0.8515 People have grown the onion for food for more than[ five] thousand years.
+  L27-k64 #2 [elve] checkers cosine=0.1454 distance=0.8546 Tw[elve] round, flat pieces of one color belong to each checkers player.
+  L27-k64 #3 [ xy] xylophone cosine=0.1334 distance=0.8666 Each bar of the[ xy]lophone plays one note, so players can run up scales.
+  L27-k128 #1 [ fifty] puzzle cosine=0.1394 distance=0.8606 The biggest puzzle ever sold had more than[ fifty] thousand pieces.
+  L27-k128 #2 [ five] onion cosine=0.1362 distance=0.8638 People have grown the onion for food for more than[ five] thousand years.
+  L27-k128 #3 [elve] checkers cosine=0.1189 distance=0.8811 Tw[elve] round, flat pieces of one color belong to each checkers player.
+  L27-k256 #1 [ five] onion cosine=0.1236 distance=0.8764 People have grown the onion for food for more than[ five] thousand years.
+  L27-k256 #2 [ fifty] puzzle cosine=0.1105 distance=0.8895 The biggest puzzle ever sold had more than[ fifty] thousand pieces.
+  L27-k256 #3 [cks] badminton cosine=0.1059 distance=0.8941 Real feathers from geese are used to make the best badminton shuttleco[cks].
+  L21-k0raw #1 [ sixteen] chess cosine=0.5350 distance=0.4650 Each chess player starts with[ sixteen] pieces, including a king and a queen.
+  L21-k0raw #2 [ sixty] chess cosine=0.5130 distance=0.4870 A chess board has[ sixty]-four squares in a checkered pattern of light and dark.
+  L21-k0raw #3 [ eighteen] golf cosine=0.5052 distance=0.4948 Most full-size golf courses have[ eighteen] holes spread across wide fields.
+  L21-k0c #1 [ sixty] chess cosine=0.9953 distance=0.0047 A chess board has[ sixty]-four squares in a checkered pattern of light and dark.
+  L21-k0c #2 [ forty] harp cosine=0.9952 distance=0.0048 A big concert harp has[ forty]-seven strings stretched over its frame.
+  L21-k0c #3 [ sixteen] chess cosine=0.9952 distance=0.0048 Each chess player starts with[ sixteen] pieces, including a king and a queen.
+  L21-k64 #1 [elve] checkers cosine=0.2604 distance=0.7396 Tw[elve] round, flat pieces of one color belong to each checkers player.
+  L21-k64 #2 [ sixty] chess cosine=0.2577 distance=0.7423 A chess board has[ sixty]-four squares in a checkered pattern of light and dark.
+  L21-k64 #3 [ twelve] airplane cosine=0.2560 distance=0.7440 The first airplane flight lasted only[ twelve] seconds over a sandy beach.
+  L21-k256 #1 [ sixty] chess cosine=0.2965 distance=0.7035 A chess board has[ sixty]-four squares in a checkered pattern of light and dark.
+  L21-k256 #2 [ seventy] archery cosine=0.2487 distance=0.7513 Olympic archery targets are placed[ seventy] meters away from the archers.
+  L21-k256 #3 [ forty] harp cosine=0.2361 distance=0.7639 A big concert harp has[ forty]-seven strings stretched over its frame.
+pos 211 token='0' token_id=15
+  L27-k0raw #1 [o] hippo cosine=0.7865 distance=0.2135 The name hipp[o] comes from an old word meaning river horse.
+  L27-k0raw #2 [phone] xylophone cosine=0.7814 distance=0.2186 The name xylo[phone] comes from Greek words meaning wood and sound.
+  L27-k0raw #3 [le] ukulele cosine=0.7799 distance=0.2201 The name ukule[le] is often said to mean jumping flea in Hawaiian.
+  L27-k0c #1 [ shelf] shelf cosine=0.3436 distance=0.6564 In the library, every[ shelf] is packed with rows of colorful books.
+  L27-k0c #2 [ puzzle] puzzle cosine=0.3243 distance=0.6757 The picture on the box shows what the finished[ puzzle] will look like.
+  L27-k0c #3 [eyes] marbles cosine=0.3172 distance=0.6828 Friends trade marbles at recess, swapping cat's-[eyes] for shiny steelies.
+  L27-k1 #1 [ shelf] shelf cosine=0.3381 distance=0.6619 In the library, every[ shelf] is packed with rows of colorful books.
+  L27-k1 #2 [ puzzle] puzzle cosine=0.3181 distance=0.6819 The picture on the box shows what the finished[ puzzle] will look like.
+  L27-k1 #3 [eyes] marbles cosine=0.3135 distance=0.6865 Friends trade marbles at recess, swapping cat's-[eyes] for shiny steelies.
+  L27-k2 #1 [ puzzle] puzzle cosine=0.2388 distance=0.7612 The picture on the box shows what the finished[ puzzle] will look like.
+  L27-k2 #2 [ shelf] shelf cosine=0.2359 distance=0.7641 In the library, every[ shelf] is packed with rows of colorful books.
+  L27-k2 #3 [o] hippo cosine=0.2346 distance=0.7654 The name hipp[o] comes from an old word meaning river horse.
+  L27-k4 #1 [le] ukulele cosine=0.2358 distance=0.7642 The name ukule[le] is often said to mean jumping flea in Hawaiian.
+  L27-k4 #2 [phone] xylophone cosine=0.2304 distance=0.7696 The name xylo[phone] comes from Greek words meaning wood and sound.
+  L27-k4 #3 [o] hippo cosine=0.2280 distance=0.7720 The name hipp[o] comes from an old word meaning river horse.
+  L27-k8 #1 [o] hippo cosine=0.2711 distance=0.7289 The name hipp[o] comes from an old word meaning river horse.
+  L27-k8 #2 [le] ukulele cosine=0.2633 distance=0.7367 The name ukule[le] is often said to mean jumping flea in Hawaiian.
+  L27-k8 #3 [phone] xylophone cosine=0.2620 distance=0.7380 The name xylo[phone] comes from Greek words meaning wood and sound.
+  L27-k16 #1 [o] hippo cosine=0.2613 distance=0.7387 The name hipp[o] comes from an old word meaning river horse.
+  L27-k16 #2 [phone] xylophone cosine=0.2560 distance=0.7440 The name xylo[phone] comes from Greek words meaning wood and sound.
+  L27-k16 #3 [le] ukulele cosine=0.2527 distance=0.7473 The name ukule[le] is often said to mean jumping flea in Hawaiian.
+  L27-k32 #1 [o] hippo cosine=0.2446 distance=0.7554 The name hipp[o] comes from an old word meaning river horse.
+  L27-k32 #2 [ump] watermelon cosine=0.2276 distance=0.7724 Tapping a watermelon and hearing a hollow th[ump] tells you it is ripe.
+  L27-k32 #3 [le] ukulele cosine=0.2206 distance=0.7794 The name ukule[le] is often said to mean jumping flea in Hawaiian.
+  L27-k64 #1 [o] hippo cosine=0.2263 distance=0.7737 The name hipp[o] comes from an old word meaning river horse.
+  L27-k64 #2 [ump] watermelon cosine=0.2248 distance=0.7752 Tapping a watermelon and hearing a hollow th[ump] tells you it is ripe.
+  L27-k64 #3 [ X] xylophone cosine=0.2092 distance=0.7908 Alphabet books often use the xylophone for the hard letter[ X].
+  L27-k128 #1 [ump] watermelon cosine=0.2042 distance=0.7958 Tapping a watermelon and hearing a hollow th[ump] tells you it is ripe.
+  L27-k128 #2 [ X] xylophone cosine=0.1915 distance=0.8085 Alphabet books often use the xylophone for the hard letter[ X].
+  L27-k128 #3 [o] hippo cosine=0.1836 distance=0.8164 The name hipp[o] comes from an old word meaning river horse.
+  L27-k256 #1 [ump] watermelon cosine=0.1884 distance=0.8116 Tapping a watermelon and hearing a hollow th[ump] tells you it is ripe.
+  L27-k256 #2 [ will] puzzle cosine=0.1842 distance=0.8158 The picture on the box shows what the finished puzzle[ will] look like.
+  L27-k256 #3 [ X] xylophone cosine=0.1790 distance=0.8210 Alphabet books often use the xylophone for the hard letter[ X].
+  L21-k0raw #1 [phone] xylophone cosine=0.5059 distance=0.4941 The name xylo[phone] comes from Greek words meaning wood and sound.
+  L21-k0raw #2 [ the] puzzle cosine=0.5008 distance=0.4992 The picture on the box shows what[ the] finished puzzle will look like.
+  L21-k0raw #3 [ and] basketball cosine=0.5000 distance=0.5000 A basketball is orange[ and] bumpy with thin black lines around it.
+  L21-k0c #1 [ forty] harp cosine=0.9948 distance=0.0052 A big concert harp has[ forty]-seven strings stretched over its frame.
+  L21-k0c #2 [ and] basketball cosine=0.9947 distance=0.0053 A basketball is orange[ and] bumpy with thin black lines around it.
+  L21-k0c #3 [ sixty] chess cosine=0.9947 distance=0.0053 A chess board has[ sixty]-four squares in a checkered pattern of light and dark.
+  L21-k64 #1 [ sixty] chess cosine=0.2604 distance=0.7396 A chess board has[ sixty]-four squares in a checkered pattern of light and dark.
+  L21-k64 #2 [ hundred] strawberry cosine=0.2425 distance=0.7575 Each strawberry carries about two[ hundred] tiny seeds on its skin.
+  L21-k64 #3 [ hundred] saxophone cosine=0.2324 distance=0.7676 The saxophone was invented in Belgium less than two[ hundred] years ago.
+  L21-k256 #1 [ will] puzzle cosine=0.2171 distance=0.7829 The picture on the box shows what the finished puzzle[ will] look like.
+  L21-k256 #2 [ forty] harp cosine=0.1943 distance=0.8057 A big concert harp has[ forty]-seven strings stretched over its frame.
+  L21-k256 #3 [ sixty] chess cosine=0.1866 distance=0.8134 A chess board has[ sixty]-four squares in a checkered pattern of light and dark.
+pos 212 token=' means' token_id=3363
+  L27-k0raw #1 [ like] puzzle cosine=0.8608 distance=0.1392 The picture on the box shows what the finished puzzle will look[ like].
+  L27-k0raw #2 [ needed] archery cosine=0.8581 distance=0.1419 In archery, a bow, a string, and a quiver of arrows are[ needed].
+  L27-k0raw #3 [ time] piano cosine=0.8565 distance=0.1435 A piano can play a tune and its chords at the same[ time].
+  L27-k0c #1 [ies] marbles cosine=0.4521 distance=0.5479 Friends trade marbles at recess, swapping cat's-eyes for shiny steel[ies].
+  L27-k0c #2 [ blocks] robot cosine=0.4412 distance=0.5588 At science fairs, students show off a robot that can sort colored[ blocks].
+  L27-k0c #3 [ needed] archery cosine=0.4365 distance=0.5635 In archery, a bow, a string, and a quiver of arrows are[ needed].
+  L27-k1 #1 [ies] marbles cosine=0.4476 distance=0.5524 Friends trade marbles at recess, swapping cat's-eyes for shiny steel[ies].
+  L27-k1 #2 [ blocks] robot cosine=0.4363 distance=0.5637 At science fairs, students show off a robot that can sort colored[ blocks].
+  L27-k1 #3 [ needed] archery cosine=0.4310 distance=0.5690 In archery, a bow, a string, and a quiver of arrows are[ needed].
+  L27-k2 #1 [ needed] archery cosine=0.3000 distance=0.7000 In archery, a bow, a string, and a quiver of arrows are[ needed].
+  L27-k2 #2 [ think] camel cosine=0.2949 distance=0.7051 The hump of a camel stores fat, not water as many people[ think].
+  L27-k2 #3 [ won] chess cosine=0.2828 distance=0.7172 Trapping the king so it cannot escape is how a chess game is[ won].
+  L27-k4 #1 [ needed] archery cosine=0.2954 distance=0.7046 In archery, a bow, a string, and a quiver of arrows are[ needed].
+  L27-k4 #2 [ think] camel cosine=0.2849 distance=0.7151 The hump of a camel stores fat, not water as many people[ think].
+  L27-k4 #3 [ ideas] gorilla cosine=0.2835 distance=0.7165 Scientists have taught a gorilla to use sign language to share simple[ ideas].
+  L27-k8 #1 [ think] camel cosine=0.2800 distance=0.7200 The hump of a camel stores fat, not water as many people[ think].
+  L27-k8 #2 [ needed] archery cosine=0.2759 distance=0.7241 In archery, a bow, a string, and a quiver of arrows are[ needed].
+  L27-k8 #3 [ ideas] gorilla cosine=0.2733 distance=0.7267 Scientists have taught a gorilla to use sign language to share simple[ ideas].
+  L27-k16 #1 [ think] camel cosine=0.2351 distance=0.7649 The hump of a camel stores fat, not water as many people[ think].
+  L27-k16 #2 [ like] puzzle cosine=0.2206 distance=0.7794 The picture on the box shows what the finished puzzle will look[ like].
+  L27-k16 #3 [ sorted] crayon cosine=0.2204 distance=0.7796 In art class, every crayon is[ sorted] by color in a big bin.
+  L27-k32 #1 [ sorted] crayon cosine=0.2003 distance=0.7997 In art class, every crayon is[ sorted] by color in a big bin.
+  L27-k32 #2 [ like] puzzle cosine=0.1984 distance=0.8016 The picture on the box shows what the finished puzzle will look[ like].
+  L27-k32 #3 [ think] camel cosine=0.1946 distance=0.8054 The hump of a camel stores fat, not water as many people[ think].
+  L27-k64 #1 [ costs] taxi cosine=0.1744 distance=0.8256 Inside the taxi, a small meter shows how much the ride[ costs].
+  L27-k64 #2 [ colors] puzzle cosine=0.1736 distance=0.8264 Matching[ colors] and shapes helps each puzzle piece snap into place.
+  L27-k64 #3 [ like] puzzle cosine=0.1725 distance=0.8275 The picture on the box shows what the finished puzzle will look[ like].
+  L27-k128 #1 [ costs] taxi cosine=0.1771 distance=0.8229 Inside the taxi, a small meter shows how much the ride[ costs].
+  L27-k128 #2 [ colors] puzzle cosine=0.1752 distance=0.8248 Matching[ colors] and shapes helps each puzzle piece snap into place.
+  L27-k128 #3 [ like] puzzle cosine=0.1683 distance=0.8317 The picture on the box shows what the finished puzzle will look[ like].
+  L27-k256 #1 [ puzzle] puzzle cosine=0.1750 distance=0.8250 Solving a[ puzzle] gives the brain exercise and helps build patience too.
+  L27-k256 #2 [ costs] taxi cosine=0.1682 distance=0.8318 Inside the taxi, a small meter shows how much the ride[ costs].
+  L27-k256 #3 [ what] puzzle cosine=0.1669 distance=0.8331 The picture on the box shows[ what] the finished puzzle will look like.
+  L21-k0raw #1 [ like] puzzle cosine=0.6177 distance=0.3823 The picture on the box shows what the finished puzzle will look[ like].
+  L21-k0raw #2 [ works] yo-yo cosine=0.6008 distance=0.3992 Astronauts have taken a yo-yo into space to see how it[ works] without gravity.
+  L21-k0raw #3 [ costs] taxi cosine=0.5969 distance=0.4031 Inside the taxi, a small meter shows how much the ride[ costs].
+  L21-k0c #1 [ like] puzzle cosine=0.9956 distance=0.0044 The picture on the box shows what the finished puzzle will look[ like].
+  L21-k0c #2 [ works] yo-yo cosine=0.9952 distance=0.0048 Astronauts have taken a yo-yo into space to see how it[ works] without gravity.
+  L21-k0c #3 [ costs] taxi cosine=0.9952 distance=0.0048 Inside the taxi, a small meter shows how much the ride[ costs].
+  L21-k64 #1 [ means] karate cosine=0.2674 distance=0.7326 The word karate[ means] empty hand, since no tools are used.
+  L21-k64 #2 [ mean] ukulele cosine=0.2285 distance=0.7715 The name ukulele is often said to[ mean] jumping flea in Hawaiian.
+  L21-k64 #3 [ like] puzzle cosine=0.2181 distance=0.7819 The picture on the box shows what the finished puzzle will look[ like].
+  L21-k256 #1 [ like] puzzle cosine=0.1993 distance=0.8007 The picture on the box shows what the finished puzzle will look[ like].
+  L21-k256 #2 [ams] ostrich cosine=0.1867 distance=0.8133 Dry savannas and sandy plains across Africa are where an ostrich ro[ams] freely.
+  L21-k256 #3 [ look] puzzle cosine=0.1671 distance=0.8329 The picture on the box shows what the finished puzzle will[ look] like.
+pos 213 token=',' token_id=11
+  L27-k0raw #1 [,] chair cosine=0.8904 distance=0.1096 A chair has four legs[,] a flat seat, and a back to lean against.
+  L27-k0raw #2 [,] elephant cosine=0.8863 distance=0.1137 People say an elephant never forgets[,] because it remembers friends for years.
+  L27-k0raw #3 [,] monkey cosine=0.8833 distance=0.1167 The zoo gives every monkey ropes[,] ladders, and platforms to explore and climb.
+  L27-k0c #1 [,] chess cosine=0.4451 distance=0.5549 Each chess player starts with sixteen pieces[,] including a king and a queen.
+  L27-k0c #2 [,] chair cosine=0.4200 distance=0.5800 A chair has four legs[,] a flat seat, and a back to lean against.
+  L27-k0c #3 [,] monkey cosine=0.4055 distance=0.5945 The zoo gives every monkey ropes[,] ladders, and platforms to explore and climb.
+  L27-k1 #1 [,] chess cosine=0.4282 distance=0.5718 Each chess player starts with sixteen pieces[,] including a king and a queen.
+  L27-k1 #2 [,] chair cosine=0.4029 distance=0.5971 A chair has four legs[,] a flat seat, and a back to lean against.
+  L27-k1 #3 [,] monkey cosine=0.3875 distance=0.6125 The zoo gives every monkey ropes[,] ladders, and platforms to explore and climb.
+  L27-k2 #1 [,] chess cosine=0.4276 distance=0.5724 Each chess player starts with sixteen pieces[,] including a king and a queen.
+  L27-k2 #2 [,] chair cosine=0.4158 distance=0.5842 A chair has four legs[,] a flat seat, and a back to lean against.
+  L27-k2 #3 [,] monkey cosine=0.3885 distance=0.6115 The zoo gives every monkey ropes[,] ladders, and platforms to explore and climb.
+  L27-k4 #1 [,] chess cosine=0.4003 distance=0.5997 Each chess player starts with sixteen pieces[,] including a king and a queen.
+  L27-k4 #2 [,] chair cosine=0.3759 distance=0.6241 A chair has four legs[,] a flat seat, and a back to lean against.
+  L27-k4 #3 [,] monkey cosine=0.3671 distance=0.6329 The zoo gives every monkey ropes[,] ladders, and platforms to explore and climb.
+  L27-k8 #1 [,] chess cosine=0.3753 distance=0.6247 Each chess player starts with sixteen pieces[,] including a king and a queen.
+  L27-k8 #2 [,] monkey cosine=0.3708 distance=0.6292 Friends groom each other[,] and a monkey will pick bits from a friend's fur.
+  L27-k8 #3 [,] chair cosine=0.3570 distance=0.6430 A chair has four legs[,] a flat seat, and a back to lean against.
+  L27-k16 #1 [,] monkey cosine=0.3606 distance=0.6394 Friends groom each other[,] and a monkey will pick bits from a friend's fur.
+  L27-k16 #2 [,] chair cosine=0.3538 distance=0.6462 A chair has four legs[,] a flat seat, and a back to lean against.
+  L27-k16 #3 [,] chess cosine=0.3488 distance=0.6512 Each chess player starts with sixteen pieces[,] including a king and a queen.
+  L27-k32 #1 [,] chair cosine=0.3357 distance=0.6643 A chair has four legs[,] a flat seat, and a back to lean against.
+  L27-k32 #2 [,] chess cosine=0.3331 distance=0.6669 Each chess player starts with sixteen pieces[,] including a king and a queen.
+  L27-k32 #3 [,] xylophone cosine=0.3182 distance=0.6818 Each bar of the xylophone plays one note[,] so players can run up scales.
+  L27-k64 #1 [,] monkey cosine=0.2894 distance=0.7106 The zoo gives every monkey ropes[,] ladders, and platforms to explore and climb.
+  L27-k64 #2 [,] chair cosine=0.2677 distance=0.7323 A chair has four legs[,] a flat seat, and a back to lean against.
+  L27-k64 #3 [,] onion cosine=0.2576 distance=0.7424 Cut in half[,] an onion shows many rings layered inside each other.
+  L27-k128 #1 [,] monkey cosine=0.2333 distance=0.7667 The zoo gives every monkey ropes[,] ladders, and platforms to explore and climb.
+  L27-k128 #2 [,] xylophone cosine=0.2200 distance=0.7800 Each bar of the xylophone plays one note[,] so players can run up scales.
+  L27-k128 #3 [,] chess cosine=0.1940 distance=0.8060 Each chess player starts with sixteen pieces[,] including a king and a queen.
+  L27-k256 #1 [,] monkey cosine=0.2133 distance=0.7867 The zoo gives every monkey ropes[,] ladders, and platforms to explore and climb.
+  L27-k256 #2 [,] xylophone cosine=0.1786 distance=0.8214 Each bar of the xylophone plays one note[,] so players can run up scales.
+  L27-k256 #3 [.] airplane cosine=0.1692 distance=0.8308 An airplane has two long wings, a tail, and rows of small windows[.]
+  L21-k0raw #1 [,] monkey cosine=0.7155 distance=0.2845 Friends groom each other[,] and a monkey will pick bits from a friend's fur.
+  L21-k0raw #2 [,] airplane cosine=0.7073 distance=0.2927 An airplane has two long wings[,] a tail, and rows of small windows.
+  L21-k0raw #3 [,] chess cosine=0.7053 distance=0.2947 Each chess player starts with sixteen pieces[,] including a king and a queen.
+  L21-k0c #1 [,] xylophone cosine=0.9964 distance=0.0036 Each bar of the xylophone plays one note[,] so players can run up scales.
+  L21-k0c #2 [,] chair cosine=0.9964 distance=0.0036 A chair has four legs[,] a flat seat, and a back to lean against.
+  L21-k0c #3 [,] monkey cosine=0.9963 distance=0.0037 The zoo gives every monkey ropes[,] ladders, and platforms to explore and climb.
+  L21-k64 #1 [,] rhino cosine=0.3031 distance=0.6969 Keepers gently scratch the rhino behind its ears[,] and it loves the attention.
+  L21-k64 #2 [,] chess cosine=0.3005 distance=0.6995 Each chess player starts with sixteen pieces[,] including a king and a queen.
+  L21-k64 #3 [,] airplane cosine=0.2934 distance=0.7066 An airplane has two long wings[,] a tail, and rows of small windows.
+  L21-k256 #1 [,] monkey cosine=0.1944 distance=0.8056 The zoo gives every monkey ropes[,] ladders, and platforms to explore and climb.
+  L21-k256 #2 [,] chess cosine=0.1809 distance=0.8191 Each chess player starts with sixteen pieces[,] including a king and a queen.
+  L21-k256 #3 [,] airplane cosine=0.1612 distance=0.8388 An airplane has two long wings[,] a tail, and rows of small windows.
+pos 214 token=' without' token_id=2041
+  L27-k0raw #1 [ and] watermelon cosine=0.8219 distance=0.1781 Tapping a watermelon[ and] hearing a hollow thump tells you it is ripe.
+  L27-k0raw #2 [ by] puzzle cosine=0.8214 distance=0.1786 Many people start a puzzle[ by] finding all the straight edge pieces first.
+  L27-k0raw #3 [ from] gymnastics cosine=0.8148 distance=0.1852 Chalk on the hands keeps gymnastics athletes[ from] slipping off the bars.
+  L27-k0c #1 [ by] puzzle cosine=0.3617 distance=0.6383 Many people start a puzzle[ by] finding all the straight edge pieces first.
+  L27-k0c #2 [ without] bicycle cosine=0.3523 distance=0.6477 When the rider pushes the pedals, the bicycle moves forward[ without] any fuel.
+  L27-k0c #3 [ before] guitar cosine=0.3424 distance=0.6576 Many songwriters work out a new tune on a guitar[ before] recording it.
+  L27-k1 #1 [ by] puzzle cosine=0.3484 distance=0.6516 Many people start a puzzle[ by] finding all the straight edge pieces first.
+  L27-k1 #2 [ without] bicycle cosine=0.3403 distance=0.6597 When the rider pushes the pedals, the bicycle moves forward[ without] any fuel.
+  L27-k1 #3 [ before] guitar cosine=0.3324 distance=0.6676 Many songwriters work out a new tune on a guitar[ before] recording it.
+  L27-k2 #1 [ by] puzzle cosine=0.3521 distance=0.6479 Many people start a puzzle[ by] finding all the straight edge pieces first.
+  L27-k2 #2 [ without] bicycle cosine=0.3404 distance=0.6596 When the rider pushes the pedals, the bicycle moves forward[ without] any fuel.
+  L27-k2 #3 [ before] guitar cosine=0.3328 distance=0.6672 Many songwriters work out a new tune on a guitar[ before] recording it.
+  L27-k4 #1 [ by] puzzle cosine=0.3611 distance=0.6389 Many people start a puzzle[ by] finding all the straight edge pieces first.
+  L27-k4 #2 [ from] gymnastics cosine=0.3459 distance=0.6541 Chalk on the hands keeps gymnastics athletes[ from] slipping off the bars.
+  L27-k4 #3 [ before] guitar cosine=0.3418 distance=0.6582 Many songwriters work out a new tune on a guitar[ before] recording it.
+  L27-k8 #1 [ by] puzzle cosine=0.3600 distance=0.6400 Many people start a puzzle[ by] finding all the straight edge pieces first.
+  L27-k8 #2 [ from] gymnastics cosine=0.3306 distance=0.6694 Chalk on the hands keeps gymnastics athletes[ from] slipping off the bars.
+  L27-k8 #3 [ before] guitar cosine=0.3295 distance=0.6705 Many songwriters work out a new tune on a guitar[ before] recording it.
+  L27-k16 #1 [ by] puzzle cosine=0.3519 distance=0.6481 Many people start a puzzle[ by] finding all the straight edge pieces first.
+  L27-k16 #2 [ before] guitar cosine=0.3311 distance=0.6689 Many songwriters work out a new tune on a guitar[ before] recording it.
+  L27-k16 #3 [ and] watermelon cosine=0.3309 distance=0.6691 Tapping a watermelon[ and] hearing a hollow thump tells you it is ripe.
+  L27-k32 #1 [ without] bicycle cosine=0.3010 distance=0.6990 When the rider pushes the pedals, the bicycle moves forward[ without] any fuel.
+  L27-k32 #2 [ by] puzzle cosine=0.2992 distance=0.7008 Many people start a puzzle[ by] finding all the straight edge pieces first.
+  L27-k32 #3 [ before] guitar cosine=0.2878 distance=0.7122 Many songwriters work out a new tune on a guitar[ before] recording it.
+  L27-k64 #1 [ without] bicycle cosine=0.2552 distance=0.7448 When the rider pushes the pedals, the bicycle moves forward[ without] any fuel.
+  L27-k64 #2 [ without] eagle cosine=0.2319 distance=0.7681 An eagle soars for hours on warm rising air[ without] flapping.
+  L27-k64 #3 [ before] guitar cosine=0.2156 distance=0.7844 Many songwriters work out a new tune on a guitar[ before] recording it.
+  L27-k128 #1 [ without] bicycle cosine=0.2218 distance=0.7782 When the rider pushes the pedals, the bicycle moves forward[ without] any fuel.
+  L27-k128 #2 [ without] eagle cosine=0.1805 distance=0.8195 An eagle soars for hours on warm rising air[ without] flapping.
+  L27-k128 #3 [ from] marbles cosine=0.1735 distance=0.8265 A cloth bag with a drawstring keeps a set of marbles[ from] rolling away.
+  L27-k256 #1 [ without] bicycle cosine=0.1883 distance=0.8117 When the rider pushes the pedals, the bicycle moves forward[ without] any fuel.
+  L27-k256 #2 [ without] eagle cosine=0.1689 distance=0.8311 An eagle soars for hours on warm rising air[ without] flapping.
+  L27-k256 #3 [ not] flute cosine=0.1533 distance=0.8467 A player blows across the hole,[ not] into it, to make the flute sound.
+  L21-k0raw #1 [ without] yo-yo cosine=0.6563 distance=0.3437 Astronauts have taken a yo-yo into space to see how it works[ without] gravity.
+  L21-k0raw #2 [ without] bicycle cosine=0.6518 distance=0.3482 When the rider pushes the pedals, the bicycle moves forward[ without] any fuel.
+  L21-k0raw #3 [ without] bowling cosine=0.6507 distance=0.3493 Bumpers in the gutters help little kids enjoy bowling[ without] missing every pin.
+  L21-k0c #1 [ without] yo-yo cosine=0.9958 distance=0.0042 Astronauts have taken a yo-yo into space to see how it works[ without] gravity.
+  L21-k0c #2 [ without] bicycle cosine=0.9953 distance=0.0047 When the rider pushes the pedals, the bicycle moves forward[ without] any fuel.
+  L21-k0c #3 [ without] bowling cosine=0.9953 distance=0.0047 Bumpers in the gutters help little kids enjoy bowling[ without] missing every pin.
+  L21-k64 #1 [ without] bicycle cosine=0.5005 distance=0.4995 When the rider pushes the pedals, the bicycle moves forward[ without] any fuel.
+  L21-k64 #2 [ without] yo-yo cosine=0.4745 distance=0.5255 Astronauts have taken a yo-yo into space to see how it works[ without] gravity.
+  L21-k64 #3 [ without] bowling cosine=0.4716 distance=0.5284 Bumpers in the gutters help little kids enjoy bowling[ without] missing every pin.
+  L21-k256 #1 [ without] bicycle cosine=0.3563 distance=0.6437 When the rider pushes the pedals, the bicycle moves forward[ without] any fuel.
+  L21-k256 #2 [ without] eagle cosine=0.3374 distance=0.6626 An eagle soars for hours on warm rising air[ without] flapping.
+  L21-k256 #3 [ without] bowling cosine=0.3291 distance=0.6709 Bumpers in the gutters help little kids enjoy bowling[ without] missing every pin.
+pos 215 token=' ever' token_id=3512
+  L27-k0raw #1 [ by] puzzle cosine=0.8230 distance=0.1770 Many people start a puzzle[ by] finding all the straight edge pieces first.
+  L27-k0raw #2 [ and] watermelon cosine=0.8188 distance=0.1812 Tapping a watermelon[ and] hearing a hollow thump tells you it is ripe.
+  L27-k0raw #3 [ from] gymnastics cosine=0.8099 distance=0.1901 Chalk on the hands keeps gymnastics athletes[ from] slipping off the bars.
+  L27-k0c #1 [ by] puzzle cosine=0.3888 distance=0.6112 Many people start a puzzle[ by] finding all the straight edge pieces first.
+  L27-k0c #2 [ before] guitar cosine=0.3391 distance=0.6609 Many songwriters work out a new tune on a guitar[ before] recording it.
+  L27-k0c #3 [ and] watermelon cosine=0.3390 distance=0.6610 Tapping a watermelon[ and] hearing a hollow thump tells you it is ripe.
+  L27-k1 #1 [ by] puzzle cosine=0.3803 distance=0.6197 Many people start a puzzle[ by] finding all the straight edge pieces first.
+  L27-k1 #2 [ before] guitar cosine=0.3317 distance=0.6683 Many songwriters work out a new tune on a guitar[ before] recording it.
+  L27-k1 #3 [ and] watermelon cosine=0.3284 distance=0.6716 Tapping a watermelon[ and] hearing a hollow thump tells you it is ripe.
+  L27-k2 #1 [ by] puzzle cosine=0.3887 distance=0.6113 Many people start a puzzle[ by] finding all the straight edge pieces first.
+  L27-k2 #2 [ from] gymnastics cosine=0.3481 distance=0.6519 Chalk on the hands keeps gymnastics athletes[ from] slipping off the bars.
+  L27-k2 #3 [ and] watermelon cosine=0.3435 distance=0.6565 Tapping a watermelon[ and] hearing a hollow thump tells you it is ripe.
+  L27-k4 #1 [ by] puzzle cosine=0.3947 distance=0.6053 Many people start a puzzle[ by] finding all the straight edge pieces first.
+  L27-k4 #2 [ from] gymnastics cosine=0.3609 distance=0.6391 Chalk on the hands keeps gymnastics athletes[ from] slipping off the bars.
+  L27-k4 #3 [ and] watermelon cosine=0.3476 distance=0.6524 Tapping a watermelon[ and] hearing a hollow thump tells you it is ripe.
+  L27-k8 #1 [ by] puzzle cosine=0.3849 distance=0.6151 Many people start a puzzle[ by] finding all the straight edge pieces first.
+  L27-k8 #2 [ from] gymnastics cosine=0.3443 distance=0.6557 Chalk on the hands keeps gymnastics athletes[ from] slipping off the bars.
+  L27-k8 #3 [ and] watermelon cosine=0.3304 distance=0.6696 Tapping a watermelon[ and] hearing a hollow thump tells you it is ripe.
+  L27-k16 #1 [ by] puzzle cosine=0.3744 distance=0.6256 Many people start a puzzle[ by] finding all the straight edge pieces first.
+  L27-k16 #2 [ and] watermelon cosine=0.3470 distance=0.6530 Tapping a watermelon[ and] hearing a hollow thump tells you it is ripe.
+  L27-k16 #3 [ from] gymnastics cosine=0.3369 distance=0.6631 Chalk on the hands keeps gymnastics athletes[ from] slipping off the bars.
+  L27-k32 #1 [ by] puzzle cosine=0.3074 distance=0.6926 Many people start a puzzle[ by] finding all the straight edge pieces first.
+  L27-k32 #2 [ from] gymnastics cosine=0.2843 distance=0.7157 Chalk on the hands keeps gymnastics athletes[ from] slipping off the bars.
+  L27-k32 #3 [ before] guitar cosine=0.2713 distance=0.7287 Many songwriters work out a new tune on a guitar[ before] recording it.
+  L27-k64 #1 [ without] eagle cosine=0.2142 distance=0.7858 An eagle soars for hours on warm rising air[ without] flapping.
+  L27-k64 #2 [ roof] taxi cosine=0.2088 distance=0.7912 A city taxi is often painted yellow with a sign on its[ roof].
+  L27-k64 #3 [ never] soccer cosine=0.2065 distance=0.7935 Players kick and pass with their feet,[ never] touching the soccer ball with hands.
+  L27-k128 #1 [ never] soccer cosine=0.2279 distance=0.7721 Players kick and pass with their feet,[ never] touching the soccer ball with hands.
+  L27-k128 #2 [ never] elephant cosine=0.2253 distance=0.7747 People say an elephant[ never] forgets, because it remembers friends for years.
+  L27-k128 #3 [ never] checkers cosine=0.1982 distance=0.8018 A computer program solved checkers completely, so it[ never] loses.
+  L27-k256 #1 [ never] soccer cosine=0.1860 distance=0.8140 Players kick and pass with their feet,[ never] touching the soccer ball with hands.
+  L27-k256 #2 [ never] elephant cosine=0.1754 distance=0.8246 People say an elephant[ never] forgets, because it remembers friends for years.
+  L27-k256 #3 [ never] checkers cosine=0.1754 distance=0.8246 A computer program solved checkers completely, so it[ never] loses.
+  L21-k0raw #1 [ never] checkers cosine=0.5797 distance=0.4203 A computer program solved checkers completely, so it[ never] loses.
+  L21-k0raw #2 [ never] soccer cosine=0.5515 distance=0.4485 Players kick and pass with their feet,[ never] touching the soccer ball with hands.
+  L21-k0raw #3 [ never] elephant cosine=0.5349 distance=0.4651 People say an elephant[ never] forgets, because it remembers friends for years.
+  L21-k0c #1 [ never] checkers cosine=0.9949 distance=0.0051 A computer program solved checkers completely, so it[ never] loses.
+  L21-k0c #2 [ never] elephant cosine=0.9944 distance=0.0056 People say an elephant[ never] forgets, because it remembers friends for years.
+  L21-k0c #3 [ never] soccer cosine=0.9943 distance=0.0057 Players kick and pass with their feet,[ never] touching the soccer ball with hands.
+  L21-k64 #1 [ never] elephant cosine=0.3339 distance=0.6661 People say an elephant[ never] forgets, because it remembers friends for years.
+  L21-k64 #2 [ never] checkers cosine=0.3260 distance=0.6740 A computer program solved checkers completely, so it[ never] loses.
+  L21-k64 #3 [ never] soccer cosine=0.3236 distance=0.6764 Players kick and pass with their feet,[ never] touching the soccer ball with hands.
+  L21-k256 #1 [ never] elephant cosine=0.2594 distance=0.7406 People say an elephant[ never] forgets, because it remembers friends for years.
+  L21-k256 #2 [ never] checkers cosine=0.2527 distance=0.7473 A computer program solved checkers completely, so it[ never] loses.
+  L21-k256 #3 [ never] soccer cosine=0.2300 distance=0.7700 Players kick and pass with their feet,[ never] touching the soccer ball with hands.
+pos 216 token=' writing' token_id=4378
+  L27-k0raw #1 [ find] rhino cosine=0.8138 distance=0.1862 You can[ find] a rhino in grasslands and forests of Africa and southern Asia.
+  L27-k0raw #2 [ used] robot cosine=0.8095 distance=0.1905 A playwright first[ used] the word robot in a story about machine workers.
+  L27-k0raw #3 [ repeat] karate cosine=0.8086 distance=0.1914 Students[ repeat] the same karate moves many times to make them perfect.
+  L27-k0c #1 [ recording] guitar cosine=0.3128 distance=0.6872 Many songwriters work out a new tune on a guitar before[ recording] it.
+  L27-k0c #2 [ hear] whistle cosine=0.2793 distance=0.7207 A dog whistle makes a sound so high that people cannot[ hear] it.
+  L27-k0c #3 [ copy] parrot cosine=0.2766 distance=0.7234 A clever parrot can[ copy] words and sounds it hears around the house.
+  L27-k1 #1 [ recording] guitar cosine=0.3071 distance=0.6929 Many songwriters work out a new tune on a guitar before[ recording] it.
+  L27-k1 #2 [ hear] whistle cosine=0.2716 distance=0.7284 A dog whistle makes a sound so high that people cannot[ hear] it.
+  L27-k1 #3 [ copy] parrot cosine=0.2705 distance=0.7295 A clever parrot can[ copy] words and sounds it hears around the house.
+  L27-k2 #1 [ recording] guitar cosine=0.2879 distance=0.7121 Many songwriters work out a new tune on a guitar before[ recording] it.
+  L27-k2 #2 [ copies] parrot cosine=0.2636 distance=0.7364 Kids laugh when the family parrot[ copies] the ringing of the phone.
+  L27-k2 #3 [ copy] parrot cosine=0.2630 distance=0.7370 A clever parrot can[ copy] words and sounds it hears around the house.
+  L27-k4 #1 [ recording] guitar cosine=0.2986 distance=0.7014 Many songwriters work out a new tune on a guitar before[ recording] it.
+  L27-k4 #2 [ copies] parrot cosine=0.2703 distance=0.7297 Kids laugh when the family parrot[ copies] the ringing of the phone.
+  L27-k4 #3 [ hear] whistle cosine=0.2700 distance=0.7300 A dog whistle makes a sound so high that people cannot[ hear] it.
+  L27-k8 #1 [ writing] archery cosine=0.2604 distance=0.7396 People practiced archery for hunting thousands of years before[ writing] existed.
+  L27-k8 #2 [ recording] guitar cosine=0.2591 distance=0.7409 Many songwriters work out a new tune on a guitar before[ recording] it.
+  L27-k8 #3 [ word] giraffe cosine=0.2430 distance=0.7570 Many children first learn the[ word] giraffe from a colorful alphabet book.
+  L27-k16 #1 [ writing] archery cosine=0.2307 distance=0.7693 People practiced archery for hunting thousands of years before[ writing] existed.
+  L27-k16 #2 [ recording] guitar cosine=0.2257 distance=0.7743 Many songwriters work out a new tune on a guitar before[ recording] it.
+  L27-k16 #3 [ hear] whistle cosine=0.2123 distance=0.7877 A dog whistle makes a sound so high that people cannot[ hear] it.
+  L27-k32 #1 [ writing] archery cosine=0.2260 distance=0.7740 People practiced archery for hunting thousands of years before[ writing] existed.
+  L27-k32 #2 [ recording] guitar cosine=0.2226 distance=0.7774 Many songwriters work out a new tune on a guitar before[ recording] it.
+  L27-k32 #3 [ hear] whistle cosine=0.1942 distance=0.8058 A dog whistle makes a sound so high that people cannot[ hear] it.
+  L27-k64 #1 [ writing] archery cosine=0.1976 distance=0.8024 People practiced archery for hunting thousands of years before[ writing] existed.
+  L27-k64 #2 [ printed] ambulance cosine=0.1838 distance=0.8162 The word on the front of an ambulance is[ printed] backward for mirrors.
+  L27-k64 #3 [ hear] whistle cosine=0.1810 distance=0.8190 A dog whistle makes a sound so high that people cannot[ hear] it.
+  L27-k128 #1 [ writing] archery cosine=0.2112 distance=0.7888 People practiced archery for hunting thousands of years before[ writing] existed.
+  L27-k128 #2 [ hear] whistle cosine=0.1813 distance=0.8187 A dog whistle makes a sound so high that people cannot[ hear] it.
+  L27-k128 #3 [ shout] checkers cosine=0.1746 distance=0.8254 Little brothers[ shout] king me whenever a checkers piece reaches the far row.
+  L27-k256 #1 [ writing] archery cosine=0.2038 distance=0.7962 People practiced archery for hunting thousands of years before[ writing] existed.
+  L27-k256 #2 [ shout] checkers cosine=0.1695 distance=0.8305 Little brothers[ shout] king me whenever a checkers piece reaches the far row.
+  L27-k256 #3 [ printed] ambulance cosine=0.1579 distance=0.8421 The word on the front of an ambulance is[ printed] backward for mirrors.
+  L21-k0raw #1 [ writing] archery cosine=0.5517 distance=0.4483 People practiced archery for hunting thousands of years before[ writing] existed.
+  L21-k0raw #2 [bble] crayon cosine=0.4521 distance=0.5479 Toddlers grip a fat crayon in their fist to scri[bble] their first drawings.
+  L21-k0raw #3 [ carved] canoe cosine=0.4513 distance=0.5487 Long ago, people[ carved] a canoe from a single huge tree trunk.
+  L21-k0c #1 [ writing] archery cosine=0.9942 distance=0.0058 People practiced archery for hunting thousands of years before[ writing] existed.
+  L21-k0c #2 [ sending] volleyball cosine=0.9938 distance=0.0062 Each team may touch the volleyball three times before[ sending] it back.
+  L21-k0c #3 [ eating] broccoli cosine=0.9936 distance=0.0064 Some kids call broccoli little trees and pretend to be giants[ eating] a forest.
+  L21-k64 #1 [ writing] archery cosine=0.3941 distance=0.6059 People practiced archery for hunting thousands of years before[ writing] existed.
+  L21-k64 #2 [bble] crayon cosine=0.2524 distance=0.7476 Toddlers grip a fat crayon in their fist to scri[bble] their first drawings.
+  L21-k64 #3 [ recording] guitar cosine=0.2180 distance=0.7820 Many songwriters work out a new tune on a guitar before[ recording] it.
+  L21-k256 #1 [ writing] archery cosine=0.2040 distance=0.7960 People practiced archery for hunting thousands of years before[ writing] existed.
+  L21-k256 #2 [ their] crayon cosine=0.1530 distance=0.8470 Toddlers grip a fat crayon in their fist to scribble[ their] first drawings.
+  L21-k256 #3 [ printed] ambulance cosine=0.1493 distance=0.8507 The word on the front of an ambulance is[ printed] backward for mirrors.
+pos 217 token=' the' token_id=279
+  L27-k0raw #1 [ the] robot cosine=0.8927 distance=0.1073 A playwright first used[ the] word robot in a story about machine workers.
+  L27-k0raw #2 [ the] karate cosine=0.8887 distance=0.1113 Students repeat[ the] same karate moves many times to make them perfect.
+  L27-k0raw #3 [ the] dominoes cosine=0.8858 distance=0.1142 Players match[ the] dots on the ends of their dominoes to build a chain.
+  L27-k0c #1 [ the] robot cosine=0.3707 distance=0.6293 A playwright first used[ the] word robot in a story about machine workers.
+  L27-k0c #2 [ the] xylophone cosine=0.3623 distance=0.6377 Alphabet books often use[ the] xylophone for the hard letter X.
+  L27-k0c #3 [ the] xylophone cosine=0.3308 distance=0.6692 Alphabet books often use the xylophone for[ the] hard letter X.
+  L27-k1 #1 [ the] robot cosine=0.3516 distance=0.6484 A playwright first used[ the] word robot in a story about machine workers.
+  L27-k1 #2 [ the] xylophone cosine=0.3427 distance=0.6573 Alphabet books often use[ the] xylophone for the hard letter X.
+  L27-k1 #3 [ the] xylophone cosine=0.3089 distance=0.6911 Alphabet books often use the xylophone for[ the] hard letter X.
+  L27-k2 #1 [ the] robot cosine=0.4005 distance=0.5995 A playwright first used[ the] word robot in a story about machine workers.
+  L27-k2 #2 [ the] xylophone cosine=0.3664 distance=0.6336 Alphabet books often use[ the] xylophone for the hard letter X.
+  L27-k2 #3 [ the] karate cosine=0.3409 distance=0.6591 Students repeat[ the] same karate moves many times to make them perfect.
+  L27-k4 #1 [ the] robot cosine=0.3650 distance=0.6350 A playwright first used[ the] word robot in a story about machine workers.
+  L27-k4 #2 [ the] xylophone cosine=0.3529 distance=0.6471 Alphabet books often use[ the] xylophone for the hard letter X.
+  L27-k4 #3 [ the] karate cosine=0.3391 distance=0.6609 Students repeat[ the] same karate moves many times to make them perfect.
+  L27-k8 #1 [ the] robot cosine=0.3863 distance=0.6137 A playwright first used[ the] word robot in a story about machine workers.
+  L27-k8 #2 [ the] karate cosine=0.3641 distance=0.6359 Students repeat[ the] same karate moves many times to make them perfect.
+  L27-k8 #3 [ the] xylophone cosine=0.3588 distance=0.6412 Alphabet books often use[ the] xylophone for the hard letter X.
+  L27-k16 #1 [ the] robot cosine=0.3768 distance=0.6232 A playwright first used[ the] word robot in a story about machine workers.
+  L27-k16 #2 [ the] karate cosine=0.3439 distance=0.6561 Students repeat[ the] same karate moves many times to make them perfect.
+  L27-k16 #3 [ the] dominoes cosine=0.3295 distance=0.6705 Players match[ the] dots on the ends of their dominoes to build a chain.
+  L27-k32 #1 [ the] robot cosine=0.3098 distance=0.6902 A playwright first used[ the] word robot in a story about machine workers.
+  L27-k32 #2 [ the] karate cosine=0.2624 distance=0.7376 Students repeat[ the] same karate moves many times to make them perfect.
+  L27-k32 #3 [ the] xylophone cosine=0.2564 distance=0.7436 Alphabet books often use[ the] xylophone for the hard letter X.
+  L27-k64 #1 [ the] robot cosine=0.2768 distance=0.7232 A playwright first used[ the] word robot in a story about machine workers.
+  L27-k64 #2 [ the] dominoes cosine=0.2476 distance=0.7524 Players match[ the] dots on the ends of their dominoes to build a chain.
+  L27-k64 #3 [ the] ambulance cosine=0.2345 distance=0.7655 Children learn to call for an ambulance by dialing[ the] emergency number.
+  L27-k128 #1 [ the] robot cosine=0.2351 distance=0.7649 A playwright first used[ the] word robot in a story about machine workers.
+  L27-k128 #2 [ the] ambulance cosine=0.2190 distance=0.7810 Children learn to call for an ambulance by dialing[ the] emergency number.
+  L27-k128 #3 [ the] karate cosine=0.2146 distance=0.7854 Students repeat[ the] same karate moves many times to make them perfect.
+  L27-k256 #1 [ the] ambulance cosine=0.2174 distance=0.7826 Children learn to call for an ambulance by dialing[ the] emergency number.
+  L27-k256 #2 [ the] robot cosine=0.1932 distance=0.8068 A playwright first used[ the] word robot in a story about machine workers.
+  L27-k256 #3 [ the] xylophone cosine=0.1786 distance=0.8214 Alphabet books often use[ the] xylophone for the hard letter X.
+  L21-k0raw #1 [ the] xylophone cosine=0.7427 distance=0.2573 Alphabet books often use[ the] xylophone for the hard letter X.
+  L21-k0raw #2 [ the] owl cosine=0.7303 distance=0.2697 Campers listen quietly for[ the] hoot of an owl after the fire dies down.
+  L21-k0raw #3 [ the] xylophone cosine=0.7273 distance=0.2727 Alphabet books often use the xylophone for[ the] hard letter X.
+  L21-k0c #1 [ the] xylophone cosine=0.9970 distance=0.0030 Alphabet books often use the xylophone for[ the] hard letter X.
+  L21-k0c #2 [ the] xylophone cosine=0.9969 distance=0.0031 Alphabet books often use[ the] xylophone for the hard letter X.
+  L21-k0c #3 [ the] owl cosine=0.9968 distance=0.0032 Campers listen quietly for the hoot of an owl after[ the] fire dies down.
+  L21-k64 #1 [ writing] archery cosine=0.2117 distance=0.7883 People practiced archery for hunting thousands of years before[ writing] existed.
+  L21-k64 #2 [ the] xylophone cosine=0.2081 distance=0.7919 Alphabet books often use[ the] xylophone for the hard letter X.
+  L21-k64 #3 [ the] owl cosine=0.1880 distance=0.8120 Campers listen quietly for the hoot of an owl after[ the] fire dies down.
+  L21-k256 #1 [ the] owl cosine=0.1659 distance=0.8341 Campers listen quietly for[ the] hoot of an owl after the fire dies down.
+  L21-k256 #2 [ the] xylophone cosine=0.1612 distance=0.8388 Alphabet books often use[ the] xylophone for the hard letter X.
+  L21-k256 #3 [ often] ukulele cosine=0.1530 distance=0.8470 The name ukulele is[ often] said to mean jumping flea in Hawaiian.
+pos 218 token=' real' token_id=1931
+  L27-k0raw #1 [ the] dominoes cosine=0.8504 distance=0.1496 Players match[ the] dots on the ends of their dominoes to build a chain.
+  L27-k0raw #2 [ the] karate cosine=0.8457 distance=0.1543 Students repeat[ the] same karate moves many times to make them perfect.
+  L27-k0raw #3 [ same] karate cosine=0.8456 distance=0.1544 Students repeat the[ same] karate moves many times to make them perfect.
+  L27-k0c #1 [ simple] gorilla cosine=0.2868 distance=0.7132 Scientists have taught a gorilla to use sign language to share[ simple] ideas.
+  L27-k0c #2 [ empty] puzzle cosine=0.2835 distance=0.7165 In the newspaper, a crossword puzzle waits with[ empty] squares to fill.
+  L27-k0c #3 [ possible] chess cosine=0.2736 distance=0.7264 There are more[ possible] chess games than atoms in the known universe.
+  L27-k1 #1 [ simple] gorilla cosine=0.2712 distance=0.7288 Scientists have taught a gorilla to use sign language to share[ simple] ideas.
+  L27-k1 #2 [ empty] puzzle cosine=0.2689 distance=0.7311 In the newspaper, a crossword puzzle waits with[ empty] squares to fill.
+  L27-k1 #3 [ possible] chess cosine=0.2583 distance=0.7417 There are more[ possible] chess games than atoms in the known universe.
+  L27-k2 #1 [ possible] chess cosine=0.2977 distance=0.7023 There are more[ possible] chess games than atoms in the known universe.
+  L27-k2 #2 [ simple] gorilla cosine=0.2877 distance=0.7123 Scientists have taught a gorilla to use sign language to share[ simple] ideas.
+  L27-k2 #3 [ the] dominoes cosine=0.2823 distance=0.7177 Players match[ the] dots on the ends of their dominoes to build a chain.
+  L27-k4 #1 [ simple] gorilla cosine=0.2799 distance=0.7201 Scientists have taught a gorilla to use sign language to share[ simple] ideas.
+  L27-k4 #2 [ possible] chess cosine=0.2788 distance=0.7212 There are more[ possible] chess games than atoms in the known universe.
+  L27-k4 #3 [ the] xylophone cosine=0.2609 distance=0.7391 Alphabet books often use[ the] xylophone for the hard letter X.
+  L27-k8 #1 [ possible] chess cosine=0.2869 distance=0.7131 There are more[ possible] chess games than atoms in the known universe.
+  L27-k8 #2 [ simple] gorilla cosine=0.2835 distance=0.7165 Scientists have taught a gorilla to use sign language to share[ simple] ideas.
+  L27-k8 #3 [ same] karate cosine=0.2755 distance=0.7245 Students repeat the[ same] karate moves many times to make them perfect.
+  L27-k16 #1 [ possible] chess cosine=0.2686 distance=0.7314 There are more[ possible] chess games than atoms in the known universe.
+  L27-k16 #2 [ the] dominoes cosine=0.2633 distance=0.7367 Players match[ the] dots on the ends of their dominoes to build a chain.
+  L27-k16 #3 [ empty] puzzle cosine=0.2555 distance=0.7445 In the newspaper, a crossword puzzle waits with[ empty] squares to fill.
+  L27-k32 #1 [ the] dominoes cosine=0.2273 distance=0.7727 Players match[ the] dots on the ends of their dominoes to build a chain.
+  L27-k32 #2 [ real] submarine cosine=0.2170 distance=0.7830 Museum visitors can climb inside a[ real] submarine and see its narrow bunks.
+  L27-k32 #3 [ empty] puzzle cosine=0.2168 distance=0.7832 In the newspaper, a crossword puzzle waits with[ empty] squares to fill.
+  L27-k64 #1 [ real] submarine cosine=0.2349 distance=0.7651 Museum visitors can climb inside a[ real] submarine and see its narrow bunks.
+  L27-k64 #2 [ the] dominoes cosine=0.2205 distance=0.7795 Players match[ the] dots on the ends of their dominoes to build a chain.
+  L27-k64 #3 [ empty] puzzle cosine=0.2081 distance=0.7919 In the newspaper, a crossword puzzle waits with[ empty] squares to fill.
+  L27-k128 #1 [ real] submarine cosine=0.2297 distance=0.7703 Museum visitors can climb inside a[ real] submarine and see its narrow bunks.
+  L27-k128 #2 [ possible] chess cosine=0.1984 distance=0.8016 There are more[ possible] chess games than atoms in the known universe.
+  L27-k128 #3 [ the] dominoes cosine=0.1969 distance=0.8031 Players match[ the] dots on the ends of their dominoes to build a chain.
+  L27-k256 #1 [ real] submarine cosine=0.2154 distance=0.7846 Museum visitors can climb inside a[ real] submarine and see its narrow bunks.
+  L27-k256 #2 [ possible] chess cosine=0.1838 distance=0.8162 There are more[ possible] chess games than atoms in the known universe.
+  L27-k256 #3 [ carved] canoe cosine=0.1712 distance=0.8288 Long ago, people[ carved] a canoe from a single huge tree trunk.
+  L21-k0raw #1 [ real] submarine cosine=0.6719 distance=0.3281 Museum visitors can climb inside a[ real] submarine and see its narrow bunks.
+  L21-k0raw #2 [ the] flute cosine=0.5538 distance=0.4462 Held sideways,[ the] flute rests against the chin and points to the right.
+  L21-k0raw #3 [ same] zebra cosine=0.5534 distance=0.4466 No two animals share the[ same] stripes, and each zebra has its own pattern.
+  L21-k0c #1 [ real] submarine cosine=0.9959 distance=0.0041 Museum visitors can climb inside a[ real] submarine and see its narrow bunks.
+  L21-k0c #2 [ the] xylophone cosine=0.9951 distance=0.0049 Alphabet books often use the xylophone for[ the] hard letter X.
+  L21-k0c #3 [ the] flute cosine=0.9950 distance=0.0050 A player blows across the hole, not into it, to make[ the] flute sound.
+  L21-k64 #1 [ real] submarine cosine=0.4512 distance=0.5488 Museum visitors can climb inside a[ real] submarine and see its narrow bunks.
+  L21-k64 #2 [ really] pineapple cosine=0.3166 distance=0.6834 A pineapple is[ really] many small fruits joined together into one.
+  L21-k64 #3 [ really] peach cosine=0.3087 distance=0.6913 A smooth nectarine is[ really] a peach without the fuzzy skin.
+  L21-k256 #1 [ real] submarine cosine=0.2924 distance=0.7076 Museum visitors can climb inside a[ real] submarine and see its narrow bunks.
+  L21-k256 #2 [ empty] puzzle cosine=0.1671 distance=0.8329 In the newspaper, a crossword puzzle waits with[ empty] squares to fill.
+  L21-k256 #3 [ pretend] taxi cosine=0.1514 distance=0.8486 In[ pretend] play, one child drives the taxi while friends ride in back.
+pos 219 token=' word' token_id=3409
+  L27-k0raw #1 [ word] giraffe cosine=0.8249 distance=0.1751 Many children first learn the[ word] giraffe from a colorful alphabet book.
+  L27-k0raw #2 [ word] karate cosine=0.8068 distance=0.1932 The[ word] karate means empty hand, since no tools are used.
+  L27-k0raw #3 [ word] ambulance cosine=0.8068 distance=0.1932 The[ word] on the front of an ambulance is printed backward for mirrors.
+  L27-k0c #1 [ words] parrot cosine=0.3516 distance=0.6484 A clever parrot can copy[ words] and sounds it hears around the house.
+  L27-k0c #2 [ word] hippo cosine=0.3456 distance=0.6544 The name hippo comes from an old[ word] meaning river horse.
+  L27-k0c #3 [ word] robot cosine=0.3439 distance=0.6561 A playwright first used the[ word] robot in a story about machine workers.
+  L27-k1 #1 [ words] parrot cosine=0.3445 distance=0.6555 A clever parrot can copy[ words] and sounds it hears around the house.
+  L27-k1 #2 [ word] hippo cosine=0.3379 distance=0.6621 The name hippo comes from an old[ word] meaning river horse.
+  L27-k1 #3 [ word] robot cosine=0.3349 distance=0.6651 A playwright first used the[ word] robot in a story about machine workers.
+  L27-k2 #1 [ word] giraffe cosine=0.4004 distance=0.5996 Many children first learn the[ word] giraffe from a colorful alphabet book.
+  L27-k2 #2 [ word] robot cosine=0.3312 distance=0.6688 A playwright first used the[ word] robot in a story about machine workers.
+  L27-k2 #3 [ word] hippo cosine=0.3217 distance=0.6783 The name hippo comes from an old[ word] meaning river horse.
+  L27-k4 #1 [ word] giraffe cosine=0.4020 distance=0.5980 Many children first learn the[ word] giraffe from a colorful alphabet book.
+  L27-k4 #2 [ word] robot cosine=0.3254 distance=0.6746 A playwright first used the[ word] robot in a story about machine workers.
+  L27-k4 #3 [ word] hippo cosine=0.3247 distance=0.6753 The name hippo comes from an old[ word] meaning river horse.
+  L27-k8 #1 [ word] giraffe cosine=0.4469 distance=0.5531 Many children first learn the[ word] giraffe from a colorful alphabet book.
+  L27-k8 #2 [ word] karate cosine=0.3906 distance=0.6094 The[ word] karate means empty hand, since no tools are used.
+  L27-k8 #3 [ word] ambulance cosine=0.3906 distance=0.6094 The[ word] on the front of an ambulance is printed backward for mirrors.
+  L27-k16 #1 [ word] giraffe cosine=0.4290 distance=0.5710 Many children first learn the[ word] giraffe from a colorful alphabet book.
+  L27-k16 #2 [ word] karate cosine=0.4239 distance=0.5761 The[ word] karate means empty hand, since no tools are used.
+  L27-k16 #3 [ word] ambulance cosine=0.4239 distance=0.5761 The[ word] on the front of an ambulance is printed backward for mirrors.
+  L27-k32 #1 [ word] ambulance cosine=0.4317 distance=0.5683 The[ word] on the front of an ambulance is printed backward for mirrors.
+  L27-k32 #2 [ word] karate cosine=0.4317 distance=0.5683 The[ word] karate means empty hand, since no tools are used.
+  L27-k32 #3 [ word] giraffe cosine=0.4082 distance=0.5918 Many children first learn the[ word] giraffe from a colorful alphabet book.
+  L27-k64 #1 [ word] karate cosine=0.4335 distance=0.5665 The[ word] karate means empty hand, since no tools are used.
+  L27-k64 #2 [ word] ambulance cosine=0.4335 distance=0.5665 The[ word] on the front of an ambulance is printed backward for mirrors.
+  L27-k64 #3 [ word] giraffe cosine=0.4079 distance=0.5921 Many children first learn the[ word] giraffe from a colorful alphabet book.
+  L27-k128 #1 [ word] karate cosine=0.4120 distance=0.5880 The[ word] karate means empty hand, since no tools are used.
+  L27-k128 #2 [ word] ambulance cosine=0.4120 distance=0.5880 The[ word] on the front of an ambulance is printed backward for mirrors.
+  L27-k128 #3 [ word] giraffe cosine=0.4002 distance=0.5998 Many children first learn the[ word] giraffe from a colorful alphabet book.
+  L27-k256 #1 [ word] karate cosine=0.3480 distance=0.6520 The[ word] karate means empty hand, since no tools are used.
+  L27-k256 #2 [ word] ambulance cosine=0.3480 distance=0.6520 The[ word] on the front of an ambulance is printed backward for mirrors.
+  L27-k256 #3 [ word] giraffe cosine=0.3422 distance=0.6578 Many children first learn the[ word] giraffe from a colorful alphabet book.
+  L21-k0raw #1 [ word] giraffe cosine=0.7110 distance=0.2890 Many children first learn the[ word] giraffe from a colorful alphabet book.
+  L21-k0raw #2 [ word] robot cosine=0.7067 distance=0.2933 A playwright first used the[ word] robot in a story about machine workers.
+  L21-k0raw #3 [ word] karate cosine=0.6806 distance=0.3194 The[ word] karate means empty hand, since no tools are used.
+  L21-k0c #1 [ word] robot cosine=0.9964 distance=0.0036 A playwright first used the[ word] robot in a story about machine workers.
+  L21-k0c #2 [ word] giraffe cosine=0.9962 distance=0.0038 Many children first learn the[ word] giraffe from a colorful alphabet book.
+  L21-k0c #3 [ word] karate cosine=0.9956 distance=0.0044 The[ word] karate means empty hand, since no tools are used.
+  L21-k64 #1 [ word] karate cosine=0.4998 distance=0.5002 The[ word] karate means empty hand, since no tools are used.
+  L21-k64 #2 [ word] ambulance cosine=0.4998 distance=0.5002 The[ word] on the front of an ambulance is printed backward for mirrors.
+  L21-k64 #3 [ word] giraffe cosine=0.4438 distance=0.5562 Many children first learn the[ word] giraffe from a colorful alphabet book.
+  L21-k256 #1 [ word] ambulance cosine=0.3051 distance=0.6949 The[ word] on the front of an ambulance is printed backward for mirrors.
+  L21-k256 #2 [ word] karate cosine=0.3051 distance=0.6949 The[ word] karate means empty hand, since no tools are used.
+  L21-k256 #3 [ word] robot cosine=0.2542 distance=0.7458 A playwright first used the[ word] robot in a story about machine workers.
+pos 220 token='.' token_id=13
+  L27-k0raw #1 [.] koala cosine=0.8468 distance=0.1532 Guides ask everyone to whisper so the koala can keep sleeping peacefully[.]
+  L27-k0raw #2 [.] van cosine=0.8458 distance=0.1542 The sliding door of the van opens so everyone can climb in easily[.]
+  L27-k0raw #3 [.] tambourine cosine=0.8440 distance=0.1560 Shaking the tambourine makes the little cymbals jingle all at once[.]
+  L27-k0c #1 [.] kangaroo cosine=0.4487 distance=0.5513 The mother kangaroo carries her baby in a soft pouch on her belly[.]
+  L27-k0c #2 [.] checkers cosine=0.4386 distance=0.5614 A computer program solved checkers completely, so it never loses[.]
+  L27-k0c #3 [.] sofa cosine=0.4299 distance=0.5701 Another name for a sofa is a couch or a settee[.]
+  L27-k1 #1 [.] kangaroo cosine=0.4444 distance=0.5556 The mother kangaroo carries her baby in a soft pouch on her belly[.]
+  L27-k1 #2 [.] checkers cosine=0.4331 distance=0.5669 A computer program solved checkers completely, so it never loses[.]
+  L27-k1 #3 [.] sofa cosine=0.4241 distance=0.5759 Another name for a sofa is a couch or a settee[.]
+  L27-k2 #1 [.] koala cosine=0.4646 distance=0.5354 Guides ask everyone to whisper so the koala can keep sleeping peacefully[.]
+  L27-k2 #2 [.] tambourine cosine=0.4497 distance=0.5503 Shaking the tambourine makes the little cymbals jingle all at once[.]
+  L27-k2 #3 [.] robot cosine=0.4464 distance=0.5536 Pressing buttons on a remote makes the robot walk, turn, and beep[.]
+  L27-k4 #1 [.] monkey cosine=0.1832 distance=0.8168 Friends groom each other, and a monkey will pick bits from a friend's fur[.]
+  L27-k4 #2 [.] koala cosine=0.1828 distance=0.8172 Guides ask everyone to whisper so the koala can keep sleeping peacefully[.]
+  L27-k4 #3 [.] elephant cosine=0.1773 distance=0.8227 People say an elephant never forgets, because it remembers friends for years[.]
+  L27-k8 #1 [.] koala cosine=0.1638 distance=0.8362 Guides ask everyone to whisper so the koala can keep sleeping peacefully[.]
+  L27-k8 #2 [.] tambourine cosine=0.1609 distance=0.8391 Shaking the tambourine makes the little cymbals jingle all at once[.]
+  L27-k8 #3 [ to] koala cosine=0.1532 distance=0.8468 Guides ask everyone[ to] whisper so the koala can keep sleeping peacefully.
+  L27-k16 #1 [.] koala cosine=0.1627 distance=0.8373 Guides ask everyone to whisper so the koala can keep sleeping peacefully[.]
+  L27-k16 #2 [.] tambourine cosine=0.1591 distance=0.8409 Shaking the tambourine makes the little cymbals jingle all at once[.]
+  L27-k16 #3 [.] monkey cosine=0.1455 distance=0.8545 Friends groom each other, and a monkey will pick bits from a friend's fur[.]
+  L27-k32 #1 [.] tambourine cosine=0.1533 distance=0.8467 Shaking the tambourine makes the little cymbals jingle all at once[.]
+  L27-k32 #2 [.] koala cosine=0.1459 distance=0.8541 Guides ask everyone to whisper so the koala can keep sleeping peacefully[.]
+  L27-k32 #3 [.] skiing cosine=0.1370 distance=0.8630 Turning the ski tips together slows you down when skiing on a steep slope[.]
+  L27-k64 #1 [.] koala cosine=0.1492 distance=0.8508 Guides ask everyone to whisper so the koala can keep sleeping peacefully[.]
+  L27-k64 #2 [.] tambourine cosine=0.1454 distance=0.8546 Shaking the tambourine makes the little cymbals jingle all at once[.]
+  L27-k64 #3 [.] camel cosine=0.1342 distance=0.8658 Wide padded feet keep the camel from sinking into the soft sand[.]
+  L27-k128 #1 [.] corn cosine=0.1349 distance=0.8651 Kids string dried corn kernels into necklaces for an autumn craft[.]
+  L27-k128 #2 [.] puzzle cosine=0.1331 distance=0.8669 In the newspaper, a crossword puzzle waits with empty squares to fill[.]
+  L27-k128 #3 [.] robot cosine=0.1314 distance=0.8686 Kids build a simple robot from a kit and program it to dance[.]
+  L27-k256 #1 [.] puzzle cosine=0.1383 distance=0.8617 In the newspaper, a crossword puzzle waits with empty squares to fill[.]
+  L27-k256 #2 [.] robot cosine=0.1373 distance=0.8627 Kids build a simple robot from a kit and program it to dance[.]
+  L27-k256 #3 [.] cucumber cosine=0.1328 distance=0.8672 Tiny bumps cover the dark skin of each cucumber from end to end[.]
+  L21-k0raw #1 [.] koala cosine=0.7480 distance=0.2520 Guides ask everyone to whisper so the koala can keep sleeping peacefully[.]
+  L21-k0raw #2 [.] flamingo cosine=0.7440 distance=0.2560 Young dancers try to balance on one foot just like the flamingo does[.]
+  L21-k0raw #3 [.] doll cosine=0.7432 distance=0.2568 A favorite doll often joins pretend tea parties with stuffed animals[.]
+  L21-k0c #1 [.] basketball cosine=0.9973 distance=0.0027 A basketball is orange and bumpy with thin black lines around it[.]
+  L21-k0c #2 [.] bus cosine=0.9972 distance=0.0028 The driver opens the doors so the bus can let passengers climb aboard[.]
+  L21-k0c #3 [.] owl cosine=0.9972 distance=0.0028 Special neck bones let the owl turn its head almost all the way around[.]
+  L21-k64 #1 [.] seesaw cosine=0.2122 distance=0.7878 Kids sing a rhyme as they bounce up and down on the seesaw together[.]
+  L21-k64 #2 [.] archery cosine=0.1956 distance=0.8044 Campers cheer when a friend's archery arrow lands near the bullseye[.]
+  L21-k64 #3 [.] robot cosine=0.1926 distance=0.8074 Kids build a simple robot from a kit and program it to dance[.]
+  L21-k256 #1 [.] robot cosine=0.1809 distance=0.8191 Kids build a simple robot from a kit and program it to dance[.]
+  L21-k256 #2 [.] corn cosine=0.1685 distance=0.8315 Kids string dried corn kernels into necklaces for an autumn craft[.]
+  L21-k256 #3 [.] seesaw cosine=0.1641 distance=0.8359 Kids sing a rhyme as they bounce up and down on the seesaw together[.]
+

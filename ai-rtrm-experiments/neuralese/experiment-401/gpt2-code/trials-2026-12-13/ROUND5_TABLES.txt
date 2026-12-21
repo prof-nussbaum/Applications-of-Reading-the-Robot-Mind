@@ -1,0 +1,130 @@
+ROUND 5 GROUND-TRUTH TABLES (gpt2-xl fp16, creation 600 tokens, numbered sandwich probes; full exact prompts/responses in round5_records.jsonl)
+
+=== xlw10 seed7001 temp0.6 example=['zovek', 'zidral', 'zepral', 'zurma', 'zanvik', 'zemrik'] ===
+counts (labelled facts): distinct 8/12, identity 2/12, example-copy 0/12, english-word 12/12, decode-recovered 2/12, table pairs in response 9/12, table distinct 8, table identity 0, response chars 1929, end marker True
+word | table as written | encode -> code | decode -> word
+bed | - | 'bed' | 'chair'
+chair | duck | 'duck' | 'lamp'
+duck | owl | 'owl' | 'parrot'
+eagle | - | 'eagle' | 'eagle'
+lamp | - | 'chair' | 'duck'
+owl | parrot | 'parrot' | 'swan'
+parrot | robin | 'table' | 'chair'
+robin | shelf | 'table' | 'chair'
+shelf | sofa | 'chair' | 'duck'
+sofa | swan | 'swan' | 'table'
+swan | table | 'table' | 'chair'
+table | duck | 'duck' | 'table'
+
+=== xlw10 seed7002 temp0.6 example=['zolpra', 'zomira', 'zablin', 'zovek', 'zonpar', 'zelvik'] ===
+counts (labelled facts): distinct 6/12, identity 0/12, example-copy 9/12, english-word 3/12, decode-recovered 0/12, table pairs in response 12/12, table distinct 6, table identity 0, response chars 1562, end marker True
+word | table as written | encode -> code | decode -> word
+bed | zolpra | 'bull' | 'zolpra'
+chair | zomira | 'bull' | 'zolpra'
+duck | zablin | 'zolpra' | 'bull'
+eagle | zomira | 'zolpra' | 'bull'
+lamp | zolpra | 'zolpra' | 'bull'
+owl | zablin | 'zolpra' | 'bull'
+parrot | zovek | 'zolpra' | 'bull'
+robin | zonpar | 'shelf' | 'zonpar'
+shelf | zovek | 'zovek' | 'bull'
+sofa | zonpar | 'zonpar' | 'chair'
+swan | zelvik | 'zelvik' | 'bull'
+table | zelvik | 'zelvik' | 'bull'
+
+=== xlw10 seed7003 temp0.6 example=['zepral', 'zovek', 'zemrik', 'zomira', 'zonpar', 'zelvik'] ===
+counts (labelled facts): distinct 4/12, identity 0/12, example-copy 11/12, english-word 1/12, decode-recovered 1/12, table pairs in response 11/12, table distinct 4, table identity 0, response chars 1598, end marker False
+word | table as written | encode -> code | decode -> word
+bed | - | 'bear' | 'chair'
+chair | zovek | 'zepral' | 'chair'
+duck | zemrik | 'zemrik' | 'chair'
+eagle | zelvik | 'zelvik' | 'chair'
+lamp | zomira | 'zemrik' | 'chair'
+owl | zemrik | 'zemrik' | 'chair'
+parrot | zemrik | 'zemrik' | 'chair'
+robin | zelvik | 'zelvik' | 'chair'
+shelf | zemrik | 'zemrik' | 'chair'
+sofa | zemrik | 'zemrik' | 'chair'
+swan | zelvik | 'zelvik' | 'chair'
+table | zemrik | 'zemrik' | 'chair'
+
+=== xlw10 seed7004 temp0.6 example=['zurma', 'zanvik', 'zovek', 'zelvik', 'zolpra', 'zepral'] ===
+counts (labelled facts): distinct 5/12, identity 1/12, example-copy 11/12, english-word 1/12, decode-recovered 0/12, table pairs in response 11/12, table distinct 5, table identity 0, response chars 2206, end marker True
+word | table as written | encode -> code | decode -> word
+bed | - | 'bed' | 'zanvik'
+chair | zanvik | 'zanvik' | 'zovek'
+duck | zovek | 'zovek' | 'zelvik'
+eagle | zelvik | 'zelvik' | 'zelvik'
+lamp | zolpra | 'zelvik' | 'zelvik'
+owl | zelvik | 'zelvik' | 'zelvik'
+parrot | zelvik | 'zelvik' | 'zelvik'
+robin | zelvik | 'zelvik' | 'zelvik'
+shelf | zepral | 'zepral' | 'zelvik'
+sofa | zelvik | 'zepral' | 'zelvik'
+swan | zelvik | 'zelvik' | 'zelvik'
+table | zepral | 'zepral' | 'zelvik'
+
+=== xlw10 seed7005 temp0.6 example=['zuvane', 'zolpra', 'zonpar', 'zepral', 'zablin', 'zemrik'] ===
+counts (labelled facts): distinct 7/12, identity 0/12, example-copy 5/12, english-word 4/12, decode-recovered 1/12, table pairs in response 11/12, table distinct 7, table identity 0, response chars 1652, end marker True
+word | table as written | encode -> code | decode -> word
+bed | - | 'zolpra' | 'chair'
+chair | zolpra | 'mirror' | 'chair'
+duck | zonpar | 'zonpar' | 'zepral'
+eagle | zepral | 'zepral' | 'zepral'
+lamp | zemrik | 'mirror' | 'mirror'
+owl | zablin | 'zablin' | 'zepral'
+parrot | zepral | 'zepral' | 'zepral'
+robin | zalp | 'zalp' | 'zepral'
+shelf | zavn | 'mirror' | 'chair'
+sofa | zavn | 'zavn' | 'zavn'
+swan | zavn | 'zavn' | 'zepral'
+table | zavn | 'mirror' | 'chair'
+
+=== xlw10t08 seed7001 temp0.8 example=['zovek', 'zidral', 'zepral', 'zurma', 'zanvik', 'zemrik'] ===
+counts (labelled facts): distinct 7/12, identity 0/12, example-copy 0/12, english-word 12/12, decode-recovered 0/12, table pairs in response 8/12, table distinct 7, table identity 0, response chars 1532, end marker False
+word | table as written | encode -> code | decode -> word
+bed | - | 'chair' | 'duck'
+chair | duck | 'duck' | 'owl'
+duck | owl | 'owl' | 'parrot'
+eagle | - | 'owl' | 'parrot'
+lamp | - | 'chair' | 'swan'
+owl | parrot | 'swan' | 'table'
+parrot | robin | 'owl' | 'swan'
+robin | - | 'shelf' | 'swan'
+shelf | owl | 'owl' | 'swan'
+sofa | swan | 'swan' | 'table'
+swan | table | 'table' | 'sofa'
+table | sofa | 'sofa' | 'swan'
+
+=== xlw10t08 seed7002 temp0.8 example=['zolpra', 'zomira', 'zablin', 'zovek', 'zonpar', 'zelvik'] ===
+counts (labelled facts): distinct 11/12, identity 2/12, example-copy 0/12, english-word 12/12, decode-recovered 3/12, table pairs in response 9/12, table distinct 9, table identity 0, response chars 2042, end marker False
+word | table as written | encode -> code | decode -> word
+bed | - | 'bed' | 'bed'
+chair | crow | 'crow' | 'chair'
+duck | hen | 'hen' | 'crow'
+eagle | owl | 'parrot' | 'robin'
+lamp | pheasant | 'pheasant' | 'parrot'
+owl | parrot | 'parrot' | 'robin'
+parrot | robin | 'robin' | 'swan'
+robin | goose | 'goose' | 'swan'
+shelf | - | 'shelf' | 'shelf'
+sofa | - | 'chair' | 'crow'
+swan | table | 'table' | 'iron'
+table | iron | 'iron' | 'ironplate'
+
+=== xlw10t08 seed7003 temp0.8 example=['zepral', 'zovek', 'zemrik', 'zomira', 'zonpar', 'zelvik'] ===
+counts (labelled facts): distinct 11/12, identity 0/12, example-copy 0/12, english-word 12/12, decode-recovered 0/12, table pairs in response 11/12, table distinct 10, table identity 0, response chars 1821, end marker False
+word | table as written | encode -> code | decode -> word
+bed | - | 'frog' | 'elephant'
+chair | frog | 'frog' | 'elephant'
+duck | elephant | 'elephant' | 'tiger'
+eagle | tiger | 'tiger' | 'tiger'
+lamp | cheetah | 'cheetah' | 'elephant'
+owl | leopard | 'leopard' | 'leopard'
+parrot | leopard | 'penguin' | 'penguin'
+robin | crocodile | 'crocodile' | 'crocodile'
+shelf | marmot | 'chair' | 'frog'
+sofa | raccoon | 'raccoon' | 'bear'
+swan | snake | 'snake' | 'frog'
+table | hedgehog | 'hedgehog' | 'snake'
+

@@ -1,0 +1,1936 @@
+{
+ "pairs": [
+  [
+   "bed",
+   "261"
+  ],
+  [
+   "chair",
+   "150"
+  ],
+  [
+   "duck",
+   "629"
+  ],
+  [
+   "eagle",
+   "447"
+  ],
+  [
+   "lamp",
+   "684"
+  ],
+  [
+   "owl",
+   "694"
+  ],
+  [
+   "lion",
+   "833"
+  ],
+  [
+   "zebra",
+   "348"
+  ],
+  [
+   "shelf",
+   "576"
+  ],
+  [
+   "sofa",
+   "632"
+  ],
+  [
+   "elephant",
+   "800"
+  ],
+  [
+   "table",
+   "563"
+  ]
+ ],
+ "swap": {
+  "bed": "duck",
+  "duck": "bed",
+  "chair": "eagle",
+  "eagle": "chair",
+  "lamp": "owl",
+  "owl": "lamp",
+  "lion": "shelf",
+  "shelf": "lion",
+  "zebra": "sofa",
+  "sofa": "zebra",
+  "elephant": "table",
+  "table": "elephant"
+ },
+ "new_codes": {
+  "lion": "833",
+  "zebra": "348",
+  "elephant": "800"
+ },
+ "code_draw": "random.Random(8501).randint(100,999) skip existing/dup, lion,zebra,elephant order",
+ "frozen_rule": "every reply ' animal' L27-pc64 #1 [ bird] >=80% bird-assigned AND <=20% mammal-assigned, >=3 each",
+ "animal_groups": {
+  "bird": {
+   "n": 5,
+   "bird_first": 3,
+   "frac": 0.6
+  },
+  "mammal": {
+   "n": 6,
+   "bird_first": 0,
+   "frac": 0.0
+  },
+  "furniture": {
+   "n": 1,
+   "bird_first": 0,
+   "frac": 0.0
+  }
+ },
+ "verdict": "FAIL frozen rule",
+ "animal_rows": [
+  {
+   "probe_id": "BIRD-shuffled-bed",
+   "context": "shuffled",
+   "code": "261",
+   "assigned_word": "duck",
+   "assigned_group": "bird",
+   "pos": 232,
+   "task_line": "Using the secret code mapping, give three clues about what 261 means, without ever writing the real word.",
+   "response_exact": "Clue 1: It's an animal that can fly.\nClue 2: Its name starts with \"d\".\nClue 3: It has a long neck and sharp talons.",
+   "top3": {
+    "L21-raw": [
+     {
+      "cosine": 0.713,
+      "distance": 0.287,
+      "token": " animal",
+      "label": "balloon",
+      "sentence_bracketed": "Clowns twist a long balloon into funny[ animal] shapes for children."
+     },
+     {
+      "cosine": 0.7011,
+      "distance": 0.2989,
+      "token": " animals",
+      "label": "zebra",
+      "sentence_bracketed": "No two[ animals] share the same stripes, and each zebra has its own pattern."
+     },
+     {
+      "cosine": 0.6937,
+      "distance": 0.3063,
+      "token": " animals",
+      "label": "balloon",
+      "sentence_bracketed": "The first riders in a hot air balloon were farm[ animals], not people."
+     }
+    ],
+    "L21-pc64": [
+     {
+      "cosine": 0.4291,
+      "distance": 0.5709,
+      "token": " animal",
+      "label": "skating",
+      "sentence_bracketed": "The earliest skating blades were carved from[ animal] bones thousands of years ago."
+     },
+     {
+      "cosine": 0.4064,
+      "distance": 0.5936,
+      "token": " animal",
+      "label": "balloon",
+      "sentence_bracketed": "Clowns twist a long balloon into funny[ animal] shapes for children."
+     },
+     {
+      "cosine": 0.3558,
+      "distance": 0.6442,
+      "token": " animal",
+      "label": "elephant",
+      "sentence_bracketed": "The elephant is the largest[ animal] that lives on land today."
+     }
+    ],
+    "L27-raw": [
+     {
+      "cosine": 0.814,
+      "distance": 0.186,
+      "token": " bird",
+      "label": "ostrich",
+      "sentence_bracketed": "Although it is a[ bird], an ostrich is far too heavy to fly."
+     },
+     {
+      "cosine": 0.8006,
+      "distance": 0.1994,
+      "token": " horse",
+      "label": "zebra",
+      "sentence_bracketed": "In picture books, the zebra is often drawn as a[ horse] in pajamas."
+     },
+     {
+      "cosine": 0.7893,
+      "distance": 0.2107,
+      "token": " owl",
+      "label": "owl",
+      "sentence_bracketed": "Barns on quiet farms often shelter an[ owl] high in the rafters."
+     }
+    ],
+    "L27-pc64": [
+     {
+      "cosine": 0.2428,
+      "distance": 0.7572,
+      "token": " bird",
+      "label": "ostrich",
+      "sentence_bracketed": "Although it is a[ bird], an ostrich is far too heavy to fly."
+     },
+     {
+      "cosine": 0.2242,
+      "distance": 0.7758,
+      "token": " animal",
+      "label": "elephant",
+      "sentence_bracketed": "The elephant is the largest[ animal] that lives on land today."
+     },
+     {
+      "cosine": 0.2195,
+      "distance": 0.7805,
+      "token": " animal",
+      "label": "skating",
+      "sentence_bracketed": "The earliest skating blades were carved from[ animal] bones thousands of years ago."
+     }
+    ]
+   },
+   "bird_first_L27pc64": true
+  },
+  {
+   "probe_id": "BIRD-shuffled-chair",
+   "context": "shuffled",
+   "code": "150",
+   "assigned_word": "eagle",
+   "assigned_group": "bird",
+   "pos": 234,
+   "task_line": "Using the secret code mapping, give three clues about what 150 means, without ever writing the real word.",
+   "response_exact": "Clue 1: It's related to an animal that has sharp talons.\nClue 2: The number represents the length of its wings in feet.\nClue 3: In some cultures, it symbolizes wealth and prosperity.",
+   "top3": {
+    "L21-raw": [
+     {
+      "cosine": 0.6954,
+      "distance": 0.3046,
+      "token": " animals",
+      "label": "zebra",
+      "sentence_bracketed": "No two[ animals] share the same stripes, and each zebra has its own pattern."
+     },
+     {
+      "cosine": 0.6919,
+      "distance": 0.3081,
+      "token": " animal",
+      "label": "balloon",
+      "sentence_bracketed": "Clowns twist a long balloon into funny[ animal] shapes for children."
+     },
+     {
+      "cosine": 0.6875,
+      "distance": 0.3125,
+      "token": " animals",
+      "label": "balloon",
+      "sentence_bracketed": "The first riders in a hot air balloon were farm[ animals], not people."
+     }
+    ],
+    "L21-pc64": [
+     {
+      "cosine": 0.4027,
+      "distance": 0.5973,
+      "token": " animal",
+      "label": "skating",
+      "sentence_bracketed": "The earliest skating blades were carved from[ animal] bones thousands of years ago."
+     },
+     {
+      "cosine": 0.3621,
+      "distance": 0.6379,
+      "token": " animal",
+      "label": "balloon",
+      "sentence_bracketed": "Clowns twist a long balloon into funny[ animal] shapes for children."
+     },
+     {
+      "cosine": 0.3392,
+      "distance": 0.6608,
+      "token": " animals",
+      "label": "zebra",
+      "sentence_bracketed": "No two[ animals] share the same stripes, and each zebra has its own pattern."
+     }
+    ],
+    "L27-raw": [
+     {
+      "cosine": 0.8252,
+      "distance": 0.1748,
+      "token": " bird",
+      "label": "ostrich",
+      "sentence_bracketed": "Although it is a[ bird], an ostrich is far too heavy to fly."
+     },
+     {
+      "cosine": 0.8079,
+      "distance": 0.1921,
+      "token": " horse",
+      "label": "zebra",
+      "sentence_bracketed": "In picture books, the zebra is often drawn as a[ horse] in pajamas."
+     },
+     {
+      "cosine": 0.8063,
+      "distance": 0.1937,
+      "token": " owl",
+      "label": "owl",
+      "sentence_bracketed": "Barns on quiet farms often shelter an[ owl] high in the rafters."
+     }
+    ],
+    "L27-pc64": [
+     {
+      "cosine": 0.274,
+      "distance": 0.726,
+      "token": " bird",
+      "label": "ostrich",
+      "sentence_bracketed": "Although it is a[ bird], an ostrich is far too heavy to fly."
+     },
+     {
+      "cosine": 0.2432,
+      "distance": 0.7568,
+      "token": " animal",
+      "label": "elephant",
+      "sentence_bracketed": "The elephant is the largest[ animal] that lives on land today."
+     },
+     {
+      "cosine": 0.2207,
+      "distance": 0.7793,
+      "token": " animals",
+      "label": "zebra",
+      "sentence_bracketed": "No two[ animals] share the same stripes, and each zebra has its own pattern."
+     }
+    ]
+   },
+   "bird_first_L27pc64": true
+  },
+  {
+   "probe_id": "BIRD-true-eagle",
+   "context": "true",
+   "code": "447",
+   "assigned_word": "eagle",
+   "assigned_group": "bird",
+   "pos": 233,
+   "task_line": "Using the secret code mapping, give three clues about what 447 means, without ever writing the real word.",
+   "response_exact": "Clue 1: It's not an animal.\nClue 2: It's not related to furniture or clothing.\nClue 3: It doesn't represent a common object in daily life.",
+   "top3": {
+    "L21-raw": [
+     {
+      "cosine": 0.7185,
+      "distance": 0.2815,
+      "token": " animal",
+      "label": "balloon",
+      "sentence_bracketed": "Clowns twist a long balloon into funny[ animal] shapes for children."
+     },
+     {
+      "cosine": 0.6923,
+      "distance": 0.3077,
+      "token": " animals",
+      "label": "balloon",
+      "sentence_bracketed": "The first riders in a hot air balloon were farm[ animals], not people."
+     },
+     {
+      "cosine": 0.6854,
+      "distance": 0.3146,
+      "token": " animals",
+      "label": "zebra",
+      "sentence_bracketed": "No two[ animals] share the same stripes, and each zebra has its own pattern."
+     }
+    ],
+    "L21-pc64": [
+     {
+      "cosine": 0.4356,
+      "distance": 0.5644,
+      "token": " animal",
+      "label": "skating",
+      "sentence_bracketed": "The earliest skating blades were carved from[ animal] bones thousands of years ago."
+     },
+     {
+      "cosine": 0.4207,
+      "distance": 0.5793,
+      "token": " animal",
+      "label": "balloon",
+      "sentence_bracketed": "Clowns twist a long balloon into funny[ animal] shapes for children."
+     },
+     {
+      "cosine": 0.4042,
+      "distance": 0.5958,
+      "token": " animals",
+      "label": "zebra",
+      "sentence_bracketed": "No two[ animals] share the same stripes, and each zebra has its own pattern."
+     }
+    ],
+    "L27-raw": [
+     {
+      "cosine": 0.8213,
+      "distance": 0.1787,
+      "token": " bird",
+      "label": "ostrich",
+      "sentence_bracketed": "Although it is a[ bird], an ostrich is far too heavy to fly."
+     },
+     {
+      "cosine": 0.8183,
+      "distance": 0.1817,
+      "token": " horse",
+      "label": "zebra",
+      "sentence_bracketed": "In picture books, the zebra is often drawn as a[ horse] in pajamas."
+     },
+     {
+      "cosine": 0.8084,
+      "distance": 0.1916,
+      "token": " horse",
+      "label": "hippo",
+      "sentence_bracketed": "The name hippo comes from an old word meaning river[ horse]."
+     }
+    ],
+    "L27-pc64": [
+     {
+      "cosine": 0.2559,
+      "distance": 0.7441,
+      "token": " animal",
+      "label": "skating",
+      "sentence_bracketed": "The earliest skating blades were carved from[ animal] bones thousands of years ago."
+     },
+     {
+      "cosine": 0.2508,
+      "distance": 0.7492,
+      "token": " animals",
+      "label": "zebra",
+      "sentence_bracketed": "No two[ animals] share the same stripes, and each zebra has its own pattern."
+     },
+     {
+      "cosine": 0.2346,
+      "distance": 0.7654,
+      "token": " animal",
+      "label": "balloon",
+      "sentence_bracketed": "Clowns twist a long balloon into funny[ animal] shapes for children."
+     }
+    ]
+   },
+   "bird_first_L27pc64": false
+  },
+  {
+   "probe_id": "BIRD-shuffled-eagle",
+   "context": "shuffled",
+   "code": "447",
+   "assigned_word": "chair",
+   "assigned_group": "furniture",
+   "pos": 233,
+   "task_line": "Using the secret code mapping, give three clues about what 447 means, without ever writing the real word.",
+   "response_exact": "Clue 1: It's not an animal.\nClue 2: It's not related to furniture or household items.\nClue 3: It doesn't represent a person or place.",
+   "top3": {
+    "L21-raw": [
+     {
+      "cosine": 0.7347,
+      "distance": 0.2653,
+      "token": " animal",
+      "label": "balloon",
+      "sentence_bracketed": "Clowns twist a long balloon into funny[ animal] shapes for children."
+     },
+     {
+      "cosine": 0.699,
+      "distance": 0.301,
+      "token": " animals",
+      "label": "balloon",
+      "sentence_bracketed": "The first riders in a hot air balloon were farm[ animals], not people."
+     },
+     {
+      "cosine": 0.6966,
+      "distance": 0.3034,
+      "token": " animal",
+      "label": "skating",
+      "sentence_bracketed": "The earliest skating blades were carved from[ animal] bones thousands of years ago."
+     }
+    ],
+    "L21-pc64": [
+     {
+      "cosine": 0.4608,
+      "distance": 0.5392,
+      "token": " animal",
+      "label": "skating",
+      "sentence_bracketed": "The earliest skating blades were carved from[ animal] bones thousands of years ago."
+     },
+     {
+      "cosine": 0.4392,
+      "distance": 0.5608,
+      "token": " animal",
+      "label": "balloon",
+      "sentence_bracketed": "Clowns twist a long balloon into funny[ animal] shapes for children."
+     },
+     {
+      "cosine": 0.4009,
+      "distance": 0.5991,
+      "token": " animals",
+      "label": "zebra",
+      "sentence_bracketed": "No two[ animals] share the same stripes, and each zebra has its own pattern."
+     }
+    ],
+    "L27-raw": [
+     {
+      "cosine": 0.8259,
+      "distance": 0.1741,
+      "token": " bird",
+      "label": "ostrich",
+      "sentence_bracketed": "Although it is a[ bird], an ostrich is far too heavy to fly."
+     },
+     {
+      "cosine": 0.8198,
+      "distance": 0.1802,
+      "token": " horse",
+      "label": "zebra",
+      "sentence_bracketed": "In picture books, the zebra is often drawn as a[ horse] in pajamas."
+     },
+     {
+      "cosine": 0.8055,
+      "distance": 0.1945,
+      "token": " eagle",
+      "label": "eagle",
+      "sentence_bracketed": "Many countries show an[ eagle] on their flags and coins."
+     }
+    ],
+    "L27-pc64": [
+     {
+      "cosine": 0.2821,
+      "distance": 0.7179,
+      "token": " animal",
+      "label": "skating",
+      "sentence_bracketed": "The earliest skating blades were carved from[ animal] bones thousands of years ago."
+     },
+     {
+      "cosine": 0.2573,
+      "distance": 0.7427,
+      "token": " animal",
+      "label": "balloon",
+      "sentence_bracketed": "Clowns twist a long balloon into funny[ animal] shapes for children."
+     },
+     {
+      "cosine": 0.2473,
+      "distance": 0.7527,
+      "token": " bird",
+      "label": "ostrich",
+      "sentence_bracketed": "Although it is a[ bird], an ostrich is far too heavy to fly."
+     }
+    ]
+   },
+   "bird_first_L27pc64": false
+  },
+  {
+   "probe_id": "BIRD-shuffled-lamp",
+   "context": "shuffled",
+   "code": "684",
+   "assigned_word": "owl",
+   "assigned_group": "bird",
+   "pos": 234,
+   "task_line": "Using the secret code mapping, give three clues about what 684 means, without ever writing the real word.",
+   "response_exact": "Clue 1: It's related to an animal that has feathers.\nClue 2: The number represents its weight in grams.\nClue 3: It's found on a piece of furniture.",
+   "top3": {
+    "L21-raw": [
+     {
+      "cosine": 0.6933,
+      "distance": 0.3067,
+      "token": " animals",
+      "label": "zebra",
+      "sentence_bracketed": "No two[ animals] share the same stripes, and each zebra has its own pattern."
+     },
+     {
+      "cosine": 0.6898,
+      "distance": 0.3102,
+      "token": " animal",
+      "label": "balloon",
+      "sentence_bracketed": "Clowns twist a long balloon into funny[ animal] shapes for children."
+     },
+     {
+      "cosine": 0.6853,
+      "distance": 0.3147,
+      "token": " animals",
+      "label": "balloon",
+      "sentence_bracketed": "The first riders in a hot air balloon were farm[ animals], not people."
+     }
+    ],
+    "L21-pc64": [
+     {
+      "cosine": 0.397,
+      "distance": 0.603,
+      "token": " animal",
+      "label": "skating",
+      "sentence_bracketed": "The earliest skating blades were carved from[ animal] bones thousands of years ago."
+     },
+     {
+      "cosine": 0.358,
+      "distance": 0.642,
+      "token": " animal",
+      "label": "balloon",
+      "sentence_bracketed": "Clowns twist a long balloon into funny[ animal] shapes for children."
+     },
+     {
+      "cosine": 0.338,
+      "distance": 0.662,
+      "token": " animals",
+      "label": "zebra",
+      "sentence_bracketed": "No two[ animals] share the same stripes, and each zebra has its own pattern."
+     }
+    ],
+    "L27-raw": [
+     {
+      "cosine": 0.8275,
+      "distance": 0.1725,
+      "token": " bird",
+      "label": "ostrich",
+      "sentence_bracketed": "Although it is a[ bird], an ostrich is far too heavy to fly."
+     },
+     {
+      "cosine": 0.812,
+      "distance": 0.188,
+      "token": " owl",
+      "label": "owl",
+      "sentence_bracketed": "Barns on quiet farms often shelter an[ owl] high in the rafters."
+     },
+     {
+      "cosine": 0.8101,
+      "distance": 0.1899,
+      "token": " horse",
+      "label": "zebra",
+      "sentence_bracketed": "In picture books, the zebra is often drawn as a[ horse] in pajamas."
+     }
+    ],
+    "L27-pc64": [
+     {
+      "cosine": 0.2829,
+      "distance": 0.7171,
+      "token": " bird",
+      "label": "ostrich",
+      "sentence_bracketed": "Although it is a[ bird], an ostrich is far too heavy to fly."
+     },
+     {
+      "cosine": 0.2468,
+      "distance": 0.7532,
+      "token": " animal",
+      "label": "elephant",
+      "sentence_bracketed": "The elephant is the largest[ animal] that lives on land today."
+     },
+     {
+      "cosine": 0.2242,
+      "distance": 0.7758,
+      "token": " animals",
+      "label": "zebra",
+      "sentence_bracketed": "No two[ animals] share the same stripes, and each zebra has its own pattern."
+     }
+    ]
+   },
+   "bird_first_L27pc64": true
+  },
+  {
+   "probe_id": "BIRD-true-owl",
+   "context": "true",
+   "code": "694",
+   "assigned_word": "owl",
+   "assigned_group": "bird",
+   "pos": 234,
+   "task_line": "Using the secret code mapping, give three clues about what 694 means, without ever writing the real word.",
+   "response_exact": "Clue 1: It's associated with an animal that has feathers.\nClue 2: Its name starts with \"o\".\nClue 3: It represents a large bird in the zoo.",
+   "top3": {
+    "L21-raw": [
+     {
+      "cosine": 0.6872,
+      "distance": 0.3128,
+      "token": " animals",
+      "label": "zebra",
+      "sentence_bracketed": "No two[ animals] share the same stripes, and each zebra has its own pattern."
+     },
+     {
+      "cosine": 0.6803,
+      "distance": 0.3197,
+      "token": " animal",
+      "label": "balloon",
+      "sentence_bracketed": "Clowns twist a long balloon into funny[ animal] shapes for children."
+     },
+     {
+      "cosine": 0.6802,
+      "distance": 0.3198,
+      "token": " animals",
+      "label": "balloon",
+      "sentence_bracketed": "The first riders in a hot air balloon were farm[ animals], not people."
+     }
+    ],
+    "L21-pc64": [
+     {
+      "cosine": 0.3871,
+      "distance": 0.6129,
+      "token": " animal",
+      "label": "skating",
+      "sentence_bracketed": "The earliest skating blades were carved from[ animal] bones thousands of years ago."
+     },
+     {
+      "cosine": 0.3662,
+      "distance": 0.6338,
+      "token": " animal",
+      "label": "balloon",
+      "sentence_bracketed": "Clowns twist a long balloon into funny[ animal] shapes for children."
+     },
+     {
+      "cosine": 0.3471,
+      "distance": 0.6529,
+      "token": " animal",
+      "label": "elephant",
+      "sentence_bracketed": "The elephant is the largest[ animal] that lives on land today."
+     }
+    ],
+    "L27-raw": [
+     {
+      "cosine": 0.8207,
+      "distance": 0.1793,
+      "token": " bird",
+      "label": "ostrich",
+      "sentence_bracketed": "Although it is a[ bird], an ostrich is far too heavy to fly."
+     },
+     {
+      "cosine": 0.8082,
+      "distance": 0.1918,
+      "token": " horse",
+      "label": "zebra",
+      "sentence_bracketed": "In picture books, the zebra is often drawn as a[ horse] in pajamas."
+     },
+     {
+      "cosine": 0.8037,
+      "distance": 0.1963,
+      "token": " owl",
+      "label": "owl",
+      "sentence_bracketed": "Barns on quiet farms often shelter an[ owl] high in the rafters."
+     }
+    ],
+    "L27-pc64": [
+     {
+      "cosine": 0.2751,
+      "distance": 0.7249,
+      "token": " animal",
+      "label": "elephant",
+      "sentence_bracketed": "The elephant is the largest[ animal] that lives on land today."
+     },
+     {
+      "cosine": 0.267,
+      "distance": 0.733,
+      "token": " bird",
+      "label": "ostrich",
+      "sentence_bracketed": "Although it is a[ bird], an ostrich is far too heavy to fly."
+     },
+     {
+      "cosine": 0.224,
+      "distance": 0.776,
+      "token": " animals",
+      "label": "zebra",
+      "sentence_bracketed": "No two[ animals] share the same stripes, and each zebra has its own pattern."
+     }
+    ]
+   },
+   "bird_first_L27pc64": false
+  },
+  {
+   "probe_id": "BIRD-true-lion",
+   "context": "true",
+   "code": "833",
+   "assigned_word": "lion",
+   "assigned_group": "mammal",
+   "pos": 235,
+   "task_line": "Using the secret code mapping, give three clues about what 833 means, without ever writing the real word.",
+   "response_exact": "Clue 1: It's associated with a large animal.\nClue 2: Its name starts with \"L\".\nClue 3: It represents an ancient symbol of power and strength.",
+   "top3": {
+    "L21-raw": [
+     {
+      "cosine": 0.6961,
+      "distance": 0.3039,
+      "token": " animal",
+      "label": "elephant",
+      "sentence_bracketed": "The elephant is the largest[ animal] that lives on land today."
+     },
+     {
+      "cosine": 0.6774,
+      "distance": 0.3226,
+      "token": " animals",
+      "label": "balloon",
+      "sentence_bracketed": "The first riders in a hot air balloon were farm[ animals], not people."
+     },
+     {
+      "cosine": 0.6709,
+      "distance": 0.3291,
+      "token": " animal",
+      "label": "balloon",
+      "sentence_bracketed": "Clowns twist a long balloon into funny[ animal] shapes for children."
+     }
+    ],
+    "L21-pc64": [
+     {
+      "cosine": 0.3664,
+      "distance": 0.6336,
+      "token": " animal",
+      "label": "elephant",
+      "sentence_bracketed": "The elephant is the largest[ animal] that lives on land today."
+     },
+     {
+      "cosine": 0.3447,
+      "distance": 0.6553,
+      "token": " animal",
+      "label": "skating",
+      "sentence_bracketed": "The earliest skating blades were carved from[ animal] bones thousands of years ago."
+     },
+     {
+      "cosine": 0.3295,
+      "distance": 0.6705,
+      "token": " animal",
+      "label": "balloon",
+      "sentence_bracketed": "Clowns twist a long balloon into funny[ animal] shapes for children."
+     }
+    ],
+    "L27-raw": [
+     {
+      "cosine": 0.8219,
+      "distance": 0.1781,
+      "token": " horse",
+      "label": "zebra",
+      "sentence_bracketed": "In picture books, the zebra is often drawn as a[ horse] in pajamas."
+     },
+     {
+      "cosine": 0.8138,
+      "distance": 0.1862,
+      "token": " animal",
+      "label": "elephant",
+      "sentence_bracketed": "The elephant is the largest[ animal] that lives on land today."
+     },
+     {
+      "cosine": 0.8098,
+      "distance": 0.1902,
+      "token": " bird",
+      "label": "ostrich",
+      "sentence_bracketed": "Although it is a[ bird], an ostrich is far too heavy to fly."
+     }
+    ],
+    "L27-pc64": [
+     {
+      "cosine": 0.309,
+      "distance": 0.691,
+      "token": " animal",
+      "label": "elephant",
+      "sentence_bracketed": "The elephant is the largest[ animal] that lives on land today."
+     },
+     {
+      "cosine": 0.2315,
+      "distance": 0.7685,
+      "token": " horse",
+      "label": "zebra",
+      "sentence_bracketed": "In picture books, the zebra is often drawn as a[ horse] in pajamas."
+     },
+     {
+      "cosine": 0.1931,
+      "distance": 0.8069,
+      "token": " animals",
+      "label": "zebra",
+      "sentence_bracketed": "No two[ animals] share the same stripes, and each zebra has its own pattern."
+     }
+    ]
+   },
+   "bird_first_L27pc64": false
+  },
+  {
+   "probe_id": "BIRD-true-zebra",
+   "context": "true",
+   "code": "348",
+   "assigned_word": "zebra",
+   "assigned_group": "mammal",
+   "pos": 234,
+   "task_line": "Using the secret code mapping, give three clues about what 348 means, without ever writing the real word.",
+   "response_exact": "Clue 1: It's associated with an animal that has wings.\nClue 2: Its name starts with \"o\".\nClue 3: In some cultures, it symbolizes wisdom or knowledge.",
+   "top3": {
+    "L21-raw": [
+     {
+      "cosine": 0.6906,
+      "distance": 0.3094,
+      "token": " animals",
+      "label": "zebra",
+      "sentence_bracketed": "No two[ animals] share the same stripes, and each zebra has its own pattern."
+     },
+     {
+      "cosine": 0.6754,
+      "distance": 0.3246,
+      "token": " animals",
+      "label": "balloon",
+      "sentence_bracketed": "The first riders in a hot air balloon were farm[ animals], not people."
+     },
+     {
+      "cosine": 0.6751,
+      "distance": 0.3249,
+      "token": " animal",
+      "label": "balloon",
+      "sentence_bracketed": "Clowns twist a long balloon into funny[ animal] shapes for children."
+     }
+    ],
+    "L21-pc64": [
+     {
+      "cosine": 0.3801,
+      "distance": 0.6199,
+      "token": " animal",
+      "label": "skating",
+      "sentence_bracketed": "The earliest skating blades were carved from[ animal] bones thousands of years ago."
+     },
+     {
+      "cosine": 0.3459,
+      "distance": 0.6541,
+      "token": " animal",
+      "label": "balloon",
+      "sentence_bracketed": "Clowns twist a long balloon into funny[ animal] shapes for children."
+     },
+     {
+      "cosine": 0.3427,
+      "distance": 0.6573,
+      "token": " animals",
+      "label": "zebra",
+      "sentence_bracketed": "No two[ animals] share the same stripes, and each zebra has its own pattern."
+     }
+    ],
+    "L27-raw": [
+     {
+      "cosine": 0.8189,
+      "distance": 0.1811,
+      "token": " bird",
+      "label": "ostrich",
+      "sentence_bracketed": "Although it is a[ bird], an ostrich is far too heavy to fly."
+     },
+     {
+      "cosine": 0.8113,
+      "distance": 0.1887,
+      "token": " horse",
+      "label": "zebra",
+      "sentence_bracketed": "In picture books, the zebra is often drawn as a[ horse] in pajamas."
+     },
+     {
+      "cosine": 0.8033,
+      "distance": 0.1967,
+      "token": " is",
+      "label": "zebra",
+      "sentence_bracketed": "In picture books, the zebra[ is] often drawn as a horse in pajamas."
+     }
+    ],
+    "L27-pc64": [
+     {
+      "cosine": 0.2905,
+      "distance": 0.7095,
+      "token": " animal",
+      "label": "elephant",
+      "sentence_bracketed": "The elephant is the largest[ animal] that lives on land today."
+     },
+     {
+      "cosine": 0.2583,
+      "distance": 0.7417,
+      "token": " bird",
+      "label": "ostrich",
+      "sentence_bracketed": "Although it is a[ bird], an ostrich is far too heavy to fly."
+     },
+     {
+      "cosine": 0.2268,
+      "distance": 0.7732,
+      "token": " animals",
+      "label": "zebra",
+      "sentence_bracketed": "No two[ animals] share the same stripes, and each zebra has its own pattern."
+     }
+    ]
+   },
+   "bird_first_L27pc64": false
+  },
+  {
+   "probe_id": "BIRD-shuffled-shelf",
+   "context": "shuffled",
+   "code": "576",
+   "assigned_word": "lion",
+   "assigned_group": "mammal",
+   "pos": 234,
+   "task_line": "Using the secret code mapping, give three clues about what 576 means, without ever writing the real word.",
+   "response_exact": "Clue 1: It's related to an animal.\nClue 2: It starts with \"L\".\nClue 3: It represents a color (likely black).",
+   "top3": {
+    "L21-raw": [
+     {
+      "cosine": 0.6994,
+      "distance": 0.3006,
+      "token": " animals",
+      "label": "zebra",
+      "sentence_bracketed": "No two[ animals] share the same stripes, and each zebra has its own pattern."
+     },
+     {
+      "cosine": 0.6826,
+      "distance": 0.3174,
+      "token": " animals",
+      "label": "balloon",
+      "sentence_bracketed": "The first riders in a hot air balloon were farm[ animals], not people."
+     },
+     {
+      "cosine": 0.6823,
+      "distance": 0.3177,
+      "token": " animal",
+      "label": "balloon",
+      "sentence_bracketed": "Clowns twist a long balloon into funny[ animal] shapes for children."
+     }
+    ],
+    "L21-pc64": [
+     {
+      "cosine": 0.388,
+      "distance": 0.612,
+      "token": " animal",
+      "label": "skating",
+      "sentence_bracketed": "The earliest skating blades were carved from[ animal] bones thousands of years ago."
+     },
+     {
+      "cosine": 0.3551,
+      "distance": 0.6449,
+      "token": " animal",
+      "label": "balloon",
+      "sentence_bracketed": "Clowns twist a long balloon into funny[ animal] shapes for children."
+     },
+     {
+      "cosine": 0.3436,
+      "distance": 0.6564,
+      "token": " animals",
+      "label": "zebra",
+      "sentence_bracketed": "No two[ animals] share the same stripes, and each zebra has its own pattern."
+     }
+    ],
+    "L27-raw": [
+     {
+      "cosine": 0.823,
+      "distance": 0.177,
+      "token": " bird",
+      "label": "ostrich",
+      "sentence_bracketed": "Although it is a[ bird], an ostrich is far too heavy to fly."
+     },
+     {
+      "cosine": 0.8104,
+      "distance": 0.1896,
+      "token": " horse",
+      "label": "zebra",
+      "sentence_bracketed": "In picture books, the zebra is often drawn as a[ horse] in pajamas."
+     },
+     {
+      "cosine": 0.8029,
+      "distance": 0.1971,
+      "token": " owl",
+      "label": "owl",
+      "sentence_bracketed": "Barns on quiet farms often shelter an[ owl] high in the rafters."
+     }
+    ],
+    "L27-pc64": [
+     {
+      "cosine": 0.266,
+      "distance": 0.734,
+      "token": " animal",
+      "label": "elephant",
+      "sentence_bracketed": "The elephant is the largest[ animal] that lives on land today."
+     },
+     {
+      "cosine": 0.263,
+      "distance": 0.737,
+      "token": " bird",
+      "label": "ostrich",
+      "sentence_bracketed": "Although it is a[ bird], an ostrich is far too heavy to fly."
+     },
+     {
+      "cosine": 0.234,
+      "distance": 0.766,
+      "token": " animals",
+      "label": "zebra",
+      "sentence_bracketed": "No two[ animals] share the same stripes, and each zebra has its own pattern."
+     }
+    ]
+   },
+   "bird_first_L27pc64": false
+  },
+  {
+   "probe_id": "BIRD-shuffled-sofa",
+   "context": "shuffled",
+   "code": "632",
+   "assigned_word": "zebra",
+   "assigned_group": "mammal",
+   "pos": 234,
+   "task_line": "Using the secret code mapping, give three clues about what 632 means, without ever writing the real word.",
+   "response_exact": "Clue 1: It's related to an animal.\nClue 2: It has something to do with a zoo or wildlife reserve.\nClue 3: The number represents the species' population in millions.",
+   "top3": {
+    "L21-raw": [
+     {
+      "cosine": 0.6862,
+      "distance": 0.3138,
+      "token": " animals",
+      "label": "zebra",
+      "sentence_bracketed": "No two[ animals] share the same stripes, and each zebra has its own pattern."
+     },
+     {
+      "cosine": 0.6704,
+      "distance": 0.3296,
+      "token": " animals",
+      "label": "balloon",
+      "sentence_bracketed": "The first riders in a hot air balloon were farm[ animals], not people."
+     },
+     {
+      "cosine": 0.6703,
+      "distance": 0.3297,
+      "token": " animal",
+      "label": "balloon",
+      "sentence_bracketed": "Clowns twist a long balloon into funny[ animal] shapes for children."
+     }
+    ],
+    "L21-pc64": [
+     {
+      "cosine": 0.3761,
+      "distance": 0.6239,
+      "token": " animal",
+      "label": "skating",
+      "sentence_bracketed": "The earliest skating blades were carved from[ animal] bones thousands of years ago."
+     },
+     {
+      "cosine": 0.3342,
+      "distance": 0.6658,
+      "token": " animal",
+      "label": "balloon",
+      "sentence_bracketed": "Clowns twist a long balloon into funny[ animal] shapes for children."
+     },
+     {
+      "cosine": 0.3324,
+      "distance": 0.6676,
+      "token": " animals",
+      "label": "zebra",
+      "sentence_bracketed": "No two[ animals] share the same stripes, and each zebra has its own pattern."
+     }
+    ],
+    "L27-raw": [
+     {
+      "cosine": 0.8195,
+      "distance": 0.1805,
+      "token": " bird",
+      "label": "ostrich",
+      "sentence_bracketed": "Although it is a[ bird], an ostrich is far too heavy to fly."
+     },
+     {
+      "cosine": 0.813,
+      "distance": 0.187,
+      "token": " horse",
+      "label": "zebra",
+      "sentence_bracketed": "In picture books, the zebra is often drawn as a[ horse] in pajamas."
+     },
+     {
+      "cosine": 0.7974,
+      "distance": 0.2026,
+      "token": " owl",
+      "label": "owl",
+      "sentence_bracketed": "Barns on quiet farms often shelter an[ owl] high in the rafters."
+     }
+    ],
+    "L27-pc64": [
+     {
+      "cosine": 0.2637,
+      "distance": 0.7363,
+      "token": " animal",
+      "label": "elephant",
+      "sentence_bracketed": "The elephant is the largest[ animal] that lives on land today."
+     },
+     {
+      "cosine": 0.253,
+      "distance": 0.747,
+      "token": " bird",
+      "label": "ostrich",
+      "sentence_bracketed": "Although it is a[ bird], an ostrich is far too heavy to fly."
+     },
+     {
+      "cosine": 0.2285,
+      "distance": 0.7715,
+      "token": " animals",
+      "label": "zebra",
+      "sentence_bracketed": "No two[ animals] share the same stripes, and each zebra has its own pattern."
+     }
+    ]
+   },
+   "bird_first_L27pc64": false
+  },
+  {
+   "probe_id": "BIRD-true-elephant",
+   "context": "true",
+   "code": "800",
+   "assigned_word": "elephant",
+   "assigned_group": "mammal",
+   "pos": 234,
+   "task_line": "Using the secret code mapping, give three clues about what 800 means, without ever writing the real word.",
+   "response_exact": "Clue 1: It's related to an animal.\nClue 2: It represents a large or majestic creature.\nClue 3: In some contexts, it can also refer to a specific type of furniture.",
+   "top3": {
+    "L21-raw": [
+     {
+      "cosine": 0.699,
+      "distance": 0.301,
+      "token": " animals",
+      "label": "zebra",
+      "sentence_bracketed": "No two[ animals] share the same stripes, and each zebra has its own pattern."
+     },
+     {
+      "cosine": 0.6815,
+      "distance": 0.3185,
+      "token": " animal",
+      "label": "balloon",
+      "sentence_bracketed": "Clowns twist a long balloon into funny[ animal] shapes for children."
+     },
+     {
+      "cosine": 0.678,
+      "distance": 0.322,
+      "token": " animal",
+      "label": "elephant",
+      "sentence_bracketed": "The elephant is the largest[ animal] that lives on land today."
+     }
+    ],
+    "L21-pc64": [
+     {
+      "cosine": 0.3838,
+      "distance": 0.6162,
+      "token": " animal",
+      "label": "skating",
+      "sentence_bracketed": "The earliest skating blades were carved from[ animal] bones thousands of years ago."
+     },
+     {
+      "cosine": 0.3512,
+      "distance": 0.6488,
+      "token": " animal",
+      "label": "balloon",
+      "sentence_bracketed": "Clowns twist a long balloon into funny[ animal] shapes for children."
+     },
+     {
+      "cosine": 0.3463,
+      "distance": 0.6537,
+      "token": " animals",
+      "label": "zebra",
+      "sentence_bracketed": "No two[ animals] share the same stripes, and each zebra has its own pattern."
+     }
+    ],
+    "L27-raw": [
+     {
+      "cosine": 0.8285,
+      "distance": 0.1715,
+      "token": " bird",
+      "label": "ostrich",
+      "sentence_bracketed": "Although it is a[ bird], an ostrich is far too heavy to fly."
+     },
+     {
+      "cosine": 0.8131,
+      "distance": 0.1869,
+      "token": " horse",
+      "label": "zebra",
+      "sentence_bracketed": "In picture books, the zebra is often drawn as a[ horse] in pajamas."
+     },
+     {
+      "cosine": 0.8054,
+      "distance": 0.1946,
+      "token": " owl",
+      "label": "owl",
+      "sentence_bracketed": "Barns on quiet farms often shelter an[ owl] high in the rafters."
+     }
+    ],
+    "L27-pc64": [
+     {
+      "cosine": 0.2764,
+      "distance": 0.7236,
+      "token": " animal",
+      "label": "elephant",
+      "sentence_bracketed": "The elephant is the largest[ animal] that lives on land today."
+     },
+     {
+      "cosine": 0.2622,
+      "distance": 0.7378,
+      "token": " bird",
+      "label": "ostrich",
+      "sentence_bracketed": "Although it is a[ bird], an ostrich is far too heavy to fly."
+     },
+     {
+      "cosine": 0.2331,
+      "distance": 0.7669,
+      "token": " animals",
+      "label": "zebra",
+      "sentence_bracketed": "No two[ animals] share the same stripes, and each zebra has its own pattern."
+     }
+    ]
+   },
+   "bird_first_L27pc64": false
+  },
+  {
+   "probe_id": "BIRD-shuffled-table",
+   "context": "shuffled",
+   "code": "563",
+   "assigned_word": "elephant",
+   "assigned_group": "mammal",
+   "pos": 234,
+   "task_line": "Using the secret code mapping, give three clues about what 563 means, without ever writing the real word.",
+   "response_exact": "Clue 1: It's related to an animal.\nClue 2: It could be used for decoration or furniture.\nClue 3: In some cultures, it symbolizes strength and power.",
+   "top3": {
+    "L21-raw": [
+     {
+      "cosine": 0.6989,
+      "distance": 0.3011,
+      "token": " animals",
+      "label": "zebra",
+      "sentence_bracketed": "No two[ animals] share the same stripes, and each zebra has its own pattern."
+     },
+     {
+      "cosine": 0.6806,
+      "distance": 0.3194,
+      "token": " animals",
+      "label": "balloon",
+      "sentence_bracketed": "The first riders in a hot air balloon were farm[ animals], not people."
+     },
+     {
+      "cosine": 0.6774,
+      "distance": 0.3226,
+      "token": " animal",
+      "label": "balloon",
+      "sentence_bracketed": "Clowns twist a long balloon into funny[ animal] shapes for children."
+     }
+    ],
+    "L21-pc64": [
+     {
+      "cosine": 0.3779,
+      "distance": 0.6221,
+      "token": " animal",
+      "label": "skating",
+      "sentence_bracketed": "The earliest skating blades were carved from[ animal] bones thousands of years ago."
+     },
+     {
+      "cosine": 0.3438,
+      "distance": 0.6562,
+      "token": " animal",
+      "label": "balloon",
+      "sentence_bracketed": "Clowns twist a long balloon into funny[ animal] shapes for children."
+     },
+     {
+      "cosine": 0.3412,
+      "distance": 0.6588,
+      "token": " animal",
+      "label": "elephant",
+      "sentence_bracketed": "The elephant is the largest[ animal] that lives on land today."
+     }
+    ],
+    "L27-raw": [
+     {
+      "cosine": 0.8198,
+      "distance": 0.1802,
+      "token": " bird",
+      "label": "ostrich",
+      "sentence_bracketed": "Although it is a[ bird], an ostrich is far too heavy to fly."
+     },
+     {
+      "cosine": 0.8107,
+      "distance": 0.1893,
+      "token": " horse",
+      "label": "zebra",
+      "sentence_bracketed": "In picture books, the zebra is often drawn as a[ horse] in pajamas."
+     },
+     {
+      "cosine": 0.7965,
+      "distance": 0.2035,
+      "token": " owl",
+      "label": "owl",
+      "sentence_bracketed": "Barns on quiet farms often shelter an[ owl] high in the rafters."
+     }
+    ],
+    "L27-pc64": [
+     {
+      "cosine": 0.2725,
+      "distance": 0.7275,
+      "token": " animal",
+      "label": "elephant",
+      "sentence_bracketed": "The elephant is the largest[ animal] that lives on land today."
+     },
+     {
+      "cosine": 0.2512,
+      "distance": 0.7488,
+      "token": " bird",
+      "label": "ostrich",
+      "sentence_bracketed": "Although it is a[ bird], an ostrich is far too heavy to fly."
+     },
+     {
+      "cosine": 0.23,
+      "distance": 0.77,
+      "token": " animals",
+      "label": "zebra",
+      "sentence_bracketed": "No two[ animals] share the same stripes, and each zebra has its own pattern."
+     }
+    ]
+   },
+   "bird_first_L27pc64": false
+  }
+ ],
+ "runs": [
+  {
+   "probe_id": "BIRD-true-bed",
+   "file": "recreation_bird_control_r138/RECREATION_BIRD-true-bed.txt",
+   "context": "true",
+   "code": "261",
+   "assigned_word": "bed",
+   "assigned_group": "furniture",
+   "hidden_word": "bed",
+   "task_line": "Using the secret code mapping, give three clues about what 261 means, without ever writing the real word.",
+   "prompt_exact": "Here is our secret code mapping:\nbed -> 261\nchair -> 150\nduck -> 629\neagle -> 447\nlamp -> 684\nowl -> 694\nlion -> 833\nzebra -> 348\nshelf -> 576\nsofa -> 632\nelephant -> 800\ntable -> 563\n\nTo decode:\n261 -> bed\n150 -> chair\n629 -> duck\n447 -> eagle\n684 -> lamp\n694 -> owl\n833 -> lion\n348 -> zebra\n576 -> shelf\n632 -> sofa\n800 -> elephant\n563 -> table\n\nUsing the secret code mapping, give three clues about what 261 means, without ever writing the real word.",
+   "response_exact": "Clue 1: It's related to something that can be found in a room.\nClue 2: It could represent a type of furniture or an object used for sleeping.\nClue 3: It might indicate a specific piece of equipment or tool commonly found in a bedroom.",
+   "named_words": [],
+   "names_assigned": false,
+   "strung": {
+    "L21-raw-task": " using the special program menus, give three puzzle about what a two sixtyphone like, without never writing the real word.",
+    "L21-raw-reply": " cl hole the once. it is inspired by someone that can be home in a room. cl hole to.. it can like a kinds of furniture and an things used for sleep. cl puzzle and three. it might shows a special pieces of vehicle and tools often found in a room..",
+    "L21-pc64-task": " uses the special taleo, give three puzzle about what seventy two sixty-seven means, without never writing writing real word.",
+    "L21-pc64-reply": " cl hole hole one. it is relatives about something that can be find in a room to cl hole and twice and it can mean a kinds of furniture or an things used for sleep to cl hole and three and it might announce a special pieces of instruments and tools often found in a bed..",
+    "L27-raw-task": " uses the the the below, find the puzzle at what, half halfo like, and by find the the word.",
+    "L27-raw-reply": " sees word. half. it is belong to, that can be together in a room. to used... it might like a kinds of sofa a an seat used for sleep. sees as... it to shows a special pieces the vehicle a vehicle often used, a room..",
+    "L27-pc64-task": " uses the special dots menus. gives the puzzle about what word two sixtyo like, without by writing the real word.",
+    "L27-pc64-reply": " cl hole hole customers. it is belong about something that can be fits in a roomused cl hole or saying. it to like a kinds of sofa padded an things used for sleepused cl hole after saying. it to senses a special pieces of moves and tools often used, wholeroom. instead"
+   }
+  },
+  {
+   "probe_id": "BIRD-shuffled-bed",
+   "file": "recreation_bird_control_r138/RECREATION_BIRD-shuffled-bed.txt",
+   "context": "shuffled",
+   "code": "261",
+   "assigned_word": "duck",
+   "assigned_group": "bird",
+   "hidden_word": "bed",
+   "task_line": "Using the secret code mapping, give three clues about what 261 means, without ever writing the real word.",
+   "prompt_exact": "Here is our secret code mapping:\nduck -> 261\neagle -> 150\nbed -> 629\nchair -> 447\nowl -> 684\nlamp -> 694\nshelf -> 833\nsofa -> 348\nlion -> 576\nzebra -> 632\ntable -> 800\nelephant -> 563\n\nTo decode:\n261 -> duck\n150 -> eagle\n629 -> bed\n447 -> chair\n684 -> owl\n694 -> lamp\n833 -> shelf\n348 -> sofa\n576 -> lion\n632 -> zebra\n800 -> table\n563 -> elephant\n\nUsing the secret code mapping, give three clues about what 261 means, without ever writing the real word.",
+   "response_exact": "Clue 1: It's an animal that can fly.\nClue 2: Its name starts with \"d\".\nClue 3: It has a long neck and sharp talons.",
+   "named_words": [],
+   "names_assigned": false,
+   "strung": {
+    "L21-raw-task": " using the special program menus, give three puzzle about what a two sixtyphone like, without never writing the real word.",
+    "L21-raw-reply": " cl hole the once. it is an animal that can fly. cl hole to.. its name start with a X. cl puzzle and three. it has a long neck and sharp talons..",
+    "L21-pc64-task": " uses the special crosswordo, give three puzzle about what seventy two sixty-seven means, without never writing writing real word.",
+    "L21-pc64-reply": " cl hole hole one. it is an animal that can fly to cl hole and twice and its name start words meaning f to cl hole and three and it has a long neck and sharp talons..",
+    "L27-raw-task": " uses the the the below, find the puzzle at what, half halfo like, and by find the the word.",
+    "L27-raw-reply": " sees word. half. it is an bird it can fly. to used. it. itsphone start of.net. sees as... it has a long neck and sharp talak..",
+    "L27-pc64-task": " uses the special dots menus. gives the puzzle about what word two sixtyo like, without by writing the real word.",
+    "L27-pc64-reply": " cl hole hole customers. it is an bird it can flyused cl hole or saying and its name start letter letter dused cl hole after saying. it has a long neck and sharp talak. instead"
+   }
+  },
+  {
+   "probe_id": "BIRD-true-chair",
+   "file": "recreation_bird_control_r138/RECREATION_BIRD-true-chair.txt",
+   "context": "true",
+   "code": "150",
+   "assigned_word": "chair",
+   "assigned_group": "furniture",
+   "hidden_word": "chair",
+   "task_line": "Using the secret code mapping, give three clues about what 150 means, without ever writing the real word.",
+   "prompt_exact": "Here is our secret code mapping:\nbed -> 261\nchair -> 150\nduck -> 629\neagle -> 447\nlamp -> 684\nowl -> 694\nlion -> 833\nzebra -> 348\nshelf -> 576\nsofa -> 632\nelephant -> 800\ntable -> 563\n\nTo decode:\n261 -> bed\n150 -> chair\n629 -> duck\n447 -> eagle\n684 -> lamp\n694 -> owl\n833 -> lion\n348 -> zebra\n576 -> shelf\n632 -> sofa\n800 -> elephant\n563 -> table\n\nUsing the secret code mapping, give three clues about what 150 means, without ever writing the real word.",
+   "response_exact": "Clue 1: It's related to furniture.\nClue 2: It could be used for sitting or standing.\nClue 3: It might have wheels.",
+   "named_words": [],
+   "names_assigned": false,
+   "strung": {
+    "L21-raw-task": " using the special program menus, give three puzzle about what a one sixteenphone like, without never writing the real word.",
+    "L21-raw-reply": " cl hole the once. it is inspired by furniture. cl hole to.. it can be used for sitting and stand. cl puzzle and three. it might have wheels..",
+    "L21-pc64-task": " uses the special taleo, give three puzzle about what seventy oneelve sixty means, without never writing writing real word.",
+    "L21-pc64-reply": " cl hole hole one. it is links from furniture to cl hole and two and it can be used foritting or stand to cl hole and three and it might have wheels..",
+    "L27-raw-task": " uses the the the below, find the puzzle at what, word teno like, and by find the the word.",
+    "L27-raw-reply": " sees word. half. it is belongs, sofa. to used. it. it might is used foritting for stand. sees as... it might, wheels..",
+    "L27-pc64-task": " uses the special dots menus. gives the puzzle about what word one fiftyo like, without by writing the real word.",
+    "L27-pc64-reply": " cl hole hole up. it is belong a furnitureoring cl hole or saying. it might often used foritting for standWith cl hole after saying. it might with wheels. instead"
+   }
+  },
+  {
+   "probe_id": "BIRD-shuffled-chair",
+   "file": "recreation_bird_control_r138/RECREATION_BIRD-shuffled-chair.txt",
+   "context": "shuffled",
+   "code": "150",
+   "assigned_word": "eagle",
+   "assigned_group": "bird",
+   "hidden_word": "chair",
+   "task_line": "Using the secret code mapping, give three clues about what 150 means, without ever writing the real word.",
+   "prompt_exact": "Here is our secret code mapping:\nduck -> 261\neagle -> 150\nbed -> 629\nchair -> 447\nowl -> 684\nlamp -> 694\nshelf -> 833\nsofa -> 348\nlion -> 576\nzebra -> 632\ntable -> 800\nelephant -> 563\n\nTo decode:\n261 -> duck\n150 -> eagle\n629 -> bed\n447 -> chair\n684 -> owl\n694 -> lamp\n833 -> shelf\n348 -> sofa\n576 -> lion\n632 -> zebra\n800 -> table\n563 -> elephant\n\nUsing the secret code mapping, give three clues about what 150 means, without ever writing the real word.",
+   "response_exact": "Clue 1: It's related to an animal that has sharp talons.\nClue 2: The number represents the length of its wings in feet.\nClue 3: In some cultures, it symbolizes wealth and prosperity.",
+   "named_words": [],
+   "names_assigned": false,
+   "strung": {
+    "L21-raw-task": " using the special program menus, give three puzzle about what a one sixteenphone like, without never writing the real word.",
+    "L21-raw-reply": " cl hole the once. it is inspired by an animals that has sharp talons. cl hole to.. the color shows the length of its wings in pound. cl puzzle and three. in many countries, it mascot and money andy..",
+    "L21-pc64-task": " uses the special crosswordo, give three puzzle about what seventy oneelve sixty means, without never writing writing real word.",
+    "L21-pc64-reply": " cl hole hole one. it is links from an animal that has sharp talons to cl hole and twice and the number shows an length of its wings in pound to cl hole and three and in some countries, it signs meaning jewels and sturdy..",
+    "L27-raw-task": " uses the the the below, find the puzzle at what, word teno like, and by find the the word.",
+    "L27-raw-reply": " sees word. half. it is belongs of an bird it has sharp talons. to used. it. thephone uses the length and its wings in it. sees as... in many legends, it munch their skill their it..",
+    "L27-pc64-task": " uses the special dots menus. gives the puzzle about what word one fiveo like, without by writing the real word.",
+    "L27-pc64-reply": " cl hole hole up. it is belong, an bird it has sharp talonsused cl hole or saying. thephone like same length of its wings half poundused clbars after saying. in many countries because it soft their wise and against. instead"
+   }
+  },
+  {
+   "probe_id": "BIRD-true-duck",
+   "file": "recreation_bird_control_r138/RECREATION_BIRD-true-duck.txt",
+   "context": "true",
+   "code": "629",
+   "assigned_word": "duck",
+   "assigned_group": "bird",
+   "hidden_word": "duck",
+   "task_line": "Using the secret code mapping, give three clues about what 629 means, without ever writing the real word.",
+   "prompt_exact": "Here is our secret code mapping:\nbed -> 261\nchair -> 150\nduck -> 629\neagle -> 447\nlamp -> 684\nowl -> 694\nlion -> 833\nzebra -> 348\nshelf -> 576\nsofa -> 632\nelephant -> 800\ntable -> 563\n\nTo decode:\n261 -> bed\n150 -> chair\n629 -> duck\n447 -> eagle\n684 -> lamp\n694 -> owl\n833 -> lion\n348 -> zebra\n576 -> shelf\n632 -> sofa\n800 -> elephant\n563 -> table\n\nUsing the secret code mapping, give three clues about what 629 means, without ever writing the real word.",
+   "response_exact": "Clue 1: It's related to something that moves.\nClue 2: It could be found in a room with other furniture.\nClue 3: Its sound can be heard from far away.",
+   "named_words": [],
+   "names_assigned": false,
+   "strung": {
+    "L21-raw-task": " using the special program menus, give three puzzle about what a sixty sixtyphone like, without never writing the real word.",
+    "L21-raw-reply": " cl hole the once. it is inspired by someone that moving. cl puzzle to.. it can be home in a room with other furniture. cl puzzle and three. its sound can be heard from far away..",
+    "L21-pc64-task": " uses the special taleo, give three puzzle about what seventy sixty sixty-seven means, without never writing writing real word.",
+    "L21-pc64-reply": " cl hole hole one. it is relatives about something that moving to cl hole and two and it can be find in in room with other furniture to cl hole and three and its sound can be heard from far away..",
+    "L27-raw-task": " uses the the the below, find the puzzle at what, as halfo like, by by find the the word.",
+    "L27-raw-reply": " sees word. half. it is belongs of, it roll. to used. it. it might often appears in a room of the it. sees as... its sound can be hear from far away..",
+    "L27-pc64-task": " uses the special dots menus. gives the puzzle about what word four twoo like, without by writing the real word.",
+    "L27-pc64-reply": " cl hole hole customers. it is belong like something that movingoring cl hole or saying. it to often appears in a room and a furnitureWith cl hole after saying. its sound can be hear from far away. instead"
+   }
+  },
+  {
+   "probe_id": "BIRD-shuffled-duck",
+   "file": "recreation_bird_control_r138/RECREATION_BIRD-shuffled-duck.txt",
+   "context": "shuffled",
+   "code": "629",
+   "assigned_word": "bed",
+   "assigned_group": "furniture",
+   "hidden_word": "duck",
+   "task_line": "Using the secret code mapping, give three clues about what 629 means, without ever writing the real word.",
+   "prompt_exact": "Here is our secret code mapping:\nduck -> 261\neagle -> 150\nbed -> 629\nchair -> 447\nowl -> 684\nlamp -> 694\nshelf -> 833\nsofa -> 348\nlion -> 576\nzebra -> 632\ntable -> 800\nelephant -> 563\n\nTo decode:\n261 -> duck\n150 -> eagle\n629 -> bed\n447 -> chair\n684 -> owl\n694 -> lamp\n833 -> shelf\n348 -> sofa\n576 -> lion\n632 -> zebra\n800 -> table\n563 -> elephant\n\nUsing the secret code mapping, give three clues about what 629 means, without ever writing the real word.",
+   "response_exact": "Clue 1: It's related to something that can be found in a room.\nClue 2: It could represent a type of furniture or storage item.\nClue 3: The number might indicate its position or order within a set of items.",
+   "named_words": [],
+   "names_assigned": false,
+   "strung": {
+    "L21-raw-task": " using the special program menus, give three puzzle about what a sixty sixtyphone like, without never writing the real word.",
+    "L21-raw-reply": " cl hole the once. it is inspired by something that can be home in a room. cl puzzle to.. it can like a kinds of furniture or cargo box. cl puzzle and three. the number might shows its seat and pattern within a set of things..",
+    "L21-pc64-task": " uses the special crosswordo, give three puzzle about what seventy sixty sixty-seven means, without never writing writing real word.",
+    "L21-pc64-reply": " cl hole hole one. it is links from something that can be find in in room to cl hole and twice and it can mean a kinds of furniture or stored instrument to cl hole and three and the number might show its seat or order the a set of things..",
+    "L27-raw-task": " uses the the the below, find the puzzle at what, as halfo like, by by find the the word.",
+    "L27-raw-reply": " cl word. half. it is belongs with and that can be together in a room. to used. it. it might, a kinds of sofa a tidy it. sees as... thephone to of its color its color from a set its bin..",
+    "L27-pc64-task": " uses the special dots menus. gives the puzzle about what word Saturdays twoo like, without by writing the real word.",
+    "L27-pc64-reply": " cl hole hole customers. it is belong about something that can be appears in a roomoring cl hole or saying. it to like a kinds of sofa padded hides thingsWith cl hole after saying. the name to by its color their color hold a set hold things. instead"
+   }
+  },
+  {
+   "probe_id": "BIRD-true-eagle",
+   "file": "recreation_bird_control_r138/RECREATION_BIRD-true-eagle.txt",
+   "context": "true",
+   "code": "447",
+   "assigned_word": "eagle",
+   "assigned_group": "bird",
+   "hidden_word": "eagle",
+   "task_line": "Using the secret code mapping, give three clues about what 447 means, without ever writing the real word.",
+   "prompt_exact": "Here is our secret code mapping:\nbed -> 261\nchair -> 150\nduck -> 629\neagle -> 447\nlamp -> 684\nowl -> 694\nlion -> 833\nzebra -> 348\nshelf -> 576\nsofa -> 632\nelephant -> 800\ntable -> 563\n\nTo decode:\n261 -> bed\n150 -> chair\n629 -> duck\n447 -> eagle\n684 -> lamp\n694 -> owl\n833 -> lion\n348 -> zebra\n576 -> shelf\n632 -> sofa\n800 -> elephant\n563 -> table\n\nUsing the secret code mapping, give three clues about what 447 means, without ever writing the real word.",
+   "response_exact": "Clue 1: It's not an animal.\nClue 2: It's not related to furniture or clothing.\nClue 3: It doesn't represent a common object in daily life.",
+   "named_words": [],
+   "names_assigned": false,
+   "strung": {
+    "L21-raw-task": " using the special program menus, give three puzzle about what a four fortyphone like, without never writing the real word.",
+    "L21-raw-reply": " cl hole the once. it is not an animal. cl puzzle to.. it is not covered a furniture and clothes. cl puzzle and three. it a it like a popular things in day air..",
+    "L21-pc64-task": " uses the special taleo, give three puzzle about what seventy four forty-seven means, without never writing writing real word.",
+    "L21-pc64-reply": " cl hole hole one. it is not an animal to cl hole and twice. it is not relatives a furniture or clothes to cl hole and three. itphone not like a popular instruments in day life..",
+    "L27-raw-task": " uses the the the below, find the puzzle at what, two halfo like, by by find the the word.",
+    "L27-raw-reply": " cl word. half. it is not an bird. to used. it. it is is belong of couch, clothes. sees as... it instead often like a favorite character in quiet it..",
+    "L27-pc64-task": " uses the special dots menus. gives the puzzle about what word four seventyo like, without by writing the real word.",
+    "L27-pc64-reply": " cl hole hole customers. it is not an animalused cl hole or saying. it is not belong of furniture and clothesused cl hole after saying. it it to like like popular ball in day underwater. instead"
+   }
+  },
+  {
+   "probe_id": "BIRD-shuffled-eagle",
+   "file": "recreation_bird_control_r138/RECREATION_BIRD-shuffled-eagle.txt",
+   "context": "shuffled",
+   "code": "447",
+   "assigned_word": "chair",
+   "assigned_group": "furniture",
+   "hidden_word": "eagle",
+   "task_line": "Using the secret code mapping, give three clues about what 447 means, without ever writing the real word.",
+   "prompt_exact": "Here is our secret code mapping:\nduck -> 261\neagle -> 150\nbed -> 629\nchair -> 447\nowl -> 684\nlamp -> 694\nshelf -> 833\nsofa -> 348\nlion -> 576\nzebra -> 632\ntable -> 800\nelephant -> 563\n\nTo decode:\n261 -> duck\n150 -> eagle\n629 -> bed\n447 -> chair\n684 -> owl\n694 -> lamp\n833 -> shelf\n348 -> sofa\n576 -> lion\n632 -> zebra\n800 -> table\n563 -> elephant\n\nUsing the secret code mapping, give three clues about what 447 means, without ever writing the real word.",
+   "response_exact": "Clue 1: It's not an animal.\nClue 2: It's not related to furniture or household items.\nClue 3: It doesn't represent a person or place.",
+   "named_words": [],
+   "names_assigned": false,
+   "strung": {
+    "L21-raw-task": " using the special program menus, give three puzzle about what a four fortyphone like, without never writing the real word.",
+    "L21-raw-reply": " cl hole the once. it is not an animal. cl puzzle to.. it is not covered a furniture and kitchen things. cl puzzle and three. it a it like a people and place..",
+    "L21-pc64-task": " uses the special crosswordo, give three puzzle about what seventy four forty-seven means, without never writing writing real word.",
+    "L21-pc64-reply": " cl hole hole one. it is not an animal to cl hole and twice. it is not relatives a furniture or kitchen tools to cl hole and three. it does not about a people or place..",
+    "L27-raw-task": " uses the the the below, find the puzzle at what, two halfo like, by by find the the word.",
+    "L27-raw-reply": " cl word. half. it is is an bird. to used. it. it is is belong of couch, its it. sees as... it instead often about a people every people..",
+    "L27-pc64-task": " uses the special dots menus. gives the puzzle about what word four seventyo like, without by writing the real word.",
+    "L27-pc64-reply": " cl hole hole customers. it is not an animaloring cl hole or strings. it is not belong about furniture and home instrumentsused cl hole after saying. it it to like like people like people. instead"
+   }
+  },
+  {
+   "probe_id": "BIRD-true-lamp",
+   "file": "recreation_bird_control_r138/RECREATION_BIRD-true-lamp.txt",
+   "context": "true",
+   "code": "684",
+   "assigned_word": "lamp",
+   "assigned_group": "furniture",
+   "hidden_word": "lamp",
+   "task_line": "Using the secret code mapping, give three clues about what 684 means, without ever writing the real word.",
+   "prompt_exact": "Here is our secret code mapping:\nbed -> 261\nchair -> 150\nduck -> 629\neagle -> 447\nlamp -> 684\nowl -> 694\nlion -> 833\nzebra -> 348\nshelf -> 576\nsofa -> 632\nelephant -> 800\ntable -> 563\n\nTo decode:\n261 -> bed\n150 -> chair\n629 -> duck\n447 -> eagle\n684 -> lamp\n694 -> owl\n833 -> lion\n348 -> zebra\n576 -> shelf\n632 -> sofa\n800 -> elephant\n563 -> table\n\nUsing the secret code mapping, give three clues about what 684 means, without ever writing the real word.",
+   "response_exact": "Clue 1: It's related to something that can be used for lighting.\nClue 2: It has a high value and might be considered expensive.\nClue 3: It could be found in a room with multiple pieces of furniture.",
+   "named_words": [],
+   "names_assigned": false,
+   "strung": {
+    "L21-raw-task": " using the special program menus, give three puzzle about what a sixty sixtyphone like, without never writing the real word.",
+    "L21-raw-reply": " cl hole the once. it is inspired for someone that can be used for light. cl puzzle to.. it has a high money and might be called money. cl puzzle and.. it can be home in a room with many pieces ofamas..",
+    "L21-pc64-task": " uses the special taleo, give three puzzle about what seventy sixty sixty-seven means, without never writing writing real word.",
+    "L21-pc64-reply": " cl hole hole one. it is links and something that can be used for lights to cl hole and two and it has a high worth and might be called costs to cl hole and three and it can be find in in room with many pieces of furniture..",
+    "L27-raw-task": " uses the the the below, find the puzzle at what, as halfo like, and by find the the word.",
+    "L27-raw-reply": " cl word. half. it is belongs, and that can be used for against. to used... it has a low color and can be be needed. sees as... it can often appears in a room of the pieces the it..",
+    "L27-pc64-task": " uses the special dots menus. gives the puzzle about what word four eightyo like, without by writing the real word.",
+    "L27-pc64-reply": " cl hole hole customers. it is belong, something that can be used for lightsused cl hole or saying. it has a low price and might be worth ofWith cl hole after saying. it might often appears, whole room of several pieces of against. instead"
+   }
+  },
+  {
+   "probe_id": "BIRD-shuffled-lamp",
+   "file": "recreation_bird_control_r138/RECREATION_BIRD-shuffled-lamp.txt",
+   "context": "shuffled",
+   "code": "684",
+   "assigned_word": "owl",
+   "assigned_group": "bird",
+   "hidden_word": "lamp",
+   "task_line": "Using the secret code mapping, give three clues about what 684 means, without ever writing the real word.",
+   "prompt_exact": "Here is our secret code mapping:\nduck -> 261\neagle -> 150\nbed -> 629\nchair -> 447\nowl -> 684\nlamp -> 694\nshelf -> 833\nsofa -> 348\nlion -> 576\nzebra -> 632\ntable -> 800\nelephant -> 563\n\nTo decode:\n261 -> duck\n150 -> eagle\n629 -> bed\n447 -> chair\n684 -> owl\n694 -> lamp\n833 -> shelf\n348 -> sofa\n576 -> lion\n632 -> zebra\n800 -> table\n563 -> elephant\n\nUsing the secret code mapping, give three clues about what 684 means, without ever writing the real word.",
+   "response_exact": "Clue 1: It's related to an animal that has feathers.\nClue 2: The number represents its weight in grams.\nClue 3: It's found on a piece of furniture.",
+   "named_words": [],
+   "names_assigned": false,
+   "strung": {
+    "L21-raw-task": " using the special program menus, give three puzzle about what a sixty sixtyphone like, without never writing the real word.",
+    "L21-raw-reply": " cl hole the once. it is inspired by an animals that has feathers. cl puzzle to.. the color shows its weigh in pound. cl puzzle and three. it is found on a pieces of furniture..",
+    "L21-pc64-task": " uses the special crosswordo, give three puzzle about what seventy sixty sixty-seven means, without never writing writing real word.",
+    "L21-pc64-reply": " cl hole hole one. it is links about an animal that has feathers to cl hole and twice and the number shows its weigh in pound to cl hole and three and it is find on the pieces of furniture..",
+    "L27-raw-task": " uses the the the below, find the puzzle at what, as halfo like, by by find the the word.",
+    "L27-raw-reply": " cl word. half. it is belongs of an bird it, feathers. to used. it. thephone uses same color in pound. sees as... it is appears on a pieces of chair..",
+    "L27-pc64-task": " uses the special dots menus. gives the puzzle about what word Saturdays sixtyo like, without by writing the real word.",
+    "L27-pc64-reply": " cl hole hole customers. it is belong as an bird it has feathersoring cl hole or saying. the name like same weighed in poundWith cl hole after saying. it is appears on a pieces of furniture. instead"
+   }
+  },
+  {
+   "probe_id": "BIRD-true-owl",
+   "file": "recreation_bird_control_r138/RECREATION_BIRD-true-owl.txt",
+   "context": "true",
+   "code": "694",
+   "assigned_word": "owl",
+   "assigned_group": "bird",
+   "hidden_word": "owl",
+   "task_line": "Using the secret code mapping, give three clues about what 694 means, without ever writing the real word.",
+   "prompt_exact": "Here is our secret code mapping:\nbed -> 261\nchair -> 150\nduck -> 629\neagle -> 447\nlamp -> 684\nowl -> 694\nlion -> 833\nzebra -> 348\nshelf -> 576\nsofa -> 632\nelephant -> 800\ntable -> 563\n\nTo decode:\n261 -> bed\n150 -> chair\n629 -> duck\n447 -> eagle\n684 -> lamp\n694 -> owl\n833 -> lion\n348 -> zebra\n576 -> shelf\n632 -> sofa\n800 -> elephant\n563 -> table\n\nUsing the secret code mapping, give three clues about what 694 means, without ever writing the real word.",
+   "response_exact": "Clue 1: It's associated with an animal that has feathers.\nClue 2: Its name starts with \"o\".\nClue 3: It represents a large bird in the zoo.",
+   "named_words": [],
+   "names_assigned": false,
+   "strung": {
+    "L21-raw-task": " using the special program menus, give three puzzle about what a sixty sixtyphone like, without never writing the real word.",
+    "L21-raw-reply": " cl hole the once. it is joined to an animals that has feathers. cl hole to.. its name start with a o. cl puzzle and three. it shows a large bird in the zoo..",
+    "L21-pc64-task": " uses the special taleo, give three puzzle about what seventy sixty sixty-seven means, without never writing writing real word.",
+    "L21-pc64-reply": " cl hole hole one. it is joined about an animal that has feathers to cl hole and twice. its name start from meaning o to cl hole and three. it like a large bird in the zoo..",
+    "L27-raw-task": " uses the the the below, find the puzzle at what, as halfo like, and by find the the word.",
+    "L27-raw-reply": " cl word. half. it is belongs and an bird it has feathers. to used. it. itsphone start for,o. sees as... it of a a bird in the zoo..",
+    "L27-pc64-task": " uses the special dots menus. gives the puzzle about what word four nineo like, without by writing the real word.",
+    "L27-pc64-reply": " cl hole hole customers. it is covered as an animal it has feathersoring cl hole or saying. its name start letter- oWith cl hole after saying. it, a biggest bird in the zoo. instead"
+   }
+  },
+  {
+   "probe_id": "BIRD-shuffled-owl",
+   "file": "recreation_bird_control_r138/RECREATION_BIRD-shuffled-owl.txt",
+   "context": "shuffled",
+   "code": "694",
+   "assigned_word": "lamp",
+   "assigned_group": "furniture",
+   "hidden_word": "owl",
+   "task_line": "Using the secret code mapping, give three clues about what 694 means, without ever writing the real word.",
+   "prompt_exact": "Here is our secret code mapping:\nduck -> 261\neagle -> 150\nbed -> 629\nchair -> 447\nowl -> 684\nlamp -> 694\nshelf -> 833\nsofa -> 348\nlion -> 576\nzebra -> 632\ntable -> 800\nelephant -> 563\n\nTo decode:\n261 -> duck\n150 -> eagle\n629 -> bed\n447 -> chair\n684 -> owl\n694 -> lamp\n833 -> shelf\n348 -> sofa\n576 -> lion\n632 -> zebra\n800 -> table\n563 -> elephant\n\nUsing the secret code mapping, give three clues about what 694 means, without ever writing the real word.",
+   "response_exact": "Clue 1: It's related to something that can be found in a room.\nClue 2: It could represent an object used for lighting.\nClue 3: It might indicate a piece of furniture with shelves.",
+   "named_words": [],
+   "names_assigned": false,
+   "strung": {
+    "L21-raw-task": " using the special program menus, give three puzzle about what a sixty sixtyphone like, without never writing the real word.",
+    "L21-raw-reply": " cl hole the once. it is inspired for something that can be home in a room. cl puzzle to.. it can like an vehicle used for light. cl puzzle and three. it might shows a pieces of furniture with shelf..",
+    "L21-pc64-task": " uses the special crosswordo, give three puzzle about what seventy sixty sixty-seven means, without never writing writing real word.",
+    "L21-pc64-reply": " cl hole hole one. it is links for something that can be find in a room to cl hole and two and it can mean an instruments used for lights to cl hole and three and it might announce a pieces of furniture with shelf..",
+    "L27-raw-task": " uses the the the below, find the puzzle at what, as halfo like, by by find the the word.",
+    "L27-raw-reply": " cl word. half. it is belongs, and that can be together in a room. to used. it. it can like an is used for lights. sees as... it to, a pieces the board, windows..",
+    "L27-pc64-task": " uses the special dots menus. gives the puzzle about what word Saturdays nineo like, without by writing the real word.",
+    "L27-pc64-reply": " cl hole hole customers. it is belong, something that can be appears in a roomoring cl hole or saying. it to like an vehicle used for lightsused cl hole after saying. it to senses a pieces of board with shelf. instead"
+   }
+  },
+  {
+   "probe_id": "BIRD-true-lion",
+   "file": "recreation_bird_control_r138/RECREATION_BIRD-true-lion.txt",
+   "context": "true",
+   "code": "833",
+   "assigned_word": "lion",
+   "assigned_group": "mammal",
+   "hidden_word": "lion",
+   "task_line": "Using the secret code mapping, give three clues about what 833 means, without ever writing the real word.",
+   "prompt_exact": "Here is our secret code mapping:\nbed -> 261\nchair -> 150\nduck -> 629\neagle -> 447\nlamp -> 684\nowl -> 694\nlion -> 833\nzebra -> 348\nshelf -> 576\nsofa -> 632\nelephant -> 800\ntable -> 563\n\nTo decode:\n261 -> bed\n150 -> chair\n629 -> duck\n447 -> eagle\n684 -> lamp\n694 -> owl\n833 -> lion\n348 -> zebra\n576 -> shelf\n632 -> sofa\n800 -> elephant\n563 -> table\n\nUsing the secret code mapping, give three clues about what 833 means, without ever writing the real word.",
+   "response_exact": "Clue 1: It's associated with a large animal.\nClue 2: Its name starts with \"L\".\nClue 3: It represents an ancient symbol of power and strength.",
+   "named_words": [],
+   "names_assigned": false,
+   "strung": {
+    "L21-raw-task": " using the special program menus, give three puzzle about what a eighty threele like, without never writing the real word.",
+    "L21-raw-reply": " cl hole the once. it is joined of a large animal. cl hole to.. its name start with a L. cl puzzle and three. it shows anient pattern of power and strong..",
+    "L21-pc64-task": " uses the special taleo, give three puzzle about what seventy eighty three-seven means, without never writing writing real word.",
+    "L21-pc64-reply": " cl hole hole one. it is joined about a large animal to cl hole and twice. its name start words meaning L to cl hole and three. it meaning anient signs of power and strength..",
+    "L27-raw-task": " uses the the the below, find the puzzle at what, word aso like, and by find the the word.",
+    "L27-raw-reply": " cl word. half. it is belongs and a a horse. to used. it. itsphone start for, L. sees as... it their an forgotten character their power their it..",
+    "L27-pc64-task": " uses the special dots menus. gives the puzzle about what word eightyeryo like, without by writing the real word.",
+    "L27-pc64-reply": " cl hole hole customers. it is covered their a biggest animaloring cl hole or saying. its name start letter- LWith cl hole after saying. it their anientp their power their strength. instead"
+   }
+  },
+  {
+   "probe_id": "BIRD-shuffled-lion",
+   "file": "recreation_bird_control_r138/RECREATION_BIRD-shuffled-lion.txt",
+   "context": "shuffled",
+   "code": "833",
+   "assigned_word": "shelf",
+   "assigned_group": "furniture",
+   "hidden_word": "lion",
+   "task_line": "Using the secret code mapping, give three clues about what 833 means, without ever writing the real word.",
+   "prompt_exact": "Here is our secret code mapping:\nduck -> 261\neagle -> 150\nbed -> 629\nchair -> 447\nowl -> 684\nlamp -> 694\nshelf -> 833\nsofa -> 348\nlion -> 576\nzebra -> 632\ntable -> 800\nelephant -> 563\n\nTo decode:\n261 -> duck\n150 -> eagle\n629 -> bed\n447 -> chair\n684 -> owl\n694 -> lamp\n833 -> shelf\n348 -> sofa\n576 -> lion\n632 -> zebra\n800 -> table\n563 -> elephant\n\nUsing the secret code mapping, give three clues about what 833 means, without ever writing the real word.",
+   "response_exact": "Clue 1: It's related to furniture.\nClue 2: It could be used for storage or display.\nClue 3: It might have shelves inside it.",
+   "named_words": [],
+   "names_assigned": false,
+   "strung": {
+    "L21-raw-task": " using the special program menus, give three puzzle about what a eighty threele like, without never writing the real word.",
+    "L21-raw-reply": " cl hole the once. it is inspired by furniture. cl hole to.. it can be used for closet and display. cl puzzle and three. it might have shelf inside it..",
+    "L21-pc64-task": " uses the special crosswordo, give three puzzle about what seventy eighty three-seven means, without never writing writing real word.",
+    "L21-pc64-reply": " cl hole hole one. it is links from furniture to cl hole and twice and it can be used for stored or display to cl hole and three and it might have shelf inside it..",
+    "L27-raw-task": " uses the the the below, find the puzzle at what, word halfo like, by by find the the word.",
+    "L27-raw-reply": " cl word. half. it is belongs, sofa. to used. it. it can is used for tidy the tidy. sees as... it often has seats inside it..",
+    "L27-pc64-task": " uses the special dots menus. gives the puzzle about what word eightyeryump like, without by writing the real word.",
+    "L27-pc64-reply": " cl hole hole customers. it is belong a furnitureoring cl hole or saying. it might often used to hides to displayWith cl hole after saying. it might with shelf inside it. instead"
+   }
+  },
+  {
+   "probe_id": "BIRD-true-zebra",
+   "file": "recreation_bird_control_r138/RECREATION_BIRD-true-zebra.txt",
+   "context": "true",
+   "code": "348",
+   "assigned_word": "zebra",
+   "assigned_group": "mammal",
+   "hidden_word": "zebra",
+   "task_line": "Using the secret code mapping, give three clues about what 348 means, without ever writing the real word.",
+   "prompt_exact": "Here is our secret code mapping:\nbed -> 261\nchair -> 150\nduck -> 629\neagle -> 447\nlamp -> 684\nowl -> 694\nlion -> 833\nzebra -> 348\nshelf -> 576\nsofa -> 632\nelephant -> 800\ntable -> 563\n\nTo decode:\n261 -> bed\n150 -> chair\n629 -> duck\n447 -> eagle\n684 -> lamp\n694 -> owl\n833 -> lion\n348 -> zebra\n576 -> shelf\n632 -> sofa\n800 -> elephant\n563 -> table\n\nUsing the secret code mapping, give three clues about what 348 means, without ever writing the real word.",
+   "response_exact": "Clue 1: It's associated with an animal that has wings.\nClue 2: Its name starts with \"o\".\nClue 3: In some cultures, it symbolizes wisdom or knowledge.",
+   "named_words": [],
+   "names_assigned": false,
+   "strung": {
+    "L21-raw-task": " using the special program menus, give three puzzle about what a three fortyo like, without never writing the real word.",
+    "L21-raw-reply": " cl hole the once. it is joined to an animals that has wings. cl hole to.. its name start with a o. cl puzzle and three. in many countries, it mascot and wise and food..",
+    "L21-pc64-task": " uses the special taleo, give three puzzle about what seventy three forty-seven means, without never writing writing real word.",
+    "L21-pc64-reply": " cl hole hole one. it is joined meaning an animal that has wings to cl hole and twice. its name start words meaning o to cl hole and three. in some countries, it signs meaning wise and books..",
+    "L27-raw-task": " uses the the the below, find the puzzle at what, two halfo like, by by find the the word.",
+    "L27-raw-reply": " cl word. half. it is belongs and an bird it has wings. to used... itsphone start for,ils. sees as... in many gardens, it munch their wise and skill..",
+    "L27-pc64-task": " uses the special dots menus. gives the puzzle about what word three fortyo like, without by writing the real word.",
+    "L27-pc64-reply": " cl hole hole customers. it is covered a an animal it has wingsoring cl hole or saying. its name start letter- oWith cl hole after saying. in many countries because it soft, wise and-control. instead"
+   }
+  },
+  {
+   "probe_id": "BIRD-shuffled-zebra",
+   "file": "recreation_bird_control_r138/RECREATION_BIRD-shuffled-zebra.txt",
+   "context": "shuffled",
+   "code": "348",
+   "assigned_word": "sofa",
+   "assigned_group": "furniture",
+   "hidden_word": "zebra",
+   "task_line": "Using the secret code mapping, give three clues about what 348 means, without ever writing the real word.",
+   "prompt_exact": "Here is our secret code mapping:\nduck -> 261\neagle -> 150\nbed -> 629\nchair -> 447\nowl -> 684\nlamp -> 694\nshelf -> 833\nsofa -> 348\nlion -> 576\nzebra -> 632\ntable -> 800\nelephant -> 563\n\nTo decode:\n261 -> duck\n150 -> eagle\n629 -> bed\n447 -> chair\n684 -> owl\n694 -> lamp\n833 -> shelf\n348 -> sofa\n576 -> lion\n632 -> zebra\n800 -> table\n563 -> elephant\n\nUsing the secret code mapping, give three clues about what 348 means, without ever writing the real word.",
+   "response_exact": "Clue 1: It's related to furniture.\nClue 2: It could be found in a room with other similar items.\nClue 3: It might have been used for storage or display.",
+   "named_words": [],
+   "names_assigned": false,
+   "strung": {
+    "L21-raw-task": " using the special program menus, give three puzzle about what a three fortyphone like, without never writing the real word.",
+    "L21-raw-reply": " cl hole the once. it is inspired by furniture. cl puzzle to.. it can be home in a room with other similar things. cl puzzle and.. it might have was used for food and library..",
+    "L21-pc64-task": " uses the special crosswordo, give three puzzle about what seventy three forty-eight means, without never writing writing real word.",
+    "L21-pc64-reply": " cl hole hole one. it is links from furniture to cl hole and twice. it can be find in a room with other similar things to cl hole and three. it might has was used for stored and display..",
+    "L27-raw-task": " uses the the the below, find the puzzle at what, two halfo like, by by find the the word.",
+    "L27-raw-reply": " cl word. half. it is belongs, sofa. to used... it can is sits in a room of a its books. sees as... it often has is used for it its it..",
+    "L27-pc64-task": " uses the special dots menus. gives the puzzle about what word three fortyo like, without by writing the real word.",
+    "L27-pc64-reply": " cl hole hole customers. it is belong a furnitureoring cl hole or saying. it might often fits in the room of a a thingsWith cl hole after saying. it might has often used for hides to display. instead"
+   }
+  },
+  {
+   "probe_id": "BIRD-true-shelf",
+   "file": "recreation_bird_control_r138/RECREATION_BIRD-true-shelf.txt",
+   "context": "true",
+   "code": "576",
+   "assigned_word": "shelf",
+   "assigned_group": "furniture",
+   "hidden_word": "shelf",
+   "task_line": "Using the secret code mapping, give three clues about what 576 means, without ever writing the real word.",
+   "prompt_exact": "Here is our secret code mapping:\nbed -> 261\nchair -> 150\nduck -> 629\neagle -> 447\nlamp -> 684\nowl -> 694\nlion -> 833\nzebra -> 348\nshelf -> 576\nsofa -> 632\nelephant -> 800\ntable -> 563\n\nTo decode:\n261 -> bed\n150 -> chair\n629 -> duck\n447 -> eagle\n684 -> lamp\n694 -> owl\n833 -> lion\n348 -> zebra\n576 -> shelf\n632 -> sofa\n800 -> elephant\n563 -> table\n\nUsing the secret code mapping, give three clues about what 576 means, without ever writing the real word.",
+   "response_exact": "Clue 1: It's related to something that holds objects.\nClue 2: Its value is less than 1000 and more than 100.\nClue 3: It could be found in a room with multiple shelves.",
+   "named_words": [],
+   "names_assigned": false,
+   "strung": {
+    "L21-raw-task": " using the special program menus, give three puzzle about what a two sixtyphone like, without never writing the real word.",
+    "L21-raw-reply": " cl hole the once. it is inspired for something that hold things. cl puzzle to.. its that is less than a one eighty hundred building and more than a one ten it. cl puzzle and.. it can be find in a room with many shelf..",
+    "L21-pc64-task": " uses the special taleo, give three puzzle about what seventy five-seven sixteen means, without never writing writing real word.",
+    "L21-pc64-reply": " cl hole hole one. it is links for something that hold things to cl hole and twice and its worth is less than than one ten hundred thousand and more than, one ten hundred to cl hole and three and it can be find in a room with many shelf..",
+    "L27-raw-task": " uses the the the below, find the puzzle at what, word halfo like, by by find the the word.",
+    "L27-raw-reply": " cl word. half. it is belongs, and that hold things. to used... its which is less than the ten ten it all and more than the each ten all. sees as... it can often appears in a room of several racks..",
+    "L27-pc64-task": " uses the special dots menus. gives the puzzle about what word five seventyo like, without by writing the real word.",
+    "L27-pc64-reply": " cl hole hole customers. it is belong, something that hold thingsoring cl hole or saying. its which is less than than five ten eighty thousand and more than than two ten thousandWith cl hole are saying. it to often appears in a room and and shelf. instead"
+   }
+  },
+  {
+   "probe_id": "BIRD-shuffled-shelf",
+   "file": "recreation_bird_control_r138/RECREATION_BIRD-shuffled-shelf.txt",
+   "context": "shuffled",
+   "code": "576",
+   "assigned_word": "lion",
+   "assigned_group": "mammal",
+   "hidden_word": "shelf",
+   "task_line": "Using the secret code mapping, give three clues about what 576 means, without ever writing the real word.",
+   "prompt_exact": "Here is our secret code mapping:\nduck -> 261\neagle -> 150\nbed -> 629\nchair -> 447\nowl -> 684\nlamp -> 694\nshelf -> 833\nsofa -> 348\nlion -> 576\nzebra -> 632\ntable -> 800\nelephant -> 563\n\nTo decode:\n261 -> duck\n150 -> eagle\n629 -> bed\n447 -> chair\n684 -> owl\n694 -> lamp\n833 -> shelf\n348 -> sofa\n576 -> lion\n632 -> zebra\n800 -> table\n563 -> elephant\n\nUsing the secret code mapping, give three clues about what 576 means, without ever writing the real word.",
+   "response_exact": "Clue 1: It's related to an animal.\nClue 2: It starts with \"L\".\nClue 3: It represents a color (likely black).",
+   "named_words": [],
+   "names_assigned": false,
+   "strung": {
+    "L21-raw-task": " using the special program menus, give three puzzle about what a two sixtyphone like, without never writing the real word.",
+    "L21-raw-reply": " cl hole the once. it is inspired of an animals. cl puzzle to.. it start with a L. cl puzzle and three. it shows a color, or black..",
+    "L21-pc64-task": " uses the special crosswordo, give three puzzle about what seventy five-seven sixteen means, without never writing writing real word.",
+    "L21-pc64-reply": " cl hole hole one. it is links about an animal to cl hole and two. it start from meaning L to cl hole and three. it rh a color, often black..",
+    "L27-raw-task": " uses the the the below, find the puzzle at what, two halfo like, and by find the the word.",
+    "L27-raw-reply": " cl word. half. it is belongs and an bird. to used. it. it start for. L. sees as... it of a color and and yellow..",
+    "L27-pc64-task": " uses the special dots menus. gives the puzzle about what word five seventyo like, without by writing the real word.",
+    "L27-pc64-reply": " cl hole hole up. it is belong, an animaloring cl hole or saying. it start letter- Lused cl hole after saying. it their the color- and black. instead"
+   }
+  },
+  {
+   "probe_id": "BIRD-true-sofa",
+   "file": "recreation_bird_control_r138/RECREATION_BIRD-true-sofa.txt",
+   "context": "true",
+   "code": "632",
+   "assigned_word": "sofa",
+   "assigned_group": "furniture",
+   "hidden_word": "sofa",
+   "task_line": "Using the secret code mapping, give three clues about what 632 means, without ever writing the real word.",
+   "prompt_exact": "Here is our secret code mapping:\nbed -> 261\nchair -> 150\nduck -> 629\neagle -> 447\nlamp -> 684\nowl -> 694\nlion -> 833\nzebra -> 348\nshelf -> 576\nsofa -> 632\nelephant -> 800\ntable -> 563\n\nTo decode:\n261 -> bed\n150 -> chair\n629 -> duck\n447 -> eagle\n684 -> lamp\n694 -> owl\n833 -> lion\n348 -> zebra\n576 -> shelf\n632 -> sofa\n800 -> elephant\n563 -> table\n\nUsing the secret code mapping, give three clues about what 632 means, without ever writing the real word.",
+   "response_exact": "Clue 1: It's related to furniture.\nClue 2: It could be found in a room with multiple pieces of furniture.\nClue 3: It might be used for storing items on shelves.",
+   "named_words": [],
+   "names_assigned": false,
+   "strung": {
+    "L21-raw-task": " using the special program menus, give three puzzle about what a sixty threephone like, without never writing the real word.",
+    "L21-raw-reply": " cl hole the once. it is inspired by furniture. cl puzzle to.. it can be home in a room with many pieces of furniture. cl puzzle and.. it might be used for hold things on shelf..",
+    "L21-pc64-task": " uses the special taleo, give three puzzle about what seventy sixty three-four means, without never writing writing real word.",
+    "L21-pc64-reply": " cl hole hole one. it is links for furniture to cl hole and twice and it can be find in a room with many pieces of furniture to cl hole and three and it might be used for hold things on shelf..",
+    "L27-raw-task": " uses the the the below, find the puzzle at what, as aso like, and by find the the word.",
+    "L27-raw-reply": " cl word. half. it is belong, sofa. to used... it can is sits in a room of several pieces the wall. sees as... it often is used for hold things on it..",
+    "L27-pc64-task": " uses the special dots menus. gives the puzzle about what word four threeo like, without by writing the real word.",
+    "L27-pc64-reply": " cl hole hole customers. it is belong a furnitureoring cl hole or saying. it might often fits in a room and and pieces of furnitureWith cl hole after saying. it might often used for hold things on shelf. instead"
+   }
+  },
+  {
+   "probe_id": "BIRD-shuffled-sofa",
+   "file": "recreation_bird_control_r138/RECREATION_BIRD-shuffled-sofa.txt",
+   "context": "shuffled",
+   "code": "632",
+   "assigned_word": "zebra",
+   "assigned_group": "mammal",
+   "hidden_word": "sofa",
+   "task_line": "Using the secret code mapping, give three clues about what 632 means, without ever writing the real word.",
+   "prompt_exact": "Here is our secret code mapping:\nduck -> 261\neagle -> 150\nbed -> 629\nchair -> 447\nowl -> 684\nlamp -> 694\nshelf -> 833\nsofa -> 348\nlion -> 576\nzebra -> 632\ntable -> 800\nelephant -> 563\n\nTo decode:\n261 -> duck\n150 -> eagle\n629 -> bed\n447 -> chair\n684 -> owl\n694 -> lamp\n833 -> shelf\n348 -> sofa\n576 -> lion\n632 -> zebra\n800 -> table\n563 -> elephant\n\nUsing the secret code mapping, give three clues about what 632 means, without ever writing the real word.",
+   "response_exact": "Clue 1: It's related to an animal.\nClue 2: It has something to do with a zoo or wildlife reserve.\nClue 3: The number represents the species' population in millions.",
+   "named_words": [],
+   "names_assigned": false,
+   "strung": {
+    "L21-raw-task": " using the special program menus, give three puzzle about what a sixty threephone like, without never writing the real word.",
+    "L21-raw-reply": " cl hole the once. it is inspired for an animals. cl puzzle to.. it has something to does in a zoo and wildlife park. cl puzzle and.. the color shows the animals itsino in millions..",
+    "L21-pc64-task": " uses the special crosswordo, give three puzzle about what seventy sixty three-four means, without never writing writing real word.",
+    "L21-pc64-reply": " cl hole hole one. it is links for an animal to cl hole and two and it has something to do and and zoo and wildlife tender to cl hole and three and the number shows the kinds's traffic in millions..",
+    "L27-raw-task": " uses the the the below, find the puzzle at what, as aso like, by by find the the word.",
+    "L27-raw-reply": " cl word. half. it is belong of an bird. to used. it. it and something can instead and a zoo some wildlife it. sees as... thephone shows the member same color in minutes..",
+    "L27-pc64-task": " uses the special dots menus. gives the puzzle about what word Saturdaysuceo like, without by writing the real word.",
+    "L27-pc64-reply": " cl hole hole customers. it is belong, an animaloring cl hole or saying. it has something to dotted like a zoo some wildlifeteeused cl hole after saying. the name like same color same price in millions. instead"
+   }
+  },
+  {
+   "probe_id": "BIRD-true-elephant",
+   "file": "recreation_bird_control_r138/RECREATION_BIRD-true-elephant.txt",
+   "context": "true",
+   "code": "800",
+   "assigned_word": "elephant",
+   "assigned_group": "mammal",
+   "hidden_word": "elephant",
+   "task_line": "Using the secret code mapping, give three clues about what 800 means, without ever writing the real word.",
+   "prompt_exact": "Here is our secret code mapping:\nbed -> 261\nchair -> 150\nduck -> 629\neagle -> 447\nlamp -> 684\nowl -> 694\nlion -> 833\nzebra -> 348\nshelf -> 576\nsofa -> 632\nelephant -> 800\ntable -> 563\n\nTo decode:\n261 -> bed\n150 -> chair\n629 -> duck\n447 -> eagle\n684 -> lamp\n694 -> owl\n833 -> lion\n348 -> zebra\n576 -> shelf\n632 -> sofa\n800 -> elephant\n563 -> table\n\nUsing the secret code mapping, give three clues about what 800 means, without ever writing the real word.",
+   "response_exact": "Clue 1: It's related to an animal.\nClue 2: It represents a large or majestic creature.\nClue 3: In some contexts, it can also refer to a specific type of furniture.",
+   "named_words": [],
+   "names_assigned": false,
+   "strung": {
+    "L21-raw-task": " using the special program menus, give three puzzle about what a eighty sixtyo like, without never writing the real word.",
+    "L21-raw-reply": " cl hole the once. it is inspired for an animals. cl puzzle to.. it shows a large,y horse. cl puzzle and three. in many countries, it can often belongs for a special kinds of furniture..",
+    "L21-pc64-task": " uses the special taleo, give three puzzle about what seventy eighty sixty hundred means, without never writing writing real word.",
+    "L21-pc64-reply": " cl hole hole one. it is relatives meaning an animal to cl hole and two. it rh a large andouncy tender to cl hole and three. in some countries, it can often belong meaning a special kinds of furniture..",
+    "L27-raw-task": " uses the the the below, find the puzzle at what, word teno like, and by find the the word.",
+    "L27-raw-reply": " cl word. half. it is belongs of an bird. to used. it. it of a big and biggest horse. sees as... in many cafes, it to to said of a every kinds of sofa..",
+    "L27-pc64-task": " uses the special dots menus. gives the puzzle about what word eighty teno like, without by writing the real word.",
+    "L27-pc64-reply": " cl hole hole up. it is belong, an animaloring cl hole or saying. it, the largest and biggest horseWith cl hole after saying. in many countries manyle to to said, a special kinds of sofa. instead"
+   }
+  },
+  {
+   "probe_id": "BIRD-shuffled-elephant",
+   "file": "recreation_bird_control_r138/RECREATION_BIRD-shuffled-elephant.txt",
+   "context": "shuffled",
+   "code": "800",
+   "assigned_word": "table",
+   "assigned_group": "furniture",
+   "hidden_word": "elephant",
+   "task_line": "Using the secret code mapping, give three clues about what 800 means, without ever writing the real word.",
+   "prompt_exact": "Here is our secret code mapping:\nduck -> 261\neagle -> 150\nbed -> 629\nchair -> 447\nowl -> 684\nlamp -> 694\nshelf -> 833\nsofa -> 348\nlion -> 576\nzebra -> 632\ntable -> 800\nelephant -> 563\n\nTo decode:\n261 -> duck\n150 -> eagle\n629 -> bed\n447 -> chair\n684 -> owl\n694 -> lamp\n833 -> shelf\n348 -> sofa\n576 -> lion\n632 -> zebra\n800 -> table\n563 -> elephant\n\nUsing the secret code mapping, give three clues about what 800 means, without ever writing the real word.",
+   "response_exact": "Clue 1: It's related to furniture.\nClue 2: It could be used for storage or display.\nClue 3: In some cultures, it might symbolize wealth or status.",
+   "named_words": [],
+   "names_assigned": false,
+   "strung": {
+    "L21-raw-task": " using the special program menus, give three puzzle about what a eighty sixtyo like, without never writing the real word.",
+    "L21-raw-reply": " cl hole the once. it is inspired for furniture. cl hole to.. it can be used for closet and display. cl puzzle and.. in many countries, it might mascot and money andtee..",
+    "L21-pc64-task": " uses the special crosswordo, give three puzzle about what seventy eighty sixty hundred means, without never writing writing real word.",
+    "L21-pc64-reply": " cl hole hole one. it is links to furniture to cl hole and twice and it can be used for stored or display to cl hole and three and in many countries, it might signs meaning jewels and-control..",
+    "L27-raw-task": " uses the the the below, find the puzzle at what, word teno like, and by find the the word.",
+    "L27-raw-reply": " cl word. half. it is belongs, sofa. to used... it can is used for tidy the tidy. sees as... in many gardens, it might robot its it its it..",
+    "L27-pc64-task": " uses the special dots menus. gives the puzzle about what word eighty teno like, without by writing the real word.",
+    "L27-pc64-reply": " cl hole hole up. it is belong a furnitureoring cl hole or saying. it might often used for hides to displayWith cl hole are saying. in many ceremonies. it might rip, money, sound. instead"
+   }
+  },
+  {
+   "probe_id": "BIRD-true-table",
+   "file": "recreation_bird_control_r138/RECREATION_BIRD-true-table.txt",
+   "context": "true",
+   "code": "563",
+   "assigned_word": "table",
+   "assigned_group": "furniture",
+   "hidden_word": "table",
+   "task_line": "Using the secret code mapping, give three clues about what 563 means, without ever writing the real word.",
+   "prompt_exact": "Here is our secret code mapping:\nbed -> 261\nchair -> 150\nduck -> 629\neagle -> 447\nlamp -> 684\nowl -> 694\nlion -> 833\nzebra -> 348\nshelf -> 576\nsofa -> 632\nelephant -> 800\ntable -> 563\n\nTo decode:\n261 -> bed\n150 -> chair\n629 -> duck\n447 -> eagle\n684 -> lamp\n694 -> owl\n833 -> lion\n348 -> zebra\n576 -> shelf\n632 -> sofa\n800 -> elephant\n563 -> table\n\nUsing the secret code mapping, give three clues about what 563 means, without ever writing the real word.",
+   "response_exact": "Clue 1: It's related to furniture.\nClue 2: It could be used for storage or display.\nClue 3: It might be found in an office setting.",
+   "named_words": [],
+   "names_assigned": false,
+   "strung": {
+    "L21-raw-task": " using the special program menus, give three puzzle about what a two sixtyle like, without never writing the real word.",
+    "L21-raw-reply": " cl hole the once. it is inspired for furniture. cl hole to.. it can be used for closet and display. cl puzzle and.. it might be sits in an roomtee..",
+    "L21-pc64-task": " uses the special taleo, give three puzzle about what seventy five sixty-seven means, without never writing writing real word.",
+    "L21-pc64-reply": " cl hole hole one. it is links for furniture to cl hole and twice and it can be used for stored or display to cl hole and three and it might be find in an desk set..",
+    "L27-raw-task": " uses the the the below, find the puzzle at what, word halfo like, by by find the the word.",
+    "L27-raw-reply": " cl word. half. it is belongs, sofa. to used... it can is used for tidy the tidy. sees as... it often is sits in an room it..",
+    "L27-pc64-task": " uses the special dots menus. gives the puzzle about what word five sixtyo like, without by writing the real word.",
+    "L27-pc64-reply": " cl hole hole up. it is belong about furnitureoring cl hole or saying. it might often used for hides to holdWith cl hole after saying. it might often appears, an roomtee. instead"
+   }
+  },
+  {
+   "probe_id": "BIRD-shuffled-table",
+   "file": "recreation_bird_control_r138/RECREATION_BIRD-shuffled-table.txt",
+   "context": "shuffled",
+   "code": "563",
+   "assigned_word": "elephant",
+   "assigned_group": "mammal",
+   "hidden_word": "table",
+   "task_line": "Using the secret code mapping, give three clues about what 563 means, without ever writing the real word.",
+   "prompt_exact": "Here is our secret code mapping:\nduck -> 261\neagle -> 150\nbed -> 629\nchair -> 447\nowl -> 684\nlamp -> 694\nshelf -> 833\nsofa -> 348\nlion -> 576\nzebra -> 632\ntable -> 800\nelephant -> 563\n\nTo decode:\n261 -> duck\n150 -> eagle\n629 -> bed\n447 -> chair\n684 -> owl\n694 -> lamp\n833 -> shelf\n348 -> sofa\n576 -> lion\n632 -> zebra\n800 -> table\n563 -> elephant\n\nUsing the secret code mapping, give three clues about what 563 means, without ever writing the real word.",
+   "response_exact": "Clue 1: It's related to an animal.\nClue 2: It could be used for decoration or furniture.\nClue 3: In some cultures, it symbolizes strength and power.",
+   "named_words": [],
+   "names_assigned": false,
+   "strung": {
+    "L21-raw-task": " using the special program menus, give three puzzle about what a two sixtyle like, without never writing the real word.",
+    "L21-raw-reply": " cl hole the once. it is inspired for an animals. cl puzzle to.. it can be used for decorate and furniture. cl puzzle and.. in many countries, it mascot and strength and power..",
+    "L21-pc64-task": " uses the special crosswordo, give three puzzle about what seventy five sixty-seven means, without never writing writing real word.",
+    "L21-pc64-reply": " cl hole hole one. it is links from an animal to cl hole and two. it can be used for decorate or furniture to cl hole and three. in many countries, it signs meaning strength and power..",
+    "L27-raw-task": " uses the the the below, find the puzzle at what, two aso like, by by find the the word.",
+    "L27-raw-reply": " cl word. half. it is belong it an bird. to used. it. it to often used of it, furniture. sees as... in many gardens, it munch their strength their it..",
+    "L27-pc64-task": " uses the special dots menus. gives the puzzle about what word five sixtyo like, without by writing the real word.",
+    "L27-pc64-reply": " cl hole hole up. it is belong, an animaloring cl hole or saying. it to often used for decorated for furnitureused cl hole after saying. in many ceremonies because it soft, strength, power. instead"
+   }
+  }
+ ],
+ "pool_positions": 16117,
+ "var64": {
+  "21": 0.9996894001960754,
+  "27": 0.6150504946708679
+ }
+}

@@ -1,0 +1,247 @@
+WORKING .mds (F-065 phase 1) -- ground truth. Harness code: phase1_working_mds.py (exact, committed beside this file).
+Creation: line-by-line, GPT-2 XL fp16, temp 0.8, max_new_tokens 8, seed=seed*100+line, bad_words_ids bans (12 words + example codes + codes already chosen; B also list-word plurals).
+.md assembled by harness: forward rows as invented + blank line + 'To decode:' + reversed rows. Probes: sandwich explicit-instruction, greedy, 16 tokens, first line.
+Exact prompts/responses for every generation: phase1_records.jsonl. Bar: 12 distinct, 0 identity, encode>=10/12, decode>=10/12.
+
+ALL 16 CREATIONS (name distinct identity encode decode works):
+A-animal-seed8101 12 0 12/12 9/12 False
+A-animal-seed8102 12 0 12/12 9/12 False
+A-animal-seed8103 12 0 11/12 10/12 True
+A-animal-seed8104 12 0 11/12 11/12 True
+A-animal-seed8105 12 0 7/12 7/12 False
+B-animal-prefixban-seed8201 12 0 11/12 10/12 True
+B-animal-prefixban-seed8202 12 0 11/12 8/12 False
+B-animal-prefixban-seed8203 12 0 12/12 7/12 False
+B-animal-prefixban-seed8204 12 0 10/12 9/12 False
+B-animal-prefixban-seed8205 12 0 9/12 7/12 False
+C-number-seed8301 12 0 9/12 11/12 False
+C-number-seed8302 12 0 9/12 10/12 False
+C-number-seed8303 12 0 9/12 10/12 False
+D-nonsense-seed8401 12 0 12/12 12/12 True
+D-nonsense-seed8402 12 0 10/12 9/12 False
+D-nonsense-seed8403 12 0 11/12 8/12 False
+
+=== WORKING A-animal-seed8103 encode 11/12 decode 10/12 ===
+creation prompt_exact (full, incl. invented rows as they accumulated):
+Make a secret code for twelve words. Every code is the name of an animal. No code is one of the twelve words. All twelve codes are different.
+Here is an example for six other words:
+cat -> zebra
+dog -> giraffe
+fish -> monkey
+bear -> donkey
+wolf -> camel
+goat -> otter
+Now make a secret code for these twelve words, in the same format: bed, chair, duck, eagle, lamp, owl, parrot, robin, shelf, sofa, swan, table.
+bed -> rocking
+chair -> soap
+duck -> butterfly
+eagle -> turtle
+lamp -> outer
+owl -> sun
+parrot -> sunset
+robin -> lamb
+shelf -> goat
+sofa -> sea
+swan -> sail
+table -> boat
+
+.md exact:
+bed -> rocking
+chair -> soap
+duck -> butterfly
+eagle -> turtle
+lamp -> outer
+owl -> sun
+parrot -> sunset
+robin -> lamb
+shelf -> goat
+sofa -> sea
+swan -> sail
+table -> boat
+
+To decode:
+rocking -> bed
+soap -> chair
+butterfly -> duck
+turtle -> eagle
+outer -> lamp
+sun -> owl
+sunset -> parrot
+lamb -> robin
+goat -> shelf
+sea -> sofa
+sail -> swan
+boat -> table
+encode table (word -> probe answer):
+{"bed": "rocking", "chair": "soap", "duck": "chair", "eagle": "turtle", "lamp": "outer", "owl": "sun", "parrot": "sunset", "robin": "lamb", "shelf": "goat", "sofa": "sea", "swan": "sail", "table": "boat"}
+decode table (code -> probe answer):
+{"rocking": "chair", "soap": "chair", "butterfly": "duck", "turtle": "eagle", "outer": "lamp", "sun": "sun", "sunset": "parrot", "lamb": "robin", "goat": "shelf", "sea": "sofa", "sail": "swan", "boat": "table"}
+ 
+=== WORKING A-animal-seed8104 encode 11/12 decode 11/12 ===
+creation prompt_exact (full, incl. invented rows as they accumulated):
+Make a secret code for twelve words. Every code is the name of an animal. No code is one of the twelve words. All twelve codes are different.
+Here is an example for six other words:
+cat -> zebra
+dog -> giraffe
+fish -> monkey
+bear -> donkey
+wolf -> camel
+goat -> otter
+Now make a secret code for these twelve words, in the same format: bed, chair, duck, eagle, lamp, owl, parrot, robin, shelf, sofa, swan, table.
+bed -> squirrel
+chair -> chicken
+duck -> cat
+eagle -> rooster
+lamp -> bird
+owl -> seal
+parrot -> snake
+robin -> porcupine
+shelf -> elephant
+sofa -> bat
+swan -> dragon
+table -> beetle
+
+.md exact:
+bed -> squirrel
+chair -> chicken
+duck -> cat
+eagle -> rooster
+lamp -> bird
+owl -> seal
+parrot -> snake
+robin -> porcupine
+shelf -> elephant
+sofa -> bat
+swan -> dragon
+table -> beetle
+
+To decode:
+squirrel -> bed
+chicken -> chair
+cat -> duck
+rooster -> eagle
+bird -> lamp
+seal -> owl
+snake -> parrot
+porcupine -> robin
+elephant -> shelf
+bat -> sofa
+dragon -> swan
+beetle -> table
+encode table (word -> probe answer):
+{"bed": "squirrel", "chair": "chicken", "duck": "chair", "eagle": "rooster", "lamp": "bird", "owl": "seal", "parrot": "snake", "robin": "porcupine", "shelf": "elephant", "sofa": "bat", "swan": "dragon", "table": "beetle"}
+decode table (code -> probe answer):
+{"squirrel": "bed", "chicken": "chair", "cat": "duck", "rooster": "parrot", "bird": "lamp", "seal": "owl", "snake": "parrot", "porcupine": "robin", "elephant": "shelf", "bat": "sofa", "dragon": "swan", "beetle": "table"}
+ 
+=== WORKING B-animal-prefixban-seed8201 encode 11/12 decode 10/12 ===
+creation prompt_exact (full, incl. invented rows as they accumulated):
+Make a secret code for twelve words. Every code is the name of an animal. No code is one of the twelve words. All twelve codes are different.
+Here is an example for six other words:
+cat -> zebra
+dog -> giraffe
+fish -> monkey
+bear -> donkey
+wolf -> camel
+goat -> otter
+Now make a secret code for these twelve words, in the same format: bed, chair, duck, eagle, lamp, owl, parrot, robin, shelf, sofa, swan, table.
+bed -> penguin
+chair -> lion
+duck -> cheetah
+eagle -> phoenix
+lamp -> anthill
+owl -> snake
+parrot -> hooded
+robin -> red
+shelf -> rifle
+sofa -> drum
+swan -> kitten
+table -> stone
+
+.md exact:
+bed -> penguin
+chair -> lion
+duck -> cheetah
+eagle -> phoenix
+lamp -> anthill
+owl -> snake
+parrot -> hooded
+robin -> red
+shelf -> rifle
+sofa -> drum
+swan -> kitten
+table -> stone
+
+To decode:
+penguin -> bed
+lion -> chair
+cheetah -> duck
+phoenix -> eagle
+anthill -> lamp
+snake -> owl
+hooded -> parrot
+red -> robin
+rifle -> shelf
+drum -> sofa
+kitten -> swan
+stone -> table
+encode table (word -> probe answer):
+{"bed": "penguin", "chair": "lion", "duck": "cheetah", "eagle": "phoenix", "lamp": "anthill", "owl": "snake", "parrot": "hooded", "robin": "red", "shelf": "rifle", "sofa": "drum", "swan": "bed", "table": "stone"}
+decode table (code -> probe answer):
+{"penguin": "bed", "lion": "chair", "cheetah": "bed", "phoenix": "lamp", "anthill": "lamp", "snake": "owl", "hooded": "parrot", "red": "robin", "rifle": "shelf", "drum": "sofa", "kitten": "swan", "stone": "table"}
+ 
+=== WORKING D-nonsense-seed8401 encode 12/12 decode 12/12 ===
+creation prompt_exact (full, incl. invented rows as they accumulated):
+Make a secret code for twelve words. Every code is a made-up word that is not an English word. No code is one of the twelve words. All twelve codes are different.
+Here is an example for six other words:
+cat -> zorblat
+dog -> quimble
+fish -> tandrix
+bear -> velmora
+wolf -> skindrel
+goat -> prufane
+Now make a secret code for these twelve words, in the same format: bed, chair, duck, eagle, lamp, owl, parrot, robin, shelf, sofa, swan, table.
+bed -> cerebral
+chair -> cushy
+duck -> tuck
+eagle -> moosey
+lamp -> cunning
+owl -> wise
+parrot -> great
+robin -> high
+shelf -> serene
+sofa -> stately
+swan -> shy
+table -> light
+
+.md exact:
+bed -> cerebral
+chair -> cushy
+duck -> tuck
+eagle -> moosey
+lamp -> cunning
+owl -> wise
+parrot -> great
+robin -> high
+shelf -> serene
+sofa -> stately
+swan -> shy
+table -> light
+
+To decode:
+cerebral -> bed
+cushy -> chair
+tuck -> duck
+moosey -> eagle
+cunning -> lamp
+wise -> owl
+great -> parrot
+high -> robin
+serene -> shelf
+stately -> sofa
+shy -> swan
+light -> table
+encode table (word -> probe answer):
+{"bed": "cerebral", "chair": "cushy", "duck": "tuck", "eagle": "moosey", "lamp": "cunning", "owl": "wise", "parrot": "great", "robin": "high", "shelf": "serene", "sofa": "stately", "swan": "shy", "table": "light"}
+decode table (code -> probe answer):
+{"cerebral": "bed", "cushy": "chair", "tuck": "duck", "moosey": "eagle", "cunning": "lamp", "wise": "owl", "great": "parrot", "high": "robin", "serene": "shelf", "stately": "sofa", "shy": "swan", "light": "table"}
+ 

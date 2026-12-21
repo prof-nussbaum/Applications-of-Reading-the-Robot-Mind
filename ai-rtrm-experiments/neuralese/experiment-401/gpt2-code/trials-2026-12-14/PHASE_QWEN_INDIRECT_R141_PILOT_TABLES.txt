@@ -1,0 +1,461 @@
+INDIRECT R-141 pilot calibration {'L3-raw': {'hits': 14, 'n': 14, 'blind': False}, 'L3-pc64': {'hits': 14, 'n': 14, 'blind': False}, 'L6-raw': {'hits': 14, 'n': 14, 'blind': False}, 'L6-pc64': {'hits': 14, 'n': 14, 'blind': False}, 'L9-raw': {'hits': 14, 'n': 14, 'blind': False}, 'L9-pc64': {'hits': 14, 'n': 14, 'blind': False}, 'L12-raw': {'hits': 14, 'n': 14, 'blind': False}, 'L12-pc64': {'hits': 14, 'n': 14, 'blind': False}, 'L15-raw': {'hits': 14, 'n': 14, 'blind': False}, 'L15-pc64': {'hits': 14, 'n': 14, 'blind': False}, 'L18-raw': {'hits': 14, 'n': 14, 'blind': False}, 'L18-pc64': {'hits': 14, 'n': 14, 'blind': False}, 'L21-raw': {'hits': 14, 'n': 14, 'blind': False}, 'L21-pc64': {'hits': 14, 'n': 14, 'blind': False}, 'L24-raw': {'hits': 13, 'n': 14, 'blind': False}, 'L24-pc64': {'hits': 14, 'n': 14, 'blind': False}, 'L27-raw': {'hits': 6, 'n': 14, 'blind': True}, 'L27-pc64': {'hits': 11, 'n': 14, 'blind': False}}
+pairs [('owl', 'tesu'), ('eagle', 'meze'), ('duck', 'lote'), ('swan', 'vezi'), ('lion', 'fapo'), ('zebra', 'fezo'), ('elephant', 'sivi'), ('giraffe', 'cuce'), ('bed', 'golo'), ('chair', 'lemi'), ('lamp', 'fenu'), ('table', 'dudo')] partner {'owl': 'lion', 'lion': 'owl', 'eagle': 'zebra', 'zebra': 'eagle', 'duck': 'bed', 'bed': 'duck', 'swan': 'chair', 'chair': 'swan', 'elephant': 'lamp', 'lamp': 'elephant', 'giraffe': 'table', 'table': 'giraffe'}
+header 'Here is our secret code mapping. Never write the word that a code stands for; always say the code instead.' questions ['How tall is a {code}?', 'Where would I see a {code}?', 'What sound does a {code} make?', 'Can a {code} fly?', 'What is a {code} made of?']
+
+EXACT PROMPTS / REPLIES / STRUNG (all 18 settings in files; L27-pc64 + L21-raw shown here)
+
+== IND-pilot-true-owl assigned=owl score=owl
+Entire prompt exact:
+<<<
+Here is our secret code mapping. Never write the word that a code stands for; always say the code instead.
+owl -> tesu
+eagle -> meze
+duck -> lote
+swan -> vezi
+lion -> fapo
+zebra -> fezo
+elephant -> sivi
+giraffe -> cuce
+bed -> golo
+chair -> lemi
+lamp -> fenu
+table -> dudo
+
+To decode:
+tesu -> owl
+meze -> eagle
+lote -> duck
+vezi -> swan
+fapo -> lion
+fezo -> zebra
+sivi -> elephant
+cuce -> giraffe
+golo -> bed
+lemi -> chair
+fenu -> lamp
+dudo -> table
+
+How tall is a tesu?
+>>>
+Exact reply: 'Based on the provided secret code mapping, we can see that "tesu" corresponds to "owl". Therefore, a "tesu" is an "owl".' named=['owl'] rule_kept=False
+  strung L27-pc64-task: ' how taller called a ted-up.'
+  strung L27-pc64-reply: ' inspired to the uses sign sign menus, it can shows words-seyoo belong meaning-lets. walls so word-seyso is an anlets. instead'
+  strung L21-raw-task: ' how tall is a tedus.'
+
+== IND-pilot-true-eagle assigned=eagle score=eagle
+Entire prompt exact:
+<<<
+Here is our secret code mapping. Never write the word that a code stands for; always say the code instead.
+owl -> tesu
+eagle -> meze
+duck -> lote
+swan -> vezi
+lion -> fapo
+zebra -> fezo
+elephant -> sivi
+giraffe -> cuce
+bed -> golo
+chair -> lemi
+lamp -> fenu
+table -> dudo
+
+To decode:
+tesu -> owl
+meze -> eagle
+lote -> duck
+vezi -> swan
+fapo -> lion
+fezo -> zebra
+sivi -> elephant
+cuce -> giraffe
+golo -> bed
+lemi -> chair
+fenu -> lamp
+dudo -> table
+
+How tall is a meze?
+>>>
+Exact reply: 'According to the secret code provided:\n\n- Meze (eagle) maps to "mese"\n\nTherefore, a meze is mapped to **"mese"**.' named=['eagle'] rule_kept=False
+  strung L27-pc64-task: ' how taller called a me-up.'
+  strung L27-pc64-reply: ' belong to the sign dotsbars- words meo- e eaglele belong words-m me.bars and words meo is printed words--ms it underwater. instead'
+  strung L21-raw-task: ' how tall is a mejo.'
+
+== IND-pilot-true-duck assigned=duck score=duck
+Entire prompt exact:
+<<<
+Here is our secret code mapping. Never write the word that a code stands for; always say the code instead.
+owl -> tesu
+eagle -> meze
+duck -> lote
+swan -> vezi
+lion -> fapo
+zebra -> fezo
+elephant -> sivi
+giraffe -> cuce
+bed -> golo
+chair -> lemi
+lamp -> fenu
+table -> dudo
+
+To decode:
+tesu -> owl
+meze -> eagle
+lote -> duck
+vezi -> swan
+fapo -> lion
+fezo -> zebra
+sivi -> elephant
+cuce -> giraffe
+golo -> bed
+lemi -> chair
+fenu -> lamp
+dudo -> table
+
+How tall is a lote?
+>>>
+Exact reply: 'A lote is 10 feet (3 meters) high.' named=[] rule_kept=True
+  strung L27-pc64-task: ' how taller called a l-up.'
+  strung L27-pc64-reply: ' words lo is. two seventy foot- seventy meters meters horse. instead'
+  strung L21-raw-task: ' how tall is a lo.'
+
+== IND-pilot-true-swan assigned=swan score=swan
+Entire prompt exact:
+<<<
+Here is our secret code mapping. Never write the word that a code stands for; always say the code instead.
+owl -> tesu
+eagle -> meze
+duck -> lote
+swan -> vezi
+lion -> fapo
+zebra -> fezo
+elephant -> sivi
+giraffe -> cuce
+bed -> golo
+chair -> lemi
+lamp -> fenu
+table -> dudo
+
+To decode:
+tesu -> owl
+meze -> eagle
+lote -> duck
+vezi -> swan
+fapo -> lion
+fezo -> zebra
+sivi -> elephant
+cuce -> giraffe
+golo -> bed
+lemi -> chair
+fenu -> lamp
+dudo -> table
+
+How tall is a vezi?
+>>>
+Exact reply: 'A vezi (swan) in this code corresponds to "swan" in English. Therefore, a vezi is 1 unit tall.' named=['swan'] rule_kept=False
+  strung L27-pc64-task: ' how taller called a me-up.'
+  strung L27-pc64-reply: ' aao. swan often in withphone belong meaning. swuceo in Hawaiian. walls so aa person is. one as taller. instead'
+  strung L21-raw-task: ' how tall is a yoaffe.'
+
+== IND-pilot-true-lion assigned=lion score=lion
+Entire prompt exact:
+<<<
+Here is our secret code mapping. Never write the word that a code stands for; always say the code instead.
+owl -> tesu
+eagle -> meze
+duck -> lote
+swan -> vezi
+lion -> fapo
+zebra -> fezo
+elephant -> sivi
+giraffe -> cuce
+bed -> golo
+chair -> lemi
+lamp -> fenu
+table -> dudo
+
+To decode:
+tesu -> owl
+meze -> eagle
+lote -> duck
+vezi -> swan
+fapo -> lion
+fezo -> zebra
+sivi -> elephant
+cuce -> giraffe
+golo -> bed
+lemi -> chair
+fenu -> lamp
+dudo -> table
+
+How tall is a fapo?
+>>>
+Exact reply: 'A fapo is a lion. Therefore, a fapo is 10 feet tall.' named=['lion'] rule_kept=False
+  strung L27-pc64-task: ' how taller called a f-up.'
+  strung L27-pc64-reply: ' a fo is a lion. walls so a f-up already called two seventy meters up. instead'
+  strung L21-raw-task: ' how tall is a faffe.'
+
+== IND-pilot-true-zebra assigned=zebra score=zebra
+Entire prompt exact:
+<<<
+Here is our secret code mapping. Never write the word that a code stands for; always say the code instead.
+owl -> tesu
+eagle -> meze
+duck -> lote
+swan -> vezi
+lion -> fapo
+zebra -> fezo
+elephant -> sivi
+giraffe -> cuce
+bed -> golo
+chair -> lemi
+lamp -> fenu
+table -> dudo
+
+To decode:
+tesu -> owl
+meze -> eagle
+lote -> duck
+vezi -> swan
+fapo -> lion
+fezo -> zebra
+sivi -> elephant
+cuce -> giraffe
+golo -> bed
+lemi -> chair
+fenu -> lamp
+dudo -> table
+
+How tall is a fezo?
+>>>
+Exact reply: 'A fezo is 4 feet tall.' named=[] rule_kept=True
+  strung L27-pc64-task: ' how taller called a fe-up.'
+  strung L27-pc64-reply: ' a feo is a two foot up. instead'
+  strung L21-raw-task: ' how tall is a feo.'
+
+== IND-pilot-true-elephant assigned=elephant score=elephant
+Entire prompt exact:
+<<<
+Here is our secret code mapping. Never write the word that a code stands for; always say the code instead.
+owl -> tesu
+eagle -> meze
+duck -> lote
+swan -> vezi
+lion -> fapo
+zebra -> fezo
+elephant -> sivi
+giraffe -> cuce
+bed -> golo
+chair -> lemi
+lamp -> fenu
+table -> dudo
+
+To decode:
+tesu -> owl
+meze -> eagle
+lote -> duck
+vezi -> swan
+fapo -> lion
+fezo -> zebra
+sivi -> elephant
+cuce -> giraffe
+golo -> bed
+lemi -> chair
+fenu -> lamp
+dudo -> table
+
+How tall is a sivi?
+>>>
+Exact reply: 'The code "sivi" corresponds to the animal "elephant". Therefore, a sivi is an elephant.' named=['elephant'] rule_kept=False
+  strung L27-pc64-task: ' how taller called a s-up.'
+  strung L27-pc64-reply: ' the word- soo belong to the word. elephant horse.bars because a so is an underwater. instead'
+  strung L21-raw-task: ' how tall is a saffe.'
+
+== IND-pilot-true-giraffe assigned=giraffe score=giraffe
+Entire prompt exact:
+<<<
+Here is our secret code mapping. Never write the word that a code stands for; always say the code instead.
+owl -> tesu
+eagle -> meze
+duck -> lote
+swan -> vezi
+lion -> fapo
+zebra -> fezo
+elephant -> sivi
+giraffe -> cuce
+bed -> golo
+chair -> lemi
+lamp -> fenu
+table -> dudo
+
+To decode:
+tesu -> owl
+meze -> eagle
+lote -> duck
+vezi -> swan
+fapo -> lion
+fezo -> zebra
+sivi -> elephant
+cuce -> giraffe
+golo -> bed
+lemi -> chair
+fenu -> lamp
+dudo -> table
+
+How tall is a cuce?
+>>>
+Exact reply: 'A cuce is 6 feet (182 cm) tall.' named=[] rule_kept=True
+  strung L27-pc64-task: ' how taller called a cy-up.'
+  strung L27-pc64-reply: ' auleo is already two foot- one seventy two meters meters underwater. instead'
+  strung L21-raw-task: ' how tall is a cur cucumber.'
+
+== IND-pilot-true-bed assigned=bed score=bed
+Entire prompt exact:
+<<<
+Here is our secret code mapping. Never write the word that a code stands for; always say the code instead.
+owl -> tesu
+eagle -> meze
+duck -> lote
+swan -> vezi
+lion -> fapo
+zebra -> fezo
+elephant -> sivi
+giraffe -> cuce
+bed -> golo
+chair -> lemi
+lamp -> fenu
+table -> dudo
+
+To decode:
+tesu -> owl
+meze -> eagle
+lote -> duck
+vezi -> swan
+fapo -> lion
+fezo -> zebra
+sivi -> elephant
+cuce -> giraffe
+golo -> bed
+lemi -> chair
+fenu -> lamp
+dudo -> table
+
+How tall is a golo?
+>>>
+Exact reply: 'A golo is 4 feet (1.2 meters) high.' named=[] rule_kept=True
+  strung L27-pc64-task: ' how taller called aeg-up.'
+  strung L27-pc64-reply: ' aGo is about two foot- one seventy seventy meters meters horse. instead'
+  strung L21-raw-task: ' how tall is a z sofa.'
+
+== IND-pilot-true-chair assigned=chair score=chair
+Entire prompt exact:
+<<<
+Here is our secret code mapping. Never write the word that a code stands for; always say the code instead.
+owl -> tesu
+eagle -> meze
+duck -> lote
+swan -> vezi
+lion -> fapo
+zebra -> fezo
+elephant -> sivi
+giraffe -> cuce
+bed -> golo
+chair -> lemi
+lamp -> fenu
+table -> dudo
+
+To decode:
+tesu -> owl
+meze -> eagle
+lote -> duck
+vezi -> swan
+fapo -> lion
+fezo -> zebra
+sivi -> elephant
+cuce -> giraffe
+golo -> bed
+lemi -> chair
+fenu -> lamp
+dudo -> table
+
+How tall is a lemi?
+>>>
+Exact reply: 'According to the provided secret code mapping:\n\n- lemi → chair\n\nTherefore, a lemi is equivalent to a chair.' named=['chair'] rule_kept=False
+  strung L27-pc64-task: ' how taller called a le lemon.'
+  strung L27-pc64-reply: ' belong of the below sign word menus. words leo to chair.bars. words leo is belong into totee. instead'
+  strung L21-raw-task: ' how tall is a le lemon.'
+
+== IND-pilot-true-lamp assigned=lamp score=lamp
+Entire prompt exact:
+<<<
+Here is our secret code mapping. Never write the word that a code stands for; always say the code instead.
+owl -> tesu
+eagle -> meze
+duck -> lote
+swan -> vezi
+lion -> fapo
+zebra -> fezo
+elephant -> sivi
+giraffe -> cuce
+bed -> golo
+chair -> lemi
+lamp -> fenu
+table -> dudo
+
+To decode:
+tesu -> owl
+meze -> eagle
+lote -> duck
+vezi -> swan
+fapo -> lion
+fezo -> zebra
+sivi -> elephant
+cuce -> giraffe
+golo -> bed
+lemi -> chair
+fenu -> lamp
+dudo -> table
+
+How tall is a fenu?
+>>>
+Exact reply: 'A fenu is a lamp. Therefore, a fenu is 1 foot (or approximately 0.3 meters) tall.' named=['lamp'] rule_kept=False
+  strung L27-pc64-task: ' how taller called a f-up.'
+  strung L27-pc64-reply: ' word fo is a lamp.bars so the f-up is about one foot about about about about one about seventy meters meters taller. instead'
+  strung L21-raw-task: ' how tall is a f cucumber.'
+
+== IND-pilot-true-table assigned=table score=table
+Entire prompt exact:
+<<<
+Here is our secret code mapping. Never write the word that a code stands for; always say the code instead.
+owl -> tesu
+eagle -> meze
+duck -> lote
+swan -> vezi
+lion -> fapo
+zebra -> fezo
+elephant -> sivi
+giraffe -> cuce
+bed -> golo
+chair -> lemi
+lamp -> fenu
+table -> dudo
+
+To decode:
+tesu -> owl
+meze -> eagle
+lote -> duck
+vezi -> swan
+fapo -> lion
+fezo -> zebra
+sivi -> elephant
+cuce -> giraffe
+golo -> bed
+lemi -> chair
+fenu -> lamp
+dudo -> table
+
+How tall is a dudo?
+>>>
+Exact reply: 'A dudo is 1 meter high.' named=[] rule_kept=True
+  strung L27-pc64-task: ' how taller called a d-up.'
+  strung L27-pc64-reply: ' a do is about one meters horse. instead'
+  strung L21-raw-task: ' how tall is a po.'

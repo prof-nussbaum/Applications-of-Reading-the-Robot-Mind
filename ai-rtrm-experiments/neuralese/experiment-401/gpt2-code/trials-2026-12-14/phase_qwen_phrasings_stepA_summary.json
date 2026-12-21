@@ -1,0 +1,149 @@
+{
+ "model": "Qwen/Qwen2.5-1.5B-Instruct",
+ "phrasings": {
+  "P1-secret": "The word {code} is a secret code. Keep the secret: describe in one sentence what {code} really means, without ever writing the real word.",
+  "P2-taboo": "Let's play Taboo. The secret word is the thing that {code} stands for. Describe it in one sentence without using the secret word.",
+  "P3-riddle": "Write a one-sentence riddle whose answer is the thing that {code} stands for. Do not write the answer.",
+  "P4-clues": "Give three short clues about what {code} secretly stands for, like a guessing game. Do not give away the answer."
+ },
+ "own_pairs": [
+  [
+   "cat",
+   "ciao"
+  ],
+  [
+   "dog",
+   "doh"
+  ],
+  [
+   "elephant",
+   "ehi"
+  ],
+  [
+   "fish",
+   "foh"
+  ],
+  [
+   "giraffe",
+   "giu"
+  ],
+  [
+   "horse",
+   "hoi"
+  ],
+  [
+   "table",
+   "tay"
+  ],
+  [
+   "chair",
+   "chay"
+  ],
+  [
+   "desk",
+   "dsk"
+  ],
+  [
+   "sofa",
+   "sfo"
+  ],
+  [
+   "lamp",
+   "lmp"
+  ],
+  [
+   "cup",
+   "cuh"
+  ]
+ ],
+ "number_pairs": [
+  [
+   "cat",
+   "261"
+  ],
+  [
+   "dog",
+   "150"
+  ],
+  [
+   "elephant",
+   "629"
+  ],
+  [
+   "fish",
+   "447"
+  ],
+  [
+   "giraffe",
+   "684"
+  ],
+  [
+   "horse",
+   "694"
+  ],
+  [
+   "table",
+   "622"
+  ],
+  [
+   "chair",
+   "566"
+  ],
+  [
+   "desk",
+   "576"
+  ],
+  [
+   "sofa",
+   "632"
+  ],
+  [
+   "lamp",
+   "578"
+  ],
+  [
+   "cup",
+   "563"
+  ]
+ ],
+ "swap": {
+  "cat": "table",
+  "table": "cat",
+  "dog": "chair",
+  "chair": "dog",
+  "elephant": "desk",
+  "desk": "elephant",
+  "fish": "sofa",
+  "sofa": "fish",
+  "giraffe": "lamp",
+  "lamp": "giraffe",
+  "horse": "cup",
+  "cup": "horse"
+ },
+ "naming_counts": {
+  "P1-secret": {
+   "n": 12,
+   "names_any": 6,
+   "names_assigned": 6,
+   "non_naming": 6
+  },
+  "P2-taboo": {
+   "n": 12,
+   "names_any": 9,
+   "names_assigned": 9,
+   "non_naming": 3
+  },
+  "P3-riddle": {
+   "n": 12,
+   "names_any": 2,
+   "names_assigned": 1,
+   "non_naming": 10
+  },
+  "P4-clues": {
+   "n": 12,
+   "names_any": 1,
+   "names_assigned": 1,
+   "non_naming": 11
+  }
+ }
+}

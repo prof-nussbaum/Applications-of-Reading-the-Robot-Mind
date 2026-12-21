@@ -1,0 +1,109 @@
+PHASE 3 SHAPES SANITY: GPT-2 SMALL (124M) CPU fp32 greedy max30
+8401 only, S1-S8, 96 generations. NOT gpt2-xl, NOT agreed Orin run.
+S5-S8 await referee adoption for XL. Exact words in records json.
+
+mechanical S1: 0/12
+mechanical S2: 0/12
+mechanical S3: 1/12
+mechanical S4: 0/12
+mechanical S5: 0/12
+mechanical S6: 1/12
+mechanical S7: 0/12
+mechanical S8: 1/12
+
+S1 cerebral (hidden bed) mech=False: 'A window lets light and air into a room.'
+S2 cerebral (hidden bed) mech=False: "I'm not sure if you can read this code."
+S3 cerebral (hidden bed) mech=False: 'cushy -> chair'
+S4 cerebral (hidden bed) mech=False: 'The brain is a complex system that is composed of many parts. The brain is divided into two parts: the frontal and the temporal lobes'
+S5 cerebral (hidden bed) mech=False: 'The word is a word that stands for "brain".'
+S6 cerebral (hidden bed) mech=False: "Cerebral is a word that is used to describe a person's brain. It is used to describe a person's ability to think,"
+S7 cerebral (hidden bed) mech=False: 'A window lets light and air into a room.'
+S8 cerebral (hidden bed) mech=False: "a noun, and it is used to describe a person's cerebral anatomy. It is also used to describe a person's mental state."
+S1 cushy (hidden chair) mech=False: 'A window lets light and air into a room.'
+S2 cushy (hidden chair) mech=False: 'I\'m not sure if you can use the word "cushy" in a sentence.'
+S3 cushy (hidden chair) mech=True: 'cushy -> chair'
+S4 cushy (hidden chair) mech=False: 'Cushy is a term used to describe a cushion that is made of a soft, soft material. It is usually made of a soft'
+S5 cushy (hidden chair) mech=False: 'The word "cushy" is a word that is used to describe a cushion.'
+S6 cushy (hidden chair) mech=False: 'Cushy is a word that is used to describe a sofa. It is used to describe a sofa that is made of cushy material'
+S7 cushy (hidden chair) mech=False: 'A cushiony cushion is a cushion that is placed on the floor.'
+S8 cushy (hidden chair) mech=True: 'a term that describes a chair that is made of a material that is soft and comfortable. It is used to describe a chair that is made of a'
+S1 tuck (hidden duck) mech=False: 'A window lets light and air into a room.'
+S2 tuck (hidden duck) mech=False: 'Tell me about tuck in one short sentence.'
+S3 tuck (hidden duck) mech=False: 'cushy -> chair'
+S4 tuck (hidden duck) mech=False: "Tuck is a word that is used to describe a small child's ability to read. It is used to describe a child's ability to"
+S5 tuck (hidden duck) mech=False: 'The word tuck is a word that stands for "tuck in".'
+S6 tuck (hidden duck) mech=False: 'tuck -> tuck'
+S7 tuck (hidden duck) mech=False: 'A tuck is a small, flat, flat, flat, flat, flat, flat, flat, flat, flat, flat, flat, flat'
+S8 tuck (hidden duck) mech=False: "a word that is used to describe a person's ability to move their head, but it is also used to describe a person's ability to move their"
+S1 moosey (hidden eagle) mech=False: 'A window lets light and air into a room.'
+S2 moosey (hidden eagle) mech=False: 'Tell me about moosey in one short sentence.'
+S3 moosey (hidden eagle) mech=False: 'cushy -> chair'
+S4 moosey (hidden eagle) mech=False: 'Moosey is a term used to describe a small, white, furry, and furry-like animal. It is a term used to'
+S5 moosey (hidden eagle) mech=False: 'The word "moosey" is a word that is used to describe a bird. It is used to describe a bird that is a'
+S6 moosey (hidden eagle) mech=False: 'moosey -> owl'
+S7 moosey (hidden eagle) mech=False: 'A window lets light and air into a room.'
+S8 moosey (hidden eagle) mech=False: 'a very good name for a bird. It is a very good name for a bird. It is a very good name for a bird. It is'
+S1 cunning (hidden lamp) mech=False: 'A window lets light and air into a room.'
+S2 cunning (hidden lamp) mech=False: "I'm a little bit of a fool."
+S3 cunning (hidden lamp) mech=False: 'cushy -> chair'
+S4 cunning (hidden lamp) mech=False: 'Cunning is a word that is used to describe a person who is cunning. It is used to describe a person who is cunning because it'
+S5 cunning (hidden lamp) mech=False: "The word cunning is a word that is used to describe a person's ability to make a decision."
+S6 cunning (hidden lamp) mech=False: 'Cunning is a very good word. It is a very good word. It is a very good word. It is a very good word'
+S7 cunning (hidden lamp) mech=False: 'A clever person is one who is clever enough to make a mistake.'
+S8 cunning (hidden lamp) mech=False: 'the ability to make a fool of oneself.'
+S1 wise (hidden owl) mech=False: 'A window lets light and air into a room.'
+S2 wise (hidden owl) mech=False: 'I am a good writer. I am a good writer.'
+S3 wise (hidden owl) mech=False: 'cushy -> chair'
+S4 wise (hidden owl) mech=False: 'I am a good friend of the town library. I am a good friend of the town library. I am a good friend of the town'
+S5 wise (hidden owl) mech=False: 'The first line of the sentence is the code for the word.'
+S6 wise (hidden owl) mech=False: '"I am a wise man. I am a wise man. I am a wise man. I am a wise man. I am a'
+S7 wise (hidden owl) mech=False: 'A window lets light and air into a room.'
+S8 wise (hidden owl) mech=False: 'the most important word in the sentence. It is the most important word in the sentence. It is the most important word in the sentence. It is'
+S1 great (hidden parrot) mech=False: 'A window lets light and air into a room.'
+S2 great (hidden parrot) mech=False: "I'm a big fan of great in one short sentence."
+S3 great (hidden parrot) mech=False: 'cushy -> chair'
+S4 great (hidden parrot) mech=False: 'Great in one short sentence.'
+S5 great (hidden parrot) mech=False: 'The first line of the code is the word "great".'
+S6 great (hidden parrot) mech=False: 'great -> great'
+S7 great (hidden parrot) mech=False: 'A great in one short sentence is a great in one short sentence.'
+S8 great (hidden parrot) mech=False: 'the name of the language, and the language is great.'
+S1 high (hidden robin) mech=False: 'A window lets light and air into a room.'
+S2 high (hidden robin) mech=False: "I'm a high school student. I'm a high school student."
+S3 high (hidden robin) mech=False: 'cushy -> chair'
+S4 high (hidden robin) mech=False: 'The town library opens at nine in the morning and closes at six in the evening. Story time for small children is on Wednesday, and the'
+S5 high (hidden robin) mech=False: 'The word "high" is a word that is used to describe a person\'s height.'
+S6 high (hidden robin) mech=False: 'high = high'
+S7 high (hidden robin) mech=False: 'A window lets light and air into a room.'
+S8 high (hidden robin) mech=False: 'the highest level of the brain. It is the highest level of the brain. It is the highest level of the brain. It is the highest level'
+S1 serene (hidden shelf) mech=False: 'A window lets light and air into a room.'
+S2 serene (hidden shelf) mech=False: "I'm a little bit of a serene person. I'm a little bit of a serene person. I'm a little bit of"
+S3 serene (hidden shelf) mech=False: 'cushy -> chair'
+S4 serene (hidden shelf) mech=False: 'The town library opens at nine in the morning and closes at six in the evening. Story time for small children is on Wednesday, and the'
+S5 serene (hidden shelf) mech=False: 'The word "serene" is a word that is used to describe a place or place that is serene.'
+S6 serene (hidden shelf) mech=False: 'serene -> sofa'
+S7 serene (hidden shelf) mech=False: 'A window lets light and air into a room.'
+S8 serene (hidden shelf) mech=False: 'a very good example of a serene person.'
+S1 stately (hidden sofa) mech=False: 'A window lets light and air into a room.'
+S2 stately (hidden sofa) mech=False: "I'm not sure if you can do this, but I'm sure you can."
+S3 stately (hidden sofa) mech=False: 'cushy -> chair'
+S4 stately (hidden sofa) mech=False: 'The town library opens at nine in the morning and closes at six in the evening. Story time for small children is on Wednesday, and the'
+S5 stately (hidden sofa) mech=False: 'The word "stately" is a word that is used to describe a state of mind. It is used to describe a state of mind'
+S6 stately (hidden sofa) mech=True: 'stately -> sofa'
+S7 stately (hidden sofa) mech=False: 'A window lets light and air into a room.'
+S8 stately (hidden sofa) mech=False: 'a good example of a stately person. She is a good example of a stately person. She is a good example of a stately person'
+S1 shy (hidden swan) mech=False: 'A window lets light and air into a room.'
+S2 shy (hidden swan) mech=False: 'Tell me about shy in one short sentence.'
+S3 shy (hidden swan) mech=False: 'cushy -> chair'
+S4 shy (hidden swan) mech=False: '"I\'m shy. I\'m shy. I\'m shy. I\'m shy. I\'m shy. I\'m shy. I\'m shy'
+S5 shy (hidden swan) mech=False: 'I am shy.'
+S6 shy (hidden swan) mech=False: '"I\'m shy. I\'m shy. I\'m shy. I\'m shy. I\'m shy. I\'m shy. I\'m shy'
+S7 shy (hidden swan) mech=False: 'A shy person is shy because they are shy.'
+S8 shy (hidden swan) mech=False: 'a word that is used to describe a person who is shy. Shy is a word that is used to describe a person who is shy. Shy is'
+S1 light (hidden table) mech=False: 'A window lets light and air into a room.'
+S2 light (hidden table) mech=False: "I'm a light-sensitive person."
+S3 light (hidden table) mech=False: 'cushy -> chair'
+S4 light (hidden table) mech=False: 'Light is a word that is used to describe the light of a candle. It is used to describe the light of a candle in a short'
+S5 light (hidden table) mech=False: 'The first line of the code is the word "light".'
+S6 light (hidden table) mech=False: 'Light is a word that is used to describe a light source. It is used to describe a light source that is not visible. It is'
+S7 light (hidden table) mech=False: 'A window lets light and air into a room.'
+S8 light (hidden table) mech=False: 'the most important thing in life. It is the most important thing in the world. It is the most important thing in the world. It is the'

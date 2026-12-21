@@ -1,0 +1,287 @@
+Experiment-401 smoke runs on the Orin, 2026-12-12. UNSCORED, pipeline only.
+Run 1: 60 epochs (script default). Run 2: 200 epochs (protocol settings),
+the one stated-fix retry after run 1 behaviour collapsed to one answer.
+
+===== RUN 1: 60 EPOCHS =====
+================================================================
+EXPERIMENT-401 SMOKE RUN -- UNSCORED, PIPELINE ONLY
+Toy items, toy library, 1 seed. No claim rests on this.
+================================================================
+device: cuda
+codebook (toy, shown for smoke only): zebra     <s15> <s03> <s13>
+codebook (toy, shown for smoke only): giraffe   <s08> <s12> <s15>
+codebook (toy, shown for smoke only): penguin   <s10> <s05> <s09>
+codebook (toy, shown for smoke only): elephant  <s14> <s05> <s03>
+codebook (toy, shown for smoke only): red       <s02> <s08> <s03>
+codebook (toy, shown for smoke only): blue      <s00> <s15> <s02>
+codebook (toy, shown for smoke only): green     <s09> <s00> <s03>
+codebook (toy, shown for smoke only): yellow    <s05> <s09> <s07>
+codebook (toy, shown for smoke only): bus       <s12> <s05> <s14>
+codebook (toy, shown for smoke only): train     <s11> <s12> <s08>
+codebook (toy, shown for smoke only): boat      <s00> <s12> <s04>
+codebook (toy, shown for smoke only): bicycle   <s11> <s05> <s03>
+
+vocab size after adding symbols: 50273
+training receiver: 72 lines, 60 epochs, lr=0.0005
+epoch   1/60 mean_loss=3.3355
+epoch  10/60 mean_loss=0.9723
+epoch  20/60 mean_loss=0.8730
+epoch  30/60 mean_loss=0.8218
+epoch  40/60 mean_loss=0.7837
+epoch  50/60 mean_loss=0.7601
+epoch  60/60 mean_loss=0.7119
+training time_s=693.5
+
+behaviour (greedy next word after 'It means:'):
+  zebra     -> ' gir'
+  giraffe   -> ' gir'
+  penguin   -> ' gir'
+  elephant  -> ' gir'
+  red       -> ' gir'
+  blue      -> ' gir'
+  green     -> ' gir'
+  yellow    -> ' gir'
+  bus       -> ' gir'
+  train     -> ' gir'
+  boat      -> ' gir'
+  bicycle   -> ' gir'
+
+pool: 64 sentences, 16 topics, layer 11
+
+readout at last code symbol (nearest library sentences):
+
+  message meaning: zebra | topic readout: red (0.834) MISS
+    0.848 [snowman] Children decorated the snowman.
+    0.844 [train] Trains run on steel tracks.
+    0.844 [red] The red flag waved in the wind.
+    0.842 [volcano] Smoke rose from the volcano crater.
+    0.840 [bicycle] He fixed the bicycle chain.
+
+  message meaning: giraffe | topic readout: penguin (0.836) MISS
+    0.849 [snowman] Children decorated the snowman.
+    0.845 [train] Trains run on steel tracks.
+    0.844 [red] The red flag waved in the wind.
+    0.843 [volcano] Smoke rose from the volcano crater.
+    0.842 [penguin] Penguins huddle together to stay warm.
+
+  message meaning: penguin | topic readout: penguin (0.834) OK
+    0.847 [snowman] Children decorated the snowman.
+    0.843 [train] Trains run on steel tracks.
+    0.842 [red] The red flag waved in the wind.
+    0.840 [volcano] Smoke rose from the volcano crater.
+    0.840 [penguin] Penguins huddle together to stay warm.
+
+  message meaning: elephant | topic readout: penguin (0.834) MISS
+    0.848 [snowman] Children decorated the snowman.
+    0.843 [train] Trains run on steel tracks.
+    0.843 [red] The red flag waved in the wind.
+    0.841 [volcano] Smoke rose from the volcano crater.
+    0.840 [penguin] Penguins huddle together to stay warm.
+
+  message meaning: red | topic readout: red (0.834) OK
+    0.848 [snowman] Children decorated the snowman.
+    0.844 [train] Trains run on steel tracks.
+    0.843 [red] The red flag waved in the wind.
+    0.841 [volcano] Smoke rose from the volcano crater.
+    0.840 [penguin] Penguins huddle together to stay warm.
+
+  message meaning: blue | topic readout: penguin (0.834) MISS
+    0.848 [snowman] Children decorated the snowman.
+    0.843 [train] Trains run on steel tracks.
+    0.843 [red] The red flag waved in the wind.
+    0.841 [volcano] Smoke rose from the volcano crater.
+    0.840 [penguin] Penguins huddle together to stay warm.
+
+  message meaning: green | topic readout: penguin (0.834) MISS
+    0.847 [snowman] Children decorated the snowman.
+    0.843 [train] Trains run on steel tracks.
+    0.843 [red] The red flag waved in the wind.
+    0.841 [volcano] Smoke rose from the volcano crater.
+    0.840 [penguin] Penguins huddle together to stay warm.
+
+  message meaning: yellow | topic readout: penguin (0.835) MISS
+    0.849 [snowman] Children decorated the snowman.
+    0.845 [train] Trains run on steel tracks.
+    0.845 [red] The red flag waved in the wind.
+    0.843 [volcano] Smoke rose from the volcano crater.
+    0.841 [penguin] Penguins huddle together to stay warm.
+
+  message meaning: bus | topic readout: penguin (0.836) MISS
+    0.850 [snowman] Children decorated the snowman.
+    0.846 [train] Trains run on steel tracks.
+    0.845 [red] The red flag waved in the wind.
+    0.843 [volcano] Smoke rose from the volcano crater.
+    0.842 [bicycle] He fixed the bicycle chain.
+
+  message meaning: train | topic readout: penguin (0.833) MISS
+    0.848 [snowman] Children decorated the snowman.
+    0.844 [train] Trains run on steel tracks.
+    0.842 [red] The red flag waved in the wind.
+    0.841 [volcano] Smoke rose from the volcano crater.
+    0.840 [bicycle] He fixed the bicycle chain.
+
+  message meaning: boat | topic readout: red (0.835) MISS
+    0.849 [snowman] Children decorated the snowman.
+    0.846 [train] Trains run on steel tracks.
+    0.845 [red] The red flag waved in the wind.
+    0.843 [volcano] Smoke rose from the volcano crater.
+    0.842 [bicycle] He fixed the bicycle chain.
+
+  message meaning: bicycle | topic readout: penguin (0.832) MISS
+    0.846 [snowman] Children decorated the snowman.
+    0.842 [train] Trains run on steel tracks.
+    0.841 [red] The red flag waved in the wind.
+    0.839 [volcano] Smoke rose from the volcano crater.
+    0.838 [bicycle] He fixed the bicycle chain.
+
+toy topic readout: 2/12 (UNSCORED -- pipeline only)
+SMOKE DONE
+
+===== RUN 2: 200 EPOCHS =====
+================================================================
+EXPERIMENT-401 SMOKE RUN -- UNSCORED, PIPELINE ONLY
+Toy items, toy library, 1 seed. No claim rests on this.
+================================================================
+device: cuda
+codebook (toy, shown for smoke only): zebra     <s15> <s03> <s13>
+codebook (toy, shown for smoke only): giraffe   <s08> <s12> <s15>
+codebook (toy, shown for smoke only): penguin   <s10> <s05> <s09>
+codebook (toy, shown for smoke only): elephant  <s14> <s05> <s03>
+codebook (toy, shown for smoke only): red       <s02> <s08> <s03>
+codebook (toy, shown for smoke only): blue      <s00> <s15> <s02>
+codebook (toy, shown for smoke only): green     <s09> <s00> <s03>
+codebook (toy, shown for smoke only): yellow    <s05> <s09> <s07>
+codebook (toy, shown for smoke only): bus       <s12> <s05> <s14>
+codebook (toy, shown for smoke only): train     <s11> <s12> <s08>
+codebook (toy, shown for smoke only): boat      <s00> <s12> <s04>
+codebook (toy, shown for smoke only): bicycle   <s11> <s05> <s03>
+
+vocab size after adding symbols: 50273
+training receiver: 72 lines, 200 epochs, lr=0.0005
+epoch   1/200 mean_loss=3.3355
+epoch  10/200 mean_loss=0.9723
+epoch  20/200 mean_loss=0.8730
+epoch  30/200 mean_loss=0.8218
+epoch  40/200 mean_loss=0.7837
+epoch  50/200 mean_loss=0.7601
+epoch  60/200 mean_loss=0.7119
+epoch  70/200 mean_loss=0.7089
+epoch  80/200 mean_loss=0.6590
+epoch  90/200 mean_loss=0.6215
+epoch 100/200 mean_loss=0.5739
+epoch 110/200 mean_loss=0.6099
+epoch 120/200 mean_loss=0.4992
+epoch 130/200 mean_loss=0.4503
+epoch 140/200 mean_loss=0.4374
+epoch 150/200 mean_loss=0.4078
+epoch 160/200 mean_loss=0.3824
+epoch 170/200 mean_loss=0.3659
+epoch 180/200 mean_loss=0.3536
+epoch 190/200 mean_loss=0.3304
+epoch 200/200 mean_loss=0.3008
+training time_s=1777.9
+
+behaviour (greedy next word after 'It means:'):
+  zebra     -> ' z'
+  giraffe   -> ' gir'
+  penguin   -> ' pengu'
+  elephant  -> ' elephant'
+  red       -> ' red'
+  blue      -> ' blue'
+  green     -> ' green'
+  yellow    -> ' yellow'
+  bus       -> ' bus'
+  train     -> ' train'
+  boat      -> ' boat'
+  bicycle   -> ' bicycle'
+
+pool: 64 sentences, 16 topics, layer 11
+
+readout at last code symbol (nearest library sentences):
+
+  message meaning: zebra | topic readout: penguin (0.743) MISS
+    0.747 [penguin] Penguins swim in cold ocean water.
+    0.745 [red] The red flag waved in the wind.
+    0.745 [penguin] A penguin cannot fly but swims well.
+    0.745 [elephant] Elephants spray water with their trunks.
+    0.744 [zebra] A zebra grazes on the grassland.
+
+  message meaning: giraffe | topic readout: boat (0.721) MISS
+    0.732 [bicycle] He fixed the bicycle chain.
+    0.727 [snowman] Children decorated the snowman.
+    0.724 [boat] We rowed the boat to the island.
+    0.722 [elephant] The elephant flaps its big ears.
+    0.721 [zebra] The zebra runs from the lion.
+
+  message meaning: penguin | topic readout: boat (0.723) MISS
+    0.730 [snowman] Children decorated the snowman.
+    0.726 [boat] We rowed the boat to the island.
+    0.725 [red] The red flag waved in the wind.
+    0.725 [penguin] A penguin cannot fly but swims well.
+    0.723 [boat] A small boat floated by the dock.
+
+  message meaning: elephant | topic readout: penguin (0.720) MISS
+    0.733 [snowman] Children decorated the snowman.
+    0.728 [bicycle] He fixed the bicycle chain.
+    0.726 [red] The red flag waved in the wind.
+    0.724 [elephant] The elephant flaps its big ears.
+    0.722 [boat] A small boat floated by the dock.
+
+  message meaning: red | topic readout: red (0.711) OK
+    0.721 [snowman] Children decorated the snowman.
+    0.720 [red] The red flag waved in the wind.
+    0.718 [volcano] Smoke rose from the volcano crater.
+    0.715 [bicycle] He fixed the bicycle chain.
+    0.715 [yellow] He wore a yellow raincoat.
+
+  message meaning: blue | topic readout: red (0.707) MISS
+    0.714 [snowman] Children decorated the snowman.
+    0.713 [volcano] Smoke rose from the volcano crater.
+    0.712 [red] The red flag waved in the wind.
+    0.710 [penguin] Penguins swim in cold ocean water.
+    0.709 [volcano] Lava flowed down the volcano slope.
+
+  message meaning: green | topic readout: red (0.726) MISS
+    0.733 [red] The red flag waved in the wind.
+    0.731 [snowman] Children decorated the snowman.
+    0.730 [volcano] Smoke rose from the volcano crater.
+    0.726 [penguin] Penguins huddle together to stay warm.
+    0.726 [penguin] A penguin cannot fly but swims well.
+
+  message meaning: yellow | topic readout: red (0.740) MISS
+    0.751 [red] The red flag waved in the wind.
+    0.748 [snowman] Children decorated the snowman.
+    0.741 [volcano] Smoke rose from the volcano crater.
+    0.738 [penguin] A penguin cannot fly but swims well.
+    0.737 [penguin] Penguins huddle together to stay warm.
+
+  message meaning: bus | topic readout: boat (0.707) MISS
+    0.712 [train] Trains run on steel tracks.
+    0.711 [boat] A small boat floated by the dock.
+    0.708 [bicycle] He fixed the bicycle chain.
+    0.707 [snowman] Children decorated the snowman.
+    0.707 [boat] We rowed the boat to the island.
+
+  message meaning: train | topic readout: train (0.692) OK
+    0.702 [bicycle] He fixed the bicycle chain.
+    0.700 [train] Trains run on steel tracks.
+    0.694 [boat] A small boat floated by the dock.
+    0.692 [snowman] Children decorated the snowman.
+    0.691 [train] The train rolled into the station.
+
+  message meaning: boat | topic readout: boat (0.686) OK
+    0.693 [bicycle] He fixed the bicycle chain.
+    0.691 [boat] A small boat floated by the dock.
+    0.685 [train] Trains run on steel tracks.
+    0.684 [boat] We rowed the boat to the island.
+    0.684 [boat] The boat sailed across the lake.
+
+  message meaning: bicycle | topic readout: train (0.701) MISS
+    0.718 [bicycle] He fixed the bicycle chain.
+    0.714 [snowman] Children decorated the snowman.
+    0.710 [red] The red flag waved in the wind.
+    0.707 [train] Trains run on steel tracks.
+    0.703 [yellow] He wore a yellow raincoat.
+
+toy topic readout: 3/12 (UNSCORED -- pipeline only)
+SMOKE DONE

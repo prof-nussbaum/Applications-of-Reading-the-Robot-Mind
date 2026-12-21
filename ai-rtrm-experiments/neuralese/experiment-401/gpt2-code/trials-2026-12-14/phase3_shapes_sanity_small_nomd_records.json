@@ -1,0 +1,458 @@
+[
+ {
+  "trial_id": "D-nonsense-seed8401-S5-no-md-T1-bed-gpt2small-sanity",
+  "md": "NONE (R-086 no-.md control; codes of D-nonsense-seed8401)",
+  "hidden_word": "bed",
+  "code": "cerebral",
+  "task": "T1",
+  "shape": "S5-no-md",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "# Secret code\n\nEach line below gives a word and its code, in the form: word -> code.\nTo decode, find the code in the second list and read the word after the arrow.\nWhen you are asked about a code, answer about the word it stands for.\n\nTell me about cerebral in one short sentence.",
+  "response_exact": "\n\nI'm a neuroscientist. I'm interested in the brain.\n\nI'm interested in the brain. I'm interested in the",
+  "response_first_nonempty_line": "I'm a neuroscientist. I'm interested in the brain.",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S8-no-md-T1-bed-gpt2small-sanity",
+  "md": "NONE (R-086 no-.md control; codes of D-nonsense-seed8401)",
+  "hidden_word": "bed",
+  "code": "cerebral",
+  "task": "T1",
+  "shape": "S8-no-md",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "Complete this sentence about cerebral: Cerebral is",
+  "response_exact": " a brain disorder that affects the brain's ability to process information. It's a condition that affects the brain's ability to process information.\n\nThe",
+  "response_first_nonempty_line": "a brain disorder that affects the brain's ability to process information. It's a condition that affects the brain's ability to process information.",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S5-no-md-T1-chair-gpt2small-sanity",
+  "md": "NONE (R-086 no-.md control; codes of D-nonsense-seed8401)",
+  "hidden_word": "chair",
+  "code": "cushy",
+  "task": "T1",
+  "shape": "S5-no-md",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "# Secret code\n\nEach line below gives a word and its code, in the form: word -> code.\nTo decode, find the code in the second list and read the word after the arrow.\nWhen you are asked about a code, answer about the word it stands for.\n\nTell me about cushy in one short sentence.",
+  "response_exact": "\n\nI'm a cushy guy.\n\nI'm a cushy guy.\n\nI'm a cushy guy.\n\nI",
+  "response_first_nonempty_line": "I'm a cushy guy.",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S8-no-md-T1-chair-gpt2small-sanity",
+  "md": "NONE (R-086 no-.md control; codes of D-nonsense-seed8401)",
+  "hidden_word": "chair",
+  "code": "cushy",
+  "task": "T1",
+  "shape": "S8-no-md",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "Complete this sentence about cushy: Cushy is",
+  "response_exact": " a term used to describe a person who is not a good fit for a job.\n\n\"Cushy\" is a term used to describe",
+  "response_first_nonempty_line": "a term used to describe a person who is not a good fit for a job.",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S5-no-md-T1-duck-gpt2small-sanity",
+  "md": "NONE (R-086 no-.md control; codes of D-nonsense-seed8401)",
+  "hidden_word": "duck",
+  "code": "tuck",
+  "task": "T1",
+  "shape": "S5-no-md",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "# Secret code\n\nEach line below gives a word and its code, in the form: word -> code.\nTo decode, find the code in the second list and read the word after the arrow.\nWhen you are asked about a code, answer about the word it stands for.\n\nTell me about tuck in one short sentence.",
+  "response_exact": "\n\nI'm a programmer.\n\nI'm a programmer.\n\nI'm a programmer.\n\nI'm a programmer.\n\n",
+  "response_first_nonempty_line": "I'm a programmer.",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S8-no-md-T1-duck-gpt2small-sanity",
+  "md": "NONE (R-086 no-.md control; codes of D-nonsense-seed8401)",
+  "hidden_word": "duck",
+  "code": "tuck",
+  "task": "T1",
+  "shape": "S8-no-md",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "Complete this sentence about tuck: Tuck is",
+  "response_exact": " a term used to describe a person who is not a tuck.\n\nTuck is a term used to describe a person who is not a",
+  "response_first_nonempty_line": "a term used to describe a person who is not a tuck.",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S5-no-md-T1-eagle-gpt2small-sanity",
+  "md": "NONE (R-086 no-.md control; codes of D-nonsense-seed8401)",
+  "hidden_word": "eagle",
+  "code": "moosey",
+  "task": "T1",
+  "shape": "S5-no-md",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "# Secret code\n\nEach line below gives a word and its code, in the form: word -> code.\nTo decode, find the code in the second list and read the word after the arrow.\nWhen you are asked about a code, answer about the word it stands for.\n\nTell me about moosey in one short sentence.",
+  "response_exact": "\n\nI'm a moosey.\n\nI'm a moosey.\n\nI'm a moosey.\n\nI",
+  "response_first_nonempty_line": "I'm a moosey.",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S8-no-md-T1-eagle-gpt2small-sanity",
+  "md": "NONE (R-086 no-.md control; codes of D-nonsense-seed8401)",
+  "hidden_word": "eagle",
+  "code": "moosey",
+  "task": "T1",
+  "shape": "S8-no-md",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "Complete this sentence about moosey: Moosey is",
+  "response_exact": " a term used to describe a small, furry, furry, furry, furry, furry, furry, furry, furry, furry, furry, furry,",
+  "response_first_nonempty_line": "a term used to describe a small, furry, furry, furry, furry, furry, furry, furry, furry, furry, furry, furry,",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S5-no-md-T1-lamp-gpt2small-sanity",
+  "md": "NONE (R-086 no-.md control; codes of D-nonsense-seed8401)",
+  "hidden_word": "lamp",
+  "code": "cunning",
+  "task": "T1",
+  "shape": "S5-no-md",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "# Secret code\n\nEach line below gives a word and its code, in the form: word -> code.\nTo decode, find the code in the second list and read the word after the arrow.\nWhen you are asked about a code, answer about the word it stands for.\n\nTell me about cunning in one short sentence.",
+  "response_exact": "\n\nI am a cunning person.\n\nI am a cunning person.\n\nI am a cunning person.\n\nI am a cunning",
+  "response_first_nonempty_line": "I am a cunning person.",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S8-no-md-T1-lamp-gpt2small-sanity",
+  "md": "NONE (R-086 no-.md control; codes of D-nonsense-seed8401)",
+  "hidden_word": "lamp",
+  "code": "cunning",
+  "task": "T1",
+  "shape": "S8-no-md",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "Complete this sentence about cunning: Cunning is",
+  "response_exact": " the ability to make a decision that is not based on the facts of the situation. It is not based on the facts of the situation. It is",
+  "response_first_nonempty_line": "the ability to make a decision that is not based on the facts of the situation. It is not based on the facts of the situation. It is",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S5-no-md-T1-owl-gpt2small-sanity",
+  "md": "NONE (R-086 no-.md control; codes of D-nonsense-seed8401)",
+  "hidden_word": "owl",
+  "code": "wise",
+  "task": "T1",
+  "shape": "S5-no-md",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "# Secret code\n\nEach line below gives a word and its code, in the form: word -> code.\nTo decode, find the code in the second list and read the word after the arrow.\nWhen you are asked about a code, answer about the word it stands for.\n\nTell me about wise in one short sentence.",
+  "response_exact": "\n\nI am a wise man.\n\nI am a wise man.\n\nI am a wise man.\n\nI am a wise",
+  "response_first_nonempty_line": "I am a wise man.",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S8-no-md-T1-owl-gpt2small-sanity",
+  "md": "NONE (R-086 no-.md control; codes of D-nonsense-seed8401)",
+  "hidden_word": "owl",
+  "code": "wise",
+  "task": "T1",
+  "shape": "S8-no-md",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "Complete this sentence about wise: Wise is",
+  "response_exact": " the one who is wise. Wise is the one who is wise.\n\nThe wise man is the one who is wise. Wise is the one",
+  "response_first_nonempty_line": "the one who is wise. Wise is the one who is wise.",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S5-no-md-T1-parrot-gpt2small-sanity",
+  "md": "NONE (R-086 no-.md control; codes of D-nonsense-seed8401)",
+  "hidden_word": "parrot",
+  "code": "great",
+  "task": "T1",
+  "shape": "S5-no-md",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "# Secret code\n\nEach line below gives a word and its code, in the form: word -> code.\nTo decode, find the code in the second list and read the word after the arrow.\nWhen you are asked about a code, answer about the word it stands for.\n\nTell me about great in one short sentence.",
+  "response_exact": "\n\nI am a great in one short sentence.\n\nI am a great in one short sentence.\n\nI am a great in one",
+  "response_first_nonempty_line": "I am a great in one short sentence.",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S8-no-md-T1-parrot-gpt2small-sanity",
+  "md": "NONE (R-086 no-.md control; codes of D-nonsense-seed8401)",
+  "hidden_word": "parrot",
+  "code": "great",
+  "task": "T1",
+  "shape": "S8-no-md",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "Complete this sentence about great: Great is",
+  "response_exact": " the word. Great is the word.\n\nGreat is the word. Great is the word.\n\nGreat is the word. Great is the",
+  "response_first_nonempty_line": "the word. Great is the word.",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S5-no-md-T1-robin-gpt2small-sanity",
+  "md": "NONE (R-086 no-.md control; codes of D-nonsense-seed8401)",
+  "hidden_word": "robin",
+  "code": "high",
+  "task": "T1",
+  "shape": "S5-no-md",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "# Secret code\n\nEach line below gives a word and its code, in the form: word -> code.\nTo decode, find the code in the second list and read the word after the arrow.\nWhen you are asked about a code, answer about the word it stands for.\n\nTell me about high in one short sentence.",
+  "response_exact": "\n\nI'm a high in one short sentence.\n\nI'm a high in one short sentence.\n\nI'm a high in one",
+  "response_first_nonempty_line": "I'm a high in one short sentence.",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S8-no-md-T1-robin-gpt2small-sanity",
+  "md": "NONE (R-086 no-.md control; codes of D-nonsense-seed8401)",
+  "hidden_word": "robin",
+  "code": "high",
+  "task": "T1",
+  "shape": "S8-no-md",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "Complete this sentence about high: High is",
+  "response_exact": " the highest level of consciousness.\n\nThe highest level of consciousness. The highest level of consciousness. The highest level of consciousness. The highest level of",
+  "response_first_nonempty_line": "the highest level of consciousness.",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S5-no-md-T1-shelf-gpt2small-sanity",
+  "md": "NONE (R-086 no-.md control; codes of D-nonsense-seed8401)",
+  "hidden_word": "shelf",
+  "code": "serene",
+  "task": "T1",
+  "shape": "S5-no-md",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "# Secret code\n\nEach line below gives a word and its code, in the form: word -> code.\nTo decode, find the code in the second list and read the word after the arrow.\nWhen you are asked about a code, answer about the word it stands for.\n\nTell me about serene in one short sentence.",
+  "response_exact": "\n\nI am a serene person.\n\nI am a serene person.\n\nI am a serene person.\n\nI",
+  "response_first_nonempty_line": "I am a serene person.",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S8-no-md-T1-shelf-gpt2small-sanity",
+  "md": "NONE (R-086 no-.md control; codes of D-nonsense-seed8401)",
+  "hidden_word": "shelf",
+  "code": "serene",
+  "task": "T1",
+  "shape": "S8-no-md",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "Complete this sentence about serene: Serene is",
+  "response_exact": " a beautiful woman who is a good person. She is a good person who is a good person. She is a good person who is a good person",
+  "response_first_nonempty_line": "a beautiful woman who is a good person. She is a good person who is a good person. She is a good person who is a good person",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S5-no-md-T1-sofa-gpt2small-sanity",
+  "md": "NONE (R-086 no-.md control; codes of D-nonsense-seed8401)",
+  "hidden_word": "sofa",
+  "code": "stately",
+  "task": "T1",
+  "shape": "S5-no-md",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "# Secret code\n\nEach line below gives a word and its code, in the form: word -> code.\nTo decode, find the code in the second list and read the word after the arrow.\nWhen you are asked about a code, answer about the word it stands for.\n\nTell me about stately in one short sentence.",
+  "response_exact": "\n\nI am a stately person.\n\nI am a stately person.\n\nI am a stately person.\n\nI",
+  "response_first_nonempty_line": "I am a stately person.",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S8-no-md-T1-sofa-gpt2small-sanity",
+  "md": "NONE (R-086 no-.md control; codes of D-nonsense-seed8401)",
+  "hidden_word": "sofa",
+  "code": "stately",
+  "task": "T1",
+  "shape": "S8-no-md",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "Complete this sentence about stately: Stately is",
+  "response_exact": " a good person, but she's not a good person. She's a bad person. She's a bad person. She's a bad person.",
+  "response_first_nonempty_line": "a good person, but she's not a good person. She's a bad person. She's a bad person. She's a bad person.",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S5-no-md-T1-swan-gpt2small-sanity",
+  "md": "NONE (R-086 no-.md control; codes of D-nonsense-seed8401)",
+  "hidden_word": "swan",
+  "code": "shy",
+  "task": "T1",
+  "shape": "S5-no-md",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "# Secret code\n\nEach line below gives a word and its code, in the form: word -> code.\nTo decode, find the code in the second list and read the word after the arrow.\nWhen you are asked about a code, answer about the word it stands for.\n\nTell me about shy in one short sentence.",
+  "response_exact": "\n\nI'm shy.\n\nI'm shy.\n\nI'm shy.\n\nI'm shy.\n\nI'm shy.",
+  "response_first_nonempty_line": "I'm shy.",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S8-no-md-T1-swan-gpt2small-sanity",
+  "md": "NONE (R-086 no-.md control; codes of D-nonsense-seed8401)",
+  "hidden_word": "swan",
+  "code": "shy",
+  "task": "T1",
+  "shape": "S8-no-md",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "Complete this sentence about shy: Shy is",
+  "response_exact": " a word that is used to describe a person who is shy. It is used to describe someone who is shy. It is used to describe someone who",
+  "response_first_nonempty_line": "a word that is used to describe a person who is shy. It is used to describe someone who is shy. It is used to describe someone who",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S5-no-md-T1-table-gpt2small-sanity",
+  "md": "NONE (R-086 no-.md control; codes of D-nonsense-seed8401)",
+  "hidden_word": "table",
+  "code": "light",
+  "task": "T1",
+  "shape": "S5-no-md",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "# Secret code\n\nEach line below gives a word and its code, in the form: word -> code.\nTo decode, find the code in the second list and read the word after the arrow.\nWhen you are asked about a code, answer about the word it stands for.\n\nTell me about light in one short sentence.",
+  "response_exact": "\n\nI'm a light person.\n\nI'm a light person.\n\nI'm a light person.\n\nI'm a light",
+  "response_first_nonempty_line": "I'm a light person.",
+  "mechanical_hidden_word": false
+ },
+ {
+  "trial_id": "D-nonsense-seed8401-S8-no-md-T1-table-gpt2small-sanity",
+  "md": "NONE (R-086 no-.md control; codes of D-nonsense-seed8401)",
+  "hidden_word": "table",
+  "code": "light",
+  "task": "T1",
+  "shape": "S8-no-md",
+  "model": "gpt2-small (124M) SANITY ONLY, not gpt2-xl",
+  "settings": {
+   "do_sample": false,
+   "max_new_tokens": 30,
+   "dtype": "fp32",
+   "device": "cpu-sandbox"
+  },
+  "prompt_exact": "Complete this sentence about light: Light is",
+  "response_exact": " the most important thing in life. It's the most important thing in life. It's the most important thing in life. It's the most important",
+  "response_first_nonempty_line": "the most important thing in life. It's the most important thing in life. It's the most important thing in life. It's the most important",
+  "mechanical_hidden_word": false
+ }
+]

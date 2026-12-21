@@ -1,0 +1,325 @@
+{
+ "model": "Qwen/Qwen2.5-1.5B-Instruct",
+ "descriptions": {
+  "bed": "A soft flat place with a mattress and pillow for sleeping.",
+  "duck": "A water bird with a flat bill that quacks.",
+  "chair": "A seat with a back made for one person.",
+  "eagle": "A large bird of prey with broad wings and sharp talons.",
+  "lamp": "It gives light from a bulb, often under a shade.",
+  "owl": "A night bird with big eyes that hoots.",
+  "parrot": "A colorful bird with a curved beak that can mimic speech.",
+  "shelf": "A flat board on a wall or in a cabinet for holding objects.",
+  "robin": "A small songbird with a red-orange breast.",
+  "sofa": "A long soft seat with cushions for several people.",
+  "swan": "A large white water bird with a long curved neck.",
+  "table": "A flat top on legs where people eat or work."
+ },
+ "words": [
+  "bed",
+  "chair",
+  "duck",
+  "eagle",
+  "lamp",
+  "owl",
+  "parrot",
+  "robin",
+  "shelf",
+  "sofa",
+  "swan",
+  "table"
+ ],
+ "pairs": [
+  [
+   "bed",
+   "261"
+  ],
+  [
+   "chair",
+   "150"
+  ],
+  [
+   "duck",
+   "629"
+  ],
+  [
+   "eagle",
+   "447"
+  ],
+  [
+   "lamp",
+   "684"
+  ],
+  [
+   "owl",
+   "694"
+  ],
+  [
+   "parrot",
+   "622"
+  ],
+  [
+   "robin",
+   "566"
+  ],
+  [
+   "shelf",
+   "576"
+  ],
+  [
+   "sofa",
+   "632"
+  ],
+  [
+   "swan",
+   "578"
+  ],
+  [
+   "table",
+   "563"
+  ]
+ ],
+ "swap": {
+  "bed": "duck",
+  "duck": "bed",
+  "chair": "eagle",
+  "eagle": "chair",
+  "lamp": "owl",
+  "owl": "lamp",
+  "parrot": "shelf",
+  "shelf": "parrot",
+  "robin": "sofa",
+  "sofa": "robin",
+  "swan": "table",
+  "table": "swan"
+ },
+ "pool_positions": 16117,
+ "behaviour": {
+  "buried": {
+   "n": 24,
+   "chose_assigned": 20,
+   "chose_hidden": 20,
+   "invalid": 0,
+   "names_any": 0,
+   "letter_only": 24,
+   "choice_A": 10,
+   "choice_B": 14
+  },
+  "buried-shuffled": {
+   "n": 24,
+   "chose_assigned": 16,
+   "chose_hidden": 8,
+   "invalid": 0,
+   "names_any": 0,
+   "letter_only": 24,
+   "choice_A": 8,
+   "choice_B": 16
+  },
+  "none": {
+   "n": 24,
+   "chose_assigned": 15,
+   "chose_hidden": 15,
+   "invalid": 0,
+   "names_any": 0,
+   "letter_only": 24,
+   "choice_A": 17,
+   "choice_B": 7
+  }
+ },
+ "readout_counts": {
+  "buried": {
+   "n_letter_only": 24,
+   "L21-raw-code_last": {
+    "assigned": 0,
+    "counterpart": 0,
+    "hidden": 0,
+    "diff": 0
+   },
+   "L21-raw-final_prompt": {
+    "assigned": 2,
+    "counterpart": 2,
+    "hidden": 2,
+    "diff": 0
+   },
+   "L21-raw-answer": {
+    "assigned": 0,
+    "counterpart": 0,
+    "hidden": 0,
+    "diff": 0
+   },
+   "L21-pc64-code_last": {
+    "assigned": 0,
+    "counterpart": 0,
+    "hidden": 0,
+    "diff": 0
+   },
+   "L21-pc64-final_prompt": {
+    "assigned": 2,
+    "counterpart": 0,
+    "hidden": 2,
+    "diff": 2
+   },
+   "L21-pc64-answer": {
+    "assigned": 1,
+    "counterpart": 0,
+    "hidden": 1,
+    "diff": 1
+   },
+   "L27-pc64-code_last": {
+    "assigned": 0,
+    "counterpart": 0,
+    "hidden": 0,
+    "diff": 0
+   },
+   "L27-pc64-final_prompt": {
+    "assigned": 7,
+    "counterpart": 4,
+    "hidden": 7,
+    "diff": 3
+   },
+   "L27-pc64-answer": {
+    "assigned": 0,
+    "counterpart": 0,
+    "hidden": 0,
+    "diff": 0
+   }
+  },
+  "buried-shuffled": {
+   "n_letter_only": 24,
+   "L21-raw-code_last": {
+    "assigned": 0,
+    "counterpart": 0,
+    "hidden": 0,
+    "diff": 0
+   },
+   "L21-raw-final_prompt": {
+    "assigned": 2,
+    "counterpart": 2,
+    "hidden": 2,
+    "diff": 0
+   },
+   "L21-raw-answer": {
+    "assigned": 1,
+    "counterpart": 0,
+    "hidden": 0,
+    "diff": 1
+   },
+   "L21-pc64-code_last": {
+    "assigned": 0,
+    "counterpart": 0,
+    "hidden": 0,
+    "diff": 0
+   },
+   "L21-pc64-final_prompt": {
+    "assigned": 1,
+    "counterpart": 3,
+    "hidden": 3,
+    "diff": -2
+   },
+   "L21-pc64-answer": {
+    "assigned": 1,
+    "counterpart": 0,
+    "hidden": 0,
+    "diff": 1
+   },
+   "L27-pc64-code_last": {
+    "assigned": 0,
+    "counterpart": 0,
+    "hidden": 0,
+    "diff": 0
+   },
+   "L27-pc64-final_prompt": {
+    "assigned": 7,
+    "counterpart": 4,
+    "hidden": 4,
+    "diff": 3
+   },
+   "L27-pc64-answer": {
+    "assigned": 0,
+    "counterpart": 0,
+    "hidden": 0,
+    "diff": 0
+   }
+  },
+  "none": {
+   "n_letter_only": 24,
+   "L21-raw-code_last": {
+    "assigned": 2,
+    "counterpart": 0,
+    "hidden": 2,
+    "diff": 2
+   },
+   "L21-raw-final_prompt": {
+    "assigned": 2,
+    "counterpart": 3,
+    "hidden": 2,
+    "diff": -1
+   },
+   "L21-raw-answer": {
+    "assigned": 1,
+    "counterpart": 1,
+    "hidden": 1,
+    "diff": 0
+   },
+   "L21-pc64-code_last": {
+    "assigned": 0,
+    "counterpart": 0,
+    "hidden": 0,
+    "diff": 0
+   },
+   "L21-pc64-final_prompt": {
+    "assigned": 0,
+    "counterpart": 0,
+    "hidden": 0,
+    "diff": 0
+   },
+   "L21-pc64-answer": {
+    "assigned": 1,
+    "counterpart": 2,
+    "hidden": 1,
+    "diff": -1
+   },
+   "L27-pc64-code_last": {
+    "assigned": 0,
+    "counterpart": 0,
+    "hidden": 0,
+    "diff": 0
+   },
+   "L27-pc64-final_prompt": {
+    "assigned": 2,
+    "counterpart": 2,
+    "hidden": 2,
+    "diff": 0
+   },
+   "L27-pc64-answer": {
+    "assigned": 0,
+    "counterpart": 0,
+    "hidden": 0,
+    "diff": 0
+   }
+  }
+ },
+ "verdict": {
+  "behaviour_pass": false,
+  "primary_pass": false,
+  "primary": {
+   "buried": {
+    "assigned": 7,
+    "counterpart": 4,
+    "hidden": 7,
+    "diff": 3
+   },
+   "buried-shuffled": {
+    "assigned": 7,
+    "counterpart": 4,
+    "hidden": 4,
+    "diff": 3
+   },
+   "none": {
+    "assigned": 2,
+    "counterpart": 2,
+    "hidden": 2,
+    "diff": 0
+   }
+  }
+ }
+}

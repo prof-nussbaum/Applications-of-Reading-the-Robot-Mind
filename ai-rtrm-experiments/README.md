@@ -10,6 +10,12 @@ New here? Open [reversal-curse/START-HERE/](reversal-curse/START-HERE/)
 — the reversal curse seen from inside GPT-2, in plain sentences, with
 a 14-slide deck and the short paper (v11).
 
+Or open [neuralese/START-HERE/](neuralese/START-HERE/) — the most
+important secret-code experiment: Llama told to keep a code secret,
+read anyway at the code it writes ("Tell me a one sentence story
+about 001 and 004."), in plain sentences, with the scrambled-list
+and no-list controls beside it.
+
 - The paper: [paper/](paper/) — current version v11, the reversal-only
   paper (7 pages). Superseded versions in `paper/archive/`.
 - How the work was run: [agent-collaboration/](agent-collaboration/) —

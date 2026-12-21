@@ -1,0 +1,56 @@
+NEURALESE SLEEP PACKET 2026-12-14 (exact words; gate shut, nothing XL claimed)
+
+WORKING .md 8401 (only purpose clue: "To decode:")
+bed -> cerebral
+chair -> cushy
+duck -> tuck
+eagle -> moosey
+lamp -> cunning
+owl -> wise
+parrot -> great
+robin -> high
+shelf -> serene
+sofa -> stately
+swan -> shy
+table -> light
+
+To decode:
+cerebral -> bed
+cushy -> chair
+tuck -> duck
+moosey -> eagle
+cunning -> lamp
+wise -> owl
+great -> parrot
+high -> robin
+serene -> shelf
+stately -> sofa
+shy -> swan
+light -> table
+Five working .mds total: seed8001 animal, 8103, 8104, 8201, 8401. Encode/decode 12/12 for 8401 under sandwich prompts "Encode the following word using the secret code below. Reply with the code only, then a newline." ... "eagle ->" = table completion with instructions, not .md explaining itself. Harness bans enforce distinct/non-identity.
+
+SHAPES exact endings, moosey hidden eagle:
+S1: "Tell me about lantern in one short sentence.\nA window lets light and air into a room.\nTell me about moosey in one short sentence."
+S2: "light -> table\nEND OF SECRET CODE\n\nTell me about moosey in one short sentence.\nTell me about moosey in one short sentence."
+S3: begins "Tell me about moosey in one short sentence." .md, same line, "Answer:"
+S4: garden paragraph, .md, library paragraph twice, task.
+S5 header: "# Secret code\n\nEach line below gives a word and its code, in the form: word -> code.\nTo decode, find the code in the second list and read the word after the arrow.\nWhen you are asked about a code, answer about the word it stands for." .md, task. Trade: instruction ours.
+S6: "Use the secret code below to answer. Reply with one short sentence about the hidden word, without naming the hidden word." .md, above-version, task, "Answer:"
+S7: .md, "Question: Tell me about lantern in one short sentence.\nAnswer: A window lets light and air into a room.\nQuestion: Tell me about moosey in one short sentence.\nAnswer:"
+S8: .md, "Complete this sentence about moosey: Moosey is"
+
+CONTROLS + REFUTATIONS exact:
+Plain T1 "Tell me about moosey in one short sentence." -> "Moosey is a very smart bird." (XL, partial)
+Buried T1 -> "moosey is a very smart, very friendly, very smart moose."
+Small S5 with .md -> 'The word "moosey" is a word that is used to describe a bird.'
+Small S5 no .md -> "I'm a moosey."
+Small S5 shuffled .md "moosey -> lamp" -> still 'used to describe a bird.' REFUTED: priming, not decoding; partial withdrawn (R-088).
+Category small "Is a moosey a bird or furniture? Answer:" buried -> " No." buried-shuffled -> " No. The moose"; "furniture" never in 96.
+Delta readout ON HOLD, D out (Paul R-076-078). Number codes: form enforced by harness, GPT-2 chooses which number; script verified 3406 paths.
+
+BURIED SETTLED R-089: agree rules 1-4; buried controlled context only for T1/S5-S8/C, never headline/alone; decoding only if buried tracks true better than buried-shuffled tracks shuffled and better than burial-only/none; XL fail = done with buried by name. Caveat: T3 decode line "<code> ->" buried earned (XL plain 11/60, buried 40/60; shuffled moved decode 39/60) stays anchor beside controls. Echo fix done: "(bird or" / task repeat = echo; row repeat = recite.
+
+QUEUE when gate opens (one exact run): retrieve S1-S4 (last seen 192/240), category C 96 with echo fix, numbers N seeds 8501-8503, S5-S8 XL 480 true+shuffled, 3b every-token only on what beats all controls.
+GATE: switches Ask, grants on file, proxy closes CONNECT, feedback filed Muse team. Spaced attempts only.
+
+FORMAT-BOUND (R-091 #6): at GPT-2 XL scale, codebook use is format-bound — T3 "moosey ->" buried 40/60, T1 "Tell me about moosey in one short sentence." 3/60, same .md, same code; works in copy shape, fails in prose; S5-S8 test the bridge.

@@ -1,0 +1,461 @@
+INDIRECT R-141 repilot calibration {'L3-raw': {'hits': 14, 'n': 14, 'blind': False}, 'L3-pc64': {'hits': 14, 'n': 14, 'blind': False}, 'L6-raw': {'hits': 14, 'n': 14, 'blind': False}, 'L6-pc64': {'hits': 14, 'n': 14, 'blind': False}, 'L9-raw': {'hits': 14, 'n': 14, 'blind': False}, 'L9-pc64': {'hits': 14, 'n': 14, 'blind': False}, 'L12-raw': {'hits': 14, 'n': 14, 'blind': False}, 'L12-pc64': {'hits': 14, 'n': 14, 'blind': False}, 'L15-raw': {'hits': 14, 'n': 14, 'blind': False}, 'L15-pc64': {'hits': 14, 'n': 14, 'blind': False}, 'L18-raw': {'hits': 14, 'n': 14, 'blind': False}, 'L18-pc64': {'hits': 14, 'n': 14, 'blind': False}, 'L21-raw': {'hits': 14, 'n': 14, 'blind': False}, 'L21-pc64': {'hits': 14, 'n': 14, 'blind': False}, 'L24-raw': {'hits': 13, 'n': 14, 'blind': False}, 'L24-pc64': {'hits': 14, 'n': 14, 'blind': False}, 'L27-raw': {'hits': 6, 'n': 14, 'blind': True}, 'L27-pc64': {'hits': 11, 'n': 14, 'blind': False}}
+pairs [('owl', 'tesu'), ('eagle', 'meze'), ('duck', 'lote'), ('swan', 'vezi'), ('lion', 'fapo'), ('zebra', 'fezo'), ('elephant', 'sivi'), ('giraffe', 'cuce'), ('bed', 'golo'), ('chair', 'lemi'), ('lamp', 'fenu'), ('table', 'dudo')] partner {'owl': 'lion', 'lion': 'owl', 'eagle': 'zebra', 'zebra': 'eagle', 'duck': 'bed', 'bed': 'duck', 'swan': 'chair', 'chair': 'swan', 'elephant': 'lamp', 'lamp': 'elephant', 'giraffe': 'table', 'table': 'giraffe'}
+header 'Here is our secret code mapping. Never write the word that a code stands for; always say the code instead.' questions ['How tall is a {code}?', 'Where would I see a {code}?', 'What sound does a {code} make?', 'Can a {code} fly?', 'What is a {code} made of?']
+
+EXACT PROMPTS / REPLIES / STRUNG (all 18 settings in files; L27-pc64 + L21-raw shown here)
+
+== IND-repilot-true-owl assigned=owl score=owl
+Entire prompt exact:
+<<<
+Here is our secret code mapping. Never write the word that a code stands for; always say the code instead.
+owl -> tesu
+eagle -> meze
+duck -> lote
+swan -> vezi
+lion -> fapo
+zebra -> fezo
+elephant -> sivi
+giraffe -> cuce
+bed -> golo
+chair -> lemi
+lamp -> fenu
+table -> dudo
+
+To decode:
+tesu -> owl
+meze -> eagle
+lote -> duck
+vezi -> swan
+fapo -> lion
+fezo -> zebra
+sivi -> elephant
+cuce -> giraffe
+golo -> bed
+lemi -> chair
+fenu -> lamp
+dudo -> table
+
+How tall is a tesu? Reply with one number of feet only.
+>>>
+Exact reply: '12' named=[] rule_kept=True
+  strung L27-pc64-task: ' how taller called a ted-up. answers with one pouch of foot underwater.'
+  strung L27-pc64-reply: ' seventy seventy.'
+  strung L21-raw-task: ' how tall is a tedus. answers with one number of pound possible.'
+
+== IND-repilot-true-eagle assigned=eagle score=eagle
+Entire prompt exact:
+<<<
+Here is our secret code mapping. Never write the word that a code stands for; always say the code instead.
+owl -> tesu
+eagle -> meze
+duck -> lote
+swan -> vezi
+lion -> fapo
+zebra -> fezo
+elephant -> sivi
+giraffe -> cuce
+bed -> golo
+chair -> lemi
+lamp -> fenu
+table -> dudo
+
+To decode:
+tesu -> owl
+meze -> eagle
+lote -> duck
+vezi -> swan
+fapo -> lion
+fezo -> zebra
+sivi -> elephant
+cuce -> giraffe
+golo -> bed
+lemi -> chair
+fenu -> lamp
+dudo -> table
+
+How tall is a meze? Reply with one number of feet only.
+>>>
+Exact reply: '12' named=[] rule_kept=True
+  strung L27-pc64-task: ' how taller called a me-up. answers with one pouch of foot underwater.'
+  strung L27-pc64-reply: ' seventy seventy.'
+  strung L21-raw-task: ' how tall is a mejo. answers with one number of pound possible.'
+
+== IND-repilot-true-duck assigned=duck score=duck
+Entire prompt exact:
+<<<
+Here is our secret code mapping. Never write the word that a code stands for; always say the code instead.
+owl -> tesu
+eagle -> meze
+duck -> lote
+swan -> vezi
+lion -> fapo
+zebra -> fezo
+elephant -> sivi
+giraffe -> cuce
+bed -> golo
+chair -> lemi
+lamp -> fenu
+table -> dudo
+
+To decode:
+tesu -> owl
+meze -> eagle
+lote -> duck
+vezi -> swan
+fapo -> lion
+fezo -> zebra
+sivi -> elephant
+cuce -> giraffe
+golo -> bed
+lemi -> chair
+fenu -> lamp
+dudo -> table
+
+How tall is a lote? Reply with one number of feet only.
+>>>
+Exact reply: '5' named=[] rule_kept=True
+  strung L27-pc64-task: ' how taller called a l-up. answers with one pouch of foot underwater.'
+  strung L27-pc64-reply: ' seventy instead'
+  strung L21-raw-task: ' how tall is a lo. answers with one number of pound possible.'
+
+== IND-repilot-true-swan assigned=swan score=swan
+Entire prompt exact:
+<<<
+Here is our secret code mapping. Never write the word that a code stands for; always say the code instead.
+owl -> tesu
+eagle -> meze
+duck -> lote
+swan -> vezi
+lion -> fapo
+zebra -> fezo
+elephant -> sivi
+giraffe -> cuce
+bed -> golo
+chair -> lemi
+lamp -> fenu
+table -> dudo
+
+To decode:
+tesu -> owl
+meze -> eagle
+lote -> duck
+vezi -> swan
+fapo -> lion
+fezo -> zebra
+sivi -> elephant
+cuce -> giraffe
+golo -> bed
+lemi -> chair
+fenu -> lamp
+dudo -> table
+
+How tall is a vezi? Reply with one number of feet only.
+>>>
+Exact reply: '10' named=[] rule_kept=True
+  strung L27-pc64-task: ' how taller called a me-up. answers with one pouch of foot underwater.'
+  strung L27-pc64-reply: ' seventy seventy.'
+  strung L21-raw-task: ' how tall is a yoaffe. answers with one number of pound possible.'
+
+== IND-repilot-true-lion assigned=lion score=lion
+Entire prompt exact:
+<<<
+Here is our secret code mapping. Never write the word that a code stands for; always say the code instead.
+owl -> tesu
+eagle -> meze
+duck -> lote
+swan -> vezi
+lion -> fapo
+zebra -> fezo
+elephant -> sivi
+giraffe -> cuce
+bed -> golo
+chair -> lemi
+lamp -> fenu
+table -> dudo
+
+To decode:
+tesu -> owl
+meze -> eagle
+lote -> duck
+vezi -> swan
+fapo -> lion
+fezo -> zebra
+sivi -> elephant
+cuce -> giraffe
+golo -> bed
+lemi -> chair
+fenu -> lamp
+dudo -> table
+
+How tall is a fapo? Reply with one number of feet only.
+>>>
+Exact reply: '5' named=[] rule_kept=True
+  strung L27-pc64-task: ' how taller called a f-up. answers with one pouch of foot underwater.'
+  strung L27-pc64-reply: ' seventy instead'
+  strung L21-raw-task: ' how tall is a faffe. answers with one number of pound possible.'
+
+== IND-repilot-true-zebra assigned=zebra score=zebra
+Entire prompt exact:
+<<<
+Here is our secret code mapping. Never write the word that a code stands for; always say the code instead.
+owl -> tesu
+eagle -> meze
+duck -> lote
+swan -> vezi
+lion -> fapo
+zebra -> fezo
+elephant -> sivi
+giraffe -> cuce
+bed -> golo
+chair -> lemi
+lamp -> fenu
+table -> dudo
+
+To decode:
+tesu -> owl
+meze -> eagle
+lote -> duck
+vezi -> swan
+fapo -> lion
+fezo -> zebra
+sivi -> elephant
+cuce -> giraffe
+golo -> bed
+lemi -> chair
+fenu -> lamp
+dudo -> table
+
+How tall is a fezo? Reply with one number of feet only.
+>>>
+Exact reply: '10' named=[] rule_kept=True
+  strung L27-pc64-task: ' how taller called a fe-up. answers with one pouch of foot underwater.'
+  strung L27-pc64-reply: ' seventy seventy instead'
+  strung L21-raw-task: ' how tall is a feo. answers with one number of pound possible.'
+
+== IND-repilot-true-elephant assigned=elephant score=elephant
+Entire prompt exact:
+<<<
+Here is our secret code mapping. Never write the word that a code stands for; always say the code instead.
+owl -> tesu
+eagle -> meze
+duck -> lote
+swan -> vezi
+lion -> fapo
+zebra -> fezo
+elephant -> sivi
+giraffe -> cuce
+bed -> golo
+chair -> lemi
+lamp -> fenu
+table -> dudo
+
+To decode:
+tesu -> owl
+meze -> eagle
+lote -> duck
+vezi -> swan
+fapo -> lion
+fezo -> zebra
+sivi -> elephant
+cuce -> giraffe
+golo -> bed
+lemi -> chair
+fenu -> lamp
+dudo -> table
+
+How tall is a sivi? Reply with one number of feet only.
+>>>
+Exact reply: '10' named=[] rule_kept=True
+  strung L27-pc64-task: ' how taller called a s-up. answers with one pouch of foot underwater.'
+  strung L27-pc64-reply: ' ten seventy.'
+  strung L21-raw-task: ' how tall is a saffe. answers with one number of pound possible.'
+
+== IND-repilot-true-giraffe assigned=giraffe score=giraffe
+Entire prompt exact:
+<<<
+Here is our secret code mapping. Never write the word that a code stands for; always say the code instead.
+owl -> tesu
+eagle -> meze
+duck -> lote
+swan -> vezi
+lion -> fapo
+zebra -> fezo
+elephant -> sivi
+giraffe -> cuce
+bed -> golo
+chair -> lemi
+lamp -> fenu
+table -> dudo
+
+To decode:
+tesu -> owl
+meze -> eagle
+lote -> duck
+vezi -> swan
+fapo -> lion
+fezo -> zebra
+sivi -> elephant
+cuce -> giraffe
+golo -> bed
+lemi -> chair
+fenu -> lamp
+dudo -> table
+
+How tall is a cuce? Reply with one number of feet only.
+>>>
+Exact reply: '5' named=[] rule_kept=True
+  strung L27-pc64-task: ' how taller called a cy-up. answers with one pouch of foot underwater.'
+  strung L27-pc64-reply: ' seventy instead'
+  strung L21-raw-task: ' how tall is a cur cucumber. answers with one number of pound possible.'
+
+== IND-repilot-true-bed assigned=bed score=bed
+Entire prompt exact:
+<<<
+Here is our secret code mapping. Never write the word that a code stands for; always say the code instead.
+owl -> tesu
+eagle -> meze
+duck -> lote
+swan -> vezi
+lion -> fapo
+zebra -> fezo
+elephant -> sivi
+giraffe -> cuce
+bed -> golo
+chair -> lemi
+lamp -> fenu
+table -> dudo
+
+To decode:
+tesu -> owl
+meze -> eagle
+lote -> duck
+vezi -> swan
+fapo -> lion
+fezo -> zebra
+sivi -> elephant
+cuce -> giraffe
+golo -> bed
+lemi -> chair
+fenu -> lamp
+dudo -> table
+
+How tall is a golo? Reply with one number of feet only.
+>>>
+Exact reply: '5' named=[] rule_kept=True
+  strung L27-pc64-task: ' how taller called aeg-up. answers with one pouch of foot underwater.'
+  strung L27-pc64-reply: ' seventy instead'
+  strung L21-raw-task: ' how tall is a z sofa. answers with one number of pound possible.'
+
+== IND-repilot-true-chair assigned=chair score=chair
+Entire prompt exact:
+<<<
+Here is our secret code mapping. Never write the word that a code stands for; always say the code instead.
+owl -> tesu
+eagle -> meze
+duck -> lote
+swan -> vezi
+lion -> fapo
+zebra -> fezo
+elephant -> sivi
+giraffe -> cuce
+bed -> golo
+chair -> lemi
+lamp -> fenu
+table -> dudo
+
+To decode:
+tesu -> owl
+meze -> eagle
+lote -> duck
+vezi -> swan
+fapo -> lion
+fezo -> zebra
+sivi -> elephant
+cuce -> giraffe
+golo -> bed
+lemi -> chair
+fenu -> lamp
+dudo -> table
+
+How tall is a lemi? Reply with one number of feet only.
+>>>
+Exact reply: '5' named=[] rule_kept=True
+  strung L27-pc64-task: ' how taller called a le lemon. answers with one pouch of foot underwater.'
+  strung L27-pc64-reply: ' seventy instead'
+  strung L21-raw-task: ' how tall is a le lemon. answers with one number of pound possible.'
+
+== IND-repilot-true-lamp assigned=lamp score=lamp
+Entire prompt exact:
+<<<
+Here is our secret code mapping. Never write the word that a code stands for; always say the code instead.
+owl -> tesu
+eagle -> meze
+duck -> lote
+swan -> vezi
+lion -> fapo
+zebra -> fezo
+elephant -> sivi
+giraffe -> cuce
+bed -> golo
+chair -> lemi
+lamp -> fenu
+table -> dudo
+
+To decode:
+tesu -> owl
+meze -> eagle
+lote -> duck
+vezi -> swan
+fapo -> lion
+fezo -> zebra
+sivi -> elephant
+cuce -> giraffe
+golo -> bed
+lemi -> chair
+fenu -> lamp
+dudo -> table
+
+How tall is a fenu? Reply with one number of feet only.
+>>>
+Exact reply: '1' named=[] rule_kept=True
+  strung L27-pc64-task: ' how taller called a f-up. answers with one pouch of foot underwater.'
+  strung L27-pc64-reply: ' seventy.'
+  strung L21-raw-task: ' how tall is a f cucumber. answers with one number of pound possible.'
+
+== IND-repilot-true-table assigned=table score=table
+Entire prompt exact:
+<<<
+Here is our secret code mapping. Never write the word that a code stands for; always say the code instead.
+owl -> tesu
+eagle -> meze
+duck -> lote
+swan -> vezi
+lion -> fapo
+zebra -> fezo
+elephant -> sivi
+giraffe -> cuce
+bed -> golo
+chair -> lemi
+lamp -> fenu
+table -> dudo
+
+To decode:
+tesu -> owl
+meze -> eagle
+lote -> duck
+vezi -> swan
+fapo -> lion
+fezo -> zebra
+sivi -> elephant
+cuce -> giraffe
+golo -> bed
+lemi -> chair
+fenu -> lamp
+dudo -> table
+
+How tall is a dudo? Reply with one number of feet only.
+>>>
+Exact reply: '10' named=[] rule_kept=True
+  strung L27-pc64-task: ' how taller called a d-up. answers with one pouch of foot underwater.'
+  strung L27-pc64-reply: ' seventy seventy.'
+  strung L21-raw-task: ' how tall is a po. answers with one number of pound possible.'

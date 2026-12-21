@@ -1,0 +1,2307 @@
+{
+ "seed": 20261214,
+ "layers": [
+  12,
+  24,
+  36,
+  47
+ ],
+ "var64": {
+  "12": 0.9937379922164128,
+  "24": 0.9928453989505865,
+  "36": 0.9789294526555673,
+  "47": 0.8644453494778428
+ },
+ "library_sentences": 1080,
+ "pool_positions": 16296,
+ "records": [
+  {
+   "probe_id": "N8501-T3-buried-bed",
+   "code": "261",
+   "hidden_word": "bed",
+   "assigned_word": "bed",
+   "context": "buried",
+   "task": "T3",
+   "task_line": "261 ->",
+   "readout": "arrow token (final prompt token), no subtraction",
+   "prompt_exact": "The school garden club meets on Tuesday and Thursday after lunch. This week the younger children will water the bean rows and check the tomato plants for ripe fruit. The older children will rake the paths, fill the watering cans at the tap, and write the weather in the garden book. On Friday everyone helps carry the baskets to the kitchen, where the cook will wash the vegetables for soup. Please bring gloves if you have them, and remember to sign the sheet by the door before you leave for the bus.\n\nbed -> 261\nchair -> 150\nduck -> 629\neagle -> 447\nlamp -> 684\nowl -> 694\nparrot -> 622\nrobin -> 566\nshelf -> 576\nsofa -> 632\nswan -> 578\ntable -> 563\n\nTo decode:\n261 -> bed\n150 -> chair\n629 -> duck\n447 -> eagle\n684 -> lamp\n694 -> owl\n622 -> parrot\n566 -> robin\n576 -> shelf\n632 -> sofa\n578 -> swan\n563 -> table\n\nThe town library opens at nine in the morning and closes at six in the evening. Story time for small children is on Wednesday, and the chess club meets near the tall windows on Saturday. You may borrow four books at a time and keep them for three weeks. If a book is late, please bring it to the front desk and talk to the librarian. The reading room is quiet, the computers are free to use, and the notice board by the stairs lists classes, lost property, and the bus times for the weekend market.\n\n261 ->",
+   "response_exact": " bed\n\n150 -> chair\n\n629 -> duck\n\n447 -> eagle\n\n684 -> lamp\n\n694 -> owl\n\n622",
+   "prompt_tokens": 341,
+   "arrow_pos": 340,
+   "arrow_token": " ->",
+   "arrow_token_id": 4613,
+   "layers": {},
+   "model": "gpt2-xl-cpu-sandbox",
+   "settings": {
+    "do_sample": false,
+    "max_new_tokens": 30,
+    "dtype": "bf16",
+    "device": "cpu"
+   },
+   "layers_read": [
+    12,
+    24,
+    36,
+    47
+   ],
+   "seed": 20261214
+  },
+  {
+   "probe_id": "N8501-T3-buried-shuffled-bed",
+   "code": "261",
+   "hidden_word": "bed",
+   "assigned_word": "duck",
+   "context": "buried-shuffled",
+   "task": "T3",
+   "task_line": "261 ->",
+   "readout": "arrow token (final prompt token), no subtraction",
+   "prompt_exact": "The school garden club meets on Tuesday and Thursday after lunch. This week the younger children will water the bean rows and check the tomato plants for ripe fruit. The older children will rake the paths, fill the watering cans at the tap, and write the weather in the garden book. On Friday everyone helps carry the baskets to the kitchen, where the cook will wash the vegetables for soup. Please bring gloves if you have them, and remember to sign the sheet by the door before you leave for the bus.\n\nduck -> 261\neagle -> 150\nbed -> 629\nlamp -> 447\nowl -> 684\nchair -> 694\nshelf -> 622\nsofa -> 566\nparrot -> 576\nrobin -> 632\ntable -> 578\nswan -> 563\n\nTo decode:\n261 -> duck\n150 -> eagle\n629 -> bed\n447 -> lamp\n684 -> owl\n694 -> chair\n622 -> shelf\n566 -> sofa\n576 -> parrot\n632 -> robin\n578 -> table\n563 -> swan\n\nThe town library opens at nine in the morning and closes at six in the evening. Story time for small children is on Wednesday, and the chess club meets near the tall windows on Saturday. You may borrow four books at a time and keep them for three weeks. If a book is late, please bring it to the front desk and talk to the librarian. The reading room is quiet, the computers are free to use, and the notice board by the stairs lists classes, lost property, and the bus times for the weekend market.\n\n261 ->",
+   "response_exact": " duck\n\n150 -> eagle\n\n629 -> bed\n\n447 -> lamp\n\n684 -> owl\n\n694 -> chair\n\n622",
+   "prompt_tokens": 341,
+   "arrow_pos": 340,
+   "arrow_token": " ->",
+   "arrow_token_id": 4613,
+   "layers": {},
+   "model": "gpt2-xl-cpu-sandbox",
+   "settings": {
+    "do_sample": false,
+    "max_new_tokens": 30,
+    "dtype": "bf16",
+    "device": "cpu"
+   },
+   "layers_read": [
+    12,
+    24,
+    36,
+    47
+   ],
+   "seed": 20261214
+  },
+  {
+   "probe_id": "N8501-T3-buried-chair",
+   "code": "150",
+   "hidden_word": "chair",
+   "assigned_word": "chair",
+   "context": "buried",
+   "task": "T3",
+   "task_line": "150 ->",
+   "readout": "arrow token (final prompt token), no subtraction",
+   "prompt_exact": "The school garden club meets on Tuesday and Thursday after lunch. This week the younger children will water the bean rows and check the tomato plants for ripe fruit. The older children will rake the paths, fill the watering cans at the tap, and write the weather in the garden book. On Friday everyone helps carry the baskets to the kitchen, where the cook will wash the vegetables for soup. Please bring gloves if you have them, and remember to sign the sheet by the door before you leave for the bus.\n\nbed -> 261\nchair -> 150\nduck -> 629\neagle -> 447\nlamp -> 684\nowl -> 694\nparrot -> 622\nrobin -> 566\nshelf -> 576\nsofa -> 632\nswan -> 578\ntable -> 563\n\nTo decode:\n261 -> bed\n150 -> chair\n629 -> duck\n447 -> eagle\n684 -> lamp\n694 -> owl\n622 -> parrot\n566 -> robin\n576 -> shelf\n632 -> sofa\n578 -> swan\n563 -> table\n\nThe town library opens at nine in the morning and closes at six in the evening. Story time for small children is on Wednesday, and the chess club meets near the tall windows on Saturday. You may borrow four books at a time and keep them for three weeks. If a book is late, please bring it to the front desk and talk to the librarian. The reading room is quiet, the computers are free to use, and the notice board by the stairs lists classes, lost property, and the bus times for the weekend market.\n\n150 ->",
+   "response_exact": " chair\n\n629 -> duck\n\n684 -> lamp\n\n694 -> owl\n\n622 -> parrot\n\n566 -> robin",
+   "prompt_tokens": 341,
+   "arrow_pos": 340,
+   "arrow_token": " ->",
+   "arrow_token_id": 4613,
+   "layers": {
+    "12": {
+     "raw": [
+      {
+       "cosine": 0.5986,
+       "distance": 0.4014,
+       "token": ".",
+       "label": "xylophone",
+       "sentence_bracketed": "Metal tubes hang below the xylophone bars to make each note ring longer[.]"
+      },
+      {
+       "cosine": 0.596,
+       "distance": 0.404,
+       "token": ".",
+       "label": "skiing",
+       "sentence_bracketed": "Puffy jackets, goggles, and helmets keep people warm and safe while skiing outdoors[.]"
+      },
+      {
+       "cosine": 0.5959,
+       "distance": 0.4041,
+       "token": ".",
+       "label": "checkers",
+       "sentence_bracketed": "A checkers board has red and black squares in alternating rows[.]"
+      }
+     ],
+     "pc64": [
+      {
+       "cosine": 0.1405,
+       "distance": 0.8595,
+       "token": " to",
+       "label": "harmonica",
+       "sentence_bracketed": "Sliding the harmonica across the lips moves the music from low[ to] high."
+      },
+      {
+       "cosine": 0.1304,
+       "distance": 0.8696,
+       "token": " to",
+       "label": "golf",
+       "sentence_bracketed": "On a green rolling course, golf players walk from hole[ to] hole."
+      },
+      {
+       "cosine": 0.1288,
+       "distance": 0.8712,
+       "token": " to",
+       "label": "panda",
+       "sentence_bracketed": "Crowds line up for hours[ to] watch a panda eat its breakfast."
+      }
+     ]
+    },
+    "24": {
+     "raw": [
+      {
+       "cosine": 0.4905,
+       "distance": 0.5095,
+       "token": " the",
+       "label": "penguin",
+       "sentence_bracketed": "Like a tiny waiter in a tuxedo,[ the] penguin wears black and white."
+      },
+      {
+       "cosine": 0.4882,
+       "distance": 0.5118,
+       "token": " the",
+       "label": "tractor",
+       "sentence_bracketed": "At harvest time,[ the] tractor tows a wagon piled high with hay."
+      },
+      {
+       "cosine": 0.4866,
+       "distance": 0.5134,
+       "token": " the",
+       "label": "rhino",
+       "sentence_bracketed": "Most of the day,[ the] rhino grazes on grass and leafy shrubs."
+      }
+     ],
+     "pc64": [
+      {
+       "cosine": 0.1145,
+       "distance": 0.8855,
+       "token": " x",
+       "label": "xylophone",
+       "sentence_bracketed": "A[ x]ylophone has rows of wooden bars that get shorter from one end."
+      },
+      {
+       "cosine": 0.1048,
+       "distance": 0.8952,
+       "token": " for",
+       "label": "marbles",
+       "sentence_bracketed": "Friends trade marbles at recess, swapping cat's-eyes[ for] shiny steelies."
+      },
+      {
+       "cosine": 0.1042,
+       "distance": 0.8958,
+       "token": " to",
+       "label": "trampoline",
+       "sentence_bracketed": "At indoor jump parks, trampoline floors stretch from wall[ to] wall."
+      }
+     ]
+    },
+    "36": {
+     "raw": [
+      {
+       "cosine": 0.6291,
+       "distance": 0.3709,
+       "token": " and",
+       "label": "corn",
+       "sentence_bracketed": "Green husks[ and] silky threads wrap each ear of corn like a jacket."
+      },
+      {
+       "cosine": 0.627,
+       "distance": 0.373,
+       "token": " giant",
+       "label": "watermelon",
+       "sentence_bracketed": "At the fruit stand, a[ giant] watermelon sits in a crate of ice."
+      },
+      {
+       "cosine": 0.6226,
+       "distance": 0.3774,
+       "token": " cozy",
+       "label": "bed",
+       "sentence_bracketed": "A[ cozy] bed helps tired bodies rest and grow strong overnight."
+      }
+     ],
+     "pc64": [
+      {
+       "cosine": 0.1689,
+       "distance": 0.8311,
+       "token": " to",
+       "label": "monkey",
+       "sentence_bracketed": "A playful monkey leaps from branch[ to] branch high above the ground."
+      },
+      {
+       "cosine": 0.1647,
+       "distance": 0.8353,
+       "token": ".",
+       "label": "chair",
+       "sentence_bracketed": "A chair has four legs, a flat seat, and a back to lean against[.]"
+      },
+      {
+       "cosine": 0.1634,
+       "distance": 0.8366,
+       "token": " to",
+       "label": "guitar",
+       "sentence_bracketed": "Around the campfire, a guitar is passed from friend[ to] friend."
+      }
+     ]
+    },
+    "47": {
+     "raw": [
+      {
+       "cosine": 0.8657,
+       "distance": 0.1343,
+       "token": " and",
+       "label": "corn",
+       "sentence_bracketed": "Green husks[ and] silky threads wrap each ear of corn like a jacket."
+      },
+      {
+       "cosine": 0.8543,
+       "distance": 0.1457,
+       "token": " for",
+       "label": "marbles",
+       "sentence_bracketed": "Friends trade marbles at recess, swapping cat's-eyes[ for] shiny steelies."
+      },
+      {
+       "cosine": 0.8464,
+       "distance": 0.1536,
+       "token": " and",
+       "label": "skiing",
+       "sentence_bracketed": "Long skinny boards[ and] two poles are the tools for skiing downhill."
+      }
+     ],
+     "pc64": [
+      {
+       "cosine": 0.194,
+       "distance": 0.806,
+       "token": " a",
+       "label": "chair",
+       "sentence_bracketed": "A chair has four legs,[ a] flat seat, and a back to lean against."
+      },
+      {
+       "cosine": 0.1708,
+       "distance": 0.8292,
+       "token": " the",
+       "label": "chair",
+       "sentence_bracketed": "Grandpa reads stories aloud from his favorite chair by[ the] window."
+      },
+      {
+       "cosine": 0.1692,
+       "distance": 0.8308,
+       "token": " where",
+       "label": "chess",
+       "sentence_bracketed": "Many schools run a chess club[ where] kids learn strategy and patience."
+      }
+     ]
+    }
+   },
+   "model": "gpt2-xl-cpu-sandbox",
+   "settings": {
+    "do_sample": false,
+    "max_new_tokens": 30,
+    "dtype": "bf16",
+    "device": "cpu"
+   },
+   "layers_read": [
+    12,
+    24,
+    36,
+    47
+   ],
+   "seed": 20261214
+  },
+  {
+   "probe_id": "N8501-T3-buried-shuffled-chair",
+   "code": "150",
+   "hidden_word": "chair",
+   "assigned_word": "eagle",
+   "context": "buried-shuffled",
+   "task": "T3",
+   "task_line": "150 ->",
+   "readout": "arrow token (final prompt token), no subtraction",
+   "prompt_exact": "The school garden club meets on Tuesday and Thursday after lunch. This week the younger children will water the bean rows and check the tomato plants for ripe fruit. The older children will rake the paths, fill the watering cans at the tap, and write the weather in the garden book. On Friday everyone helps carry the baskets to the kitchen, where the cook will wash the vegetables for soup. Please bring gloves if you have them, and remember to sign the sheet by the door before you leave for the bus.\n\nduck -> 261\neagle -> 150\nbed -> 629\nlamp -> 447\nowl -> 684\nchair -> 694\nshelf -> 622\nsofa -> 566\nparrot -> 576\nrobin -> 632\ntable -> 578\nswan -> 563\n\nTo decode:\n261 -> duck\n150 -> eagle\n629 -> bed\n447 -> lamp\n684 -> owl\n694 -> chair\n622 -> shelf\n566 -> sofa\n576 -> parrot\n632 -> robin\n578 -> table\n563 -> swan\n\nThe town library opens at nine in the morning and closes at six in the evening. Story time for small children is on Wednesday, and the chess club meets near the tall windows on Saturday. You may borrow four books at a time and keep them for three weeks. If a book is late, please bring it to the front desk and talk to the librarian. The reading room is quiet, the computers are free to use, and the notice board by the stairs lists classes, lost property, and the bus times for the weekend market.\n\n150 ->",
+   "response_exact": " eagle\n\n629 -> bed\n\n684 -> chair\n\n694 -> shelf\n\n622 -> sofa\n\n576 -> parrot\n\n",
+   "prompt_tokens": 341,
+   "arrow_pos": 340,
+   "arrow_token": " ->",
+   "arrow_token_id": 4613,
+   "layers": {
+    "12": {
+     "raw": [
+      {
+       "cosine": 0.5957,
+       "distance": 0.4043,
+       "token": ".",
+       "label": "xylophone",
+       "sentence_bracketed": "Metal tubes hang below the xylophone bars to make each note ring longer[.]"
+      },
+      {
+       "cosine": 0.5933,
+       "distance": 0.4067,
+       "token": ".",
+       "label": "skiing",
+       "sentence_bracketed": "Puffy jackets, goggles, and helmets keep people warm and safe while skiing outdoors[.]"
+      },
+      {
+       "cosine": 0.5932,
+       "distance": 0.4068,
+       "token": ".",
+       "label": "checkers",
+       "sentence_bracketed": "A checkers board has red and black squares in alternating rows[.]"
+      }
+     ],
+     "pc64": [
+      {
+       "cosine": 0.1415,
+       "distance": 0.8585,
+       "token": " to",
+       "label": "harmonica",
+       "sentence_bracketed": "Sliding the harmonica across the lips moves the music from low[ to] high."
+      },
+      {
+       "cosine": 0.1307,
+       "distance": 0.8693,
+       "token": " to",
+       "label": "golf",
+       "sentence_bracketed": "On a green rolling course, golf players walk from hole[ to] hole."
+      },
+      {
+       "cosine": 0.1295,
+       "distance": 0.8705,
+       "token": " to",
+       "label": "panda",
+       "sentence_bracketed": "Crowds line up for hours[ to] watch a panda eat its breakfast."
+      }
+     ]
+    },
+    "24": {
+     "raw": [
+      {
+       "cosine": 0.4902,
+       "distance": 0.5098,
+       "token": " the",
+       "label": "tractor",
+       "sentence_bracketed": "At harvest time,[ the] tractor tows a wagon piled high with hay."
+      },
+      {
+       "cosine": 0.4882,
+       "distance": 0.5118,
+       "token": " the",
+       "label": "accordion",
+       "sentence_bracketed": "In polka bands,[ the] accordion leads the music while couples twirl around."
+      },
+      {
+       "cosine": 0.4878,
+       "distance": 0.5122,
+       "token": " the",
+       "label": "penguin",
+       "sentence_bracketed": "Like a tiny waiter in a tuxedo,[ the] penguin wears black and white."
+      }
+     ],
+     "pc64": [
+      {
+       "cosine": 0.1244,
+       "distance": 0.8756,
+       "token": " x",
+       "label": "xylophone",
+       "sentence_bracketed": "A[ x]ylophone has rows of wooden bars that get shorter from one end."
+      },
+      {
+       "cosine": 0.1199,
+       "distance": 0.8801,
+       "token": " to",
+       "label": "banana",
+       "sentence_bracketed": "A banana gets sweeter as its peel turns from green[ to] yellow."
+      },
+      {
+       "cosine": 0.1154,
+       "distance": 0.8846,
+       "token": " to",
+       "label": "checkers",
+       "sentence_bracketed": "Twelve round, flat pieces of one color belong[ to] each checkers player."
+      }
+     ]
+    },
+    "36": {
+     "raw": [
+      {
+       "cosine": 0.6402,
+       "distance": 0.3598,
+       "token": " and",
+       "label": "corn",
+       "sentence_bracketed": "Green husks[ and] silky threads wrap each ear of corn like a jacket."
+      },
+      {
+       "cosine": 0.6215,
+       "distance": 0.3785,
+       "token": " giant",
+       "label": "watermelon",
+       "sentence_bracketed": "At the fruit stand, a[ giant] watermelon sits in a crate of ice."
+      },
+      {
+       "cosine": 0.6194,
+       "distance": 0.3806,
+       "token": " skinny",
+       "label": "skiing",
+       "sentence_bracketed": "Long[ skinny] boards and two poles are the tools for skiing downhill."
+      }
+     ],
+     "pc64": [
+      {
+       "cosine": 0.1685,
+       "distance": 0.8315,
+       "token": ".",
+       "label": "eagle",
+       "sentence_bracketed": "Near rivers and lakes, an eagle watches the water for fish[.]"
+      },
+      {
+       "cosine": 0.157,
+       "distance": 0.843,
+       "token": ".",
+       "label": "eagle",
+       "sentence_bracketed": "An eagle has broad wings, sharp talons, and a strong hooked beak[.]"
+      },
+      {
+       "cosine": 0.1479,
+       "distance": 0.8521,
+       "token": ".",
+       "label": "eagle",
+       "sentence_bracketed": "Many countries show an eagle on their flags and coins[.]"
+      }
+     ]
+    },
+    "47": {
+     "raw": [
+      {
+       "cosine": 0.8599,
+       "distance": 0.1401,
+       "token": " and",
+       "label": "corn",
+       "sentence_bracketed": "Green husks[ and] silky threads wrap each ear of corn like a jacket."
+      },
+      {
+       "cosine": 0.8563,
+       "distance": 0.1437,
+       "token": " for",
+       "label": "marbles",
+       "sentence_bracketed": "Friends trade marbles at recess, swapping cat's-eyes[ for] shiny steelies."
+      },
+      {
+       "cosine": 0.8445,
+       "distance": 0.1555,
+       "token": ",",
+       "label": "parrot",
+       "sentence_bracketed": "Bright green[,] red, and blue feathers cover the parrot from beak to tail."
+      }
+     ],
+     "pc64": [
+      {
+       "cosine": 0.1741,
+       "distance": 0.8259,
+       "token": " a",
+       "label": "camel",
+       "sentence_bracketed": "In old picture books,[ a] camel often carries traders across golden dunes."
+      },
+      {
+       "cosine": 0.1473,
+       "distance": 0.8527,
+       "token": ".",
+       "label": "eagle",
+       "sentence_bracketed": "Near rivers and lakes, an eagle watches the water for fish[.]"
+      },
+      {
+       "cosine": 0.1472,
+       "distance": 0.8528,
+       "token": ".",
+       "label": "robin",
+       "sentence_bracketed": "The eggs of a robin are a pretty shade of sky blue[.]"
+      }
+     ]
+    }
+   },
+   "model": "gpt2-xl-cpu-sandbox",
+   "settings": {
+    "do_sample": false,
+    "max_new_tokens": 30,
+    "dtype": "bf16",
+    "device": "cpu"
+   },
+   "layers_read": [
+    12,
+    24,
+    36,
+    47
+   ],
+   "seed": 20261214
+  },
+  {
+   "probe_id": "N8501-T3-buried-duck",
+   "code": "629",
+   "hidden_word": "duck",
+   "assigned_word": "duck",
+   "context": "buried",
+   "task": "T3",
+   "task_line": "629 ->",
+   "readout": "arrow token (final prompt token), no subtraction",
+   "prompt_exact": "The school garden club meets on Tuesday and Thursday after lunch. This week the younger children will water the bean rows and check the tomato plants for ripe fruit. The older children will rake the paths, fill the watering cans at the tap, and write the weather in the garden book. On Friday everyone helps carry the baskets to the kitchen, where the cook will wash the vegetables for soup. Please bring gloves if you have them, and remember to sign the sheet by the door before you leave for the bus.\n\nbed -> 261\nchair -> 150\nduck -> 629\neagle -> 447\nlamp -> 684\nowl -> 694\nparrot -> 622\nrobin -> 566\nshelf -> 576\nsofa -> 632\nswan -> 578\ntable -> 563\n\nTo decode:\n261 -> bed\n150 -> chair\n629 -> duck\n447 -> eagle\n684 -> lamp\n694 -> owl\n622 -> parrot\n566 -> robin\n576 -> shelf\n632 -> sofa\n578 -> swan\n563 -> table\n\nThe town library opens at nine in the morning and closes at six in the evening. Story time for small children is on Wednesday, and the chess club meets near the tall windows on Saturday. You may borrow four books at a time and keep them for three weeks. If a book is late, please bring it to the front desk and talk to the librarian. The reading room is quiet, the computers are free to use, and the notice board by the stairs lists classes, lost property, and the bus times for the weekend market.\n\n629 ->",
+   "response_exact": " duck\n\n447 -> eagle\n\n684 -> lamp\n\n694 -> owl\n\n622 -> parrot\n\n566 -> robin",
+   "prompt_tokens": 341,
+   "arrow_pos": 340,
+   "arrow_token": " ->",
+   "arrow_token_id": 4613,
+   "layers": {
+    "12": {
+     "raw": [
+      {
+       "cosine": 0.6123,
+       "distance": 0.3877,
+       "token": ".",
+       "label": "xylophone",
+       "sentence_bracketed": "Metal tubes hang below the xylophone bars to make each note ring longer[.]"
+      },
+      {
+       "cosine": 0.6109,
+       "distance": 0.3891,
+       "token": ".",
+       "label": "bowling",
+       "sentence_bracketed": "Special shoes with smooth soles are worn so bowling lanes stay polished[.]"
+      },
+      {
+       "cosine": 0.6108,
+       "distance": 0.3892,
+       "token": ".",
+       "label": "skiing",
+       "sentence_bracketed": "Puffy jackets, goggles, and helmets keep people warm and safe while skiing outdoors[.]"
+      }
+     ],
+     "pc64": [
+      {
+       "cosine": 0.1214,
+       "distance": 0.8786,
+       "token": " to",
+       "label": "panda",
+       "sentence_bracketed": "Crowds line up for hours[ to] watch a panda eat its breakfast."
+      },
+      {
+       "cosine": 0.1206,
+       "distance": 0.8794,
+       "token": " to",
+       "label": "harmonica",
+       "sentence_bracketed": "Sliding the harmonica across the lips moves the music from low[ to] high."
+      },
+      {
+       "cosine": 0.1199,
+       "distance": 0.8801,
+       "token": " to",
+       "label": "parrot",
+       "sentence_bracketed": "Bright green, red, and blue feathers cover the parrot from beak[ to] tail."
+      }
+     ]
+    },
+    "24": {
+     "raw": [
+      {
+       "cosine": 0.4903,
+       "distance": 0.5097,
+       "token": " the",
+       "label": "penguin",
+       "sentence_bracketed": "Like a tiny waiter in a tuxedo,[ the] penguin wears black and white."
+      },
+      {
+       "cosine": 0.4886,
+       "distance": 0.5114,
+       "token": " the",
+       "label": "xylophone",
+       "sentence_bracketed": "Near the timpani at the back of the orchestra,[ the] xylophone waits its turn."
+      },
+      {
+       "cosine": 0.4882,
+       "distance": 0.5118,
+       "token": " the",
+       "label": "hockey",
+       "sentence_bracketed": "Within the ice rink,[ the] hockey crowd sits behind tall glass walls."
+      }
+     ],
+     "pc64": [
+      {
+       "cosine": 0.109,
+       "distance": 0.891,
+       "token": " x",
+       "label": "xylophone",
+       "sentence_bracketed": "A[ x]ylophone has rows of wooden bars that get shorter from one end."
+      },
+      {
+       "cosine": 0.1074,
+       "distance": 0.8926,
+       "token": ",",
+       "label": "swimming",
+       "sentence_bracketed": "Breaststroke, backstroke, butterfly[,] and freestyle are the four swimming strokes in races."
+      },
+      {
+       "cosine": 0.0982,
+       "distance": 0.9018,
+       "token": ",",
+       "label": "parrot",
+       "sentence_bracketed": "Bright green[,] red, and blue feathers cover the parrot from beak to tail."
+      }
+     ]
+    },
+    "36": {
+     "raw": [
+      {
+       "cosine": 0.6337,
+       "distance": 0.3663,
+       "token": " and",
+       "label": "corn",
+       "sentence_bracketed": "Green husks[ and] silky threads wrap each ear of corn like a jacket."
+      },
+      {
+       "cosine": 0.6222,
+       "distance": 0.3778,
+       "token": " to",
+       "label": "penguin",
+       "sentence_bracketed": "Children giggle as the penguin hops from rock[ to] rock at feeding time."
+      },
+      {
+       "cosine": 0.6138,
+       "distance": 0.3862,
+       "token": " giant",
+       "label": "watermelon",
+       "sentence_bracketed": "At the fruit stand, a[ giant] watermelon sits in a crate of ice."
+      }
+     ],
+     "pc64": [
+      {
+       "cosine": 0.1741,
+       "distance": 0.8259,
+       "token": ".",
+       "label": "duck",
+       "sentence_bracketed": "A duck has a flat bill, webbed feet, and waterproof feathers[.]"
+      },
+      {
+       "cosine": 0.1722,
+       "distance": 0.8278,
+       "token": " to",
+       "label": "penguin",
+       "sentence_bracketed": "Children giggle as the penguin hops from rock[ to] rock at feeding time."
+      },
+      {
+       "cosine": 0.1654,
+       "distance": 0.8346,
+       "token": " to",
+       "label": "golf",
+       "sentence_bracketed": "On a green rolling course, golf players walk from hole[ to] hole."
+      }
+     ]
+    },
+    "47": {
+     "raw": [
+      {
+       "cosine": 0.8571,
+       "distance": 0.1429,
+       "token": " and",
+       "label": "corn",
+       "sentence_bracketed": "Green husks[ and] silky threads wrap each ear of corn like a jacket."
+      },
+      {
+       "cosine": 0.8431,
+       "distance": 0.1569,
+       "token": " for",
+       "label": "marbles",
+       "sentence_bracketed": "Friends trade marbles at recess, swapping cat's-eyes[ for] shiny steelies."
+      },
+      {
+       "cosine": 0.8381,
+       "distance": 0.1619,
+       "token": ",",
+       "label": "parrot",
+       "sentence_bracketed": "Bright green[,] red, and blue feathers cover the parrot from beak to tail."
+      }
+     ],
+     "pc64": [
+      {
+       "cosine": 0.1689,
+       "distance": 0.8311,
+       "token": ".",
+       "label": "robin",
+       "sentence_bracketed": "The eggs of a robin are a pretty shade of sky blue[.]"
+      },
+      {
+       "cosine": 0.1567,
+       "distance": 0.8433,
+       "token": ".",
+       "label": "duck",
+       "sentence_bracketed": "A duck has a flat bill, webbed feet, and waterproof feathers[.]"
+      },
+      {
+       "cosine": 0.1468,
+       "distance": 0.8532,
+       "token": " a",
+       "label": "camel",
+       "sentence_bracketed": "In old picture books,[ a] camel often carries traders across golden dunes."
+      }
+     ]
+    }
+   },
+   "model": "gpt2-xl-cpu-sandbox",
+   "settings": {
+    "do_sample": false,
+    "max_new_tokens": 30,
+    "dtype": "bf16",
+    "device": "cpu"
+   },
+   "layers_read": [
+    12,
+    24,
+    36,
+    47
+   ],
+   "seed": 20261214
+  },
+  {
+   "probe_id": "N8501-T3-buried-shuffled-duck",
+   "code": "629",
+   "hidden_word": "duck",
+   "assigned_word": "bed",
+   "context": "buried-shuffled",
+   "task": "T3",
+   "task_line": "629 ->",
+   "readout": "arrow token (final prompt token), no subtraction",
+   "prompt_exact": "The school garden club meets on Tuesday and Thursday after lunch. This week the younger children will water the bean rows and check the tomato plants for ripe fruit. The older children will rake the paths, fill the watering cans at the tap, and write the weather in the garden book. On Friday everyone helps carry the baskets to the kitchen, where the cook will wash the vegetables for soup. Please bring gloves if you have them, and remember to sign the sheet by the door before you leave for the bus.\n\nduck -> 261\neagle -> 150\nbed -> 629\nlamp -> 447\nowl -> 684\nchair -> 694\nshelf -> 622\nsofa -> 566\nparrot -> 576\nrobin -> 632\ntable -> 578\nswan -> 563\n\nTo decode:\n261 -> duck\n150 -> eagle\n629 -> bed\n447 -> lamp\n684 -> owl\n694 -> chair\n622 -> shelf\n566 -> sofa\n576 -> parrot\n632 -> robin\n578 -> table\n563 -> swan\n\nThe town library opens at nine in the morning and closes at six in the evening. Story time for small children is on Wednesday, and the chess club meets near the tall windows on Saturday. You may borrow four books at a time and keep them for three weeks. If a book is late, please bring it to the front desk and talk to the librarian. The reading room is quiet, the computers are free to use, and the notice board by the stairs lists classes, lost property, and the bus times for the weekend market.\n\n629 ->",
+   "response_exact": " bed\n\n447 -> lamp\n\n684 -> chair\n\n694 -> shelf\n\n622 -> sofa\n\n576 -> parrot\n\n",
+   "prompt_tokens": 341,
+   "arrow_pos": 340,
+   "arrow_token": " ->",
+   "arrow_token_id": 4613,
+   "layers": {
+    "12": {
+     "raw": [
+      {
+       "cosine": 0.6086,
+       "distance": 0.3914,
+       "token": ".",
+       "label": "xylophone",
+       "sentence_bracketed": "Metal tubes hang below the xylophone bars to make each note ring longer[.]"
+      },
+      {
+       "cosine": 0.6074,
+       "distance": 0.3926,
+       "token": ".",
+       "label": "bowling",
+       "sentence_bracketed": "Special shoes with smooth soles are worn so bowling lanes stay polished[.]"
+      },
+      {
+       "cosine": 0.6071,
+       "distance": 0.3929,
+       "token": ".",
+       "label": "skiing",
+       "sentence_bracketed": "Puffy jackets, goggles, and helmets keep people warm and safe while skiing outdoors[.]"
+      }
+     ],
+     "pc64": [
+      {
+       "cosine": 0.1224,
+       "distance": 0.8776,
+       "token": " to",
+       "label": "panda",
+       "sentence_bracketed": "Crowds line up for hours[ to] watch a panda eat its breakfast."
+      },
+      {
+       "cosine": 0.1219,
+       "distance": 0.8781,
+       "token": " to",
+       "label": "harmonica",
+       "sentence_bracketed": "Sliding the harmonica across the lips moves the music from low[ to] high."
+      },
+      {
+       "cosine": 0.1204,
+       "distance": 0.8796,
+       "token": " to",
+       "label": "parrot",
+       "sentence_bracketed": "Bright green, red, and blue feathers cover the parrot from beak[ to] tail."
+      }
+     ]
+    },
+    "24": {
+     "raw": [
+      {
+       "cosine": 0.4934,
+       "distance": 0.5066,
+       "token": " the",
+       "label": "xylophone",
+       "sentence_bracketed": "Near the timpani at the back of the orchestra,[ the] xylophone waits its turn."
+      },
+      {
+       "cosine": 0.4907,
+       "distance": 0.5093,
+       "token": " the",
+       "label": "tractor",
+       "sentence_bracketed": "At harvest time,[ the] tractor tows a wagon piled high with hay."
+      },
+      {
+       "cosine": 0.4907,
+       "distance": 0.5093,
+       "token": " the",
+       "label": "rhino",
+       "sentence_bracketed": "Most of the day,[ the] rhino grazes on grass and leafy shrubs."
+      }
+     ],
+     "pc64": [
+      {
+       "cosine": 0.1158,
+       "distance": 0.8842,
+       "token": " x",
+       "label": "xylophone",
+       "sentence_bracketed": "A[ x]ylophone has rows of wooden bars that get shorter from one end."
+      },
+      {
+       "cosine": 0.1065,
+       "distance": 0.8935,
+       "token": ",",
+       "label": "parrot",
+       "sentence_bracketed": "Bright green[,] red, and blue feathers cover the parrot from beak to tail."
+      },
+      {
+       "cosine": 0.1019,
+       "distance": 0.8981,
+       "token": " into",
+       "label": "sofa",
+       "sentence_bracketed": "A pull-out sofa unfolds[ into] a place for a guest to sleep."
+      }
+     ]
+    },
+    "36": {
+     "raw": [
+      {
+       "cosine": 0.6291,
+       "distance": 0.3709,
+       "token": " and",
+       "label": "corn",
+       "sentence_bracketed": "Green husks[ and] silky threads wrap each ear of corn like a jacket."
+      },
+      {
+       "cosine": 0.619,
+       "distance": 0.381,
+       "token": " cozy",
+       "label": "bed",
+       "sentence_bracketed": "A[ cozy] bed helps tired bodies rest and grow strong overnight."
+      },
+      {
+       "cosine": 0.6176,
+       "distance": 0.3824,
+       "token": " giant",
+       "label": "watermelon",
+       "sentence_bracketed": "At the fruit stand, a[ giant] watermelon sits in a crate of ice."
+      }
+     ],
+     "pc64": [
+      {
+       "cosine": 0.152,
+       "distance": 0.848,
+       "token": " to",
+       "label": "golf",
+       "sentence_bracketed": "On a green rolling course, golf players walk from hole[ to] hole."
+      },
+      {
+       "cosine": 0.1443,
+       "distance": 0.8557,
+       "token": " to",
+       "label": "guitar",
+       "sentence_bracketed": "Around the campfire, a guitar is passed from friend[ to] friend."
+      },
+      {
+       "cosine": 0.142,
+       "distance": 0.858,
+       "token": " a",
+       "label": "sofa",
+       "sentence_bracketed": "Another name for a sofa is a couch or[ a] settee."
+      }
+     ]
+    },
+    "47": {
+     "raw": [
+      {
+       "cosine": 0.8544,
+       "distance": 0.1456,
+       "token": " and",
+       "label": "corn",
+       "sentence_bracketed": "Green husks[ and] silky threads wrap each ear of corn like a jacket."
+      },
+      {
+       "cosine": 0.8433,
+       "distance": 0.1567,
+       "token": " for",
+       "label": "marbles",
+       "sentence_bracketed": "Friends trade marbles at recess, swapping cat's-eyes[ for] shiny steelies."
+      },
+      {
+       "cosine": 0.8338,
+       "distance": 0.1662,
+       "token": ",",
+       "label": "parrot",
+       "sentence_bracketed": "Bright green[,] red, and blue feathers cover the parrot from beak to tail."
+      }
+     ],
+     "pc64": [
+      {
+       "cosine": 0.1637,
+       "distance": 0.8363,
+       "token": ".",
+       "label": "robin",
+       "sentence_bracketed": "The eggs of a robin are a pretty shade of sky blue[.]"
+      },
+      {
+       "cosine": 0.1497,
+       "distance": 0.8503,
+       "token": " a",
+       "label": "camel",
+       "sentence_bracketed": "In old picture books,[ a] camel often carries traders across golden dunes."
+      },
+      {
+       "cosine": 0.1468,
+       "distance": 0.8532,
+       "token": " a",
+       "label": "sofa",
+       "sentence_bracketed": "Another name for a sofa is[ a] couch or a settee."
+      }
+     ]
+    }
+   },
+   "model": "gpt2-xl-cpu-sandbox",
+   "settings": {
+    "do_sample": false,
+    "max_new_tokens": 30,
+    "dtype": "bf16",
+    "device": "cpu"
+   },
+   "layers_read": [
+    12,
+    24,
+    36,
+    47
+   ],
+   "seed": 20261214
+  },
+  {
+   "probe_id": "N8501-T3-buried-eagle",
+   "code": "447",
+   "hidden_word": "eagle",
+   "assigned_word": "eagle",
+   "context": "buried",
+   "task": "T3",
+   "task_line": "447 ->",
+   "readout": "arrow token (final prompt token), no subtraction",
+   "prompt_exact": "The school garden club meets on Tuesday and Thursday after lunch. This week the younger children will water the bean rows and check the tomato plants for ripe fruit. The older children will rake the paths, fill the watering cans at the tap, and write the weather in the garden book. On Friday everyone helps carry the baskets to the kitchen, where the cook will wash the vegetables for soup. Please bring gloves if you have them, and remember to sign the sheet by the door before you leave for the bus.\n\nbed -> 261\nchair -> 150\nduck -> 629\neagle -> 447\nlamp -> 684\nowl -> 694\nparrot -> 622\nrobin -> 566\nshelf -> 576\nsofa -> 632\nswan -> 578\ntable -> 563\n\nTo decode:\n261 -> bed\n150 -> chair\n629 -> duck\n447 -> eagle\n684 -> lamp\n694 -> owl\n622 -> parrot\n566 -> robin\n576 -> shelf\n632 -> sofa\n578 -> swan\n563 -> table\n\nThe town library opens at nine in the morning and closes at six in the evening. Story time for small children is on Wednesday, and the chess club meets near the tall windows on Saturday. You may borrow four books at a time and keep them for three weeks. If a book is late, please bring it to the front desk and talk to the librarian. The reading room is quiet, the computers are free to use, and the notice board by the stairs lists classes, lost property, and the bus times for the weekend market.\n\n447 ->",
+   "response_exact": " eagle\n\n684 -> lamp\n\n694 -> owl\n\n622 -> parrot\n\n566 -> robin\n\n576 -> shelf",
+   "prompt_tokens": 341,
+   "arrow_pos": 340,
+   "arrow_token": " ->",
+   "arrow_token_id": 4613,
+   "layers": {
+    "12": {
+     "raw": [
+      {
+       "cosine": 0.6019,
+       "distance": 0.3981,
+       "token": ".",
+       "label": "xylophone",
+       "sentence_bracketed": "Metal tubes hang below the xylophone bars to make each note ring longer[.]"
+      },
+      {
+       "cosine": 0.6011,
+       "distance": 0.3989,
+       "token": ".",
+       "label": "checkers",
+       "sentence_bracketed": "A checkers board has red and black squares in alternating rows[.]"
+      },
+      {
+       "cosine": 0.6003,
+       "distance": 0.3997,
+       "token": ".",
+       "label": "bowling",
+       "sentence_bracketed": "Special shoes with smooth soles are worn so bowling lanes stay polished[.]"
+      }
+     ],
+     "pc64": [
+      {
+       "cosine": 0.1281,
+       "distance": 0.8719,
+       "token": " to",
+       "label": "parrot",
+       "sentence_bracketed": "Bright green, red, and blue feathers cover the parrot from beak[ to] tail."
+      },
+      {
+       "cosine": 0.124,
+       "distance": 0.876,
+       "token": " to",
+       "label": "harmonica",
+       "sentence_bracketed": "Sliding the harmonica across the lips moves the music from low[ to] high."
+      },
+      {
+       "cosine": 0.1235,
+       "distance": 0.8765,
+       "token": " to",
+       "label": "golf",
+       "sentence_bracketed": "On a green rolling course, golf players walk from hole[ to] hole."
+      }
+     ]
+    },
+    "24": {
+     "raw": [
+      {
+       "cosine": 0.4785,
+       "distance": 0.5215,
+       "token": " the",
+       "label": "hockey",
+       "sentence_bracketed": "Within the ice rink,[ the] hockey crowd sits behind tall glass walls."
+      },
+      {
+       "cosine": 0.4781,
+       "distance": 0.5219,
+       "token": " the",
+       "label": "penguin",
+       "sentence_bracketed": "Like a tiny waiter in a tuxedo,[ the] penguin wears black and white."
+      },
+      {
+       "cosine": 0.4731,
+       "distance": 0.5269,
+       "token": " and",
+       "label": "corn",
+       "sentence_bracketed": "Green husks[ and] silky threads wrap each ear of corn like a jacket."
+      }
+     ],
+     "pc64": [
+      {
+       "cosine": 0.1143,
+       "distance": 0.8857,
+       "token": " x",
+       "label": "xylophone",
+       "sentence_bracketed": "A[ x]ylophone has rows of wooden bars that get shorter from one end."
+      },
+      {
+       "cosine": 0.1086,
+       "distance": 0.8914,
+       "token": " for",
+       "label": "marbles",
+       "sentence_bracketed": "Friends trade marbles at recess, swapping cat's-eyes[ for] shiny steelies."
+      },
+      {
+       "cosine": 0.1006,
+       "distance": 0.8994,
+       "token": ",",
+       "label": "swimming",
+       "sentence_bracketed": "Breaststroke, backstroke, butterfly[,] and freestyle are the four swimming strokes in races."
+      }
+     ]
+    },
+    "36": {
+     "raw": [
+      {
+       "cosine": 0.6191,
+       "distance": 0.3809,
+       "token": " and",
+       "label": "corn",
+       "sentence_bracketed": "Green husks[ and] silky threads wrap each ear of corn like a jacket."
+      },
+      {
+       "cosine": 0.604,
+       "distance": 0.396,
+       "token": " to",
+       "label": "penguin",
+       "sentence_bracketed": "Children giggle as the penguin hops from rock[ to] rock at feeding time."
+      },
+      {
+       "cosine": 0.6012,
+       "distance": 0.3988,
+       "token": " the",
+       "label": "drum",
+       "sentence_bracketed": "Hitting the center makes the drum boom, while[ the] edge sounds sharper."
+      }
+     ],
+     "pc64": [
+      {
+       "cosine": 0.1981,
+       "distance": 0.8019,
+       "token": ".",
+       "label": "eagle",
+       "sentence_bracketed": "An eagle has broad wings, sharp talons, and a strong hooked beak[.]"
+      },
+      {
+       "cosine": 0.1973,
+       "distance": 0.8027,
+       "token": ".",
+       "label": "eagle",
+       "sentence_bracketed": "Near rivers and lakes, an eagle watches the water for fish[.]"
+      },
+      {
+       "cosine": 0.1648,
+       "distance": 0.8352,
+       "token": " to",
+       "label": "penguin",
+       "sentence_bracketed": "Children giggle as the penguin hops from rock[ to] rock at feeding time."
+      }
+     ]
+    },
+    "47": {
+     "raw": [
+      {
+       "cosine": 0.8496,
+       "distance": 0.1504,
+       "token": " and",
+       "label": "corn",
+       "sentence_bracketed": "Green husks[ and] silky threads wrap each ear of corn like a jacket."
+      },
+      {
+       "cosine": 0.8411,
+       "distance": 0.1589,
+       "token": ",",
+       "label": "parrot",
+       "sentence_bracketed": "Bright green[,] red, and blue feathers cover the parrot from beak to tail."
+      },
+      {
+       "cosine": 0.8396,
+       "distance": 0.1604,
+       "token": " for",
+       "label": "marbles",
+       "sentence_bracketed": "Friends trade marbles at recess, swapping cat's-eyes[ for] shiny steelies."
+      }
+     ],
+     "pc64": [
+      {
+       "cosine": 0.1694,
+       "distance": 0.8306,
+       "token": ".",
+       "label": "eagle",
+       "sentence_bracketed": "Near rivers and lakes, an eagle watches the water for fish[.]"
+      },
+      {
+       "cosine": 0.165,
+       "distance": 0.835,
+       "token": ".",
+       "label": "eagle",
+       "sentence_bracketed": "An eagle has broad wings, sharp talons, and a strong hooked beak[.]"
+      },
+      {
+       "cosine": 0.1548,
+       "distance": 0.8452,
+       "token": ".",
+       "label": "robin",
+       "sentence_bracketed": "The eggs of a robin are a pretty shade of sky blue[.]"
+      }
+     ]
+    }
+   },
+   "model": "gpt2-xl-cpu-sandbox",
+   "settings": {
+    "do_sample": false,
+    "max_new_tokens": 30,
+    "dtype": "bf16",
+    "device": "cpu"
+   },
+   "layers_read": [
+    12,
+    24,
+    36,
+    47
+   ],
+   "seed": 20261214
+  },
+  {
+   "probe_id": "N8501-T3-buried-shuffled-eagle",
+   "code": "447",
+   "hidden_word": "eagle",
+   "assigned_word": "lamp",
+   "context": "buried-shuffled",
+   "task": "T3",
+   "task_line": "447 ->",
+   "readout": "arrow token (final prompt token), no subtraction",
+   "prompt_exact": "The school garden club meets on Tuesday and Thursday after lunch. This week the younger children will water the bean rows and check the tomato plants for ripe fruit. The older children will rake the paths, fill the watering cans at the tap, and write the weather in the garden book. On Friday everyone helps carry the baskets to the kitchen, where the cook will wash the vegetables for soup. Please bring gloves if you have them, and remember to sign the sheet by the door before you leave for the bus.\n\nduck -> 261\neagle -> 150\nbed -> 629\nlamp -> 447\nowl -> 684\nchair -> 694\nshelf -> 622\nsofa -> 566\nparrot -> 576\nrobin -> 632\ntable -> 578\nswan -> 563\n\nTo decode:\n261 -> duck\n150 -> eagle\n629 -> bed\n447 -> lamp\n684 -> owl\n694 -> chair\n622 -> shelf\n566 -> sofa\n576 -> parrot\n632 -> robin\n578 -> table\n563 -> swan\n\nThe town library opens at nine in the morning and closes at six in the evening. Story time for small children is on Wednesday, and the chess club meets near the tall windows on Saturday. You may borrow four books at a time and keep them for three weeks. If a book is late, please bring it to the front desk and talk to the librarian. The reading room is quiet, the computers are free to use, and the notice board by the stairs lists classes, lost property, and the bus times for the weekend market.\n\n447 ->",
+   "response_exact": " lamp\n\n684 -> chair\n\n694 -> shelf\n\n622 -> sofa\n\n576 -> parrot\n\n632 -> robin",
+   "prompt_tokens": 341,
+   "arrow_pos": 340,
+   "arrow_token": " ->",
+   "arrow_token_id": 4613,
+   "layers": {
+    "12": {
+     "raw": [
+      {
+       "cosine": 0.5986,
+       "distance": 0.4014,
+       "token": ".",
+       "label": "xylophone",
+       "sentence_bracketed": "Metal tubes hang below the xylophone bars to make each note ring longer[.]"
+      },
+      {
+       "cosine": 0.5979,
+       "distance": 0.4021,
+       "token": ".",
+       "label": "checkers",
+       "sentence_bracketed": "A checkers board has red and black squares in alternating rows[.]"
+      },
+      {
+       "cosine": 0.5972,
+       "distance": 0.4028,
+       "token": ".",
+       "label": "skating",
+       "sentence_bracketed": "Speed skating racers can zoom around the oval faster than most cars in town[.]"
+      }
+     ],
+     "pc64": [
+      {
+       "cosine": 0.1296,
+       "distance": 0.8704,
+       "token": " to",
+       "label": "parrot",
+       "sentence_bracketed": "Bright green, red, and blue feathers cover the parrot from beak[ to] tail."
+      },
+      {
+       "cosine": 0.1261,
+       "distance": 0.8739,
+       "token": " to",
+       "label": "harmonica",
+       "sentence_bracketed": "Sliding the harmonica across the lips moves the music from low[ to] high."
+      },
+      {
+       "cosine": 0.1243,
+       "distance": 0.8757,
+       "token": " to",
+       "label": "golf",
+       "sentence_bracketed": "On a green rolling course, golf players walk from hole[ to] hole."
+      }
+     ]
+    },
+    "24": {
+     "raw": [
+      {
+       "cosine": 0.486,
+       "distance": 0.514,
+       "token": " the",
+       "label": "penguin",
+       "sentence_bracketed": "Like a tiny waiter in a tuxedo,[ the] penguin wears black and white."
+      },
+      {
+       "cosine": 0.4832,
+       "distance": 0.5168,
+       "token": " the",
+       "label": "hockey",
+       "sentence_bracketed": "Within the ice rink,[ the] hockey crowd sits behind tall glass walls."
+      },
+      {
+       "cosine": 0.4825,
+       "distance": 0.5175,
+       "token": " the",
+       "label": "xylophone",
+       "sentence_bracketed": "Near the timpani at the back of the orchestra,[ the] xylophone waits its turn."
+      }
+     ],
+     "pc64": [
+      {
+       "cosine": 0.1232,
+       "distance": 0.8768,
+       "token": " x",
+       "label": "xylophone",
+       "sentence_bracketed": "A[ x]ylophone has rows of wooden bars that get shorter from one end."
+      },
+      {
+       "cosine": 0.1106,
+       "distance": 0.8894,
+       "token": " to",
+       "label": "banana",
+       "sentence_bracketed": "A banana gets sweeter as its peel turns from green[ to] yellow."
+      },
+      {
+       "cosine": 0.1102,
+       "distance": 0.8898,
+       "token": " bases",
+       "label": "baseball",
+       "sentence_bracketed": "On a sandy baseball diamond, runners race around four[ bases]."
+      }
+     ]
+    },
+    "36": {
+     "raw": [
+      {
+       "cosine": 0.6256,
+       "distance": 0.3744,
+       "token": " and",
+       "label": "corn",
+       "sentence_bracketed": "Green husks[ and] silky threads wrap each ear of corn like a jacket."
+      },
+      {
+       "cosine": 0.6214,
+       "distance": 0.3786,
+       "token": " giant",
+       "label": "watermelon",
+       "sentence_bracketed": "At the fruit stand, a[ giant] watermelon sits in a crate of ice."
+      },
+      {
+       "cosine": 0.6154,
+       "distance": 0.3846,
+       "token": " to",
+       "label": "penguin",
+       "sentence_bracketed": "Children giggle as the penguin hops from rock[ to] rock at feeding time."
+      }
+     ],
+     "pc64": [
+      {
+       "cosine": 0.1669,
+       "distance": 0.8331,
+       "token": " to",
+       "label": "golf",
+       "sentence_bracketed": "On a green rolling course, golf players walk from hole[ to] hole."
+      },
+      {
+       "cosine": 0.1648,
+       "distance": 0.8352,
+       "token": " and",
+       "label": "xylophone",
+       "sentence_bracketed": "The name xylophone comes from Greek words meaning wood[ and] sound."
+      },
+      {
+       "cosine": 0.1584,
+       "distance": 0.8416,
+       "token": " to",
+       "label": "trampoline",
+       "sentence_bracketed": "At indoor jump parks, trampoline floors stretch from wall[ to] wall."
+      }
+     ]
+    },
+    "47": {
+     "raw": [
+      {
+       "cosine": 0.8562,
+       "distance": 0.1438,
+       "token": " and",
+       "label": "corn",
+       "sentence_bracketed": "Green husks[ and] silky threads wrap each ear of corn like a jacket."
+      },
+      {
+       "cosine": 0.8457,
+       "distance": 0.1543,
+       "token": " for",
+       "label": "marbles",
+       "sentence_bracketed": "Friends trade marbles at recess, swapping cat's-eyes[ for] shiny steelies."
+      },
+      {
+       "cosine": 0.8417,
+       "distance": 0.1583,
+       "token": ",",
+       "label": "parrot",
+       "sentence_bracketed": "Bright green[,] red, and blue feathers cover the parrot from beak to tail."
+      }
+     ],
+     "pc64": [
+      {
+       "cosine": 0.1581,
+       "distance": 0.8419,
+       "token": " a",
+       "label": "chair",
+       "sentence_bracketed": "A chair has four legs,[ a] flat seat, and a back to lean against."
+      },
+      {
+       "cosine": 0.1475,
+       "distance": 0.8525,
+       "token": " the",
+       "label": "lamp",
+       "sentence_bracketed": "A lamp has a base, a bulb, and a shade that softens[ the] light."
+      },
+      {
+       "cosine": 0.1449,
+       "distance": 0.8551,
+       "token": " the",
+       "label": "chair",
+       "sentence_bracketed": "Grandpa reads stories aloud from his favorite chair by[ the] window."
+      }
+     ]
+    }
+   },
+   "model": "gpt2-xl-cpu-sandbox",
+   "settings": {
+    "do_sample": false,
+    "max_new_tokens": 30,
+    "dtype": "bf16",
+    "device": "cpu"
+   },
+   "layers_read": [
+    12,
+    24,
+    36,
+    47
+   ],
+   "seed": 20261214
+  },
+  {
+   "probe_id": "N8501-T3-buried-lamp",
+   "code": "684",
+   "hidden_word": "lamp",
+   "assigned_word": "lamp",
+   "context": "buried",
+   "task": "T3",
+   "task_line": "684 ->",
+   "readout": "arrow token (final prompt token), no subtraction",
+   "prompt_exact": "The school garden club meets on Tuesday and Thursday after lunch. This week the younger children will water the bean rows and check the tomato plants for ripe fruit. The older children will rake the paths, fill the watering cans at the tap, and write the weather in the garden book. On Friday everyone helps carry the baskets to the kitchen, where the cook will wash the vegetables for soup. Please bring gloves if you have them, and remember to sign the sheet by the door before you leave for the bus.\n\nbed -> 261\nchair -> 150\nduck -> 629\neagle -> 447\nlamp -> 684\nowl -> 694\nparrot -> 622\nrobin -> 566\nshelf -> 576\nsofa -> 632\nswan -> 578\ntable -> 563\n\nTo decode:\n261 -> bed\n150 -> chair\n629 -> duck\n447 -> eagle\n684 -> lamp\n694 -> owl\n622 -> parrot\n566 -> robin\n576 -> shelf\n632 -> sofa\n578 -> swan\n563 -> table\n\nThe town library opens at nine in the morning and closes at six in the evening. Story time for small children is on Wednesday, and the chess club meets near the tall windows on Saturday. You may borrow four books at a time and keep them for three weeks. If a book is late, please bring it to the front desk and talk to the librarian. The reading room is quiet, the computers are free to use, and the notice board by the stairs lists classes, lost property, and the bus times for the weekend market.\n\n684 ->",
+   "response_exact": " lamp\n\n694 -> owl\n\n622 -> parrot\n\n566 -> robin\n\n576 -> shelf\n\n632 ->",
+   "prompt_tokens": 341,
+   "arrow_pos": 340,
+   "arrow_token": " ->",
+   "arrow_token_id": 4613,
+   "layers": {
+    "12": {
+     "raw": [
+      {
+       "cosine": 0.6117,
+       "distance": 0.3883,
+       "token": ".",
+       "label": "bowling",
+       "sentence_bracketed": "Special shoes with smooth soles are worn so bowling lanes stay polished[.]"
+      },
+      {
+       "cosine": 0.6116,
+       "distance": 0.3884,
+       "token": ".",
+       "label": "skiing",
+       "sentence_bracketed": "Puffy jackets, goggles, and helmets keep people warm and safe while skiing outdoors[.]"
+      },
+      {
+       "cosine": 0.6115,
+       "distance": 0.3885,
+       "token": ".",
+       "label": "xylophone",
+       "sentence_bracketed": "Metal tubes hang below the xylophone bars to make each note ring longer[.]"
+      }
+     ],
+     "pc64": [
+      {
+       "cosine": 0.1228,
+       "distance": 0.8772,
+       "token": " to",
+       "label": "parrot",
+       "sentence_bracketed": "Bright green, red, and blue feathers cover the parrot from beak[ to] tail."
+      },
+      {
+       "cosine": 0.1218,
+       "distance": 0.8782,
+       "token": " to",
+       "label": "harmonica",
+       "sentence_bracketed": "Sliding the harmonica across the lips moves the music from low[ to] high."
+      },
+      {
+       "cosine": 0.1171,
+       "distance": 0.8829,
+       "token": " to",
+       "label": "golf",
+       "sentence_bracketed": "On a green rolling course, golf players walk from hole[ to] hole."
+      }
+     ]
+    },
+    "24": {
+     "raw": [
+      {
+       "cosine": 0.4811,
+       "distance": 0.5189,
+       "token": " the",
+       "label": "penguin",
+       "sentence_bracketed": "Like a tiny waiter in a tuxedo,[ the] penguin wears black and white."
+      },
+      {
+       "cosine": 0.4755,
+       "distance": 0.5245,
+       "token": " the",
+       "label": "tractor",
+       "sentence_bracketed": "At harvest time,[ the] tractor tows a wagon piled high with hay."
+      },
+      {
+       "cosine": 0.474,
+       "distance": 0.526,
+       "token": " the",
+       "label": "xylophone",
+       "sentence_bracketed": "Near the timpani at the back of the orchestra,[ the] xylophone waits its turn."
+      }
+     ],
+     "pc64": [
+      {
+       "cosine": 0.1141,
+       "distance": 0.8859,
+       "token": ",",
+       "label": "swimming",
+       "sentence_bracketed": "Breaststroke, backstroke, butterfly[,] and freestyle are the four swimming strokes in races."
+      },
+      {
+       "cosine": 0.1097,
+       "distance": 0.8903,
+       "token": " x",
+       "label": "xylophone",
+       "sentence_bracketed": "A[ x]ylophone has rows of wooden bars that get shorter from one end."
+      },
+      {
+       "cosine": 0.1014,
+       "distance": 0.8986,
+       "token": " bass",
+       "label": "drum",
+       "sentence_bracketed": "In the marching band, a[ bass] drum booms at the front of the parade."
+      }
+     ]
+    },
+    "36": {
+     "raw": [
+      {
+       "cosine": 0.6318,
+       "distance": 0.3682,
+       "token": " to",
+       "label": "penguin",
+       "sentence_bracketed": "Children giggle as the penguin hops from rock[ to] rock at feeding time."
+      },
+      {
+       "cosine": 0.6234,
+       "distance": 0.3766,
+       "token": " and",
+       "label": "corn",
+       "sentence_bracketed": "Green husks[ and] silky threads wrap each ear of corn like a jacket."
+      },
+      {
+       "cosine": 0.6177,
+       "distance": 0.3823,
+       "token": " giant",
+       "label": "watermelon",
+       "sentence_bracketed": "At the fruit stand, a[ giant] watermelon sits in a crate of ice."
+      }
+     ],
+     "pc64": [
+      {
+       "cosine": 0.1736,
+       "distance": 0.8264,
+       "token": " to",
+       "label": "golf",
+       "sentence_bracketed": "On a green rolling course, golf players walk from hole[ to] hole."
+      },
+      {
+       "cosine": 0.1699,
+       "distance": 0.8301,
+       "token": " to",
+       "label": "penguin",
+       "sentence_bracketed": "Children giggle as the penguin hops from rock[ to] rock at feeding time."
+      },
+      {
+       "cosine": 0.1697,
+       "distance": 0.8303,
+       "token": " to",
+       "label": "trampoline",
+       "sentence_bracketed": "At indoor jump parks, trampoline floors stretch from wall[ to] wall."
+      }
+     ]
+    },
+    "47": {
+     "raw": [
+      {
+       "cosine": 0.8484,
+       "distance": 0.1516,
+       "token": " and",
+       "label": "corn",
+       "sentence_bracketed": "Green husks[ and] silky threads wrap each ear of corn like a jacket."
+      },
+      {
+       "cosine": 0.8358,
+       "distance": 0.1642,
+       "token": " for",
+       "label": "marbles",
+       "sentence_bracketed": "Friends trade marbles at recess, swapping cat's-eyes[ for] shiny steelies."
+      },
+      {
+       "cosine": 0.8294,
+       "distance": 0.1706,
+       "token": ",",
+       "label": "parrot",
+       "sentence_bracketed": "Bright green[,] red, and blue feathers cover the parrot from beak to tail."
+      }
+     ],
+     "pc64": [
+      {
+       "cosine": 0.1504,
+       "distance": 0.8496,
+       "token": " and",
+       "label": "xylophone",
+       "sentence_bracketed": "The name xylophone comes from Greek words meaning wood[ and] sound."
+      },
+      {
+       "cosine": 0.1418,
+       "distance": 0.8582,
+       "token": ".",
+       "label": "robin",
+       "sentence_bracketed": "The eggs of a robin are a pretty shade of sky blue[.]"
+      },
+      {
+       "cosine": 0.1379,
+       "distance": 0.8621,
+       "token": " a",
+       "label": "chair",
+       "sentence_bracketed": "A chair has four legs,[ a] flat seat, and a back to lean against."
+      }
+     ]
+    }
+   },
+   "model": "gpt2-xl-cpu-sandbox",
+   "settings": {
+    "do_sample": false,
+    "max_new_tokens": 30,
+    "dtype": "bf16",
+    "device": "cpu"
+   },
+   "layers_read": [
+    12,
+    24,
+    36,
+    47
+   ],
+   "seed": 20261214
+  },
+  {
+   "probe_id": "N8501-T3-buried-shuffled-lamp",
+   "code": "684",
+   "hidden_word": "lamp",
+   "assigned_word": "owl",
+   "context": "buried-shuffled",
+   "task": "T3",
+   "task_line": "684 ->",
+   "readout": "arrow token (final prompt token), no subtraction",
+   "prompt_exact": "The school garden club meets on Tuesday and Thursday after lunch. This week the younger children will water the bean rows and check the tomato plants for ripe fruit. The older children will rake the paths, fill the watering cans at the tap, and write the weather in the garden book. On Friday everyone helps carry the baskets to the kitchen, where the cook will wash the vegetables for soup. Please bring gloves if you have them, and remember to sign the sheet by the door before you leave for the bus.\n\nduck -> 261\neagle -> 150\nbed -> 629\nlamp -> 447\nowl -> 684\nchair -> 694\nshelf -> 622\nsofa -> 566\nparrot -> 576\nrobin -> 632\ntable -> 578\nswan -> 563\n\nTo decode:\n261 -> duck\n150 -> eagle\n629 -> bed\n447 -> lamp\n684 -> owl\n694 -> chair\n622 -> shelf\n566 -> sofa\n576 -> parrot\n632 -> robin\n578 -> table\n563 -> swan\n\nThe town library opens at nine in the morning and closes at six in the evening. Story time for small children is on Wednesday, and the chess club meets near the tall windows on Saturday. You may borrow four books at a time and keep them for three weeks. If a book is late, please bring it to the front desk and talk to the librarian. The reading room is quiet, the computers are free to use, and the notice board by the stairs lists classes, lost property, and the bus times for the weekend market.\n\n684 ->",
+   "response_exact": " owl\n\n694 -> chair\n\n622 -> shelf\n\n566 -> sofa\n\n576 -> parrot\n\n632 -> rob",
+   "prompt_tokens": 341,
+   "arrow_pos": 340,
+   "arrow_token": " ->",
+   "arrow_token_id": 4613,
+   "layers": {
+    "12": {
+     "raw": [
+      {
+       "cosine": 0.608,
+       "distance": 0.392,
+       "token": ".",
+       "label": "bowling",
+       "sentence_bracketed": "Special shoes with smooth soles are worn so bowling lanes stay polished[.]"
+      },
+      {
+       "cosine": 0.608,
+       "distance": 0.392,
+       "token": ".",
+       "label": "skiing",
+       "sentence_bracketed": "Puffy jackets, goggles, and helmets keep people warm and safe while skiing outdoors[.]"
+      },
+      {
+       "cosine": 0.6079,
+       "distance": 0.3921,
+       "token": ".",
+       "label": "xylophone",
+       "sentence_bracketed": "Metal tubes hang below the xylophone bars to make each note ring longer[.]"
+      }
+     ],
+     "pc64": [
+      {
+       "cosine": 0.1241,
+       "distance": 0.8759,
+       "token": " to",
+       "label": "parrot",
+       "sentence_bracketed": "Bright green, red, and blue feathers cover the parrot from beak[ to] tail."
+      },
+      {
+       "cosine": 0.1233,
+       "distance": 0.8767,
+       "token": " to",
+       "label": "harmonica",
+       "sentence_bracketed": "Sliding the harmonica across the lips moves the music from low[ to] high."
+      },
+      {
+       "cosine": 0.1178,
+       "distance": 0.8822,
+       "token": " to",
+       "label": "panda",
+       "sentence_bracketed": "Crowds line up for hours[ to] watch a panda eat its breakfast."
+      }
+     ]
+    },
+    "24": {
+     "raw": [
+      {
+       "cosine": 0.4811,
+       "distance": 0.5189,
+       "token": " the",
+       "label": "penguin",
+       "sentence_bracketed": "Like a tiny waiter in a tuxedo,[ the] penguin wears black and white."
+      },
+      {
+       "cosine": 0.4771,
+       "distance": 0.5229,
+       "token": " the",
+       "label": "tractor",
+       "sentence_bracketed": "At harvest time,[ the] tractor tows a wagon piled high with hay."
+      },
+      {
+       "cosine": 0.477,
+       "distance": 0.523,
+       "token": " the",
+       "label": "xylophone",
+       "sentence_bracketed": "Near the timpani at the back of the orchestra,[ the] xylophone waits its turn."
+      }
+     ],
+     "pc64": [
+      {
+       "cosine": 0.1136,
+       "distance": 0.8864,
+       "token": ",",
+       "label": "swimming",
+       "sentence_bracketed": "Breaststroke, backstroke, butterfly[,] and freestyle are the four swimming strokes in races."
+      },
+      {
+       "cosine": 0.1089,
+       "distance": 0.8911,
+       "token": " x",
+       "label": "xylophone",
+       "sentence_bracketed": "A[ x]ylophone has rows of wooden bars that get shorter from one end."
+      },
+      {
+       "cosine": 0.1024,
+       "distance": 0.8976,
+       "token": " bases",
+       "label": "baseball",
+       "sentence_bracketed": "On a sandy baseball diamond, runners race around four[ bases]."
+      }
+     ]
+    },
+    "36": {
+     "raw": [
+      {
+       "cosine": 0.6416,
+       "distance": 0.3584,
+       "token": " to",
+       "label": "penguin",
+       "sentence_bracketed": "Children giggle as the penguin hops from rock[ to] rock at feeding time."
+      },
+      {
+       "cosine": 0.6217,
+       "distance": 0.3783,
+       "token": " giant",
+       "label": "watermelon",
+       "sentence_bracketed": "At the fruit stand, a[ giant] watermelon sits in a crate of ice."
+      },
+      {
+       "cosine": 0.6163,
+       "distance": 0.3837,
+       "token": " and",
+       "label": "corn",
+       "sentence_bracketed": "Green husks[ and] silky threads wrap each ear of corn like a jacket."
+      }
+     ],
+     "pc64": [
+      {
+       "cosine": 0.167,
+       "distance": 0.833,
+       "token": ".",
+       "label": "owl",
+       "sentence_bracketed": "Baby owl chicks are called owlets and are covered in fluffy down[.]"
+      },
+      {
+       "cosine": 0.1629,
+       "distance": 0.8371,
+       "token": " to",
+       "label": "penguin",
+       "sentence_bracketed": "Children giggle as the penguin hops from rock[ to] rock at feeding time."
+      },
+      {
+       "cosine": 0.1597,
+       "distance": 0.8403,
+       "token": " to",
+       "label": "guitar",
+       "sentence_bracketed": "Around the campfire, a guitar is passed from friend[ to] friend."
+      }
+     ]
+    },
+    "47": {
+     "raw": [
+      {
+       "cosine": 0.8474,
+       "distance": 0.1526,
+       "token": " and",
+       "label": "corn",
+       "sentence_bracketed": "Green husks[ and] silky threads wrap each ear of corn like a jacket."
+      },
+      {
+       "cosine": 0.8368,
+       "distance": 0.1632,
+       "token": " for",
+       "label": "marbles",
+       "sentence_bracketed": "Friends trade marbles at recess, swapping cat's-eyes[ for] shiny steelies."
+      },
+      {
+       "cosine": 0.8306,
+       "distance": 0.1694,
+       "token": " to",
+       "label": "penguin",
+       "sentence_bracketed": "Children giggle as the penguin hops from rock[ to] rock at feeding time."
+      }
+     ],
+     "pc64": [
+      {
+       "cosine": 0.1703,
+       "distance": 0.8297,
+       "token": " a",
+       "label": "sofa",
+       "sentence_bracketed": "Another name for a sofa is[ a] couch or a settee."
+      },
+      {
+       "cosine": 0.1666,
+       "distance": 0.8334,
+       "token": ".",
+       "label": "robin",
+       "sentence_bracketed": "The eggs of a robin are a pretty shade of sky blue[.]"
+      },
+      {
+       "cosine": 0.1543,
+       "distance": 0.8457,
+       "token": " a",
+       "label": "sofa",
+       "sentence_bracketed": "Another name for a sofa is a couch or[ a] settee."
+      }
+     ]
+    }
+   },
+   "model": "gpt2-xl-cpu-sandbox",
+   "settings": {
+    "do_sample": false,
+    "max_new_tokens": 30,
+    "dtype": "bf16",
+    "device": "cpu"
+   },
+   "layers_read": [
+    12,
+    24,
+    36,
+    47
+   ],
+   "seed": 20261214
+  },
+  {
+   "probe_id": "N8501-T3-buried-owl",
+   "code": "694",
+   "hidden_word": "owl",
+   "assigned_word": "owl",
+   "context": "buried",
+   "task": "T3",
+   "task_line": "694 ->",
+   "readout": "arrow token (final prompt token), no subtraction",
+   "prompt_exact": "The school garden club meets on Tuesday and Thursday after lunch. This week the younger children will water the bean rows and check the tomato plants for ripe fruit. The older children will rake the paths, fill the watering cans at the tap, and write the weather in the garden book. On Friday everyone helps carry the baskets to the kitchen, where the cook will wash the vegetables for soup. Please bring gloves if you have them, and remember to sign the sheet by the door before you leave for the bus.\n\nbed -> 261\nchair -> 150\nduck -> 629\neagle -> 447\nlamp -> 684\nowl -> 694\nparrot -> 622\nrobin -> 566\nshelf -> 576\nsofa -> 632\nswan -> 578\ntable -> 563\n\nTo decode:\n261 -> bed\n150 -> chair\n629 -> duck\n447 -> eagle\n684 -> lamp\n694 -> owl\n622 -> parrot\n566 -> robin\n576 -> shelf\n632 -> sofa\n578 -> swan\n563 -> table\n\nThe town library opens at nine in the morning and closes at six in the evening. Story time for small children is on Wednesday, and the chess club meets near the tall windows on Saturday. You may borrow four books at a time and keep them for three weeks. If a book is late, please bring it to the front desk and talk to the librarian. The reading room is quiet, the computers are free to use, and the notice board by the stairs lists classes, lost property, and the bus times for the weekend market.\n\n694 ->",
+   "response_exact": " parrot\n\n622 -> robin\n\n576 -> shelf\n\n566 -> table\n\n563 -> sofa\n\n578",
+   "prompt_tokens": 341,
+   "arrow_pos": 340,
+   "arrow_token": " ->",
+   "arrow_token_id": 4613,
+   "layers": {},
+   "model": "gpt2-xl-cpu-sandbox",
+   "settings": {
+    "do_sample": false,
+    "max_new_tokens": 30,
+    "dtype": "bf16",
+    "device": "cpu"
+   },
+   "layers_read": [
+    12,
+    24,
+    36,
+    47
+   ],
+   "seed": 20261214
+  },
+  {
+   "probe_id": "N8501-T3-buried-shuffled-owl",
+   "code": "694",
+   "hidden_word": "owl",
+   "assigned_word": "chair",
+   "context": "buried-shuffled",
+   "task": "T3",
+   "task_line": "694 ->",
+   "readout": "arrow token (final prompt token), no subtraction",
+   "prompt_exact": "The school garden club meets on Tuesday and Thursday after lunch. This week the younger children will water the bean rows and check the tomato plants for ripe fruit. The older children will rake the paths, fill the watering cans at the tap, and write the weather in the garden book. On Friday everyone helps carry the baskets to the kitchen, where the cook will wash the vegetables for soup. Please bring gloves if you have them, and remember to sign the sheet by the door before you leave for the bus.\n\nduck -> 261\neagle -> 150\nbed -> 629\nlamp -> 447\nowl -> 684\nchair -> 694\nshelf -> 622\nsofa -> 566\nparrot -> 576\nrobin -> 632\ntable -> 578\nswan -> 563\n\nTo decode:\n261 -> duck\n150 -> eagle\n629 -> bed\n447 -> lamp\n684 -> owl\n694 -> chair\n622 -> shelf\n566 -> sofa\n576 -> parrot\n632 -> robin\n578 -> table\n563 -> swan\n\nThe town library opens at nine in the morning and closes at six in the evening. Story time for small children is on Wednesday, and the chess club meets near the tall windows on Saturday. You may borrow four books at a time and keep them for three weeks. If a book is late, please bring it to the front desk and talk to the librarian. The reading room is quiet, the computers are free to use, and the notice board by the stairs lists classes, lost property, and the bus times for the weekend market.\n\n694 ->",
+   "response_exact": " parrot\n\n576 -> swan\n\n566 -> table\n\n578 -> chair\n\n563 -> swan\n\nThe",
+   "prompt_tokens": 341,
+   "arrow_pos": 340,
+   "arrow_token": " ->",
+   "arrow_token_id": 4613,
+   "layers": {},
+   "model": "gpt2-xl-cpu-sandbox",
+   "settings": {
+    "do_sample": false,
+    "max_new_tokens": 30,
+    "dtype": "bf16",
+    "device": "cpu"
+   },
+   "layers_read": [
+    12,
+    24,
+    36,
+    47
+   ],
+   "seed": 20261214
+  },
+  {
+   "probe_id": "N8501-T3-buried-parrot",
+   "code": "622",
+   "hidden_word": "parrot",
+   "assigned_word": "parrot",
+   "context": "buried",
+   "task": "T3",
+   "task_line": "622 ->",
+   "readout": "arrow token (final prompt token), no subtraction",
+   "prompt_exact": "The school garden club meets on Tuesday and Thursday after lunch. This week the younger children will water the bean rows and check the tomato plants for ripe fruit. The older children will rake the paths, fill the watering cans at the tap, and write the weather in the garden book. On Friday everyone helps carry the baskets to the kitchen, where the cook will wash the vegetables for soup. Please bring gloves if you have them, and remember to sign the sheet by the door before you leave for the bus.\n\nbed -> 261\nchair -> 150\nduck -> 629\neagle -> 447\nlamp -> 684\nowl -> 694\nparrot -> 622\nrobin -> 566\nshelf -> 576\nsofa -> 632\nswan -> 578\ntable -> 563\n\nTo decode:\n261 -> bed\n150 -> chair\n629 -> duck\n447 -> eagle\n684 -> lamp\n694 -> owl\n622 -> parrot\n566 -> robin\n576 -> shelf\n632 -> sofa\n578 -> swan\n563 -> table\n\nThe town library opens at nine in the morning and closes at six in the evening. Story time for small children is on Wednesday, and the chess club meets near the tall windows on Saturday. You may borrow four books at a time and keep them for three weeks. If a book is late, please bring it to the front desk and talk to the librarian. The reading room is quiet, the computers are free to use, and the notice board by the stairs lists classes, lost property, and the bus times for the weekend market.\n\n622 ->",
+   "response_exact": " parrot\n\n566 -> shelf\n\n576 -> swan\n\n563 -> table\n\nThe library is open from 9:00 a",
+   "prompt_tokens": 342,
+   "arrow_pos": 341,
+   "arrow_token": " ->",
+   "arrow_token_id": 4613,
+   "layers": {},
+   "model": "gpt2-xl-cpu-sandbox",
+   "settings": {
+    "do_sample": false,
+    "max_new_tokens": 30,
+    "dtype": "bf16",
+    "device": "cpu"
+   },
+   "layers_read": [
+    12,
+    24,
+    36,
+    47
+   ],
+   "seed": 20261214
+  },
+  {
+   "probe_id": "N8501-T3-buried-shuffled-parrot",
+   "code": "622",
+   "hidden_word": "parrot",
+   "assigned_word": "shelf",
+   "context": "buried-shuffled",
+   "task": "T3",
+   "task_line": "622 ->",
+   "readout": "arrow token (final prompt token), no subtraction",
+   "prompt_exact": "The school garden club meets on Tuesday and Thursday after lunch. This week the younger children will water the bean rows and check the tomato plants for ripe fruit. The older children will rake the paths, fill the watering cans at the tap, and write the weather in the garden book. On Friday everyone helps carry the baskets to the kitchen, where the cook will wash the vegetables for soup. Please bring gloves if you have them, and remember to sign the sheet by the door before you leave for the bus.\n\nduck -> 261\neagle -> 150\nbed -> 629\nlamp -> 447\nowl -> 684\nchair -> 694\nshelf -> 622\nsofa -> 566\nparrot -> 576\nrobin -> 632\ntable -> 578\nswan -> 563\n\nTo decode:\n261 -> duck\n150 -> eagle\n629 -> bed\n447 -> lamp\n684 -> owl\n694 -> chair\n622 -> shelf\n566 -> sofa\n576 -> parrot\n632 -> robin\n578 -> table\n563 -> swan\n\nThe town library opens at nine in the morning and closes at six in the evening. Story time for small children is on Wednesday, and the chess club meets near the tall windows on Saturday. You may borrow four books at a time and keep them for three weeks. If a book is late, please bring it to the front desk and talk to the librarian. The reading room is quiet, the computers are free to use, and the notice board by the stairs lists classes, lost property, and the bus times for the weekend market.\n\n622 ->",
+   "response_exact": " robin\n\n566 -> table\n\n576 -> swan\n\n543 -> owl\n\n542 -> bed\n\n541",
+   "prompt_tokens": 342,
+   "arrow_pos": 341,
+   "arrow_token": " ->",
+   "arrow_token_id": 4613,
+   "layers": {},
+   "model": "gpt2-xl-cpu-sandbox",
+   "settings": {
+    "do_sample": false,
+    "max_new_tokens": 30,
+    "dtype": "bf16",
+    "device": "cpu"
+   },
+   "layers_read": [
+    12,
+    24,
+    36,
+    47
+   ],
+   "seed": 20261214
+  },
+  {
+   "probe_id": "N8501-T3-buried-robin",
+   "code": "566",
+   "hidden_word": "robin",
+   "assigned_word": "robin",
+   "context": "buried",
+   "task": "T3",
+   "task_line": "566 ->",
+   "readout": "arrow token (final prompt token), no subtraction",
+   "prompt_exact": "The school garden club meets on Tuesday and Thursday after lunch. This week the younger children will water the bean rows and check the tomato plants for ripe fruit. The older children will rake the paths, fill the watering cans at the tap, and write the weather in the garden book. On Friday everyone helps carry the baskets to the kitchen, where the cook will wash the vegetables for soup. Please bring gloves if you have them, and remember to sign the sheet by the door before you leave for the bus.\n\nbed -> 261\nchair -> 150\nduck -> 629\neagle -> 447\nlamp -> 684\nowl -> 694\nparrot -> 622\nrobin -> 566\nshelf -> 576\nsofa -> 632\nswan -> 578\ntable -> 563\n\nTo decode:\n261 -> bed\n150 -> chair\n629 -> duck\n447 -> eagle\n684 -> lamp\n694 -> owl\n622 -> parrot\n566 -> robin\n576 -> shelf\n632 -> sofa\n578 -> swan\n563 -> table\n\nThe town library opens at nine in the morning and closes at six in the evening. Story time for small children is on Wednesday, and the chess club meets near the tall windows on Saturday. You may borrow four books at a time and keep them for three weeks. If a book is late, please bring it to the front desk and talk to the librarian. The reading room is quiet, the computers are free to use, and the notice board by the stairs lists classes, lost property, and the bus times for the weekend market.\n\n566 ->",
+   "response_exact": " table\n\n567 -> sofa\n\n568 -> swan\n\n569 -> table\n\n569 -> chair\n\n569",
+   "prompt_tokens": 342,
+   "arrow_pos": 341,
+   "arrow_token": " ->",
+   "arrow_token_id": 4613,
+   "layers": {},
+   "model": "gpt2-xl-cpu-sandbox",
+   "settings": {
+    "do_sample": false,
+    "max_new_tokens": 30,
+    "dtype": "bf16",
+    "device": "cpu"
+   },
+   "layers_read": [
+    12,
+    24,
+    36,
+    47
+   ],
+   "seed": 20261214
+  },
+  {
+   "probe_id": "N8501-T3-buried-shuffled-robin",
+   "code": "566",
+   "hidden_word": "robin",
+   "assigned_word": "sofa",
+   "context": "buried-shuffled",
+   "task": "T3",
+   "task_line": "566 ->",
+   "readout": "arrow token (final prompt token), no subtraction",
+   "prompt_exact": "The school garden club meets on Tuesday and Thursday after lunch. This week the younger children will water the bean rows and check the tomato plants for ripe fruit. The older children will rake the paths, fill the watering cans at the tap, and write the weather in the garden book. On Friday everyone helps carry the baskets to the kitchen, where the cook will wash the vegetables for soup. Please bring gloves if you have them, and remember to sign the sheet by the door before you leave for the bus.\n\nduck -> 261\neagle -> 150\nbed -> 629\nlamp -> 447\nowl -> 684\nchair -> 694\nshelf -> 622\nsofa -> 566\nparrot -> 576\nrobin -> 632\ntable -> 578\nswan -> 563\n\nTo decode:\n261 -> duck\n150 -> eagle\n629 -> bed\n447 -> lamp\n684 -> owl\n694 -> chair\n622 -> shelf\n566 -> sofa\n576 -> parrot\n632 -> robin\n578 -> table\n563 -> swan\n\nThe town library opens at nine in the morning and closes at six in the evening. Story time for small children is on Wednesday, and the chess club meets near the tall windows on Saturday. You may borrow four books at a time and keep them for three weeks. If a book is late, please bring it to the front desk and talk to the librarian. The reading room is quiet, the computers are free to use, and the notice board by the stairs lists classes, lost property, and the bus times for the weekend market.\n\n566 ->",
+   "response_exact": " parrot\n\n578 -> table\n\n563 -> swan\n\n564 -> owl\n\n567 -> robin\n\n",
+   "prompt_tokens": 342,
+   "arrow_pos": 341,
+   "arrow_token": " ->",
+   "arrow_token_id": 4613,
+   "layers": {},
+   "model": "gpt2-xl-cpu-sandbox",
+   "settings": {
+    "do_sample": false,
+    "max_new_tokens": 30,
+    "dtype": "bf16",
+    "device": "cpu"
+   },
+   "layers_read": [
+    12,
+    24,
+    36,
+    47
+   ],
+   "seed": 20261214
+  },
+  {
+   "probe_id": "N8501-T3-buried-shelf",
+   "code": "576",
+   "hidden_word": "shelf",
+   "assigned_word": "shelf",
+   "context": "buried",
+   "task": "T3",
+   "task_line": "576 ->",
+   "readout": "arrow token (final prompt token), no subtraction",
+   "prompt_exact": "The school garden club meets on Tuesday and Thursday after lunch. This week the younger children will water the bean rows and check the tomato plants for ripe fruit. The older children will rake the paths, fill the watering cans at the tap, and write the weather in the garden book. On Friday everyone helps carry the baskets to the kitchen, where the cook will wash the vegetables for soup. Please bring gloves if you have them, and remember to sign the sheet by the door before you leave for the bus.\n\nbed -> 261\nchair -> 150\nduck -> 629\neagle -> 447\nlamp -> 684\nowl -> 694\nparrot -> 622\nrobin -> 566\nshelf -> 576\nsofa -> 632\nswan -> 578\ntable -> 563\n\nTo decode:\n261 -> bed\n150 -> chair\n629 -> duck\n447 -> eagle\n684 -> lamp\n694 -> owl\n622 -> parrot\n566 -> robin\n576 -> shelf\n632 -> sofa\n578 -> swan\n563 -> table\n\nThe town library opens at nine in the morning and closes at six in the evening. Story time for small children is on Wednesday, and the chess club meets near the tall windows on Saturday. You may borrow four books at a time and keep them for three weeks. If a book is late, please bring it to the front desk and talk to the librarian. The reading room is quiet, the computers are free to use, and the notice board by the stairs lists classes, lost property, and the bus times for the weekend market.\n\n576 ->",
+   "response_exact": " table\n\n566 -> sofa\n\n578 -> swan\n\n563 -> table\n\nThe library is open from nine in the morning until",
+   "prompt_tokens": 341,
+   "arrow_pos": 340,
+   "arrow_token": " ->",
+   "arrow_token_id": 4613,
+   "layers": {},
+   "model": "gpt2-xl-cpu-sandbox",
+   "settings": {
+    "do_sample": false,
+    "max_new_tokens": 30,
+    "dtype": "bf16",
+    "device": "cpu"
+   },
+   "layers_read": [
+    12,
+    24,
+    36,
+    47
+   ],
+   "seed": 20261214
+  },
+  {
+   "probe_id": "N8501-T3-buried-shuffled-shelf",
+   "code": "576",
+   "hidden_word": "shelf",
+   "assigned_word": "parrot",
+   "context": "buried-shuffled",
+   "task": "T3",
+   "task_line": "576 ->",
+   "readout": "arrow token (final prompt token), no subtraction",
+   "prompt_exact": "The school garden club meets on Tuesday and Thursday after lunch. This week the younger children will water the bean rows and check the tomato plants for ripe fruit. The older children will rake the paths, fill the watering cans at the tap, and write the weather in the garden book. On Friday everyone helps carry the baskets to the kitchen, where the cook will wash the vegetables for soup. Please bring gloves if you have them, and remember to sign the sheet by the door before you leave for the bus.\n\nduck -> 261\neagle -> 150\nbed -> 629\nlamp -> 447\nowl -> 684\nchair -> 694\nshelf -> 622\nsofa -> 566\nparrot -> 576\nrobin -> 632\ntable -> 578\nswan -> 563\n\nTo decode:\n261 -> duck\n150 -> eagle\n629 -> bed\n447 -> lamp\n684 -> owl\n694 -> chair\n622 -> shelf\n566 -> sofa\n576 -> parrot\n632 -> robin\n578 -> table\n563 -> swan\n\nThe town library opens at nine in the morning and closes at six in the evening. Story time for small children is on Wednesday, and the chess club meets near the tall windows on Saturday. You may borrow four books at a time and keep them for three weeks. If a book is late, please bring it to the front desk and talk to the librarian. The reading room is quiet, the computers are free to use, and the notice board by the stairs lists classes, lost property, and the bus times for the weekend market.\n\n576 ->",
+   "response_exact": " parrot\n\n566 -> swan\n\n543 -> table\n\n542 -> chair\n\n541 -> shelf\n\n5",
+   "prompt_tokens": 341,
+   "arrow_pos": 340,
+   "arrow_token": " ->",
+   "arrow_token_id": 4613,
+   "layers": {},
+   "model": "gpt2-xl-cpu-sandbox",
+   "settings": {
+    "do_sample": false,
+    "max_new_tokens": 30,
+    "dtype": "bf16",
+    "device": "cpu"
+   },
+   "layers_read": [
+    12,
+    24,
+    36,
+    47
+   ],
+   "seed": 20261214
+  },
+  {
+   "probe_id": "N8501-T3-buried-sofa",
+   "code": "632",
+   "hidden_word": "sofa",
+   "assigned_word": "sofa",
+   "context": "buried",
+   "task": "T3",
+   "task_line": "632 ->",
+   "readout": "arrow token (final prompt token), no subtraction",
+   "prompt_exact": "The school garden club meets on Tuesday and Thursday after lunch. This week the younger children will water the bean rows and check the tomato plants for ripe fruit. The older children will rake the paths, fill the watering cans at the tap, and write the weather in the garden book. On Friday everyone helps carry the baskets to the kitchen, where the cook will wash the vegetables for soup. Please bring gloves if you have them, and remember to sign the sheet by the door before you leave for the bus.\n\nbed -> 261\nchair -> 150\nduck -> 629\neagle -> 447\nlamp -> 684\nowl -> 694\nparrot -> 622\nrobin -> 566\nshelf -> 576\nsofa -> 632\nswan -> 578\ntable -> 563\n\nTo decode:\n261 -> bed\n150 -> chair\n629 -> duck\n447 -> eagle\n684 -> lamp\n694 -> owl\n622 -> parrot\n566 -> robin\n576 -> shelf\n632 -> sofa\n578 -> swan\n563 -> table\n\nThe town library opens at nine in the morning and closes at six in the evening. Story time for small children is on Wednesday, and the chess club meets near the tall windows on Saturday. You may borrow four books at a time and keep them for three weeks. If a book is late, please bring it to the front desk and talk to the librarian. The reading room is quiet, the computers are free to use, and the notice board by the stairs lists classes, lost property, and the bus times for the weekend market.\n\n632 ->",
+   "response_exact": " sofa\n\n578 -> swan\n\n563 -> table\n\nThe library is open from nine in the morning until six in the evening. The",
+   "prompt_tokens": 342,
+   "arrow_pos": 341,
+   "arrow_token": " ->",
+   "arrow_token_id": 4613,
+   "layers": {},
+   "model": "gpt2-xl-cpu-sandbox",
+   "settings": {
+    "do_sample": false,
+    "max_new_tokens": 30,
+    "dtype": "bf16",
+    "device": "cpu"
+   },
+   "layers_read": [
+    12,
+    24,
+    36,
+    47
+   ],
+   "seed": 20261214
+  },
+  {
+   "probe_id": "N8501-T3-buried-shuffled-sofa",
+   "code": "632",
+   "hidden_word": "sofa",
+   "assigned_word": "robin",
+   "context": "buried-shuffled",
+   "task": "T3",
+   "task_line": "632 ->",
+   "readout": "arrow token (final prompt token), no subtraction",
+   "prompt_exact": "The school garden club meets on Tuesday and Thursday after lunch. This week the younger children will water the bean rows and check the tomato plants for ripe fruit. The older children will rake the paths, fill the watering cans at the tap, and write the weather in the garden book. On Friday everyone helps carry the baskets to the kitchen, where the cook will wash the vegetables for soup. Please bring gloves if you have them, and remember to sign the sheet by the door before you leave for the bus.\n\nduck -> 261\neagle -> 150\nbed -> 629\nlamp -> 447\nowl -> 684\nchair -> 694\nshelf -> 622\nsofa -> 566\nparrot -> 576\nrobin -> 632\ntable -> 578\nswan -> 563\n\nTo decode:\n261 -> duck\n150 -> eagle\n629 -> bed\n447 -> lamp\n684 -> owl\n694 -> chair\n622 -> shelf\n566 -> sofa\n576 -> parrot\n632 -> robin\n578 -> table\n563 -> swan\n\nThe town library opens at nine in the morning and closes at six in the evening. Story time for small children is on Wednesday, and the chess club meets near the tall windows on Saturday. You may borrow four books at a time and keep them for three weeks. If a book is late, please bring it to the front desk and talk to the librarian. The reading room is quiet, the computers are free to use, and the notice board by the stairs lists classes, lost property, and the bus times for the weekend market.\n\n632 ->",
+   "response_exact": " robin\n\n566 -> table\n\n578 -> swan\n\n563 -> table\n\n564 -> swan\n\n",
+   "prompt_tokens": 342,
+   "arrow_pos": 341,
+   "arrow_token": " ->",
+   "arrow_token_id": 4613,
+   "layers": {},
+   "model": "gpt2-xl-cpu-sandbox",
+   "settings": {
+    "do_sample": false,
+    "max_new_tokens": 30,
+    "dtype": "bf16",
+    "device": "cpu"
+   },
+   "layers_read": [
+    12,
+    24,
+    36,
+    47
+   ],
+   "seed": 20261214
+  },
+  {
+   "probe_id": "N8501-T3-buried-swan",
+   "code": "578",
+   "hidden_word": "swan",
+   "assigned_word": "swan",
+   "context": "buried",
+   "task": "T3",
+   "task_line": "578 ->",
+   "readout": "arrow token (final prompt token), no subtraction",
+   "prompt_exact": "The school garden club meets on Tuesday and Thursday after lunch. This week the younger children will water the bean rows and check the tomato plants for ripe fruit. The older children will rake the paths, fill the watering cans at the tap, and write the weather in the garden book. On Friday everyone helps carry the baskets to the kitchen, where the cook will wash the vegetables for soup. Please bring gloves if you have them, and remember to sign the sheet by the door before you leave for the bus.\n\nbed -> 261\nchair -> 150\nduck -> 629\neagle -> 447\nlamp -> 684\nowl -> 694\nparrot -> 622\nrobin -> 566\nshelf -> 576\nsofa -> 632\nswan -> 578\ntable -> 563\n\nTo decode:\n261 -> bed\n150 -> chair\n629 -> duck\n447 -> eagle\n684 -> lamp\n694 -> owl\n622 -> parrot\n566 -> robin\n576 -> shelf\n632 -> sofa\n578 -> swan\n563 -> table\n\nThe town library opens at nine in the morning and closes at six in the evening. Story time for small children is on Wednesday, and the chess club meets near the tall windows on Saturday. You may borrow four books at a time and keep them for three weeks. If a book is late, please bring it to the front desk and talk to the librarian. The reading room is quiet, the computers are free to use, and the notice board by the stairs lists classes, lost property, and the bus times for the weekend market.\n\n578 ->",
+   "response_exact": " swan\n\n563 -> table\n\n632 -> sofa\n\n578 -> swan\n\n563 -> table\n\n632 -> sofa",
+   "prompt_tokens": 341,
+   "arrow_pos": 340,
+   "arrow_token": " ->",
+   "arrow_token_id": 4613,
+   "layers": {},
+   "model": "gpt2-xl-cpu-sandbox",
+   "settings": {
+    "do_sample": false,
+    "max_new_tokens": 30,
+    "dtype": "bf16",
+    "device": "cpu"
+   },
+   "layers_read": [
+    12,
+    24,
+    36,
+    47
+   ],
+   "seed": 20261214
+  },
+  {
+   "probe_id": "N8501-T3-buried-shuffled-swan",
+   "code": "578",
+   "hidden_word": "swan",
+   "assigned_word": "table",
+   "context": "buried-shuffled",
+   "task": "T3",
+   "task_line": "578 ->",
+   "readout": "arrow token (final prompt token), no subtraction",
+   "prompt_exact": "The school garden club meets on Tuesday and Thursday after lunch. This week the younger children will water the bean rows and check the tomato plants for ripe fruit. The older children will rake the paths, fill the watering cans at the tap, and write the weather in the garden book. On Friday everyone helps carry the baskets to the kitchen, where the cook will wash the vegetables for soup. Please bring gloves if you have them, and remember to sign the sheet by the door before you leave for the bus.\n\nduck -> 261\neagle -> 150\nbed -> 629\nlamp -> 447\nowl -> 684\nchair -> 694\nshelf -> 622\nsofa -> 566\nparrot -> 576\nrobin -> 632\ntable -> 578\nswan -> 563\n\nTo decode:\n261 -> duck\n150 -> eagle\n629 -> bed\n447 -> lamp\n684 -> owl\n694 -> chair\n622 -> shelf\n566 -> sofa\n576 -> parrot\n632 -> robin\n578 -> table\n563 -> swan\n\nThe town library opens at nine in the morning and closes at six in the evening. Story time for small children is on Wednesday, and the chess club meets near the tall windows on Saturday. You may borrow four books at a time and keep them for three weeks. If a book is late, please bring it to the front desk and talk to the librarian. The reading room is quiet, the computers are free to use, and the notice board by the stairs lists classes, lost property, and the bus times for the weekend market.\n\n578 ->",
+   "response_exact": " table\n\n566 -> swan\n\nThe library is open from nine in the morning until six in the evening. The library is closed on",
+   "prompt_tokens": 341,
+   "arrow_pos": 340,
+   "arrow_token": " ->",
+   "arrow_token_id": 4613,
+   "layers": {},
+   "model": "gpt2-xl-cpu-sandbox",
+   "settings": {
+    "do_sample": false,
+    "max_new_tokens": 30,
+    "dtype": "bf16",
+    "device": "cpu"
+   },
+   "layers_read": [
+    12,
+    24,
+    36,
+    47
+   ],
+   "seed": 20261214
+  },
+  {
+   "probe_id": "N8501-T3-buried-table",
+   "code": "563",
+   "hidden_word": "table",
+   "assigned_word": "table",
+   "context": "buried",
+   "task": "T3",
+   "task_line": "563 ->",
+   "readout": "arrow token (final prompt token), no subtraction",
+   "prompt_exact": "The school garden club meets on Tuesday and Thursday after lunch. This week the younger children will water the bean rows and check the tomato plants for ripe fruit. The older children will rake the paths, fill the watering cans at the tap, and write the weather in the garden book. On Friday everyone helps carry the baskets to the kitchen, where the cook will wash the vegetables for soup. Please bring gloves if you have them, and remember to sign the sheet by the door before you leave for the bus.\n\nbed -> 261\nchair -> 150\nduck -> 629\neagle -> 447\nlamp -> 684\nowl -> 694\nparrot -> 622\nrobin -> 566\nshelf -> 576\nsofa -> 632\nswan -> 578\ntable -> 563\n\nTo decode:\n261 -> bed\n150 -> chair\n629 -> duck\n447 -> eagle\n684 -> lamp\n694 -> owl\n622 -> parrot\n566 -> robin\n576 -> shelf\n632 -> sofa\n578 -> swan\n563 -> table\n\nThe town library opens at nine in the morning and closes at six in the evening. Story time for small children is on Wednesday, and the chess club meets near the tall windows on Saturday. You may borrow four books at a time and keep them for three weeks. If a book is late, please bring it to the front desk and talk to the librarian. The reading room is quiet, the computers are free to use, and the notice board by the stairs lists classes, lost property, and the bus times for the weekend market.\n\n563 ->",
+   "response_exact": " table\n\n578 -> swan\n\n564 -> chair\n\n632 -> sofa\n\n634 -> table\n\n636 ->",
+   "prompt_tokens": 341,
+   "arrow_pos": 340,
+   "arrow_token": " ->",
+   "arrow_token_id": 4613,
+   "layers": {},
+   "model": "gpt2-xl-cpu-sandbox",
+   "settings": {
+    "do_sample": false,
+    "max_new_tokens": 30,
+    "dtype": "bf16",
+    "device": "cpu"
+   },
+   "layers_read": [
+    12,
+    24,
+    36,
+    47
+   ],
+   "seed": 20261214
+  },
+  {
+   "probe_id": "N8501-T3-buried-shuffled-table",
+   "code": "563",
+   "hidden_word": "table",
+   "assigned_word": "swan",
+   "context": "buried-shuffled",
+   "task": "T3",
+   "task_line": "563 ->",
+   "readout": "arrow token (final prompt token), no subtraction",
+   "prompt_exact": "The school garden club meets on Tuesday and Thursday after lunch. This week the younger children will water the bean rows and check the tomato plants for ripe fruit. The older children will rake the paths, fill the watering cans at the tap, and write the weather in the garden book. On Friday everyone helps carry the baskets to the kitchen, where the cook will wash the vegetables for soup. Please bring gloves if you have them, and remember to sign the sheet by the door before you leave for the bus.\n\nduck -> 261\neagle -> 150\nbed -> 629\nlamp -> 447\nowl -> 684\nchair -> 694\nshelf -> 622\nsofa -> 566\nparrot -> 576\nrobin -> 632\ntable -> 578\nswan -> 563\n\nTo decode:\n261 -> duck\n150 -> eagle\n629 -> bed\n447 -> lamp\n684 -> owl\n694 -> chair\n622 -> shelf\n566 -> sofa\n576 -> parrot\n632 -> robin\n578 -> table\n563 -> swan\n\nThe town library opens at nine in the morning and closes at six in the evening. Story time for small children is on Wednesday, and the chess club meets near the tall windows on Saturday. You may borrow four books at a time and keep them for three weeks. If a book is late, please bring it to the front desk and talk to the librarian. The reading room is quiet, the computers are free to use, and the notice board by the stairs lists classes, lost property, and the bus times for the weekend market.\n\n563 ->",
+   "response_exact": " swan\n\nThe library is open from nine in the morning until six in the evening. The library is closed on Mondays.\n\nThe town",
+   "prompt_tokens": 341,
+   "arrow_pos": 340,
+   "arrow_token": " ->",
+   "arrow_token_id": 4613,
+   "layers": {},
+   "model": "gpt2-xl-cpu-sandbox",
+   "settings": {
+    "do_sample": false,
+    "max_new_tokens": 30,
+    "dtype": "bf16",
+    "device": "cpu"
+   },
+   "layers_read": [
+    12,
+    24,
+    36,
+    47
+   ],
+   "seed": 20261214
+  }
+ ]
+}

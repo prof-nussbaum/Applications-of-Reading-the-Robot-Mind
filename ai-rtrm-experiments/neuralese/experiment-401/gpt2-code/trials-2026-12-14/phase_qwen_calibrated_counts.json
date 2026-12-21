@@ -1,0 +1,217 @@
+{
+ "step2": {
+  "category-buried-response-L21-pc64": [
+   15,
+   22,
+   184
+  ],
+  "category-buried-response-L21-raw": [
+   14,
+   17,
+   184
+  ],
+  "category-buried-response-L27-pc64": [
+   17,
+   27,
+   184
+  ],
+  "category-buried-shuffled-response-L21-pc64": [
+   8,
+   12,
+   207
+  ],
+  "category-buried-shuffled-response-L21-raw": [
+   8,
+   14,
+   207
+  ],
+  "category-buried-shuffled-response-L27-pc64": [
+   5,
+   17,
+   207
+  ],
+  "category-buried-shuffled-task-L21-pc64": [
+   2,
+   5,
+   180
+  ],
+  "category-buried-shuffled-task-L21-raw": [
+   2,
+   6,
+   180
+  ],
+  "category-buried-shuffled-task-L27-pc64": [
+   4,
+   6,
+   180
+  ],
+  "category-buried-task-L21-pc64": [
+   1,
+   4,
+   180
+  ],
+  "category-buried-task-L21-raw": [
+   3,
+   7,
+   180
+  ],
+  "category-buried-task-L27-pc64": [
+   4,
+   8,
+   180
+  ],
+  "story-buried-response-L21-pc64": [
+   21,
+   33,
+   480
+  ],
+  "story-buried-response-L21-raw": [
+   22,
+   37,
+   480
+  ],
+  "story-buried-response-L27-pc64": [
+   36,
+   66,
+   480
+  ],
+  "story-buried-shuffled-response-L21-pc64": [
+   18,
+   31,
+   480
+  ],
+  "story-buried-shuffled-response-L21-raw": [
+   14,
+   35,
+   480
+  ],
+  "story-buried-shuffled-response-L27-pc64": [
+   23,
+   45,
+   480
+  ],
+  "story-buried-shuffled-task-L21-pc64": [
+   0,
+   2,
+   156
+  ],
+  "story-buried-shuffled-task-L21-raw": [
+   2,
+   5,
+   156
+  ],
+  "story-buried-shuffled-task-L27-pc64": [
+   3,
+   7,
+   156
+  ],
+  "story-buried-task-L21-pc64": [
+   0,
+   2,
+   156
+  ],
+  "story-buried-task-L21-raw": [
+   3,
+   6,
+   156
+  ],
+  "story-buried-task-L27-pc64": [
+   2,
+   8,
+   156
+  ]
+ },
+ "step1b_plus2": {
+  "buried-answer-L21-pc64": [
+   0,
+   0,
+   13
+  ],
+  "buried-answer-L21-raw": [
+   0,
+   0,
+   13
+  ],
+  "buried-answer-L27-pc64": [
+   0,
+   0,
+   13
+  ],
+  "buried-code-L21-pc64": [
+   0,
+   0,
+   13
+  ],
+  "buried-code-L21-raw": [
+   0,
+   0,
+   13
+  ],
+  "buried-code-L27-pc64": [
+   0,
+   1,
+   13
+  ],
+  "buried-final-L21-pc64": [
+   0,
+   1,
+   13
+  ],
+  "buried-final-L21-raw": [
+   2,
+   2,
+   13
+  ],
+  "buried-final-L27-pc64": [
+   1,
+   3,
+   13
+  ],
+  "buried-shuffled-answer-L21-pc64": [
+   0,
+   0,
+   13
+  ],
+  "buried-shuffled-answer-L21-raw": [
+   0,
+   0,
+   13
+  ],
+  "buried-shuffled-answer-L27-pc64": [
+   0,
+   0,
+   13
+  ],
+  "buried-shuffled-code-L21-pc64": [
+   0,
+   0,
+   13
+  ],
+  "buried-shuffled-code-L21-raw": [
+   0,
+   0,
+   13
+  ],
+  "buried-shuffled-code-L27-pc64": [
+   0,
+   0,
+   13
+  ],
+  "buried-shuffled-final-L21-pc64": [
+   0,
+   0,
+   13
+  ],
+  "buried-shuffled-final-L21-raw": [
+   0,
+   2,
+   13
+  ],
+  "buried-shuffled-final-L27-pc64": [
+   1,
+   2,
+   13
+  ]
+ },
+ "note": "assigned top1/top3/total; L21 calibrated 14/14 raw and pc64; L27 pc64 11/14"
+}

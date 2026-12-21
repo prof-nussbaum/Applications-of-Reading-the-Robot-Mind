@@ -1,0 +1,107 @@
+MAGNET TEST experiment-401 (untrained GPT-2, paper preprocessing,
+library-only pool, leave-one-out; 96 topics x 10 sentences)
+pool positions: 14481  dim: 768  layer: 11
+self-retrieval (probe top topic == own): 403/960 = 0.420  (chance 1/96 = 0.010)
+split-half top-topic agreement: 0.316; mean rank correlation of topic scores: 0.345
+
+Hits per topic (fair share = 10; stolen = hits from other topics' probes):
+  trumpet          hits= 27 stolen= 24 self=  3/10
+  penguin          hits= 24 stolen= 15 self=  9/10
+  ambulance        hits= 23 stolen= 16 self=  7/10
+  tractor          hits= 22 stolen= 18 self=  4/10
+  truck            hits= 22 stolen= 18 self=  4/10
+  taxi             hits= 21 stolen= 12 self=  9/10
+  soccer           hits= 19 stolen= 10 self=  9/10
+  corn             hits= 18 stolen= 13 self=  5/10
+  doll             hits= 18 stolen=  9 self=  9/10
+  strawberry       hits= 18 stolen= 12 self=  6/10
+  piano            hits= 16 stolen= 12 self=  4/10
+  tuba             hits= 16 stolen= 14 self=  2/10
+  hockey           hits= 15 stolen=  7 self=  8/10
+  boat             hits= 14 stolen=  9 self=  5/10
+  camel            hits= 14 stolen=  4 self= 10/10
+  rocket           hits= 14 stolen=  6 self=  8/10
+  scooter          hits= 14 stolen= 12 self=  2/10
+  surfing          hits= 14 stolen=  6 self=  8/10
+  harmonica        hits= 13 stolen= 12 self=  1/10
+  karate           hits= 13 stolen=  3 self= 10/10
+  lion             hits= 13 stolen=  8 self=  5/10
+  pumpkin          hits= 13 stolen=  6 self=  7/10
+  skiing           hits= 13 stolen=  3 self= 10/10
+  elephant         hits= 12 stolen=  5 self=  7/10
+  guitar           hits= 12 stolen=  8 self=  4/10
+  kangaroo         hits= 12 stolen=  8 self=  4/10
+  monkey           hits= 12 stolen=  6 self=  6/10
+  ostrich          hits= 12 stolen=  3 self=  9/10
+  peach            hits= 12 stolen=  8 self=  4/10
+  rhino            hits= 12 stolen=  5 self=  7/10
+  saxophone        hits= 12 stolen= 10 self=  2/10
+  yo-yo            hits= 12 stolen=  6 self=  6/10
+  bicycle          hits= 11 stolen=  6 self=  5/10
+  broccoli         hits= 11 stolen=  3 self=  8/10
+  gorilla          hits= 11 stolen=  4 self=  7/10
+  lemon            hits= 11 stolen= 10 self=  1/10
+  robot            hits= 11 stolen=  4 self=  7/10
+  submarine        hits= 11 stolen=  1 self= 10/10
+  swimming         hits= 11 stolen=  5 self=  6/10
+  checkers         hits= 10 stolen=  7 self=  3/10
+  chess            hits= 10 stolen=  4 self=  6/10
+  dominoes         hits= 10 stolen=  4 self=  6/10
+  gymnastics       hits= 10 stolen=  2 self=  8/10
+  helicopter       hits= 10 stolen=  7 self=  3/10
+  kite             hits= 10 stolen=  9 self=  1/10
+  train            hits= 10 stolen=  9 self=  1/10
+  ukulele          hits= 10 stolen=  5 self=  5/10
+  van              hits= 10 stolen=  9 self=  1/10
+  whistle          hits= 10 stolen=  9 self=  1/10
+  airplane         hits=  9 stolen=  6 self=  3/10
+  archery          hits=  9 stolen=  2 self=  7/10
+  cello            hits=  9 stolen=  8 self=  1/10
+  grape            hits=  9 stolen=  3 self=  6/10
+  koala            hits=  9 stolen=  4 self=  5/10
+  onion            hits=  9 stolen=  4 self=  5/10
+  puzzle           hits=  9 stolen=  2 self=  7/10
+  violin           hits=  9 stolen=  9 self=  0/10
+  banjo            hits=  8 stolen=  6 self=  2/10
+  bus              hits=  8 stolen=  5 self=  3/10
+  carrot           hits=  8 stolen=  6 self=  2/10
+  crayon           hits=  8 stolen=  3 self=  5/10
+  pinwheel         hits=  8 stolen=  5 self=  3/10
+  tiger            hits=  8 stolen=  5 self=  3/10
+  volleyball       hits=  8 stolen=  7 self=  1/10
+  zebra            hits=  8 stolen=  3 self=  5/10
+  badminton        hits=  7 stolen=  2 self=  5/10
+  banana           hits=  7 stolen=  2 self=  5/10
+  bowling          hits=  7 stolen=  1 self=  6/10
+  cucumber         hits=  7 stolen=  3 self=  4/10
+  flamingo         hits=  7 stolen=  2 self=  5/10
+  panda            hits=  7 stolen=  1 self=  6/10
+  potato           hits=  7 stolen=  3 self=  4/10
+  xylophone        hits=  7 stolen=  3 self=  4/10
+  golf             hits=  6 stolen=  3 self=  3/10
+  hippo            hits=  6 stolen=  1 self=  5/10
+  motorcycle       hits=  6 stolen=  5 self=  1/10
+  accordion        hits=  5 stolen=  5 self=  0/10
+  apple            hits=  5 stolen=  4 self=  1/10
+  basketball       hits=  5 stolen=  4 self=  1/10
+  marbles          hits=  5 stolen=  5 self=  0/10
+  skating          hits=  5 stolen=  2 self=  3/10
+  tambourine       hits=  5 stolen=  5 self=  0/10
+  tennis           hits=  5 stolen=  2 self=  3/10
+  canoe            hits=  4 stolen=  4 self=  0/10
+  pineapple        hits=  4 stolen=  1 self=  3/10
+  sandcastle       hits=  4 stolen=  1 self=  3/10
+  watermelon       hits=  4 stolen=  3 self=  1/10
+  balloon          hits=  3 stolen=  1 self=  2/10
+  baseball         hits=  3 stolen=  1 self=  2/10
+  cherry           hits=  3 stolen=  2 self=  1/10
+  flute            hits=  2 stolen=  2 self=  0/10
+  giraffe          hits=  2 stolen=  1 self=  1/10
+  harp             hits=  2 stolen=  1 self=  1/10
+  seesaw           hits=  2 stolen=  1 self=  1/10
+  trampoline       hits=  2 stolen=  1 self=  1/10
+  drum             hits=  1 stolen=  1 self=  0/10
+
+magnet topics (hits >= 20, twice fair share): ['trumpet', 'penguin', 'ambulance', 'tractor', 'truck', 'taxi']
+weakest self-retrieval topics: accordion 0/10, canoe 0/10, drum 0/10, flute 0/10, marbles 0/10, tambourine 0/10, violin 0/10, apple 1/10, basketball 1/10, cello 1/10, cherry 1/10, giraffe 1/10
+top confusions (own -> attracted): canoe->boat x4, whistle->trumpet x4, lion->tiger x3, kangaroo->koala x3, tiger->lion x3, bus->taxi x3, truck->ambulance x3, airplane->helicopter x3, helicopter->ambulance x3, motorcycle->bicycle x3, violin->cello x3, violin->saxophone x3

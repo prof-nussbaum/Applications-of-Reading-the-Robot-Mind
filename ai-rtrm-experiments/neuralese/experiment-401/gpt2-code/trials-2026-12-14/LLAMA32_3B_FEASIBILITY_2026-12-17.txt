@@ -1,0 +1,22 @@
+LLAMA-3.2-3B-INSTRUCT FEASIBILITY, 2026-12-17
+Paul chose: try Llama-3.2-3B-Instruct here so RTRM can read his refusal model (llama3.2:3b via Ollama on his laptop).
+
+VERDICT: BLOCKED at download, gated. No weights downloaded, no model loaded.
+
+Exact checks:
+- HF API repo meta-llama/Llama-3.2-3B-Instruct: private=false, gated="manual", license:llama3.2, sha 0cb88a4f764b7a12671c53f0838cd831a0843b95.
+- Unauthenticated config.json resolve: HTTP 401, exact body: "Access to model meta-llama/Llama-3.2-3B-Instruct is restricted. You must have access to it and be authenticated to access it. Please log in."
+- Shard sizes from HF tree API: model-00001-of-00002.safetensors 4,965,799,096 bytes; model-00002-of-00002.safetensors 1,459,729,952 bytes; total safetensors 6,425,529,048 bytes (bf16, about 5.99 GiB). Tokenizer files about 9.2 MB more. original/consolidated.00.pth 6,425,585,114 bytes not needed.
+- Disk: 150 GB total, 104 GB available. Download size is not a blocker.
+- Sandbox RAM: 7.8 GiB total, 1.0 GiB swap; at check time 5.8 GiB available while a Qwen behaviour job was running. Weights alone about 5.99 GiB, so solo bf16 load is borderline: possible only alone, mmap/low-memory loading, small batches, OOM risk real, pool/activations on top. Pool per layer at hidden 3072: 16,117 positions x 3072 x 2 bytes = about 99 MB per layer fp16.
+- Venv ~/workspace/.venvs/qwen-cpu: torch 2.6.0+cpu, transformers 5.27.1, huggingface_hub 2.8.0; transformers/models/llama/ present (configuration_llama.py, modeling_llama.py), so LlamaForCausalLM architecture supported.
+- Architecture from public derivative config (official config gated): 28 hidden layers, hidden_size 3072, intermediate 8192, 24 attention heads, 8 KV heads. Library pool and layer calibration would need rebuilding for this model; Qwen L21/L27 settings do not transfer by name.
+- Behaviour3 records existed at check; a later Qwen behaviour job was still running, so no load was attempted regardless.
+
+Alternatives, in order:
+1. Paul accepts Meta licence on HF and provides access via secure credential flow (never token in chat); then download to workspace cache, verify shard sizes, solo load test fail-loud.
+2. Ungated mirror: exists in ecosystem, but legitimacy/licence caution — mirror does not remove Llama licence terms; provenance of weights less certain. Not used without Paul/referee agreement.
+3. Qwen3-1.7B pilot already prepped (download verified 4,063,479,808 bytes, venv load-checked, thinking-off); smaller/newer, not Paul's refusal model.
+4. Paul keeps testing llama3.2:3b / qwen2.5:1.5b on Ollama; behaviour only, no RTRM readout there.
+
+PREDICTED vs ACTUAL: predicted gated-or-tight; actual gated manual + 401 unauthenticated, RAM borderline even with access. n/a counts.
