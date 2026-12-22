@@ -28,35 +28,22 @@ read the internal activations of the neuralese-speaking model, find the
 nearest library sentences, and tell us what the models are saying to
 each other.
 
-## The ladder
+## What was planned, and what ran
 
-- E1 (experiment-401): secret codebook, a sanity check. We design a
-  code from brand-new tokens, train a receiver (and sender) on it,
-  hide the codebook from the readout, and ask whether RTRM's nearest
-  library sentences name the right topic. A shuffled-codebook receiver
-  tests that the translation follows what THIS receiver understands,
-  not what we meant (the Andreas criterion: a translation is right
-  when it predicts what the listener does).
-- E2: a code nobody designed. One GPT-2 plays both roles in a
-  referential game, trained only on game success (straight-through
-  Gumbel-softmax, Havrylov and Titov 2017). No codebook exists, not
-  even for us. Gate before any readout work: the receiver must pick
-  the target out of 8 candidates at 90% or better on new rounds
-  (chance 12.5%), with new-token symbols, and a message-shuffle
-  ablation must collapse accuracy to chance.
-- E2b (deferred): an in-context code negotiated by a larger
-  instruction-tuned model. Closest to the original picture, but the
-  key still exists as readable text, and the RTRM pipeline is built
-  around GPT-2.
-- E3 (later): structure inside the code -- unseen combinations, and
-  whether layer-by-layer recreation shows the subject (animal, colour,
-  vehicle) before the item.
+The original design, drafted 2026-12-12, was a ladder: E1, a designed
+secret codebook with a trained receiver; then E2, a code nobody
+designed; E2b, an in-context code negotiated by a larger
+instruction-tuned model; E3, structure inside the code. That ladder
+is not what settled the thesis, and it will not be run.
 
-In every published case we found, a private code came from optimisation
-pressure (training or reward), not from two models agreeing on one in
-conversation (Lewis et al. 2017; Mathew et al., NeurIPS 2024 workshop;
-Motwani et al., NeurIPS 2024). GPT-2 small cannot invent or negotiate a
-code from context alone, so the code here is produced by training.
+What ran is in experiment-401: an in-context secret code in int8
+Llama-3.2-3B-Instruct — the one-sentence story about a code first,
+then every token of the whole prompt and reply read with RTRM beside
+the logit lens, then the fluke checks and limits. Start at
+[START-HERE/](START-HERE/).
+
+No further neuralese experiments are planned unless a reader finds a
+hole in this thesis.
 
 ## Three claims, three tests
 
