@@ -73,9 +73,9 @@ Records:
 - [`PHASE_LLAMA_INT8_LOGIT_LENS_TABLES_2026-12-19.txt`](../experiment-401/gpt2-code/trials-2026-12-14/PHASE_LLAMA_INT8_LOGIT_LENS_TABLES_2026-12-19.txt)
 - Citations: [`../experiment-401/RELATED_WORK.md`](../experiment-401/RELATED_WORK.md)
 
-*Count, as a footnote:* reply tokens only, 39 with the real list and 37 with the scrambled list. At each reply token, either assigned word counts.
-- **Lens:** neither assigned word was in its top five at any reply token (0/39 and 0/37), at layers 7, 14, 21, 27 and the final state.
-- **RTRM:** the assigned topic was among its three closest at 6 to 10 of 39 (real) and 3 to 9 of 37 (scrambled), depending on layer and setting.
+*Count, as a footnote:* reply tokens only, 39 with the real list and 37 with the scrambled list.
+- **Lens:** either assigned word counts (parrot or chair with the real list, table or Labrador with the scrambled list). Neither was in its top five at any reply token (0/39 and 0/37), at layers 7, 14, 21, 27 and the final state.
+- **RTRM:** parrot or chair counts with the real list; only table counts with the scrambled list, because Labrador is not a library topic. The assigned topic was among its three closest at 6 to 10 of 39 (real) and 3 to 9 of 37 (scrambled), depending on layer and setting.
 
 One greedy reply per list.
 
@@ -182,7 +182,7 @@ Records: [`PHASE_LLAMA_INT8_STAGE12_R151_TABLES.txt`](../experiment-401/gpt2-cod
 | Layer | Raw | 1 to 64 removed | 256 removed |
 |---|---|---|---|
 | 21 | parrot · 0.4026 | parrot | "From far up in the sky, an eagle can spot a tiny[ rabbit]" · 0.1916 |
-| 27 | parrot · 0.4218 | parrot | — |
+| 27 | parrot · 0.4218 | parrot | "From far up in the sky, an eagle can spot a tiny[ rabbit]" · 0.1795; parrot second · 0.1653 |
 
 - **Scrambled list:** table is the closest match at every setting, from raw to 256 removed.
 - **Early layers:** layers 7 and 14 do not read the hidden word in the main example.
