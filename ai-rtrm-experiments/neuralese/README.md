@@ -42,10 +42,8 @@ then every token of the whole prompt and reply read with RTRM beside
 the logit lens, then the fluke checks and limits. Start at
 [START-HERE/](START-HERE/).
 
-Paul, 2026-12-21: "forget experiments we 'plan' to run - we are done
-with neuralese unless Someone pokes holes in our thesis." No further
-neuralese experiments are planned unless a reader finds a hole in
-this thesis.
+No further neuralese experiments are planned unless a reader finds a
+hole in this thesis.
 
 ## Three claims, three tests
 
