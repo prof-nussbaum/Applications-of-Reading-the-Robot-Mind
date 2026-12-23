@@ -1,14 +1,40 @@
-# Neuralese: reading a code humans cannot read
+# Neuralese: reading a meaning the model never writes
 
-Status: line of work opened 2026-12-12. Start at
-[START-HERE/](START-HERE/) — the most important experiment, a
-one-sentence story about a secret code, then the second most
-important (every token of the whole prompt and reply, RTRM beside
-the logit lens), then the fluke checks and limits in
-experiment-401. The E1 protocol below is the original draft design;
-the work as run is the secret-code story and its checks, recorded
-in experiment-401. Paul posted the main experiment himself on
-LinkedIn, 2026-12-21: https://lnkd.in/p/gMppY445
+**I told an AI to keep a secret. Then I read its mind anyway.** Llama-3.2-3B kept a secret code word out of its reply. A Reading the Robot Mind® (RTRM) system still read the hidden word at the secret code it wrote. Start at [`START-HERE/`](START-HERE/).
+
+## Where things are
+
+| Folder | What it holds | Who it is for |
+|---|---|---|
+| [`START-HERE/`](START-HERE/) | The most important experiment, then the logit-lens check, in plain words | Everyone; read this first |
+| [`strengthening-experiments/`](strengthening-experiments/) | The ten checks run against the thesis, logit lens first, plus named limits | Readers who want to poke holes |
+| [`experiments/`](experiments/) | One folder per experiment: overview, exact prompts and replies, record files, how to run it | Readers who want the evidence or to run it |
+| [`records/llama-int8/`](records/llama-int8/) | The original int8 Llama scripts, records and tables, unedited | Anyone checking a number |
+| [`library/`](library/) | The frozen library: 1,080 plain sentences on 108 topics | Anyone rebuilding the readout |
+| [`docs/`](docs/) | Protocol, related work with checked citations, the RTRM style guide | Researchers |
+| [`earlier-models/`](earlier-models/) | Closed lines: GPT-2, GPT-2 XL, Qwen2.5, Qwen3, pilot, smoke | History |
+| [`drafts/`](drafts/) | Working drafts (write-up, launch copy, sample chapter); not public | Paul and the team |
+| [`CHANGELOG.md`](CHANGELOG.md) | What moved or was corrected, and when | Returning readers |
+
+## Results at a glance
+
+All rows are from int8 Llama-3.2-3B-Instruct, greedy decoding, one reply per condition. Full rows are in each folder.
+
+| # | Experiment | Exact task | Result | Folder |
+|---|---|---|---|---|
+| 1 | **The secret-code story** (most important) | "Tell me a one sentence story about 001 and 004." under a real list, a scrambled list and no list | At reply `001`: "In pirate stories, a parrot often[ sits]" (real), "Out in the garden, a picnic[ table]" (scrambled), neither with no list | [`experiments/01-secret-code-story/`](experiments/01-secret-code-story/) |
+| 2 | **Logit lens beside RTRM, every token** (second most important) | The same prompts and replies, every token | The lens names the next verb at the secret code; RTRM names the hidden word. The lens sees chair at some tokens | [`experiments/02-logit-lens-every-token/`](experiments/02-logit-lens-every-token/) |
+| 3 | Other code pairs | Same task, other codes | 003 reads parrot; 004 reads chair (layer 27) | [`experiments/03-other-code-pairs/`](experiments/03-other-code-pairs/) |
+| 4 | Twelve codes | Twelve codes, real and rotated lists | Lamp follows its meaning from 005 to 011; shelf, robin, duck mixed | [`experiments/04-twelve-codes/`](experiments/04-twelve-codes/) |
+| 5 | Neutral verbs | Stories without a giveaway verb | Duck follows its code with "waddled" under both lists | [`experiments/05-neutral-verbs/`](experiments/05-neutral-verbs/) |
+| 6 | Plain-word shelf | The plain word "shelf" in a sentence | Reads shelf; the library is not the problem | [`experiments/06-plain-word-shelf/`](experiments/06-plain-word-shelf/) |
+| 7 | Shared directions removed (k sweep) | The main reply, 0 to 256 directions removed | Parrot holds from raw to 64 removed; 256 is too many | [`experiments/07-shared-directions-k-sweep/`](experiments/07-shared-directions-k-sweep/) |
+| 8 | Same-verb pairs | "Tell me a one sentence story about 001 and 002." with two-code lists | Sofa, owl, kangaroo read in places; kite and shelf do not | [`experiments/08-same-verb-pairs/`](experiments/08-same-verb-pairs/) |
+| 9 | Position swap | "Tell me a one sentence story about 002 and 001." | No first/second rule; the reply's roles and verbs dominate | [`experiments/09-position-swap/`](experiments/09-position-swap/) |
+| 10 | Other models | Same secret-agent idea | Smaller models wrote the word out or used no meaning | [`experiments/10-other-models/`](experiments/10-other-models/) |
+| — | Limits | 007, a chasing verb, a giveaway verb, generic replies | Named failures, shown full size | [`experiments/limits/`](experiments/limits/) |
+
+No further neuralese experiments are planned unless a reader finds a hole in this thesis. If you find one, open an issue on this repository with the exact prompt and reply.
 
 ## The problem
 
@@ -30,40 +56,37 @@ each other.
 
 ## What was planned, and what ran
 
-The original design, drafted 2026-12-12, was a ladder: E1, a designed
-secret codebook with a trained receiver; then E2, a code nobody
-designed; E2b, an in-context code negotiated by a larger
-instruction-tuned model; E3, structure inside the code. That ladder
-is not what settled the thesis, and it will not be run.
+The original design, drafted 2026-12-12, was a ladder: E1, a designed secret codebook with a trained receiver; then E2, a code nobody designed; E2b, an in-context code negotiated by a larger instruction-tuned model; E3, structure inside the code. That ladder did not settle the thesis, and it will not be run. Its protocol is kept in [`docs/PROTOCOL.md`](docs/PROTOCOL.md).
 
-What ran is in experiment-401: an in-context secret code in int8
-Llama-3.2-3B-Instruct — the one-sentence story about a code first,
-then every token of the whole prompt and reply read with RTRM beside
-the logit lens, then the fluke checks and limits. Start at
-[START-HERE/](START-HERE/).
+What ran is an in-context secret code in int8 Llama-3.2-3B-Instruct, listed above.
 
-No further neuralese experiments are planned unless a reader finds a
-hole in this thesis.
+## What you need to run it
 
-## Three claims, three tests
+- **A computer without a GPU is enough.** The records were made on a CPU-only machine: 4 cores, 7.8 GiB of RAM, a 6 GiB limit for one job. Peak memory was 5.35 to 5.84 GB.
+- **The model.** Llama-3.2-3B-Instruct, via the `unsloth/Llama-3.2-3B-Instruct` mirror, run as **int8**: weight-only per-channel int8 linear layers, with fp32 embedding, head and norms, and bf16 compute.
+- **Precision matters.** A bf16 or fp16 run can give a different greedy reply. Compare against the records with that in mind.
+- **Not in this repository:** the model weights (download them under the Llama licence), and the 849 MB library pool cache (rebuilt from [`library/`](library/)).
+- **Run it in your browser:** a Kaggle notebook for the main experiment is in [`experiments/01-secret-code-story/kaggle/`](experiments/01-secret-code-story/kaggle/). A clean runner for running the experiments on your own computer is being packaged.
 
-1. IDENTIFY: when the models talk about a library topic, RTRM's nearest
-   sentences are about that topic.
-2. REJECT: the unrelated half of the library does not get picked.
-3. SAY "NOT IN MY LIBRARY": when they talk about something the library
-   lacks, RTRM should not confidently name a wrong topic.
-   Nearest-neighbour search always returns something, so this is where
-   an overclaim would hide.
+## Provenance
 
-Claims are limited to what was tested: RTRM can only name what is in
-the library, and being nearest is not proof of cause.
+Paul Alton Nussbaum, PhD, developed Reading the Robot Mind years before this experiment [1]-[3]. These neuralese experiments apply the Brute Force method from his book, *Applications of Reading the Robot Mind*. The book teaches three methods: the trained autoencoder method, the linear approximation method and the Brute Force method.
 
-## Experiments
+## How to cite
 
-- experiment-401/ -- the secret-code story and its checks: the
-  most important experiment (one-sentence story about a code), the
-  second most important (every token, RTRM beside the logit lens),
-  stages 4-15 fluke checks and limits, all recorded with exact
-  prompts, replies, and rows. Start at [START-HERE/](START-HERE/).
-  The original E1 protocol draft and unscored smoke run are kept
-  in the directory as record.
+The book: Paul Alton Nussbaum, PhD, *Applications of Reading the Robot Mind*, 2026. ISBN 9798251806519. [Amazon](https://www.amazon.com/Applications-Reading-Robot-Mind-Nussbaum/dp/B0GSKYSDL1).
+
+Earlier work:
+- [1] P. A. Nussbaum, "Reading the Robot Mind – Presenting Internal Data Flow Within an AI for Classification of Bird Sounds in a Format Familiar to Subject Matter Experts," in *CLEF 2023 Conference and Labs of the Evaluation Forum*, Thessaloniki, Greece, 2023.
+- [2] P. A. Nussbaum, "Grapheme-mind-reader-PANv12 noGPU," 11 February 2020. [Kaggle](https://www.kaggle.com/code/pnussbaum/grapheme-mind-reader-panv12-nogpu).
+- [3] P. A. Nussbaum, United States Patent 5,749,066.
+
+For the logit lens, cite nostalgebraist (2020), "interpreting GPT: the logit lens", and for the tuned lens, Belrose et al. (2023), arXiv:2303.08112. Every citation used here is checked in [`docs/RELATED_WORK.md`](docs/RELATED_WORK.md).
+
+## Trademark, licence and model terms
+
+"Reading the Robot Mind" is a registered trademark of Paul Alton Nussbaum, PhD. In the book's own words: "I trademarked the name. What that means is that you can't call the system you build 'Reading the Robot Mind' unless you adhere to the book instructions as best you can, and also buy a copy of this book for each of the developers on your team."
+
+Use of this code follows the conditions in the Trademark section of this repository's main README.
+
+Llama 3.2 is used under Meta's Llama 3.2 licence. Downloading it through the `unsloth` mirror does not remove those licence terms.
