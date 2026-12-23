@@ -79,3 +79,23 @@ neuralese/
 - Is a stub at `experiment-401/` enough, or should the folder keep
   the protocol and library so the experiment number still resolves
   to something substantive?
+
+## Provenance and trademark (Paul, 2026-12-22)
+
+The neuralese README and the how-to-cite block state plainly that
+Paul invented Reading the Robot Mind years before this experiment:
+
+[1] P. A. Nussbaum, "Reading the Robot Mind – Presenting Internal
+Data Flow Within an AI for Classification of Bird Sounds in a Format
+Familiar to Subject Matter Experts," in CLEF 2023 Conference and
+Labs of the Evaluation Forum, Thessaloniki, Greece, 2023.
+[2] P. A. Nussbaum, "Grapheme-mind-reader-PANv12 noGPU," 11 February
+2020. [Online]. Available:
+https://www.kaggle.com/code/pnussbaum/grapheme-mind-reader-panv12-nogpu
+[3] P. A. Nussbaum, United States Patent 5,749,066.
+
+Trademark note, from the book's About section: "I trademarked the
+name. What that means is that you can't call the system you build
+'Reading the Robot Mind' unless you adhere to the book instructions
+as best you can, and also buy a copy of this book for each of the
+developers on your team."
