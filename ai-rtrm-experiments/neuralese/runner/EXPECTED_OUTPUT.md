@@ -47,3 +47,17 @@ The RTRM rows beside them are the experiment 01 rows above. Mixed legs
 
 Counts are a footnote; the rows are the evidence. n=1 per condition,
 exploratory.
+
+## Experiments 03-09 and limits headline rows
+
+Each runner prints every exact task and exact reply and checks them
+against the stage records; headline neighbour rows (left fragment,
+cosine): 03 parrot 0.3338 (003 scrambled), chair 0.2910 L27 (004 real);
+04 lamp 0.2591 as 005, lamp 0.2446 as 011, owl 0.3216 as 012; 05 duck
+0.1871 as 009, duck 0.1792 as 003, eagle 0.1596 as 010, robin 0.2715 L27
+as 008; 06 plain "shelf" shelf x3 0.4379/0.3983/0.3837 L21-pc64; 07
+reply-001 parrot raw..k64, eagle at k256 (0.1916 L21, 0.1795 L27),
+scrambled table top-1 every setting; 08 sofa 0.2045 as 002, eagle
+0.3644 as 001 scrambled, codes 24/24, reveal 1/24; 09 eagle 0.3348 L27-raw;
+limits: 007 spy story under every list, chasing reveal 0/12, codes
+10/12. Experiment 10 is records-only.

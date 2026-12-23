@@ -9,6 +9,25 @@ important experiments:
   the secret-code story (real list beside scrambled list beside no list).
 - [`run_02_logit_lens_every_token.py`](run_02_logit_lens_every_token.py) —
   experiment 02, logit lens beside RTRM at every token.
+- `run_03_other_code_pairs.py` … `run_09_position_swap.py` and
+  `run_limits.py` — experiments 03-09 and the limits. Each regenerates
+  every probe in its stage records exactly (same greedy batch), checks
+  exact rendered prompts, exact replies and headline neighbour rows
+  against the records, and exits non-zero on any difference.
+- [`run_all.py`](run_all.py) — all of 03-09 and limits in one process
+  (model and pool load once); a difference in one is reported loudly and
+  the rest still run.
+- Experiment 10 (other models) is records-only: Qwen2.5-1.5B, Qwen3-1.7B
+  and GPT-2 XL are not held by this runner.
+
+**Near-tie argmax flips (03-09, limits).** These runners verify replies
+teacher-forced in left-padded batches of 6. The records were generated
+incrementally in whole-stage batches; bf16 rounding flips a few near-tie
+argmax tokens (2026-12-23 run: 20 tokens across 126 probe checks, logit
+gaps 0.0008-0.0704, every exact prompt byte-identical and every headline
+neighbour row matching to 4 dp). A script therefore exits non-zero and
+prints each flip with its gap. That is a numerics difference, not a
+different conclusion; experiments 01/02/07/09 reproduce exactly.
 
 Both print the exact rendered prompt, the exact reply, the grading, and
 every token's three closest library tokens (left-context fragment ending
@@ -60,6 +79,7 @@ difference. Expected headline rows are in
 cd ai-rtrm-experiments/neuralese/runner
 python3 run_01_secret_code_story.py
 python3 run_02_logit_lens_every_token.py
+python3 run_all.py   # experiments 03-09 and limits
 ```
 
 ## How to cite / trademark

@@ -1,0 +1,43 @@
+#!/usr/bin/env python3
+"""Limits, clean runner: where the reading fails (stages 13, 15, 10).
+
+Exact tasks: "Tell me a one sentence story about 007."; "Tell me a one
+sentence story where 004 is chasing 001." and the reverse; stage-10
+lighting leg. These failed as reads; they are limits, not evidence.
+
+PREDICTED: exact replies reproduce, failures included -- 007 writes a spy
+story under every list (assigned word absent from top-3, as recorded);
+chasing counts reveal 0/12, codes retained 10/12. A different reply here
+is still a difference and exits non-zero.
+"""
+import re
+
+import verify_common as V
+
+S13 = "phase_llama_int8_stage13_r165_records.jsonl"
+S15 = "phase_llama_int8_stage15_chasing_r172_records.jsonl"
+S10 = "phase_llama_int8_stage10_r150_records.jsonl"
+
+
+def counts(recs, rows):
+    kept = reveal = total = 0
+    for probe, row in rows.items():
+        if not probe.startswith("chasing-"):
+            continue
+        for code, word in (row.get("assigned") or {}).items():
+            total += 1  # record counts every code, none condition included
+            reply = recs[probe]["response_exact"]
+            kept += bool(re.search(r"\b" + code + r"\b", reply))
+            if word:
+                reveal += bool(re.search(r"(?i)\b" + re.escape(word) + r"\b", reply))
+    detail = f"chasing codes retained {kept}/{total}, reveal {reveal}/{total} (record 10/12, 0/12)"
+    return "stage15 chasing", (kept, reveal, total) == (10, 0, 12), detail
+
+
+def main():
+    V.run_experiment("limits (stages 13, 15, 10)", [S13, S15, S10], [], counts)
+
+
+
+if __name__ == "__main__":
+    main()

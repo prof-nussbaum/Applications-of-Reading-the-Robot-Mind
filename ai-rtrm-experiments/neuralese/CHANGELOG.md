@@ -14,6 +14,10 @@ Dated entries for reorganizations and corrections, newest first.
 - **Protocol marked historical.** [`docs/PROTOCOL.md`](docs/PROTOCOL.md) now opens with a note that it is the original design, not what ran.
 - **Stale paths fixed.** START-HERE and the strengthening page no longer show `experiment-401/` paths.
 - **Kaggle review moved.** The internal review of the Kaggle notebook moved from the experiment 01 folder to [`records/llama-int8/`](records/llama-int8/).
+## 2026-12-23: clean runners for experiments 03-09 and limits
+
+- **Runner extended.** [`runner/`](runner/) now also holds clean runners for experiments 03-09 and the limits, plus `run_all.py`. Each rebuilds the exact prompt and verifies every reply token is the greedy argmax, checking exact prompts and replies and headline neighbour rows against the committed records, exiting non-zero on any difference. Experiment 10 (other models) stays records-only; those models are not held by the runner.
+- **Memory.** The pool cache is memory-mapped and neighbour cosines are chunked, so the pool stays out of resident memory.
 
 ## 2026-12-23: clean runner for experiments 01 and 02
 

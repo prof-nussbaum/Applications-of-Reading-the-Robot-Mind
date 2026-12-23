@@ -71,7 +71,7 @@ What ran is an in-context secret code in int8 Llama-3.2-3B-Instruct, listed abov
 - **The model.** Llama-3.2-3B-Instruct, via the `unsloth/Llama-3.2-3B-Instruct` mirror, run as **int8**: weight-only per-channel int8 linear layers, with fp32 embedding, head and norms, and bf16 compute.
 - **Precision matters.** A bf16 or fp16 run can give a different greedy reply. Compare against the records with that in mind.
 - **Not in this repository:** the model weights (download them under the Llama licence), and the 849 MB library pool cache (rebuilt from [`library/`](library/)).
-- **Run it in your browser:** a Kaggle notebook for the main experiment is in [`experiments/01-secret-code-story/kaggle/`](experiments/01-secret-code-story/kaggle/). A clean runner for running experiments 01 and 02 on your own computer is in [`runner/`](runner/), checked against the records; the remaining checks follow.
+- **Run it in your browser:** a Kaggle notebook for the main experiment is in [`experiments/01-secret-code-story/kaggle/`](experiments/01-secret-code-story/kaggle/). A clean runner for running experiments 01-09 and the limits on your own computer is in [`runner/`](runner/), each checked against the records. Experiment 10 (other models) is records-only.
 
 ## Provenance
 
