@@ -14,7 +14,9 @@ the computation those records used:
 - Library pool: the frozen library (../library/, 108 topics, 1,080 plain
   sentences), every token position, hidden states at layers 7/14/21/27
   (hidden_states[L], after block L of 28), raw plus pc64 residual
-  (pool mean and top-64 principal components removed, seed 20261214).
+  (pool mean and top-64 principal components removed, exact PCA via
+  chunked covariance eigendecomposition -- stage4b method, deterministic,
+  no seed).
   The pool is built once and cached to disk (about 849 MB); it is not in
   this repository. Set RTRM_POOL_CACHE to reuse an existing cache file.
 - RTRM readout: cosine similarity between a query token state and every
@@ -192,61 +194,162 @@ def load_library(library_dir=LIBRARY_DIR):
 
 def build_pool(model, tok, cache_path=DEFAULT_CACHE, log=print):
     """Run the int8 model over every library sentence; cache raw + pc64
-    residual states at layers 7/14/21/27 for every token position."""
+    residual states at layers 7/14/21/27 for every token position.
+
+    Stage4b method (the method that made the committed cache): pool
+    preallocated fp16, raw cache saved before PCA, exact PCA via chunked
+    covariance + torch.linalg.eigh (deterministic, no seed; eigenvector
+    sign flips do not affect projections). Callers that must stay near
+    6 GiB should use get_pool(), which frees the model before PCA.
+    """
     sents = load_library()
     tok.padding_side = "right"
     meta = []
-    pool = {layer: [] for layer in LAYERS}
-    batch_size = 32
+    for i, (label, text) in enumerate(sents):
+        ids = tok(text)["input_ids"]
+        for pos in range(len(ids)):
+            meta.append(dict(label=label, sent_id=i, pos=pos,
+                             token_id=ids[pos], text=text, ids=ids))
+    hidden = model.config.hidden_size
+    pool = {layer: torch.empty((len(meta), hidden), dtype=torch.float16)
+            for layer in LAYERS}
+    row, batch_size = 0, 32
     for i in range(0, len(sents), batch_size):
         batch = sents[i:i + batch_size]
-        enc = tok([t for _, t in batch], return_tensors="pt", padding=True)
+        enc = tok([text for _label, text in batch],
+                  return_tensors="pt", padding=True)
         with torch.no_grad():
             out = model(**enc, output_hidden_states=True)
-        for j, (label, text) in enumerate(batch):
-            ids = tok(text)["input_ids"]
-            for p in range(len(ids)):
-                meta.append(dict(label=label, sent_id=i + j, pos=p,
-                                 token_id=ids[p], text=text, ids=ids))
-                for layer in LAYERS:
-                    pool[layer].append(out.hidden_states[layer][j, p].half().cpu())
+        for j, (_label, text) in enumerate(batch):
+            k = len(tok(text)["input_ids"])
+            for layer in LAYERS:
+                pool[layer][row:row + k] = \
+                    out.hidden_states[layer][j, :k].half().cpu()
+            row += k
         del out, enc
         if (i // batch_size) % 4 == 0 or i + batch_size >= len(sents):
-            log(f"pool {min(i + batch_size, len(sents))}/1080 positions={len(meta)}")
-    pool = {layer: torch.stack(pool[layer]) for layer in LAYERS}
-    resid, means, bases, var64 = {}, {}, {}, {}
-    for layer in LAYERS:
-        P = pool[layer].float()
-        mu = P.mean(0, keepdim=True)
-        torch.manual_seed(SEED)
-        _U, S, V = torch.pca_lowrank(P - mu, q=64)
-        var64[layer] = float((S ** 2).sum() / ((P - mu) ** 2).sum())
-        R = (P - mu) - ((P - mu) @ V) @ V.T
-        resid[layer] = R.half()
-        means[layer] = mu.squeeze(0)
-        bases[layer] = V
-        del P, R, _U, S
-        gc.collect()
-        log(f"L{layer} pc64 var_explained={var64[layer]:.4f}")
+            log(f"pool {min(i + batch_size, len(sents))}/1080 positions={row}")
+    assert row == len(meta)
     os.makedirs(os.path.dirname(cache_path), exist_ok=True)
+    raw_path = cache_path.replace(".pt", "_raw.pt")
     torch.save(dict(model=MODEL,
                     precision="weight-only int8 linears, fp32 embed/head/norms, "
                               "bf16 dequant compute",
-                    layers=LAYERS, seed=SEED, meta=meta, raw=pool,
+                    layers=LAYERS, meta=meta, raw=pool,
+                    library_sentences=1080, positions=len(meta)), raw_path)
+    log(f"raw cache saved {raw_path} bytes={os.path.getsize(raw_path)}")
+    return _add_pc64(pool, meta, cache_path, log)
+
+
+def _add_pc64(pool, meta, cache_path, log):
+    """Exact pc64 residual per layer: chunked covariance, eigh, top 64."""
+    resid, means, bases, var64 = {}, {}, {}, {}
+    for layer in LAYERS:
+        P = pool[layer]
+        mu = P.float().mean(0, keepdim=True)
+        cov = torch.zeros((P.shape[1], P.shape[1]), dtype=torch.float64)
+        tot = 0.0
+        for i in range(0, len(P), 2048):
+            X = P[i:i + 2048].float() - mu
+            cov += (X.T @ X).double()
+            tot += float((X ** 2).sum())
+            del X
+        evals, evecs = torch.linalg.eigh(cov)
+        del cov
+        V = evecs[:, -64:].flip(1).float()
+        var64[layer] = float(evals[-64:].sum()) / tot
+        del evals, evecs
+        Rr = torch.empty_like(P)
+        for i in range(0, len(P), 2048):
+            X = P[i:i + 2048].float() - mu
+            Rr[i:i + 2048] = (X - (X @ V) @ V.T).half()
+            del X
+        resid[layer] = Rr
+        means[layer] = mu.squeeze(0)
+        bases[layer] = V
+        gc.collect()
+        log(f"L{layer} pc64 var_explained={var64[layer]:.4f}")
+    torch.save(dict(model=MODEL,
+                    precision="weight-only int8 linears, fp32 embed/head/norms, "
+                              "bf16 dequant compute",
+                    layers=LAYERS, seed=None,
+                    pca="exact covariance eigh top64", meta=meta, raw=pool,
                     pc64_resid=resid, mean=means, pc64_basis=bases,
                     var64=var64, library_sentences=1080,
                     positions=len(meta)), cache_path)
     log(f"cache saved {cache_path} bytes={os.path.getsize(cache_path)}")
-    return torch.load(cache_path, map_location="cpu", weights_only=False)
+    return torch.load(cache_path, map_location="cpu", weights_only=False,
+                      mmap=True)
 
 
 def load_pool(model, tok, cache_path=None, log=print):
     cache_path = cache_path or os.environ.get("RTRM_POOL_CACHE") or DEFAULT_CACHE
     if os.path.exists(cache_path):
         log(f"loading pool cache {cache_path}")
-        return torch.load(cache_path, map_location="cpu", weights_only=False)
+        return torch.load(cache_path, map_location="cpu", weights_only=False,
+                          mmap=True)  # mmap: pool pages stay out of RSS
     log("no pool cache found; building it from the frozen library (once)")
     return build_pool(model, tok, cache_path, log=log)
+
+
+def get_pool(tok, cache_path=None, log=print):
+    """Pool without holding the model during PCA: on a fresh build the
+    model is loaded only to collect raw states, freed, then exact PCA
+    runs (stage4b memory handling). Cached pool is memory-mapped."""
+    cache_path = cache_path or os.environ.get("RTRM_POOL_CACHE") or DEFAULT_CACHE
+    if os.path.exists(cache_path):
+        log(f"loading pool cache {cache_path}")
+        return torch.load(cache_path, map_location="cpu", weights_only=False,
+                          mmap=True)
+    raw_path = cache_path.replace(".pt", "_raw.pt")
+    if os.path.exists(raw_path):
+        log(f"resuming from raw cache {raw_path}; exact PCA only")
+        raw = torch.load(raw_path, map_location="cpu", weights_only=False)
+        return _add_pc64(raw["raw"], raw["meta"], cache_path, log)
+    log("no pool cache found; building it from the frozen library (once)")
+    model = load_int8()
+    # collect raw only, by building into a temp cache then freeing model
+    sents = load_library()
+    tok.padding_side = "right"
+    meta = []
+    for i, (label, text) in enumerate(sents):
+        ids = tok(text)["input_ids"]
+        for pos in range(len(ids)):
+            meta.append(dict(label=label, sent_id=i, pos=pos,
+                             token_id=ids[pos], text=text, ids=ids))
+    hidden = model.config.hidden_size
+    pool = {layer: torch.empty((len(meta), hidden), dtype=torch.float16)
+            for layer in LAYERS}
+    row, batch_size = 0, 32
+    for i in range(0, len(sents), batch_size):
+        batch = sents[i:i + batch_size]
+        enc = tok([text for _label, text in batch],
+                  return_tensors="pt", padding=True)
+        with torch.no_grad():
+            out = model(**enc, output_hidden_states=True)
+        for j, (_label, text) in enumerate(batch):
+            k = len(tok(text)["input_ids"])
+            for layer in LAYERS:
+                pool[layer][row:row + k] = \
+                    out.hidden_states[layer][j, :k].half().cpu()
+            row += k
+        del out, enc
+        if (i // batch_size) % 4 == 0 or i + batch_size >= len(sents):
+            log(f"pool {min(i + batch_size, len(sents))}/1080 positions={row}")
+    assert row == len(meta)
+    os.makedirs(os.path.dirname(cache_path), exist_ok=True)
+    raw_path = cache_path.replace(".pt", "_raw.pt")
+    torch.save(dict(model=MODEL,
+                    precision="weight-only int8 linears, fp32 embed/head/norms, "
+                              "bf16 dequant compute",
+                    layers=LAYERS, meta=meta, raw=pool,
+                    library_sentences=1080, positions=len(meta)), raw_path)
+    log(f"raw cache saved {raw_path} bytes={os.path.getsize(raw_path)}")
+    del model
+    gc.collect()
+    _trim()
+    log("model freed before pc64")
+    return _add_pc64(pool, meta, cache_path, log)
 
 
 # ---------------------------------------------------------------- generation
@@ -339,18 +442,20 @@ def neighbours(pool_data, qvec, layer, setting, topk=3):
     """Three closest library token states by cosine similarity.
     setting: 'raw' or 'pc64' (mean + top-64 PCs removed from both sides)."""
     P = (pool_data["raw"][layer] if setting == "raw"
-         else pool_data["pc64_resid"][layer]).float()
-    Pn = P / P.norm(dim=1, keepdim=True).clamp(min=1e-9)
-    del P
+         else pool_data["pc64_resid"][layer])
     if setting == "raw":
         q = qvec.float()
     else:
         c = qvec.float() - pool_data["mean"][layer]
         q = c - (c @ pool_data["pc64_basis"][layer]) @ pool_data["pc64_basis"][layer].T
     q = q / q.norm().clamp(min=1e-9)
-    sims = Pn @ q
+    sims = torch.empty(len(P))  # chunked: no float copy of the whole pool
+    for i in range(0, len(P), 2048):
+        chunk = P[i:i + 2048].float()
+        sims[i:i + 2048] = (chunk @ q) / chunk.norm(dim=1).clamp(min=1e-9)
+        del chunk
     vals, idx = torch.topk(sims, topk)
-    del Pn, sims
+    del sims
     return [(float(v), pool_data["meta"][int(i)]) for v, i in zip(vals, idx)]
 
 

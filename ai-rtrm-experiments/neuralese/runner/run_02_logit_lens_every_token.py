@@ -37,8 +37,9 @@ def main():
     torch.set_num_threads(4)
     tok = AutoTokenizer.from_pretrained(R.MODEL)
     print("loading int8", flush=True)
+    pool = R.get_pool(tok)  # fresh build frees its model before PCA
+    print("loading int8", flush=True)
     model = R.load_int8()
-    pool = R.load_pool(model, tok)
     # exact prompts from the chat template; exact replies from the records
     items = [(name, C.messages(system)) for name, system, _a in C.CONDITIONS]
     failures = []

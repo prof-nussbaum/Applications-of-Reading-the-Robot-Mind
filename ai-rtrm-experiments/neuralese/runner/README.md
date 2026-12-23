@@ -38,10 +38,17 @@ difference. Expected headline rows are in
   reply. These runners reproduce the int8 records.
 - **The library pool.** First run builds it from the frozen library in
   [`../library/`](../library/) (108 topics, 1,080 plain sentences, every
-  token position, layers 7/14/21/27, raw plus pc64 residual with seed
-  20261214) and caches it under `runner/cache/` (about 849 MB, not in
+  token position, layers 7/14/21/27, raw plus pc64 residual by exact
+  PCA -- chunked covariance eigendecomposition, deterministic, no seed,
+  the stage4b method that made the committed cache) and caches it under
+  `runner/cache/` (about 849 MB, not in
   this repository). Later runs reuse the cache. Set `RTRM_POOL_CACHE`
-  to point at an existing cache file instead.
+  to point at an existing cache file instead. Fresh-build check
+  2026-12-23 (cache aside, rebuilt, experiments 01+02 re-run): exact
+  replies, parrot 0.1993 / table 0.2155 / marbles 0.1326, lens ranks
+  311/515, cache 849,200,886 bytes -- the committed cache size. Build
+  about 20 minutes on this throttled 1.5-CPU sandbox, peak RSS about
+  5.7 GB.
 - **The date is pinned.** Llama's chat template stamps "Today Date" into
   the system header. The runners pin it to 18 Dec 2026, the record date,
   so the rendered prompt is byte-identical to the records. Unpinned, the

@@ -3,5 +3,5 @@
 torch==2.6.0+cpu
 transformers==4.57.3
 numpy==1.26.4
-safetensors
-huggingface-hub
+safetensors==0.8.0
+huggingface-hub==0.36.2

@@ -35,8 +35,9 @@ def main():
     torch.set_num_threads(4)
     tok = AutoTokenizer.from_pretrained(R.MODEL)
     print("loading int8", flush=True)
+    pool = R.get_pool(tok)  # fresh build frees its model before PCA
+    print("loading int8", flush=True)
     model = R.load_int8()
-    pool = R.load_pool(model, tok)
     items = [(f"system-story-{name}", C.messages(system))
              for name, system, _assign in C.CONDITIONS]
     recs = R.generate_greedy(model, tok, items, max_new=40)
