@@ -5,7 +5,7 @@ For an AI agent with a Python shell. Nothing below names a meaning. Follow it ex
 ## Inputs you need
 
 - `M`: the public GPT-2 small model (124M parameters, Hugging Face id `gpt2`), with its tokenizer.
-- `C`: the candidate file `../experiment-401/library/candidates.txt`, one entry per line, lowercase. Use every entry, in file order.
+- `C`: the candidate file `../../library/candidates.txt`, one entry per line, lowercase. Use every entry, in file order.
 - The message: one or more groups of three symbols, each written `<sX>` with X one hex digit, 0 to f.
 
 ## Build the table (once)

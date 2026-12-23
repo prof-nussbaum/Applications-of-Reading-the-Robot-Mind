@@ -20,7 +20,7 @@ import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-CANDIDATES = HERE.parent / "experiment-401" / "library" / "candidates.txt"
+CANDIDATES = HERE.parent.parent / "library" / "candidates.txt"
 LAYER, NBITS, SEED = 6, 12, 20261214
 
 
