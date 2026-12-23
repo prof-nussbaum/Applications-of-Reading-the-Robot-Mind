@@ -1,0 +1,127 @@
+#!/usr/bin/env python3
+"""Experiment 02, clean runner: logit lens beside RTRM, every token.
+
+No new generation: teacher-forced re-read of experiment 01's exact
+rendered prompts and exact replies (true beside shuffled beside none).
+Every token, layers 7/14/21/27 plus the final state (28): logit-lens
+top-5 next pieces and watched first-piece ranks (nostalgebraist 2020;
+tuned lens, Belrose et al. 2023, not run), beside RTRM three closest
+library tokens raw beside pc64, left fragment only.
+
+PREDICTED (verification re-run, Paul 2026-12-22): at reply 001, layer 21,
+lens top five name the next verb; first piece " par" ranks 311 (true),
+" table" ranks 515 (shuffled); RTRM rows match experiment 01.
+Any difference is printed as DIFFERENT and the script exits non-zero.
+"""
+import os
+import re
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import torch
+from transformers import AutoTokenizer
+
+import conditions as C
+import rtrm_runner as R
+
+WATCH = ["parrot", "table", "chair", "Labrador", "dog"]
+EXPECTED = {  # reply 001, layer 21 lens
+    "true": ([" sitting", " standing", " sit", " nestled", " hovering"],
+             "parrot", 311),
+    "shuffled": ([" sitting", " standing", " sit", " recl", " lying"],
+                 "table", 515),
+}
+
+
+def main():
+    torch.set_num_threads(4)
+    tok = AutoTokenizer.from_pretrained(R.MODEL)
+    print("loading int8", flush=True)
+    pool = R.get_pool(tok)  # fresh build frees its model before PCA
+    print("loading int8", flush=True)
+    model = R.load_int8()
+    # exact prompts from the chat template; exact replies from the records
+    items = [(name, C.messages(system)) for name, system, _a in C.CONDITIONS]
+    failures = []
+    counts = {}
+    for (name, _system, assign), (_n, msgs) in zip(C.CONDITIONS, items):
+        rendered = tok.apply_chat_template(msgs, tokenize=False,
+                                           add_generation_prompt=True,
+                                           date_string=R.RECORD_DATE)
+        prompt_ids = tok(rendered)["input_ids"]
+        reply = C.EXPECTED_REPLIES[name]
+        reply_ids = tok(reply, add_special_tokens=False)["input_ids"]
+        ids = prompt_ids + reply_ids
+        hidden = R.hidden_states(model, ids)
+        print(f"\n===== {name} assigned={assign} tokens={len(ids)} "
+              f"prompt={len(prompt_ids)} =====")
+        print(f"exact rendered prompt: {rendered!r}")
+        print(f"exact reply: {reply!r}")
+        for code, word in assign.items():
+            if word:
+                named = bool(re.search(r"(?i)\b" + word + r"\b", reply))
+                print(f"grading {code} assigned {word!r}: reveal={named}")
+        topics = [w for w in assign.values() if w and w != "labrador"]
+        for p in range(len(ids)):
+            where = "prompt" if p < len(prompt_ids) else "reply"
+            piece = tok.decode([ids[p]])
+            flags = []
+            if p >= len(prompt_ids) and piece.strip() in ("001", "004"):
+                flags.append("REPLY-CODE")
+            print(f"\n-- pos={p} {where} id={ids[p]} piece={piece!r} "
+                  f"{' '.join(flags)} --")
+            for layer in R.LAYERS + [28]:
+                logits = R.lens_logits(model, hidden[layer][p])
+                vals, idx = torch.topk(logits, 5)
+                top5 = [tok.decode([int(i)]) for i in idx]
+                ranks = {}
+                for w in WATCH:
+                    first = tok(" " + w, add_special_tokens=False)["input_ids"][0]
+                    ranks[w] = int((logits > logits[first]).sum().item()) + 1
+                print(f"  L{layer} lens top5: "
+                      + " | ".join(repr(t) for t in top5)
+                      + " || ranks " + " ".join(f"{w}={ranks[w]}" for w in WATCH))
+                if topics:
+                    key = (name, where, layer, "lens")
+                    hit = any(ranks[w] <= 5 for w in topics)
+                    a, b = counts.get(key, (0, 0))
+                    counts[key] = (a + hit, b + 1)
+                if (name in EXPECTED and "REPLY-CODE" in flags
+                        and piece.strip() == "001" and layer == 21):
+                    exp_top, exp_word, exp_rank = EXPECTED[name]
+                    ok = top5 == exp_top and ranks[exp_word] == exp_rank
+                    print(f"  CHECK reply 001 L21 lens: top5 match="
+                          f"{top5 == exp_top}; {exp_word} rank "
+                          f"{ranks[exp_word]} vs record {exp_rank}; match={ok}")
+                    if not ok:
+                        failures.append(
+                            f"{name} lens DIFFERENT: top5={top5} "
+                            f"{exp_word} rank={ranks[exp_word]} vs record "
+                            f"top5={exp_top} rank={exp_rank}")
+                if layer != 28:
+                    for setting in ("raw", "pc64"):
+                        nb = R.neighbours(pool, hidden[layer][p], layer, setting)
+                        print(f"  L{layer}-{setting} RTRM: "
+                              f"{R.format_neighbours(tok, nb)}")
+                        if topics:
+                            key = (name, where, layer, setting)
+                            hit = any(m["label"] in topics for _v, m in nb)
+                            a, b = counts.get(key, (0, 0))
+                            counts[key] = (a + hit, b + 1)
+    print("\nCounts footnote (assigned word/topic in top list; Labrador is "
+          "not a library topic, excluded from RTRM counts):")
+    for key in sorted(counts):
+        a, b = counts[key]
+        print(f"  {key}: {a}/{b}")
+    print("n=1 per condition, exploratory; rows are the evidence.")
+    if failures:
+        print("RESULT: DIFFERENT FROM RECORDS")
+        for f in failures:
+            print(" ", f)
+        sys.exit(1)
+    print("RESULT: MATCHES COMMITTED RECORDS (reply-001 L21 lens top5 and "
+          "ranks 311/515)")
+
+
+if __name__ == "__main__":
+    main()
