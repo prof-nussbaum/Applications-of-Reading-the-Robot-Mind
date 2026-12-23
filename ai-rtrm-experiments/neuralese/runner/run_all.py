@@ -20,7 +20,7 @@ MODULES = [
 ]
 
 if __name__ == "__main__":
-    failed = []
+    failed, summary = [], []
     for name in MODULES:
         mod = importlib.import_module(name)
         try:
@@ -29,9 +29,16 @@ if __name__ == "__main__":
                 mod.main()
             else:
                 raise RuntimeError(f"{name} has no main()")
+            summary.append(f"{name}: MATCH")
         except SystemExit as e:
             if e.code:
                 failed.append(name)
+                summary.append(f"{name}: DIFFERS")
                 print(f"DIFFERENT: {name} (continuing with the rest)")
+            else:
+                summary.append(f"{name}: MATCH")
+    print("\nrun_all summary:")
+    for line in summary:
+        print(" ", line)
     print("run_all failed:", failed or "none")
     sys.exit(1 if failed else 0)

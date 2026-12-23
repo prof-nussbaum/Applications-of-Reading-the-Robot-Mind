@@ -20,14 +20,46 @@ important experiments:
 - Experiment 10 (other models) is records-only: Qwen2.5-1.5B, Qwen3-1.7B
   and GPT-2 XL are not held by this runner.
 
-**Near-tie argmax flips (03-09, limits).** These runners verify replies
-teacher-forced in left-padded batches of 6. The records were generated
-incrementally in whole-stage batches; bf16 rounding flips a few near-tie
-argmax tokens (2026-12-23 run: 20 tokens across 126 probe checks, logit
-gaps 0.0008-0.0704, every exact prompt byte-identical and every headline
-neighbour row matching to 4 dp). A script therefore exits non-zero and
-prints each flip with its gap. That is a numerics difference, not a
-different conclusion; experiments 01/02/07/09 reproduce exactly.
+**Exact generation (03-09, limits).** These runners regenerate every
+reply incrementally, one token at a time with a KV cache, in the same
+left-padded batch chunks the original stage scripts generated in
+(chunks of 6; stages 14/15 a verification chunk of 3 first, then 6).
+Regenerated reply token ids are compared bit-identical to the records;
+headline neighbour rows read the record reply state. The int8 layers
+dequantize into a reused scratch buffer -- same values, same shapes,
+bit-identical output, faster on CPU.
+
+**Remaining near-tie divergences, named (2026-12-23 exact re-run).**
+PREDICTED was that exact generation would make every script exit 0.
+ACTUAL: experiments 07, 08 and 09 match bit-identical (exit 0);
+03, 04, 05, 06 and limits each diverge at a few near-tie tokens and
+exit non-zero, printing the first diverging token and its
+teacher-forced logit gap. The diverging probes are:
+`story-003-004-shuffled` (' windows' for record ' ', gap -0.0409),
+`story-003-001-true` (' center'/' corner', -0.0062),
+`story-011-012-true` (' beside'/' next', -0.0372),
+`story-011-012-shuffled` (' room'/'ened', -0.0532),
+`chasing-002-001-none` (' mere'/' closing', -0.0292),
+`looklike-003-none` (' s'/' entering', -0.0153),
+`story-002-008-true` (' air'/' un', -0.0017),
+`story-002-008-none` (' the'/' a', +0.0050),
+`story-008-003-none` (','/' to', -0.0310),
+`afternoon-006-shuffled` (' warm'/' certain', +0.0704; in both 05
+and 06), and `generic007-shuffled` (' the'/' his', +0.0308).
+Every exact prompt is byte-identical, every headline neighbour row
+and count matches (parrot 0.3338, chair 0.2910, lamp 0.2591/0.2446,
+owl 0.3216, duck 0.1871/0.1792, eagle 0.1596, robin 0.2715, shelf
+0.4379/0.3983/0.3837, sofa 0.2045, eagle 0.3644, codes 24/24 reveal
+1/24, eagle 0.3348, chasing 10/12 reveal 0/12) -- no different
+conclusion. The same flips occur with the original non-scratch
+forward and with 1 thread, so they are bf16 GEMM rounding differences
+between this CPU environment and the one that made the records, at
+logit gaps under 0.071. On a different CPU the near-ties may fall
+either way; the records are the evidence.
+
+**Wall times** (2026-12-23, throttled 1.5-CPU sandbox, pool cached):
+03: 442s, 04: 671s, 05: 2033s, 06: 646s, 08: 568s, 09: 280s,
+limits: 988s. An unthrottled 4-core machine should be faster.
 
 Both print the exact rendered prompt, the exact reply, the grading, and
 every token's three closest library tokens (left-context fragment ending

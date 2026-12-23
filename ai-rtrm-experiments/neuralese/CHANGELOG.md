@@ -16,7 +16,7 @@ Dated entries for reorganizations and corrections, newest first.
 - **Kaggle review moved.** The internal review of the Kaggle notebook moved from the experiment 01 folder to [`records/llama-int8/`](records/llama-int8/).
 ## 2026-12-23: clean runners for experiments 03-09 and limits
 
-- **Runner extended.** [`runner/`](runner/) now also holds clean runners for experiments 03-09 and the limits, plus `run_all.py`. Each rebuilds the exact prompt and verifies every reply token is the greedy argmax, checking exact prompts and replies and headline neighbour rows against the committed records, exiting non-zero on any difference. Experiment 10 (other models) stays records-only; those models are not held by the runner.
+- **Runner extended, exact generation.** [`runner/`](runner/) now also holds clean runners for experiments 03-09 and the limits, plus `run_all.py`. Each regenerates every reply incrementally in the original stage batch chunks (exact generation), checking exact prompts, bit-identical reply token ids and headline neighbour rows against the committed records, exiting non-zero on any difference. Experiment 10 (other models) stays records-only; those models are not held by the runner.
 - **Memory.** The pool cache is memory-mapped and neighbour cosines are chunked, so the pool stays out of resident memory.
 
 ## 2026-12-23: clean runner for experiments 01 and 02
