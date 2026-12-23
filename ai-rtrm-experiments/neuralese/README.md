@@ -79,7 +79,7 @@ The book: Paul Alton Nussbaum, PhD, *Applications of Reading the Robot Mind*, 20
 Earlier work:
 - [1] P. A. Nussbaum, "Reading the Robot Mind – Presenting Internal Data Flow Within an AI for Classification of Bird Sounds in a Format Familiar to Subject Matter Experts," in *CLEF 2023 Conference and Labs of the Evaluation Forum*, Thessaloniki, Greece, 2023.
 - [2] P. A. Nussbaum, "Grapheme-mind-reader-PANv12 noGPU," 11 February 2020. [Kaggle](https://www.kaggle.com/code/pnussbaum/grapheme-mind-reader-panv12-nogpu).
-- [3] P. A. Nussbaum, United States Patent 5,749,066.
+- [3] P. A. Nussbaum, "Method and apparatus for interfacing and training a neural network for phoneme recognition," United States Patent 5,809,462, filed 28 February 1997, granted 15 September 1998. Assignee: Ericsson Messaging Systems Inc.
 
 For the logit lens, cite nostalgebraist (2020), "interpreting GPT: the logit lens", and for the tuned lens, Belrose et al. (2023), arXiv:2303.08112. Every citation used here is checked in [`docs/RELATED_WORK.md`](docs/RELATED_WORK.md).
 
