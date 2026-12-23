@@ -3,6 +3,12 @@
 Companion code for *Applications of Reading the Robot Mind(R)*
 by Paul A. Nussbaum, PhD (2026). ISBN: 9798251806519
 
+## Latest news
+
+- 2026-12-23: [Neuralese](ai-rtrm-experiments/neuralese/START-HERE/) — secret code read anyway; runner verified exact.
+- 2026-12-05: [Reversal curse](ai-rtrm-experiments/reversal-curse/START-HERE/) — paper v11, reversal-only.
+- 2026-12-05: [Other studies](ai-rtrm-experiments/other-studies/) — settled work, reported as run.
+
 ---
 
 ## What is RTRM?
