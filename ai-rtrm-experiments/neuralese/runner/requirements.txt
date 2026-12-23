@@ -1,0 +1,7 @@
+# Pinned to the versions the committed records were verified with.
+# CPU-only is enough; no GPU needed.
+torch==2.6.0+cpu
+transformers==4.57.3
+numpy==1.26.4
+safetensors
+huggingface-hub

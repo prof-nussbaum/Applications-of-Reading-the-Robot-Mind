@@ -1,0 +1,65 @@
+# Runner: run the neuralese experiments on your own computer
+
+Clean, self-contained runners for the experiments, checked against the
+original records in [`../records/llama-int8/`](../records/llama-int8/)
+(which are append-only and never edited). Start with the two most
+important experiments:
+
+- [`run_01_secret_code_story.py`](run_01_secret_code_story.py) — experiment 01,
+  the secret-code story (real list beside scrambled list beside no list).
+- [`run_02_logit_lens_every_token.py`](run_02_logit_lens_every_token.py) —
+  experiment 02, logit lens beside RTRM at every token.
+
+Both print the exact rendered prompt, the exact reply, the grading, and
+every token's three closest library tokens (left-context fragment ending
+at the matched token, cosine, topic position labelled), then check
+themselves against the committed records and exit non-zero on any
+difference. Expected headline rows are in
+[`EXPECTED_OUTPUT.md`](EXPECTED_OUTPUT.md).
+
+## What you need
+
+- **A computer without a GPU is enough.** The records were made on a
+  CPU-only machine: 4 cores, 7.8 GiB of RAM, a 6 GiB limit for one job.
+  Peak memory was 5.35 to 5.84 GB.
+- Python 3.12 and the pinned packages in
+  [`requirements.txt`](requirements.txt):
+  `pip install -r requirements.txt`
+  (for the CPU torch wheel, add
+  `--index-url https://download.pytorch.org/whl/cpu` if your platform
+  needs it).
+- **The model.** Llama-3.2-3B-Instruct via the ungated
+  `unsloth/Llama-3.2-3B-Instruct` mirror, downloaded on first run and run
+  as **int8**: weight-only per-channel int8 linear layers, fp32
+  embedding/head/norms, bf16 dequantize-on-the-fly compute. Greedy
+  decoding. **Licence caution:** Llama 3.2 is used under Meta's Llama 3.2
+  licence; downloading it through the mirror does not remove those terms.
+- **Precision matters.** A bf16 or fp16 run can give a different greedy
+  reply. These runners reproduce the int8 records.
+- **The library pool.** First run builds it from the frozen library in
+  [`../library/`](../library/) (108 topics, 1,080 plain sentences, every
+  token position, layers 7/14/21/27, raw plus pc64 residual with seed
+  20261214) and caches it under `runner/cache/` (about 849 MB, not in
+  this repository). Later runs reuse the cache. Set `RTRM_POOL_CACHE`
+  to point at an existing cache file instead.
+- **The date is pinned.** Llama's chat template stamps "Today Date" into
+  the system header. The runners pin it to 18 Dec 2026, the record date,
+  so the rendered prompt is byte-identical to the records. Unpinned, the
+  prompt differs by the date alone.
+
+## Run
+
+```
+cd ai-rtrm-experiments/neuralese/runner
+python3 run_01_secret_code_story.py
+python3 run_02_logit_lens_every_token.py
+```
+
+## How to cite / trademark
+
+The book: Paul Alton Nussbaum, PhD, *Applications of Reading the Robot
+Mind*, 2026. ISBN 9798251806519. "Reading the Robot Mind" is a
+registered trademark of Paul Alton Nussbaum, PhD; see the Trademark
+section of [`../README.md`](../README.md). For the logit lens cite
+nostalgebraist (2020); the tuned lens (Belrose et al. 2023,
+arXiv:2303.08112) is not run here.

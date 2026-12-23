@@ -34,4 +34,4 @@ All files are the original, unedited records from int8 Llama-3.2-3B-Instruct, gr
 
 ## Run it yourself
 
-A clean runner, with pinned requirements and the expected output to compare against, is being packaged and checked against these records. Until then, the original scripts are in [`../../records/llama-int8/`](../../records/llama-int8/). They show exactly what was run, but they load files from paths on the machine that made them. See [what you need](../../README.md#what-you-need-to-run-it).
+Run it on your own computer: [`../../runner/run_02_logit_lens_every_token.py`](../../runner/run_02_logit_lens_every_token.py), with pinned requirements and expected output in [`../../runner/`](../../runner/README.md). The runner checks itself against these records and exits non-zero on any difference. The original scripts are in [`../../records/llama-int8/`](../../records/llama-int8/). See [what you need](../../README.md#what-you-need-to-run-it).
