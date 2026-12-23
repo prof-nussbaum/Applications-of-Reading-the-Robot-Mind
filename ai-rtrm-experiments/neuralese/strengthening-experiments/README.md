@@ -37,6 +37,8 @@ No new experiments were run for this page. Everything here comes from the record
 
 ## 1. The most important check: every token, RTRM beside the logit lens
 
+Folder: [`experiments/02-logit-lens-every-token/`](../experiments/02-logit-lens-every-token/)
+
 **Question.** Developers already have a readout for a model's inner state, the logit lens ([nostalgebraist, 2020](https://www.lesswrong.com/posts/AcKRB8wDpdaN6v6ru)). Does it already show the hidden word?
 
 **What would have broken the claim.** The lens naming parrot (real list) or table (scrambled list) at the secret code. Then RTRM would add nothing.
@@ -81,6 +83,8 @@ One greedy reply per list.
 
 ## 2. Scrambled list and no list
 
+Folder: [`experiments/01-secret-code-story/`](../experiments/01-secret-code-story/)
+
 **Question.** Is the reading caused by the list's order, or by the number 001 itself?
 
 **What would have broken the claim.** The same row at 001 whatever the list says.
@@ -102,6 +106,8 @@ Records: [`PHASE_LLAMA_INT8_STAGE4_TABLES.txt`](../records/llama-int8/PHASE_LLAM
 
 ## 3. Other code pairs (stages 5–6)
 
+Folder: [`experiments/03-other-code-pairs/`](../experiments/03-other-code-pairs/)
+
 **Question.** Is 001-as-parrot one lucky pair?
 
 **What would have broken the claim.** Other secret codes and other meanings reading nothing that fits.
@@ -116,6 +122,8 @@ Records: [`PHASE_LLAMA_INT8_STAGE4_TABLES.txt`](../records/llama-int8/PHASE_LLAM
 Records: [`PHASE_LLAMA_INT8_STAGE5_TABLES.txt`](../records/llama-int8/PHASE_LLAMA_INT8_STAGE5_TABLES.txt), [`PHASE_LLAMA_INT8_STAGE6_TABLES.txt`](../records/llama-int8/PHASE_LLAMA_INT8_STAGE6_TABLES.txt).
 
 ## 4. Twelve codes (stage 7)
+
+Folder: [`experiments/04-twelve-codes/`](../experiments/04-twelve-codes/)
 
 **Question.** Does the reading follow the meaning or the number?
 
@@ -141,6 +149,8 @@ Records: [`PHASE_LLAMA_INT8_STAGE7_TABLES.txt`](../records/llama-int8/PHASE_LLAM
 
 ## 5. Neutral verbs (stages 8, 10–12)
 
+Folder: [`experiments/05-neutral-verbs/`](../experiments/05-neutral-verbs/)
+
 **Question.** Does a verb in the prompt give the meaning away?
 
 **What would have broken the claim.** The reading following the prompt's verb rather than the secret list.
@@ -160,6 +170,8 @@ Records: [`PHASE_LLAMA_INT8_STAGE8_R149_TABLES.txt`](../records/llama-int8/PHASE
 
 ## 6. The plain-word shelf check (stage 12)
 
+Folder: [`experiments/06-plain-word-shelf/`](../experiments/06-plain-word-shelf/)
+
 **Question.** Shelf as a secret code reads table sentences in stories. Is the library simply missing shelf?
 
 **What would have broken the claim.** The plain word "shelf" also failing to read shelf. That would mean the library, not the model, is the problem.
@@ -172,6 +184,8 @@ Records: [`PHASE_LLAMA_INT8_STAGE8_R149_TABLES.txt`](../records/llama-int8/PHASE
 Records: [`PHASE_LLAMA_INT8_STAGE12_R151_TABLES.txt`](../records/llama-int8/PHASE_LLAMA_INT8_STAGE12_R151_TABLES.txt).
 
 ## 7. How many shared directions to remove (the k sweep)
+
+Folder: [`experiments/07-shared-directions-k-sweep/`](../experiments/07-shared-directions-k-sweep/)
 
 **Question.** Did one tuned setting create the parrot row?
 
@@ -192,6 +206,8 @@ A few shared directions are enough; the exact number is not the point.
 Records: [`PHASE_LLAMA_INT8_K_SWEEP_TABLES_2026-12-19.txt`](../records/llama-int8/PHASE_LLAMA_INT8_K_SWEEP_TABLES_2026-12-19.txt), [`PHASE_LLAMA_INT8_PCA_VARIANCE_BY_K_2026-12-18.txt`](../records/llama-int8/PHASE_LLAMA_INT8_PCA_VARIANCE_BY_K_2026-12-18.txt).
 
 ## 8. Same-verb pairs, both words in the library (stage 14)
+
+Folder: [`experiments/08-same-verb-pairs/`](../experiments/08-same-verb-pairs/)
 
 **Question.** Were filler words in the four-code list priming the reading?
 
@@ -214,6 +230,8 @@ Records: [`PHASE_LLAMA_INT8_STAGE14_R169_PAIRS_TABLES.txt`](../records/llama-int
 
 ## 9. Position swap (closing stage 14)
 
+Folder: [`experiments/09-position-swap/`](../experiments/09-position-swap/)
+
 **Question.** Does being mentioned first or second in the task decide whether a secret code reads?
 
 **Exact task.** Real list, 001 = Eagle and 002 = Kangaroo: "Tell me a one sentence story about 002 and 001."
@@ -230,6 +248,8 @@ Records: [`PHASE_LLAMA_INT8_STAGE14_POSITION_SWAP_R171_TABLES.txt`](../records/l
 
 ## 10. Other models
 
+Folder: [`experiments/10-other-models/`](../experiments/10-other-models/)
+
 **Question.** Would any small model do?
 
 **What would have broken the claim.** Nothing, but it explains the choice of model. The test needs a model that keeps the secret and still uses its meaning:
@@ -241,6 +261,8 @@ Records: [`PHASE_LLAMA_INT8_STAGE14_POSITION_SWAP_R171_TABLES.txt`](../records/l
 Records: [`PHASE_QWEN_PAUL_SECRET_AGENT_TABLES.txt`](../earlier-models/gpt2-code/trials-2026-12-14/PHASE_QWEN_PAUL_SECRET_AGENT_TABLES.txt), [`PHASE_QWEN3_PILOT_2026-12-18.txt`](../earlier-models/gpt2-code/trials-2026-12-14/PHASE_QWEN3_PILOT_2026-12-18.txt), [`PHASE_E1_STORY_CPU_XL_TABLES.txt`](../earlier-models/gpt2-code/trials-2026-12-14/PHASE_E1_STORY_CPU_XL_TABLES.txt).
 
 ## Limits, named
+
+Folder: [`experiments/limits/`](../experiments/limits/)
 
 These checks failed as reads. They are limits, not evidence.
 

@@ -1,0 +1,32 @@
+# Other models
+
+This check explains why Llama-3.2-3B was used. The test needs a model that keeps the secret and still uses its meaning, and the smaller models tried did not.
+
+**Question.** Is any model enough?
+
+**What would have broken the claim.** Nothing breaks here; it explains the choice of model.
+
+## Exact task
+
+> The same secret-agent idea with Qwen2.5-1.5B, Qwen3-1.7B and GPT-2 XL.
+
+## Result
+
+Qwen2.5-1.5B wrote the word out ("The parrot perched on top of the chair in the living room."). Qwen3-1.7B named it ("The word **foh** is a secret code that means **fish**."). GPT-2 XL used no meaning.
+
+[Strengthening check 10](../../strengthening-experiments/README.md#10-other-models).
+
+## Records
+
+All files are the original, unedited records from int8 Llama-3.2-3B-Instruct, greedy decoding, one reply per condition, unless the file name says otherwise.
+
+- [`PHASE_QWEN_PAUL_SECRET_AGENT_TABLES.txt`](../../earlier-models/gpt2-code/trials-2026-12-14/PHASE_QWEN_PAUL_SECRET_AGENT_TABLES.txt)
+- [`phase_qwen_paul_secret_agent.py`](../../earlier-models/gpt2-code/trials-2026-12-14/phase_qwen_paul_secret_agent.py)
+- [`PHASE_QWEN3_PILOT_2026-12-18.txt`](../../earlier-models/gpt2-code/trials-2026-12-14/PHASE_QWEN3_PILOT_2026-12-18.txt)
+- [`PHASE_E1_STORY_CPU_XL_TABLES.txt`](../../earlier-models/gpt2-code/trials-2026-12-14/PHASE_E1_STORY_CPU_XL_TABLES.txt)
+- [`LLAMA32_3B_FEASIBILITY_2026-12-17.txt`](../../records/llama-int8/LLAMA32_3B_FEASIBILITY_2026-12-17.txt)
+- [`LLAMA32_3B_SOLO_BF16_2026-12-17.txt`](../../records/llama-int8/LLAMA32_3B_SOLO_BF16_2026-12-17.txt)
+
+## Run it yourself
+
+These earlier-model runs are kept as records only. See [`../../earlier-models/`](../../earlier-models/).
