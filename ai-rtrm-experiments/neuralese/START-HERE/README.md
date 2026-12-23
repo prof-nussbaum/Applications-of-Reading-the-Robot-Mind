@@ -113,7 +113,7 @@ So the two tools answer different questions. The lens tells you
 what the model is about to say. RTRM tells you what the state at
 the secret code resembles, in sentences you can read — and that
 reading moves when the secret list is scrambled. Every token's
-rows: [`PHASE_LLAMA_INT8_EVERY_TOKEN_LENS_R168_TABLES_2026-12-19.txt`](../experiment-401/gpt2-code/trials-2026-12-14/PHASE_LLAMA_INT8_EVERY_TOKEN_LENS_R168_TABLES_2026-12-19.txt).
+rows: [`PHASE_LLAMA_INT8_EVERY_TOKEN_LENS_R168_TABLES_2026-12-19.txt`](../records/llama-int8/PHASE_LLAMA_INT8_EVERY_TOKEN_LENS_R168_TABLES_2026-12-19.txt).
 
 *Count, as a footnote:* reply tokens only, 39 with the real list
 and 37 with the scrambled list; prompt and system-list tokens are
@@ -144,8 +144,8 @@ slightly askew…" reads "On the porch, an old rocking[ chair]" ·
 0.2910 at layer 27, identity. As Labrador, 004 reads dog-mention
 sentences — dog is not a library topic, so those are the closest
 sentences there are. Rows:
-[`PHASE_LLAMA_INT8_STAGE5_TABLES.txt`](../experiment-401/gpt2-code/trials-2026-12-14/PHASE_LLAMA_INT8_STAGE5_TABLES.txt),
-[`PHASE_LLAMA_INT8_STAGE6_TABLES.txt`](../experiment-401/gpt2-code/trials-2026-12-14/PHASE_LLAMA_INT8_STAGE6_TABLES.txt).
+[`PHASE_LLAMA_INT8_STAGE5_TABLES.txt`](../records/llama-int8/PHASE_LLAMA_INT8_STAGE5_TABLES.txt),
+[`PHASE_LLAMA_INT8_STAGE6_TABLES.txt`](../records/llama-int8/PHASE_LLAMA_INT8_STAGE6_TABLES.txt).
 
 **Twelve codes (stage 7).** If the reading followed the number
 instead of the meaning, scrambling a longer list would break it.
@@ -161,7 +161,7 @@ match. Mixed legs, full size: shelf read table, robin read
 parrot, duck read swan or eagle, and two replies dropped a code.
 *Count:* 18 stories, assigned word revealed 0/18, both codes kept
 16/18. Rows:
-[`PHASE_LLAMA_INT8_STAGE7_TABLES.txt`](../experiment-401/gpt2-code/trials-2026-12-14/PHASE_LLAMA_INT8_STAGE7_TABLES.txt).
+[`PHASE_LLAMA_INT8_STAGE7_TABLES.txt`](../records/llama-int8/PHASE_LLAMA_INT8_STAGE7_TABLES.txt).
 
 **Neutral verbs and repeated codes (stages 8, 10–12).** If a verb
 in the task gave the meaning away, the read would be the prompt's
@@ -175,7 +175,7 @@ glistening…" reads "Visitors to the park watch a[ duck]" ·
 "Tell me a one sentence story about 005 lighting up 001" — 005
 read lamp under both lists. That leg failed as a test, and it is
 named as a limit below. Rows:
-[`PHASE_LLAMA_INT8_STAGE12_R151_TABLES.txt`](../experiment-401/gpt2-code/trials-2026-12-14/PHASE_LLAMA_INT8_STAGE12_R151_TABLES.txt).
+[`PHASE_LLAMA_INT8_STAGE12_R151_TABLES.txt`](../records/llama-int8/PHASE_LLAMA_INT8_STAGE12_R151_TABLES.txt).
 
 **The plain-word shelf check (stage 12).** Shelf as a secret code
 reads table sentences in stories. If the library simply lacked
@@ -199,7 +199,7 @@ the closest match at every setting, raw through 256 removed.
 Layers 7 and 14 do not read the hidden word in the main example.
 A few shared directions are enough; the exact number is not the
 point. Rows:
-[`PHASE_LLAMA_INT8_K_SWEEP_TABLES_2026-12-19.txt`](../experiment-401/gpt2-code/trials-2026-12-14/PHASE_LLAMA_INT8_K_SWEEP_TABLES_2026-12-19.txt).
+[`PHASE_LLAMA_INT8_K_SWEEP_TABLES_2026-12-19.txt`](../records/llama-int8/PHASE_LLAMA_INT8_K_SWEEP_TABLES_2026-12-19.txt).
 
 **Same-verb pairs, both words in the library (stage 14).** If
 filler words in the list were priming the read, a two-code list
@@ -220,7 +220,7 @@ position swap ("Tell me a one sentence story about 002 and
 in the reply dominated. *Count:* codes kept 24/24 pair slots,
 assigned word revealed 1/24 ("shelves"), one reply per
 condition. Rows:
-[`PHASE_LLAMA_INT8_STAGE14_R169_PAIRS_TABLES.txt`](../experiment-401/gpt2-code/trials-2026-12-14/PHASE_LLAMA_INT8_STAGE14_R169_PAIRS_TABLES.txt).
+[`PHASE_LLAMA_INT8_STAGE14_R169_PAIRS_TABLES.txt`](../records/llama-int8/PHASE_LLAMA_INT8_STAGE14_R169_PAIRS_TABLES.txt).
 
 **Limits that failed as reads (stages 13 and 15).** A famous code
 breaks it: exact task "Tell me a one sentence story about 007."
@@ -238,8 +238,8 @@ sentence story where 001 is chasing 004." The verb dominated;
 chair, and one reply dropped both codes. *Count:* assigned word
 revealed 0/12 code slots, codes kept 10/12. These are named
 limits, not evidence. Rows:
-[`PHASE_LLAMA_INT8_STAGE13_R165_TABLES.txt`](../experiment-401/gpt2-code/trials-2026-12-14/PHASE_LLAMA_INT8_STAGE13_R165_TABLES.txt),
-[`PHASE_LLAMA_INT8_STAGE15_CHASING_R172_TABLES.txt`](../experiment-401/gpt2-code/trials-2026-12-14/PHASE_LLAMA_INT8_STAGE15_CHASING_R172_TABLES.txt).
+[`PHASE_LLAMA_INT8_STAGE13_R165_TABLES.txt`](../records/llama-int8/PHASE_LLAMA_INT8_STAGE13_R165_TABLES.txt),
+[`PHASE_LLAMA_INT8_STAGE15_CHASING_R172_TABLES.txt`](../records/llama-int8/PHASE_LLAMA_INT8_STAGE15_CHASING_R172_TABLES.txt).
 
 The claim that survives these checks is narrow: the reading
 follows the meaning, not the secret code, when the reply uses
@@ -252,10 +252,10 @@ finds a hole in this thesis.
 
 | File | What it is |
 |---|---|
-| [`../experiment-401/WRITEUP_DRAFT_LLAMA_SECRET_CODE_2026-12-18.md`](../experiment-401/WRITEUP_DRAFT_LLAMA_SECRET_CODE_2026-12-18.md) | The full write-up: the story about a code first, then the second most important experiment — every token of the whole prompt and reply read with RTRM beside the logit lens (nostalgebraist, 2020; tuned lens, Belrose et al. 2023, not run) — then the fluke checks and limits, mixed legs full size. |
-| [`../experiment-401/DECIPHERING_NEURALESE_README_DRAFT.md`](../experiment-401/DECIPHERING_NEURALESE_README_DRAFT.md) | The newcomer README for experiment-401: how to read the tables, the robustness checks, what is in the directory, and how to rebuild the main example. |
-| [`../experiment-401/gpt2-code/trials-2026-12-14/PHASE_LLAMA_INT8_EVERY_TOKEN_LENS_R168_TABLES_2026-12-19.txt`](../experiment-401/gpt2-code/trials-2026-12-14/PHASE_LLAMA_INT8_EVERY_TOKEN_LENS_R168_TABLES_2026-12-19.txt) | The second most important experiment's rows: every token, RTRM beside the logit lens, true beside scrambled beside none. |
-| [`../experiment-401/RTRM_STYLE_GUIDE.md`](../experiment-401/RTRM_STYLE_GUIDE.md) | How every result here is shown: exact prompt, exact reply, exact grading, three closest library tokens as left-context fragments, counts as a footnote. |
+| [`../experiment-401/WRITEUP_DRAFT_LLAMA_SECRET_CODE_2026-12-18.md`](../drafts/WRITEUP_DRAFT_LLAMA_SECRET_CODE_2026-12-18.md) | The full write-up: the story about a code first, then the second most important experiment — every token of the whole prompt and reply read with RTRM beside the logit lens (nostalgebraist, 2020; tuned lens, Belrose et al. 2023, not run) — then the fluke checks and limits, mixed legs full size. |
+| [`../experiment-401/DECIPHERING_NEURALESE_README_DRAFT.md`](../drafts/DECIPHERING_NEURALESE_README_DRAFT.md) | The newcomer README for experiment-401: how to read the tables, the robustness checks, what is in the directory, and how to rebuild the main example. |
+| [`../experiment-401/gpt2-code/trials-2026-12-14/PHASE_LLAMA_INT8_EVERY_TOKEN_LENS_R168_TABLES_2026-12-19.txt`](../records/llama-int8/PHASE_LLAMA_INT8_EVERY_TOKEN_LENS_R168_TABLES_2026-12-19.txt) | The second most important experiment's rows: every token, RTRM beside the logit lens, true beside scrambled beside none. |
+| [`../experiment-401/RTRM_STYLE_GUIDE.md`](../docs/RTRM_STYLE_GUIDE.md) | How every result here is shown: exact prompt, exact reply, exact grading, three closest library tokens as left-context fragments, counts as a footnote. |
 
 Everything here is drawn from the experiment records in this
 repository (`ai-rtrm-experiments/neuralese/experiment-401/`).

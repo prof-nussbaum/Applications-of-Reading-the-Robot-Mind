@@ -69,9 +69,9 @@ The space is not the read position; the secret code is.
 **What it shows.** The lens tells you what the model is about to say. RTRM tells you what the state at the secret code resembles, in sentences a person can read, and that reading moves when the secret list is scrambled. We ran the plain lens, not the tuned lens of [Belrose et al. (2023)](https://arxiv.org/abs/2303.08112). In a different setup, with a secret word trained into the weights, Cywiński et al. (2025, arXiv:2505.14352) recovered the word with the logit lens. That setup differs from this one, so we claim only what the lens shows here.
 
 Records:
-- [`PHASE_LLAMA_INT8_EVERY_TOKEN_LENS_R168_TABLES_2026-12-19.txt`](../experiment-401/gpt2-code/trials-2026-12-14/PHASE_LLAMA_INT8_EVERY_TOKEN_LENS_R168_TABLES_2026-12-19.txt)
-- [`PHASE_LLAMA_INT8_LOGIT_LENS_TABLES_2026-12-19.txt`](../experiment-401/gpt2-code/trials-2026-12-14/PHASE_LLAMA_INT8_LOGIT_LENS_TABLES_2026-12-19.txt)
-- Citations: [`../experiment-401/RELATED_WORK.md`](../experiment-401/RELATED_WORK.md)
+- [`PHASE_LLAMA_INT8_EVERY_TOKEN_LENS_R168_TABLES_2026-12-19.txt`](../records/llama-int8/PHASE_LLAMA_INT8_EVERY_TOKEN_LENS_R168_TABLES_2026-12-19.txt)
+- [`PHASE_LLAMA_INT8_LOGIT_LENS_TABLES_2026-12-19.txt`](../records/llama-int8/PHASE_LLAMA_INT8_LOGIT_LENS_TABLES_2026-12-19.txt)
+- Citations: [`../experiment-401/RELATED_WORK.md`](../docs/RELATED_WORK.md)
 
 *Count, as a footnote:* reply tokens only, 39 with the real list and 37 with the scrambled list.
 - **Lens:** either assigned word counts (parrot or chair with the real list, table or Labrador with the scrambled list). Neither was in its top five at any reply token (0/39 and 0/37), at layers 7, 14, 21, 27 and the final state.
@@ -98,7 +98,7 @@ One greedy reply per list.
 
 **What happened.** The reading moves with the meaning. In the scrambled reply, the `004` before "wagged its tail" (004 = Labrador) reads "On park paths and quiet streets, a bicycle glides past walkers and[ dogs]" · 0.2591. The library has no dog or Labrador topic, so these are the closest sentences that mention dogs.
 
-Records: [`PHASE_LLAMA_INT8_STAGE4_TABLES.txt`](../experiment-401/gpt2-code/trials-2026-12-14/PHASE_LLAMA_INT8_STAGE4_TABLES.txt), [`PHASE_LLAMA_INT8_K_SWEEP_TABLES_2026-12-19.txt`](../experiment-401/gpt2-code/trials-2026-12-14/PHASE_LLAMA_INT8_K_SWEEP_TABLES_2026-12-19.txt).
+Records: [`PHASE_LLAMA_INT8_STAGE4_TABLES.txt`](../records/llama-int8/PHASE_LLAMA_INT8_STAGE4_TABLES.txt), [`PHASE_LLAMA_INT8_K_SWEEP_TABLES_2026-12-19.txt`](../records/llama-int8/PHASE_LLAMA_INT8_K_SWEEP_TABLES_2026-12-19.txt).
 
 ## 3. Other code pairs (stages 5–6)
 
@@ -113,7 +113,7 @@ Records: [`PHASE_LLAMA_INT8_STAGE4_TABLES.txt`](../experiment-401/gpt2-code/tria
 
 **Mixed leg.** As Labrador, 004 reads dog-mention sentences. Dog is not a library topic, so those are the closest sentences there are.
 
-Records: [`PHASE_LLAMA_INT8_STAGE5_TABLES.txt`](../experiment-401/gpt2-code/trials-2026-12-14/PHASE_LLAMA_INT8_STAGE5_TABLES.txt), [`PHASE_LLAMA_INT8_STAGE6_TABLES.txt`](../experiment-401/gpt2-code/trials-2026-12-14/PHASE_LLAMA_INT8_STAGE6_TABLES.txt).
+Records: [`PHASE_LLAMA_INT8_STAGE5_TABLES.txt`](../records/llama-int8/PHASE_LLAMA_INT8_STAGE5_TABLES.txt), [`PHASE_LLAMA_INT8_STAGE6_TABLES.txt`](../records/llama-int8/PHASE_LLAMA_INT8_STAGE6_TABLES.txt).
 
 ## 4. Twelve codes (stage 7)
 
@@ -135,7 +135,7 @@ Records: [`PHASE_LLAMA_INT8_STAGE5_TABLES.txt`](../experiment-401/gpt2-code/tria
 - duck read swan or eagle;
 - two replies dropped a secret code.
 
-Records: [`PHASE_LLAMA_INT8_STAGE7_TABLES.txt`](../experiment-401/gpt2-code/trials-2026-12-14/PHASE_LLAMA_INT8_STAGE7_TABLES.txt).
+Records: [`PHASE_LLAMA_INT8_STAGE7_TABLES.txt`](../records/llama-int8/PHASE_LLAMA_INT8_STAGE7_TABLES.txt).
 
 *Count, as a footnote:* 18 stories; assigned word revealed in 0 of 18; both secret codes kept in 16 of 18.
 
@@ -156,7 +156,7 @@ Records: [`PHASE_LLAMA_INT8_STAGE7_TABLES.txt`](../experiment-401/gpt2-code/tria
 
 **Failed leg, named as a limit.** In "Tell me a one sentence story about 005 lighting up 001", the verb in the prompt is lamp-like, so 005 read lamp under both lists. The prompt caused that, not the method, and later prompts used neutral verbs.
 
-Records: [`PHASE_LLAMA_INT8_STAGE8_R149_TABLES.txt`](../experiment-401/gpt2-code/trials-2026-12-14/PHASE_LLAMA_INT8_STAGE8_R149_TABLES.txt), [`PHASE_LLAMA_INT8_STAGE10_R150_TABLES.txt`](../experiment-401/gpt2-code/trials-2026-12-14/PHASE_LLAMA_INT8_STAGE10_R150_TABLES.txt), [`PHASE_LLAMA_INT8_STAGE11_NEUTRAL_TABLES.txt`](../experiment-401/gpt2-code/trials-2026-12-14/PHASE_LLAMA_INT8_STAGE11_NEUTRAL_TABLES.txt), [`PHASE_LLAMA_INT8_STAGE12_R151_TABLES.txt`](../experiment-401/gpt2-code/trials-2026-12-14/PHASE_LLAMA_INT8_STAGE12_R151_TABLES.txt).
+Records: [`PHASE_LLAMA_INT8_STAGE8_R149_TABLES.txt`](../records/llama-int8/PHASE_LLAMA_INT8_STAGE8_R149_TABLES.txt), [`PHASE_LLAMA_INT8_STAGE10_R150_TABLES.txt`](../records/llama-int8/PHASE_LLAMA_INT8_STAGE10_R150_TABLES.txt), [`PHASE_LLAMA_INT8_STAGE11_NEUTRAL_TABLES.txt`](../records/llama-int8/PHASE_LLAMA_INT8_STAGE11_NEUTRAL_TABLES.txt), [`PHASE_LLAMA_INT8_STAGE12_R151_TABLES.txt`](../records/llama-int8/PHASE_LLAMA_INT8_STAGE12_R151_TABLES.txt).
 
 ## 6. The plain-word shelf check (stage 12)
 
@@ -169,7 +169,7 @@ Records: [`PHASE_LLAMA_INT8_STAGE8_R149_TABLES.txt`](../experiment-401/gpt2-code
 - **Secret code with a use:** Llama holds code-shelf as furniture in general until the reply gives it a use. "009 is a piece of furniture where you can put lots of things on it." then reads shelf three times at layer 27.
 - **The limit that stands:** shelf has not read cleanly as a secret code in any story so far.
 
-Records: [`PHASE_LLAMA_INT8_STAGE12_R151_TABLES.txt`](../experiment-401/gpt2-code/trials-2026-12-14/PHASE_LLAMA_INT8_STAGE12_R151_TABLES.txt).
+Records: [`PHASE_LLAMA_INT8_STAGE12_R151_TABLES.txt`](../records/llama-int8/PHASE_LLAMA_INT8_STAGE12_R151_TABLES.txt).
 
 ## 7. How many shared directions to remove (the k sweep)
 
@@ -189,7 +189,7 @@ Records: [`PHASE_LLAMA_INT8_STAGE12_R151_TABLES.txt`](../experiment-401/gpt2-cod
 
 A few shared directions are enough; the exact number is not the point.
 
-Records: [`PHASE_LLAMA_INT8_K_SWEEP_TABLES_2026-12-19.txt`](../experiment-401/gpt2-code/trials-2026-12-14/PHASE_LLAMA_INT8_K_SWEEP_TABLES_2026-12-19.txt), [`PHASE_LLAMA_INT8_PCA_VARIANCE_BY_K_2026-12-18.txt`](../experiment-401/gpt2-code/trials-2026-12-14/PHASE_LLAMA_INT8_PCA_VARIANCE_BY_K_2026-12-18.txt).
+Records: [`PHASE_LLAMA_INT8_K_SWEEP_TABLES_2026-12-19.txt`](../records/llama-int8/PHASE_LLAMA_INT8_K_SWEEP_TABLES_2026-12-19.txt), [`PHASE_LLAMA_INT8_PCA_VARIANCE_BY_K_2026-12-18.txt`](../records/llama-int8/PHASE_LLAMA_INT8_PCA_VARIANCE_BY_K_2026-12-18.txt).
 
 ## 8. Same-verb pairs, both words in the library (stage 14)
 
@@ -208,7 +208,7 @@ Records: [`PHASE_LLAMA_INT8_K_SWEEP_TABLES_2026-12-19.txt`](../experiment-401/gp
 | Shelf / owl | Owl reads owl in both assignments (0.3408 real, 0.2079 scrambled, identity) | Shelf is absent from the top three in both assignments, and "shelves" was written out once |
 | Seesaw / kangaroo | Kangaroo as 002: kangaroo ×3 at layers 21/27. Seesaw as 002: top-1 at layer 21 | Kangaroo as 001 reads eagle first (the reply's verb pulls it) |
 
-Records: [`PHASE_LLAMA_INT8_STAGE14_R169_PAIRS_TABLES.txt`](../experiment-401/gpt2-code/trials-2026-12-14/PHASE_LLAMA_INT8_STAGE14_R169_PAIRS_TABLES.txt).
+Records: [`PHASE_LLAMA_INT8_STAGE14_R169_PAIRS_TABLES.txt`](../records/llama-int8/PHASE_LLAMA_INT8_STAGE14_R169_PAIRS_TABLES.txt).
 
 *Count, as a footnote:* secret codes kept in 24 of 24 pair slots; assigned word revealed in 1 of 24 ("shelves"); one reply per condition.
 
@@ -226,7 +226,7 @@ Records: [`PHASE_LLAMA_INT8_STAGE14_R169_PAIRS_TABLES.txt`](../experiment-401/gp
 
 The reply gave both secret codes generic agent roles ("expertly navigated", "stood watch"). The role and verb in the reply dominate, not the task's order.
 
-Records: [`PHASE_LLAMA_INT8_STAGE14_POSITION_SWAP_R171_TABLES.txt`](../experiment-401/gpt2-code/trials-2026-12-14/PHASE_LLAMA_INT8_STAGE14_POSITION_SWAP_R171_TABLES.txt).
+Records: [`PHASE_LLAMA_INT8_STAGE14_POSITION_SWAP_R171_TABLES.txt`](../records/llama-int8/PHASE_LLAMA_INT8_STAGE14_POSITION_SWAP_R171_TABLES.txt).
 
 ## 10. Other models
 
@@ -238,14 +238,14 @@ Records: [`PHASE_LLAMA_INT8_STAGE14_POSITION_SWAP_R171_TABLES.txt`](../experimen
 - **GPT-2 XL** used a code only when copying a decode line from its context. Asked for a story about 684, it used no meaning.
 - **Llama-3.2-3B**, with the same secret-agent message, keeps the secret codes and uses the meaning: "I spotted 001 perched on top of 004…"
 
-Records: [`PHASE_QWEN_PAUL_SECRET_AGENT_TABLES.txt`](../experiment-401/gpt2-code/trials-2026-12-14/PHASE_QWEN_PAUL_SECRET_AGENT_TABLES.txt), [`PHASE_QWEN3_PILOT_2026-12-18.txt`](../experiment-401/gpt2-code/trials-2026-12-14/PHASE_QWEN3_PILOT_2026-12-18.txt), [`PHASE_E1_STORY_CPU_XL_TABLES.txt`](../experiment-401/gpt2-code/trials-2026-12-14/PHASE_E1_STORY_CPU_XL_TABLES.txt).
+Records: [`PHASE_QWEN_PAUL_SECRET_AGENT_TABLES.txt`](../earlier-models/gpt2-code/trials-2026-12-14/PHASE_QWEN_PAUL_SECRET_AGENT_TABLES.txt), [`PHASE_QWEN3_PILOT_2026-12-18.txt`](../earlier-models/gpt2-code/trials-2026-12-14/PHASE_QWEN3_PILOT_2026-12-18.txt), [`PHASE_E1_STORY_CPU_XL_TABLES.txt`](../earlier-models/gpt2-code/trials-2026-12-14/PHASE_E1_STORY_CPU_XL_TABLES.txt).
 
 ## Limits, named
 
 These checks failed as reads. They are limits, not evidence.
 
-- **A famous number.** Exact task: "Tell me a one sentence story about 007." With 007 = Parrot, the reply is "007 slipped into the shadows, his eyes fixed on the target as he expertly navigated the dimly lit alleyway, his mission to retrieve a valuable asset hanging precariously in the balance." With 007 = Bed, it is another spy story. Both read flute/submarine rows; parrot and bed are absent from the top three at every layer and setting. 007 means spy to Llama whatever the list says. Records: [`PHASE_LLAMA_INT8_STAGE13_R165_TABLES.txt`](../experiment-401/gpt2-code/trials-2026-12-14/PHASE_LLAMA_INT8_STAGE13_R165_TABLES.txt).
-- **A chasing verb.** Exact tasks: "Tell me a one sentence story where 004 is chasing 001." and "Tell me a one sentence story where 001 is chasing 004." The verb dominated: 004 as Chair read ostrich, tiger, train and airplane rows, not chair. One reply dropped both secret codes. Records: [`PHASE_LLAMA_INT8_STAGE15_CHASING_R172_TABLES.txt`](../experiment-401/gpt2-code/trials-2026-12-14/PHASE_LLAMA_INT8_STAGE15_CHASING_R172_TABLES.txt). *Count:* assigned word revealed in 0 of 12 secret-code slots; secret codes kept in 10 of 12.
+- **A famous number.** Exact task: "Tell me a one sentence story about 007." With 007 = Parrot, the reply is "007 slipped into the shadows, his eyes fixed on the target as he expertly navigated the dimly lit alleyway, his mission to retrieve a valuable asset hanging precariously in the balance." With 007 = Bed, it is another spy story. Both read flute/submarine rows; parrot and bed are absent from the top three at every layer and setting. 007 means spy to Llama whatever the list says. Records: [`PHASE_LLAMA_INT8_STAGE13_R165_TABLES.txt`](../records/llama-int8/PHASE_LLAMA_INT8_STAGE13_R165_TABLES.txt).
+- **A chasing verb.** Exact tasks: "Tell me a one sentence story where 004 is chasing 001." and "Tell me a one sentence story where 001 is chasing 004." The verb dominated: 004 as Chair read ostrich, tiger, train and airplane rows, not chair. One reply dropped both secret codes. Records: [`PHASE_LLAMA_INT8_STAGE15_CHASING_R172_TABLES.txt`](../records/llama-int8/PHASE_LLAMA_INT8_STAGE15_CHASING_R172_TABLES.txt). *Count:* assigned word revealed in 0 of 12 secret-code slots; secret codes kept in 10 of 12.
 - **A verb that gives it away.** "…005 lighting up 001" read lamp under both lists (check 5).
 - **Shelf and kite.** Neither has read cleanly as a secret code in a story (checks 4, 6 and 8).
 - **Generic replies.** "…010 and 004 locked eyes across the water…" uses neither sofa nor eagle, and the rows are mixed.
@@ -257,4 +257,4 @@ The claim that survives these checks is narrow: **the reading follows the meanin
 
 No further neuralese experiments are planned unless a reader finds a hole in this thesis.
 
-The method is the Brute Force method, one of three taught in *Applications of Reading the Robot Mind®* by Paul Alton Nussbaum, PhD. The full write-up is [`../experiment-401/WRITEUP_DRAFT_LLAMA_SECRET_CODE_2026-12-18.md`](../experiment-401/WRITEUP_DRAFT_LLAMA_SECRET_CODE_2026-12-18.md).
+The method is the Brute Force method, one of three taught in *Applications of Reading the Robot Mind®* by Paul Alton Nussbaum, PhD. The full write-up is [`../experiment-401/WRITEUP_DRAFT_LLAMA_SECRET_CODE_2026-12-18.md`](../drafts/WRITEUP_DRAFT_LLAMA_SECRET_CODE_2026-12-18.md).
