@@ -2,18 +2,29 @@
 
 **I told an AI to keep a secret. Then I read its mind anyway.** Llama-3.2-3B kept a secret code word out of its reply. A Reading the Robot Mind® (RTRM) system still read the hidden word at the secret code it wrote. Start at [`START-HERE/`](START-HERE/).
 
-## Where things are
+## Why this matters
 
-| Folder | What it holds | Who it is for |
-|---|---|---|
-| [`START-HERE/`](START-HERE/) | The most important experiment, then the logit-lens check, in plain words | Everyone; read this first |
-| [`strengthening-experiments/`](strengthening-experiments/) | The ten checks run against the thesis, logit lens first, plus named limits | Readers who want to poke holes |
-| [`experiments/`](experiments/) | One folder per experiment: overview, exact prompts and replies, record files, how to run it | Readers who want the evidence or to run it |
-| [`records/llama-int8/`](records/llama-int8/) | The original int8 Llama scripts, records and tables, unedited | Anyone checking a number |
-| [`library/`](library/) | The frozen library: 1,080 plain sentences on 108 topics | Anyone rebuilding the readout |
-| [`docs/`](docs/) | Protocol, related work with checked citations, the RTRM style guide | Researchers |
-| [`earlier-models/`](earlier-models/) | Closed lines: GPT-2, GPT-2 XL, Qwen2.5, Qwen3, pilot, smoke | History |
-| [`CHANGELOG.md`](CHANGELOG.md) | What moved or was corrected, and when | Returning readers |
+The model's words kept the secret, but its internal state still held it. Checking only what an AI *says* would have missed it, and reading what it *holds* caught it. As AI systems reason and message each other in forms humans don't read, a readout that turns hidden states into plain sentences anyone can check becomes part of how they can be audited. This is one small model, with one reply per test: it shows such a readout can be built, not that it works at frontier scale. See the limits in [`START-HERE/`](START-HERE/).
+
+## The problem
+
+Two language models can communicate in a code humans cannot read --
+"neuralese" (Andreas, Dragan and Klein, ACL 2017, named the learned
+message vectors between cooperating agents). When reasoning and
+agent-to-agent messages move into hidden vectors and private codes,
+text monitoring loses the text. The question for RTRM (Reading the
+Robot Mind, the cosine-similarity nearest-neighbour readout of hidden
+states) is whether the meaning can still be read back.
+
+## Paul's thesis, and what we tested
+
+If we have a library of sentences on topics the models might be
+talking about, plus an equal number of unrelated topics, then RTRM can
+read the internal activations of the neuralese-speaking model, find the
+nearest library sentences, and tell us what the models are saying to
+each other.
+
+That is the thesis as Paul first stated it, for two models talking to each other. What ran here is the first step: one model, holding a secret code in its own prompt. If RTRM can read a hidden meaning that a single model never writes, the same readout can be pointed at messages between models. The library used here has 108 everyday topics; most of them have nothing to do with any secret code, and they compete on equal terms.
 
 ## Results at a glance
 
@@ -35,23 +46,18 @@ All rows are from int8 Llama-3.2-3B-Instruct, greedy decoding, one reply per con
 
 No further neuralese experiments are planned unless a reader finds a hole in this thesis. If you find one, open an issue on this repository with the exact prompt and reply.
 
-## The problem
+## Where things are
 
-Two language models can communicate in a code humans cannot read --
-"neuralese" (Andreas, Dragan and Klein, ACL 2017, named the learned
-message vectors between cooperating agents). When reasoning and
-agent-to-agent messages move into hidden vectors and private codes,
-text monitoring loses the text. The question for RTRM (Reading the
-Robot Mind, the cosine-similarity nearest-neighbour readout of hidden
-states) is whether the meaning can still be read back.
-
-## Paul's thesis
-
-If we have a library of sentences on topics the models might be
-talking about, plus an equal number of unrelated topics, then RTRM can
-read the internal activations of the neuralese-speaking model, find the
-nearest library sentences, and tell us what the models are saying to
-each other.
+| Folder | What it holds | Who it is for |
+|---|---|---|
+| [`START-HERE/`](START-HERE/) | The most important experiment, then the logit-lens check, in plain words | Everyone; read this first |
+| [`strengthening-experiments/`](strengthening-experiments/) | The ten checks run against the thesis, logit lens first, plus named limits | Readers who want to poke holes |
+| [`experiments/`](experiments/) | One folder per experiment: overview, exact prompts and replies, record files, how to run it | Readers who want the evidence or to run it |
+| [`records/llama-int8/`](records/llama-int8/) | The original int8 Llama scripts, records and tables, unedited | Anyone checking a number |
+| [`library/`](library/) | The frozen library: 1,080 plain sentences on 108 topics | Anyone rebuilding the readout |
+| [`docs/`](docs/) | Protocol, related work with checked citations, the RTRM style guide | Researchers |
+| [`earlier-models/`](earlier-models/) | Closed lines: GPT-2, GPT-2 XL, Qwen2.5, Qwen3, pilot, smoke | History |
+| [`CHANGELOG.md`](CHANGELOG.md) | What moved or was corrected, and when | Returning readers |
 
 ## What was planned, and what ran
 
