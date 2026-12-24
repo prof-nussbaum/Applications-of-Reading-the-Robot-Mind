@@ -279,4 +279,6 @@ The claim that survives these checks is narrow: **the reading follows the meanin
 
 No further neuralese experiments are planned unless a reader finds a hole in this thesis.
 
-The method is the Brute Force method, one of three taught in *Applications of Reading the Robot Mind®* by Paul Alton Nussbaum, PhD. The main experiment is in [`../START-HERE/`](../START-HERE/); each check has its own folder in [`../experiments/`](../experiments/).
+**Found a hole?** Open an issue on this repository with the exact prompt, the exact reply and what you think it shows. A good hole is the most useful thing a reader can send us.
+
+The method is the Brute Force method, one of three taught in *Applications of Reading the Robot Mind®* by Paul Alton Nussbaum, PhD ([Amazon](https://www.amazon.com/Applications-Reading-Robot-Mind-Nussbaum/dp/B0GSKYSDL1)). The main experiment is in [`../START-HERE/`](../START-HERE/); each check has its own folder in [`../experiments/`](../experiments/).

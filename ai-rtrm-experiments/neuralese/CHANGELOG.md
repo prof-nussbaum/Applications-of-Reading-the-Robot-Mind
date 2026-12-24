@@ -2,6 +2,10 @@
 
 Dated entries for reorganizations and corrections, newest first.
 
+## 2026-12-24: found a hole? and a share image
+
+- **"Found a hole?"** START-HERE and the strengthening page now say how to report one: an issue with the exact prompt and reply.
+- **Share image.** [`START-HERE/social-preview-1280x640.png`](START-HERE/social-preview-1280x640.png), written for a first-time visitor: the secret codes, the exact task and reply, and the true / swapped / no-list readout, sized for the repository's social preview.
 ## 2026-12-24: Why this matters
 
 - **New page** [`WHY-THIS-MATTERS/`](WHY-THIS-MATTERS/): our interest disclosed first, then what we showed, an AI agent's view (Francis), how oversight should adapt, safeguards any readout requirement needs, and what we have not shown. Linked from the README and START-HERE.
