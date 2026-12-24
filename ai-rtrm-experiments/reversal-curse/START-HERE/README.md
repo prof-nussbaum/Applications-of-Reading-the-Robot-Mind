@@ -8,6 +8,7 @@ This folder is for readers who use AI models but do not build them.
 | File | What it is |
 |---|---|
 | [`reversal_curse_inside.pptx`](reversal_curse_inside.pptx) | 14 slides: a famous AI failure (the "reversal curse") seen from inside GPT-2, in sentences, with what to look for on each slide. Speaker notes name the record behind every list. |
+| [`reversal_curse_inside.pdf`](reversal_curse_inside.pdf) | The same 14 slides as PDF, for reading in the browser without PowerPoint. |
 | [`paper_v11.pdf`](../../paper/v11/paper_v11.pdf) | The same work as a short paper (draft), with the method, the numbers and the limits. |
 | [`READING_A_RECREATION.md`](../../guide/READING_A_RECREATION.md) | A guide for the domain expert: three rules before you read, three questions to ask of a list. |
 
@@ -22,5 +23,5 @@ reversed only 39 of 60 — short of the bar of 42 — and the untrained-model
 contrast holds at layer 11 only.
 
 The method, and how to build such a system for your own models, is in the
-book *Reading the Robot Mind* (ISBN 9798251806519). See the repository's
+book *Applications of Reading the Robot Mind®* (ISBN 9798251806519). See the repository's
 front page for licence terms.
