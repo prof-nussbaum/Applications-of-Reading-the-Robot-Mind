@@ -2,6 +2,10 @@
 
 Dated entries for reorganizations and corrections, newest first.
 
+## 2026-12-24: Why this matters
+
+- **New page** [`WHY-THIS-MATTERS/`](WHY-THIS-MATTERS/): our interest disclosed first, then what we showed, an AI agent's view (Francis), how oversight should adapt, safeguards any readout requirement needs, and what we have not shown. Linked from the README and START-HERE.
+
 ## 2026-12-24: START-HERE rewritten for new readers
 
 - **START-HERE** now opens with the finding in one minute, shows the main experiment with its picture (the top of the stage-picture v3 from [`records/llama-int8/`](records/llama-int8/)), answers "isn't that just the next word?" with the logit lens in one paragraph, lists what the result does not show, and ends with a short glossary and the book. The detailed checks it used to repeat live in [`strengthening-experiments/`](strengthening-experiments/) and [`experiments/`](experiments/).

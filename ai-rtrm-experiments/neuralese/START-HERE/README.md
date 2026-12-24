@@ -58,7 +58,7 @@ The reading kept following the meaning. Every check, with its exact prompts and 
 
 ## Why it matters
 
-As AI systems do more of their reasoning out of sight, checking only their words will miss more. A readout that shows, in plain sentences anyone can argue with, what a model's state resembles at a given moment is a check people can actually use. It runs on ordinary hardware. We think readouts like this should be part of how AI systems are audited.
+As AI systems do more of their reasoning out of sight, checking only their words will miss more. A readout that shows, in plain sentences anyone can argue with, what a model's state resembles at a given moment is a check people can actually use. It runs on ordinary hardware. We think readouts like this should be part of how AI systems are audited. The full case, with its safeguards and our interest disclosed, is in [Why this matters](../WHY-THIS-MATTERS/).
 
 ## Words used here
 
