@@ -39,7 +39,7 @@ def counts(recs, rows):
 
 
 def main():
-    V.run_experiment("08 same-verb pairs (stage 14)", [S14], CHECKS, counts)
+    return V.run_experiment("08 same-verb pairs (stage 14)", [S14], CHECKS, counts)
 
 
 

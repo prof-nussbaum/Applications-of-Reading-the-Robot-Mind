@@ -11,7 +11,8 @@ tables to 4 dp -- true parrot raw..k64 (L21 0.4026/0.3589/0.3333/0.2762/
 0.1795, parrot second at L27 0.1653); shuffled table top-1 every setting
 (L21 raw 0.4801, k64 0.2155; L27 raw 0.529, k64 0.247 -- checked at raw
 and k64 to 4 dp from tables where given, topic at every k). pc64 is not
-special; removing 256 can remove the assigned word.
+special; removing 256 can remove the assigned word. Three-way
+verdict (R-197).
 """
 import gc
 import os
@@ -79,11 +80,20 @@ def main():
     tok, model, pool = V._shared()
     items = [(f"system-story-{n}", C.messages(s)) for n, s, _a in C.CONDITIONS]
     recs = R.generate_greedy(model, tok, items, max_new=40)
-    failures = []
-    for (name, _s, _a), rec in zip(C.CONDITIONS, recs):
+    failures, near_ties = [], []
+    record_rows = {r["probe"]: r for f in
+                   ("phase_llama_int8_stage1_records.jsonl",
+                    "phase_llama_int8_stage4_records.jsonl")
+                   for r in V.load_stage(f)}
+    chunk = [record_rows[f"system-story-{n}"] for n, _s, _a in C.CONDITIONS]
+    for (name, _s, _a), rec, row in zip(C.CONDITIONS, recs, chunk):
         print(f"\ncondition={name} exact reply: {rec['response_exact']!r}")
-        if rec["response_exact"] != C.EXPECTED_REPLIES[name]:
-            failures.append(f"{name} reply DIFFERENT")
+        kind, detail = V.classify_reply(tok, model, chunk, row, rec)
+        print(f"reply verdict: {kind}")
+        if kind == "near-tie":
+            near_ties.append(detail); print(f"near-tie divergence {detail}")
+        elif kind == "differs":
+            failures.append(f"reply DIFFERS: {detail}")
         if name == "none":
             continue
         ids = rec["prompt_token_ids"] + [
@@ -108,12 +118,7 @@ def main():
                                     f"{topic} {cos:.4f}")
             del ld
             gc.collect()
-    if failures:
-        print("RESULT: DIFFERENT FROM RECORDS")
-        for f in failures:
-            print(" ", f)
-        sys.exit(1)
-    print("RESULT: MATCHES COMMITTED RECORDS (exact replies; k-sweep rows)")
+    return V.finish(failures, near_ties, "k-sweep rows to 4 dp")
 
 
 if __name__ == "__main__":

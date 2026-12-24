@@ -8,7 +8,8 @@ lighting leg. These failed as reads; they are limits, not evidence.
 PREDICTED: exact replies reproduce, failures included -- 007 writes a spy
 story under every list (assigned word absent from top-3, as recorded);
 chasing counts reveal 0/12, codes retained 10/12. A different reply here
-is still a difference and exits non-zero.
+is classified three-way (R-197): near-tie |gap| < 0.1 exits 0 if
+counts match; DIFFERS exits 1.
 """
 import re
 
@@ -35,7 +36,7 @@ def counts(recs, rows):
 
 
 def main():
-    V.run_experiment("limits (stages 13, 15, 10)", [S13, S15, S10], [], counts)
+    return V.run_experiment("limits (stages 13, 15, 10)", [S13, S15, S10], [], counts)
 
 
 

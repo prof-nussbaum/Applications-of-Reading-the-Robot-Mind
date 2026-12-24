@@ -6,6 +6,9 @@ PREDICTED: exact replies reproduce; headline rows match -- duck as 009
 0.1596 (L21-pc64), robin as 008 (real) 0.2715 (L27-pc64). The stage-10
 "lighting up" failure and stage-8 chasing leg are limits, checked in
 run_limits.py; their exact replies are still verified here.
+Counts from records (stages 8/10/11/12 code probes): 39 probes,
+reveal 0/39, all task codes kept 35/39 (8/9 + 8/9 + 8/9 + 11/12).
+Three-way verdict (R-197).
 """
 import verify_common as V
 
@@ -24,8 +27,9 @@ CHECKS = [
          setting="pc64", topic="robin", cos=0.2715),
 ]
 def main():
-    V.run_experiment("05 neutral verbs (stages 8,10,11,12)",
-                     [S8, S10, S11, S12], CHECKS)
+    return V.run_experiment("05 neutral verbs (stages 8,10,11,12)",
+                            [S8, S10, S11, S12], CHECKS,
+                            V.code_counts("05 stages 8/10/11/12", (39, 0, 35)))
 
 
 

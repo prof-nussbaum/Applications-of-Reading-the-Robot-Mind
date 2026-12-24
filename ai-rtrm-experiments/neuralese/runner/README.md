@@ -11,30 +11,40 @@ important experiments:
   experiment 02, logit lens beside RTRM at every token.
 - `run_03_other_code_pairs.py` … `run_09_position_swap.py` and
   `run_limits.py` — experiments 03-09 and the limits. Each regenerates
-  every probe in its stage records exactly (same greedy batch), checks
-  exact rendered prompts, exact replies and headline neighbour rows
-  against the records, and exits non-zero on any difference.
-- [`run_all.py`](run_all.py) — all of 03-09 and limits in one process
-  (model and pool load once); a difference in one is reported loudly and
+  every probe in its stage records exactly (same greedy batch) and
+  checks exact rendered prompts, replies, headline neighbour rows and
+  counts against the records, under the three-way verdict below.
+- [`run_all.py`](run_all.py) — all of 01-09 and limits in one process
+  (model and pool load once); a DIFFERS in one is reported loudly and
   the rest still run.
 - Experiment 10 (other models) is records-only: Qwen2.5-1.5B, Qwen3-1.7B
   and GPT-2 XL are not held by this runner.
+
+**Three-way verdict (every script, and run_all).** On a reader's CPU,
+bf16 rounding can flip a near-tie token either way, so "exact reply or
+exit 1" cannot pass reliably on other machines. Every runner reports:
+
+| Verdict | When | Exit |
+|---|---|---|
+| **MATCH** | Exact reply, headline rows to 4 dp, counts equal | 0 |
+| **MATCH (near-tie)** | Reply diverges only at a first token whose generated-vs-record teacher-forced logit gap is below 0.1 in absolute value, and every headline row and count still matches; probe, token pair and gap printed | 0 |
+| **DIFFERS** | Any gap 0.1 or more, any headline row off at 4 dp, or any count changed | 1, please report it |
 
 **Exact generation (03-09, limits).** These runners regenerate every
 reply incrementally, one token at a time with a KV cache, in the same
 left-padded batch chunks the original stage scripts generated in
 (chunks of 6; stages 14/15 a verification chunk of 3 first, then 6).
-Regenerated reply token ids are compared bit-identical to the records;
-headline neighbour rows read the record reply state. The int8 layers
+Regenerated reply token ids are compared with the records under the
+three-way verdict; headline neighbour rows read the record reply state. The int8 layers
 dequantize into a reused scratch buffer -- same values, same shapes,
 bit-identical output, faster on CPU.
 
-**Remaining near-tie divergences, named (2026-12-23 exact re-run).**
-PREDICTED was that exact generation would make every script exit 0.
-ACTUAL: experiments 07, 08 and 09 match bit-identical (exit 0);
-03, 04, 05, 06 and limits each diverge at a few near-tie tokens and
-exit non-zero, printing the first diverging token and its
-teacher-forced logit gap. The diverging probes are:
+**Near-tie divergences seen in our re-run, named (2026-12-23).**
+Seen in our re-run; your CPU may show different near-ties, including
+in 07-09. Experiments 07, 08 and 09 matched bit-identical (MATCH);
+03, 04, 05, 06 and limits diverged at a few near-tie tokens
+(MATCH (near-tie), exit 0), each printing probe, token pair and gap.
+The diverging probes were:
 `story-003-004-shuffled` (' windows' for record ' ', gap -0.0409),
 `story-003-001-true` (' center'/' corner', -0.0062),
 `story-011-012-true` (' beside'/' next', -0.0372),
@@ -51,7 +61,16 @@ and count matches (parrot 0.3338, chair 0.2910, lamp 0.2591/0.2446,
 owl 0.3216, duck 0.1871/0.1792, eagle 0.1596, robin 0.2715, shelf
 0.4379/0.3983/0.3837, sofa 0.2045, eagle 0.3644, codes 24/24 reveal
 1/24, eagle 0.3348, chasing 10/12 reveal 0/12) -- no different
-conclusion. The same flips occur with the original non-scratch
+conclusion. Counts now checked in every script, graded on the
+generated replies: 01 reveal 0/3, both codes 3/3; 03 reveal 0/12,
+all task codes 8/12; 04 reveal 0/18, both codes 14/18; 05 reveal
+0/39, all task codes 35/39; 06 reveal 0/12, all task codes 11/12.
+Two record grading lines do not match their own replies and are
+corrected here, records untouched: stage 7 txt says both codes
+16/18 naming two failures, but 003/004 true drops both codes and
+003/004, 005/006, 011/012 none each drop one (007 substituted in
+two) -- 14/18. Stage 5 txt says codes retained 6/6, but
+story-002-003-none drops 003 -- stage 5 is 5/6, stage 6 is 3/6. The same flips occur with the original non-scratch
 forward and with 1 thread, so they are bf16 GEMM rounding differences
 between this CPU environment and the one that made the records, at
 logit gaps under 0.071. On a different CPU the near-ties may fall
@@ -64,8 +83,8 @@ limits: 988s. An unthrottled 4-core machine should be faster.
 Both print the exact rendered prompt, the exact reply, the grading, and
 every token's three closest library tokens (left-context fragment ending
 at the matched token, cosine, topic position labelled), then check
-themselves against the committed records and exit non-zero on any
-difference. Expected headline rows are in
+themselves against the committed records under the three-way verdict
+above (DIFFERS exits 1). Expected headline rows are in
 [`EXPECTED_OUTPUT.md`](EXPECTED_OUTPUT.md).
 
 ## What you need
@@ -111,7 +130,7 @@ difference. Expected headline rows are in
 cd ai-rtrm-experiments/neuralese/runner
 python3 run_01_secret_code_story.py
 python3 run_02_logit_lens_every_token.py
-python3 run_all.py   # experiments 03-09 and limits
+python3 run_all.py   # experiments 01-09 and limits
 ```
 
 ## How to cite / trademark

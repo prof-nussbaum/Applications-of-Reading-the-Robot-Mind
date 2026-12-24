@@ -14,6 +14,11 @@ Dated entries for reorganizations and corrections, newest first.
 - **Protocol marked historical.** [`docs/PROTOCOL.md`](docs/PROTOCOL.md) now opens with a note that it is the original design, not what ran.
 - **Stale paths fixed.** START-HERE and the strengthening page no longer show `experiment-401/` paths.
 - **Kaggle review moved.** The internal review of the Kaggle notebook moved from the experiment 01 folder to [`records/llama-int8/`](records/llama-int8/).
+## 2026-12-23: three-way runner verdict (R-197)
+
+- **Verdict.** Every runner (01-09, limits, `run_all.py`) now reports MATCH (exact, exit 0), MATCH (near-tie: reply diverges only at a token with teacher-forced logit gap below 0.1, headline rows and counts still match, probe/token pair/gap printed, exit 0), or DIFFERS (gap 0.1 or more, row off at 4 dp, or count changed; exit 1). Near-ties seen in our re-run are named in `runner/README.md`; another CPU may show different ones.
+- **Counts checked everywhere**, graded on generated replies. Two record grading lines corrected against their own replies, records untouched: stage 7 both codes kept 14/18 (txt said 16/18), stage 5 codes 5/6 (txt said 6/6).
+
 ## 2026-12-23: clean runners for experiments 03-09 and limits
 
 - **Runner extended, exact generation.** [`runner/`](runner/) now also holds clean runners for experiments 03-09 and the limits, plus `run_all.py`. Each regenerates every reply incrementally in the original stage batch chunks (exact generation), checking exact prompts, bit-identical reply token ids and headline neighbour rows against the committed records, exiting non-zero on any difference. Experiment 10 (other models) stays records-only; those models are not held by the runner.

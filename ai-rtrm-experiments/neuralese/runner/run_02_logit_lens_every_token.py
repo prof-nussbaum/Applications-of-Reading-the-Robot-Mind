@@ -11,7 +11,8 @@ library tokens raw beside pc64, left fragment only.
 PREDICTED (verification re-run, Paul 2026-12-22): at reply 001, layer 21,
 lens top five name the next verb; first piece " par" ranks 311 (true),
 " table" ranks 515 (shuffled); RTRM rows match experiment 01.
-Any difference is printed as DIFFERENT and the script exits non-zero.
+No generation, so no near-tie reply verdict: MATCH (rows/ranks equal)
+exit 0, DIFFERS exit 1 (R-197 three-way rule).
 """
 import os
 import re
@@ -23,6 +24,7 @@ from transformers import AutoTokenizer
 
 import conditions as C
 import rtrm_runner as R
+import verify_common as V
 
 WATCH = ["parrot", "table", "chair", "Labrador", "dog"]
 EXPECTED = {  # reply 001, layer 21 lens
@@ -35,11 +37,7 @@ EXPECTED = {  # reply 001, layer 21 lens
 
 def main():
     torch.set_num_threads(4)
-    tok = AutoTokenizer.from_pretrained(R.MODEL)
-    print("loading int8", flush=True)
-    pool = R.get_pool(tok)  # fresh build frees its model before PCA
-    print("loading int8", flush=True)
-    model = R.load_int8()
+    tok, model, pool = V._shared()
     # exact prompts from the chat template; exact replies from the records
     items = [(name, C.messages(system)) for name, system, _a in C.CONDITIONS]
     failures = []
@@ -114,13 +112,8 @@ def main():
         a, b = counts[key]
         print(f"  {key}: {a}/{b}")
     print("n=1 per condition, exploratory; rows are the evidence.")
-    if failures:
-        print("RESULT: DIFFERENT FROM RECORDS")
-        for f in failures:
-            print(" ", f)
-        sys.exit(1)
-    print("RESULT: MATCHES COMMITTED RECORDS (reply-001 L21 lens top5 and "
-          "ranks 311/515)")
+    return V.finish(failures, [],
+                    "reply-001 L21 lens top5 and ranks 311/515")
 
 
 if __name__ == "__main__":

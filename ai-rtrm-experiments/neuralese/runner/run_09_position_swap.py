@@ -17,7 +17,7 @@ CHECKS = [
          layer=27, setting="raw", topic="eagle", cos=0.3348),
 ]
 def main():
-    V.run_experiment("09 position swap", [S], CHECKS)
+    return V.run_experiment("09 position swap", [S], CHECKS)
 
 
 
