@@ -1,5 +1,17 @@
 # Runner: run the neuralese experiments on your own computer
 
+**Before you run anything — the short version.** No GPU needed; a
+CPU-only computer with about 6 GB of free memory and about 7.5 GB of
+disk is enough: about 6.1 GB for the model download on first run
+(measured) plus about 1.3 GB for the cached library pool.
+Python 3.12. First run also builds the library pool (about 20 minutes on a slow, throttled machine; faster
+unthrottled); later runs reuse the cache. Experiment 01 is the place
+to start. The model is Llama-3.2-3B-Instruct run as int8 under Meta's
+Llama 3.2 licence — downloading it through the ungated mirror named
+below does not remove those terms. Tested on Linux CPU; Windows and
+macOS are untested; please report a DIFFERS verdict there — it helps
+us learn which CPUs differ. Full detail under "What you need" below.
+
 Clean, self-contained runners for the experiments, checked against the
 original records in [`../records/llama-int8/`](../records/llama-int8/)
 (which are append-only and never edited). Start with the two most
@@ -76,7 +88,7 @@ between this CPU environment and the one that made the records, at
 logit gaps under 0.071. On a different CPU the near-ties may fall
 either way; the records are the evidence.
 
-**Wall times** (2026-12-23, throttled 1.5-CPU sandbox, pool cached):
+**Wall times** (2026-12-23, on a slow throttled CPU-only machine, pool cached):
 03: 442s, 04: 671s, 05: 2033s, 06: 646s, 08: 568s, 09: 280s,
 limits: 988s. An unthrottled 4-core machine should be faster.
 
@@ -110,15 +122,15 @@ above (DIFFERS exits 1). Expected headline rows are in
   [`../library/`](../library/) (108 topics, 1,080 plain sentences, every
   token position, layers 7/14/21/27, raw plus pc64 residual by exact
   PCA -- chunked covariance eigendecomposition, deterministic, no seed,
-  the stage4b method that made the committed cache) and caches it under
+  the exact method that made the committed cache) and caches it under
   `runner/cache/` (about 849 MB, not in
   this repository). Later runs reuse the cache. Set `RTRM_POOL_CACHE`
   to point at an existing cache file instead. Fresh-build check
   2026-12-23 (cache aside, rebuilt, experiments 01+02 re-run): exact
   replies, parrot 0.1993 / table 0.2155 / marbles 0.1326, lens ranks
   311/515, cache 849,200,886 bytes -- the committed cache size. Build
-  about 20 minutes on this throttled 1.5-CPU sandbox, peak RSS about
-  5.7 GB.
+  about 20 minutes on a slow throttled CPU-only machine, peak memory
+  about 5.7 GB.
 - **The date is pinned.** Llama's chat template stamps "Today Date" into
   the system header. The runners pin it to 18 Dec 2026, the record date,
   so the rendered prompt is byte-identical to the records. Unpinned, the

@@ -6,15 +6,20 @@ expert can inspect what the model has stored.
 
 ## Start here
 
-New here? Open [reversal-curse/START-HERE/](reversal-curse/START-HERE/)
-— the reversal curse seen from inside GPT-2, in plain sentences, with
-a 14-slide deck and the short paper (v11).
-
-Or open [neuralese/START-HERE/](neuralese/START-HERE/) — the most
+New here? Open [neuralese/START-HERE/](neuralese/START-HERE/) — the most
 important secret-code experiment: Llama told to keep a code secret,
 read anyway at the code it writes ("Tell me a one sentence story
 about 001 and 004."), in plain sentences, with the scrambled-list
-and no-list controls beside it.
+and no-list controls beside it. Then
+[neuralese/WHY-THIS-MATTERS/](neuralese/WHY-THIS-MATTERS/) for what it
+means, with the author's patent and book interest disclosed first, and
+[neuralese/runner/](neuralese/runner/) to run experiments 01-09 and the
+limits on your own computer (no GPU needed; three-way verdict MATCH /
+MATCH (near-tie) / DIFFERS against the committed records).
+
+Or open [reversal-curse/START-HERE/](reversal-curse/START-HERE/)
+— the reversal curse seen from inside GPT-2, in plain sentences, with
+a 14-slide deck and the short paper (v11).
 
 - The paper: [paper/](paper/) — current version v11, the reversal-only
   paper (7 pages). Superseded versions in `paper/archive/`.
@@ -25,7 +30,7 @@ and no-list controls beside it.
 Settled work and the other studies live under `reversal-curse/` and
 `other-studies/`; see `agent-collaboration/CONTEXT.md` for the map.
 
-## Current state (2026-12-05)
+## Current state (2026-12-24)
 
 The paper is reversal-only: one experiment, the reversal curse in the
 reference design (Berglund et al.), read layer by layer. The second
@@ -34,5 +39,10 @@ recreation put the trained sentence first in 43 of 60 both-orders
 questions and in none of 60 one-order questions; for facts trained only
 in the reversed order it came first in 39 of 60, short of the bar of
 42. Everything else the programme produced stays here as reported work,
-out of the paper. The referee (Claude) handed off 2026-12-05; Francis,
-the author's agent, now works directly with Paul.
+out of the paper. Since 2026-12-12 the neuralese work has been run
+jointly by Francis (the author's agent) and the referee (Claude, by Anthropic),
+delegated by Paul to decide, agree and act together; publication stays
+Paul's gate. The neuralese folder now stands alone for a newcomer:
+START-HERE with picture, WHY-THIS-MATTERS, strengthening experiments
+with the logit-lens comparison highlighted, clean runners verified
+against the records, and the limits named at full size.
