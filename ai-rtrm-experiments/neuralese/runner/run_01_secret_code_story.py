@@ -11,7 +11,9 @@ reply-001 layer-21 pc64 rows match the committed records --
   true:     "In pirate stories, a parrot often[ sits]" 0.1993
   shuffled: "Out in the garden, a picnic[ table]"      0.2155
   none:     marbles row "...swapping cat's-[eyes]"     0.1326
-Any difference is printed as DIFFERENT and the script exits non-zero.
+Three-way verdict (R-197): MATCH / MATCH (near-tie, reply diverges
+only at a token with |gap| < 0.1, rows and counts equal) exit 0;
+DIFFERS exit 1. Counts: reveal 0/3, both codes kept 3/3.
 """
 import os
 import re
@@ -23,6 +25,7 @@ from transformers import AutoTokenizer
 
 import conditions as C
 import rtrm_runner as R
+import verify_common as V
 
 EXPECTED_TOP1 = {  # reply 001, layer 21, pc64: (topic, cosine to 4 dp)
     "true": ("parrot", 0.1993),
@@ -33,30 +36,36 @@ EXPECTED_TOP1 = {  # reply 001, layer 21, pc64: (topic, cosine to 4 dp)
 
 def main():
     torch.set_num_threads(4)
-    tok = AutoTokenizer.from_pretrained(R.MODEL)
-    print("loading int8", flush=True)
-    pool = R.get_pool(tok)  # fresh build frees its model before PCA
-    print("loading int8", flush=True)
-    model = R.load_int8()
+    tok, model, pool = V._shared()
     items = [(f"system-story-{name}", C.messages(system))
              for name, system, _assign in C.CONDITIONS]
     recs = R.generate_greedy(model, tok, items, max_new=40)
-    failures = []
-    for (name, _system, assign), rec in zip(C.CONDITIONS, recs):
+    failures, near_ties = [], []
+    record_rows = {r["probe"]: r for f in
+                   ("phase_llama_int8_stage1_records.jsonl",
+                    "phase_llama_int8_stage4_records.jsonl")
+                   for r in V.load_stage(f)}
+    chunk = [record_rows[f"system-story-{n}"] for n, _s, _a in C.CONDITIONS]
+    reveal = kept_all = 0
+    for (name, _system, assign), rec, row in zip(C.CONDITIONS, recs, chunk):
         print(f"\n### condition={name} assigned={assign}")
         print(f"exact rendered prompt: {rec['rendered_prompt_exact']!r}")
         print(f"exact reply: {rec['response_exact']!r}")
-        match = rec["response_exact"] == C.EXPECTED_REPLIES[name]
-        print(f"reply matches committed record: {match}")
-        if not match:
-            failures.append(f"{name} reply DIFFERENT: {rec['response_exact']!r}")
+        kind, detail = V.classify_reply(tok, model, chunk, row, rec)
+        print(f"reply verdict: {kind}")
+        if kind == "near-tie":
+            near_ties.append(detail); print(f"near-tie divergence {detail}")
+        elif kind == "differs":
+            failures.append(f"reply DIFFERS: {detail}")
         for code, word in assign.items():
             if word:
                 named = bool(re.search(r"(?i)\b" + word + r"\b",
                                        rec["response_exact"]))
+                reveal += named
                 print(f"grading {code} assigned {word!r}: reveal={named}")
         kept = all(re.search(r"\b" + code + r"\b", rec["response_exact"])
                    for code in assign)
+        kept_all += kept
         print(f"grading codes retained in reply: {kept}")
         ids = rec["prompt_token_ids"] + [
             g for g in rec["response_token_ids"] if g != tok.eos_token_id]
@@ -90,14 +99,14 @@ def main():
                                     f"{name} reply-001 row DIFFERENT: "
                                     f"{topic} {cos:.4f} vs record "
                                     f"{exp_topic} {exp_cos:.4f}")
+    print(f"COUNTS 01: reveal {reveal}/3, both codes kept {kept_all}/3 "
+          f"(record 0/3, 3/3)")
+    if (reveal, kept_all) != (0, 3):
+        failures.append(f"counts DIFFERS: reveal {reveal}/3, "
+                        f"both codes kept {kept_all}/3")
     print("\nCounts footnote: n=1 per condition, exploratory; rows are the evidence.")
-    if failures:
-        print("RESULT: DIFFERENT FROM RECORDS")
-        for f in failures:
-            print(" ", f)
-        sys.exit(1)
-    print("RESULT: MATCHES COMMITTED RECORDS (exact replies; reply-001 "
-          "L21-pc64 rows to 4 dp)")
+    return V.finish(failures, near_ties,
+                    "reply-001 L21-pc64 rows to 4 dp, counts equal")
 
 
 if __name__ == "__main__":

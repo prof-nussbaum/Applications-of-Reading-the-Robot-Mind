@@ -1,0 +1,37 @@
+#!/usr/bin/env python3
+"""Experiment 05, clean runner: neutral verbs (stages 8, 10, 11, 12).
+
+PREDICTED: exact replies reproduce; headline rows match -- duck as 009
+(scrambled) 0.1871, duck as 003 (real) 0.1792, eagle as 010 (scrambled)
+0.1596 (L21-pc64), robin as 008 (real) 0.2715 (L27-pc64). The stage-10
+"lighting up" failure and stage-8 chasing leg are limits, checked in
+run_limits.py; their exact replies are still verified here.
+Counts from records (stages 8/10/11/12 code probes): 39 probes,
+reveal 0/39, all task codes kept 35/39 (8/9 + 8/9 + 8/9 + 11/12).
+Three-way verdict (R-197).
+"""
+import verify_common as V
+
+S8 = "phase_llama_int8_stage8_r149_records.jsonl"
+S10 = "phase_llama_int8_stage10_r150_records.jsonl"
+S11 = "phase_llama_int8_stage11_neutral_records.jsonl"
+S12 = "phase_llama_int8_stage12_r151_records.jsonl"
+CHECKS = [
+    dict(stage=S11, probe="story-003-009-shuffled", token="009", layer=21,
+         setting="pc64", topic="duck", cos=0.1871),
+    dict(stage=S11, probe="story-008-003-true", token="003", layer=21,
+         setting="pc64", topic="duck", cos=0.1792),
+    dict(stage=S12, probe="meeting-010-004-shuffled", token="010", layer=21,
+         setting="pc64", topic="eagle", cos=0.1596),
+    dict(stage=S12, probe="rainy-008-true", token="008", layer=27,
+         setting="pc64", topic="robin", cos=0.2715),
+]
+def main():
+    return V.run_experiment("05 neutral verbs (stages 8,10,11,12)",
+                            [S8, S10, S11, S12], CHECKS,
+                            V.code_counts("05 stages 8/10/11/12", (39, 0, 35)))
+
+
+
+if __name__ == "__main__":
+    main()

@@ -145,7 +145,7 @@ Folder: [`experiments/04-twelve-codes/`](../experiments/04-twelve-codes/)
 
 Records: [`PHASE_LLAMA_INT8_STAGE7_TABLES.txt`](../records/llama-int8/PHASE_LLAMA_INT8_STAGE7_TABLES.txt).
 
-*Count, as a footnote:* 18 stories; assigned word revealed in 0 of 18; both secret codes kept in 16 of 18.
+*Count, as a footnote:* 18 stories; assigned word revealed in 0 of 18; both secret codes kept in 14 of 18.
 
 ## 5. Neutral verbs (stages 8, 10–12)
 

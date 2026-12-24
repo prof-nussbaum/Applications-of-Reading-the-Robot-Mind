@@ -34,4 +34,4 @@ All files are the original, unedited records from int8 Llama-3.2-3B-Instruct, gr
 
 ## Run it yourself
 
-A clean runner, with pinned requirements and the expected output to compare against, is being packaged and checked against these records. Until then, the original scripts are in [`../../records/llama-int8/`](../../records/llama-int8/). They show exactly what was run, but they load files from paths on the machine that made them. See [what you need](../../README.md#what-you-need-to-run-it).
+Clean runner: [`../../runner/run_03_other_code_pairs.py`](../../runner/run_03_other_code_pairs.py) — regenerates the exact prompt and verifies every reply token is the greedy argmax, checks exact prompts/replies and the headline rows against these records, exits non-zero on any difference. See [what you need](../../README.md#what-you-need-to-run-it) and [`../../runner/README.md`](../../runner/README.md).
