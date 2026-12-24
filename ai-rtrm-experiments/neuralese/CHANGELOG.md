@@ -2,6 +2,11 @@
 
 Dated entries for reorganizations and corrections, newest first.
 
+## 2026-12-24: found a hole? and a share image
+
+- **"Found a hole?"** START-HERE and the strengthening page now say how to report one: an issue with the exact prompt and reply.
+- **Share image.** [`START-HERE/social-preview-1280x640.png`](START-HERE/social-preview-1280x640.png), made from the main experiment's picture, sized for the repository's social preview.
+
 ## 2026-12-24: START-HERE rewritten for new readers
 
 - **START-HERE** now opens with the finding in one minute, shows the main experiment with its picture (the top of the stage-picture v3 from [`records/llama-int8/`](records/llama-int8/)), answers "isn't that just the next word?" with the logit lens in one paragraph, lists what the result does not show, and ends with a short glossary and the book. The detailed checks it used to repeat live in [`strengthening-experiments/`](strengthening-experiments/) and [`experiments/`](experiments/).

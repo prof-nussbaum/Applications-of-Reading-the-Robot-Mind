@@ -49,6 +49,8 @@ We tried to break the result:
 
 The reading kept following the meaning. Every check, with its exact prompts and replies, is in [the strengthening experiments](../strengthening-experiments/).
 
+**Found a hole?** Open an issue on this repository with the exact prompt, the exact reply and what you think it shows. A good hole is the most useful thing a reader can send us.
+
 ## What it does not show
 
 - **It is one small model, with one reply per test.** That shows it can be done, not that it works at frontier scale.
