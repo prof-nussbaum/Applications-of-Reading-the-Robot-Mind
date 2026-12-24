@@ -2,6 +2,14 @@
 
 Dated entries for reorganizations and corrections, newest first.
 
+## 2026-12-24: tidy-up for new readers
+
+- **Drafts removed.** The working drafts folder (write-up, launch copy, sample chapter, SME pages and read-throughs, plain summary, next steps) was removed from the public tree. Its reader-facing content already lives in [`START-HERE/`](START-HERE/), [`strengthening-experiments/`](strengthening-experiments/) and [`experiments/`](experiments/). Every file remains in the Git history.
+- **Library page.** [`library/`](library/) now has a README saying what the library is, how it was written and checked, and how it is used.
+- **Protocol marked historical.** [`docs/PROTOCOL.md`](docs/PROTOCOL.md) now opens with a note that it is the original design, not what ran.
+- **Stale paths fixed.** START-HERE and the strengthening page no longer show `experiment-401/` paths.
+- **Kaggle review moved.** The internal review of the Kaggle notebook moved from the experiment 01 folder to [`records/llama-int8/`](records/llama-int8/).
+
 ## 2026-12-23: clean runner for experiments 01 and 02
 
 - **Runner.** [`runner/`](runner/) holds a shared int8 runner package with pinned requirements, plus clean runners for experiment 01 (secret-code story) and experiment 02 (logit lens, every token). Each checks itself against the committed records and exits non-zero on any difference.
@@ -15,7 +23,7 @@ Dated entries for reorganizations and corrections, newest first.
   - the earlier GPT-2, GPT-2 XL and Qwen lines → [`earlier-models/`](earlier-models/);
   - the library → [`library/`](library/);
   - protocol, related work and style guide → [`docs/`](docs/);
-  - working drafts → [`drafts/`](drafts/).
+  - working drafts → `drafts/` (removed from the public tree on 2026-12-24; see below).
 - **Stubs.** `experiment-401/` and `secret-code/` now hold short pages saying where everything went.
 - **Edits made by the move.** No record was edited. The only change inside a moved file is the candidate-file path in the K-1 decoder, so it still finds the library.
 - **New pages.** The neuralese README gained a map, results at a glance, provenance, how to cite, and licence and trademark notes.

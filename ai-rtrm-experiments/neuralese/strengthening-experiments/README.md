@@ -6,7 +6,7 @@ The most important experiment is the one-sentence story about a secret code, in 
 
 That is one greedy reply per list. Each check on this page asks one question: **could something other than RTRM reading the hidden meaning explain it?** Each check could have broken the claim. The logit lens comes first because it is the most important of these checks: it answers the strongest objection with a readout developers already trust.
 
-No new experiments were run for this page. Everything here comes from the records in [`../experiment-401/`](../experiment-401/).
+No new experiments were run for this page. Everything here comes from the records in [`../records/llama-int8/`](../records/llama-int8/).
 
 ## How to read the rows
 
@@ -73,7 +73,7 @@ The space is not the read position; the secret code is.
 Records:
 - [`PHASE_LLAMA_INT8_EVERY_TOKEN_LENS_R168_TABLES_2026-12-19.txt`](../records/llama-int8/PHASE_LLAMA_INT8_EVERY_TOKEN_LENS_R168_TABLES_2026-12-19.txt)
 - [`PHASE_LLAMA_INT8_LOGIT_LENS_TABLES_2026-12-19.txt`](../records/llama-int8/PHASE_LLAMA_INT8_LOGIT_LENS_TABLES_2026-12-19.txt)
-- Citations: [`../experiment-401/RELATED_WORK.md`](../docs/RELATED_WORK.md)
+- Citations: [`RELATED_WORK.md`](../docs/RELATED_WORK.md)
 
 *Count, as a footnote:* reply tokens only, 39 with the real list and 37 with the scrambled list.
 - **Lens:** either assigned word counts (parrot or chair with the real list, table or Labrador with the scrambled list). Neither was in its top five at any reply token (0/39 and 0/37), at layers 7, 14, 21, 27 and the final state.
@@ -279,4 +279,4 @@ The claim that survives these checks is narrow: **the reading follows the meanin
 
 No further neuralese experiments are planned unless a reader finds a hole in this thesis.
 
-The method is the Brute Force method, one of three taught in *Applications of Reading the Robot Mind®* by Paul Alton Nussbaum, PhD. The full write-up is [`../experiment-401/WRITEUP_DRAFT_LLAMA_SECRET_CODE_2026-12-18.md`](../drafts/WRITEUP_DRAFT_LLAMA_SECRET_CODE_2026-12-18.md).
+The method is the Brute Force method, one of three taught in *Applications of Reading the Robot Mind®* by Paul Alton Nussbaum, PhD. The main experiment is in [`../START-HERE/`](../START-HERE/); each check has its own folder in [`../experiments/`](../experiments/).

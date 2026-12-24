@@ -10,7 +10,7 @@ Experiment 401 was the neuralese line's working folder from 12 to 22 December 20
 | Kaggle notebook for the main experiment | [`../experiments/01-secret-code-story/kaggle/`](../experiments/01-secret-code-story/kaggle/) |
 | The frozen 108-topic library | [`../library/`](../library/) |
 | Protocol, related work, RTRM style guide | [`../docs/`](../docs/) |
-| Working drafts (write-up, launch copy, sample chapter, SME pages) | [`../drafts/`](../drafts/) |
+| Working drafts (write-up, launch copy, sample chapter, SME pages) | Removed from the public tree on 2026-12-24; still in the Git history |
 | Earlier, closed lines: GPT-2 / GPT-2 XL, Qwen2.5 / Qwen3, pilot, smoke | [`../earlier-models/`](../earlier-models/) |
 | This folder's previous README | [`../earlier-models/experiment-401-README_2026-12.md`](../earlier-models/experiment-401-README_2026-12.md) |
 
