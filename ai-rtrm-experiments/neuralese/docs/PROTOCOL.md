@@ -1,3 +1,5 @@
+> **Historical design document.** This protocol (v0.3, 12 December 2026) planned a scored codebook experiment that was not run as written. The experiments that did run, and their results, are in [`../START-HERE/`](../START-HERE/) and [`../experiments/`](../experiments/). The text below is kept unchanged as a record of the design.
+
 # Experiment-401 (E1 secret codebook) -- draft protocol v0.3
 
 Status: DRAFT v0.3, 2026-12-12, incorporating R-051/R-052 and F-053. Paul has delegated decisions on this line to Francis and the referee until a publication draft; no decision routes to Paul. Nothing in this document

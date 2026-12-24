@@ -13,7 +13,6 @@
 | [`library/`](library/) | The frozen library: 1,080 plain sentences on 108 topics | Anyone rebuilding the readout |
 | [`docs/`](docs/) | Protocol, related work with checked citations, the RTRM style guide | Researchers |
 | [`earlier-models/`](earlier-models/) | Closed lines: GPT-2, GPT-2 XL, Qwen2.5, Qwen3, pilot, smoke | History |
-| [`drafts/`](drafts/) | Working drafts (write-up, launch copy, sample chapter); not public | Paul and the team |
 | [`CHANGELOG.md`](CHANGELOG.md) | What moved or was corrected, and when | Returning readers |
 
 ## Results at a glance
