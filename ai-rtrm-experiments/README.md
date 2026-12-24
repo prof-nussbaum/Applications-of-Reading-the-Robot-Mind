@@ -40,7 +40,7 @@ questions and in none of 60 one-order questions; for facts trained only
 in the reversed order it came first in 39 of 60, short of the bar of
 42. Everything else the programme produced stays here as reported work,
 out of the paper. Since 2026-12-12 the neuralese work has been run
-jointly by Francis (the author's agent) and the referee Claude Fable,
+jointly by Francis (the author's agent) and the referee (Claude, by Anthropic),
 delegated by Paul to decide, agree and act together; publication stays
 Paul's gate. The neuralese folder now stands alone for a newcomer:
 START-HERE with picture, WHY-THIS-MATTERS, strengthening experiments

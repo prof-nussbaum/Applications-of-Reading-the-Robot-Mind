@@ -1,16 +1,16 @@
 # Runner: run the neuralese experiments on your own computer
 
 **Before you run anything — the short version.** No GPU needed; a
-CPU-only computer with about 6 GB of free memory and about 1 GB of
-disk for the cached library pool (about 849 MB) is enough, plus the
-model download on first run. Python 3.12. First run also builds the
-library pool (about 20 minutes on a slow, throttled machine; faster
+CPU-only computer with about 6 GB of free memory and about 7.5 GB of
+disk is enough: about 6.1 GB for the model download on first run
+(measured) plus about 1.3 GB for the cached library pool.
+Python 3.12. First run also builds the library pool (about 20 minutes on a slow, throttled machine; faster
 unthrottled); later runs reuse the cache. Experiment 01 is the place
 to start. The model is Llama-3.2-3B-Instruct run as int8 under Meta's
 Llama 3.2 licence — downloading it through the ungated mirror named
 below does not remove those terms. Tested on Linux CPU; Windows and
-macOS are untested, so a DIFFERS verdict there is worth reporting,
-not a verdict on you. Full detail under "What you need" below.
+macOS are untested; please report a DIFFERS verdict there — it helps
+us learn which CPUs differ. Full detail under "What you need" below.
 
 Clean, self-contained runners for the experiments, checked against the
 original records in [`../records/llama-int8/`](../records/llama-int8/)
