@@ -2,6 +2,11 @@
 
 Dated entries for reorganizations and corrections, newest first.
 
+## 2026-12-24: START-HERE rewritten for new readers
+
+- **START-HERE** now opens with the finding in one minute, shows the main experiment with its picture (the top of the stage-picture v3 from [`records/llama-int8/`](records/llama-int8/)), answers "isn't that just the next word?" with the logit lens in one paragraph, lists what the result does not show, and ends with a short glossary and the book. The detailed checks it used to repeat live in [`strengthening-experiments/`](strengthening-experiments/) and [`experiments/`](experiments/).
+- **README** now puts why it matters and the problem before the tables, and says plainly what part of Paul's thesis was tested.
+
 ## 2026-12-24: tidy-up for new readers
 
 - **Drafts removed.** The working drafts folder (write-up, launch copy, sample chapter, SME pages and read-throughs, plain summary, next steps) was removed from the public tree. Its reader-facing content already lives in [`START-HERE/`](START-HERE/), [`strengthening-experiments/`](strengthening-experiments/) and [`experiments/`](experiments/). Every file remains in the Git history.
