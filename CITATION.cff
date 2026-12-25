@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the book."
+title: "Applications of Reading the Robot Mind: code examples and experiments"
+authors:
+  - family-names: "Nussbaum"
+    given-names: "Paul Alton"
+    name-suffix: "PhD"
+url: "https://github.com/prof-nussbaum/Applications-of-Reading-the-Robot-Mind"
+preferred-citation:
+  type: book
+  title: "Applications of Reading the Robot Mind"
+  authors:
+    - family-names: "Nussbaum"
+      given-names: "Paul Alton"
+      name-suffix: "PhD"
+  isbn: "9798251806519"
+  year: 2026
