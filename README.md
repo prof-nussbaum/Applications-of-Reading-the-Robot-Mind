@@ -34,9 +34,9 @@ The reconstructions are imperfect by design -- that imperfection is informative.
 |---------|--------------|------------|---------|
 | `MLP (Brute force autoencoder and patch method)/` | MLP (2D) | Synthetic (generated) | Brute Force, Patch, Autoencoder |
 | (bird calls: see Datasets.md) | CNN -- Bird Calls | CLEF 2023 audio dataset | Brute Force, Patch, Autoencoder |
-| `YOLO (autoencoder and brute force)/` and `YOLO (patch method)/` | YOLOv5s | COCO val2017 (5,000 images) | Brute Force, Autoencoder |
+| `YOLO (autoencoder and brute force)/` and `YOLO (patch method)/` | YOLOv5s | COCO val2017 (5,000 images) | Brute Force, Patch, Autoencoder |
 | `VLA (autoencoder patch brute force and PCA)/` | VLA model | CIFAR-10 training split | Brute Force, Patch, Autoencoder |
-| `GPT-2 (autoencoder and brute force)/` | GPT-2 Small | WikiText-2 (2,000 samples) | Patch, Autoencoder |
+| `GPT-2 (autoencoder and brute force)/` | GPT-2 Small | WikiText-2 (2,000 samples) | Brute Force, Autoencoder |
 | `ViT (autoencoder is co-trained)/` | Vision Transformer | MNIST | Autoencoder |
 
 See [Datasets.md](Datasets.md) for full download instructions, licenses, and loading details.
