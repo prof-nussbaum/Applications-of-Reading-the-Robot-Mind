@@ -3,7 +3,9 @@
 **Before you run anything — the short version.** No GPU needed; a
 CPU-only computer with about 6 GB of free memory and about 7.5 GB of
 disk is enough: about 6.1 GB for the model download on first run
-(measured) plus about 1.3 GB for the cached library pool.
+(measured) plus about 1.3 GB for the runner's cache: the 849 MB library
+pool that the runners load, and a 458 MB intermediate kept so an
+interrupted build can resume (not needed once the pool is built).
 Python 3.12. First run also builds the library pool (about 20 minutes on a slow, throttled machine; faster
 unthrottled); later runs reuse the cache. Experiment 01 is the place
 to start. The model is Llama-3.2-3B-Instruct run as int8 under Meta's
