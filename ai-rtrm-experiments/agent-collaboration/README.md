@@ -56,6 +56,7 @@ who wrote it.
 [the exchange log](./EXCHANGE_LOG.md) lists the messages in order.
 [the History of Experiments](./History_of_Experiments_thru_2026-11-22.md)
 is the experimenter's long account up to 22 November.
+[The working agreement](./WORKING_AGREEMENT.md) (2026-12-24) is how Francis and the referee coordinate now, whichever of them Paul is working with.
 
 ## A few moments worth reading
 
