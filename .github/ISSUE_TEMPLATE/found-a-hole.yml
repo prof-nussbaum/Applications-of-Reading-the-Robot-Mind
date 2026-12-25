@@ -1,0 +1,24 @@
+name: Found a hole?
+description: A place where the evidence does not show what we say it shows.
+title: "Hole: "
+labels: ["found-a-hole"]
+body:
+  - type: textarea
+    id: claim
+    attributes:
+      label: The exact claim
+      description: Quote the exact words, prompt, reply, or number, and link the page.
+    validations:
+      required: true
+  - type: textarea
+    id: hole
+    attributes:
+      label: The hole
+      description: What else could explain it? What control is missing?
+    validations:
+      required: true
+  - type: textarea
+    id: test
+    attributes:
+      label: A test that would settle it
+      description: The exact prompt or run you propose, and what result would change your mind.
