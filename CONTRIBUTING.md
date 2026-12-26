@@ -20,5 +20,5 @@ issue template and quote the exact words, prompt, reply, or number.
 ## Where to start
 
 - [The secret-code experiment](ai-rtrm-experiments/neuralese/START-HERE/)
-- [Why it matters](ai-rtrm-experiments/neuralese/WHY-THIS-MATTERS/)
+- [Every check against it](ai-rtrm-experiments/neuralese/experiments/)
 - [Run it yourself](ai-rtrm-experiments/neuralese/runner/)

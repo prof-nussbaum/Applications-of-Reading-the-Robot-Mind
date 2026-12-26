@@ -4,7 +4,7 @@
 
 ## Why this matters
 
-The model's words kept the secret, but its internal state still held it. Checking only what an AI *says* would have missed it, and reading what it *holds* caught it. As AI systems reason and message each other in forms humans don't read, a readout that turns hidden states into plain sentences anyone can check becomes part of how they can be audited. This is one small model, with one reply per test: it shows such a readout can be built, not that it works at frontier scale. See the limits in [`START-HERE/`](START-HERE/), and the full case, with safeguards and our interest disclosed, in [`WHY-THIS-MATTERS/`](WHY-THIS-MATTERS/).
+The model's words kept the secret, but its internal state still held it. Checking only what an AI *says* would have missed it, and reading what it *holds* caught it. As AI systems reason and message each other in forms humans don't read, a readout that turns hidden states into plain sentences anyone can check becomes part of how they can be audited. This is one small model, with one reply per test: it shows such a readout can be built, not that it works at frontier scale. See the limits in [`START-HERE/`](START-HERE/).
 
 ## The problem
 
@@ -51,8 +51,6 @@ No further neuralese experiments are planned unless a reader finds a hole in thi
 | Folder | What it holds | Who it is for |
 |---|---|---|
 | [`START-HERE/`](START-HERE/) | The most important experiment, then the logit-lens check, in plain words | Everyone; read this first |
-| [`WHY-THIS-MATTERS/`](WHY-THIS-MATTERS/) | Why reading a model's state matters for oversight: the evidence, an AI agent's view, safeguards, and what we have not shown | Policy readers, labs, anyone deciding what to require |
-| [`strengthening-experiments/`](strengthening-experiments/) | The ten checks run against the thesis, logit lens first, plus named limits | Readers who want to poke holes |
 | [`experiments/`](experiments/) | One folder per experiment: overview, exact prompts and replies, record files, how to run it | Readers who want the evidence or to run it |
 | [`records/llama-int8/`](records/llama-int8/) | The original int8 Llama scripts, records and tables, unedited | Anyone checking a number |
 | [`library/`](library/) | The frozen library: 1,080 plain sentences on 108 topics | Anyone rebuilding the readout |

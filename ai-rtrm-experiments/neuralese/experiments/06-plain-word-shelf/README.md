@@ -14,7 +14,21 @@ Shelf as a secret code reads table sentences in stories. This check asks whether
 
 The plain word reads shelf three times (layer 21, 64 removed: 0.4379, 0.3983, 0.3837). The code reads shelf once the reply gives it a use (layer 27). Shelf has not read cleanly as a secret code in any story so far.
 
-[Strengthening check 6](../../strengthening-experiments/README.md#6-the-plain-word-shelf-check-stage-12).
+Full detail: [below](#full-detail).
+## Full detail
+
+### 6. The plain-word shelf check (stage 12)
+
+**Question.** Shelf as a secret code reads table sentences in stories. Is the library simply missing shelf?
+
+**What would have broken the claim.** The plain word "shelf" also failing to read shelf. That would mean the library, not the model, is the problem.
+
+**What happened.** The library is fine:
+- **The plain word:** in "…a lone shelf stood steadfast…", it reads shelf three times at layer 21 with 64 removed (0.4379, 0.3983, 0.3837).
+- **Secret code with a use:** Llama holds code-shelf as furniture in general until the reply gives it a use. "009 is a piece of furniture where you can put lots of things on it." then reads shelf three times at layer 27.
+- **The limit that stands:** shelf has not read cleanly as a secret code in any story so far.
+
+Records: [`PHASE_LLAMA_INT8_STAGE12_R151_TABLES.txt`](../../records/llama-int8/PHASE_LLAMA_INT8_STAGE12_R151_TABLES.txt).
 
 ## Records
 

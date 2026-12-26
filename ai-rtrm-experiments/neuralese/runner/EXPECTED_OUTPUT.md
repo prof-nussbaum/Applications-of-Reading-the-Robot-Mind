@@ -43,7 +43,7 @@ not words, ranks are first-piece ranks):
 
 The RTRM rows beside them are the experiment 01 rows above. Mixed legs
 (for example 004 Chair) are printed full size by the runner and in
-[`../strengthening-experiments/README.md`](../strengthening-experiments/README.md).
+[`../experiments/02-logit-lens-every-token/`](../experiments/02-logit-lens-every-token/README.md#full-detail).
 
 Counts are a footnote; the rows are the evidence. n=1 per condition,
 exploratory.

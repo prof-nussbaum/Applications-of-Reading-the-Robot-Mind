@@ -17,7 +17,23 @@ The main result could be one lucky pair. So other codes and meanings were tried 
 | 003 as Parrot (scrambled) | At the pet shop, a talking par[rot] · 0.3338 |
 | 004 as Chair (real) | On the porch, an old rocking[ chair] · 0.2910 (layer 27) |
 
-Exact words and the Labrador leg: [strengthening check 3](../../strengthening-experiments/README.md#3-other-code-pairs-stages-56).
+Full detail: [below](#full-detail).
+## Full detail
+
+### 3. Other code pairs (stages 5–6)
+
+**Question.** Is 001-as-parrot one lucky pair?
+
+**What would have broken the claim.** Other secret codes and other meanings reading nothing that fits.
+
+| Secret code and meaning | Llama's exact words around it | Closest at the secret code | Where the topic sits |
+|---|---|---|---|
+| 003 as Parrot (scrambled) | "…while 003 perched on the windowsill, its vibrant plumage…" | At the pet shop, a talking par[rot] · 0.3338 | identity |
+| 004 as Chair (real) | "…the 004 stood beside it, its cushions slightly askew…" | On the porch, an old rocking[ chair] · 0.2910 (layer 27) | identity |
+
+**Mixed leg.** As Labrador, 004 reads dog-mention sentences. Dog is not a library topic, so those are the closest sentences there are.
+
+Records: [`PHASE_LLAMA_INT8_STAGE5_TABLES.txt`](../../records/llama-int8/PHASE_LLAMA_INT8_STAGE5_TABLES.txt), [`PHASE_LLAMA_INT8_STAGE6_TABLES.txt`](../../records/llama-int8/PHASE_LLAMA_INT8_STAGE6_TABLES.txt).
 
 ## Records
 
