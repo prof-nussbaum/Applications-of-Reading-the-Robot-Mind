@@ -141,7 +141,7 @@ is the front door. Under `ai-rtrm-experiments/`: `neuralese/`
 (START-HERE, experiments 01–10 + limits, runner, records, library,
 docs), `reversal-curse/`, `other-studies/`, `paper/`, `guide/`,
 `agent-collaboration/` (this folder). Check before/after moves:
-`python3 ai-rtrm-experiments/agent-collaboration/tools/check_repo.py <root>`.
+`python3 ai-rtrm-experiments/agent-collaboration/check_repo.py <root>`.
 Checkpoint release `rtrm-checkpoints-2026-11` holds the GPT-2
 fine-tunes. Kaggle notebook is pinned at commit 1e89e4e; do not
 switch it to main. Repo description/homepage/topics are set; the
