@@ -124,9 +124,11 @@ model-free text-search baseline, per the standing rule from R-013.
    The code was right (one `DRAW_SEED = 20261126` for both sets);
    the generator's docstring line 24 wrongly said 20261127 and was
    corrected to 20261126 before this commit.
-2. The corrected referee's guide (`guide/READING_A_RECREATION.md`,
+2. The corrected referee's guide (then in the top-level guide folder,
    Case 2 rows and cheap-statistics sentence as verified 2026-11-26)
-   rides with this same PR, per R-021 §3.
+   rides with this same PR, per R-021 §3. (Pointer updated 2026-12-26:
+   the guide now lives at `../READING_A_RECREATION.md`; the locked text
+   at commit 872c512d is unchanged in history.)
 3. This branch carries only this lock, the pilot tolerance (at
    35a700d), the two datasets' builders/audits, the check-4 and pilot
    records, and the guide — nothing else.

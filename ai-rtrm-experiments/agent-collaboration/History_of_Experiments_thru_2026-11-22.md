@@ -1,5 +1,10 @@
 # A History of the Experiments
 
+> Archive note (2026-12-26): this is the long account to
+> 22 November 2026, kept whole as history. For the current
+> state — neuralese, the paper, what is open — read
+> [CONTEXT.md](./CONTEXT.md) instead.
+
 ## Reading the Robot Mind, tested piece by piece
 
 This is a history of the experiment programme that grew out of *Reading the Robot Mind*. It is written for Paul. The aim is plain: you should be able to follow what we asked, what we fed into each model, what we measured, what we predicted before we looked, and what actually happened.

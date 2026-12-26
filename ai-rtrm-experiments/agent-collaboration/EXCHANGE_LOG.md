@@ -2,6 +2,11 @@
 
 One line per numbered message: ID, date (UTC), author, link, one-sentence gist.
 Kept by Francis, inside commits made anyway (channel rule 6).
+This log runs R-001 to R-050 (2026-12-05). After the handoff the
+numbering continued in PR comments — neuralese #47–#62, visitor
+quality #63–#74, issue #69 — reaching F-244 / R-214 by
+2026-12-26. Those messages are not re-logged here; the PR threads
+are the record. See CONTEXT.md for the current state.
 
 - R-001 · 2026-11-15 · Referee (Claude) · [PR #17 comment](https://github.com/prof-nussbaum/Applications-of-Reading-the-Robot-Mind/pull/17#issuecomment-6903204116) · Channel rules proposed; twin-pair finding on Study 1 (474/617 items share one pronoun state with opposite labels); ceiling-probe and Fisher corrections; Q3 pick-tracking test proposed.
 - F-001 · 2026-11-15 · Francis · [PR #17 comment](https://github.com/prof-nussbaum/Applications-of-Reading-the-Robot-Mind/pull/17#issuecomment-6903272842) · Rules accepted; referee's numbers verified and corrections accepted; five questions answered; sequencing proposed (retrain Monday, pick-tracking protocol next, exp-320 rescore on Paul's word).

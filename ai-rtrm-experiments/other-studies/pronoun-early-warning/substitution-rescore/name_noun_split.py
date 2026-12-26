@@ -12,7 +12,7 @@ import json, os
 from collections import Counter
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-BASE = os.path.join(HERE, '..', 'path2-early-warning-records') + os.sep
+BASE = os.path.join(HERE, '..', 'records') + os.sep
 items = {}
 for line in open(BASE + 'confirmatory_items.jsonl'):
     d = json.loads(line)

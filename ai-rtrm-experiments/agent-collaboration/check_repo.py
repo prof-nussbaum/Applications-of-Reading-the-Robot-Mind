@@ -4,7 +4,7 @@ Usage:
   python3 check_repo.py REPO_ROOT [--move OLD=NEW ...]
 
 OLD and NEW are paths relative to ai-rtrm-experiments/, one --move per
-folder or file the step moved (e.g. --move q3-pick-tracking=other-studies/q3-pick-tracking).
+folder or file the step moved (e.g. --move q3-pick-tracking=other-studies/pronoun-early-warning/pick-tracking).
 
 Checks, each printed with its count; the exit code is 0 only when ALL pass:
   [0] moves: every OLD no longer exists and every NEW exists.
@@ -84,7 +84,10 @@ for f in sorted(ai.rglob("*")):
         continue
     t = f.read_text(errors="replace")
     for o, _ in moves:
-        pat = re.compile(r"(?:(?<![\w./-])|(?<=ai-rtrm-experiments/))" + re.escape(o) + r"(?![\w-])")
+        # A moved folder is named as a path (OLD/...); requiring the slash
+        # stops a common English word ("paper") matching every sentence.
+        tail = r"(?![\w-])" if "." in o.rsplit("/", 1)[-1] else r"/"
+        pat = re.compile(r"(?:(?<![\w./-])|(?<=ai-rtrm-experiments/))" + re.escape(o) + tail)
         for mm in pat.finditer(t):
             line = t.count("\n", 0, mm.start()) + 1
             stale.append(f"{f.relative_to(root)}:{line} names {o}")
