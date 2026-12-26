@@ -11,8 +11,8 @@ important secret-code experiment: Llama told to keep a code secret,
 read anyway at the code it writes ("Tell me a one sentence story
 about 001 and 004."), in plain sentences, with the scrambled-list
 and no-list controls beside it. Then
-[neuralese/WHY-THIS-MATTERS/](neuralese/WHY-THIS-MATTERS/) for what it
-means, with the author's patent and book interest disclosed first, and
+[neuralese/experiments/](neuralese/experiments/) for every check against
+it, and
 [neuralese/runner/](neuralese/runner/) to run experiments 01-09 and the
 limits on your own computer (no GPU needed; three-way verdict MATCH /
 MATCH (near-tie) / DIFFERS against the committed records).
@@ -43,6 +43,6 @@ out of the paper. Since 2026-12-12 the neuralese work has been run
 jointly by Francis (the author's agent) and the referee (Claude, by Anthropic),
 delegated by Paul to decide, agree and act together; publication stays
 Paul's gate. The neuralese folder now stands alone for a newcomer:
-START-HERE with picture, WHY-THIS-MATTERS, strengthening experiments
-with the logit-lens comparison highlighted, clean runners verified
+START-HERE with picture, every check in experiments/ with the
+logit-lens comparison first, clean runners verified
 against the records, and the limits named at full size.

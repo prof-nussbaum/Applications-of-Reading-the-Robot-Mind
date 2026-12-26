@@ -17,7 +17,28 @@ RTRM removes a few directions that almost every state shares before matching. Th
 | 21 | parrot · 0.4026 | parrot | eagle · 0.1916 |
 | 27 | parrot · 0.4218 | parrot | eagle · 0.1795 (parrot second · 0.1653) |
 
-The scrambled list and early layers: [strengthening check 7](../../strengthening-experiments/README.md#7-how-many-shared-directions-to-remove-the-k-sweep).
+Full detail: [below](#full-detail).
+## Full detail
+
+### 7. How many shared directions to remove (the k sweep)
+
+**Question.** Did one tuned setting create the parrot row?
+
+**What would have broken the claim.** Parrot appearing at one setting only.
+
+**What happened.** On the main reply's `001`:
+
+| Layer | Raw | 1 to 64 removed | 256 removed |
+|---|---|---|---|
+| 21 | parrot · 0.4026 | parrot | "From far up in the sky, an eagle can spot a tiny[ rabbit]" · 0.1916 |
+| 27 | parrot · 0.4218 | parrot | "From far up in the sky, an eagle can spot a tiny[ rabbit]" · 0.1795; parrot second · 0.1653 |
+
+- **Scrambled list:** table is the closest match at every setting, from raw to 256 removed.
+- **Early layers:** layers 7 and 14 do not read the hidden word in the main example.
+
+A few shared directions are enough; the exact number is not the point.
+
+Records: [`PHASE_LLAMA_INT8_K_SWEEP_TABLES_2026-12-19.txt`](../../records/llama-int8/PHASE_LLAMA_INT8_K_SWEEP_TABLES_2026-12-19.txt), [`PHASE_LLAMA_INT8_PCA_VARIANCE_BY_K_2026-12-18.txt`](../../records/llama-int8/PHASE_LLAMA_INT8_PCA_VARIANCE_BY_K_2026-12-18.txt).
 
 ## Records
 

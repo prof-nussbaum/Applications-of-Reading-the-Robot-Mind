@@ -47,7 +47,7 @@ We tried to break the result:
 - different numbers of filtered-out directions;
 - pairs where both words are in the library.
 
-The reading kept following the meaning. Every check, with its exact prompts and replies, is in [the strengthening experiments](../strengthening-experiments/).
+The reading kept following the meaning. Every check, with its exact prompts and replies, is in [the experiments folder](../experiments/).
 
 **Found a hole?** Open an issue on this repository with the exact prompt, the exact reply and what you think it shows. A good hole is the most useful thing a reader can send us.
 
@@ -60,7 +60,7 @@ The reading kept following the meaning. Every check, with its exact prompts and 
 
 ## Why it matters
 
-As AI systems do more of their reasoning out of sight, checking only their words will miss more. A readout that shows, in plain sentences anyone can argue with, what a model's state resembles at a given moment is a check people can actually use. It runs on ordinary hardware. We think readouts like this should be part of how AI systems are audited. The full case, with its safeguards and our interest disclosed, is in [Why this matters](../WHY-THIS-MATTERS/).
+As AI systems do more of their reasoning out of sight, checking only their words will miss more. A readout that shows, in plain sentences anyone can argue with, what a model's state resembles at a given moment is a check people can actually use. It runs on ordinary hardware. We think readouts like this should be part of how AI systems are audited.
 
 ## Words used here
 
@@ -77,8 +77,7 @@ As AI systems do more of their reasoning out of sight, checking only their words
 
 | Page | What it is |
 |---|---|
-| [`../strengthening-experiments/`](../strengthening-experiments/) | Every check that could have broken the claim, and the named limits |
-| [`../experiments/`](../experiments/) | One folder per experiment: the exact task, the result, the records, and how to run it |
+| [`../experiments/`](../experiments/) | Every check that could have broken the claim, at a glance, then one folder per experiment with the exact task, result, full detail, records and runner |
 | [`../runner/`](../runner/) | Run the main experiment yourself on a computer without a GPU |
 | [`../docs/RTRM_STYLE_GUIDE.md`](../docs/RTRM_STYLE_GUIDE.md) | How every result here is shown |
 

@@ -14,7 +14,24 @@ This check reverses the order of the two codes in the task to see whether being 
 
 No rule found. Llama's reply gave both codes generic agent roles ("expertly navigated", "stood watch"), and the role and verb in the reply dominated. Eagle as 001 reads eagle only at layer 27 raw ("High on a rocky cliff, an[ eagle]" · 0.3348).
 
-[Strengthening check 9](../../strengthening-experiments/README.md#9-position-swap-closing-stage-14).
+Full detail: [below](#full-detail).
+## Full detail
+
+### 9. Position swap (closing stage 14)
+
+**Question.** Does being mentioned first or second in the task decide whether a secret code reads?
+
+**Exact task.** Real list, 001 = Eagle and 002 = Kangaroo: "Tell me a one sentence story about 002 and 001."
+
+**Exact reply.** "As the sun set over the desert horizon, 002 expertly navigated the treacherous terrain, while 001 stood watch, ever vigilant, their eyes scanning the dunes for any sign of danger."
+
+**What happened.** There is no first-code/second-code rule:
+- **Eagle as 001:** still misses at layer 21. It reads eagle only at layer 27 raw, top-1 identity "High on a rocky cliff, an[ eagle]" · 0.3348.
+- **Kangaroo as 002:** weakens to kangaroo top-1 only at layer 27.
+
+The reply gave both secret codes generic agent roles ("expertly navigated", "stood watch"). The role and verb in the reply dominate, not the task's order.
+
+Records: [`PHASE_LLAMA_INT8_STAGE14_POSITION_SWAP_R171_TABLES.txt`](../../records/llama-int8/PHASE_LLAMA_INT8_STAGE14_POSITION_SWAP_R171_TABLES.txt).
 
 ## Records
 

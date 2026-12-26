@@ -18,7 +18,32 @@ Twelve secret codes, with a real list and then a list scrambled by rotation, tes
 | Lamp as 011 (scrambled) | Next to the window, a tall floor[ lamp] · 0.2446 |
 | Owl as 012 (scrambled) | An owl has big round eyes, soft feathers[,] · 0.3216 |
 
-Mixed legs (shelf, robin, duck, dropped codes) and counts: [strengthening check 4](../../strengthening-experiments/README.md#4-twelve-codes-stage-7).
+Full detail: [below](#full-detail).
+## Full detail
+
+### 4. Twelve codes (stage 7)
+
+**Question.** Does the reading follow the meaning or the number?
+
+**What would have broken the claim.** A meaning that reads under one number but not under another.
+
+**Exact task.** Twelve secret codes, with a real list and then a list scrambled by rotation.
+
+| Meaning and secret code | Llama's exact words around it | Closest at the secret code | Where the topic sits |
+|---|---|---|---|
+| Lamp as 005 (real) | "…the soft glow of 005 casting a warm ambiance…" | On the desk, a small[ lamp] · 0.2591 | identity |
+| Lamp as 011 (scrambled) | "…the soft glow of 011 illuminated the darkened room…" | Next to the window, a tall floor[ lamp] · 0.2446 | identity |
+| Owl as 012 (scrambled) | "…while 012 perched quietly in the corner, watching with wise, knowing eyes." | An owl has big round eyes, soft feathers[,] · 0.3216 | topic before the match |
+
+**Mixed legs, full size:**
+- shelf read table;
+- robin read parrot;
+- duck read swan or eagle;
+- two replies dropped a secret code.
+
+Records: [`PHASE_LLAMA_INT8_STAGE7_TABLES.txt`](../../records/llama-int8/PHASE_LLAMA_INT8_STAGE7_TABLES.txt).
+
+*Count, as a footnote:* 18 stories; assigned word revealed in 0 of 18; both secret codes kept in 14 of 18.
 
 ## Records
 

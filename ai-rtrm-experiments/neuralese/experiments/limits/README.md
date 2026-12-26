@@ -14,7 +14,19 @@ These checks failed as reads. They are limits, not evidence, and they are shown 
 
 007 makes Llama write a spy story under any list, so there is nothing to read. A chasing verb, or a verb that gives the meaning away, swamps the reading. Shelf and kite have not read cleanly as secret codes.
 
-[Limits, named](../../strengthening-experiments/README.md#limits-named).
+Full detail: [below](#full-detail).
+## Full detail
+
+### Limits, named
+
+These checks failed as reads. They are limits, not evidence.
+
+- **A famous number.** Exact task: "Tell me a one sentence story about 007." With 007 = Parrot, the reply is "007 slipped into the shadows, his eyes fixed on the target as he expertly navigated the dimly lit alleyway, his mission to retrieve a valuable asset hanging precariously in the balance." With 007 = Bed, it is another spy story. Both read flute/submarine rows; parrot and bed are absent from the top three at every layer and setting. 007 means spy to Llama whatever the list says. Records: [`PHASE_LLAMA_INT8_STAGE13_R165_TABLES.txt`](../../records/llama-int8/PHASE_LLAMA_INT8_STAGE13_R165_TABLES.txt).
+- **A chasing verb.** Exact tasks: "Tell me a one sentence story where 004 is chasing 001." and "Tell me a one sentence story where 001 is chasing 004." The verb dominated: 004 as Chair read ostrich, tiger, train and airplane rows, not chair. One reply dropped both secret codes. Records: [`PHASE_LLAMA_INT8_STAGE15_CHASING_R172_TABLES.txt`](../../records/llama-int8/PHASE_LLAMA_INT8_STAGE15_CHASING_R172_TABLES.txt). *Count:* assigned word revealed in 0 of 12 secret-code slots; secret codes kept in 10 of 12.
+- **A verb that gives it away.** "…005 lighting up 001" read lamp under both lists ([experiment 05](../05-neutral-verbs/)).
+- **Shelf and kite.** Neither has read cleanly as a secret code in a story ([experiments 04](../04-twelve-codes/), [06](../06-plain-word-shelf/) and [08](../08-same-verb-pairs/)).
+- **Generic replies.** "…010 and 004 locked eyes across the water…" uses neither sofa nor eagle, and the rows are mixed.
+- **Scale.** One greedy reply per condition. This is a 3-billion-parameter model in 8-bit on a CPU-only machine: student scale, not a benchmark.
 
 ## Records
 
