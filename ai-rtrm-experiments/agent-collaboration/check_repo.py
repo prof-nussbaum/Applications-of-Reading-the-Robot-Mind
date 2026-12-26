@@ -4,7 +4,7 @@ Usage:
   python3 check_repo.py REPO_ROOT [--move OLD=NEW ...]
 
 OLD and NEW are paths relative to ai-rtrm-experiments/, one --move per
-folder or file the step moved (e.g. --move q3-pick-tracking=other-studies/q3-pick-tracking).
+folder or file the step moved (e.g. --move q3-pick-tracking=other-studies/pronoun-early-warning/pick-tracking).
 
 Checks, each printed with its count; the exit code is 0 only when ALL pass:
   [0] moves: every OLD no longer exists and every NEW exists.

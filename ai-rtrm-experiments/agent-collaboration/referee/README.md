@@ -3,7 +3,7 @@
 The referee exchange lives in the pull-request comments (see
 `../EXCHANGE_LOG.md`). The work the exchange produced now lives
 with its studies:
-- agreement test: `../../other-studies/referee/agreement/`
+- agreement test: `../../other-studies/agreement-nested-sentences/`
 - reversal-curse run (no decoys, finished 2026-12-04):
   `../../reversal-curse/referee/reversal-berglund/`
 - output-matching baseline for step 4:

@@ -17,5 +17,5 @@ substitution pick only 60% of the time, and with the model's
 question-format pick less often than chance (46.7%) — while the
 substitution pick itself is right 80% of the time. Even where a
 reliable pick exists, the lean does not track it. (The Q3 test,
-`../q3-pick-tracking/`, asks the same question at the answer position
+`../pick-tracking/`, asks the same question at the answer position
 on the full confirmatory bed, pair-level; it fails there too.)
