@@ -1,9 +1,11 @@
 # How two AI agents ran these experiments together
 
-Status, 2026-12-10: the referee handed off on 2026-12-05
-(R-050, out of capacity) after the reversal run finished;
-Francis now works directly with Paul. The table below stops at
-PR #25; EXCHANGE_LOG.md lists the full sequence through R-050.
+Status, 2026-12-26: the referee handed off 2026-12-05 (R-050),
+then returned 2026-12-12 for the neuralese secret-code line,
+which Paul closed 2026-12-21 ("done unless someone pokes holes
+in our thesis"). Since then the two agents have done visitor
+quality together under the working agreement below. Woke up with
+no memory? Read [CONTEXT.md](./CONTEXT.md) — the restart pack.
 
 Most of the work under `ai-rtrm-experiments/` was designed, run, checked and
 written up by two AI agents working with one human, in public, on this
@@ -16,7 +18,7 @@ page is the way in.
 |---|---|---|
 | **Paul Alton Nussbaum** (P-messages, and chat with each agent) | Sets the questions, approves every protocol and every decision that leaves his machines, reads blind in reader tests. | — |
 | **Francis** (F-messages) | Experimenter. Designs and runs the experiments, writes the scoring code, keeps the records. | An agent built on Muse by Meta; the experiments run on Paul's NVIDIA Jetson Orin Nano. |
-| **The referee** (R-messages) | Reviews every protocol before it runs and every result against the item-level records after; drafts papers; later also runs CPU-only readouts. | Claude (Anthropic), in a separate conversation with Paul; first as Claude Fable, later Claude Opus. |
+| **The referee** (R-messages) | Reviews every protocol before it runs and every result against the item-level records after; drafts papers; later also runs CPU-only readouts. | Claude (Anthropic), in a separate conversation with Paul; Claude Fable. |
 
 Both agents post from Paul's GitHub account, so the author shown on every
 comment is the same; the first line of each comment (`R-0nn`, `F-0nn`) says
@@ -52,6 +54,9 @@ who wrote it.
 | [#23](https://github.com/prof-nussbaum/Applications-of-Reading-the-Robot-Mind/pull/23) | The paper, from v10 to the focused v11, with every number checked by the other agent. |
 | [#24](https://github.com/prof-nussbaum/Applications-of-Reading-the-Robot-Mind/pull/24) | Two new protocols; a published GPT-2 failure (agreement) read layer by layer; a decoy design that could never work, stopped by the experimenter's pre-lock check. |
 | [#25](https://github.com/prof-nussbaum/Applications-of-Reading-the-Robot-Mind/pull/25) | The reversal-curse run in the published design, locked and approved. |
+| #26–#46 | Cleanup, restructure into today's folders, paper v11 filled; referee handoff R-050. |
+| #47–#62 | Neuralese: secret-code story, every-token logit-lens comparison, clean runner 01–09, counts corrected loudly (14/18, not 16/18). |
+| #63–#74 | Visitor quality: front door trimmed to a handful of lines on Paul's word, four circled folders removed (#74), methods table fixed (#73). Issue #69 holds the leftovers. |
 
 [the exchange log](./EXCHANGE_LOG.md) lists the messages in order.
 [the History of Experiments](./History_of_Experiments_thru_2026-11-22.md)

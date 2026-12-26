@@ -11,4 +11,5 @@ with its studies:
 - `archive/early-exchange/` — R-001 to R-007, kept here as the
   historical record. Messages R-008 onward live in the comments
   and the EXCHANGE_LOG. The referee handed off 2026-12-05
-  (R-050); Francis now works directly with Paul.
+  (R-050) and returned 2026-12-12 for the neuralese line;
+  current state is in ../CONTEXT.md.
