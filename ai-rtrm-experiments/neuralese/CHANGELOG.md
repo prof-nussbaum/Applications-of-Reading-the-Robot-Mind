@@ -2,6 +2,14 @@
 
 Dated entries for reorganizations and corrections, newest first.
 
+## 2026-12-26: tightened for newcomers
+
+- README index now lists `runner/` and `draft/` and marks `earlier-models/` as a large archive newcomers can skip.
+- `tools/` held one file, `check_links.py`; it now sits in this folder and `tools/` is gone.
+- `records/` gained a pointer README explaining the single `llama-int8/` set.
+- The experiments index now says its check order is not the folder numbering.
+- `earlier-models/` states its size plainly: 449 files, about 162 MB, in the closed GPT-2/Qwen trials.
+
 ## 2026-12-26: four folders removed, nothing lost
 
 At Paul's request, `WHY-THIS-MATTERS/`, `experiment-401/`, `secret-code/` and `strengthening-experiments/` were removed. Every check's full text now lives in its own folder in [`experiments/`](experiments/), and the at-a-glance table, how to read the rows, and what survives open [`experiments/README.md`](experiments/README.md). START-HERE keeps "Why it matters" and "What it does not show". The removed pages remain in the Git history.
