@@ -139,7 +139,8 @@ exp-300 frozen, exp-301/302 sealed — never edit, increment only.
 Top README (handful of lines + Latest news) → neuralese START-HERE
 is the front door. Under `ai-rtrm-experiments/`: `neuralese/`
 (START-HERE, experiments 01–10 + limits, runner, records, library,
-docs), `reversal-curse/`, `other-studies/`, `paper/`, `guide/`,
+docs), `reversal-curse/` (incl. READING_A_RECREATION.md, that study's
+expert guide), `other-studies/`, `paper/`,
 `agent-collaboration/` (this folder). Check before/after moves:
 `python3 ai-rtrm-experiments/agent-collaboration/check_repo.py <root>`.
 Checkpoint release `rtrm-checkpoints-2026-11` holds the GPT-2

@@ -1,8 +1,15 @@
-# Reading a recreation: a guide for the domain expert
+# Reading a recreation in the reversal-curse study: a guide for the domain expert
 
-*Rewritten 2026-12-04 to the reversal-curse study only, to match paper v11.
-The earlier version, with a robot case and a pronoun case (both now outside
-the paper), is in this file's history.*
+*Scope, stated plainly: this guide covers the reversal-curse study only —
+GPT-2 small, invented facts, paper v11. It does not cover the neuralese
+secret-code work, the vision studies, or Light-WAM; those have their own
+reader pages (start at `../neuralese/START-HERE/` and `../other-studies/`).
+The three rules below are a good habit for any recreation, but every case,
+number and record here is from this one study. Rewritten 2026-12-04 to match
+paper v11; moved here from a top-level `guide/` folder 2026-12-26 because
+that location implied it covered every experiment. The earlier version, with
+a robot case and a pronoun case (both now outside the paper), is in this
+file's history.*
 
 ## What you are looking at
 
@@ -116,7 +123,7 @@ and it tied them in every pair. Only the inside view separates them.
 
 ## Where this comes from
 
-Records: `reversal-curse/e1b/variantT_seed0.json` and the confirmation and
-older-models runs beside it. Paper: `paper/v11/`. Reader deck:
-`reversal-curse/START-HERE/`. The method, and how to build such a system, is in
+Records: `e1b/variantT_seed0.json` and the confirmation and
+older-models runs beside it. Paper: `../paper/v11/`. Reader deck:
+`START-HERE/`. The method, and how to build such a system, is in
 the book *Applications of Reading the Robot Mind®*; see the repository README for licence terms.
