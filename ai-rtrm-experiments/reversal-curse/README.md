@@ -6,6 +6,10 @@ reader-facing material on that study.
 
 **New here? Open [`START-HERE/`](START-HERE/).**
 
+The paper draft for this experiment — latest version in the
+repository v11, superseded versions in its archive — is in
+[`draft/`](draft/).
+
 Other modalities (for example the robot world-model work) will get folders of
 their own beside this one.
 

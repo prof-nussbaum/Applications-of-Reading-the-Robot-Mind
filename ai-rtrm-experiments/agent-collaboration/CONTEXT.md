@@ -79,7 +79,7 @@ their critical content lives in START-HERE and
 `../neuralese/experiments/`. Top README is a handful of lines plus
 Latest news — Paul's rule, do not re-expand it.
 **3. Reversal curse — the paper.** [`../reversal-curse/`](../reversal-curse/),
-paper v11 reversal-only (7 pages) in `../paper/`. Locked run
+paper v11 reversal-only (7 pages) in `../reversal-curse/draft/`. Locked run
 (READY R-039, lock 4b7e2c3d): R1 PASS 0.7167, R2 PASS (margin over
 BM25 0.7167), R3 PASS 0.6667 vs 0.05, R4 PASS 0.0, **R5 FAIL 0.65
 vs bar 0.70**. Paul is writing v12 himself since 2026-12-08; hold
@@ -140,7 +140,7 @@ Top README (handful of lines + Latest news) → neuralese START-HERE
 is the front door. Under `ai-rtrm-experiments/`: `neuralese/`
 (START-HERE, experiments 01–10 + limits, runner, records, library,
 docs), `reversal-curse/` (incl. READING_A_RECREATION.md, that study's
-expert guide), `other-studies/`, `paper/`,
+expert guide), `other-studies/`,
 `agent-collaboration/` (this folder). Check before/after moves:
 `python3 ai-rtrm-experiments/agent-collaboration/check_repo.py <root>`.
 Checkpoint release `rtrm-checkpoints-2026-11` holds the GPT-2

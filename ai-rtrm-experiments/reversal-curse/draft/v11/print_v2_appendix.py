@@ -8,7 +8,7 @@ Sources (nothing retyped):
 - reversal-curse/referee/reversal-berglund/records/behavior_reversal.json
   (120 probes x 3 seeds: prompt, expected answer, model behaviour)
 
-Outputs (beside this script, in paper/v11/):
+Outputs (beside this script, in reversal-curse/draft/v11/):
 - appendix_training_sentences.txt
 - appendix_test_prompts.txt
 

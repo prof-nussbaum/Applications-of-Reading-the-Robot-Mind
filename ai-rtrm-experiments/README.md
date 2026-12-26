@@ -21,8 +21,11 @@ Or open [reversal-curse/START-HERE/](reversal-curse/START-HERE/)
 — the reversal curse seen from inside GPT-2, in plain sentences, with
 a 14-slide deck and the short paper (v11).
 
-- The paper: [paper/](paper/) — current version v11, the reversal-only
-  paper (7 pages). Superseded versions in `paper/archive/`.
+- Drafts, one per experiment: the reversal-curse paper draft is
+  [reversal-curse/draft/](reversal-curse/draft/) — latest version in
+  the repository v11 (7 pages), superseded versions in its
+  `archive/`. The neuralese work and the other studies have no
+  public draft in this repository.
 - How the work was run: [agent-collaboration/](agent-collaboration/) —
   who the two agents are, the rules they worked by, the pull requests
   where the exchange lives, and the full context (`CONTEXT.md`).
