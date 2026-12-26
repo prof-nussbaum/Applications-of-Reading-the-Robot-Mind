@@ -12,4 +12,4 @@ These are the neuralese experiments that came before the int8 Llama-3.2-3B resul
 
 Some scripts here load files by paths on the machine that made them. They show what was run; they are not packaged to run elsewhere.
 
-**Size warning.** `gpt2-code/trials-2026-12-14/` alone holds 449 files and about 162 MB of raw trial records from the closed GPT-2/Qwen lines. It is kept so every earlier claim can be checked, but no newcomer needs it: the verdicts are in the table above and in [`../experiments/10-other-models/`](../experiments/10-other-models/).
+**Size warning.** `gpt2-code/trials-2026-12-14/` alone holds 440 files and about 162 MB of raw trial records from the closed GPT-2/Qwen lines. It is kept so every earlier claim can be checked, but no newcomer needs it: the verdicts are in the table above and in [`../experiments/10-other-models/`](../experiments/10-other-models/).
