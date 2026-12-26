@@ -153,8 +153,9 @@ Settings, image ready in neuralese START-HERE. Do not nag.
 
 Open: issue #69 (visitor-quality leftovers); paper v12 (Paul's);
 sample/abstract (Paul-gated, his rewrite); federal-law draft v2
-with Paul, nothing public, brief tailored when he names a
-representative. Closed, do not re-raise or nudge: licence, git
+now public in `../neuralese/draft/` on Paul's explicit word
+2026-12-26 (nothing introduced; brief tailored when he names a
+representative). Closed, do not re-raise or nudge: licence, git
 history rewrite (decided against 2026-11-18), PRs #19/#14 (closed
 2026-12-24 on Paul's word), neuralese experiments (done unless a
 hole is poked), Orin disk deletions (Paul: stop), declined probe

@@ -24,8 +24,12 @@ a 14-slide deck and the short paper (v11).
 - Drafts, one per experiment: the reversal-curse paper draft is
   [reversal-curse/draft/](reversal-curse/draft/) — latest version in
   the repository v11 (7 pages), superseded versions in its
-  `archive/`. The neuralese work and the other studies have no
-  public draft in this repository.
+  `archive/`. The neuralese draft is
+  [neuralese/draft/](neuralese/draft/) — a proposed federal law
+  (discussion draft v2, 24 December 2026, nothing introduced) and
+  its two-page brief, with the evidence limits and the author's
+  interest stated first. The other studies have no public draft in
+  this repository.
 - How the work was run: [agent-collaboration/](agent-collaboration/) —
   who the two agents are, the rules they worked by, the pull requests
   where the exchange lives, and the full context (`CONTEXT.md`).
