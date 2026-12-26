@@ -2,22 +2,26 @@
 
 Dated entries for reorganizations and corrections, newest first.
 
+## 2026-12-26: four folders removed, nothing lost
+
+At Paul's request, `WHY-THIS-MATTERS/`, `experiment-401/`, `secret-code/` and `strengthening-experiments/` were removed. Every check's full text now lives in its own folder in [`experiments/`](experiments/), and the at-a-glance table, how to read the rows, and what survives open [`experiments/README.md`](experiments/README.md). START-HERE keeps "Why it matters" and "What it does not show". The removed pages remain in the Git history.
+
 ## 2026-12-24: found a hole? and a share image
 
 - **"Found a hole?"** START-HERE and the strengthening page now say how to report one: an issue with the exact prompt and reply.
 - **Share image.** [`START-HERE/social-preview-1280x640.png`](START-HERE/social-preview-1280x640.png), written for a first-time visitor: the secret codes, the exact task and reply, and the true / swapped / no-list readout, sized for the repository's social preview.
 ## 2026-12-24: Why this matters
 
-- **New page** [`WHY-THIS-MATTERS/`](WHY-THIS-MATTERS/): our interest disclosed first, then what we showed, an AI agent's view (Francis), how oversight should adapt, safeguards any readout requirement needs, and what we have not shown. Linked from the README and START-HERE.
+- **New page** `WHY-THIS-MATTERS/`: our interest disclosed first, then what we showed, an AI agent's view (Francis), how oversight should adapt, safeguards any readout requirement needs, and what we have not shown. Linked from the README and START-HERE.
 
 ## 2026-12-24: START-HERE rewritten for new readers
 
-- **START-HERE** now opens with the finding in one minute, shows the main experiment with its picture (the top of the stage-picture v3 from [`records/llama-int8/`](records/llama-int8/)), answers "isn't that just the next word?" with the logit lens in one paragraph, lists what the result does not show, and ends with a short glossary and the book. The detailed checks it used to repeat live in [`strengthening-experiments/`](strengthening-experiments/) and [`experiments/`](experiments/).
+- **START-HERE** now opens with the finding in one minute, shows the main experiment with its picture (the top of the stage-picture v3 from [`records/llama-int8/`](records/llama-int8/)), answers "isn't that just the next word?" with the logit lens in one paragraph, lists what the result does not show, and ends with a short glossary and the book. The detailed checks it used to repeat live in `strengthening-experiments/` and [`experiments/`](experiments/).
 - **README** now puts why it matters and the problem before the tables, and says plainly what part of Paul's thesis was tested.
 
 ## 2026-12-24: tidy-up for new readers
 
-- **Drafts removed.** The working drafts folder (write-up, launch copy, sample chapter, SME pages and read-throughs, plain summary, next steps) was removed from the public tree. Its reader-facing content already lives in [`START-HERE/`](START-HERE/), [`strengthening-experiments/`](strengthening-experiments/) and [`experiments/`](experiments/). Every file remains in the Git history.
+- **Drafts removed.** The working drafts folder (write-up, launch copy, sample chapter, SME pages and read-throughs, plain summary, next steps) was removed from the public tree. Its reader-facing content already lives in [`START-HERE/`](START-HERE/), `strengthening-experiments/` and [`experiments/`](experiments/). Every file remains in the Git history.
 - **Library page.** [`library/`](library/) now has a README saying what the library is, how it was written and checked, and how it is used.
 - **Protocol marked historical.** [`docs/PROTOCOL.md`](docs/PROTOCOL.md) now opens with a note that it is the original design, not what ran.
 - **Stale paths fixed.** START-HERE and the strengthening page no longer show `experiment-401/` paths.
@@ -56,4 +60,4 @@ The neuralese README no longer presents the planned E2/E2b/E3 ladder as future w
 
 ## 2026-12-21 to 2026-12-22: reader pages
 
-[`START-HERE/`](START-HERE/) and [`strengthening-experiments/`](strengthening-experiments/) were added. Quotes and numbers were checked against the records.
+[`START-HERE/`](START-HERE/) and `strengthening-experiments/` were added. Quotes and numbers were checked against the records.
