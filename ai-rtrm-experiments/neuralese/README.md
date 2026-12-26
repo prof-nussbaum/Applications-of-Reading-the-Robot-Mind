@@ -52,10 +52,12 @@ No further neuralese experiments are planned unless a reader finds a hole in thi
 |---|---|---|
 | [`START-HERE/`](START-HERE/) | The most important experiment, then the logit-lens check, in plain words | Everyone; read this first |
 | [`experiments/`](experiments/) | One folder per experiment: overview, exact prompts and replies, record files, how to run it | Readers who want the evidence or to run it |
+| [`runner/`](runner/) | Clean runners for experiments 01-09 and the limits, checked against the records | Anyone running it on their own computer |
 | [`records/llama-int8/`](records/llama-int8/) | The original int8 Llama scripts, records and tables, unedited | Anyone checking a number |
 | [`library/`](library/) | The frozen library: 1,080 plain sentences on 108 topics | Anyone rebuilding the readout |
 | [`docs/`](docs/) | Protocol, related work with checked citations, the RTRM style guide | Researchers |
-| [`earlier-models/`](earlier-models/) | Closed lines: GPT-2, GPT-2 XL, Qwen2.5, Qwen3, pilot, smoke | History |
+| [`draft/`](draft/) | Proposed federal law draft v2 and brief, published 2026-12-26 | Readers of the policy draft |
+| [`earlier-models/`](earlier-models/) | Closed lines: GPT-2, GPT-2 XL, Qwen2.5, Qwen3, pilot, smoke. Large archive; newcomers can skip it | History |
 | [`CHANGELOG.md`](CHANGELOG.md) | What moved or was corrected, and when | Returning readers |
 
 ## What was planned, and what ran

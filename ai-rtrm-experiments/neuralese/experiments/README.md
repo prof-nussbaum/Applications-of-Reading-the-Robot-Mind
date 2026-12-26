@@ -10,7 +10,7 @@ No new experiments were run for this page. Everything here comes from the record
 
 ## At a glance
 
-| # | Check | Question it answers | What happened |
+| Check order | Check (folder numbers differ: 01 is the story, 02 the lens) | Question it answers | What happened |
 |---|---|---|---|
 | [1](./02-logit-lens-every-token/) | **Logit lens beside RTRM, every token** | Would the readout developers already trust show it? | At the secret code, the lens names the next verb; RTRM names the hidden word. The lens does see meaning at some tokens (chair). |
 | [2](./01-secret-code-story/) | Scrambled list and no list | Is it the list's order, or the number itself? | The reading moves with the meaning; with no list it reads neither |

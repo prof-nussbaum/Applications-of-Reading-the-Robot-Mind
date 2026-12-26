@@ -2,7 +2,7 @@
 """Check that every relative link in the repository's Markdown files points to a file or folder that exists.
 
 Usage (from anywhere inside the repository):
-    python3 ai-rtrm-experiments/neuralese/tools/check_links.py [path ...]
+    python3 ai-rtrm-experiments/neuralese/check_links.py [path ...]
 
 With no path, every tracked .md file under ai-rtrm-experiments/ is checked.
 Exit status 0 when nothing is broken, 1 otherwise.
