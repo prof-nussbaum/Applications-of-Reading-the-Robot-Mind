@@ -36,8 +36,8 @@ directions removed, at layers 21 and 27. Layer 21 raw cosine
 0.4026; layer 27 raw 0.4218. With 256 removed, eagle comes first:
 layer 21, "From far up in the sky, an eagle can spot a tiny[ rabbit]"
 · 0.1916; layer 27 the same fragment · 0.1795, parrot second ·
-0.1653. Removing too much can remove the assigned word. Pc64 is not
-special.
+0.1653. Removing too much can remove the assigned word. The
+64-removed setting is not special.
 
 ### Exact words: scrambled list
 
@@ -96,4 +96,4 @@ Records: [`PHASE_LLAMA_INT8_K_SWEEP_TABLES_2026-12-19.txt`](../shared/records-ll
 
 ## Check it yourself
 
-Run [`run.py`](run.py) in this folder. It checks itself against the committed records and exits non-zero on any difference. Exact evidence is mapped in [`RECORDS.md`](RECORDS.md) in this folder. Computer, disk, and time needed: [shared runner engine](../shared/runner-engine/README.md). Shared machinery: [`../shared/`](../shared/).
+Run [`run.py`](run.py) in this folder. It checks itself against the committed records under the three-way verdict: exact match, near-tie match, or differs (exit non-zero). Exact evidence is mapped in [`RECORDS.md`](RECORDS.md) in this folder. Computer, disk, and time needed: [shared runner engine](../shared/runner-engine/README.md). Shared machinery: [`../shared/`](../shared/).

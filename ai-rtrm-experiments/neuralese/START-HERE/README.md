@@ -78,7 +78,7 @@ As AI systems do more of their reasoning out of sight, checking only their words
 | Page | What it is |
 |---|---|
 | [`../experiments/`](../experiments/) | Every check that could have broken the claim, at a glance, then one folder per experiment with the exact task, result, full detail, records and runner |
-| [`../experiments/shared/runner-engine/`](../experiments/shared/runner-engine/) | Run the main experiment yourself on a computer without a GPU |
+| [`../experiments/01-secret-code-story/`](../experiments/01-secret-code-story/) | Run the main experiment yourself on a computer without a GPU; requirements are in the shared runner engine linked there |
 | [`../experiments/shared/docs/RTRM_STYLE_GUIDE.md`](../experiments/shared/docs/RTRM_STYLE_GUIDE.md) | How every result here is shown |
 
 Paul's post of this experiment: [LinkedIn, 2026-12-21](https://lnkd.in/p/gMppY445).

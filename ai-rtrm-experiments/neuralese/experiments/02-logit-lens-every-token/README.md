@@ -77,4 +77,4 @@ One greedy reply per list.
 
 ## Check it yourself
 
-Run [`run.py`](run.py) in this folder. It checks itself against the committed records and exits non-zero on any difference. Exact evidence is mapped in [`RECORDS.md`](RECORDS.md) in this folder. Computer, disk, and time needed: [shared runner engine](../shared/runner-engine/README.md). Shared machinery: [`../shared/`](../shared/).
+Run [`run.py`](run.py) in this folder. It checks itself against the committed records under the three-way verdict: exact match, near-tie match, or differs (exit non-zero). Exact evidence is mapped in [`RECORDS.md`](RECORDS.md) in this folder. Computer, disk, and time needed: [shared runner engine](../shared/runner-engine/README.md). Shared machinery: [`../shared/`](../shared/).
