@@ -1,4 +1,4 @@
-# Two-page brief for a Member of Congress — DRAFT v2, not for public release
+# Two-page brief for a Member of Congress — DRAFT v2, published for discussion
 
 ## The model kept the secret. Its internal state didn't.
 ### Auditable internal-state readouts — with the limits stated first
