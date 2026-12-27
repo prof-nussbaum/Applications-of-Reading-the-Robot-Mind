@@ -1,4 +1,4 @@
-# DRAFT v2 — NOT FOR PUBLIC RELEASE
+# DRAFT v2 — published for discussion
 
 ## Auditable Artificial Intelligence Act
 ### A bill to require validated, auditable internal-state readouts for covered artificial intelligence systems, and for other purposes
