@@ -16,7 +16,7 @@ cd "YOLO (patch method)"
 python RTRM_for_YOLO_Patch.py
 ```
 
-Needs: Python 3.9+, PyTorch, matplotlib, Pillow, opencv-python (`cv2`). The book examples were tested on a
+Needs: Python 3.9+, PyTorch, matplotlib, Pillow, opencv-python (`cv2`), and ultralytics (it loads `yolov5s.pt`, downloaded on first run). The book examples were tested on a
 consumer gaming laptop (NVIDIA GeForce RTX 4070 Laptop GPU, 8 GB VRAM);
 a CUDA GPU is expected.
 

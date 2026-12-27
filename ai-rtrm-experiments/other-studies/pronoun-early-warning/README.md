@@ -1,8 +1,8 @@
 # Pronoun early warning: one study, five parts
 
 November 2026, GPT-2 small. The question: when the model is about to
-misread a pronoun \u2014 pick the wrong one of two candidate nouns for
-"he", "she" or "it" \u2014 can an RTRM check at the pronoun warn us
+misread a pronoun — pick the wrong one of two candidate nouns for
+"he", "she" or "it" — can an RTRM check at the pronoun warn us
 beforehand, beyond what the model's own confidence already says?
 
 **Verdict: not a win.** The check caught 76.1% of the errors the
@@ -12,7 +12,7 @@ can light up on the right thing and still be useless as an alarm.
 That verdict stands as locked; nothing below re-opens or softens it.
 
 This folder gathers what used to be five separate top-level folders
-(the old "path2-\u2026" names and "q3-pick-tracking"). It is one study
+(the old "path2-…" names and "q3-pick-tracking"). It is one study
 and its follow-ups, in the order a newcomer should read them:
 
 | Part | What it settles |

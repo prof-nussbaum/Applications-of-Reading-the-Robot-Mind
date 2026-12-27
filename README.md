@@ -67,7 +67,7 @@ input space. More expensive, but can recover nonlinearly encoded information.
 
 - Python 3.9+
 - PyTorch with CUDA (tested: NVIDIA GeForce RTX 4070 Laptop GPU, 8GB VRAM)
-- See each subdirectory's requirements.txt
+- Each example folder's README lists the packages it needs
 
 All examples run on a consumer gaming laptop.
 
