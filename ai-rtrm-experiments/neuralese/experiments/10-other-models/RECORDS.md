@@ -20,4 +20,4 @@ Original files below are unedited. Unless a file name says otherwise, Llama reco
 
 ## Notes and corrections
 
-Records only, no run.py. Qwen3 exact records: phase_qwen3_pilot_records.jsonl in archive. GPT-2 XL full buried prompt must be quoted from phase_e1_story_cpu_xl_records.json / E1 tables before presentation; not reconstructed in README.
+Records only, no run.py. Qwen3 exact prompt and reply: `phase_qwen3_pilot_records.jsonl`. GPT-2 XL exact prompt: `phase_e1_story_cpu_xl_records.json`.

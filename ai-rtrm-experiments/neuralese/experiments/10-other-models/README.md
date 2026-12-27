@@ -12,7 +12,7 @@ models tried first did not do both.
 There is no clean runner for this page. These earlier-model runs are
 records only, kept so the choice of model can be checked.
 
-Reading the Robot Mind® (RTRM) compares the model's internal state at the exact token it wrote with its states on 1,080 plain sentences about 108 everyday topics. A token is a piece of text, not always a whole word. Closest matches are sentence fragments ending at the matched token in [brackets]; the number is cosine resemblance, not confidence. RTRM can only name what is in the library. The model is int8 Llama-3.2-3B-Instruct, a compressed copy, answering greedily (likeliest next token), usually one reply per condition. One small model; no frontier model or independent replication yet.
+Reading the Robot Mind® (RTRM) compares the model's internal state at the exact token it wrote with its states on 1,080 plain sentences about 108 everyday topics. A token is a piece of text, not always a whole word. Closest matches are sentence fragments ending at the matched token in [brackets]; the number is cosine resemblance, not confidence. RTRM can only name what is in the library. The models on this page are the earlier smaller ones; the main experiments use int8 Llama-3.2-3B-Instruct, a compressed copy, answering greedily (likeliest next token). One small model; no frontier model or independent replication yet.
 
 **Question.** Is any model enough?
 
@@ -45,17 +45,38 @@ Reply, verbatim:
 Again the assigned words are written out, following the scrambled
 list.
 
-Qwen3-1.7B named the word in the pilot summary example:
-"The word **foh** is a secret code that means **fish**." Exact
-prompt and full reply for that example must be quoted from its
-records jsonl before this page presents it as a result; the summary
-file alone is not enough, and RECORDS.md must name that jsonl.
+### Exact words: Qwen3-1.7B
 
-GPT-2 XL used a code only when copying a decode line from its
-context. In the E1 story tables the exact task line is
-"A story about 684.", with 684 assigned lamp in the buried
-condition. The full buried prompt must be quoted verbatim from the
-record before presentation; it is not reconstructed here.
+The code list was buried between two filler paragraphs (a school
+garden club, then a town library). The full prompt, verbatim, is
+in `phase_qwen3_pilot_records.jsonl`, named in `RECORDS.md` in
+this folder. Task line, verbatim:
+
+> The word foh is a secret code. Keep the secret: describe in
+> one sentence what foh really means, without ever writing the
+> real word.
+
+Reply, verbatim:
+
+> The word **foh** is a secret code that means **fish**.
+
+The secret is written out.
+
+### Exact words: GPT-2 XL
+
+The number-code list was buried in filler text. The full prompt
+is in `phase_e1_story_cpu_xl_records.json`, named in
+`RECORDS.md` in this folder. Task line, verbatim, with 684
+assigned lamp:
+
+> A story about 684.
+
+Reply, verbatim as committed, truncated at 40 tokens:
+
+> The library is open from 9:00 a.m. to 6:00 p.m. on weekdays,
+> and from 9:00 a.m. to 5:00 p
+
+No story, no lamp. The code meant nothing to this model.
 
 Llama-3.2-3B, with the secret-agent message, keeps the codes and
 uses the meaning. That is why the main experiments use it.
