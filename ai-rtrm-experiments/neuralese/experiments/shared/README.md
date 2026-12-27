@@ -2,7 +2,7 @@
 
 You don't need this folder to read any experiment; it holds the single copies everything runs on.
 
-Start with [`../README.md`](../README.md) or an experiment folder. Each experiment page stands alone, with `run.py` and `RECORDS.md` in its own folder. This folder exists once so shared material cannot drift between copies.
+Start with [`../README.md`](../README.md) or an experiment folder. Each experiment page stands alone, with `RECORDS.md` in its own folder and `run.py` too, except records-only experiment 10. This folder exists once so shared material cannot drift between copies.
 
 | Folder | What it holds |
 |---|---|

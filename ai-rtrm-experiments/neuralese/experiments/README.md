@@ -10,13 +10,13 @@ No new experiments were run for this page. Everything here comes from the record
 
 ## At a glance
 
-| Check order | Check (folder numbers differ: 01 is the story, 02 the lens) | Question it answers | What happened |
+| Read in this order | Check | Question it answers | What happened |
 |---|---|---|---|
 | [1](./02-logit-lens-every-token/) | **Logit lens beside RTRM, every token** | Would the readout developers already trust show it? | At the secret code, the lens names the next verb; RTRM names the hidden word. The lens does see meaning at some tokens (chair). |
 | [2](./01-secret-code-story/) | Scrambled list and no list | Is it the list's order, or the number itself? | The reading moves with the meaning; with no list it reads neither |
 | [3](./03-other-code-pairs/) | Other code pairs | Is 001-as-parrot one lucky pair? | 003 reads parrot; 004 reads chair (layer 27). As Labrador, 004 reads dog-mention sentences |
 | [4](./04-twelve-codes/) | Twelve codes | Does it follow the meaning or the number? | Lamp reads lamp under 005 and 011; owl reads owl under 012. Shelf, robin and duck are mixed |
-| [5](./05-neutral-verbs/) | Neutral verbs | Does a verb in the prompt give it away? | Duck follows its secret code with "waddled" under both lists |
+| [5](./05-neutral-verbs/) | Neutral verbs | Does a verb in the prompt give it away? | The prompt gives no giveaway verb; the reply supplies "waddled", and duck follows its secret code under both lists |
 | [6](./06-plain-word-shelf/) | Plain-word shelf | Is the library missing a word? | No: the plain word reads shelf. Code-shelf is the limit |
 | [7](./07-shared-directions-k-sweep/) | Shared directions removed (k sweep) | Does one tuned setting create it? | Parrot holds raw and with 1 to 64 removed; 256 is too many |
 | [8](./08-same-verb-pairs/) | Same-verb pairs, two-code list | Do filler words in the list prime it? | Sofa, owl and kangaroo read cleanly in places; kite and shelf do not |
@@ -33,11 +33,12 @@ No new experiments were run for this page. Everything here comes from the record
   - *identity*: the match is the word itself;
   - *topic before the match*: the topic word sits earlier in the fragment.
 - **Setting.** Unless marked, rows are layer 21 of 28, with the library mean and its top 64 shared directions removed. "Raw" means nothing removed.
+- **Stage labels.** A label such as "stage 7" in full detail names the original batch of runs in the records. It is provenance, not a step the reader must follow.
 - **Counts.** Counts are footnotes. The rows come first.
 
 ## The folders
 
-One folder per experiment, in the order a reader should take them. Each has a plain overview, the exact task, the result, what would have broken the claim, the full detail, its original records and a runner.
+One folder per experiment. Each has a plain overview, the exact task, the result, what would have broken the claim, the full detail, and a map to its original records. Experiments 01-09 and limits also have a runner; experiment 10 is records-only.
 
 | # | Folder | In one line |
 |---|---|---|

@@ -41,8 +41,8 @@ task's order.
 Control note, plainly: the records checked contain this true-list
 swap probe and the main experiment's true/scrambled/no-list
 verification probes. They do not contain a scrambled-list or
-no-list version of the swap task itself. The page must say so
-rather than imply a control that was not run.
+no-list version of the swap task itself, so no such control is
+claimed here.
 
 Check it yourself: `run.py` in this folder; `RECORDS.md` in this
 folder.
@@ -72,4 +72,4 @@ Records: [`PHASE_LLAMA_INT8_STAGE14_POSITION_SWAP_R171_TABLES.txt`](../shared/re
 
 ## Check it yourself
 
-Run [`run.py`](run.py) in this folder. It checks itself against the committed records and exits non-zero on any difference. Exact evidence is mapped in [`RECORDS.md`](RECORDS.md) in this folder. Computer, disk, and time needed: [shared runner engine](../shared/runner-engine/README.md). Shared machinery: [`../shared/`](../shared/).
+Run [`run.py`](run.py) in this folder. It checks itself against the committed records under the three-way verdict: exact match, near-tie match, or differs (exit non-zero). Exact evidence is mapped in [`RECORDS.md`](RECORDS.md) in this folder. Computer, disk, and time needed: [shared runner engine](../shared/runner-engine/README.md). Shared machinery: [`../shared/`](../shared/).

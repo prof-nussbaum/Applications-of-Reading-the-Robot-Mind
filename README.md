@@ -10,7 +10,7 @@ New here? Start with [the secret-code experiment](ai-rtrm-experiments/neuralese/
 
 ## Latest news
 
-- 2026-12-24: [Neuralese](ai-rtrm-experiments/neuralese/START-HERE/) — secret code read anyway; clean runner for experiments 01-09 and limits, three-way verdict.
+- 2026-12-27: [Neuralese](ai-rtrm-experiments/neuralese/START-HERE/) — secret code read anyway; experiment-first folders, each with layperson page, records, and runner (01-09 and limits).
 - 2026-12-05: [Reversal curse](ai-rtrm-experiments/reversal-curse/START-HERE/) — paper v11, reversal-only.
 - 2026-12-05: [Other studies](ai-rtrm-experiments/other-studies/) — settled work, reported as run.
 
@@ -83,7 +83,7 @@ python rtrm_mlp_demo.py
 
 Start with the MLP example -- it uses synthetic 2D data (nothing to download)
 and makes all three methods easy to visualize and compare. For the secret-code
-experiment, follow the [runner instructions](ai-rtrm-experiments/neuralese/experiments/shared/runner-engine/) instead.
+experiment, start with [experiment 01](ai-rtrm-experiments/neuralese/experiments/01-secret-code-story/) and its runner instructions instead.
 
 ---
 
