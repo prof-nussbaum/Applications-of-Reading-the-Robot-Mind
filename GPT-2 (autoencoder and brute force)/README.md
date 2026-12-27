@@ -16,7 +16,7 @@ cd "GPT-2 (autoencoder and brute force)"
 python rtrm_example.py
 ```
 
-Needs: Python 3.9+, PyTorch, HuggingFace `datasets` and `transformers`. The book examples were tested on a
+Needs: Python 3.9+, PyTorch, numpy, matplotlib, tqdm, HuggingFace `datasets` and `transformers`. The book examples were tested on a
 consumer gaming laptop (NVIDIA GeForce RTX 4070 Laptop GPU, 8 GB VRAM);
 a GPU is strongly recommended; CPU runs are slow.
 
