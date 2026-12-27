@@ -16,9 +16,9 @@ text monitoring loses the text. The question for RTRM (Reading the
 Robot Mind, the cosine-similarity nearest-neighbour readout of hidden
 states) is whether the meaning can still be read back.
 
-## Paul's thesis, and what we tested
+## The author's thesis, and what we tested
 
-If we have a library of sentences on topics the models might be
+Paul Alton Nussbaum, PhD, the author of *Applications of Reading the Robot Mind®*, put the thesis this way: if we have a library of sentences on topics the models might be
 talking about, plus an equal number of unrelated topics, then RTRM can
 read the internal activations of the neuralese-speaking model, find the
 nearest library sentences, and tell us what the models are saying to
@@ -76,7 +76,7 @@ What ran is an in-context secret code in int8 Llama-3.2-3B-Instruct, listed abov
 
 ## Provenance
 
-Paul Alton Nussbaum, PhD, developed Reading the Robot Mind years before this experiment [1]-[3]. These neuralese experiments apply the Brute Force method from his book, *Applications of Reading the Robot Mind*. The book teaches three methods: the trained autoencoder method, the linear approximation method and the Brute Force method.
+Paul Alton Nussbaum, PhD, developed Reading the Robot Mind years before this experiment [1]-[3]. These neuralese experiments apply the Brute Force method from his book, *Applications of Reading the Robot Mind®* ([Amazon](https://www.amazon.com/Applications-Reading-Robot-Mind-Nussbaum/dp/B0GSKYSDL1)). The book teaches three methods: the trained autoencoder method, the linear approximation method and the Brute Force method.
 
 ## How to cite
 
