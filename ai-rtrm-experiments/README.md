@@ -13,7 +13,7 @@ about 001 and 004."), in plain sentences, with the scrambled-list
 and no-list controls beside it. Then
 [neuralese/experiments/](neuralese/experiments/) for every check against
 it, and
-[neuralese/runner/](neuralese/runner/) to run experiments 01-09 and the
+each experiment folder's `run.py` (shared engine in [neuralese/experiments/shared/](neuralese/experiments/shared/)) to run experiments 01-09 and the
 limits on your own computer (no GPU needed; three-way verdict MATCH /
 MATCH (near-tie) / DIFFERS against the committed records).
 

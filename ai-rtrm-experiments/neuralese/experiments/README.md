@@ -6,7 +6,7 @@ The most important experiment is the one-sentence story about a secret code, in 
 
 That is one greedy reply per list. Each check on this page asks one question: **could something other than RTRM reading the hidden meaning explain it?** Each check could have broken the claim. The logit lens comes first because it is the most important of these checks: it answers the strongest objection with a readout developers already trust.
 
-No new experiments were run for this page. Everything here comes from the records in [`../records/llama-int8/`](../records/llama-int8/).
+No new experiments were run for this page. Everything here comes from the records in [`shared/records-llama-int8/`](shared/records-llama-int8/).
 
 ## At a glance
 
@@ -62,3 +62,7 @@ No further neuralese experiments are planned unless a reader finds a hole in thi
 **Found a hole?** Open an issue on this repository with the exact prompt, the exact reply and what you think it shows. A good hole is the most useful thing a reader can send us.
 
 The method is the Brute Force method, one of three taught in *Applications of Reading the Robot Mind®* by Paul Alton Nussbaum, PhD ([Amazon](https://www.amazon.com/Applications-Reading-Robot-Mind-Nussbaum/dp/B0GSKYSDL1)). The main experiment, told for newcomers, is in [`../START-HERE/`](../START-HERE/).
+
+## Run and check
+
+Each experiment folder holds its README, `run.py` (except records-only experiment 10), and `RECORDS.md`. Run all clean runners with [`run_all.py`](run_all.py). Shared single copies live in [`shared/`](shared/); you don't need that folder to read any experiment. Closed earlier models live in [`../archive/`](../archive/).
