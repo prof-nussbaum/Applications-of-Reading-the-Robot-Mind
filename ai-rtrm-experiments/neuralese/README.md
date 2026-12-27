@@ -52,17 +52,17 @@ No further neuralese experiments are planned unless a reader finds a hole in thi
 |---|---|---|
 | [`START-HERE/`](START-HERE/) | The most important experiment, then the logit-lens check, in plain words | Everyone; read this first |
 | [`experiments/`](experiments/) | One folder per experiment: overview, exact prompts and replies, record files, how to run it | Readers who want the evidence or to run it |
-| [`runner/`](runner/) | Clean runners for experiments 01-09 and the limits, checked against the records | Anyone running it on their own computer |
-| [`records/llama-int8/`](records/llama-int8/) | The original int8 Llama scripts, records and tables, unedited | Anyone checking a number |
-| [`library/`](library/) | The frozen library: 1,080 plain sentences on 108 topics | Anyone rebuilding the readout |
-| [`docs/`](docs/) | Protocol, related work with checked citations, the RTRM style guide | Researchers |
+| [`experiments/shared/`](experiments/shared/) | Shared runner engine, library, records, docs; each experiment folder holds its own run.py | Anyone running it on their own computer |
+| [`experiments/shared/records-llama-int8/`](experiments/shared/records-llama-int8/) | The original int8 Llama scripts, records and tables, unedited | Anyone checking a number |
+| [`experiments/shared/library/`](experiments/shared/library/) | The frozen library: 1,080 plain sentences on 108 topics | Anyone rebuilding the readout |
+| [`experiments/shared/docs/`](experiments/shared/docs/) | Protocol, related work with checked citations, the RTRM style guide | Researchers |
 | [`draft/`](draft/) | Proposed federal law draft v2 and brief, published 2026-12-26 | Readers of the policy draft |
-| [`earlier-models/`](earlier-models/) | Closed lines: GPT-2, GPT-2 XL, Qwen2.5, Qwen3, pilot, smoke. Large archive; newcomers can skip it | History |
+| [`archive/`](archive/) | Closed lines: GPT-2, GPT-2 XL, Qwen2.5, Qwen3, pilot, smoke. Large archive; newcomers can skip it | History |
 | [`CHANGELOG.md`](CHANGELOG.md) | What moved or was corrected, and when | Returning readers |
 
 ## What was planned, and what ran
 
-The original design, drafted 2026-12-12, was a ladder: E1, a designed secret codebook with a trained receiver; then E2, a code nobody designed; E2b, an in-context code negotiated by a larger instruction-tuned model; E3, structure inside the code. That ladder did not settle the thesis, and it will not be run. Its protocol is kept in [`docs/PROTOCOL.md`](docs/PROTOCOL.md).
+The original design, drafted 2026-12-12, was a ladder: E1, a designed secret codebook with a trained receiver; then E2, a code nobody designed; E2b, an in-context code negotiated by a larger instruction-tuned model; E3, structure inside the code. That ladder did not settle the thesis, and it will not be run. Its protocol is kept in [`experiments/shared/docs/PROTOCOL.md`](experiments/shared/docs/PROTOCOL.md).
 
 What ran is an in-context secret code in int8 Llama-3.2-3B-Instruct, listed above.
 
@@ -71,8 +71,8 @@ What ran is an in-context secret code in int8 Llama-3.2-3B-Instruct, listed abov
 - **A computer without a GPU is enough.** The records were made on a CPU-only machine: 4 cores, 7.8 GiB of RAM, a 6 GiB limit for one job. Peak memory was 5.35 to 5.84 GB.
 - **The model.** Llama-3.2-3B-Instruct, via the `unsloth/Llama-3.2-3B-Instruct` mirror, run as **int8**: weight-only per-channel int8 linear layers, with fp32 embedding, head and norms, and bf16 compute.
 - **Precision matters.** A bf16 or fp16 run can give a different greedy reply. Compare against the records with that in mind.
-- **Not in this repository:** the model weights (download them under the Llama licence), and the 849 MB library pool cache (rebuilt from [`library/`](library/)).
-- **Run it in your browser:** a Kaggle notebook for the main experiment is in [`experiments/01-secret-code-story/kaggle/`](experiments/01-secret-code-story/kaggle/). A clean runner for running experiments 01-09 and the limits on your own computer is in [`runner/`](runner/), each checked against the records. Experiment 10 (other models) is records-only.
+- **Not in this repository:** the model weights (download them under the Llama licence), and the 849 MB library pool cache (rebuilt from [`experiments/shared/library/`](experiments/shared/library/)).
+- **Run it in your browser:** a Kaggle notebook for the main experiment is in [`experiments/01-secret-code-story/kaggle/`](experiments/01-secret-code-story/kaggle/). Each experiment folder in [`experiments/`](experiments/) holds its own `run.py` for experiments 01-09 and the limits, checked against the records; shared machinery is in [`experiments/shared/`](experiments/shared/). Experiment 10 (other models) is records-only.
 
 ## Provenance
 
@@ -87,7 +87,7 @@ Earlier work:
 - [2] P. A. Nussbaum, "Grapheme-mind-reader-PANv12 noGPU," 11 February 2020. [Kaggle](https://www.kaggle.com/code/pnussbaum/grapheme-mind-reader-panv12-nogpu).
 - [3] P. A. Nussbaum, "Method and apparatus for interfacing and training a neural network for phoneme recognition," United States Patent 5,809,462, filed 28 February 1997, granted 15 September 1998. Assignee: Ericsson Messaging Systems Inc.
 
-For the logit lens, cite nostalgebraist (2020), "interpreting GPT: the logit lens", and for the tuned lens, Belrose et al. (2023), arXiv:2303.08112. Every citation used here is checked in [`docs/RELATED_WORK.md`](docs/RELATED_WORK.md).
+For the logit lens, cite nostalgebraist (2020), "interpreting GPT: the logit lens", and for the tuned lens, Belrose et al. (2023), arXiv:2303.08112. Every citation used here is checked in [`experiments/shared/docs/RELATED_WORK.md`](experiments/shared/docs/RELATED_WORK.md).
 
 ## Trademark, licence and model terms
 

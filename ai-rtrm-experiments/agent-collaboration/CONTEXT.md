@@ -67,8 +67,8 @@ At reply 001 the lens's top words are sitting/standing/sit
 (parrot ranks 311th); RTRM reads parrot. Mixed leg kept: at 004
 the lens has chair 8th while RTRM pc64 misses (raw reads chair
 identity, 0.4029). Lens = nostalgebraist 2020; tuned lens (Belrose
-2023) cited, not run. Clean runner for 01–09 + limits in
-`../neuralese/runner/`; verdicts MATCH / MATCH (near-tie) / DIFFERS;
+2023) cited, not run. Clean runners: each experiment folder holds run.py; shared engine in
+`../neuralese/experiments/shared/runner-engine/`; verdicts MATCH / MATCH (near-tie) / DIFFERS;
 complete run exit 0, 39 headline rows match. Counts corrected
 loudly 2026-12-23/24: experiment 04 codes kept 14/18 (not 16/18),
 experiment 03 8/12, stage 5 pairs 5/6. Records untouched.
@@ -138,8 +138,8 @@ exp-300 frozen, exp-301/302 sealed — never edit, increment only.
 
 Top README (handful of lines + Latest news) → neuralese START-HERE
 is the front door. Under `ai-rtrm-experiments/`: `neuralese/`
-(START-HERE, experiments 01–10 + limits, runner, records, library,
-docs), `reversal-curse/` (incl. READING_A_RECREATION.md, that study's
+(START-HERE, experiments 01–10 + limits with shared machinery under
+experiments/shared/, draft, archive), `reversal-curse/` (incl. READING_A_RECREATION.md, that study's
 expert guide), `other-studies/`,
 `agent-collaboration/` (this folder). Check before/after moves:
 `python3 ai-rtrm-experiments/agent-collaboration/check_repo.py <root>`.
