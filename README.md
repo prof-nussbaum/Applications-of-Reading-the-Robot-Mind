@@ -83,7 +83,7 @@ python rtrm_mlp_demo.py
 
 Start with the MLP example -- it uses synthetic 2D data (nothing to download)
 and makes all three methods easy to visualize and compare. For the secret-code
-experiment, follow the [runner instructions](ai-rtrm-experiments/neuralese/runner/) instead.
+experiment, follow the [runner instructions](ai-rtrm-experiments/neuralese/experiments/shared/runner-engine/) instead.
 
 ---
 

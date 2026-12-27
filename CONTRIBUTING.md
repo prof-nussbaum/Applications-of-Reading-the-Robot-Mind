@@ -21,4 +21,4 @@ issue template and quote the exact words, prompt, reply, or number.
 
 - [The secret-code experiment](ai-rtrm-experiments/neuralese/START-HERE/)
 - [Every check against it](ai-rtrm-experiments/neuralese/experiments/)
-- [Run it yourself](ai-rtrm-experiments/neuralese/runner/)
+- [Run it yourself](ai-rtrm-experiments/neuralese/experiments/shared/runner-engine/)
