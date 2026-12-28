@@ -7,10 +7,10 @@ This folder holds the latest draft writing for the neuralese
   Intelligence Act," discussion draft v2, 24 December 2026
   (2,505 words).
 - [BRIEF_v3.md](./BRIEF_v3.md) — the plain-English brief for a Member
-  of Congress, v3, 27 December 2026 (1,635 words). It leads with why
+  of Congress, v3, 27 December 2026 (1,640 words). It leads with why
   checking input and output is not enough, and adds the
   record-keeping proposal in plain words.
-- [BRIEF_v2.md](./BRIEF_v2.md) — the earlier two-page brief, v2,
+- [BRIEF_v2.md](./BRIEF_v2.md) — the earlier brief, v2,
   24 December 2026 (770 words), kept beside v3.
 
 Prepared at the request of **Paul Alton Nussbaum, PhD**. Published
