@@ -1,4 +1,4 @@
-# Two-page brief for a Member of Congress — DRAFT v3, published for discussion
+# Brief for a Member of Congress — DRAFT v3, published for discussion
 
 ## We check what goes in and what comes out. The secret traveled inside.
 
@@ -119,7 +119,7 @@ say and do. Good things, and all checks of what goes in and comes out.
 None requires records that let an auditor examine what the model carried
 inside. That is the gap.
 
-*Check late-2026 bill text before public use.*
+*Bill details as of December 2026.*
 
 ### What the bill would do, in plain words
 
@@ -135,8 +135,8 @@ inside. That is the gap.
    replay and check. Seal it. Delete it on schedule.
 2. **Prove the checking works before stronger duties start.** Annual
    outside audits begin only after two unaffiliated teams using two
-   methods repeat the result on three model families including a large
-   commercial model, with published error rates and true, scrambled, and
+   methods repeat the result on three model families including one of the largest
+   models available, with published error rates and true, scrambled, and
    no-list tests side by side. Until that proof exists, stronger duties
    do not start. Readiness is the trigger.
 3. **Ban deliberate hiding.** Knowingly training or arranging a model to
