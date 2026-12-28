@@ -6,14 +6,20 @@ This folder holds the latest draft writing for the neuralese
 - [DRAFT_LAW_v2.md](./DRAFT_LAW_v2.md) — "Auditable Artificial
   Intelligence Act," discussion draft v2, 24 December 2026
   (2,505 words).
-- [BRIEF_v2.md](./BRIEF_v2.md) — the two-page brief for a Member of
-  Congress that accompanies it, v2, 24 December 2026 (770 words).
+- [BRIEF_v3.md](./BRIEF_v3.md) — the plain-English brief for a Member
+  of Congress, v3, 27 December 2026 (1,635 words). It leads with why
+  checking input and output is not enough, and adds the
+  record-keeping proposal in plain words.
+- [BRIEF_v2.md](./BRIEF_v2.md) — the earlier two-page brief, v2,
+  24 December 2026 (770 words), kept beside v3.
 
 Prepared at the request of **Paul Alton Nussbaum, PhD**. Published
 here on his explicit word, 26 December 2026. The v2 text is as
 written on 24 December; the two file headers were updated on
 27 December 2026, on Paul's word, to match that publication
-decision.
+decision. Brief v3 was published here on Paul's word,
+27 December 2026, as a plain-English rewrite with the
+record-keeping proposal added; v2 is kept beside it.
 
 ## Status, plainly
 
