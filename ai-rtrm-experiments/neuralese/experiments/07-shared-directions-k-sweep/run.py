@@ -58,6 +58,10 @@ def layer_basis(pool, layer):
     return P, mu, X, V, X @ V
 
 
+# The sims formulas below are the same cosine comparison as
+# R.neighbours in the shared engine, written out here because
+# this experiment changes how many shared directions are
+# removed first (k=1/4/16/64/256, beside raw).
 def neighbours_k(pool, ld, qvec, setting):
     P, mu, X, V, coeff = ld
     if setting == "raw":
@@ -98,6 +102,22 @@ def main():
             continue
         ids = rec["prompt_token_ids"] + [
             g for g in rec["response_token_ids"] if g != tok.eos_token_id]
+        # Where RTRM happens here, in plain words. The method itself lives
+        # once in ../shared/runner-engine/rtrm_runner.py, in the functions
+        # hidden_states and neighbours; this file only calls it.
+        #   1. Take the exact prompt and exact reply (regenerated here in
+        #      most experiments; experiment 02 re-reads the recorded reply).
+        #   2. Read the model's internal state at the named token
+        #      (R.hidden_states in the shared engine).
+        #   3. Compare that state with the states for 1,080 plain library
+        #      sentences by cosine -- how closely two lists of numbers point
+        #      the same way (R.neighbours in the shared engine; experiment
+        #      07 writes the same comparison out locally as neighbours_k).
+        #   4. Print the three closest library tokens as left fragments,
+        #      cut at the matched token, with their cosine scores.
+        #   5. Compare those rows with the committed records and report
+        #      MATCH / MATCH (near-tie) / DIFFERS.
+        # Here: reply `001` at layers 21 and 27, raw beside k=1/4/16/64/256 shared directions removed.
         hidden = R.hidden_states(model, ids)
         p = next(p for p in range(len(rec["prompt_token_ids"]), len(ids))
                  if tok.decode([ids[p]]).strip() == "001")

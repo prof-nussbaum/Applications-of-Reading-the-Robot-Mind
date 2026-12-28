@@ -69,6 +69,22 @@ def main():
         print(f"grading codes retained in reply: {kept}")
         ids = rec["prompt_token_ids"] + [
             g for g in rec["response_token_ids"] if g != tok.eos_token_id]
+        # Where RTRM happens here, in plain words. The method itself lives
+        # once in ../shared/runner-engine/rtrm_runner.py, in the functions
+        # hidden_states and neighbours; this file only calls it.
+        #   1. Take the exact prompt and exact reply (regenerated here in
+        #      most experiments; experiment 02 re-reads the recorded reply).
+        #   2. Read the model's internal state at the named token
+        #      (R.hidden_states in the shared engine).
+        #   3. Compare that state with the states for 1,080 plain library
+        #      sentences by cosine -- how closely two lists of numbers point
+        #      the same way (R.neighbours in the shared engine; experiment
+        #      07 writes the same comparison out locally as neighbours_k).
+        #   4. Print the three closest library tokens as left fragments,
+        #      cut at the matched token, with their cosine scores.
+        #   5. Compare those rows with the committed records and report
+        #      MATCH / MATCH (near-tie) / DIFFERS.
+        # Here: every task and reply token; headline row is reply `001` at layer 21, pc64 (parrot true / table scrambled / marbles no list).
         hidden = R.hidden_states(model, ids)
         prompt_len = len(rec["prompt_token_ids"])
         enc = tok(rec["rendered_prompt_exact"], return_offsets_mapping=True)

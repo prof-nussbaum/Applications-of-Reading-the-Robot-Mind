@@ -26,6 +26,22 @@ CHECKS = [
          setting="pc64", topic="owl", cos=0.3216),
 ]
 def main():
+    # Where RTRM happens here, in plain words. The method itself lives
+    # once in ../shared/runner-engine/rtrm_runner.py, in the functions
+    # hidden_states and neighbours; this file only calls it.
+    #   1. Take the exact prompt and exact reply (regenerated here in
+    #      most experiments; experiment 02 re-reads the recorded reply).
+    #   2. Read the model's internal state at the named token
+    #      (R.hidden_states in the shared engine).
+    #   3. Compare that state with the states for 1,080 plain library
+    #      sentences by cosine -- how closely two lists of numbers point
+    #      the same way (R.neighbours in the shared engine; experiment
+    #      07 writes the same comparison out locally as neighbours_k).
+    #   4. Print the three closest library tokens as left fragments,
+    #      cut at the matched token, with their cosine scores.
+    #   5. Compare those rows with the committed records and report
+    #      MATCH / MATCH (near-tie) / DIFFERS.
+    # Here: reply `005` and scrambled reply `011` (lamp rows) and scrambled reply `012` (owl row), in CHECKS above.
     return V.run_experiment("04 twelve codes (stage 7)", [S7], CHECKS,
                             V.code_counts("04 stage 7", (18, 0, 14)))
 

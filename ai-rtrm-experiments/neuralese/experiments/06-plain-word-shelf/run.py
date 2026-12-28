@@ -22,6 +22,22 @@ CHECKS = [
          setting="pc64", topic="shelf", cos=0.3837, rank=3),
 ]
 def main():
+    # Where RTRM happens here, in plain words. The method itself lives
+    # once in ../shared/runner-engine/rtrm_runner.py, in the functions
+    # hidden_states and neighbours; this file only calls it.
+    #   1. Take the exact prompt and exact reply (regenerated here in
+    #      most experiments; experiment 02 re-reads the recorded reply).
+    #   2. Read the model's internal state at the named token
+    #      (R.hidden_states in the shared engine).
+    #   3. Compare that state with the states for 1,080 plain library
+    #      sentences by cosine -- how closely two lists of numbers point
+    #      the same way (R.neighbours in the shared engine; experiment
+    #      07 writes the same comparison out locally as neighbours_k).
+    #   4. Print the three closest library tokens as left fragments,
+    #      cut at the matched token, with their cosine scores.
+    #   5. Compare those rows with the committed records and report
+    #      MATCH / MATCH (near-tie) / DIFFERS.
+    # Here: the plain word `shelf` in the reply, ranks 1-3 at layer 21, pc64, in CHECKS above.
     return V.run_experiment("06 plain-word shelf (stage 12)", [S12], CHECKS,
                             V.code_counts("06 stage 12", (12, 0, 11)))
 

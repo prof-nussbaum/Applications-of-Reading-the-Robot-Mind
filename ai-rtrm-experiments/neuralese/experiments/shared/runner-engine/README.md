@@ -2,6 +2,21 @@
 
 You don't need this folder to read any experiment. Each experiment folder holds its own `run.py`; this is the shared engine they import.
 
+## Where RTRM happens in the code
+
+In one place, in [`rtrm_runner.py`](rtrm_runner.py), in two functions.
+`hidden_states` takes the model's internal numbers at every token of
+the exact prompt and exact reply. `neighbours` compares the numbers at
+one named token, by cosine, with the numbers for every token of 1,080
+plain library sentences, and returns the three closest library tokens.
+Each experiment's `run.py` carries the same five-step plain-words
+comment at its call, naming that experiment's token and row, and points
+back to these two functions. Experiments 03-09 and limits reach them
+through `verify_common.py`; experiment 07 writes the same cosine
+comparison out locally because it changes how many shared directions
+are removed first. There are not ten copies of the method to drift
+apart: the cosine code lives here, once.
+
 **Before you run anything — the short version.** No GPU needed; a
 CPU-only computer with about 6 GB of free memory and about 7.5 GB of
 disk is enough: about 6.1 GB for the model download on first run

@@ -421,6 +421,15 @@ def generate_greedy(model, tok, items, max_new=40):
     return recs
 
 
+# -------------------------------------------------------------------
+# Where RTRM happens in the code -- here, once, in these two
+# functions. Every experiment's run.py comment points back to them.
+#
+# hidden_states: take the model's internal numbers (its hidden
+# state) at every token of the exact prompt and exact reply, at
+# layers 7/14/21/27 and the final state. Nothing is read yet; this
+# only collects the numbers at each token.
+# -------------------------------------------------------------------
 def hidden_states(model, ids):
     """Teacher-forced re-read: hidden states at layers 7/14/21/27 and the
     final state (28), for prompt+reply token ids."""
@@ -452,6 +461,17 @@ def topic_where(tok, m):
     return "topic not in left fragment"
 
 
+# neighbours: the RTRM comparison itself. Take the model's internal
+# numbers at one named token and compare them, by cosine (how
+# closely two lists of numbers point the same way), with the same
+# numbers for every token of 1,080 plain library sentences on 108
+# everyday topics. Return the three closest library tokens; the
+# caller prints each as the left-context fragment cut at the matched
+# token, matched token in [brackets], with its cosine score. The
+# score is resemblance, not confidence. RTRM can only name what is
+# in the library. setting 'raw' compares the numbers as they are;
+# 'pc64' first removes the pool mean and top-64 shared directions
+# from both sides.
 def neighbours(pool_data, qvec, layer, setting, topk=3):
     """Three closest library token states by cosine similarity.
     setting: 'raw' or 'pc64' (mean + top-64 PCs removed from both sides)."""
