@@ -8,7 +8,7 @@ Entries 1–10 were checked on 2026-12-16 against their arXiv or ACL Anthology p
    - **How we differ:** their secret is fine-tuned into the weights; ours is a code table in the prompt. Logit lens reads the next-token guess; RTRM shows closest library left fragments.
 2. **Cywiński, B., Ryd, E., Wang, R., Rajamanoharan, S., Nanda, N., Conmy, A., Marks, S. (2025).** *Eliciting Secret Knowledge from Language Models.* arXiv:2510.01070.
    - A public benchmark of secret-keeping models. Its premise: a model must internally represent its secret knowledge to act on it.
-13. **Arora, S. (2026).** *A model denied knowing the answer, but its activations seem to disagree.* Blog post, LessWrong, 26 December 2026, https://www.lesswrong.com/posts/nca3MpzbfHepfrmCd (checked 2026-12-28).
+13. **selviarora (2026).** *A model denied knowing the answer, but its activations seem to disagree.* Blog post, LessWrong, 26 December 2026, https://www.lesswrong.com/posts/nca3MpzbfHepfrmCd (checked 2026-12-28).
    - Llama-3.3-70B, given a story with a motive to hide, said "I don't know" on 97–99% of trivia questions it answered correctly elsewhere, versus 7.7% with no story. A trained probe on activations separated known from unknown denials (AUROC 0.88 on held-out questions), and removing a learned "hiding" direction restored some answers; a refined direction raised correct answers on known questions from 41.7% to 72.9% in one test.
    - **How it differs from ours:** a trained probe and steering direction, one model, whether the model knows; ours reads which word a secret code means, with no training, a frozen plain-sentence library, and true/scrambled/none controls. The author reports that on Qwen2.5-72B neither the probe result nor the steering replicated.
 
