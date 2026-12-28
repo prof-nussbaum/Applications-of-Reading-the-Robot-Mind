@@ -90,6 +90,15 @@ With no code list at all, the closest sentence was about marbles, score
 Side by side: true list, parrot; scrambled list, table; no list,
 marbles. The meaning moved when the assignment moved.
 
+Independent work points the same way. In an informal, non-peer-reviewed
+blog post, selviarora (2026) reports that Llama-3.3-70B, given a story
+motive to hide, said "I don't know" on 97–99% of trivia questions it
+demonstrably knew, versus 7.7% with no story — while a readout of its
+internal activations still distinguished known from unknown denials
+(AUROC 0.88 on held-out questions). The words denied it. The inside
+still carried it. That is why logging only inputs and outputs is not
+enough.
+
 ### Limits, stated plainly and repeated on purpose
 
 One small compressed model. One reply for each version. No large
@@ -184,7 +193,7 @@ side by side, in under five minutes, limits stated out loud. Labelled
 illustrative, not proof: enough to show the blind spot, while proof is
 what the bill's testing requirements are for.
 
-*Draft v3, revised 27 December 2026. Plain-English rewrite of v2, with
-the record-keeping proposal added, and with the writing slowed down on
-purpose so the key points are said, and then said again in different
-words. Published for discussion on Paul's word, 27 December 2026.*
+*Draft v3, revised 28 December 2026. Plain-English brief with the
+record-keeping proposal, written slowly on purpose so the key points
+are said, and then said again in different words. Published for
+discussion on Paul's word.*

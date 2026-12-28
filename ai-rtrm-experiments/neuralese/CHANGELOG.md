@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-28 — Draft legislation, current versions only
+
+`draft/` renamed to `draft_legislation/`. Only the current law draft
+and current brief are kept there; the earlier brief was removed from
+the tree and remains in Git history. The brief now cites selviarora
+(2026), labelled informal and non-peer-reviewed.
+
 ## 2026-12-27 — Experiment-first reorganization
 
 Top level is now START-HERE, experiments, draft, archive. Library, runner engine, original Llama records, docs, and check_links.py moved under experiments/shared/; each experiment folder holds README, run.py (except records-only 10), and RECORDS.md; earlier-models moved to archive/. Old-to-new path map: experiments/shared/README.md. Original record/library/archive contents byte-identical except README/link fixes.

@@ -56,7 +56,7 @@ No further neuralese experiments are planned unless a reader finds a hole in thi
 | [`experiments/shared/records-llama-int8/`](experiments/shared/records-llama-int8/) | The original int8 Llama scripts, records and tables, unedited | Anyone checking a number |
 | [`experiments/shared/library/`](experiments/shared/library/) | The frozen library: 1,080 plain sentences on 108 topics | Anyone rebuilding the readout |
 | [`experiments/shared/docs/`](experiments/shared/docs/) | Protocol, related work with checked citations, the RTRM style guide | Researchers |
-| [`draft/`](draft/) | Proposed federal law draft v2 and brief, published 2026-12-26 | Readers of the policy draft |
+| [`draft_legislation/`](draft_legislation/) | Current proposed federal law and plain-English brief | Readers of the policy draft |
 | [`archive/`](archive/) | Closed lines: GPT-2, GPT-2 XL, Qwen2.5, Qwen3, pilot, smoke. Large archive; newcomers can skip it | History |
 | [`CHANGELOG.md`](CHANGELOG.md) | What moved or was corrected, and when | Returning readers |
 
