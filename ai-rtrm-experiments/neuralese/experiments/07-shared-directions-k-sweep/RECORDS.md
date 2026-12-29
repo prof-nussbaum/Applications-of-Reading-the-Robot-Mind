@@ -3,13 +3,18 @@
 Exact evidence for [`README.md`](README.md) in this folder. Clean re-runner: [`run.py`](run.py) in this folder.
 Shared single copies: [library](../shared/library/), [runner engine](../shared/runner-engine/), [original Llama records](../shared/records-llama-int8/), [docs](../shared/docs/). Old-to-new path map: [`../shared/README.md`](../shared/README.md).
 
-Original files below are unedited. Unless a file name says otherwise, Llama records are int8 Llama-3.2-3B-Instruct, greedy decoding, one reply per condition.
+Original files below are unedited. Unless a file name says otherwise, Llama records are int8 Llama-3.2-3B-Instruct, greedy decoding, one reply per condition. Each link below carries one scope line: what the file covers, and which part of it belongs to this experiment.
 
-- [`PHASE_LLAMA_INT8_K_SWEEP_2026-12-19.txt`](../shared/records-llama-int8/PHASE_LLAMA_INT8_K_SWEEP_2026-12-19.txt)
-- [`PHASE_LLAMA_INT8_K_SWEEP_TABLES_2026-12-19.txt`](../shared/records-llama-int8/PHASE_LLAMA_INT8_K_SWEEP_TABLES_2026-12-19.txt)
-- [`phase_llama_int8_k_sweep_2026_12_19.py`](../shared/records-llama-int8/phase_llama_int8_k_sweep_2026_12_19.py)
-- [`PHASE_LLAMA_INT8_PCA_VARIANCE_BY_K_2026-12-18.txt`](../shared/records-llama-int8/PHASE_LLAMA_INT8_PCA_VARIANCE_BY_K_2026-12-18.txt)
-- [`phase_llama_int8_pca_variance_by_k.py`](../shared/records-llama-int8/phase_llama_int8_pca_variance_by_k.py)
+## This experiment
+
+- [`PHASE_LLAMA_INT8_K_SWEEP_2026-12-19.txt`](../shared/records-llama-int8/PHASE_LLAMA_INT8_K_SWEEP_2026-12-19.txt) — The shared-directions sweep of this experiment, run cache-only over experiment 01's replies; it reuses those replies and makes no new generation.
+- [`PHASE_LLAMA_INT8_K_SWEEP_TABLES_2026-12-19.txt`](../shared/records-llama-int8/PHASE_LLAMA_INT8_K_SWEEP_TABLES_2026-12-19.txt) — Tables for that sweep over the reused experiment 01 replies.
+- [`phase_llama_int8_k_sweep_2026_12_19.py`](../shared/records-llama-int8/phase_llama_int8_k_sweep_2026_12_19.py) — Script for that cache-only sweep; readout only, no new generation.
+
+## Shared machinery, pool, and calibration
+
+- [`PHASE_LLAMA_INT8_PCA_VARIANCE_BY_K_2026-12-18.txt`](../shared/records-llama-int8/PHASE_LLAMA_INT8_PCA_VARIANCE_BY_K_2026-12-18.txt) — A property of the shared pool itself, measured as a pool diagnostic; not a secret-code reading.
+- [`phase_llama_int8_pca_variance_by_k.py`](../shared/records-llama-int8/phase_llama_int8_pca_variance_by_k.py) — Script for that shared-pool diagnostic.
 
 ## Notes and corrections
 
