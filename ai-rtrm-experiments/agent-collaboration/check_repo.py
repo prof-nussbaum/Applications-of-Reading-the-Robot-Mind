@@ -25,6 +25,10 @@ Checks, each printed with its count; the exit code is 0 only when ALL pass:
   [3] newcomer route: ai-rtrm-experiments/README.md exists and links to
       reversal-curse/START-HERE/, whose README exists and links to the deck,
       and the deck file exists.
+  [4] README quotes: every number quoted in a covered neuralese README
+      (decimals, fractions/counts, ranks, library size) appears in its
+      generated RECREATION.md or declared committed record. See
+      readme_quote_check.py for the extraction rules and declared sources.
 """
 import argparse
 import re
@@ -118,6 +122,16 @@ print(f"[3] newcomer route problems: {len(route)}")
 for r in route:
     print("    " + r)
 fail |= bool(route)
+
+# [4] README quotes against generated sources
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import readme_quote_check
+
+checked, quote_failures, _ = readme_quote_check.check(root)
+print(f"[4] README quotes checked: {checked}; unverified: {len(quote_failures)}")
+for q in quote_failures:
+    print("    " + q)
+fail |= bool(quote_failures)
 
 print("RESULT:", "FAIL" if fail else "PASS")
 sys.exit(1 if fail else 0)

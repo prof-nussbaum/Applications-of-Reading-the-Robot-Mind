@@ -1,0 +1,97 @@
+"""Tests for readme_quote_check.py. Run: python3 test_readme_quote_check.py
+
+Builds a minimal fake repository holding every covered README and source,
+then corrupts quotes in it. The real tree is checked by check_repo.py [4].
+"""
+import json
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import readme_quote_check as qc
+
+EXP01 = f"{qc.EXP}/01-secret-code-story/README.md"
+
+
+def build_tree(root):
+    """Every covered README quotes 0.1993; every source carries it."""
+    for readme, sources in qc.TARGETS.items():
+        p = root / readme
+        p.parent.mkdir(parents=True, exist_ok=True)
+        # A README with no declared source (the neuralese index) may quote
+        # only the library size; giving it a data quote must fail, so the
+        # clean tree does not.
+        data = "Closest row · 0.1993, kept in 8 of 12, ranks 311.\n" if sources else ""
+        p.write_text(data +
+                     "Library: 2 plain sentences about 1 everyday topics.\n"
+                     "Llama-3.2-3B, layer 21 of 28, layers 21/27, code 001/002,\n"
+                     "k=1/4/16/64/256, 7.8 GiB, 5.35 to 5.84 GB, arXiv:2303.08112,\n"
+                     "29 December 2026, stage 12, experiment 01.\n")
+        for src in sources:
+            s = root / src
+            s.parent.mkdir(parents=True, exist_ok=True)
+            s.write_text("parrot 0.1993, kept 8/12, parrot rank 311\n"
+                         "## Counts footnote\n- kept 8/12\n")
+    lib = root / qc.EXP / "shared" / "library"
+    lib.mkdir(parents=True, exist_ok=True)
+    (lib / "library_batch1.jsonl").write_text(
+        json.dumps({"topic": "parrot", "text": "a"}) + "\n" +
+        json.dumps({"topic": "parrot", "text": "b"}) + "\n")
+
+
+class QuoteCheckTest(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.root = Path(self.tmp.name)
+        build_tree(self.root)
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def corrupt(self, readme, old, new):
+        p = self.root / readme
+        p.write_text(p.read_text().replace(old, new, 1))
+
+    def test_clean_tree_passes_and_settings_are_not_quotes(self):
+        checked, failures, _ = qc.check(self.root)
+        self.assertEqual(failures, [])
+        # 5 quotes per sourced README (decimal, fraction, rank, 2 library
+        # counts), 2 for the source-less index; the settings/identifiers
+        # line extracts nothing.
+        self.assertEqual(checked, 5 * (len(qc.TARGETS) - 1) + 2)
+
+    def test_corrupted_decimal_fails_loudly(self):
+        self.corrupt(EXP01, "0.1993", "0.1994")
+        _, failures, _ = qc.check(self.root)
+        self.assertEqual(len(failures), 1)
+        self.assertIn(EXP01 + ":1", failures[0])
+        self.assertIn("'0.1994'", failures[0])
+
+    def test_corrupted_fraction_fails(self):
+        self.corrupt(EXP01, "8 of 12", "9 of 12")
+        _, failures, _ = qc.check(self.root)
+        self.assertEqual(len(failures), 1)
+        self.assertIn("'9 of 12'", failures[0])
+
+    def test_corrupted_rank_fails(self):
+        self.corrupt(EXP01, "ranks 311", "ranks 312")
+        _, failures, _ = qc.check(self.root)
+        self.assertEqual(len(failures), 1)
+        self.assertIn("'ranks 312'", failures[0])
+
+    def test_corrupted_library_count_fails(self):
+        self.corrupt(EXP01, "2 plain sentences", "3 plain sentences")
+        _, failures, _ = qc.check(self.root)
+        self.assertEqual(len(failures), 1)
+        self.assertIn("'3 plain sentences'", failures[0])
+
+    def test_missing_source_fails_not_skips(self):
+        (self.root / qc.TARGETS[EXP01][0]).unlink()
+        _, failures, _ = qc.check(self.root)
+        self.assertTrue(any("declared source is missing" in f for f in failures))
+
+
+if __name__ == "__main__":
+    unittest.main(verbosity=2)
