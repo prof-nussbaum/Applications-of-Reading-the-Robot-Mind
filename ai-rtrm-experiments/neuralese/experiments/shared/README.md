@@ -7,7 +7,7 @@ Start with [`../README.md`](../README.md) or an experiment folder. Each experime
 | Folder | What it holds |
 |---|---|
 | [`library/`](library/) | Frozen library: 1,080 plain sentences on 108 topics |
-| [`runner-engine/`](runner-engine/) | Shared clean-runner engine, requirements, expected output |
+| [`runner-engine/`](runner-engine/) | Shared clean-runner engine, generated-RECREATION.md writer, requirements, expected output |
 | [`records-llama-int8/`](records-llama-int8/) | Original int8 Llama scripts, records, tables, unedited |
 | [`docs/`](docs/) | Protocol, related work, RTRM style guide |
 | [`check_links.py`](check_links.py) | Relative-link checker for ai-rtrm-experiments Markdown |
