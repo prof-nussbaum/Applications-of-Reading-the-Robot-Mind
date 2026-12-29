@@ -3,7 +3,10 @@
 Paul approved this exception on 2026-12-28 (R-226): a README may quote data
 only when a script checks every quoted number/row against the generated
 RECREATION.md (or the committed record where there is no runner); a mismatch
-fails. This module is that script. check_repo.py runs it as check [4]; it can
+fails. A declared RECREATION.md source includes every
+RECREATION_rows_<probe>.md part beside it (the per-probe split, R-233):
+the rows live there, so the checker reads them all, still requiring a
+decimal's topic on the same line. This module is that script. check_repo.py runs it as check [4]; it can
 also be run alone:
 
   python3 readme_quote_check.py REPO_ROOT [--verbose]
@@ -24,6 +27,9 @@ What is extracted from each covered README, and how it is verified:
   - ranks ("ranks 311", "ranks 311th", "ranks chair 1st", a bare ordinal
     such as "177th", "top-1"): the source must carry that rank, as
     "rank N", "word=N" in a ranks list, or "rankN"/"top-N" for top-N.
+    The reader-first glance labels spell top-1/2/3 in words ("Closest /
+    Second-closest / Third-closest library moment"), so a top-N quote
+    also verifies against that exact label (R-234). No allowlist.
   - library size ("1,080 plain sentences", "108 everyday topics"): counted
     from the frozen library files themselves (library_*.jsonl lines and
     distinct topics), not copied from another README.
@@ -281,7 +287,8 @@ def _library_counts(root):
 
 def _counts_section(source_text):
     """The Counts footnote section of a RECREATION.md, else the whole text."""
-    m = re.search(r"^## Counts footnote\s*$", source_text, re.M)
+    m = re.search(r"^## Counts (?:footnote|\(footnote\))\s*$",
+                  source_text, re.M)
     return source_text[m.start():] if m else source_text
 
 
@@ -309,7 +316,8 @@ def _verified(kind, value, sources, library):
             else:
                 # No topic beside the quote: summary-table rows only.
                 summary = re.search(
-                    r"^## Summary.*?(?=^## |\Z)", text, re.M | re.S)
+                    r"^## (?:Summary|The result at a glance).*?(?=^## |\Z)",
+                    text, re.M | re.S)
                 if summary and re.search(value_re, summary.group(0)):
                     return path
         elif kind == "percent":
@@ -331,7 +339,10 @@ def _verified(kind, value, sources, library):
                     re.search(rf"\b[A-Za-z]+={value}\b", text):
                 return path
         elif kind == "top":
-            if re.search(rf"\btop-?{value}\b|\brank{value}\b", text):
+            label = {1: "Closest", 2: "Second-closest",
+                     3: "Third-closest"}.get(value)
+            if re.search(rf"\btop-?{value}\b|\brank{value}\b", text) or \
+                    (label and f"{label} library moment" in text):
                 return path
         elif kind == "count":
             section = _counts_section(text)
@@ -356,7 +367,15 @@ def check(root):
             failures.append(f"{readme_rel}: covered README is missing")
             continue
         sources = []
+        expanded = []
         for rel in source_rels:
+            expanded.append(rel)
+            if Path(rel).name == "RECREATION.md":
+                # Per-probe split parts beside it hold the rows (R-234).
+                for part in sorted((root / rel).parent.glob(
+                        "RECREATION_rows_*.md")):
+                    expanded.append(str(part.relative_to(root)))
+        for rel in expanded:
             src = root / rel
             if not src.exists():
                 failures.append(f"{readme_rel}: declared source is missing: {rel}")
@@ -371,7 +390,7 @@ def check(root):
                 failures.append(
                     f"{readme_rel}:{line}: quoted {kind} {quote!r} "
                     f"not found in " +
-                    (", ".join(source_rels) if source_rels else "any declared source"))
+                    (", ".join(expanded) if expanded else "any declared source"))
     return checked, failures, detail
 
 
