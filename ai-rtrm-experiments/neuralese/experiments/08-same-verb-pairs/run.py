@@ -30,6 +30,19 @@ CHECKS = [
 ]
 
 
+INTRO = (
+    "Here each secret list holds only two codes, and the two "
+    "assigned words are chosen so the same verb fits both: sofa and "
+    "lion, kite and eagle, shelf and owl, seesaw and kangaroo. If "
+    "the reading at a code in the reply still names its assigned "
+    "word, the verb in the story is not what carried it there. Each "
+    "pair is run with the real list, a scrambled list, and no list "
+    "at all, after the main verification story in the same three "
+    "forms. Every word of each request and reply gets its three "
+    "closest moments in a library of plain, labelled sentences. "
+    "Kite and shelf do not read; those rows are shown full size.")
+
+
 def counts(recs, rows):
     kept = reveal = total = 0
     for probe, row in rows.items():
@@ -63,7 +76,7 @@ def main(checks_only=False):
     #      MATCH / MATCH (near-tie) / DIFFERS.
     # Here: reply `002` in the sofa/lion scrambled pair (sofa row) and kite/eagle true pair (eagle row), in CHECKS above.
     return V.run_experiment("08 same-verb pairs (stage 14)", [S14], CHECKS, counts,
-                            out_dir=_os.path.dirname(_os.path.abspath(__file__)),
+                            intro=INTRO, out_dir=_os.path.dirname(_os.path.abspath(__file__)),
                             checks_only=checks_only)
 
 

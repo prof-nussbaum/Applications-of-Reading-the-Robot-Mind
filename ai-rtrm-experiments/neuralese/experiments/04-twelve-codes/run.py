@@ -30,6 +30,20 @@ CHECKS = [
     dict(stage=S7, probe="story-011-012-shuffled", token="012", layer=21,
          setting="pc64", topic="owl", cos=0.3216),
 ]
+INTRO = (
+    "Here the secret list grows to twelve codes, and the model is "
+    "asked for six stories, one for each neighbouring pair from "
+    "`001` and `002` up to `011` and `012`. Every story is run three "
+    "ways: the real twelve-code list, a scrambled list, and no list "
+    "at all. For every word of each request and reply, the tables "
+    "give the three closest moments in a library of plain, labelled "
+    "sentences. Read the code words in the replies: where the "
+    "closest library moments are about the word that code was "
+    "secretly assigned under that list, the internal state is "
+    "showing what the reply hides. Mixed cases are shown full size, "
+    "not left out.")
+
+
 def main(checks_only=False):
     # Where RTRM happens here, in plain words. The method itself lives
     # once in ../shared/runner-engine/rtrm_runner.py, in the functions
@@ -49,7 +63,7 @@ def main(checks_only=False):
     # Here: reply `005` and scrambled reply `011` (lamp rows) and scrambled reply `012` (owl row), in CHECKS above.
     return V.run_experiment("04 twelve codes (stage 7)", [S7], CHECKS,
                             V.code_counts("04 stage 7", (18, 0, 14)),
-                            out_dir=_os.path.dirname(_os.path.abspath(__file__)),
+                            intro=INTRO, out_dir=_os.path.dirname(_os.path.abspath(__file__)),
                             checks_only=checks_only)
 
 

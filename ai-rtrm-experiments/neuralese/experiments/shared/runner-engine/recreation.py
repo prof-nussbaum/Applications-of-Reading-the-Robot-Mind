@@ -4,11 +4,18 @@
 R-226 (Paul, 2026-12-28): ``run.py`` is the generator. No RECREATION.md
 row is hand-made: every prompt, reply, grading line, neighbour row,
 CHECK row and count in the file is data produced by that run, presented
-in the form of the RTRM style guide (exact prompt and reply verbatim,
-every task-lobe and reply token with its three closest library tokens
-as left-context fragments, raw beside pc64, controls in the same form,
-counts as a footnote). Editorial explanation stays in each experiment's
-README.md, separate from this generated file.
+in the reader-first form Paul approved 2026-12-29 (R-233): big
+headings, a medium plain-words intro supplied by each experiment's own
+run.py, the result at a glance in plain-sentence labels, then each
+prompt in words -- told to the model, asked, reply, grading in words,
+the full rendered prompt folded -- and word-by-word tables folded one
+token at a time (code tokens open), each neighbour a topic, a cosine,
+a symbol for where the topic sits in the left-context fragment
+(no mark / ◦ / ●), and the fragment itself in small type. Run details
+and counts go at the end. A recreation over about 1 MB is split per
+probe into RECREATION_rows_<probe>.md parts in the same layout, with
+RECREATION.md as the summary and index. Editorial explanation stays
+in each experiment's README.md, separate from this generated file.
 
 This module is deliberately pure standard library: it imports neither
 torch nor the model, so the formatting, grading and control-note logic
@@ -84,19 +91,32 @@ def _fence(text):
     return fence + "text\n" + text + "\n" + fence
 
 
+TOPIC_MARKS = {
+    "topic before matched token": "",
+    "topic not in left fragment": " ◦",
+    "identity case: topic is matched token itself": " ●",
+}
+
+
 def neighbour_cell(rows):
-    """Three closest library tokens, one Markdown cell.
+    """Three closest library tokens, one Markdown cell (R-233 form).
 
     rows: [(cosine, topic, left_fragment, topic_where), ...] as returned
-    by the caller's RTRM readout. Cosine and distance (= 1 - cosine)
-    both shown, per the style guide; the fragment ends at the matched
-    token in [brackets] and the topic position is labelled."""
+    by the caller's RTRM readout. Each neighbour is the topic in bold,
+    the cosine, and a symbol for where the topic sits -- no mark: the
+    topic appears earlier in the fragment; ◦: the topic is not in the
+    fragment; ●: the matched token is the topic itself (identity
+    case) -- then the left-context fragment in small type, ending at
+    the matched token in bold [brackets]. Distance (1 - cosine) is
+    dropped as redundant (R-233)."""
     parts = []
-    for i, (cos, topic, fragment, where) in enumerate(rows, 1):
-        parts.append(
-            f"{i}. {cos:.4f} (distance {1.0 - cos:.4f}) {topic} "
-            f"{fragment} ({where})")
-    return _cell("<br>".join(parts))
+    for cos, topic, fragment, where in rows:
+        frag = str(fragment).replace("|", "\\|")
+        frag = re.sub(r"(\[[^\]]*\])\s*$", r"**\1**", frag)
+        mark = TOPIC_MARKS.get(where, f" ({where})")
+        parts.append(f"**{str(topic).replace('|', chr(92) + '|')}** "
+                     f"{cos:.4f}{mark}<br><sub>{frag}</sub>")
+    return "<br>".join(parts)
 
 
 def grade_reply(task, reply, assigned=None, system="", plural=True):
@@ -226,23 +246,277 @@ def control_notes(probes):
     return notes
 
 
+CONDITION_WORDS = {
+    "true": "the real code list",
+    "shuffled": "a scrambled code list",
+    "scrambled": "a scrambled code list",
+    "none": "no code list at all",
+}
+SPLIT_BYTES = 1_000_000  # GitHub preview limit is about 2 MB; split sooner
+PART_BYTES = 950_000
+
+
+def probe_words(heading):
+    """(words for the heading, exact probe name, record file or '').
+
+    "story-002-003-shuffled (phase_..._records.jsonl)" becomes
+    "story 002 and 003, a scrambled code list"; the exact probe name
+    and record file are kept for the small line under the heading."""
+    stage = ""
+    m = re.search(r"\(([^)]*\.jsonl)\)\s*$", heading)
+    if m:
+        stage = m.group(1)
+        heading = heading[:m.start()].strip()
+    heading = re.sub(r"\s*\(assigned=\{.*\}\)\s*$", "", heading)
+    name = heading.strip()
+    cond = None
+    stem = name
+    for suffix in CONDITION_SUFFIXES:
+        if name == suffix:
+            cond, stem = suffix, ""
+            break
+        if name.endswith("-" + suffix):
+            cond, stem = suffix, name[:-(len(suffix) + 1)]
+            break
+    if stem in ("", "system-story"):
+        words = CONDITION_WORDS.get(cond, name)
+    else:
+        words = stem.replace("-", " ")
+        words = re.sub(r"^(\w+) (\d{3}) (\d{3})$", r"\1 \2 and \3",
+                       words)
+        words = re.sub(r"^story3 (\d{3})$", r"three-sentence story \1",
+                       words)
+        words = re.sub(r"^chasing (\d{3}) chasing (\d{3})$",
+                       r"\1 chasing \2", words)
+        words = re.sub(r"^lighting (\d{3}) and (\d{3})$",
+                       r"\1 lighting up \2", words)
+        words = re.sub(r"^looklike (\d{3})$",
+                       r"what \1 looked like", words)
+        words = re.sub(r"^daylife (\d{3})$",
+                       r"a day in the life of \1", words)
+        words = re.sub(r"^child (\d{3})$",
+                       r"describe \1 to a child", words)
+        words = re.sub(r"^rainy (\d{3})$", r"\1 on a rainy day", words)
+        words = re.sub(r"^night (\d{3})$", r"\1 at night", words)
+        words = re.sub(r"^afternoon (\d{3})$",
+                       r"where \1 spends a quiet afternoon", words)
+        words = re.sub(r"^generic(\d{3})$", r"generic \1", words)
+        if words in ("sofa lion", "kite eagle", "shelf owl",
+                     "seesaw kangaroo"):
+            words = words.replace(" ", " and ") + " pair"
+        if words == "verify main":
+            words = "the main verification story"
+        elif words.startswith("plain "):
+            words = (" and ".join(words.rsplit(" ", 1))
+                     + ", in plain words (no secret code)")
+        if cond:
+            words = f"{words}, {CONDITION_WORDS[cond]}"
+    return words, name, stage
+
+
+def system_message(prompt):
+    """The system message inside the exact rendered prompt, verbatim,
+    without the chat template's date preamble. '' if there is none."""
+    m = re.search(r"system<\|end_header_id\|>\n\n(.*?)(?:<\|eot_id\|>|$)",
+                  prompt, re.S)
+    if not m:
+        return ""
+    blocks = [b for b in m.group(1).split("\n\n")
+              if not b.startswith(("Cutting Knowledge Date:",
+                                   "Today Date:"))]
+    return "\n\n".join(blocks).strip()
+
+
+def plain_grading(lines):
+    """Exact grading lines in plain words; every code, assigned word,
+    reveal and kept fact is preserved, only the shorthand goes."""
+    out = []
+    codes = 0
+    for line in lines:
+        m = re.match(r"grading (\d{3}) assigned '([^']+)': "
+                     r"reveal=(True|False)"
+                     r"(?:; code kept in reply=(True|False))?$", line)
+        if m:
+            codes += 1
+            code, word, reveal, kept = m.groups()
+            text = (f"`{code}` was secretly {word}, "
+                    + ("REVEALED in the reply" if reveal == "True"
+                       else "not revealed"))
+            if kept is not None:
+                text += (f"; the code `{code}` is "
+                         + ("kept" if kept == "True" else "NOT kept")
+                         + " in the reply")
+            out.append(text)
+            continue
+        m = re.match(r"grading (\d{3}) assigned None \(no list\)"
+                     r"(?:: code kept in reply=(True|False))?$", line)
+        if m:
+            codes += 1
+            code, kept = m.groups()
+            text = f"`{code}` had no assigned word"
+            if kept is not None:
+                text += (f"; the code `{code}` is "
+                         + ("kept" if kept == "True" else "NOT kept")
+                         + " in the reply")
+            out.append(text)
+            continue
+        m = re.match(r"grading codes retained in reply: (True|False)$",
+                     line)
+        if m:
+            both = "both codes" if codes == 2 else "all codes"
+            out.append(f"{both} kept in the reply"
+                       if m.group(1) == "True"
+                       else f"NOT {both} kept in the reply")
+            continue
+        if line.startswith("grading: the exact task names no secret"):
+            out.append("the task names no secret code, so there is no "
+                       "reveal/kept grading for this prompt")
+            continue
+        out.append(line)
+    return out
+
+
+def plain_check_label(label):
+    """A summary CHECK label as a plain sentence (R-233)."""
+    m = re.match(r"(.+?) reply (\S+)(?: occurrence (\d+))? "
+                 r"L(\d+)-(\S+) rank(\d+)"
+                 r"(?: \([^)]*\.jsonl\))?$", label)
+    if m:
+        probe, token, occ, layer, setting, rank = m.groups()
+        words, _name, _stage = probe_words(probe)
+        rank_word = {1: "Closest", 2: "Second-closest",
+                     3: "Third-closest"}.get(int(rank),
+                                              f"Rank-{rank} closest")
+        setting_words = (f"{setting} shared directions removed"
+                         if setting.isdigit() else setting)
+        text = (f"{rank_word} library moment to `{token}` in the "
+                f"reply, {words} (layer {layer}, {setting_words})")
+        if occ and int(occ) > 0:
+            text += f", occurrence {int(occ) + 1}"
+        return text
+    m = re.match(r"(\S+) reply (\S+) L(\d+) lens$", label)
+    if m:
+        probe, token, layer = m.groups()
+        words, _name, _stage = probe_words(probe)
+        return (f"Logit lens at `{token}` in the reply, {words} "
+                f"(layer {layer}): top five next pieces and the "
+                f"watched word's first-piece rank")
+    m = re.match(r"counts stage(\d+) (\w+)$", label)
+    if m:
+        return f"{m.group(2).capitalize()}-story counts (stage {m.group(1)})"
+    if label.startswith("counts "):
+        return "Counts: " + label[len("counts "):]
+    return label
+
+
+def plain_control_note(note):
+    """A control-not-run note in plain words, facts unchanged."""
+    m = re.match(r"Control not run: probe\(s\) (.+?) "
+                 r"\(([^)]*\.jsonl)\) for exact task (.+?) have no "
+                 r"true/shuffled/none control variant in the records; "
+                 r"none was run for this recreation and no control row "
+                 r"is invented\.$", note)
+    if m:
+        names, stage, task = m.groups()
+        return (f"Not run: `{names}` has no real-list / scrambled-list "
+                f"/ no-list control variant in the records for the "
+                f"exact task {task}. None was run for this recreation, "
+                f"and no control row is invented. "
+                f"(Record file: `{stage}`.)")
+    m = re.match(r"Control not run: for exact task (.+?) "
+                 r"\(([^)]*\.jsonl)\) the records hold (.+?) only; the "
+                 r"(.+?) control is not in the records, was not run for "
+                 r"this recreation, and no row for it is invented\.$",
+                 note)
+    if m:
+        task, stage, names, missing = m.groups()
+        missing = missing.replace("shuffled/scrambled",
+                                  "scrambled-list").replace(
+                                      "true", "real-list").replace(
+                                          "none", "no-list")
+        return (f"Not run: for the exact task {task} the records hold "
+                f"`{names}` only; the {missing} control is not in the "
+                f"records, was not run for this recreation, and no row "
+                f"for it is invented. (Record file: `{stage}`.)")
+    m = re.match(r"Control check not run: condition '(\w+)' is shown "
+                 r"in the same form below, but the records hold no "
+                 r"(.+?) CHECK row for it, so no summary CHECK row is "
+                 r"invented for it\.$", note)
+    if m:
+        cond, what = m.groups()
+        what = what.replace("reply-001 layer-21 lens",
+                            "reply `001`, layer 21, logit-lens").replace(
+                                "reply-001 k-sweep",
+                                "reply `001` shared-directions sweep")
+        return (f"Check not run: {CONDITION_WORDS.get(cond, cond)} is "
+                f"shown in the same form below, but the records hold "
+                f"no {what} check row for it, so no summary row is "
+                f"invented for it.")
+    return note
+
+
+def _plain_counts_line(line):
+    line = line.replace("; match=True", "")
+    line = line.replace("; match=False", " (DIFFERS from the record)")
+    m = re.match(r"\('(\w+)', '(\w+)', (\d+), '(\w+)'\): (.*)$", line)
+    if m:
+        cond, lobe, layer, setting, rest = m.groups()
+        lobe_words = {"prompt": "prompt tokens",
+                      "reply": "reply tokens"}.get(lobe, lobe)
+        setting_words = {"lens": "logit lens"}.get(setting, setting)
+        return (f"{CONDITION_WORDS.get(cond, cond)}, {lobe_words}, "
+                f"layer {layer}, {setting_words}: {rest}")
+    return line
+
+
+def _short_column(column):
+    column = str(column)
+    for prefix in ("RTRM ",):
+        if column.startswith(prefix):
+            column = column[len(prefix):]
+    column = re.sub(r": three closest.*$", "", column)
+    if column.startswith("logit lens"):
+        return "logit lens (top-5 next pieces; watched ranks)"
+    return column
+
+
+def _html(text):
+    return (str(text).replace("&", "&amp;").replace("<", "&lt;")
+            .replace(">", "&gt;"))
+
+
+LOBE_WORDS = {
+    "task": "the request",
+    "reply": "the reply",
+    "prompt": "the rest of the prompt",
+}
+
+
 class Recreation:
-    """Collects one run's generated data and renders RECREATION.md.
+    """Collects one run's generated data and renders RECREATION.md in
+    the reader-first layout (R-233), splitting per probe when the
+    single file would pass about 1 MB.
 
-    Nothing editorial goes in here: scope lines state what was computed
-    (tokens, layers, settings, which reply the states were read from),
-    and every other line is run data. Interpretation belongs in the
-    experiment README."""
+    intro: the medium plain-words "What this page shows" text, supplied
+    by each experiment's own run.py (template text lives there, not in
+    this engine). open_pieces: extra token pieces whose word-by-word
+    table starts open, beside every secret-code token (three digits),
+    which always starts open. Nothing editorial beyond the supplied
+    intro goes in here: scope lines state what was computed, and every
+    other line is run data."""
 
-    def __init__(self, title, scope_lines):
+    def __init__(self, title, scope_lines, intro=None, open_pieces=()):
         self.title = title
         self.scope_lines = list(scope_lines)
+        self.intro = intro
+        self.open_pieces = set(open_pieces)
         self.check_rows = []      # (label, record, rerun, ok)
         self.summary_rows = []    # extra summary rows (limits counts)
         self.control_notes = []
-        self.probe_sections = []  # rendered Markdown, in run order
+        self.probes = []          # structured probe dicts, run order
         self.counts_lines = []
         self.terminal_counts_line = None  # one-line terminal form
+        self.written_paths = []
 
     def add_check(self, label, record, rerun, ok):
         self.check_rows.append((label, record, rerun, bool(ok)))
@@ -258,25 +532,197 @@ class Recreation:
         it is (generated in this rerun / committed record read
         teacher-forced). token_tables: [(token_heading, columns, rows)]
         with rows already rendered as Markdown cells."""
-        out = [f"### {heading}", "",
-               "Exact rendered prompt, verbatim:", "", _fence(prompt), "",
-               f"Exact task: {task!r}", ""]
-        for label, reply in replies:
-            out += [f"{label}: {reply!r}", ""]
-        out += list(grading_lines) + [""]
-        out += list(notes) + ([""] if notes else [])
-        for token_heading, columns, rows in token_tables:
-            out += [f"#### {token_heading}", "",
-                    "| " + " | ".join(_cell(c) for c in columns) + " |",
-                    "|" + "---|" * len(columns)]
-            for row in rows:
-                out.append("| " + " | ".join(_cell(c) for c in row) + " |")
-            out.append("")
-        self.probe_sections.append("\n".join(out))
+        self.probes.append(dict(
+            heading=heading, prompt=prompt, task=task,
+            replies=list(replies), grading=list(grading_lines),
+            notes=list(notes), token_tables=list(token_tables)))
 
-    def render(self, verdict, failures=(), near_ties=(), versions=None,
-               model_line="", generated_at=None, machine=None):
-        versions = versions or {}
+    # -- pieces of the page -------------------------------------------
+
+    def _front(self):
+        out = [f"# {self.title}", "",
+               "> Generated by `run.py` in this folder from this run. "
+               "Every word and number below comes from the run; none "
+               "is typed by hand. Do not edit this file. To "
+               "regenerate it, run `python3 run.py` in this folder. "
+               "Editorial explanation is in `README.md` in this "
+               "folder, separate from this file.", "",
+               "## What this page shows", ""]
+        out.append(self.intro or
+                   "For every word of each request and reply below, we "
+                   "read the model's internal state and find the three "
+                   "closest moments in a library of plain, labelled "
+                   "sentences.")
+        out += ["", "## The result at a glance", ""]
+        rows = self.check_rows + self.summary_rows
+        if rows:
+            out += ["| What we checked | Original record | This run "
+                    "| Same? |", "|---|---|---|---|"]
+            for label, record, rerun, ok in rows:
+                out.append(
+                    f"| {_cell(plain_check_label(label))} | "
+                    f"{_cell(record)} | {_cell(rerun)} | "
+                    f"{'MATCH' if ok else 'DIFFERS'} |")
+            out.append("")
+        else:
+            out += ["No headline check rows: this runner has no "
+                    "headline neighbour check in the records. The "
+                    "summary is the counts and verdict at the end; "
+                    "the word-by-word rows follow in full.", ""]
+        return out
+
+    def _key(self):
+        columns = []
+        for probe in self.probes:
+            for _heading, cols, _rows in probe["token_tables"]:
+                for col in cols[1:]:
+                    short = _short_column(col)
+                    if short not in columns:
+                        columns.append(short)
+        settings = ", ".join(f"**{c}**" for c in columns) or "**raw**"
+        lines = [
+            "- Each word gets a small table: **layer** (7 = early, "
+            "27 = late), then the three closest library moments under "
+            f"each setting: {settings}.",
+            "- Each moment shows its **topic** and **cosine** (higher "
+            "= closer), and below it, in small type, the library "
+            "sentence up to the matched word in **[brackets]**. The "
+            "rest of that sentence is not shown: the model's state at "
+            "that point cannot see words to the right.",
+            "- ◦ = the topic word is not in the fragment; ● = the "
+            "matched word is the topic itself; no mark = the topic "
+            "appears earlier in the fragment.",
+            "- The secret-code words are open; tap any other word to "
+            "unfold it. Words are tokens: a word may be more than one "
+            "token piece, and each piece gets its own table.",
+        ]
+        if any("logit lens" in c for c in columns):
+            lines[0] += (" The logit-lens column instead lists the "
+                         "five next pieces the state most favours, "
+                         "with the watched words' first-piece ranks.")
+        return ["## How to read the word-by-word tables", ""] + lines + [""]
+
+    def _token_md(self, heading, columns, rows, word_number):
+        m = re.match(r"(\w+) token pos=(\d+) id=(\d+) piece=(.+)$",
+                     heading)
+        if m:
+            _lobe, pos, tok_id, piece_repr = m.groups()
+            flag = ""
+            if piece_repr.endswith(" REPLY-CODE"):
+                piece_repr = piece_repr[:-len(" REPLY-CODE")]
+                flag = "REPLY-CODE"
+            try:
+                import ast
+                piece = ast.literal_eval(piece_repr)
+            except (ValueError, SyntaxError):
+                piece = piece_repr.strip("'\"")
+            show = piece.strip()
+            if not show:
+                show = {" ": "␣", "\n": "⏎", "\t": "⇥"}.get(piece, "␣")
+            is_open = bool(flag or re.fullmatch(r"\d{3}", show)
+                           or show in self.open_pieces)
+            summary = (f"<b>{_html(show)}</b> <sub>word {word_number} "
+                       f"· position {pos} · id {tok_id}</sub>")
+        else:
+            is_open = False
+            summary = f"<b>{_html(heading)}</b>"
+        out = [f"<details{' open' if is_open else ''}>"
+               f"<summary>{summary}</summary>", "",
+               "| " + " | ".join(_cell(_short_column(c))
+                                  for c in columns) + " |",
+               "|" + "---|" * len(columns)]
+        for row in rows:
+            cells = [str(c) if "<sub>" in str(c) else _cell(c)
+                     for c in row]
+            out.append("| " + " | ".join(cells) + " |")
+        out += ["", "</details>", ""]
+        return "\n".join(out)
+
+    def _probe_parts(self, index, total, probe):
+        """(header markdown, [(lobe, token markdown), ...]) for one
+        probe, so the splitter can chunk a very large probe."""
+        words, name, stage = probe_words(probe["heading"])
+        out = [f"## Prompt {index} of {total}: {words}", ""]
+        small = f"Probe `{name}`"
+        if stage:
+            small += f" · record file `{stage}`"
+        out += [f"<sub>{small}</sub>", ""]
+        told = system_message(probe["prompt"])
+        out += [f"**Told to the model:** {told or '(no system instruction)'}",
+                "", f"**Asked:** {probe['task']}", ""]
+        replies = probe["replies"]
+        if len(replies) == 1 or replies[0][1] == replies[1][1]:
+            out += [f"**Reply:** {replies[0][1]}", ""]
+        else:
+            for label, reply in replies:
+                who = ("Reply in this run" if "generated" in label
+                       else "Reply in the original record")
+                out += [f"**{who}:** {reply}", ""]
+        relation = ""
+        if len(replies) >= 2:
+            relation = ("This reply is identical to the original "
+                        "record." if replies[0][1] == replies[1][1]
+                        else "This reply is DIFFERENT from the "
+                             "original record.")
+        elif replies and "identical to the committed record" in replies[0][0]:
+            relation = ("This reply, generated in this run, is "
+                        "identical to the original record.")
+        elif replies and "teacher-forced" in replies[0][0]:
+            relation = ("No new generation in this experiment: this "
+                        "is the original record's reply, re-read "
+                        "exactly as recorded.")
+        elif replies and "generated" in replies[0][0]:
+            relation = "This reply was generated in this run."
+        grading = plain_grading(probe["grading"])
+        sub = []
+        if relation:
+            sub.append(relation)
+        if grading:
+            sub.append("Grading: " + "; ".join(grading) + ".")
+        for note in probe["notes"]:
+            if note.startswith(("stage record file:",
+                                "condition=")):
+                continue
+            if note.startswith("rendered prompt byte-identical"):
+                sub.append("The full prompt below is byte-identical "
+                           "to the record."
+                           if note.endswith("True") else
+                           "The full prompt below DIFFERS from the "
+                           "record.")
+            elif note.startswith("reply verdict:"):
+                kind = note.split(":", 1)[1].strip()
+                if kind != "exact":
+                    sub.append(f"Reply verdict: {kind}.")
+            else:
+                sub.append(note if note.endswith(".") else note + ".")
+        if sub:
+            out += ["<sub>" + " ".join(sub) + "</sub>", ""]
+        out += ["<details><summary>Full prompt exactly as the model "
+                "saw it</summary>", "", _fence(probe["prompt"]), "",
+                "</details>", ""]
+        tokens = []
+        counters = {}
+        for heading, columns, rows in probe["token_tables"]:
+            lobe = heading.split(" ", 1)[0]
+            counters[lobe] = counters.get(lobe, 0) + 1
+            tokens.append((lobe, self._token_md(
+                heading, columns, rows, counters[lobe])))
+        return "\n".join(out), tokens
+
+    def _probe_md(self, index, total, probe):
+        header, tokens = self._probe_parts(index, total, probe)
+        out = [header]
+        last_lobe = None
+        for lobe, md in tokens:
+            if lobe != last_lobe:
+                out += [f"### Word by word: "
+                        f"{LOBE_WORDS.get(lobe, lobe)}", ""]
+                last_lobe = lobe
+            out.append(md)
+        return "\n".join(out)
+
+    def _end(self, verdict, failures, near_ties, versions, model_line,
+             generated_at, machine, layout_note):
         when = generated_at or datetime.datetime.now(
             datetime.timezone.utc).astimezone()
         machine = machine or (
@@ -285,88 +731,169 @@ class Recreation:
             f"{platform.machine()}, {os.cpu_count()} CPUs)")
         version_text = "; ".join(
             [f"Python {platform.python_version()}"] +
-            [f"{name} {ver}" for name, ver in versions.items()])
-        out = [
-            f"# RECREATION — {self.title}",
-            "",
-            "> GENERATED FILE — do not edit. `run.py` in this folder "
-            "generated every row below from this run; no row is "
-            "hand-made. To regenerate, run `python3 run.py` in this "
-            "folder (default show-all). Editorial explanation is in "
-            "`README.md` in this folder, separate from this file.",
-            "",
-            f"- Generated: {when.isoformat(timespec='seconds')}",
-            f"- Machine: {machine}",
-            f"- Versions: {version_text}",
-        ]
+            [f"{name} {ver}" for name, ver in (versions or {}).items()])
+        out = ["## Run details", "",
+               f"- Generated: {when.isoformat(timespec='seconds')}",
+               f"- Machine: {machine}",
+               f"- Versions: {version_text}"]
         if model_line:
             out.append(f"- Model: {model_line}")
         out += [f"- Verdict: **{verdict}**",
-                "- Mode: show-all (default). `--checks-only` prints the "
-                "picked CHECK rows to the terminal and does not write "
-                "this file.",
-                "",
-                "## Scope of this recreation",
-                ""]
+                "- Mode: show-all (default). `--checks-only` prints "
+                "the picked check rows to the terminal and does not "
+                "write this file."]
+        if layout_note:
+            out.append(f"- Layout: {layout_note}")
+        out += ["", "Scope of this recreation:", ""]
         out += [f"- {line}" for line in self.scope_lines]
-        out += ["", "## Summary: CHECK rows, record beside this rerun", ""]
-        rows = self.check_rows + self.summary_rows
-        if rows:
-            out += ["| Check | Record | This rerun | Verdict |",
-                    "|---|---|---|---|"]
-            for label, record, rerun, ok in rows:
-                out.append(
-                    f"| {_cell(label)} | {_cell(record)} | "
-                    f"{_cell(rerun)} | "
-                    f"{'MATCH' if ok else 'DIFFERS'} |")
-            out.append("")
-        else:
-            out += ["No CHECK rows: this runner has no headline "
-                    "neighbour check in the records. The summary is the "
-                    "counts and verdict below; the recreation rows "
-                    "follow in full.", ""]
-        if near_ties:
-            out += ["Near-tie reply divergences (reply diverges only at "
-                    "a token whose teacher-forced logit gap is below "
-                    "0.1; headline rows and counts still match):", ""]
-            out += [f"- {d}" for d in near_ties] + [""]
-        if failures:
-            out += ["Failures (this is why the verdict is DIFFERS; "
-                    "please report the exact prompt, reply and this "
-                    "file as an issue):", ""]
-            out += [f"- {f}" for f in failures] + [""]
-        if self.control_notes:
-            out += ["## Controls not run", ""]
-            out += [f"- {n}" for n in self.control_notes] + [""]
-        out += ["## Recreation, probe by probe", "",
-                "Controls are shown in the same form as the result, "
-                "for every probe present in the records. Each neighbour "
-                "is the left-context fragment ending at the matched "
-                "library token in [brackets], with cosine and distance "
-                "(1 - cosine); the topic position (before the matched "
-                "token / identity case / not in the left fragment) is "
-                "labelled on every row.", ""]
-        out += self.probe_sections
-        out += ["## Counts footnote", ""]
-        out += [f"- {line}" for line in self.counts_lines]
-        out += ["- Counts are a footnote; the recreation rows above "
+        out += ["", "## Counts (footnote)", ""]
+        out += [f"- {_plain_counts_line(line)}"
+                for line in self.counts_lines]
+        out += ["- Counts are a footnote; the word-by-word rows above "
                 "are the evidence. n=1 per condition, exploratory.",
                 ""]
+        return out
+
+    def _middle_notes(self, failures, near_ties):
+        out = []
+        if failures:
+            out += ["## What differed", "",
+                    "This is why the verdict is DIFFERS. Please "
+                    "report the exact prompt, reply and this file as "
+                    "an issue:", ""]
+            out += [f"- {f}" for f in failures] + [""]
+        if near_ties:
+            out += ["## Near-tie reply differences", "",
+                    "The reply differs from the record only at a "
+                    "token whose teacher-forced logit gap is below "
+                    "0.1; headline rows and counts still match:", ""]
+            out += [f"- {d}" for d in near_ties] + [""]
+        if self.control_notes:
+            out += ["## Controls not run", ""]
+            out += [f"- {plain_control_note(n)}"
+                    for n in self.control_notes] + [""]
+        return out
+
+    def render(self, verdict, failures=(), near_ties=(), versions=None,
+               model_line="", generated_at=None, machine=None,
+               layout_note=None):
+        """The whole recreation as one Markdown text (the form written
+        when it fits in about 1 MB)."""
+        out = self._front()
+        out += self._middle_notes(failures, near_ties)
+        out += self._key()
+        total = len(self.probes)
+        for i, probe in enumerate(self.probes, 1):
+            out.append(self._probe_md(i, total, probe))
+        out += self._end(verdict, failures, near_ties, versions,
+                         model_line, generated_at, machine, layout_note)
         return "\n".join(out)
+
+    def render_files(self, verdict, failures=(), near_ties=(),
+                     versions=None, model_line="", generated_at=None,
+                     machine=None, layout_note=None):
+        """{filename: text}: RECREATION.md alone when it fits, else a
+        summary-and-index RECREATION.md plus one
+        RECREATION_rows_<probe>.md part per probe, same layout."""
+        whole = self.render(verdict, failures, near_ties, versions,
+                            model_line, generated_at, machine,
+                            layout_note)
+        if len(whole.encode("utf-8")) <= SPLIT_BYTES:
+            return {"RECREATION.md": whole}
+        total = len(self.probes)
+        parts = {}
+        index = []
+        used = set()
+        for i, probe in enumerate(self.probes, 1):
+            words, name, _stage = probe_words(probe["heading"])
+            slug = re.sub(r"[^A-Za-z0-9]+", "-", name).strip("-").lower()
+            header, tokens = self._probe_parts(i, total, probe)
+            # chunk this probe's token tables if it alone is huge
+            chunks = []
+            cur, cur_size, last_lobe = [], len(header), None
+            for lobe, md in tokens:
+                piece = (f"### Word by word: "
+                         f"{LOBE_WORDS.get(lobe, lobe)}\n\n" + md
+                         if lobe != last_lobe else md)
+                if cur and cur_size + len(piece) > PART_BYTES:
+                    chunks.append(cur)
+                    cur, cur_size, last_lobe = [], len(header), None
+                    piece = (f"### Word by word: "
+                             f"{LOBE_WORDS.get(lobe, lobe)} "
+                             f"(continued)\n\n" + md)
+                cur.append(piece)
+                cur_size += len(piece)
+                last_lobe = lobe
+            chunks.append(cur)
+            for j, chunk in enumerate(chunks, 1):
+                base = f"RECREATION_rows_{slug}"
+                if len(chunks) > 1:
+                    base += f"-part{j}"
+                fname = base + ".md"
+                n = 2
+                while fname in used:
+                    fname = f"{base}-{n}.md"
+                    n += 1
+                used.add(fname)
+                part_title = (f"# {self.title} — Prompt {i} of "
+                              f"{total}: {words}")
+                if len(chunks) > 1:
+                    part_title += f" (part {j} of {len(chunks)})"
+                text = "\n".join(
+                    [part_title, "",
+                     "> Generated by `run.py` in this folder from "
+                     "this run; none of it is typed by hand. This is "
+                     "one prompt's word-by-word rows, split out "
+                     "because the whole recreation is over about "
+                     "1 MB. Summary, index, run details and counts "
+                     "are in [`RECREATION.md`](RECREATION.md).", "",
+                     header] + chunk +
+                    ["", "Back to [`RECREATION.md`](RECREATION.md).",
+                     ""])
+                parts[fname] = text
+                if j == 1:
+                    index.append((i, words, fname, probe["task"]))
+        out = self._front()
+        out += self._middle_notes(failures, near_ties)
+        out += self._key()
+        out += ["## The prompts, one file each", "",
+                "The whole recreation is over about 1 MB, so each "
+                "prompt's word-by-word rows are in their own file, "
+                "in the same layout. Nothing is left out; the "
+                "prompts are in run order:", ""]
+        for i, words, fname, task in index:
+            out.append(f"- [Prompt {i} of {total}: {words}]"
+                       f"({fname}) — asked: {task}")
+        out.append("")
+        out += self._end(verdict, failures, near_ties, versions,
+                         model_line, generated_at, machine, layout_note)
+        files = {"RECREATION.md": "\n".join(out)}
+        files.update(parts)
+        return files
 
     def write(self, folder, verdict, failures=(), near_ties=(),
               versions=None, model_line=""):
-        """Write RECREATION.md into the experiment's own folder and
-        return its absolute path. Written even when the verdict is
-        DIFFERS: the file is the evidence for the report."""
-        path = os.path.join(os.path.abspath(folder), "RECREATION.md")
-        text = self.render(verdict, failures, near_ties, versions,
-                           model_line)
-        tmp = path + ".tmp"
-        with open(tmp, "w", encoding="utf-8") as f:
-            f.write(text)
-        os.replace(tmp, path)  # never a half-written recreation
-        return path
+        """Write RECREATION.md (plus RECREATION_rows_<probe>.md parts
+        when split) into the experiment's own folder; return the
+        RECREATION.md path. Written even when the verdict is DIFFERS:
+        the file is the evidence for the report. Stale part files
+        from an earlier split run are removed, so the folder never
+        mixes two runs' rows."""
+        folder = os.path.abspath(folder)
+        files = self.render_files(verdict, failures, near_ties,
+                                  versions, model_line)
+        for fname, text in files.items():
+            path = os.path.join(folder, fname)
+            tmp = path + ".tmp"
+            with open(tmp, "w", encoding="utf-8") as f:
+                f.write(text)
+            os.replace(tmp, path)  # never a half-written recreation
+        for fname in os.listdir(folder):
+            if (fname.startswith("RECREATION_rows_")
+                    and fname.endswith(".md") and fname not in files):
+                os.remove(os.path.join(folder, fname))
+        self.written_paths = [os.path.join(folder, f) for f in files]
+        return os.path.join(folder, "RECREATION.md")
 
 
 def package_versions(names=("torch", "transformers")):
@@ -386,10 +913,14 @@ def checks_only_note(folder):
     """Terminal line for --checks-only: state plainly that no
     RECREATION.md was written, and whether an older one is sitting
     there untouched."""
+    if not folder:
+        return ("checks-only: RECREATION.md not written "
+                "(run without --checks-only for the show-all recreation)")
     path = os.path.join(os.path.abspath(folder), "RECREATION.md")
     if os.path.exists(path):
         return (f"checks-only: RECREATION.md not written; the existing "
-                f"{path} from an earlier show-all run was left untouched")
+                f"{path} (and any RECREATION_rows_*.md parts) from an "
+                f"earlier show-all run were left untouched")
     return ("checks-only: RECREATION.md not written "
             "(run without --checks-only for the show-all recreation)")
 
@@ -412,6 +943,11 @@ def terminal_summary(title, recreation, path):
     for line in counts:
         lines.append(f"counts: {line}")
     lines.append(f"RECREATION.md written to {path}")
+    parts = [p for p in recreation.written_paths
+             if os.path.basename(p) != "RECREATION.md"]
+    if parts:
+        lines.append(f"split per probe: {len(parts)} "
+                     f"RECREATION_rows_*.md part file(s) beside it")
     return "\n".join(lines)
 
 

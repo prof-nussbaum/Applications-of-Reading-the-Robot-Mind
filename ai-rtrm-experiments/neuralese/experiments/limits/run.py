@@ -27,6 +27,18 @@ S15 = "phase_llama_int8_stage15_chasing_r172_records.jsonl"
 S10 = "phase_llama_int8_stage10_r150_records.jsonl"
 
 
+INTRO = (
+    "This page collects where the reading fails, shown in the same "
+    "form as the results so the failures can be read word by word. "
+    "The famous code `007` writes a spy story under every list, and "
+    "its assigned word does not appear among the closest library "
+    "moments. In the chasing stories, one code chasing another, the "
+    "assigned words likewise do not read cleanly. A lighting-up "
+    "story and a night story from the same stages are here too. "
+    "These are limits, not evidence: a different reply on a rerun "
+    "is named as such, and the counts at the end are the summary.")
+
+
 def counts(recs, rows):
     kept = reveal = total = 0
     for probe, row in rows.items():
@@ -60,7 +72,7 @@ def main(checks_only=False):
     #      MATCH / MATCH (near-tie) / DIFFERS.
     # Here: the famous code `007`, the chasing pair `004`/`001`, and the lighting leg -- the failures, with no headline CHECK rows; counts below.
     return V.run_experiment("limits (stages 13, 15, 10)", [S13, S15, S10], [], counts,
-                            out_dir=_os.path.dirname(_os.path.abspath(__file__)),
+                            intro=INTRO, out_dir=_os.path.dirname(_os.path.abspath(__file__)),
                             checks_only=checks_only, grading_plural=False)
 
 
