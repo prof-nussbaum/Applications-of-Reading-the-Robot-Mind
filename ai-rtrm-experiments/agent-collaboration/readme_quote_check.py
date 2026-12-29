@@ -18,11 +18,18 @@ What is extracted from each covered README, and how it is verified:
     after the cosine marker "·": checked against context, not the whole
     source. The nearest library topic word before the value in the README
     (for example "parrot · 0.1993" or the topic inside a quoted fragment)
-    and the exact value must appear together on one line of the source.
-    A decimal with no topic word before it may verify only against the
-    source's summary-table rows.
+    and the exact value must appear adjacent in the source, as one
+    neighbour: "**parrot** 0.1993" in a word-by-word row or "parrot
+    0.1993" in a glance/record row (R-235: same line is not enough, a
+    row holds six neighbours). A decimal with no topic word before it
+    may verify only against the source's summary-table rows.
   - fractions "A/B", counts "A of B", and ranges "A to B of M" (both range
-    endpoints checked): "A/B" or "A of B" must appear in the source text.
+    endpoints checked): "A/B" or "A of B" must appear in the source's
+    Counts footnote section (R-235: navigation text such as "Prompt 15
+    of 18" must never verify a count). Sources with no Counts section
+    (the CHANGELOG correction record, experiment 10's record tables)
+    are searched whole; RECREATION rows parts, which have no Counts
+    section, never verify a fraction.
   - percentages: the exact value must appear in the source text.
   - ranks ("ranks 311", "ranks 311th", "ranks chair 1st", a bare ordinal
     such as "177th", "top-1"): the source must carry that rank, as
@@ -54,11 +61,12 @@ below with its reason, and the number is still verified against that text:
 the Orin retest log for the different-hardware numbers, the CHANGELOG entry
 for the two corrected grading counts, and experiment 10's record tables.
 
-Honest limit: verification is textual, topic-and-value on one source line
-(R-231). A RECREATION.md holds thousands of four-place cosines, so checking
-a value anywhere in the file would pass most typos by accident; requiring
-its topic beside it on the same line catches a changed digit and a swapped
-topic. It does not prove the README sentence around the quote is right.
+Honest limit: verification is textual, topic-and-value adjacent in the
+source (R-231, tightened R-235). A RECREATION.md holds thousands of
+four-place cosines, so checking a value anywhere in the file would pass
+most typos by accident; requiring its topic immediately beside it catches
+a changed digit and a swapped topic. It does not prove the README
+sentence around the quote is right.
 """
 import argparse
 import json
@@ -285,11 +293,17 @@ def _library_counts(root):
             "topic_words": topics}
 
 
-def _counts_section(source_text):
-    """The Counts footnote section of a RECREATION.md, else the whole text."""
+def _counts_section(source_text, required=False):
+    """The Counts footnote section of a RECREATION.md.
+
+    No such section: the whole text, unless required (a RECREATION
+    source), in which case "" -- rows parts carry navigation text
+    ("Prompt 15 of 18") that must never verify a count (R-235)."""
     m = re.search(r"^## Counts (?:footnote|\(footnote\))\s*$",
                   source_text, re.M)
-    return source_text[m.start():] if m else source_text
+    if m:
+        return source_text[m.start():]
+    return "" if required else source_text
 
 
 def _verified(kind, value, sources, library):
@@ -306,13 +320,18 @@ def _verified(kind, value, sources, library):
             number, topic = value
             value_re = r"(?<![\d.])" + re.escape(number) + r"(?![\d])"
             if topic:
-                topic_re = (r"(?<![A-Za-z-])" + re.escape(topic)
-                            + r"(?![A-Za-z-])")
-                for line in text.splitlines():
-                    plain = re.sub(r"[\[\]`*]", "", line)
-                    if re.search(topic_re, plain, re.I) and \
-                            re.search(value_re, plain):
-                        return path
+                plain = re.sub(r"[\[\]`*]", "", text)
+                if topic == "gap":
+                    # A logit gap, not a neighbour: "gap ... -0.0166"
+                    # on one line of the record.
+                    for line in plain.splitlines():
+                        if re.search(r"\bgap\b", line, re.I) and \
+                                re.search(value_re, line):
+                            return path
+                elif re.search(r"(?<![A-Za-z-])" + re.escape(topic) +
+                               r"(?![A-Za-z-])[\s\u00b7:=]*" + value_re,
+                               plain, re.I):
+                    return path
             else:
                 # No topic beside the quote: summary-table rows only.
                 summary = re.search(
@@ -325,13 +344,17 @@ def _verified(kind, value, sources, library):
                 return path
         elif kind == "fraction":
             a, b = value
-            if re.search(rf"(?<![\d/]){a}/{b}(?![\d/])", text) or \
-                    re.search(rf"\b{a}\s+of\s+{b}\b", text):
+            section = _counts_section(
+                text, required=Path(path).name.startswith("RECREATION"))
+            if re.search(rf"(?<![\d/]){a}/{b}(?![\d/])", section) or \
+                    re.search(rf"\b{a}\s+of\s+{b}\b", section):
                 return path
         elif kind == "range":
             lo, hi, total = value
-            if all(re.search(rf"(?<![\d/]){a}/{total}(?![\d/])", text)
-                   or re.search(rf"\b{a}\s+of\s+{total}\b", text)
+            section = _counts_section(
+                text, required=Path(path).name.startswith("RECREATION"))
+            if all(re.search(rf"(?<![\d/]){a}/{total}(?![\d/])", section)
+                   or re.search(rf"\b{a}\s+of\s+{total}\b", section)
                    for a in (lo, hi)):
                 return path
         elif kind == "rank":
@@ -345,7 +368,8 @@ def _verified(kind, value, sources, library):
                     (label and f"{label} library moment" in text):
                 return path
         elif kind == "count":
-            section = _counts_section(text)
+            section = _counts_section(
+                text, required=Path(path).name.startswith("RECREATION"))
             if re.search(rf"(?<![\d/]){value}(?![\d])", section) or \
                     re.search(rf"/{value}(?![\d/])", section):
                 return path

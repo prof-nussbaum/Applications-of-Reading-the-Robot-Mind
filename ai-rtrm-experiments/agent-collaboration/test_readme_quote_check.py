@@ -121,6 +121,31 @@ class QuoteCheckTest(unittest.TestCase):
         self.assertEqual(len(failures), 1)
         self.assertIn("'top-2'", failures[0])
 
+    def test_prompt_heading_does_not_verify_a_count(self):
+        # R-235: "Prompt 9 of 12" navigation text in a RECREATION source
+        # must not verify a quoted count; fractions check the Counts
+        # footnote only.
+        src = self.root / qc.TARGETS[EXP01][0]
+        src.write_text("## Prompt 9 of 12: story\n" + src.read_text())
+        part = src.parent / "RECREATION_rows_true.md"
+        part.write_text("## Prompt 10 of 12: story\n")
+        self.corrupt(EXP01, "8 of 12", "9 of 12")
+        _, failures, _ = qc.check(self.root)
+        self.assertEqual(len(failures), 1)
+        self.assertIn("'9 of 12'", failures[0])
+
+    def test_other_neighbour_in_same_row_does_not_verify(self):
+        # R-235: a row holds six neighbours; "parrot 0.1678" must not
+        # verify from a row reading "**parrot** 0.1665 ... **table**
+        # 0.1678". Topic and value must be adjacent, one neighbour.
+        src = self.root / qc.TARGETS[EXP01][0]
+        part = src.parent / "RECREATION_rows_true.md"
+        part.write_text("| L21 | **parrot** 0.1665<br>**table** 0.1678 |\n")
+        self.corrupt(EXP01, "0.1993", "0.1678")
+        _, failures, _ = qc.check(self.root)
+        self.assertEqual(len(failures), 1)
+        self.assertIn("'0.1678'", failures[0])
+
     def test_missing_source_fails_not_skips(self):
         (self.root / qc.TARGETS[EXP01][0]).unlink()
         _, failures, _ = qc.check(self.root)
