@@ -120,10 +120,29 @@ seconds above include a fresh model load.
 
 `run_all.py` (checks-only, experiments 01–09 + limits in order, one
 shared model process) started 2026-12-29T19:53:40Z on the same x86
-sandbox. Its final exit code, wall time and per-experiment RESULT lines
-are added to this section in the follow-up commit when it exits; the
-sweep above already covers every experiment in both modes, so nothing
-in the committed `RECREATION.md` files depends on this run.
+sandbox. It produced five RESULT lines — 01 MATCH, 02 MATCH,
+03 MATCH (near-tie), 04 MATCH (near-tie), 05 MATCH (near-tie) — and was
+then SIGTERM-killed by the sandbox runtime during experiment 06, about
+66 minutes in, with no exit code. That kill is recorded here rather
+than hidden: `run_all.py` itself did not exit 0 in this retest.
+
+The remaining five experiments were then run `--checks-only`, one
+experiment per process, sequential, on the same machine:
+
+| Folder | Exit | Seconds | Verdict |
+|---|---:|---:|---|
+| 06-plain-word-shelf | 0 | 894 | MATCH (near-tie) |
+| 07-shared-directions-k-sweep | 0 | 367 | MATCH |
+| 08-same-verb-pairs | 0 | 729 | MATCH |
+| 09-position-swap | 0 | 455 | MATCH |
+| limits | 0 | 1172 | MATCH (near-tie) |
+
+So every experiment's checks passed in this retest — 01–05 inside
+`run_all.py`, 06–limits one process each — on top of the both-modes
+sweep above, which already covered every experiment twice. Seconds
+here include each process's own model load. On a machine without the
+sandbox's process-lifetime limit, `python3 run_all.py` runs all ten in
+one process; nothing in the code depends on the split.
 
 ## Checkers
 
