@@ -7,9 +7,14 @@ cosines 0.4379, 0.3983, 0.3837 -- the library is not missing shelf.
 Shelf as a secret code still does not read cleanly in stories; that limit
 stands as recorded. Counts (stage 12 code probes): reveal 0/12,
 all task codes kept 11/12. Three-way verdict (R-197).
+
+Modes (R-226): default show-all writes generated RECREATION.md in
+this folder (terminal summary and file path only); --checks-only is
+the fast existing picked checks, RECREATION.md not written.
 """
 import os as _os, sys as _sys
 _sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "shared", "runner-engine"))
+import recreation as REC
 import verify_common as V
 
 S12 = "phase_llama_int8_stage12_r151_records.jsonl"
@@ -21,7 +26,7 @@ CHECKS = [
     dict(stage=S12, probe="plain-shelf-duck", token="shelf", layer=21,
          setting="pc64", topic="shelf", cos=0.3837, rank=3),
 ]
-def main():
+def main(checks_only=False):
     # Where RTRM happens here, in plain words. The method itself lives
     # once in ../shared/runner-engine/rtrm_runner.py, in the functions
     # hidden_states and neighbours; this file only calls it.
@@ -39,9 +44,11 @@ def main():
     #      MATCH / MATCH (near-tie) / DIFFERS.
     # Here: the plain word `shelf` in the reply, ranks 1-3 at layer 21, pc64, in CHECKS above.
     return V.run_experiment("06 plain-word shelf (stage 12)", [S12], CHECKS,
-                            V.code_counts("06 stage 12", (12, 0, 11)))
+                            V.code_counts("06 stage 12", (12, 0, 11)),
+                            out_dir=_os.path.dirname(_os.path.abspath(__file__)),
+                            checks_only=checks_only)
 
 
 
 if __name__ == "__main__":
-    main()
+    main(checks_only=REC.parse_mode())

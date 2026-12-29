@@ -66,4 +66,4 @@ The method is the Brute Force method, one of three taught in *Applications of Re
 
 ## Run and check
 
-Each experiment folder holds its README, `run.py` (except records-only experiment 10), and `RECORDS.md`. Run all clean runners with [`run_all.py`](run_all.py). Shared single copies live in [`shared/`](shared/); you don't need that folder to read any experiment. Closed earlier models live in [`../archive/`](../archive/).
+Each experiment folder holds its README, `run.py` (except records-only experiment 10), and `RECORDS.md`. Running an experiment's `run.py` with no arguments writes its generated `RECREATION.md` show-all recreation into that folder (terminal summary and file path only); `python3 run.py --checks-only` prints the fast picked CHECK rows and writes nothing. Run all clean runners checks-only with [`run_all.py`](run_all.py). Shared single copies live in [`shared/`](shared/); you don't need that folder to read any experiment. Closed earlier models live in [`../archive/`](../archive/).

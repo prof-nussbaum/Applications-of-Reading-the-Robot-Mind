@@ -9,9 +9,14 @@ DIFFERS exit 1. Counts from records: 12 code probes, reveal 0/12,
 all task codes kept 8/12 (stage 5: 5/6, stage 6: 3/6; the stage-5
 txt grading line "codes retained 6/6" does not match its replies --
 story-002-003-none drops 003).
+
+Modes (R-226): default show-all writes generated RECREATION.md in
+this folder (terminal summary and file path only); --checks-only is
+the fast existing picked checks, RECREATION.md not written.
 """
 import os as _os, sys as _sys
 _sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "shared", "runner-engine"))
+import recreation as REC
 import verify_common as V
 
 S5 = "phase_llama_int8_stage5_records.jsonl"
@@ -22,7 +27,7 @@ CHECKS = [
     dict(stage=S5, probe="story-003-004-true", token="004", layer=27,
          setting="pc64", topic="chair", cos=0.2910),
 ]
-def main():
+def main(checks_only=False):
     # Where RTRM happens here, in plain words. The method itself lives
     # once in ../shared/runner-engine/rtrm_runner.py, in the functions
     # hidden_states and neighbours; this file only calls it.
@@ -40,9 +45,11 @@ def main():
     #      MATCH / MATCH (near-tie) / DIFFERS.
     # Here: reply `003` under the scrambled list (parrot row) and reply `004` under the real list (chair row), in CHECKS above.
     return V.run_experiment("03 other code pairs (stages 5-6)", [S5, S6],
-                            CHECKS, V.code_counts("03 stages 5-6", (12, 0, 8)))
+                            CHECKS, V.code_counts("03 stages 5-6", (12, 0, 8)),
+                            out_dir=_os.path.dirname(_os.path.abspath(__file__)),
+                            checks_only=checks_only)
 
 
 
 if __name__ == "__main__":
-    main()
+    main(checks_only=REC.parse_mode())

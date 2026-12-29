@@ -8,9 +8,14 @@ PREDICTED: exact reply reproduces ("As the sun set over the desert
 horizon, 002 expertly navigated the treacherous terrain, while 001 stood
 watch, ..."); eagle as 001 reads eagle only at L27-raw, identity row
 "High on a rocky cliff, an[ eagle]" 0.3348. No first/second rule.
+
+Modes (R-226): default show-all writes generated RECREATION.md in
+this folder (terminal summary and file path only); --checks-only is
+the fast existing picked checks, RECREATION.md not written.
 """
 import os as _os, sys as _sys
 _sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "shared", "runner-engine"))
+import recreation as REC
 import verify_common as V
 
 S = "phase_llama_int8_stage14_position_swap_r171_records.jsonl"
@@ -18,7 +23,7 @@ CHECKS = [
     dict(stage=S, probe="eagle-kangaroo-position-swap-true", token="001",
          layer=27, setting="raw", topic="eagle", cos=0.3348),
 ]
-def main():
+def main(checks_only=False):
     # Where RTRM happens here, in plain words. The method itself lives
     # once in ../shared/runner-engine/rtrm_runner.py, in the functions
     # hidden_states and neighbours; this file only calls it.
@@ -35,9 +40,11 @@ def main():
     #   5. Compare those rows with the committed records and report
     #      MATCH / MATCH (near-tie) / DIFFERS.
     # Here: reply `001` (eagle, asked second) at layer 27, raw, in CHECKS above.
-    return V.run_experiment("09 position swap", [S], CHECKS)
+    return V.run_experiment("09 position swap", [S], CHECKS,
+                            out_dir=_os.path.dirname(_os.path.abspath(__file__)),
+                            checks_only=checks_only)
 
 
 
 if __name__ == "__main__":
-    main()
+    main(checks_only=REC.parse_mode())

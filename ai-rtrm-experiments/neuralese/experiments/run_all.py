@@ -1,5 +1,12 @@
 #!/usr/bin/env python3
-"""Run every clean runner (01-09 and limits) in one process.
+"""Run every clean runner (01-09 and limits) in one process, checks-only.
+
+run_all always calls each runner with checks_only=True (R-226): the
+fast existing picked CHECK rows, printed to the terminal, and no
+RECREATION.md written in any experiment folder. For the show-all
+recreation of one experiment, run its run.py with no arguments; it
+writes RECREATION.md into its own folder and prints a terminal
+summary and the file path only.
 
 Model and pool load once (verify_common._shared). Each experiment
 self-checks against its committed records with the three-way verdict
@@ -34,11 +41,16 @@ MODULES = [
 ]
 
 if __name__ == "__main__":
+    if sys.argv[1:] not in ([], ["--checks-only"]):
+        print("usage: run_all.py [--checks-only]  (run_all is always "
+              "checks-only; for show-all, run one experiment's run.py "
+              "with no arguments)")
+        sys.exit(2)
     failed, summary = [], []
     for name in MODULES:
         mod = _load(name)
         try:
-            verdict = mod.main() or "MATCH"
+            verdict = mod.main(checks_only=True) or "MATCH"
             summary.append(f"{name}: {verdict}")
         except SystemExit as e:
             if e.code:

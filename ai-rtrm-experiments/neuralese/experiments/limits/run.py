@@ -10,11 +10,16 @@ story under every list (assigned word absent from top-3, as recorded);
 chasing counts reveal 0/12, codes retained 10/12. A different reply here
 is classified three-way (R-197): near-tie |gap| < 0.1 exits 0 if
 counts match; DIFFERS exits 1.
+
+Modes (R-226): default show-all writes generated RECREATION.md in
+this folder (terminal summary and file path only); --checks-only is
+the fast existing picked checks, RECREATION.md not written.
 """
 import os as _os, sys as _sys
 _sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "shared", "runner-engine"))
 import re
 
+import recreation as REC
 import verify_common as V
 
 S13 = "phase_llama_int8_stage13_r165_records.jsonl"
@@ -37,7 +42,7 @@ def counts(recs, rows):
     return "stage15 chasing", (kept, reveal, total) == (10, 0, 12), detail
 
 
-def main():
+def main(checks_only=False):
     # Where RTRM happens here, in plain words. The method itself lives
     # once in ../shared/runner-engine/rtrm_runner.py, in the functions
     # hidden_states and neighbours; this file only calls it.
@@ -54,9 +59,11 @@ def main():
     #   5. Compare those rows with the committed records and report
     #      MATCH / MATCH (near-tie) / DIFFERS.
     # Here: the famous code `007`, the chasing pair `004`/`001`, and the lighting leg -- the failures, with no headline CHECK rows; counts below.
-    return V.run_experiment("limits (stages 13, 15, 10)", [S13, S15, S10], [], counts)
+    return V.run_experiment("limits (stages 13, 15, 10)", [S13, S15, S10], [], counts,
+                            out_dir=_os.path.dirname(_os.path.abspath(__file__)),
+                            checks_only=checks_only, grading_plural=False)
 
 
 
 if __name__ == "__main__":
-    main()
+    main(checks_only=REC.parse_mode())

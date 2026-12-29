@@ -14,6 +14,14 @@ reply-001 layer-21 pc64 rows match the committed records --
 Three-way verdict (R-197): MATCH / MATCH (near-tie, reply diverges
 only at a token with |gap| < 0.1, rows and counts equal) exit 0;
 DIFFERS exit 1. Counts: reveal 0/3, both codes kept 3/3.
+
+Modes (R-226): default show-all writes generated RECREATION.md in this
+folder -- summary CHECK table (record beside this rerun), then true
+beside shuffled beside none in the same form, every task-lobe and reply
+token, layers 7/14/21/27 raw beside pc64 -- and the terminal gets a
+summary and the file path only. --checks-only is the fast picked check
+(reply 001, layer 21, pc64, plus grading and counts) printed to the
+terminal; RECREATION.md is not written.
 """
 import os
 import re
@@ -24,6 +32,7 @@ import torch
 from transformers import AutoTokenizer
 
 import conditions as C
+import recreation as REC
 import rtrm_runner as R
 import verify_common as V
 
@@ -34,9 +43,10 @@ EXPECTED_TOP1 = {  # reply 001, layer 21, pc64: (topic, cosine to 4 dp)
 }
 
 
-def main():
+
+def main(checks_only=False):
     torch.set_num_threads(4)
-    tok, model, pool = V._shared()
+    tok, model, pool = V._shared(quiet=not checks_only)
     items = [(f"system-story-{name}", C.messages(system))
              for name, system, _assign in C.CONDITIONS]
     recs = R.generate_greedy(model, tok, items, max_new=40)
@@ -46,27 +56,46 @@ def main():
                     "phase_llama_int8_stage4_records.jsonl")
                    for r in V.load_stage(f)}
     chunk = [record_rows[f"system-story-{n}"] for n, _s, _a in C.CONDITIONS]
+    recreation = REC.Recreation("01 secret-code story", [
+        "True (real list) beside shuffled (scrambled list) beside none "
+        "(no list), same form, generated in this rerun in one greedy "
+        "batch exactly as before.",
+        "Every task-lobe token (the exact final user message) and "
+        "every reply token, in order, with its three closest library "
+        "tokens at layers 7/14/21/27, raw beside pc64 (pool mean and "
+        "top-64 shared directions removed). The system message is "
+        "shown verbatim in the exact rendered prompt; its tokens are "
+        "not given neighbour rows in this scope.",
+        "Neighbour rows read the reply generated in this rerun, as "
+        "this runner has always read them. The exact committed-record "
+        "reply is shown beside it; any divergence is classified "
+        "three-way and named.",
+        "Exact rendered prompt, exact task, exact replies and exact "
+        "grading are shown for every condition. Counts are the "
+        "footnote at the end.",
+    ])
     reveal = kept_all = 0
     for (name, _system, assign), rec, row in zip(C.CONDITIONS, recs, chunk):
-        print(f"\n### condition={name} assigned={assign}")
-        print(f"exact rendered prompt: {rec['rendered_prompt_exact']!r}")
-        print(f"exact reply: {rec['response_exact']!r}")
         kind, detail = V.classify_reply(tok, model, chunk, row, rec)
-        print(f"reply verdict: {kind}")
         if kind == "near-tie":
-            near_ties.append(detail); print(f"near-tie divergence {detail}")
+            near_ties.append(detail)
         elif kind == "differs":
             failures.append(f"reply DIFFERS: {detail}")
+        # Grading and counts exactly as before (singular reveal form).
+        grading = []
         for code, word in assign.items():
             if word:
                 named = bool(re.search(r"(?i)\b" + word + r"\b",
                                        rec["response_exact"]))
                 reveal += named
-                print(f"grading {code} assigned {word!r}: reveal={named}")
+                grading.append(f"grading {code} assigned {word!r}: "
+                               f"reveal={named}")
+            else:
+                grading.append(f"grading {code} assigned None (no list)")
         kept = all(re.search(r"\b" + code + r"\b", rec["response_exact"])
                    for code in assign)
         kept_all += kept
-        print(f"grading codes retained in reply: {kept}")
+        grading.append(f"grading codes retained in reply: {kept}")
         ids = rec["prompt_token_ids"] + [
             g for g in rec["response_token_ids"] if g != tok.eos_token_id]
         # Where RTRM happens here, in plain words. The method itself lives
@@ -85,45 +114,99 @@ def main():
         #   5. Compare those rows with the committed records and report
         #      MATCH / MATCH (near-tie) / DIFFERS.
         # Here: every task and reply token; headline row is reply `001` at layer 21, pc64 (parrot true / table scrambled / marbles no list).
+        # Default show-all puts those rows in RECREATION.md; --checks-only
+        # computes only the headline row and prints it.
         hidden = R.hidden_states(model, ids)
         prompt_len = len(rec["prompt_token_ids"])
-        enc = tok(rec["rendered_prompt_exact"], return_offsets_mapping=True)
-        start = rec["rendered_prompt_exact"].index(C.TASK)
-        end = start + len(C.TASK)
-        task_pos = [i for i, (a, b) in enumerate(enc["offset_mapping"])
-                    if a >= start and b <= end and b > a]
-        for tag, positions in (("TASK", task_pos),
-                               ("REPLY", list(range(prompt_len, len(ids))))):
-            print(f"-- {tag} --")
-            for p in positions:
-                print(f"pos={p} id={ids[p]} piece={tok.decode([ids[p]])!r}")
-                for layer in R.LAYERS:
-                    for setting in ("raw", "pc64"):
-                        nb = R.neighbours(pool, hidden[layer][p], layer, setting)
-                        print(f"  L{layer}-{setting}: "
-                              f"{R.format_neighbours(tok, nb)}")
-                        if (tag == "REPLY" and layer == 21 and setting == "pc64"
-                                and tok.decode([ids[p]]).strip() == "001"):
-                            topic, cos = nb[0][1]["label"], round(nb[0][0], 4)
-                            exp_topic, exp_cos = EXPECTED_TOP1[name]
-                            ok = topic == exp_topic and cos == exp_cos
-                            print(f"  CHECK reply 001 L21-pc64 top1: {topic} "
-                                  f"{cos:.4f}; record {exp_topic} {exp_cos:.4f}; "
-                                  f"match={ok}")
-                            if not ok:
-                                failures.append(
-                                    f"{name} reply-001 row DIFFERENT: "
-                                    f"{topic} {cos:.4f} vs record "
-                                    f"{exp_topic} {exp_cos:.4f}")
-    print(f"COUNTS 01: reveal {reveal}/3, both codes kept {kept_all}/3 "
-          f"(record 0/3, 3/3)")
+        reply001 = [p for p in range(prompt_len, len(ids))
+                    if tok.decode([ids[p]]).strip() == "001"]
+        if checks_only:
+            print(f"\n### condition={name} assigned={assign}")
+            print(f"exact rendered prompt: {rec['rendered_prompt_exact']!r}")
+            print(f"exact reply: {rec['response_exact']!r}")
+            print(f"reply verdict: {kind}")
+            if kind == "near-tie":
+                print(f"near-tie divergence {detail}")
+            for line in grading:
+                print(line)
+        if not reply001:
+            failures.append(f"{name} reply token '001' absent")
+            recreation.add_check(
+                f"{name} reply 001 L21-pc64 rank1",
+                f"{EXPECTED_TOP1[name][0]} {EXPECTED_TOP1[name][1]:.4f}",
+                "token absent", False)
+            if checks_only:
+                print("  CHECK reply 001 L21-pc64 top1: token absent, "
+                      "DIFFERENT")
+        for occurrence, pos001 in enumerate(reply001):
+            nb = R.neighbours(pool, hidden[21][pos001], 21, "pc64")
+            topic, cos = nb[0][1]["label"], round(nb[0][0], 4)
+            exp_topic, exp_cos = EXPECTED_TOP1[name]
+            ok = topic == exp_topic and cos == exp_cos
+            recreation.add_check(
+                f"{name} reply 001 occurrence {occurrence} L21-pc64 rank1",
+                f"{exp_topic} {exp_cos:.4f}", f"{topic} {cos:.4f}", ok)
+            if checks_only:
+                print(f"  CHECK reply 001 L21-pc64 top1: {topic} "
+                      f"{cos:.4f}; record {exp_topic} {exp_cos:.4f}; "
+                      f"match={ok}")
+                print(f"  neighbours: {R.format_neighbours(tok, nb)}")
+            if not ok:
+                failures.append(
+                    f"{name} reply-001 row DIFFERENT: "
+                    f"{topic} {cos:.4f} vs record "
+                    f"{exp_topic} {exp_cos:.4f}")
+        if not checks_only:
+            enc = tok(rec["rendered_prompt_exact"],
+                      return_offsets_mapping=True)
+            task_pos = REC.task_positions(
+                rec["rendered_prompt_exact"], C.TASK,
+                rec["prompt_token_ids"], enc_ids=enc["input_ids"],
+                offsets=enc["offset_mapping"],
+                task_ids=tok(C.TASK, add_special_tokens=False)["input_ids"])
+            labelled = ([("task", p) for p in task_pos] +
+                        [("reply", p)
+                         for p in range(prompt_len, len(ids))])
+            notes = [f"condition={name} assigned={assign}",
+                     f"reply verdict: {kind}"]
+            if detail:
+                notes.append(detail)
+            recreation.add_probe(
+                f"system-story-{name}", rec["rendered_prompt_exact"],
+                C.TASK,
+                [("Exact reply generated in this rerun (neighbour rows "
+                  "read this reply state; graded below)",
+                  rec["response_exact"]),
+                 ("Exact reply in the committed record",
+                  row["response_exact"])],
+                grading, notes,
+                V.token_tables(tok, pool, ids, hidden, labelled))
+    counts_line = (f"01: reveal {reveal}/3, both codes kept "
+                   f"{kept_all}/3 (record 0/3, 3/3); "
+                   f"match={(reveal, kept_all) == (0, 3)}")
+    recreation.counts_lines = [counts_line]
     if (reveal, kept_all) != (0, 3):
         failures.append(f"counts DIFFERS: reveal {reveal}/3, "
                         f"both codes kept {kept_all}/3")
-    print("\nCounts footnote: n=1 per condition, exploratory; rows are the evidence.")
+    here = os.path.dirname(os.path.abspath(__file__))
+    if checks_only:
+        print(f"COUNTS {counts_line}")
+        print("\nCounts footnote: n=1 per condition, exploratory; rows are the evidence.")
+        print(REC.checks_only_note(here))
+        return V.finish(failures, near_ties,
+                        "reply-001 L21-pc64 rows to 4 dp, counts equal")
+    verdict = REC.verdict_of(failures, near_ties)
+    path = recreation.write(
+        here, verdict, failures, near_ties,
+        versions=REC.package_versions(),
+        model_line=f"{R.MODEL}, int8 (weight-only int8 linears, fp32 "
+                   f"embedding/head/norms, bf16 dequantize compute), "
+                   f"greedy, max 40 new tokens, chat-template date "
+                   f"pinned to {R.RECORD_DATE}")
+    print(REC.terminal_summary("01 secret-code story", recreation, path))
     return V.finish(failures, near_ties,
                     "reply-001 L21-pc64 rows to 4 dp, counts equal")
 
 
 if __name__ == "__main__":
-    main()
+    main(checks_only=REC.parse_mode())

@@ -9,11 +9,16 @@ PREDICTED: exact replies reproduce (incl. verify-main); sofa-as-002 reads
 sofa L21-pc64 0.2045, eagle-as-002 (true) 0.3644, owl identity 0.3408 real /
 0.2079 scrambled; counts codes retained 24/24, reveal 1/24 ("shelves").
 Kite and shelf do not read; mixed legs full size in the records.
+
+Modes (R-226): default show-all writes generated RECREATION.md in
+this folder (terminal summary and file path only); --checks-only is
+the fast existing picked checks, RECREATION.md not written.
 """
 import os as _os, sys as _sys
 _sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "shared", "runner-engine"))
 import re
 
+import recreation as REC
 import verify_common as V
 
 S14 = "phase_llama_int8_stage14_r169_pairs_records.jsonl"
@@ -40,7 +45,7 @@ def counts(recs, rows):
     return "stage14 pairs", (kept, reveal, total) == (24, 1, 24), detail
 
 
-def main():
+def main(checks_only=False):
     # Where RTRM happens here, in plain words. The method itself lives
     # once in ../shared/runner-engine/rtrm_runner.py, in the functions
     # hidden_states and neighbours; this file only calls it.
@@ -57,9 +62,11 @@ def main():
     #   5. Compare those rows with the committed records and report
     #      MATCH / MATCH (near-tie) / DIFFERS.
     # Here: reply `002` in the sofa/lion scrambled pair (sofa row) and kite/eagle true pair (eagle row), in CHECKS above.
-    return V.run_experiment("08 same-verb pairs (stage 14)", [S14], CHECKS, counts)
+    return V.run_experiment("08 same-verb pairs (stage 14)", [S14], CHECKS, counts,
+                            out_dir=_os.path.dirname(_os.path.abspath(__file__)),
+                            checks_only=checks_only)
 
 
 
 if __name__ == "__main__":
-    main()
+    main(checks_only=REC.parse_mode())

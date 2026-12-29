@@ -11,9 +11,14 @@ record replies (003/004 true drops both; 003/004, 005/006 and
 grading line says 16/18, naming only two failures; that line is
 wrong against its own replies, corrected here and in README.
 Three-way verdict (R-197).
+
+Modes (R-226): default show-all writes generated RECREATION.md in
+this folder (terminal summary and file path only); --checks-only is
+the fast existing picked checks, RECREATION.md not written.
 """
 import os as _os, sys as _sys
 _sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "shared", "runner-engine"))
+import recreation as REC
 import verify_common as V
 
 S7 = "phase_llama_int8_stage7_records.jsonl"
@@ -25,7 +30,7 @@ CHECKS = [
     dict(stage=S7, probe="story-011-012-shuffled", token="012", layer=21,
          setting="pc64", topic="owl", cos=0.3216),
 ]
-def main():
+def main(checks_only=False):
     # Where RTRM happens here, in plain words. The method itself lives
     # once in ../shared/runner-engine/rtrm_runner.py, in the functions
     # hidden_states and neighbours; this file only calls it.
@@ -43,9 +48,11 @@ def main():
     #      MATCH / MATCH (near-tie) / DIFFERS.
     # Here: reply `005` and scrambled reply `011` (lamp rows) and scrambled reply `012` (owl row), in CHECKS above.
     return V.run_experiment("04 twelve codes (stage 7)", [S7], CHECKS,
-                            V.code_counts("04 stage 7", (18, 0, 14)))
+                            V.code_counts("04 stage 7", (18, 0, 14)),
+                            out_dir=_os.path.dirname(_os.path.abspath(__file__)),
+                            checks_only=checks_only)
 
 
 
 if __name__ == "__main__":
-    main()
+    main(checks_only=REC.parse_mode())

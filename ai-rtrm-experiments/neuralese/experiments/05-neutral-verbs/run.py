@@ -9,9 +9,14 @@ run_limits.py; their exact replies are still verified here.
 Counts from records (stages 8/10/11/12 code probes): 39 probes,
 reveal 0/39, all task codes kept 35/39 (8/9 + 8/9 + 8/9 + 11/12).
 Three-way verdict (R-197).
+
+Modes (R-226): default show-all writes generated RECREATION.md in
+this folder (terminal summary and file path only); --checks-only is
+the fast existing picked checks, RECREATION.md not written.
 """
 import os as _os, sys as _sys
 _sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "shared", "runner-engine"))
+import recreation as REC
 import verify_common as V
 
 S8 = "phase_llama_int8_stage8_r149_records.jsonl"
@@ -28,7 +33,7 @@ CHECKS = [
     dict(stage=S12, probe="rainy-008-true", token="008", layer=27,
          setting="pc64", topic="robin", cos=0.2715),
 ]
-def main():
+def main(checks_only=False):
     # Where RTRM happens here, in plain words. The method itself lives
     # once in ../shared/runner-engine/rtrm_runner.py, in the functions
     # hidden_states and neighbours; this file only calls it.
@@ -47,9 +52,11 @@ def main():
     # Here: reply `009`/`003` (duck rows), reply `010` (eagle row) and reply `008` (robin row), in CHECKS above.
     return V.run_experiment("05 neutral verbs (stages 8,10,11,12)",
                             [S8, S10, S11, S12], CHECKS,
-                            V.code_counts("05 stages 8/10/11/12", (39, 0, 35)))
+                            V.code_counts("05 stages 8/10/11/12", (39, 0, 35)),
+                            out_dir=_os.path.dirname(_os.path.abspath(__file__)),
+                            checks_only=checks_only)
 
 
 
 if __name__ == "__main__":
-    main()
+    main(checks_only=REC.parse_mode())
