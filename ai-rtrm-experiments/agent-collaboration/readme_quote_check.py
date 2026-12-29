@@ -12,8 +12,12 @@ What is extracted from each covered README, and how it is verified:
 
   - decimals with at least two decimal places (the cosines and logit gaps
     these pages quote are four places), plus a one-place decimal directly
-    after the cosine marker "·": the exact value must appear, as a whole
-    number token, in the source text.
+    after the cosine marker "·": checked against context, not the whole
+    source. The nearest library topic word before the value in the README
+    (for example "parrot · 0.1993" or the topic inside a quoted fragment)
+    and the exact value must appear together on one line of the source.
+    A decimal with no topic word before it may verify only against the
+    source's summary-table rows.
   - fractions "A/B", counts "A of B", and ranges "A to B of M" (both range
     endpoints checked): "A/B" or "A of B" must appear in the source text.
   - percentages: the exact value must appear in the source text.
@@ -44,12 +48,11 @@ below with its reason, and the number is still verified against that text:
 the Orin retest log for the different-hardware numbers, the CHANGELOG entry
 for the two corrected grading counts, and experiment 10's record tables.
 
-Honest limit: verification is textual presence in the source, as R-226
-specifies. A RECREATION.md holds thousands of four-place cosines, so a
-wrong-but-plausible cosine could coincide with an unrelated row and pass.
-What this checker does catch is the failure it was built for: a README
-number that was hand-copied wrong, or that drifted when the generated
-source changed, no longer appears in the source at all.
+Honest limit: verification is textual, topic-and-value on one source line
+(R-231). A RECREATION.md holds thousands of four-place cosines, so checking
+a value anywhere in the file would pass most typos by accident; requiring
+its topic beside it on the same line catches a changed digit and a swapped
+topic. It does not prove the README sentence around the quote is right.
 """
 import argparse
 import json
@@ -150,7 +153,7 @@ def _line_of(text, offset):
     return text.count("\n", 0, offset) + 1
 
 
-def extract(text):
+def extract(text, topics=()):
     """Yield (kind, quote_text, value, line) for each quoted number.
 
     value is the comparable payload: a string for decimals/percentages, an
@@ -216,7 +219,27 @@ def extract(text):
             return None
         return m.group(0)
 
-    take("decimal", r"(?<![\w.])-?\d+\.\d+(?![\d])", decimal_value)
+    def decimal_quote(m):
+        value = decimal_value(m)
+        if value is None:
+            return None
+        # Nearest library topic before the value, within a short window.
+        # Brackets are removed first so a split topic ("par[rot]") counts.
+        window = re.sub(r"[\[\]`*]", "", text[max(0, m.start() - 300):m.start()])
+        if re.search(r"\bgap\s*$", window, re.I):
+            return (value, "gap")  # a logit gap, not a cosine topic
+        topic, topic_end = None, -1
+        for candidate in topics:
+            for hit in re.finditer(
+                    r"(?<![A-Za-z-])" + re.escape(candidate) + r"(?![A-Za-z-])",
+                    window, re.I):
+                if hit.end() > topic_end or (
+                        hit.end() == topic_end and topic
+                        and len(candidate) > len(topic)):
+                    topic, topic_end = candidate.lower(), hit.end()
+        return (value, topic)
+
+    take("decimal", r"(?<![\w.])-?\d+\.\d+(?![\d])", decimal_quote)
 
     # Ranks: "ranks 311", "ranks 311th", "ranks chair 1st", then any
     # remaining bare ordinal ("177th"), then "top-1".
@@ -252,7 +275,8 @@ def _library_counts(root):
             if line.strip():
                 sentences += 1
                 topics.add(json.loads(line)["topic"])
-    return {"sentences": sentences, "topics": len(topics)}
+    return {"sentences": sentences, "topics": len(topics),
+            "topic_words": topics}
 
 
 def _counts_section(source_text):
@@ -271,7 +295,24 @@ def _verified(kind, value, sources, library):
         what, n = value
         return "library files (counted)" if library[what] == n else None
     for path, text in sources:
-        if kind == "decimal" or kind == "percent":
+        if kind == "decimal":
+            number, topic = value
+            value_re = r"(?<![\d.])" + re.escape(number) + r"(?![\d])"
+            if topic:
+                topic_re = (r"(?<![A-Za-z-])" + re.escape(topic)
+                            + r"(?![A-Za-z-])")
+                for line in text.splitlines():
+                    plain = re.sub(r"[\[\]`*]", "", line)
+                    if re.search(topic_re, plain, re.I) and \
+                            re.search(value_re, plain):
+                        return path
+            else:
+                # No topic beside the quote: summary-table rows only.
+                summary = re.search(
+                    r"^## Summary.*?(?=^## |\Z)", text, re.M | re.S)
+                if summary and re.search(value_re, summary.group(0)):
+                    return path
+        elif kind == "percent":
             if re.search(r"(?<![\d.])" + re.escape(value) + r"(?![\d])", text):
                 return path
         elif kind == "fraction":
@@ -321,7 +362,8 @@ def check(root):
                 failures.append(f"{readme_rel}: declared source is missing: {rel}")
             else:
                 sources.append((rel, src.read_text(errors="replace")))
-        for kind, quote, value, line in extract(readme.read_text(errors="replace")):
+        for kind, quote, value, line in extract(
+                readme.read_text(errors="replace"), library["topic_words"]):
             checked += 1
             where = _verified(kind, value, sources, library)
             detail.append((readme_rel, line, kind, quote, where))

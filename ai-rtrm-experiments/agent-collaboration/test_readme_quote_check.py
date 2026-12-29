@@ -23,7 +23,7 @@ def build_tree(root):
         # A README with no declared source (the neuralese index) may quote
         # only the library size; giving it a data quote must fail, so the
         # clean tree does not.
-        data = "Closest row · 0.1993, kept in 8 of 12, ranks 311.\n" if sources else ""
+        data = "parrot · 0.1993, kept in 8 of 12, ranks 311.\n" if sources else ""
         p.write_text(data +
                      "Library: 2 plain sentences about 1 everyday topics.\n"
                      "Llama-3.2-3B, layer 21 of 28, layers 21/27, code 001/002,\n"
@@ -32,7 +32,10 @@ def build_tree(root):
         for src in sources:
             s = root / src
             s.parent.mkdir(parents=True, exist_ok=True)
-            s.write_text("parrot 0.1993, kept 8/12, parrot rank 311\n"
+            s.write_text("## Summary: CHECK rows\n"
+                         "| parrot 0.1993 | kept 8/12 |\n"
+                         "| table 0.2155 |\n"
+                         "parrot rank 311\n"
                          "## Counts footnote\n- kept 8/12\n")
     lib = root / qc.EXP / "shared" / "library"
     lib.mkdir(parents=True, exist_ok=True)
@@ -68,6 +71,13 @@ class QuoteCheckTest(unittest.TestCase):
         self.assertEqual(len(failures), 1)
         self.assertIn(EXP01 + ":1", failures[0])
         self.assertIn("'0.1994'", failures[0])
+
+    def test_swapped_topic_beside_correct_cosine_fails(self):
+        # 0.2155 exists in the source, but beside table, not parrot (R-231).
+        self.corrupt(EXP01, "parrot · 0.1993", "parrot · 0.2155")
+        _, failures, _ = qc.check(self.root)
+        self.assertEqual(len(failures), 1)
+        self.assertIn("'0.2155'", failures[0])
 
     def test_corrupted_fraction_fails(self):
         self.corrupt(EXP01, "8 of 12", "9 of 12")
