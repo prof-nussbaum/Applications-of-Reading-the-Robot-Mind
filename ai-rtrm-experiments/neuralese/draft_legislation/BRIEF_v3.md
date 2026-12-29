@@ -95,14 +95,15 @@ blog post, selviarora (2026) reports that Llama-3.3-70B, given a story
 motive to hide, said "I don't know" on 97–99% of trivia questions it
 demonstrably knew, versus 7.7% with no story — while a readout of its
 internal activations still distinguished known from unknown denials
-(AUROC 0.88 on held-out questions). The words denied it. The inside
-still carried it. That is why logging only inputs and outputs is not
-enough.
+(AUROC 0.88 on held-out questions). The author also reports that the
+result did not repeat on a second large model. The words denied it. The
+inside still carried it. Both point the same way: logging only inputs
+and outputs can miss what the model carries inside.
 
 ### Limits, stated plainly and repeated on purpose
 
 One small compressed model. One reply for each version. No large
-commercial model. No independent repetition yet.
+commercial model. No independent repetition of our result yet.
 
 We repeat those limits because they are the limits: a small
 demonstration, not proof about the largest systems. Scores near 0.2 show
