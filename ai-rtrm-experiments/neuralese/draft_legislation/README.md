@@ -8,7 +8,7 @@ here; earlier versions remain in the Git history.
   Intelligence Act," discussion draft v2, 24 December 2026
   (2,505 words).
 - [BRIEF_v3.md](./BRIEF_v3.md) — the plain-English brief for a Member
-  of Congress, v3, 27 December 2026 (1,703 words). It leads with why
+  of Congress, v3, 27 December 2026 (1,733 words). It leads with why
   checking input and output is not enough, and adds the
   record-keeping proposal in plain words.
 
