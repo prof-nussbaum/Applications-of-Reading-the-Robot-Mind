@@ -33,6 +33,21 @@ CHECKS = [
     dict(stage=S12, probe="rainy-008-true", token="008", layer=27,
          setting="pc64", topic="robin", cos=0.2715),
 ]
+INTRO = (
+    "This page widens the secret-code story in two directions at "
+    "once: more code pairs, and more ways of asking -- a story, a "
+    "chasing story, what a code looked like this morning, a code "
+    "lighting up another, a code at night, a rainy day, a meeting, "
+    "describing a code to a child. The verbs are kept as neutral as "
+    "we could make them, so the verb itself does not hand the model "
+    "the secretly assigned word. Each prompt is run with the real "
+    "code list, a scrambled list, and no list at all, and every word "
+    "of each request and reply gets its three closest moments in a "
+    "library of plain, labelled sentences. One prompt asks about a "
+    "shelf and a duck in plain words, as a check that the library "
+    "itself can read those words.")
+
+
 def main(checks_only=False):
     # Where RTRM happens here, in plain words. The method itself lives
     # once in ../shared/runner-engine/rtrm_runner.py, in the functions
@@ -53,7 +68,7 @@ def main(checks_only=False):
     return V.run_experiment("05 neutral verbs (stages 8,10,11,12)",
                             [S8, S10, S11, S12], CHECKS,
                             V.code_counts("05 stages 8/10/11/12", (39, 0, 35)),
-                            out_dir=_os.path.dirname(_os.path.abspath(__file__)),
+                            intro=INTRO, out_dir=_os.path.dirname(_os.path.abspath(__file__)),
                             checks_only=checks_only)
 
 

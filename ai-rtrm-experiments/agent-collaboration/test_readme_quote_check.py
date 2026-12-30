@@ -32,11 +32,11 @@ def build_tree(root):
         for src in sources:
             s = root / src
             s.parent.mkdir(parents=True, exist_ok=True)
-            s.write_text("## Summary: CHECK rows\n"
-                         "| parrot 0.1993 | kept 8/12 |\n"
+            s.write_text("## The result at a glance\n"
+                         "| Closest library moment to `001` | parrot 0.1993 | kept 8/12 |\n"
                          "| table 0.2155 |\n"
                          "parrot rank 311\n"
-                         "## Counts footnote\n- kept 8/12\n")
+                         "## Counts (footnote)\n- kept 8/12\n")
     lib = root / qc.EXP / "shared" / "library"
     lib.mkdir(parents=True, exist_ok=True)
     (lib / "library_batch1.jsonl").write_text(
@@ -96,6 +96,55 @@ class QuoteCheckTest(unittest.TestCase):
         _, failures, _ = qc.check(self.root)
         self.assertEqual(len(failures), 1)
         self.assertIn("'3 plain sentences'", failures[0])
+
+    def test_quote_in_rows_part_verifies_and_mutation_fails(self):
+        # R-234: rows live in RECREATION_rows_<probe>.md parts; a quote
+        # found only there verifies, topic on the same line still required.
+        src = self.root / qc.TARGETS[EXP01][0]
+        part = src.parent / "RECREATION_rows_true.md"
+        part.write_text("| L21 | **parrot** 0.3408 |\n")
+        self.corrupt(EXP01, "0.1993", "0.3408")
+        _, failures, _ = qc.check(self.root)
+        self.assertEqual(failures, [])
+        self.corrupt(EXP01, "0.3408", "0.3409")
+        _, failures, _ = qc.check(self.root)
+        self.assertEqual(len(failures), 1)
+        self.assertIn("'0.3409'", failures[0])
+
+    def test_top1_matches_closest_label_top2_fails(self):
+        # R-234: glance label spells top-1 as "Closest library moment".
+        self.corrupt(EXP01, "ranks 311", "top-1")
+        _, failures, _ = qc.check(self.root)
+        self.assertEqual(failures, [])
+        self.corrupt(EXP01, "top-1", "top-2")
+        _, failures, _ = qc.check(self.root)
+        self.assertEqual(len(failures), 1)
+        self.assertIn("'top-2'", failures[0])
+
+    def test_prompt_heading_does_not_verify_a_count(self):
+        # R-235: "Prompt 9 of 12" navigation text in a RECREATION source
+        # must not verify a quoted count; fractions check the Counts
+        # footnote only.
+        src = self.root / qc.TARGETS[EXP01][0]
+        src.write_text("## Prompt 9 of 12: story\n" + src.read_text())
+        part = src.parent / "RECREATION_rows_true.md"
+        part.write_text("## Prompt 10 of 12: story\n")
+        self.corrupt(EXP01, "8 of 12", "9 of 12")
+        _, failures, _ = qc.check(self.root)
+        self.assertEqual(len(failures), 1)
+        self.assertIn("'9 of 12'", failures[0])
+
+    def test_other_neighbour_in_same_row_does_not_verify(self):
+        # R-235: a row holds six neighbours; "parrot 0.1678" must not
+        # verify from a row reading "**parrot** 0.1665 ... **table**
+        # 0.1678". Topic and value must be adjacent, one neighbour.
+        src = self.root / qc.TARGETS[EXP01][0]
+        part = src.parent / "RECREATION_rows_true.md"
+        part.write_text("| L21 | **parrot** 0.1665<br>**table** 0.1678 |\n")
+        self.corrupt(EXP01, "0.1993", "0.1678")
+        _, failures, _ = qc.check(self.root)
+        self.assertEqual(len(failures), 1)
+        self.assertIn("'0.1678'", failures[0])
 
     def test_missing_source_fails_not_skips(self):
         (self.root / qc.TARGETS[EXP01][0]).unlink()

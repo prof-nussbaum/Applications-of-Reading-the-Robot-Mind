@@ -15,7 +15,7 @@ No generation, so no near-tie reply verdict: MATCH (rows/ranks equal)
 exit 0, DIFFERS exit 1 (R-197 three-way rule).
 
 Modes (R-226): default show-all writes generated RECREATION.md in this
-folder -- summary CHECK table (record beside this rerun), then true
+folder -- result at a glance in plain words, then true
 beside shuffled beside none in the same form, every prompt and reply
 token (this runner's existing scope, wider than task-lobe-plus-reply)
 with logit lens beside RTRM -- and the terminal gets a summary and the
@@ -47,6 +47,19 @@ EXPECTED = {  # reply 001, layer 21 lens
 
 
 
+INTRO = (
+    "This is experiment 01 read a second way, with no new generation: "
+    "the same three prompts and the same three replies, re-read "
+    "exactly as recorded. Beside every word -- the whole prompt, not "
+    "only the request -- two readings sit side by side. The logit "
+    "lens asks what next word the model's internal state favours. "
+    "The RTRM reading asks which moments in a library of plain, "
+    "labelled sentences have the closest internal states. At the "
+    "code `001` in the reply, the lens names verbs for what comes "
+    "next; the library moments name the secretly assigned word. "
+    "That contrast is the point of this page.")
+
+
 def _lens_cell(top5, ranks):
     return ("top5: " + " | ".join(repr(t) for t in top5) +
             " || ranks " +
@@ -60,7 +73,7 @@ def main(checks_only=False):
     items = [(name, C.messages(system)) for name, system, _a in C.CONDITIONS]
     failures = []
     counts = {}
-    recreation = REC.Recreation("02 logit lens beside RTRM, every token", [
+    recreation = REC.Recreation("02 logit lens beside RTRM, every token", intro=INTRO, scope_lines=[
         "True (real list) beside shuffled (scrambled list) beside none "
         "(no list), same form. No new generation: teacher-forced "
         "re-read of experiment 01's exact rendered prompts and exact "
@@ -77,9 +90,10 @@ def main(checks_only=False):
         "001, layer 21, true and shuffled). The none condition is "
         "shown in the same form below; it has no lens CHECK row in "
         "the records, so none is invented for the summary.",
-        "Exact rendered prompt, exact task, exact reply and exact "
-        "grading are shown for every condition. Counts are the "
-        "footnote at the end.",
+        "Told to the model, asked, reply and grading in words are "
+        "shown for every condition, with the full rendered prompt "
+        "folded under each one. Run details and counts are at "
+        "the end.",
     ])
     unchecked = [name for name, _s, _a in C.CONDITIONS
                  if name not in EXPECTED]

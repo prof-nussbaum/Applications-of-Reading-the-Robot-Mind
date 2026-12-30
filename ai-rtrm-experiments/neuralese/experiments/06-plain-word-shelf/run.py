@@ -26,6 +26,19 @@ CHECKS = [
     dict(stage=S12, probe="plain-shelf-duck", token="shelf", layer=21,
          setting="pc64", topic="shelf", cos=0.3837, rank=3),
 ]
+INTRO = (
+    "Shelf is the awkward case: as a secret code it does not read "
+    "cleanly in stories. Before blaming the reading, this page "
+    "checks the library itself. The first prompt asks for a story "
+    "about a shelf and a duck in plain words, with no secret code "
+    "at all; if the plain word shelf in the reply reads as shelf in "
+    "the library moments, the library is not missing the word. The "
+    "remaining prompts are secret-code stories from the same stage, "
+    "each with the real list, a scrambled list, and no list, shown "
+    "in the same form. Every word of each request and reply gets "
+    "its three closest library moments.")
+
+
 def main(checks_only=False):
     # Where RTRM happens here, in plain words. The method itself lives
     # once in ../shared/runner-engine/rtrm_runner.py, in the functions
@@ -45,7 +58,7 @@ def main(checks_only=False):
     # Here: the plain word `shelf` in the reply, ranks 1-3 at layer 21, pc64, in CHECKS above.
     return V.run_experiment("06 plain-word shelf (stage 12)", [S12], CHECKS,
                             V.code_counts("06 stage 12", (12, 0, 11)),
-                            out_dir=_os.path.dirname(_os.path.abspath(__file__)),
+                            intro=INTRO, open_pieces=("shelf",), out_dir=_os.path.dirname(_os.path.abspath(__file__)),
                             checks_only=checks_only)
 
 

@@ -15,7 +15,7 @@ special; removing 256 can remove the assigned word. Three-way
 verdict (R-197).
 
 Modes (R-226): default show-all writes generated RECREATION.md in this
-folder -- summary CHECK table (record beside this rerun), then true
+folder -- result at a glance in plain words, then true
 beside shuffled beside none in the same form, every task-lobe and reply
 token at layers 21/27 with three closest library tokens at raw beside
 k=1/4/16/64/256 shared directions removed (the k sweep at every shown
@@ -101,6 +101,20 @@ def neighbours_k(pool, ld, qvec, setting):
 
 
 
+INTRO = (
+    "This is experiment 01's story read with a dial turned. The "
+    "library moments all share some directions in the model's "
+    "internal space -- the part every plain sentence has in common. "
+    "The pc64 reading used elsewhere removes the 64 strongest shared "
+    "directions before comparing. Here we remove none (raw), then "
+    "1, 4, 16, 64 and 256, at layers 21 and 27, for every word of "
+    "the request and the reply. Watch the code `001` in the reply: "
+    "the assigned word stays closest across a wide range, and at "
+    "256 removed directions it is gone -- removing too much removes "
+    "the word itself. Sixty-four is a working choice, not a magic "
+    "number.")
+
+
 def main(checks_only=False):
     torch.set_num_threads(4)
     tok, model, pool = V._shared(quiet=not checks_only)
@@ -112,7 +126,7 @@ def main(checks_only=False):
                     "phase_llama_int8_stage4_records.jsonl")
                    for r in V.load_stage(f)}
     chunk = [record_rows[f"system-story-{n}"] for n, _s, _a in C.CONDITIONS]
-    recreation = REC.Recreation("07 shared-directions k sweep", [
+    recreation = REC.Recreation("07 shared-directions k sweep", intro=INTRO, scope_lines=[
         "True (real list) beside shuffled (scrambled list) beside none "
         "(no list), same form, generated in this rerun in one greedy "
         "batch exactly as before.",
@@ -135,9 +149,10 @@ def main(checks_only=False):
         "the record tables, and the summary says so). The none "
         "condition is shown in the same form below; it has no k-sweep "
         "CHECK row in the records, so none is invented for the summary.",
-        "Exact rendered prompt, exact task, exact replies and exact "
-        "grading are shown for every condition. Counts are the "
-        "footnote at the end.",
+        "Told to the model, asked, reply and grading in words are "
+        "shown for every condition, with the full rendered prompt "
+        "folded under each one. Run details and counts are at "
+        "the end.",
     ])
     recreation.control_notes = [
         "Control check not run: condition 'none' is shown in the same "

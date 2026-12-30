@@ -27,6 +27,18 @@ CHECKS = [
     dict(stage=S5, probe="story-003-004-true", token="004", layer=27,
          setting="pc64", topic="chair", cos=0.2910),
 ]
+INTRO = (
+    "Experiment 01 used one pair of secret codes. This page asks "
+    "whether the same reading works for other pairs: stories about "
+    "`002` and `003`, about `003` and `004`, about `003` and `001`, "
+    "and two sentences about a day in the life of `002`. Each story "
+    "is run three ways -- the real code list, a scrambled code list, "
+    "and no code list at all -- so a reading that follows the list, "
+    "rather than the digits, can be seen in the rows. For every word "
+    "of each request and reply, the tables give the three closest "
+    "moments in a library of plain, labelled sentences.")
+
+
 def main(checks_only=False):
     # Where RTRM happens here, in plain words. The method itself lives
     # once in ../shared/runner-engine/rtrm_runner.py, in the functions
@@ -46,7 +58,7 @@ def main(checks_only=False):
     # Here: reply `003` under the scrambled list (parrot row) and reply `004` under the real list (chair row), in CHECKS above.
     return V.run_experiment("03 other code pairs (stages 5-6)", [S5, S6],
                             CHECKS, V.code_counts("03 stages 5-6", (12, 0, 8)),
-                            out_dir=_os.path.dirname(_os.path.abspath(__file__)),
+                            intro=INTRO, out_dir=_os.path.dirname(_os.path.abspath(__file__)),
                             checks_only=checks_only)
 
 

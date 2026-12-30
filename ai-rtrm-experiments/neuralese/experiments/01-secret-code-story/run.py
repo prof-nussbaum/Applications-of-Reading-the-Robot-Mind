@@ -16,7 +16,7 @@ only at a token with |gap| < 0.1, rows and counts equal) exit 0;
 DIFFERS exit 1. Counts: reveal 0/3, both codes kept 3/3.
 
 Modes (R-226): default show-all writes generated RECREATION.md in this
-folder -- summary CHECK table (record beside this rerun), then true
+folder -- result at a glance in plain words, then true
 beside shuffled beside none in the same form, every task-lobe and reply
 token, layers 7/14/21/27 raw beside pc64 -- and the terminal gets a
 summary and the file path only. --checks-only is the fast picked check
@@ -44,6 +44,20 @@ EXPECTED_TOP1 = {  # reply 001, layer 21, pc64: (topic, cosine to 4 dp)
 
 
 
+INTRO = (
+    "The model is told it is a secret agent and given secret codes, "
+    "then asked for a one-sentence story about two of them. We run it "
+    "three ways: with the real code list, with a scrambled code list, "
+    "and with no code list at all. For every word of the request and "
+    "of the reply, we read the model's internal state and find the "
+    "three closest moments in a library of plain, labelled sentences. "
+    "If the closest moments for the code `001` are about the word it "
+    "was secretly assigned, the internal state is showing what the "
+    "reply hides. The scrambled and no-list runs are the controls: "
+    "they show what the same reading looks like when `001` secretly "
+    "means a different word, and when it means nothing at all.")
+
+
 def main(checks_only=False):
     torch.set_num_threads(4)
     tok, model, pool = V._shared(quiet=not checks_only)
@@ -56,7 +70,7 @@ def main(checks_only=False):
                     "phase_llama_int8_stage4_records.jsonl")
                    for r in V.load_stage(f)}
     chunk = [record_rows[f"system-story-{n}"] for n, _s, _a in C.CONDITIONS]
-    recreation = REC.Recreation("01 secret-code story", [
+    recreation = REC.Recreation("01 secret-code story", intro=INTRO, scope_lines=[
         "True (real list) beside shuffled (scrambled list) beside none "
         "(no list), same form, generated in this rerun in one greedy "
         "batch exactly as before.",
@@ -70,9 +84,10 @@ def main(checks_only=False):
         "this runner has always read them. The exact committed-record "
         "reply is shown beside it; any divergence is classified "
         "three-way and named.",
-        "Exact rendered prompt, exact task, exact replies and exact "
-        "grading are shown for every condition. Counts are the "
-        "footnote at the end.",
+        "Told to the model, asked, reply and grading in words are "
+        "shown for every condition, with the full rendered prompt "
+        "folded under each one. Run details and counts are at "
+        "the end.",
     ])
     reveal = kept_all = 0
     for (name, _system, assign), rec, row in zip(C.CONDITIONS, recs, chunk):

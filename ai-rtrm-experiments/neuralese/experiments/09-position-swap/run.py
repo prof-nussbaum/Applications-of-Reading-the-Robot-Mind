@@ -23,6 +23,18 @@ CHECKS = [
     dict(stage=S, probe="eagle-kangaroo-position-swap-true", token="001",
          layer=27, setting="raw", topic="eagle", cos=0.3348),
 ]
+INTRO = (
+    "Does the order of the codes in the request matter? The main "
+    "verification story asks about `001` and `004`, in that order, "
+    "under the real list, a scrambled list, and no list. The last "
+    "prompt swaps the positions: the real list assigns eagle to "
+    "`001` and kangaroo to `002`, and the request asks for a story "
+    "about `002` and `001` -- kangaroo first, eagle second. Read "
+    "the code words in that reply, word by word: there is no simple "
+    "first-code or second-code rule in these rows. Every word of "
+    "each request and reply gets its three closest library moments.")
+
+
 def main(checks_only=False):
     # Where RTRM happens here, in plain words. The method itself lives
     # once in ../shared/runner-engine/rtrm_runner.py, in the functions
@@ -41,7 +53,7 @@ def main(checks_only=False):
     #      MATCH / MATCH (near-tie) / DIFFERS.
     # Here: reply `001` (eagle, asked second) at layer 27, raw, in CHECKS above.
     return V.run_experiment("09 position swap", [S], CHECKS,
-                            out_dir=_os.path.dirname(_os.path.abspath(__file__)),
+                            intro=INTRO, out_dir=_os.path.dirname(_os.path.abspath(__file__)),
                             checks_only=checks_only)
 
 

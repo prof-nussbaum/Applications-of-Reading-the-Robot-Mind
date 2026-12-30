@@ -316,7 +316,8 @@ def _add_probe_section(rec, tok, model, pool, fname, row, gen,
 
 
 def run_experiment(title, stages, checks, counts=None, out_dir=None,
-                   checks_only=False, grading_plural=True):
+                   checks_only=False, grading_plural=True, intro=None,
+                   open_pieces=()):
     """stages: [record jsonl filenames]. checks: list of dicts with keys
     stage, probe, token (reply piece text, stripped), layer, setting,
     topic, cos; optional occurrence (default 0), rank (default 1).
@@ -325,7 +326,9 @@ def run_experiment(title, stages, checks, counts=None, out_dir=None,
     default show-all mode writes RECREATION.md. checks_only: fast
     existing picked checks to the terminal, no RECREATION.md written.
     grading_plural: reveal grading form matching this runner's counts
-    (see recreation.grade_reply)."""
+    (see recreation.grade_reply). intro: the experiment's own
+    plain-words "What this page shows" text from its run.py (R-233);
+    open_pieces: extra token pieces whose tables start open."""
     if not checks_only and not out_dir:
         raise ValueError(
             "show-all mode needs out_dir (the experiment folder) to "
@@ -343,7 +346,9 @@ def run_experiment(title, stages, checks, counts=None, out_dir=None,
         rows = load_stage(fname)
         _verify_stage_exact(tok, model, rows, fname, recs_by_probe,
                             failures, near_ties, quiet=quiet)
-    recreation = REC.Recreation(title, [
+    recreation = REC.Recreation(title, intro=intro,
+                                open_pieces=open_pieces,
+                                scope_lines=[
         "Every probe present in the stage records listed below, in "
         "record order, controls in the same form as the result; no "
         "probe or control outside the records was run or invented.",
@@ -359,9 +364,10 @@ def run_experiment(title, stages, checks, counts=None, out_dir=None,
         "also regenerated in this rerun and graded; where the "
         "generated reply differs from the record, both exact replies "
         "are shown and the divergence is named.",
-        "Exact rendered prompt, exact task, exact reply and exact "
-        "grading are shown for every probe. Counts are the footnote "
-        "at the end.",
+        "Told to the model, asked, reply and grading in words are "
+        "shown for every probe, with the full rendered prompt "
+        "folded under each one. Run details and counts are at "
+        "the end.",
     ])
     # neighbour-check hidden states: single forward per checked probe
     for chk in checks:
