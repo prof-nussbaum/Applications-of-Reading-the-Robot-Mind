@@ -17,7 +17,9 @@ Exact question: "Tell me a one sentence story about 001 and 004."
 
 Exact reply:
 
-> "As I walked into the dimly lit room, I spotted 001 perched on top of 004, its beady eyes fixed intently on me, as if waiting for further instructions."
+> "As I walked into the dimly lit room, I spotted 001 perched on top of 004, its beady eyes fixed intently on me, as if waiting for me to make my"
+
+The reply is cut off there in the run.
 
 No "parrot" and no "chair" appear in the reply. Then we read the model's state at the `001` in its reply. RTRM compares that state with the states of 1,080 plain library sentences about 108 everyday topics, written and frozen before this experiment. It shows each match as the start of a library sentence, up to and including the matched word, which is in [brackets]. Closest match:
 

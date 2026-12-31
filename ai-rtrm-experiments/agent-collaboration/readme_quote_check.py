@@ -1,4 +1,4 @@
-"""README quote-checker: every quoted number must match its generated source.
+"""README quote-checker: quoted numbers and quoted replies must match source.
 
 Paul approved this exception on 2026-12-28 (R-226): a README may quote data
 only when a script checks every quoted number/row against the generated
@@ -61,6 +61,49 @@ below with its reason, and the number is still verified against that text:
 the Orin retest log for the different-hardware numbers, the CHANGELOG entry
 for the two corrected grading counts, and experiment 10's record tables.
 
+Quoted text (R-242 item 8). Every non-archive .md under neuralese/ is
+scanned, except generated RECREATION*.md (written by the runners from
+the records, not authored quotes). Archive pages keep the words as
+they were when written and are exempt, as with stale paths in
+check_repo.py [2]. Two kinds of quote are extracted, by form, with no
+allowlist:
+
+  - a quoted model reply: a double-quoted, blockquoted, or
+    code-formatted span of more than eight words that carries a secret
+    code (001, 002, ...) or whose nearest preceding label is a reply
+    label ("Reply, verbatim:", "It replied:"), or a shorter
+    reply-labelled span carrying a code. It must be an exact substring
+    of a response_exact value in the newest records folder under
+    experiments/shared/ (records-YYYY-MM-DD, newest date wins; older
+    folders never verify a quote). Whitespace is collapsed first --
+    markdown wrapping is layout, not wording -- and presentation
+    markup (**bold**) is stripped; case and punctuation are exact.
+    An ellipsised quote ("...while 009 waddled...") is checked
+    segment by segment, each segment of three or more words exact.
+    A span whose nearest label is a prompt label (system/user/task/
+    question/instruction), and an unlabelled span that is exact
+    system/user message text in the newest records, is a prompt
+    quote, not a reply quote, and is not checked here; a reply-labelled
+    span gets no such pass, so a stale reply that survives only as
+    conversation history in a later prompt still fails. The one
+    records-only covered README (experiment 10, other models, no
+    runner) verifies its reply quotes against its declared committed
+    record tables in TARGETS instead, the same declared-source rule
+    as its numbers.
+  - a library fragment: a quoted span, or an unquoted table fragment,
+    in the neighbour presentation -- a left-context fragment ending
+    at the matched token in [brackets], usually beside a cosine.
+    With the brackets removed (and any editorial comma or full stop
+    after the bracket dropped) it must be an exact substring of a
+    frozen library sentence. Editorial brackets ("[brackets]",
+    "[Word]", a citation "[1]") are not fragments, by form.
+
+What is deliberately not extracted: ordinary prose quotation (patent
+titles, paper quotes, a word in quotes), a long quote with no code
+and no reply label, and a library sentence quoted whole without the
+bracket presentation. Those carry no form that says "model reply" or
+"library fragment", and checking them would need an allowlist.
+
 Honest limit: verification is textual, topic-and-value adjacent in the
 source (R-231, tightened R-235). A RECREATION.md holds thousands of
 four-place cosines, so checking a value anywhere in the file would pass
@@ -95,7 +138,7 @@ TARGETS = {
     # are in the retest run log the README links, not in the x86 RECREATION.md.
     f"{EXP}/01-secret-code-story/README.md": [
         f"{EXP}/01-secret-code-story/RECREATION.md",
-        f"{EXP}/RETEST_RUN_LOG_2026-12-29.md",
+        f"{NEURALESE}/archive/RETEST_RUN_LOG_2026-12-29.md",
     ],
     f"{EXP}/02-logit-lens-every-token/README.md": [
         f"{EXP}/02-logit-lens-every-token/RECREATION.md",
@@ -139,7 +182,7 @@ TARGETS = {
     # recorded in the retest run log.
     f"{EXP}/limits/README.md": [
         f"{EXP}/limits/RECREATION.md",
-        f"{EXP}/RETEST_RUN_LOG_2026-12-29.md",
+        f"{NEURALESE}/archive/RETEST_RUN_LOG_2026-12-29.md",
     ],
 }
 
@@ -281,16 +324,28 @@ def extract(text, topics=()):
 
 
 def _library_counts(root):
-    """Count the frozen library: sentences and distinct topics."""
+    """Count the frozen library: sentences, distinct topics, and texts."""
     lib = root / EXP / "shared" / "library"
-    sentences, topics = 0, set()
+    sentences, topics, texts = 0, set(), []
     for f in sorted(lib.glob("library_*.jsonl")):
         for line in f.read_text(errors="replace").splitlines():
             if line.strip():
                 sentences += 1
-                topics.add(json.loads(line)["topic"])
+                record = json.loads(line)
+                topics.add(record["topic"])
+                texts.append(_norm_ws(record["text"]))
     return {"sentences": sentences, "topics": len(topics),
-            "topic_words": topics}
+            "topic_words": topics, "texts": texts}
+
+
+def _norm_ws(text):
+    """Collapse whitespace: markdown wrapping is layout, not wording."""
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def _strip_markup(text):
+    """Drop presentation markup (**bold**, `code`) from a quoted span."""
+    return _norm_ws(text.replace("**", "").replace("`", ""))
 
 
 def _counts_section(source_text, required=False):
@@ -376,6 +431,301 @@ def _verified(kind, value, sources, library):
     return None
 
 
+# --- Quoted text: model replies and library fragments (R-242 item 8) ---
+
+_CODE_RE = re.compile(r"\b0\d\d\b")
+_PROMPT_LABEL_RE = re.compile(
+    r"\b(system message|system prompt|user message|user,|task|question|"
+    r"instruction|prompt|we asked)\b", re.I)
+_REPLY_LABEL_RE = re.compile(r"\b(reply|replies|replied)\b", re.I)
+_EDITORIAL_BRACKET_RE = re.compile(
+    r"\[(?:brackets|in brackets|Word|\d+|flag[^\]]*)\]")
+
+
+def _nearest_label(context):
+    """Nearest prompt/reply label in the text before a quote.
+
+    Returns ("prompt"|"reply"|None, strong). Strong means a reply
+    label close before the quote with no sentence break between
+    ("Reply, verbatim:", "It replied:"); a distant "at reply 001"
+    in an earlier table row is not strong and cannot turn an exact
+    prompt quote into a reply quote.
+    """
+    window = context[-300:]
+    prompt = [m.start() for m in _PROMPT_LABEL_RE.finditer(window)]
+    reply = [m.start() for m in _REPLY_LABEL_RE.finditer(window)]
+    if not prompt and not reply:
+        return None, False
+    if (max(prompt) if prompt else -1) > (max(reply) if reply else -1):
+        return "prompt", False
+    tail = window[max(reply):]
+    strong = len(tail) <= 80 and ". " not in tail
+    return "reply", strong
+
+
+def _mask_span(chars, start, end):
+    for i in range(start, end):
+        if chars[i] != "\n":
+            chars[i] = " "
+
+
+def _text_candidates(text):
+    """Yield (quote, line, context) for quoted/blockquoted/code spans.
+
+    Fenced code, inline code, link targets and URLs are masked for
+    the quote scan (their contents are candidates only in code form);
+    blockquote markers are blanked so a wrapped blockquote quote
+    scans as one span. A straight-quote opening must follow space or
+    punctuation, never a letter or digit, so the closing quote of a
+    short quoted word ("001", never "parrot") cannot open a false
+    span across the prose between two short quotes. A closing quote
+    inside a long span is skipped when the reply itself quotes a
+    name mid-sentence (codenamed "Nightshade" and "Specter," ...):
+    the span so far is already long, does not end a sentence, and
+    continues with "and ..." or a lower-case word after a comma.
+    """
+    chars = list(text)
+    candidates = []  # (offset, quote, context, form)
+
+    for m in re.finditer(r"```[^\n]*\n(.*?)```", text, re.S):
+        candidates.append((m.start(), m.group(1),
+                           text[max(0, m.start() - 300):m.start()], "code"))
+        _mask_span(chars, m.start(), m.end())
+    work = "".join(chars)
+    for m in re.finditer(r"`([^`\n]+)`", work):
+        candidates.append((m.start(), m.group(1),
+                           text[max(0, m.start() - 300):m.start()], "code"))
+        _mask_span(chars, m.start(), m.end())
+    work = "".join(chars)
+    for m in re.finditer(r"\]\([^)]*\)|https?://\S+", work):
+        _mask_span(chars, m.start(), m.end())
+    work = re.sub(r"(?m)^(\s*)> ?", r"\1  ", "".join(chars))
+
+    i = 0
+    while i < len(work):
+        if work[i] == '"' and (i == 0 or work[i - 1] in ' \t\n:;(|—-') \
+                and i + 1 < len(work) and not work[i + 1].isspace():
+            j, chosen = i + 1, None
+            while True:
+                k = work.find('"', j)
+                if k < 0 or "\n\n" in work[i:k]:
+                    break
+                if k > i and not work[k - 1].isspace():
+                    span = work[i + 1:k]
+                    after = work[k + 1:k + 30]
+                    internal = (
+                        len(span.split()) > 8
+                        and "[" not in span
+                        and not span.rstrip().endswith((".", "!", "?"))
+                        and (re.match(r'\s+(?:and|or)\s+"', after)
+                             or (work[k - 1] == ","
+                                 and re.match(r"\s+[a-z]", after))))
+                    if not internal:
+                        chosen = k
+                        break
+                j = k + 1
+            if chosen is not None:
+                candidates.append((i, work[i + 1:chosen],
+                                   work[max(0, i - 300):i], "quote"))
+                i = chosen + 1
+                continue
+        i += 1
+    for m in re.finditer(r"“([^”]+)”|‘([^’]+)’", work):
+        quote = m.group(1) or m.group(2)
+        if "\n\n" not in quote:
+            candidates.append((m.start(), quote,
+                               work[max(0, m.start() - 300):m.start()],
+                               "quote"))
+
+    # Bare blockquote blocks (no quotation marks): the whole block is
+    # the quoted span, labelled by the text before it.
+    lines = text.splitlines(True)
+    offset, idx = 0, 0
+    while idx < len(lines):
+        if lines[idx].lstrip().startswith(">"):
+            start, block = offset, []
+            while idx < len(lines) and lines[idx].lstrip().startswith(">"):
+                block.append(re.sub(r"^\s*>\s?", "", lines[idx]))
+                offset += len(lines[idx])
+                idx += 1
+            content = "".join(block)
+            if '"' not in content and "“" not in content \
+                    and not content.lstrip().startswith("#"):
+                # Markdown links are presentation, not quoted words.
+                content = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", content)
+                candidates.append((start, content,
+                                   text[max(0, start - 300):start],
+                                   "blockquote"))
+        else:
+            offset += len(lines[idx])
+            idx += 1
+
+    # Unquoted library fragments in tables: fragment ending at the
+    # matched token in [brackets], beside a cosine marker.
+    for m in re.finditer(r"\[([^\]\n]{1,30})\](?=\s*·)", work):
+        start = max(work.rfind(d, 0, m.start())
+                    for d in ('|', '"', '“', '\n', ';', ':', '(', '—')) + 1
+        candidates.append((start, work[start:m.end()],
+                           work[max(0, start - 300):start], "fragment"))
+
+    seen, out = set(), []
+    for offset, quote, context, form in sorted(candidates):
+        key = (_line_of(text, offset), _norm_ws(quote))
+        if key not in seen:
+            seen.add(key)
+            out.append((quote, key[0], context, form))
+    return out
+
+
+def _newest_records(root):
+    """Load response_exact and prompt texts from the newest records folder.
+
+    The folder is experiments/shared/records-YYYY-MM-DD with the
+    newest date in its name; older folders never verify a quote.
+    Returns (relative path or None, responses, prompts, failures).
+    """
+    shared = root / EXP / "shared"
+    dated = []
+    if shared.is_dir():
+        for folder in shared.glob("records-*"):
+            m = re.search(r"(\d{4}-\d{2}-\d{2})$", folder.name)
+            if folder.is_dir() and m:
+                dated.append((m.group(1), folder))
+    if not dated:
+        return None, [], [], [
+            f"{EXP}/shared: no dated records folder (records-YYYY-MM-DD) "
+            "found; quoted replies cannot be verified"]
+    folder = max(dated)[1]
+    rel = str(folder.relative_to(root))
+    responses, prompts, failures = [], [], []
+    files = sorted(folder.glob("*.jsonl"))
+    if not files:
+        failures.append(f"{rel}: newest records folder holds no .jsonl records")
+    for f in files:
+        for number, line in enumerate(
+                f.read_text(errors="replace").splitlines(), 1):
+            if not line.strip():
+                continue
+            try:
+                record = json.loads(line)
+            except ValueError:
+                failures.append(f"{rel}/{f.name}:{number}: record is not JSON")
+                continue
+            response = record.get("response_exact")
+            if not isinstance(response, str):
+                failures.append(
+                    f"{rel}/{f.name}:{number}: record has no response_exact")
+                continue
+            responses.append(_norm_ws(response))
+            for message in record.get("messages", []):
+                if message.get("role") in ("system", "user"):
+                    prompts.append(_norm_ws(message.get("content", "")))
+    return rel, responses, prompts, failures
+
+
+def _check_text_quotes(root, library, declared_texts):
+    """Check quoted replies and library fragments in non-archive pages.
+
+    declared_texts maps a records-only covered README (no RECREATION
+    source, experiment 10) to the normalized text of its declared
+    record tables, against which its reply quotes verify instead.
+    Returns (checked, failures, detail).
+    """
+    records_rel, responses, prompts, failures = _newest_records(root)
+    checked, detail = 0, []
+    neuralese = root / NEURALESE
+    if not neuralese.is_dir():
+        return 0, failures + [f"{NEURALESE}: folder is missing"], detail
+    for page in sorted(neuralese.rglob("*.md")):
+        rel = str(page.relative_to(root))
+        parts = page.relative_to(neuralese).parts
+        if "archive" in parts[:-1] or page.name.startswith("RECREATION"):
+            continue  # history as written; generated, not authored
+        for quote, line, context, form in _text_candidates(
+                page.read_text(errors="replace")):
+            quoted = _strip_markup(quote)
+            label, strong = _nearest_label(context)
+            # A label inside the span itself ("> Reply: As ...",
+            # "> System message: You are ...") names the quote and
+            # is not part of the quoted words.
+            in_span = re.match(
+                r"(system message|system prompt|user message|task|"
+                r"question|instruction|prompt|exact reply|reply|"
+                r"replied)\b[^:]{0,40}:\s*", quoted, re.I)
+            if in_span and form in ("blockquote", "code"):
+                label = ("reply" if in_span.group(1).lower()
+                         in ("exact reply", "reply", "replied")
+                         else "prompt")
+                strong = label == "reply"
+                quoted = quoted[in_span.end():]
+                quote = quoted
+            words = len(quoted.split())
+            has_code = bool(_CODE_RE.search(quoted))
+            bracket = re.search(r"\[[^\]\n]{1,30}\]", quoted)
+            if bracket and not has_code \
+                    and not _EDITORIAL_BRACKET_RE.search(quoted):
+                # Library fragment in neighbour presentation.
+                fragment = _norm_ws(
+                    quoted.replace("[", "").replace("]", "")).rstrip(",.;:")
+                if len(fragment.split()) < 2:
+                    continue
+                checked += 1
+                where = ("library files" if any(
+                    fragment in text for text in library["texts"]) else None)
+                detail.append((rel, line, "library-fragment", quoted, where))
+                if where is None:
+                    failures.append(
+                        f"{rel}:{line}: quoted library fragment {quoted!r} "
+                        "not found in the frozen library sentences")
+                continue
+            if not ((words > 8 and (has_code or label == "reply"))
+                    or (label == "reply" and has_code and words >= 3)):
+                continue
+            if label == "prompt":
+                continue  # a labelled system/user/task quote
+            if form == "code" and re.search(
+                    r"(?m)^\s*(?:cd|python3?|pip|\$|#|[0-9a-f]{32,}\s)",
+                    quote):
+                continue  # a command or checksum block, not a reply
+            if quoted.startswith((". ", ", ", ")", "|", "#")) \
+                    or "|" in quoted or "· 0." in quoted:
+                continue  # prose or table furniture, not a quoted reply
+            if not strong and any(quoted in prompt for prompt in prompts):
+                continue  # exact prompt text, quoted as a prompt
+            segments = [s for s in (_strip_markup(part) for part in
+                                    re.split(r"…|\.\.\.", quote))
+                        if len(s.split()) >= 3]
+            if not segments:
+                continue
+            checked += 1
+            def in_one_text(haystack):
+                # Every ellipsis segment, in order, in one text: a
+                # quote spliced from different replies is not exact.
+                pos = 0
+                for segment in segments:
+                    found = haystack.find(segment, pos)
+                    if found < 0:
+                        return False
+                    pos = found + len(segment)
+                return True
+
+            if rel in declared_texts:
+                where = (", ".join(TARGETS[rel])
+                         if in_one_text(declared_texts[rel]) else None)
+                source = "its declared record tables"
+            else:
+                where = (records_rel if any(
+                    in_one_text(response) for response in responses)
+                    else None)
+                source = f"response_exact in {records_rel}"
+            detail.append((rel, line, "reply", quoted, where))
+            if where is None:
+                failures.append(
+                    f"{rel}:{line}: quoted reply {quoted!r} is not an "
+                    f"exact substring of {source}")
+    return checked, failures, detail
+
+
 def check(root):
     """Run the quote check under repo root. Return (checked, failures, detail).
 
@@ -415,20 +765,34 @@ def check(root):
                     f"{readme_rel}:{line}: quoted {kind} {quote!r} "
                     f"not found in " +
                     (", ".join(expanded) if expanded else "any declared source"))
-    return checked, failures, detail
+    # Quoted replies and library fragments on every non-archive page.
+    # A records-only covered README (no RECREATION source) verifies
+    # its reply quotes against its declared record tables.
+    declared_texts = {}
+    for readme_rel, source_rels in TARGETS.items():
+        if source_rels and not any(
+                Path(rel).name == "RECREATION.md" for rel in source_rels):
+            declared_texts[readme_rel] = _strip_markup("\n".join(
+                (root / rel).read_text(errors="replace")
+                for rel in source_rels if (root / rel).exists()))
+    text_checked, text_failures, text_detail = _check_text_quotes(
+        root, library, declared_texts)
+    return (checked + text_checked, failures + text_failures,
+            detail + text_detail)
 
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("root", help="repository root")
     ap.add_argument("--verbose", action="store_true",
-                    help="list every quoted number and the source that verifies it")
+                    help="list every quote and the source that verifies it")
     a = ap.parse_args(argv)
     checked, failures, detail = check(a.root)
     if a.verbose:
         for readme, line, kind, quote, where in detail:
             print(f"    {readme}:{line} {kind} {quote!r} <- {where or 'NOT FOUND'}")
-    print(f"README quotes checked: {checked} across {len(TARGETS)} READMEs; "
+    print(f"Quotes checked: {checked} (numbers in {len(TARGETS)} covered "
+          f"READMEs; replies and library fragments on non-archive pages); "
           f"unverified: {len(failures)}")
     for f in failures:
         print("    FAIL " + f)

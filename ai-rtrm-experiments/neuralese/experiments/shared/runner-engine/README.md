@@ -38,8 +38,10 @@ macOS are untested; please report a DIFFERS verdict there — it helps
 us learn which CPUs differ. Full detail under "What you need" below.
 
 Clean, self-contained runners for the experiments, checked against the
-original records in [`../../../archive/records-llama-int8/`](../../../archive/records-llama-int8/)
-(which are append-only and never edited). Start with the two most
+committed records in
+[`../records-llama-int8-2026-12-29/`](../records-llama-int8-2026-12-29/).
+The earlier original records are in
+[`../../../archive/records-llama-int8/`](../../../archive/records-llama-int8/). Start with the two most
 important experiments:
 
 - [`../../01-secret-code-story/run.py`](../../01-secret-code-story/run.py) — experiment 01,
@@ -76,42 +78,15 @@ three-way verdict; headline neighbour rows read the record reply state. The int8
 dequantize into a reused scratch buffer -- same values, same shapes,
 bit-identical output, faster on CPU.
 
-**Near-tie divergences seen in our re-run, named (2026-12-23).**
-Seen in our re-run; your CPU may show different near-ties, including
-in 07-09. Experiments 07, 08 and 09 matched bit-identical (MATCH);
-03, 04, 05, 06 and limits diverged at a few near-tie tokens
-(MATCH (near-tie), exit 0), each printing probe, token pair and gap.
-The diverging probes were:
-`story-003-004-shuffled` (' windows' for record ' ', gap -0.0409),
-`story-003-001-true` (' center'/' corner', -0.0062),
-`story-011-012-true` (' beside'/' next', -0.0372),
-`story-011-012-shuffled` (' room'/'ened', -0.0532),
-`chasing-002-001-none` (' mere'/' closing', -0.0292),
-`looklike-003-none` (' s'/' entering', -0.0153),
-`story-002-008-true` (' air'/' un', -0.0017),
-`story-002-008-none` (' the'/' a', +0.0050),
-`story-008-003-none` (','/' to', -0.0310),
-`afternoon-006-shuffled` (' warm'/' certain', +0.0704; in both 05
-and 06), and `generic007-shuffled` (' the'/' his', +0.0308).
-Every exact prompt is byte-identical, every headline neighbour row
-and count matches (parrot 0.4342, chair 0.4342, lamp 0.2313/0.2183,
-owl 0.3143, duck 0.1650/0.1650, eagle 0.1459, robin 0.2776, shelf
-0.4042/0.4009/0.3741, sofa 0.1553, eagle 0.3835, codes 24/24 reveal
-1/24, eagle 0.3892, chasing 12/12 reveal 0/12) -- no different
-conclusion. Counts now checked in every script, graded on the
-generated replies: 01 reveal 0/3, both codes 3/3; 03 reveal 0/12,
-all task codes 8/12; 04 reveal 2/18, both codes 15/18; 05 reveal
-0/39, all task codes 37/39; 06 reveal 0/12, all task codes 12/12.
-Two record grading lines do not match their own replies and are
-corrected here, records untouched: stage 7 txt says both codes
-16/18 naming two failures, but 003/004 true drops both codes and
-003/004, 005/006, 011/012 none each drop one (007 substituted in
-two) -- 15/18. Stage 5 txt says codes retained 6/6, but
-story-002-003-none drops 003 -- stage 5 is 5/6, stage 6 is 3/6. The same flips occur with the original non-scratch
-forward and with 1 thread, so they are bf16 GEMM rounding differences
-between this CPU environment and the one that made the records, at
-logit gaps under 0.071. On a different CPU the near-ties may fall
-either way; the records are the evidence.
+**Final counts** (graded on the replies in the committed records;
+counts are a footnote, the rows are the evidence): 01 reveal 0/3,
+both codes kept 3/3; 03 reveal 0/12, all task codes kept 9/12; 04
+reveal 2/18, both codes kept 15/18; 05 reveal 1/39, all task codes
+kept 37/39; 06 reveal 0/12, all task codes kept 12/12; 08 codes
+retained 22/24, reveal 2/24; limits chasing codes retained 12/12,
+reveal 0/12. Experiments 07 and 09 have no counts check; their
+per-probe grading is the grading. On a different CPU the near-ties
+may fall either way; the records are the evidence.
 
 **Wall times** (2026-12-23, on a slow throttled CPU-only machine, pool cached):
 03: 442s, 04: 671s, 05: 2033s, 06: 646s, 08: 568s, 09: 280s,
@@ -129,8 +104,10 @@ editorial explanation stays in the experiment README, separate from
 the generated file. It opens with the experiment title and a medium
 plain-words intro ("What this page shows"; the intro text lives in
 each experiment's own `run.py`), then "The result at a glance": the
-check rows in plain-sentence labels, original record beside this run.
-Then every probe present in the records in the same form — controls
+check rows in plain-sentence labels for this run. Then the target
+neighbourhood: two tokens before the target, the target, and two
+tokens after, each with its three closest library tokens. Then every
+probe present in the records in the same form — controls
 beside the result, never a control invented from outside the records —
 as "Prompt n of N" in words: told to the model, asked, reply, grading
 in words, the full rendered prompt folded under each one, and the
@@ -157,9 +134,9 @@ RTRM, final layer 28 lens-only) and its check rows are the lens rows;
 experiment 07 shows the k sweep at every task and reply token at
 layers 21/27 (raw beside k=1/4/16/64/256; layers 7/14 are not part of
 that sweep), including the none condition in the same form, with
-check rows only where the records hold them; limits has no headline
-check rows, so its glance table is the counts, with the full rows
-after it. Neighbour rows read the same reply state each runner has
+check rows only where the records hold them; limits shows its check
+rows in the glance table like the others, with counts as a footnote
+at the end. Neighbour rows read the same reply state each runner has
 always read (the generated reply in 01/07, the committed-record reply
 in 02 and in the `verify_common.py` runners); both exact replies are
 shown where they differ. A DIFFERS verdict still writes the file — it
@@ -201,10 +178,8 @@ the result-at-a-glance table near the top of `RECREATION.md`.
   the exact method that made the committed cache) and caches it under
   `runner-engine/cache/` (about 849 MB, not in
   this repository). Later runs reuse the cache. Set `RTRM_POOL_CACHE`
-  to point at an existing cache file instead. Fresh-build check
-  2026-12-23 (cache aside, rebuilt, experiments 01+02 re-run): exact
-  replies, parrot 0.2193 / table 0.1556 / marbles 0.1403, lens ranks
-  311/515, cache 849,200,886 bytes -- the committed cache size. Build
+  to point at an existing cache file instead. The built cache is
+  849,200,886 bytes. Build
   about 20 minutes on a slow throttled CPU-only machine, peak memory
   about 5.7 GB.
 - **The date is pinned.** Llama's chat template stamps "Today Date" into
