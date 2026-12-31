@@ -48,7 +48,8 @@ What is extracted from each covered README, and how it is verified:
 What is deliberately not extracted (settings and identifiers, not quoted
 results): dates and years, layer numbers ("layer 21", "layers 21/27"),
 secret codes ("001", "001/002", "684 assigned lamp"), experiment/stage/
-section numbers, model versions and sizes ("Llama-3.2", "Qwen2.5-1.5B",
+section/tier numbers and legal thresholds ("Tier 2/3", ">1/3 of seats"),
+model versions and sizes ("Llama-3.2", "Qwen2.5-1.5B",
 "7.8 GiB", "5.35 to 5.84 GB", "849 MB"), arXiv identifiers, ISBN/patent
 numbers, link targets and URLs, k-sweep setting lists ("k=1/4/16/64/256"),
 direction counts removed ("64 removed"), and token positions. A one-place
@@ -184,6 +185,23 @@ TARGETS = {
         f"{EXP}/limits/RECREATION.md",
         f"{NEURALESE}/archive/RETEST_RUN_LOG_2026-12-29.md",
     ],
+    # Draft legislation quotes experiment 01's final rows. The brief also
+    # quotes selviarora's external result, declared in RELATED_WORK.md.
+    # Declaring the stage-4 records beside the generated recreation keeps
+    # the exact replies and the rows tied to the same newest run.
+    f"{NEURALESE}/draft_legislation/BRIEF_v3.md": [
+        f"{EXP}/01-secret-code-story/RECREATION.md",
+        f"{EXP}/shared/records-llama-int8-2026-12-29/phase_llama_int8_stage4_records.jsonl",
+        f"{EXP}/shared/docs/RELATED_WORK.md",
+    ],
+    f"{NEURALESE}/draft_legislation/DRAFT_LAW_v2.md": [
+        f"{EXP}/01-secret-code-story/RECREATION.md",
+        f"{EXP}/shared/records-llama-int8-2026-12-29/phase_llama_int8_stage4_records.jsonl",
+    ],
+    f"{NEURALESE}/draft_legislation/README.md": [
+        f"{EXP}/01-secret-code-story/RECREATION.md",
+        f"{EXP}/shared/records-llama-int8-2026-12-29/phase_llama_int8_stage4_records.jsonl",
+    ],
 }
 
 MONTHS = "January|February|March|April|May|June|July|August|September|October|November|December"
@@ -249,7 +267,8 @@ def extract(text, topics=()):
             return None
         before = work[max(0, m.start() - 12):m.start()].lower()
         after = work[m.end():m.end() + 2]
-        if "layer" in before or before.rstrip().endswith(("k=", "k =")):
+        if "layer" in before or "tier" in before or \
+                before.rstrip().endswith(("k=", "k =", ">", "<")):
             return None
         if after.startswith("/") or before.rstrip().endswith("/"):
             return None
@@ -258,8 +277,11 @@ def extract(text, topics=()):
     take("fraction", r"\b(\d+)\s*/\s*(\d+)\b", fraction_value)
     take("fraction", r"\b(\d+)\s+of\s+(\d+)\b", fraction_value)
 
-    # Percentages.
-    take("percent", r"\b\d+(?:\.\d+)?%", lambda m: m.group(0))
+    # Percentages. A penalty formula ("$1M/3%") is a legal setting,
+    # not a quoted result.
+    take("percent", r"\b\d+(?:\.\d+)?%",
+         lambda m: None if work[:m.start()].rstrip().endswith("/")
+         else m.group(0))
 
     # Decimals. At least two places, or one place after the cosine marker.
     # Excluded: arXiv identifiers and sizes with a unit (also the first
@@ -285,6 +307,8 @@ def extract(text, topics=()):
         window = re.sub(r"[\[\]`*]", "", text[max(0, m.start() - 300):m.start()])
         if re.search(r"\bgap\s*$", window, re.I):
             return (value, "gap")  # a logit gap, not a cosine topic
+        if re.search(r"\bAUROC\s*$", window):
+            return (value, "AUROC")  # an external cited metric
         topic, topic_end = None, -1
         for candidate in topics:
             for hit in re.finditer(
@@ -376,11 +400,11 @@ def _verified(kind, value, sources, library):
             value_re = r"(?<![\d.])" + re.escape(number) + r"(?![\d])"
             if topic:
                 plain = re.sub(r"[\[\]`*]", "", text)
-                if topic == "gap":
-                    # A logit gap, not a neighbour: "gap ... -0.0166"
-                    # on one line of the record.
+                if topic in ("gap", "AUROC"):
+                    # A logit gap or external metric, not a neighbour:
+                    # its label and exact value on one source line.
                     for line in plain.splitlines():
-                        if re.search(r"\bgap\b", line, re.I) and \
+                        if re.search(r"\b" + topic + r"\b", line, re.I) and \
                                 re.search(value_re, line):
                             return path
                 elif re.search(r"(?<![A-Za-z-])" + re.escape(topic) +
@@ -792,7 +816,7 @@ def main(argv=None):
         for readme, line, kind, quote, where in detail:
             print(f"    {readme}:{line} {kind} {quote!r} <- {where or 'NOT FOUND'}")
     print(f"Quotes checked: {checked} (numbers in {len(TARGETS)} covered "
-          f"READMEs; replies and library fragments on non-archive pages); "
+          f"pages; replies and library fragments on non-archive pages); "
           f"unverified: {len(failures)}")
     for f in failures:
         print("    FAIL " + f)
