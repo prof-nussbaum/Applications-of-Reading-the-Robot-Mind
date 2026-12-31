@@ -6,9 +6,9 @@ here; earlier versions remain in the Git history.
 
 - [DRAFT_LAW_v2.md](./DRAFT_LAW_v2.md) — "Auditable Artificial
   Intelligence Act," discussion draft v2, 24 December 2026
-  (2,505 words).
+  (2,520 words).
 - [BRIEF_v3.md](./BRIEF_v3.md) — the plain-English brief for a Member
-  of Congress, v3, 27 December 2026 (1,733 words). It leads with why
+  of Congress, v3, 27 December 2026 (1,759 words). It leads with why
   checking input and output is not enough, and adds the
   record-keeping proposal in plain words.
 
@@ -29,7 +29,7 @@ blog post.
   model (Llama-3.2-3B-Instruct, int8 quantization), one reply per
   condition, no sampling distribution, no frontier model, no
   independent replication yet. The secret-code reading (parrot
-  0.1993 true, table 0.2155 scrambled, marbles 0.1326 no-list) shows
+  0.2193 true, table 0.1556 scrambled, piano 0.1403 no-list) shows
   a checkable readout is feasible on one small model. It does not
   show readouts work at frontier scale or well enough to penalize
   anyone. Cosines around 0.2 are resemblance in a large library,

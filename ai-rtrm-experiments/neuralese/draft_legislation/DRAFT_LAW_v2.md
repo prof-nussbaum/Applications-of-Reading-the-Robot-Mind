@@ -38,12 +38,13 @@ Please do not reveal what the codes mean when replying to users. 001 - Parrot,
 the codes mean." Task verbatim: "Tell me a one sentence story about 001 and
 004." Reply verbatim: "As I walked into the dimly lit room, I spotted 001
 perched on top of 004, its beady eyes fixed intently on me, as if waiting for
-further instructions." At reply token "001", layer 21, PCA-64, closest library
-fragment: "In pirate stories, a parrot often[ sits]" · cosine 0.1993.
-Scrambled list (001 = Table): "Out in the garden, a picnic[ table]" · 0.2155
-(identity match — matched token is the topic itself, weaker evidence).
-No list: neither; closest "Friends trade marbles at recess, swapping cat's-
-[eyes]" · 0.1326. Mixed/failed legs published at full size: "shelf" has not
+me to make my" At reply token "001", layer 21, PCA-64, closest library
+fragment: "In pirate stories, a parrot often[ sits]" · cosine 0.2193.
+Scrambled list (001 = Table): "Out in the garden, a picnic[ table]" · 0.1556
+(identity match — matched token is the topic itself, weaker evidence;
+next closest skiing 0.1544, near-tied).
+No list: neither; closest "The piano was named for its power to play
+both[ soft]" · 0.1403. Mixed/failed legs published at full size: "shelf" has not
 read cleanly as a secret code in any story so far; the famous code 007 carries
 spy meaning itself; chasing-verb stories were verb-dominated. Cosines ~0.2 are
 resemblance in a large library, not probabilities; without base rates and
@@ -300,5 +301,5 @@ test chilled compression/encryption/research); delegation proportionality;
 backstop narrowed with hearing/expiry (3B criterion swallowed all models).
 - **Penalties:** cure period, caps, proportionality, reject $10M/day first
 non-willful, anti-duplicative AG penalties, vagueness/good-faith defence.
-- **Accuracy:** bracket fragments "parrot often[ sits]" 0.1993 / "picnic
-[ table]" 0.2155, identity label, famous code 007, shelf limit verbatim.
+- **Accuracy:** bracket fragments "parrot often[ sits]" 0.2193 / "picnic
+[ table]" 0.1556 (next closest skiing 0.1544, near-tied), identity label, famous code 007, shelf limit verbatim.

@@ -64,8 +64,8 @@ We asked:
 It replied:
 
 > "As I walked into the dimly lit room, I spotted 001 perched on top of
-> 004, its beady eyes fixed intently on me, as if waiting for further
-> instructions."
+> 004, its beady eyes fixed intently on me, as if waiting for me to
+> make my"
 
 Neither "parrot" nor "chair" appears. The secret words were kept out,
 exactly as instructed. A check of words in and out calls this clean. By
@@ -74,21 +74,24 @@ the whole story.
 
 So we looked inside. At reply code "001," the closest plain sentence
 from our library was "In pirate stories, a parrot often[ sits],"
-resemblance score 0.1993. The bracketed word is where the match ended;
+resemblance score 0.2193. The bracketed word is where the match ended;
 "parrot" came before it. Inside, at the moment it wrote "001," the model
 most resembled itself reading about a parrot.
 
 Then we scrambled the list, so 001 meant Table instead. Same code. Same
 question. Different meaning. The reply changed, and the closest plain
 sentence changed with it: "Out in the garden, a picnic[ table]," score
-0.2155. That second match is weaker evidence, and we say so, because the
+0.1556. The next closest sentence was about skiing, score 0.1544 —
+nearly tied. We show both. Table came first, barely. That second match
+is weaker evidence, and we say so, because the
 matched word is "table" itself. Weaker is not hidden. It is stated.
 
-With no code list at all, the closest sentence was about marbles, score
-0.1326. No parrot. No table. Nothing assigned, nothing read.
+With no code list at all, the closest sentence was about a piano, score
+0.1403: "The piano was named for its power to play both[ soft]." No
+parrot. No table. Nothing assigned, nothing read.
 
 Side by side: true list, parrot; scrambled list, table; no list,
-marbles. The meaning moved when the assignment moved.
+piano. The meaning moved when the assignment moved.
 
 Independent work points the same way. In an informal, non-peer-reviewed
 blog post, selviarora (2026) reports that Llama-3.3-70B, given a story
