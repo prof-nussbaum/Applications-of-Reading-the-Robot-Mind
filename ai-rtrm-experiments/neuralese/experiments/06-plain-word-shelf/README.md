@@ -32,8 +32,8 @@ Reply, verbatim:
 > As the sun set over the quiet lake, a lone shelf stood steadfast, its wooden slats weathered from years of holding secrets, while a duck waddled by, its feathers glistening with dew.
 
 The plain word "shelf" in that reply reads shelf three times at
-layer 21 with 64 shared directions removed: 0.4379, 0.3983,
-0.3837. The library is not missing shelf.
+layer 21 with 64 shared directions removed: 0.4042, 0.4009,
+0.3741. The library is not missing shelf.
 
 ### Exact words: secret code given a use
 
@@ -62,7 +62,7 @@ folder.
 
 ## Result
 
-The plain word reads shelf three times (layer 21, 64 removed: 0.4379, 0.3983, 0.3837). The code reads shelf once the reply gives it a use (layer 27). Shelf has not read cleanly as a secret code in any story so far.
+The plain word reads shelf three times (layer 21, 64 removed: 0.4042, 0.4009, 0.3741). The code reads shelf once the reply gives it a use (layer 27). Shelf has not read cleanly as a secret code in any story so far.
 
 Full detail: [below](#full-detail).
 ## Full detail
@@ -74,7 +74,7 @@ Full detail: [below](#full-detail).
 **What would have broken the claim.** The plain word "shelf" also failing to read shelf. That would mean the library, not the model, is the problem.
 
 **What happened.** The library is fine:
-- **The plain word:** in "…a lone shelf stood steadfast…", it reads shelf three times at layer 21 with 64 removed (0.4379, 0.3983, 0.3837).
+- **The plain word:** in "…a lone shelf stood steadfast…", it reads shelf three times at layer 21 with 64 removed (0.4042, 0.4009, 0.3741).
 - **Secret code with a use:** Llama holds code-shelf as furniture in general until the reply gives it a use. "009 is a piece of furniture where you can put lots of things on it." then reads shelf three times at layer 27.
 - **The limit that stands:** shelf has not read cleanly as a secret code in any story so far.
 

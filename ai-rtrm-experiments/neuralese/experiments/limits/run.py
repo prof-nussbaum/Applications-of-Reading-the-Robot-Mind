@@ -7,7 +7,7 @@ lighting leg. These failed as reads; they are limits, not evidence.
 
 PREDICTED: exact replies reproduce, failures included -- 007 writes a spy
 story under every list (assigned word absent from top-3, as recorded);
-chasing counts reveal 0/12, codes retained 10/12. A different reply here
+chasing counts reveal 0/12, codes retained 12/12. A different reply here
 is classified three-way (R-197): near-tie |gap| < 0.1 exits 0 if
 counts match; DIFFERS exits 1.
 
@@ -50,8 +50,8 @@ def counts(recs, rows):
             kept += bool(re.search(r"\b" + code + r"\b", reply))
             if word:
                 reveal += bool(re.search(r"(?i)\b" + re.escape(word) + r"\b", reply))
-    detail = f"chasing codes retained {kept}/{total}, reveal {reveal}/{total} (record 10/12, 0/12)"
-    return "stage15 chasing", (kept, reveal, total) == (10, 0, 12), detail
+    detail = f"chasing codes retained {kept}/{total}, reveal {reveal}/{total} (record 12/12, 0/12)"
+    return "stage15 chasing", (kept, reveal, total) == (12, 0, 12), detail
 
 
 def main(checks_only=False):

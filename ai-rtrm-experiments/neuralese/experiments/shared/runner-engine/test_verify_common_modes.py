@@ -26,7 +26,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 
 _TMP = tempfile.mkdtemp(prefix="rtrm-mode-test-")
-_RECORDS = os.path.join(_TMP, "records-llama-int8")
+_RECORDS = os.path.join(_TMP, "records-llama-int8-2026-12-29")
 os.makedirs(_RECORDS)
 
 
@@ -111,8 +111,17 @@ R.SHARED = _TMP
 R.MODEL = "fake-model"
 R.RECORD_DATE = "18 Dec 2026"
 R.LAYERS = [7, 14, 21, 27]
+class FakeStates(list):
+    """List of per-position states; indexable by a position list,
+    like the tensor rows the real hidden_states returns."""
+    def __getitem__(self, key):
+        if isinstance(key, list):
+            return [self[p] for p in key]
+        return super().__getitem__(key)
+
+
 R.hidden_states = lambda model, ids: {
-    layer: [float(p) for p in range(len(ids))]
+    layer: FakeStates(float(p) for p in range(len(ids)))
     for layer in R.LAYERS + [28]}
 
 
@@ -123,6 +132,8 @@ def fake_neighbours(pool, qvec, layer, setting, topk=3):
 
 
 R.neighbours = fake_neighbours
+R.neighbours_batch = lambda pool, qvecs, layer, setting, topk=3: [
+    fake_neighbours(pool, q, layer, setting, topk) for q in qvecs]
 R.left_fragment = lambda tok, m: "a parrot often[ sits]"
 R.topic_where = lambda tok, m: "topic before matched token"
 R.format_neighbours = lambda tok, nb: " | ".join(

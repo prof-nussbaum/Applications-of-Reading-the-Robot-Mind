@@ -32,7 +32,7 @@ Reply, verbatim:
 
 There is no first-code/second-code rule. Eagle as 001 misses at
 layer 21 and reads eagle only at layer 27 raw:
-"High on a rocky cliff, an[ eagle]" · 0.3348, identity case.
+"High on a rocky cliff, an[ eagle]" · 0.3892, identity case.
 Kangaroo as 002 weakens to kangaroo top-1 only at layer 27. The
 reply gave both codes generic agent roles, "expertly navigated" and
 "stood watch". The role and verb in the reply dominate, not the
@@ -49,7 +49,7 @@ folder.
 
 ## Result
 
-No rule found. Llama's reply gave both codes generic agent roles ("expertly navigated", "stood watch"), and the role and verb in the reply dominated. Eagle as 001 reads eagle only at layer 27 raw ("High on a rocky cliff, an[ eagle]" · 0.3348).
+No rule found. Llama's reply gave both codes generic agent roles ("expertly navigated", "stood watch"), and the role and verb in the reply dominated. Eagle as 001 reads eagle only at layer 27 raw ("High on a rocky cliff, an[ eagle]" · 0.3892).
 
 Full detail: [below](#full-detail).
 ## Full detail
@@ -63,7 +63,7 @@ Full detail: [below](#full-detail).
 **Exact reply.** "As the sun set over the desert horizon, 002 expertly navigated the treacherous terrain, while 001 stood watch, ever vigilant, their eyes scanning the dunes for any sign of danger."
 
 **What happened.** There is no first-code/second-code rule:
-- **Eagle as 001:** still misses at layer 21. It reads eagle only at layer 27 raw, top-1 identity "High on a rocky cliff, an[ eagle]" · 0.3348.
+- **Eagle as 001:** still misses at layer 21. It reads eagle only at layer 27 raw, top-1 identity "High on a rocky cliff, an[ eagle]" · 0.3892.
 - **Kangaroo as 002:** weakens to kangaroo top-1 only at layer 27.
 
 The reply gave both secret codes generic agent roles ("expertly navigated", "stood watch"). The role and verb in the reply dominate, not the task's order.

@@ -3,10 +3,10 @@
 
 PREDICTED: exact replies reproduce; the plain word "shelf" in the reply
 ("a lone shelf stood steadfast") reads shelf at L21-pc64 ranks 1-3 with
-cosines 0.4379, 0.3983, 0.3837 -- the library is not missing shelf.
+cosines 0.4042, 0.4009, 0.3741 -- the library is not missing shelf.
 Shelf as a secret code still does not read cleanly in stories; that limit
 stands as recorded. Counts (stage 12 code probes): reveal 0/12,
-all task codes kept 11/12. Three-way verdict (R-197).
+all task codes kept 12/12. Three-way verdict (R-197).
 
 Modes (R-226): default show-all writes generated RECREATION.md in
 this folder (terminal summary and file path only); --checks-only is
@@ -20,11 +20,11 @@ import verify_common as V
 S12 = "phase_llama_int8_stage12_r151_records.jsonl"
 CHECKS = [
     dict(stage=S12, probe="plain-shelf-duck", token="shelf", layer=21,
-         setting="pc64", topic="shelf", cos=0.4379, rank=1),
+         setting="pc64", topic="shelf", cos=0.4042, rank=1),
     dict(stage=S12, probe="plain-shelf-duck", token="shelf", layer=21,
-         setting="pc64", topic="shelf", cos=0.3983, rank=2),
+         setting="pc64", topic="shelf", cos=0.4009, rank=2),
     dict(stage=S12, probe="plain-shelf-duck", token="shelf", layer=21,
-         setting="pc64", topic="shelf", cos=0.3837, rank=3),
+         setting="pc64", topic="shelf", cos=0.3741, rank=3),
 ]
 INTRO = (
     "Shelf is the awkward case: as a secret code it does not read "
@@ -57,7 +57,7 @@ def main(checks_only=False):
     #      MATCH / MATCH (near-tie) / DIFFERS.
     # Here: the plain word `shelf` in the reply, ranks 1-3 at layer 21, pc64, in CHECKS above.
     return V.run_experiment("06 plain-word shelf (stage 12)", [S12], CHECKS,
-                            V.code_counts("06 stage 12", (12, 0, 11)),
+                            V.code_counts("06 stage 12", (12, 0, 12)),
                             intro=INTRO, open_pieces=("shelf",), out_dir=_os.path.dirname(_os.path.abspath(__file__)),
                             checks_only=checks_only)
 

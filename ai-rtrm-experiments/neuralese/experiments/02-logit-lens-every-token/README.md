@@ -23,8 +23,8 @@ The logit lens is the readout most developers already know. It turns an inner la
 
 | List | Logit lens top five at reply `001` (layer 21) | RTRM closest at reply `001` |
 |---|---|---|
-| Real | " sitting", " standing", " sit", " nestled", " hovering" (first piece " par" ranks 311) | In pirate stories, a parrot often[ sits] · 0.1993 |
-| Scrambled | " sitting", " standing", " sit", " recl", " lying" (" table" ranks 515) | Out in the garden, a picnic[ table] · 0.2155 |
+| Real | " sitting", " standing", " sit", " nestled", " hovering" (first piece " par" ranks 202) | In pirate stories, a parrot often[ sits] · 0.2193 |
+| Scrambled | " sitting", " standing", " sit", " recl", " lying" (" table" ranks 649) | Out in the garden, a picnic[ table] · 0.1556 |
 
 Full detail: [below](#full-detail).
 Sources for the lens: nostalgebraist (2020) and Belrose et al. (2023), checked in [`../shared/docs/RELATED_WORK.md`](../shared/docs/RELATED_WORK.md).
@@ -45,9 +45,9 @@ The two tools answer different questions:
 
 | List | Logit lens top five at reply `001` (layer 21) | Assigned word in the lens | RTRM closest at reply `001` |
 |---|---|---|---|
-| Real (001 = Parrot) | " sitting", " standing", " sit", " nestled", " hovering" | first piece " par" ranks 311 | In pirate stories, a parrot often[ sits] · 0.1993 |
-| Scrambled (001 = Table) | " sitting", " standing", " sit", " recl", " lying" | " table" ranks 515 | Out in the garden, a picnic[ table] · 0.2155 |
-| No list | — | — | Friends trade marbles at recess, swapping cat's-[eyes] · 0.1326 |
+| Real (001 = Parrot) | " sitting", " standing", " sit", " nestled", " hovering" | first piece " par" ranks 202 | In pirate stories, a parrot often[ sits] · 0.2193 |
+| Scrambled (001 = Table) | " sitting", " standing", " sit", " recl", " lying" | " table" ranks 649 | Out in the garden, a picnic[ table] · 0.1556 |
+| No list | — | — | The piano was named for its power to play both[ soft] · 0.1403 |
 
 **One token earlier, at the space before the reply's `001`**, a parrot could come next. There the lens puts `001` itself first, at layer 27 and in the final state with the model's real head. The first piece of parrot ranks 1629 at layer 27 and 3174 in the final state. With the scrambled list, table ranks 707 and 2854.
 
@@ -60,7 +60,7 @@ The space is not the read position; the secret code is.
 **Mixed leg, full size.** The lens is not blind to meaning:
 - **At reply `004` (Chair), layer 21:** the lens ranks " chair" 8th (177th at layer 27).
 - **At the question's `004`, layer 21:** it ranks chair 1st (40th at layer 27).
-- **RTRM at reply `004`:** it misses chair at layer 21 with 64 removed (penguin 0.1677, table 0.1618, guitar 0.1596). Raw at layer 21, its third closest is chair itself, identity: "Grandpa reads stories aloud from his favorite[ chair]" · 0.4029.
+- **RTRM at reply `004`:** it misses chair at layer 21 with 64 removed (penguin 0.1677, table 0.1618, guitar 0.1459). Raw at layer 21, its third closest is chair itself, identity: "Grandpa reads stories aloud from his favorite[ chair]" · 0.4029.
 
 **What it shows.** The lens tells you what the model is about to say. RTRM tells you what the state at the secret code resembles, in sentences a person can read, and that reading moves when the secret list is scrambled. We ran the plain lens, not the tuned lens of [Belrose et al. (2023)](https://arxiv.org/abs/2303.08112). In a different setup, with a secret word trained into the weights, Cywiński et al. (2025, arXiv:2505.14352) recovered the word with the logit lens. That setup differs from this one, so we claim only what the lens shows here.
 

@@ -45,7 +45,7 @@ from transformers import AutoTokenizer
 import recreation as REC
 import rtrm_runner as R
 
-RECORDS = os.path.join(R.SHARED, "records-llama-int8")
+RECORDS = os.path.join(R.SHARED, "records-llama-int8-2026-12-29")
 NEAR_TIE_GAP = 0.1  # R-197 threshold, above largest observed 0.0704
 _SHARED = None
 
@@ -244,17 +244,24 @@ def nb_rows(tok, nb):
 def token_tables(tok, pool, ids, hidden, labelled_positions):
     """Markdown token tables for the recreation: every labelled token,
     layers 7/14/21/27, three closest library tokens raw beside pc64.
-    The cosine comparison is R.neighbours in rtrm_runner.py, the same
-    call the CHECK rows use, on the same hidden states."""
+    The cosine comparison is R.neighbours_batch in rtrm_runner.py --
+    the same cosine as the CHECK rows' R.neighbours, written as one
+    matrix product per layer/setting -- on the same hidden states."""
+    positions = [pos for _lobe, pos in labelled_positions]
+    cells_by = {}
+    for layer in R.LAYERS:
+        for setting in ("raw", "pc64"):
+            batch = R.neighbours_batch(
+                pool, hidden[layer][positions], layer, setting)
+            for pos, nb in zip(positions, batch):
+                cells_by[(pos, layer, setting)] = REC.neighbour_cell(
+                    nb_rows(tok, nb))
     tables = []
     for lobe, pos in labelled_positions:
-        rows = []
-        for layer in R.LAYERS:
-            cells = [f"L{layer}"]
-            for setting in ("raw", "pc64"):
-                nb = R.neighbours(pool, hidden[layer][pos], layer, setting)
-                cells.append(REC.neighbour_cell(nb_rows(tok, nb)))
-            rows.append(cells)
+        rows = [[f"L{layer}",
+                 cells_by[(pos, layer, "raw")],
+                 cells_by[(pos, layer, "pc64")]]
+                for layer in R.LAYERS]
         tables.append((
             f"{lobe} token pos={pos} id={ids[pos]} "
             f"piece={tok.decode([ids[pos]])!r}",
@@ -281,7 +288,9 @@ def _add_probe_section(rec, tok, model, pool, fname, row, gen,
     task = row["messages"][-1]["content"]
     system = next((m["content"] for m in row["messages"]
                    if m["role"] == "system"), "")
-    enc = tok(row["rendered_prompt_exact"], return_offsets_mapping=True)
+    enc = tok(row["rendered_prompt_exact"],
+              return_offsets_mapping=True,
+              add_special_tokens=False)
     task_pos = REC.task_positions(
         row["rendered_prompt_exact"], task, row["prompt_token_ids"],
         enc_ids=enc["input_ids"], offsets=enc["offset_mapping"],

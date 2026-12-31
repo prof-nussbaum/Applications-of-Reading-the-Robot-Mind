@@ -183,6 +183,8 @@ class Render(unittest.TestCase):
                        "`001` was secretly parrot, not revealed",
                        "Full prompt exactly as the model saw it",
                        "### Word by word: the reply",
+                       "token 10 · position 9 · id 16",
+                       "Token numbers run through the whole prompt",
                        "<details open><summary><b>001</b>",
                        "| Layer | raw | pc64 |",
                        "**parrot** 0.1993<br><sub>In pirate stories, "

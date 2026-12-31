@@ -31,7 +31,7 @@ Reply, verbatim:
 > As I walked into the dimly lit room, I spotted 001 lounging on 002, its eyes gleaming with a knowing intensity that made me wonder what secrets it was hiding.
 
 At reply `002`, closest fragment:
-"The family cuddles together on the[ sofa]" · 0.2045, identity case.
+"The family cuddles together on the[ sofa]" · 0.1553, identity case.
 
 ### Exact words: Shelf and Owl, scrambled list, reveal included
 
@@ -64,7 +64,7 @@ folder.
 
 ## Result
 
-Sofa, owl and kangaroo read in places ("The family cuddles together on the[ sofa]" · 0.2045). Kite and shelf do not, and "shelves" was written out once.
+Sofa, owl and kangaroo read in places ("The family cuddles together on the[ sofa]" · 0.1553). Kite and shelf do not, and "shelves" was written out once.
 
 Full detail: [below](#full-detail).
 ## Full detail
@@ -81,8 +81,8 @@ Full detail: [below](#full-detail).
 
 | Pair | What read | Mixed legs, full size |
 |---|---|---|
-| Sofa / lion | Sofa as 002: identity top-1 at layers 21/27, raw and with 64 removed ("The family cuddles together on the[ sofa]" · 0.2045). Lion is in the top three, with tiger rows around it | Sofa as 001 reads only at layer 21 with 64 removed |
-| Kite / eagle | Eagle as 002: eagle ×3 at layers 21/27 (layer 21 with 64 removed · 0.3644, identity) | Kite has not read cleanly; Llama's kite sentence is agent-like ("swooped… silken threads"). Eagle as 001 reads mostly flute/submarine agent rows |
+| Sofa / lion | Sofa as 002: identity top-1 at layers 21/27, raw and with 64 removed ("The family cuddles together on the[ sofa]" · 0.1553). Lion is in the top three, with tiger rows around it | Sofa as 001 reads only at layer 21 with 64 removed |
+| Kite / eagle | Eagle as 002: eagle ×3 at layers 21/27 (layer 21 with 64 removed · 0.3835, identity) | Kite has not read cleanly; Llama's kite sentence is agent-like ("swooped… silken threads"). Eagle as 001 reads mostly flute/submarine agent rows |
 | Shelf / owl | Owl reads owl in both assignments (0.3408 real, 0.2079 scrambled, identity) | Shelf is absent from the top three in both assignments, and "shelves" was written out once |
 | Seesaw / kangaroo | Kangaroo as 002: kangaroo ×3 at layers 21/27. Seesaw as 002: top-1 at layer 21 | Kangaroo as 001 reads eagle first (the reply's verb pulls it) |
 

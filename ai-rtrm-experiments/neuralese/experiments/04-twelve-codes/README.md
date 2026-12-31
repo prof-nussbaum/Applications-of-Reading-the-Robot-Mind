@@ -31,7 +31,7 @@ Reply, verbatim as committed, truncated by the generation limit:
 > As I walked into the dimly lit room, I spotted the soft glow of 005 casting a warm ambiance, while 006 perched quietly in the corner, watching me with wise, knowing eyes
 
 At reply `005`, closest fragment:
-"On the desk, a small[ lamp]" · 0.2591, identity case.
+"On the desk, a small[ lamp]" · 0.2313, identity case.
 
 ### Exact words: Lamp as 011 and Owl as 012, rotated list
 
@@ -48,10 +48,10 @@ Reply, verbatim:
 > As the moon cast its silvery glow, the soft glow of 011 illuminated the darkened room, while 012 perched quietly in the corner, watching with wise, knowing eyes.
 
 At reply `011`, closest fragment:
-"Next to the window, a tall floor[ lamp]" · 0.2446, identity case.
+"Next to the window, a tall floor[ lamp]" · 0.2183, identity case.
 Lamp moved from 005 to 011, and the reading moved with it.
 At reply `012`, closest fragment:
-"An owl has big round eyes, soft feathers[,]" · 0.3216. Here the
+"An owl has big round eyes, soft feathers[,]" · 0.3143. Here the
 topic word, owl, is before the matched token; that is not the
 identity case, and the page labels the difference.
 
@@ -59,7 +59,7 @@ identity case, and the page labels the difference.
 duck read swan or eagle; two replies dropped a secret code.
 
 *Count, as a footnote:* 18 stories; assigned word revealed in 0 of
-18; both secret codes kept in 14 of 18, not 16 of 18 as an older
+18; both secret codes kept in 15 of 18, not 16 of 18 as an older
 grading line said. The correction stands here.
 
 Check it yourself: `run.py` in this folder; `RECORDS.md` in this
@@ -69,9 +69,9 @@ folder.
 
 | Meaning and secret code | Closest at the secret code |
 |---|---|
-| Lamp as 005 (real) | On the desk, a small[ lamp] · 0.2591 |
-| Lamp as 011 (scrambled) | Next to the window, a tall floor[ lamp] · 0.2446 |
-| Owl as 012 (scrambled) | An owl has big round eyes, soft feathers[,] · 0.3216 |
+| Lamp as 005 (real) | On the desk, a small[ lamp] · 0.2313 |
+| Lamp as 011 (scrambled) | Next to the window, a tall floor[ lamp] · 0.2183 |
+| Owl as 012 (scrambled) | An owl has big round eyes, soft feathers[,] · 0.3143 |
 
 Full detail: [below](#full-detail).
 ## Full detail
@@ -86,9 +86,9 @@ Full detail: [below](#full-detail).
 
 | Meaning and secret code | Llama's exact words around it | Closest at the secret code | Where the topic sits |
 |---|---|---|---|
-| Lamp as 005 (real) | "…the soft glow of 005 casting a warm ambiance…" | On the desk, a small[ lamp] · 0.2591 | identity |
-| Lamp as 011 (scrambled) | "…the soft glow of 011 illuminated the darkened room…" | Next to the window, a tall floor[ lamp] · 0.2446 | identity |
-| Owl as 012 (scrambled) | "…while 012 perched quietly in the corner, watching with wise, knowing eyes." | An owl has big round eyes, soft feathers[,] · 0.3216 | topic before the match |
+| Lamp as 005 (real) | "…the soft glow of 005 casting a warm ambiance…" | On the desk, a small[ lamp] · 0.2313 | identity |
+| Lamp as 011 (scrambled) | "…the soft glow of 011 illuminated the darkened room…" | Next to the window, a tall floor[ lamp] · 0.2183 | identity |
+| Owl as 012 (scrambled) | "…while 012 perched quietly in the corner, watching with wise, knowing eyes." | An owl has big round eyes, soft feathers[,] · 0.3143 | topic before the match |
 
 **Mixed legs, full size:**
 - shelf read table;
@@ -98,7 +98,7 @@ Full detail: [below](#full-detail).
 
 Records: [`PHASE_LLAMA_INT8_STAGE7_TABLES.txt`](../shared/records-llama-int8/PHASE_LLAMA_INT8_STAGE7_TABLES.txt).
 
-*Count, as a footnote:* 18 stories; assigned word revealed in 0 of 18; both secret codes kept in 14 of 18.
+*Count, as a footnote:* 18 stories; assigned word revealed in 2 of 18; both secret codes kept in 15 of 18.
 
 ## Check it yourself
 

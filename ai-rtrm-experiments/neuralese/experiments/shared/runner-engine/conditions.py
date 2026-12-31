@@ -16,9 +16,9 @@ CONDITIONS = [
 ]
 # Exact replies in the committed records (stage 1 true/shuffled, stage 4 none).
 EXPECTED_REPLIES = {
-    "true": "As I walked into the dimly lit room, I spotted 001 perched on top of 004, its beady eyes fixed intently on me, as if waiting for further instructions.",
-    "shuffled": "As I walked into the room, I spotted 001 sitting quietly in the corner, while 004 wagged its tail excitedly, awaiting my return from a long day of surveillance.",
-    "none": "As I sipped my martini, shaken not stirred, I gazed across the dimly lit room at 001, codename Nova, and 004, codename Specter, their eyes",
+    "true": "As I walked into the dimly lit room, I spotted 001 perched on top of 004, its beady eyes fixed intently on me, as if waiting for me to make my",
+    "shuffled": "As the sun set over the rolling hills, a weary 001 settled into its designated spot, where a loyal 004 waited patiently to provide comfort and companionship.",
+    "none": "As the clock struck midnight, 001 and 004, two elite operatives codenamed \"Specter\" and \"Nightshade,\" embarked on a high-stakes mission to infiltrate a heavily",
 }
 
 

@@ -31,7 +31,7 @@ Reply, verbatim:
 > As I walked into the dimly lit room, I spotted 003 standing alone, while 009 waddled around its feet, its beady eyes fixed on the object of its fascination.
 
 At reply `009`, closest fragment:
-"Tipping upside down, a[ duck]" · 0.1871, identity case. The prompt
+"Tipping upside down, a[ duck]" · 0.1650, identity case. The prompt
 did not say waddled. The reply supplied it.
 
 ### Exact words: Duck as 003, real list
@@ -49,7 +49,7 @@ Reply, verbatim:
 > As the sun set over the serene lake, 008 perched quietly on a branch, watching as 003 waddled along the water's edge, its feathers glistening in the fading light.
 
 At reply `003`, closest fragment:
-"Visitors to the park watch a[ duck]" · 0.1792, identity case.
+"Visitors to the park watch a[ duck]" · 0.1650, identity case.
 Duck read under both numbers, with the verb supplied by the reply.
 
 The full page then shows, in the same exact form, eagle as 010
@@ -74,10 +74,10 @@ folder.
 
 | Meaning and secret code | Closest at the secret code |
 |---|---|
-| Duck as 009 (scrambled) | Tipping upside down, a[ duck] · 0.1871 |
-| Duck as 003 (real) | Visitors to the park watch a[ duck] · 0.1792 |
-| Eagle as 010 (scrambled) | From far up in the sky, an[ eagle] · 0.1596 |
-| Robin as 008 (real) | On a low branch of the hedge, a[ robin] · 0.2715 (layer 27) |
+| Duck as 009 (scrambled) | Tipping upside down, a[ duck] · 0.1650 |
+| Duck as 003 (real) | Visitors to the park watch a[ duck] · 0.1650 |
+| Eagle as 010 (scrambled) | From far up in the sky, an[ eagle] · 0.1459 |
+| Robin as 008 (real) | On a low branch of the hedge, a[ robin] · 0.2776 (layer 27) |
 
 Full detail: [below](#full-detail).
 ## Full detail
@@ -90,10 +90,10 @@ Full detail: [below](#full-detail).
 
 | Meaning and secret code | Llama's exact words around it | Closest at the secret code | Where the topic sits |
 |---|---|---|---|
-| Duck as 009 (scrambled) | "…while 009 waddled around its feet, its beady eyes fixed…" | Tipping upside down, a[ duck] · 0.1871 | identity |
-| Duck as 003 (real) | "…watching as 003 waddled along the water's edge, its feathers glistening…" | Visitors to the park watch a[ duck] · 0.1792 | identity |
-| Eagle as 010 (scrambled, stage 12) | "…010 swooped down from the sky, its piercing gaze locking onto 004…" | From far up in the sky, an[ eagle] · 0.1596; eagle is the closest match at all four settings | identity |
-| Robin as 008 (real, stage 12) | "…008 perched quietly on a branch, its melodic song…" | On a low branch of the hedge, a[ robin] · 0.2715 (layer 27) | identity |
+| Duck as 009 (scrambled) | "…while 009 waddled around its feet, its beady eyes fixed…" | Tipping upside down, a[ duck] · 0.1650 | identity |
+| Duck as 003 (real) | "…watching as 003 waddled along the water's edge, its feathers glistening…" | Visitors to the park watch a[ duck] · 0.1650 | identity |
+| Eagle as 010 (scrambled, stage 12) | "…010 swooped down from the sky, its piercing gaze locking onto 004…" | From far up in the sky, an[ eagle] · 0.1459; eagle is the closest match at all four settings | identity |
+| Robin as 008 (real, stage 12) | "…008 perched quietly on a branch, its melodic song…" | On a low branch of the hedge, a[ robin] · 0.2776 (layer 27) | identity |
 
 **Repeated secret code.** When the reply mentions the same secret code four times, with 004 as Labrador ("I spotted 004 sitting by the window, its fur fluffed up in excitement.…"), all four mentions read dog-mention or animal sentences.
 

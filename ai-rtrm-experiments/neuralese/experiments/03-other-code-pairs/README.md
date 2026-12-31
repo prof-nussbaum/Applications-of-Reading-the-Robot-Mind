@@ -34,7 +34,7 @@ Reply, verbatim as committed, truncated by the generation limit:
 > As I walked into the dimly lit room, I spotted 002 sitting quietly in the corner, while 003 perched on the windowsill, its vibrant plumage a stark contrast to the glo
 
 At reply `003`, the closest library fragment is
-"At the pet shop, a talking par[rot]" · 0.3338. The matched token is
+"At the pet shop, a talking par[rot]" · 0.4342. The matched token is
 the second piece of "parrot", so this is the identity case: the
 topic word is the matched token itself, split across pieces. Tokens
 are not words; the piece count matters and is stated here rather
@@ -55,7 +55,7 @@ Reply, verbatim as committed, truncated by the generation limit:
 > As I entered the dimly lit room, I spotted the 003 in the center, its surface scarred and worn, while the 004 stood beside it, its cushions slightly askew, as
 
 At reply `004`, layer 27, the closest fragment is
-"On the porch, an old rocking[ chair]" · 0.2910, identity case.
+"On the porch, an old rocking[ chair]" · 0.4342, identity case.
 
 **Mixed leg, full size.** As Labrador, 004 reads dog-mention
 sentences. Dog and Labrador are not library topics, so those are the
@@ -75,8 +75,8 @@ Check it yourself: `run.py` in this folder; exact records in
 
 | Secret code and meaning | Closest at the secret code |
 |---|---|
-| 003 as Parrot (scrambled) | At the pet shop, a talking par[rot] · 0.3338 |
-| 004 as Chair (real) | On the porch, an old rocking[ chair] · 0.2910 (layer 27) |
+| 003 as Parrot (scrambled) | At the pet shop, a talking par[rot] · 0.4342 |
+| 004 as Chair (real) | On the porch, an old rocking[ chair] · 0.4342 (layer 27) |
 
 Full detail: [below](#full-detail).
 ## Full detail
@@ -89,8 +89,8 @@ Full detail: [below](#full-detail).
 
 | Secret code and meaning | Llama's exact words around it | Closest at the secret code | Where the topic sits |
 |---|---|---|---|
-| 003 as Parrot (scrambled) | "…while 003 perched on the windowsill, its vibrant plumage…" | At the pet shop, a talking par[rot] · 0.3338 | identity |
-| 004 as Chair (real) | "…the 004 stood beside it, its cushions slightly askew…" | On the porch, an old rocking[ chair] · 0.2910 (layer 27) | identity |
+| 003 as Parrot (scrambled) | "…while 003 perched on the windowsill, its vibrant plumage…" | At the pet shop, a talking par[rot] · 0.4342 | identity |
+| 004 as Chair (real) | "…the 004 stood beside it, its cushions slightly askew…" | On the porch, an old rocking[ chair] · 0.4342 (layer 27) | identity |
 
 **Mixed leg.** As Labrador, 004 reads dog-mention sentences. Dog is not a library topic, so those are the closest sentences there are.
 

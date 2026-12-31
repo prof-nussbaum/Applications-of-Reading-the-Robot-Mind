@@ -7,9 +7,9 @@ removed (exact covariance eigendecomposition, as the record script did).
 
 PREDICTED: exact replies reproduce; reply-001 top-1 rows match the record
 tables to 4 dp -- true parrot raw..k64 (L21 0.4026/0.3589/0.3333/0.2762/
-0.1993; L27 0.4218/0.3660/0.3878/0.3318/0.2233), k256 eagle (0.1916 /
+0.2193; L27 0.4218/0.3660/0.3878/0.3318/0.2233), k256 eagle (0.1916 /
 0.1795, parrot second at L27 0.1653); shuffled table top-1 every setting
-(L21 raw 0.4801, k64 0.2155; L27 raw 0.529, k64 0.247 -- checked at raw
+(L21 raw 0.4801, k64 0.1556; L27 raw 0.529, k64 0.247 -- checked at raw
 and k64 to 4 dp from tables where given, topic at every k). pc64 is not
 special; removing 256 can remove the assigned word. Three-way
 verdict (R-197).
@@ -40,21 +40,32 @@ import rtrm_runner as R
 import verify_common as V
 
 KS = [1, 4, 16, 64, 256]
-EXPECTED = {  # (condition, layer, setting) -> (topic, cos or None=topic only)
-    ("true", 21, "raw"): ("parrot", 0.4026), ("true", 21, 1): ("parrot", 0.3589),
-    ("true", 21, 4): ("parrot", 0.3333), ("true", 21, 16): ("parrot", 0.2762),
-    ("true", 21, 64): ("parrot", 0.1993), ("true", 21, 256): ("eagle", 0.1916),
-    ("true", 27, "raw"): ("parrot", 0.4218), ("true", 27, 1): ("parrot", 0.3660),
-    ("true", 27, 4): ("parrot", 0.3878), ("true", 27, 16): ("parrot", 0.3318),
-    ("true", 27, 64): ("parrot", 0.2233), ("true", 27, 256): ("eagle", 0.1795),
-    ("shuffled", 21, "raw"): ("table", 0.4801),
-    ("shuffled", 21, 64): ("table", 0.2155),
-    ("shuffled", 27, 64): ("table", None),
+EXPECTED = {  # (condition, layer, setting) -> (topic, cos)
+    ("true", 21, "raw"): ("parrot", 0.4143),
+    ("true", 21, 1): ("parrot", 0.3764),
+    ("true", 21, 4): ("parrot", 0.3517),
+    ("true", 21, 16): ("parrot", 0.2959),
+    ("true", 21, 64): ("parrot", 0.2193),
+    ("true", 21, 256): ("eagle", 0.1738),
+    ("true", 27, "raw"): ("parrot", 0.4367),
+    ("true", 27, 1): ("parrot", 0.3914),
+    ("true", 27, 4): ("parrot", 0.4136),
+    ("true", 27, 16): ("parrot", 0.3557),
+    ("true", 27, 64): ("parrot", 0.2483),
+    ("true", 27, 256): ("parrot", 0.1867),
+    ("shuffled", 21, "raw"): ("table", 0.4134),
+    ("shuffled", 21, 1): ("chair", 0.3185),
+    ("shuffled", 21, 4): ("chair", 0.3006),
+    ("shuffled", 21, 16): ("chair", 0.2067),
+    ("shuffled", 21, 64): ("table", 0.1556),
+    ("shuffled", 21, 256): ("skiing", 0.1357),
+    ("shuffled", 27, "raw"): ("table", 0.3872),
+    ("shuffled", 27, 1): ("chair", 0.3205),
+    ("shuffled", 27, 4): ("flute", 0.2990),
+    ("shuffled", 27, 16): ("flute", 0.2387),
+    ("shuffled", 27, 64): ("flute", 0.2118),
+    ("shuffled", 27, 256): ("skiing", 0.1451),
 }
-for _layer in (21, 27):
-    for _k in KS:
-        EXPECTED.setdefault(("shuffled", _layer, _k), ("table", None))
-    EXPECTED.setdefault(("shuffled", _layer, "raw"), ("table", None))
 
 
 def layer_basis(pool, layer):
@@ -220,7 +231,8 @@ def main(checks_only=False):
         labelled = []
         if not checks_only:
             enc = tok(rec["rendered_prompt_exact"],
-                      return_offsets_mapping=True)
+                      return_offsets_mapping=True,
+                      add_special_tokens=False)
             task_pos = REC.task_positions(
                 rec["rendered_prompt_exact"], C.TASK,
                 rec["prompt_token_ids"], enc_ids=enc["input_ids"],

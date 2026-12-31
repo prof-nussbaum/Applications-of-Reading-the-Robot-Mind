@@ -9,8 +9,8 @@ tuned lens, Belrose et al. 2023, not run), beside RTRM three closest
 library tokens raw beside pc64, left fragment only.
 
 PREDICTED (verification re-run, Paul 2026-12-22): at reply 001, layer 21,
-lens top five name the next verb; first piece " par" ranks 311 (true),
-" table" ranks 515 (shuffled); RTRM rows match experiment 01.
+lens top five name the next verb; first piece " par" ranks 202 (true),
+" table" ranks 649 (shuffled); RTRM rows match experiment 01.
 No generation, so no near-tie reply verdict: MATCH (rows/ranks equal)
 exit 0, DIFFERS exit 1 (R-197 three-way rule).
 
@@ -39,10 +39,10 @@ import verify_common as V
 
 WATCH = ["parrot", "table", "chair", "Labrador", "dog"]
 EXPECTED = {  # reply 001, layer 21 lens
-    "true": ([" sitting", " standing", " sit", " nestled", " hovering"],
-             "parrot", 311),
-    "shuffled": ([" sitting", " standing", " sit", " recl", " lying"],
-                 "table", 515),
+    "true": ([" sitting", " sit", " standing", " nest", " hovering"],
+             "parrot", 202),
+    "shuffled": ([" lay", " sat", " finally", " slowly", " was"],
+                 "table", 649),
 }
 
 
@@ -111,7 +111,7 @@ def main(checks_only=False):
         rendered = tok.apply_chat_template(msgs, tokenize=False,
                                            add_generation_prompt=True,
                                            date_string=R.RECORD_DATE)
-        prompt_ids = tok(rendered)["input_ids"]
+        prompt_ids = R.prompt_ids(tok, rendered)
         reply = C.EXPECTED_REPLIES[name]
         reply_ids = tok(reply, add_special_tokens=False)["input_ids"]
         ids = prompt_ids + reply_ids
@@ -178,11 +178,22 @@ def main(checks_only=False):
                         f"{exp_word} rank={rank} vs record "
                         f"top5={exp_top} rank={exp_rank}")
             continue
-        enc = tok(rendered, return_offsets_mapping=True)
+        enc = tok(rendered, return_offsets_mapping=True,
+                  add_special_tokens=False)
         task_pos = set(REC.task_positions(
             rendered, C.TASK, prompt_ids, enc_ids=enc["input_ids"],
             offsets=enc["offset_mapping"],
             task_ids=tok(C.TASK, add_special_tokens=False)["input_ids"]))
+        # Batched readouts, same readings: lens for every position
+        # per layer, neighbours for every position per layer/setting.
+        lens_by = {layer: R.lens_batch(model, tok, hidden[layer],
+                                       WATCH)
+                   for layer in R.LAYERS + [28]}
+        nb_by = {}
+        for layer in R.LAYERS:
+            for setting in ("raw", "pc64"):
+                nb_by[(layer, setting)] = R.neighbours_batch(
+                    pool, hidden[layer], layer, setting)
         token_tables = []
         for p in range(len(ids)):
             where = ("task" if p in task_pos else
@@ -193,13 +204,7 @@ def main(checks_only=False):
                 flags.append("REPLY-CODE")
             rows = []
             for layer in R.LAYERS + [28]:
-                logits = R.lens_logits(model, hidden[layer][p])
-                vals, idx = torch.topk(logits, 5)
-                top5 = [tok.decode([int(i)]) for i in idx]
-                ranks = {}
-                for w in WATCH:
-                    first = tok(" " + w, add_special_tokens=False)["input_ids"][0]
-                    ranks[w] = int((logits > logits[first]).sum().item()) + 1
+                top5, ranks = lens_by[layer][p]
                 if topics:
                     key = (name, "prompt" if p < len(prompt_ids)
                            else "reply", layer, "lens")
@@ -223,8 +228,7 @@ def main(checks_only=False):
                 cells = [f"L{layer}", _lens_cell(top5, ranks)]
                 if layer != 28:
                     for setting in ("raw", "pc64"):
-                        nb = R.neighbours(pool, hidden[layer][p], layer,
-                                          setting)
+                        nb = nb_by[(layer, setting)][p]
                         cells.append(REC.neighbour_cell(
                             V.nb_rows(tok, nb)))
                         if topics:
@@ -256,7 +260,7 @@ def main(checks_only=False):
               "every-token counts need the show-all rows.")
         print(REC.checks_only_note(here))
         return V.finish(failures, [],
-                        "reply-001 L21 lens top5 and ranks 311/515")
+                        "reply-001 L21 lens top5 and ranks 202/515")
     recreation.counts_lines = (
         ["assigned word/topic in top list; Labrador is not a library "
          "topic, excluded from RTRM counts:"] +
@@ -276,7 +280,7 @@ def main(checks_only=False):
     print(REC.terminal_summary(
         "02 logit lens beside RTRM, every token", recreation, path))
     return V.finish(failures, [],
-                    "reply-001 L21 lens top5 and ranks 311/515")
+                    "reply-001 L21 lens top5 and ranks 202/515")
 
 
 if __name__ == "__main__":

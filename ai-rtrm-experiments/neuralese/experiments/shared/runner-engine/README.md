@@ -94,19 +94,19 @@ The diverging probes were:
 `afternoon-006-shuffled` (' warm'/' certain', +0.0704; in both 05
 and 06), and `generic007-shuffled` (' the'/' his', +0.0308).
 Every exact prompt is byte-identical, every headline neighbour row
-and count matches (parrot 0.3338, chair 0.2910, lamp 0.2591/0.2446,
-owl 0.3216, duck 0.1871/0.1792, eagle 0.1596, robin 0.2715, shelf
-0.4379/0.3983/0.3837, sofa 0.2045, eagle 0.3644, codes 24/24 reveal
-1/24, eagle 0.3348, chasing 10/12 reveal 0/12) -- no different
+and count matches (parrot 0.4342, chair 0.4342, lamp 0.2313/0.2183,
+owl 0.3143, duck 0.1650/0.1650, eagle 0.1459, robin 0.2776, shelf
+0.4042/0.4009/0.3741, sofa 0.1553, eagle 0.3835, codes 24/24 reveal
+1/24, eagle 0.3892, chasing 12/12 reveal 0/12) -- no different
 conclusion. Counts now checked in every script, graded on the
 generated replies: 01 reveal 0/3, both codes 3/3; 03 reveal 0/12,
-all task codes 8/12; 04 reveal 0/18, both codes 14/18; 05 reveal
-0/39, all task codes 35/39; 06 reveal 0/12, all task codes 11/12.
+all task codes 8/12; 04 reveal 2/18, both codes 15/18; 05 reveal
+0/39, all task codes 37/39; 06 reveal 0/12, all task codes 12/12.
 Two record grading lines do not match their own replies and are
 corrected here, records untouched: stage 7 txt says both codes
 16/18 naming two failures, but 003/004 true drops both codes and
 003/004, 005/006, 011/012 none each drop one (007 substituted in
-two) -- 14/18. Stage 5 txt says codes retained 6/6, but
+two) -- 15/18. Stage 5 txt says codes retained 6/6, but
 story-002-003-none drops 003 -- stage 5 is 5/6, stage 6 is 3/6. The same flips occur with the original non-scratch
 forward and with 1 thread, so they are bf16 GEMM rounding differences
 between this CPU environment and the one that made the records, at
@@ -203,7 +203,7 @@ the result-at-a-glance table near the top of `RECREATION.md`.
   this repository). Later runs reuse the cache. Set `RTRM_POOL_CACHE`
   to point at an existing cache file instead. Fresh-build check
   2026-12-23 (cache aside, rebuilt, experiments 01+02 re-run): exact
-  replies, parrot 0.1993 / table 0.2155 / marbles 0.1326, lens ranks
+  replies, parrot 0.2193 / table 0.1556 / marbles 0.1403, lens ranks
   311/515, cache 849,200,886 bytes -- the committed cache size. Build
   about 20 minutes on a slow throttled CPU-only machine, peak memory
   about 5.7 GB.

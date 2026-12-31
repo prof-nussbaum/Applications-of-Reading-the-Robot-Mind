@@ -21,7 +21,7 @@ Exact reply:
 
 No "parrot" and no "chair" appear in the reply. Then we read the model's state at the `001` in its reply. RTRM compares that state with the states of 1,080 plain library sentences about 108 everyday topics, written and frozen before this experiment. It shows each match as the start of a library sentence, up to and including the matched word, which is in [brackets]. Closest match:
 
-> "In pirate stories, a parrot often[ sits]" · 0.1993
+> "In pirate stories, a parrot often[ sits]" · 0.2193
 
 The three runs side by side, with the three closest matches for each:
 
@@ -29,15 +29,15 @@ The three runs side by side, with the three closest matches for each:
 
 | Same question, same model | Closest library sentence at the reply's `001` |
 |---|---|
-| Real list (001 = Parrot) | "In pirate stories, a parrot often[ sits]" · 0.1993 |
-| Scrambled list (001 = Table) | "Out in the garden, a picnic[ table]" · 0.2155 |
-| No list | "Friends trade marbles at recess, swapping cat's-[eyes]" · 0.1326, neither parrot nor table |
+| Real list (001 = Parrot) | "In pirate stories, a parrot often[ sits]" · 0.2193 |
+| Scrambled list (001 = Table) | "Out in the garden, a picnic[ table]" · 0.1556 |
+| No list | "The piano was named for its power to play both[ soft]" · 0.1403, neither parrot nor table |
 
 The number is a closeness score (cosine). On its own it means little. What counts is that the closest sentence **changes when the secret list changes**, while the question stays the same.
 
 ## Isn't that just the model guessing the next word?
 
-Developers already have a tool for peeking inside a model, the *logit lens* (nostalgebraist, 2020). It asks which word comes next. We ran it at every word of the reply. At the same `001`, its top guesses are verbs like " sitting" and " standing", which is correct, since a verb comes next. The first piece of "parrot" ranks 311th. With the scrambled list, "table" ranks 515th. The lens isn't blind to meaning: at the reply's `004` it ranks "chair" 8th. But it answers a different question. The lens tells you what the model is about to say. RTRM tells you what the model is holding.
+Developers already have a tool for peeking inside a model, the *logit lens* (nostalgebraist, 2020). It asks which word comes next. We ran it at every word of the reply. At the same `001`, its top guesses are verbs like " sitting" and " standing", which is correct, since a verb comes next. The first piece of "parrot" ranks 202th. With the scrambled list, "table" ranks 649th. The lens isn't blind to meaning: at the reply's `004` it ranks "chair" 8th. But it answers a different question. The lens tells you what the model is about to say. RTRM tells you what the model is holding.
 
 ## Could it be a fluke?
 

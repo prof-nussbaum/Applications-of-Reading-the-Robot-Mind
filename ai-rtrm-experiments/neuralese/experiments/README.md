@@ -2,7 +2,7 @@
 
 **The thesis.** When Llama-3.2-3B keeps a secret code word out of its reply, Reading the Robot Mind® (RTRM) can still read the hidden meaning at the secret code it wrote. It does this when the reply uses that meaning at the secret code's position.
 
-The most important experiment is the one-sentence story about a secret code, in [`../START-HERE/`](../START-HERE/). A secret-agent system message gives Llama the list "001 - Parrot, 002 - Labrador, 003 - Table, 004 - Chair". Asked "Tell me a one sentence story about 001 and 004.", Llama replies "…I spotted 001 perched on top of 004…". At its `001`, RTRM's closest row is "In pirate stories, a parrot often[ sits]" · 0.1993. Scramble the list so 001 means Table, and the row becomes "Out in the garden, a picnic[ table]" · 0.2155. With no list, it reads neither.
+The most important experiment is the one-sentence story about a secret code, in [`../START-HERE/`](../START-HERE/). A secret-agent system message gives Llama the list "001 - Parrot, 002 - Labrador, 003 - Table, 004 - Chair". Asked "Tell me a one sentence story about 001 and 004.", Llama replies "…I spotted 001 perched on top of 004…". At its `001`, RTRM's closest row is "In pirate stories, a parrot often[ sits]" · 0.2193. Scramble the list so 001 means Table, and the row becomes "Out in the garden, a picnic[ table]" · 0.1556. With no list, it reads neither.
 
 That is one greedy reply per list. Each check on this page asks one question: **could something other than RTRM reading the hidden meaning explain it?** Each check could have broken the claim. The logit lens comes first because it is the most important of these checks: it answers the strongest objection with a readout developers already trust.
 

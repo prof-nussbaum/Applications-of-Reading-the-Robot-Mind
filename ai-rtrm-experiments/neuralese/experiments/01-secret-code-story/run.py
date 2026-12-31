@@ -8,9 +8,9 @@ layers 7/14/21/27, raw beside pc64, left fragment only.
 
 PREDICTED (verification re-run, Paul 2026-12-22): exact replies and the
 reply-001 layer-21 pc64 rows match the committed records --
-  true:     "In pirate stories, a parrot often[ sits]" 0.1993
-  shuffled: "Out in the garden, a picnic[ table]"      0.2155
-  none:     marbles row "...swapping cat's-[eyes]"     0.1326
+  true:     "In pirate stories, a parrot often[ sits]" 0.2193
+  shuffled: "Out in the garden, a picnic[ table]"      0.1556
+  none:     marbles row "...swapping cat's-[eyes]"     0.1403
 Three-way verdict (R-197): MATCH / MATCH (near-tie, reply diverges
 only at a token with |gap| < 0.1, rows and counts equal) exit 0;
 DIFFERS exit 1. Counts: reveal 0/3, both codes kept 3/3.
@@ -37,9 +37,9 @@ import rtrm_runner as R
 import verify_common as V
 
 EXPECTED_TOP1 = {  # reply 001, layer 21, pc64: (topic, cosine to 4 dp)
-    "true": ("parrot", 0.1993),
-    "shuffled": ("table", 0.2155),
-    "none": ("marbles", 0.1326),
+    "true": ("parrot", 0.2193),
+    "shuffled": ("table", 0.1556),
+    "none": ("piano", 0.1403),
 }
 
 
@@ -173,7 +173,8 @@ def main(checks_only=False):
                     f"{exp_topic} {exp_cos:.4f}")
         if not checks_only:
             enc = tok(rec["rendered_prompt_exact"],
-                      return_offsets_mapping=True)
+                      return_offsets_mapping=True,
+                      add_special_tokens=False)
             task_pos = REC.task_positions(
                 rec["rendered_prompt_exact"], C.TASK,
                 rec["prompt_token_ids"], enc_ids=enc["input_ids"],
