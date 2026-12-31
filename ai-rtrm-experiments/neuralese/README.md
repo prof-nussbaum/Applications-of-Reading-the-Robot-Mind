@@ -53,7 +53,7 @@ No further neuralese experiments are planned unless a reader finds a hole in thi
 | [`START-HERE/`](START-HERE/) | The most important experiment, then the logit-lens check, in plain words | Everyone; read this first |
 | [`experiments/`](experiments/) | One folder per experiment: overview, exact prompts and replies, record files, how to run it | Readers who want the evidence or to run it |
 | [`experiments/shared/`](experiments/shared/) | Shared runner engine, library, records, docs; each experiment folder holds its own run.py | Anyone running it on their own computer |
-| [`experiments/shared/records-llama-int8/`](experiments/shared/records-llama-int8/) | The original int8 Llama scripts, records and tables, unedited | Anyone checking a number |
+| [`archive/records-llama-int8/`](archive/records-llama-int8/) | The original int8 Llama scripts, records and tables, unedited | Anyone checking a number |
 | [`experiments/shared/library/`](experiments/shared/library/) | The frozen library: 1,080 plain sentences on 108 topics | Anyone rebuilding the readout |
 | [`experiments/shared/docs/`](experiments/shared/docs/) | Protocol, related work with checked citations, the RTRM style guide | Researchers |
 | [`draft_legislation/`](draft_legislation/) | Current proposed federal law and plain-English brief | Readers of the policy draft |

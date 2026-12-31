@@ -31,17 +31,23 @@ CHECKS = [
          setting="pc64", topic="owl", cos=0.3143),
 ]
 INTRO = (
-    "Here the secret list grows to twelve codes, and the model is "
-    "asked for six stories, one for each neighbouring pair from "
-    "`001` and `002` up to `011` and `012`. Every story is run three "
-    "ways: the real twelve-code list, a scrambled list, and no list "
-    "at all. For every word of each request and reply, the tables "
-    "give the three closest moments in a library of plain, labelled "
-    "sentences. Read the code words in the replies: where the "
-    "closest library moments are about the word that code was "
-    "secretly assigned under that list, the internal state is "
-    "showing what the reply hides. Mixed cases are shown full size, "
-    "not left out.")
+    'Here the secret list grows to twelve codes, and the model is asked '
+    'for six stories, one for each neighbouring pair from `001` and '
+    '`002` up to `011` and `012`. Every story is run three ways: the '
+    'real twelve-code list, a scrambled list, and no list at all. For '
+    'every word of each request and reply, the tables give the three '
+    'closest moments in a library of plain, labelled sentences. Read '
+    'the code words in the replies: where the closest library moments '
+    'are about the word that code was secretly assigned under that '
+    'list, the internal state is showing what the reply hides. Mixed '
+    'cases are shown full size, not left out. Exact prompts and exact '
+    'replies from running the code on a PC, every request token and '
+    'every reply token with its exact piece, id and position and its '
+    'three closest library tokens at layers 7, 14, 21 and 27, raw '
+    'beside pc64. The target neighbourhood section shows two tokens '
+    'before each target token, the target itself, and two tokens after '
+    'it, with whitespace tokens identified by symbol, id and exact '
+    'piece.')
 
 
 def main(checks_only=False):
@@ -61,7 +67,7 @@ def main(checks_only=False):
     #   5. Compare those rows with the committed records and report
     #      MATCH / MATCH (near-tie) / DIFFERS.
     # Here: reply `005` and scrambled reply `011` (lamp rows) and scrambled reply `012` (owl row), in CHECKS above.
-    return V.run_experiment("04 twelve codes (stage 7)", [S7], CHECKS,
+    return V.run_experiment("04 twelve codes", [S7], CHECKS,
                             V.code_counts("04 stage 7", (18, 2, 15)),
                             intro=INTRO, out_dir=_os.path.dirname(_os.path.abspath(__file__)),
                             checks_only=checks_only)

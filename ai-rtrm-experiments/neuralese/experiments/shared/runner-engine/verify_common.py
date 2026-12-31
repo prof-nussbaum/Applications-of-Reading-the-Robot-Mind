@@ -236,37 +236,60 @@ def _verify_stage_exact(tok, model, rows, fname, recs_by_probe,
 
 def nb_rows(tok, nb):
     """Structured neighbour rows for recreation.py: (cosine, topic,
-    left fragment, topic position) per closest library token."""
-    return [(v, m["label"], R.left_fragment(tok, m), R.topic_where(tok, m))
-            for v, m in nb]
+    left fragment, topic position, library matched token id, exact
+    matched piece) per closest library token. The matched id/piece
+    are what the target-neighbourhood section names, whitespace
+    included, so a whitespace matched token is told from any other."""
+    rows = []
+    for v, m in nb:
+        matched_id = m["ids"][m["pos"]] if "ids" in m else None
+        rows.append((v, m["label"], R.left_fragment(tok, m),
+                     R.topic_where(tok, m), matched_id,
+                     tok.decode([matched_id])
+                     if matched_id is not None else None))
+    return rows
 
 
-def token_tables(tok, pool, ids, hidden, labelled_positions):
+def token_tables(tok, pool, ids, hidden, labelled_positions,
+                 neighbourhood_only_positions=()):
     """Markdown token tables for the recreation: every labelled token,
     layers 7/14/21/27, three closest library tokens raw beside pc64.
     The cosine comparison is R.neighbours_batch in rtrm_runner.py --
     the same cosine as the CHECK rows' R.neighbours, written as one
-    matrix product per layer/setting -- on the same hidden states."""
-    positions = [pos for _lobe, pos in labelled_positions]
-    cells_by = {}
+    matrix product per layer/setting -- on the same hidden states.
+    Each table also carries its structured neighbour rows (matched
+    token id/piece included) for the target-neighbourhood section.
+    neighbourhood_only_positions are read the same way but shown
+    only there, not in the word-by-word tables: the prompt tokens
+    just after the request, which a target absent from the reply
+    needs for its +1/+2 neighbourhood around the request."""
+    labelled = list(labelled_positions) + [
+        ("prompt", pos) for pos in neighbourhood_only_positions]
+    positions = [pos for _lobe, pos in labelled]
+    cells_by, nb_by = {}, {}
     for layer in R.LAYERS:
         for setting in ("raw", "pc64"):
             batch = R.neighbours_batch(
                 pool, hidden[layer][positions], layer, setting)
             for pos, nb in zip(positions, batch):
-                cells_by[(pos, layer, setting)] = REC.neighbour_cell(
-                    nb_rows(tok, nb))
+                rows = nb_rows(tok, nb)
+                nb_by[(pos, layer, setting)] = rows
+                cells_by[(pos, layer, setting)] = REC.neighbour_cell(rows)
     tables = []
-    for lobe, pos in labelled_positions:
+    for i, (lobe, pos) in enumerate(labelled):
         rows = [[f"L{layer}",
                  cells_by[(pos, layer, "raw")],
                  cells_by[(pos, layer, "pc64")]]
                 for layer in R.LAYERS]
-        tables.append((
-            f"{lobe} token pos={pos} id={ids[pos]} "
-            f"piece={tok.decode([ids[pos]])!r}",
-            ["Layer", "raw: three closest library tokens",
-             "pc64: three closest library tokens"], rows))
+        nb = [[None, nb_by[(pos, layer, "raw")],
+               nb_by[(pos, layer, "pc64")]] for layer in R.LAYERS]
+        tables.append(dict(
+            heading=(f"{lobe} token pos={pos} id={ids[pos]} "
+                     f"piece={tok.decode([ids[pos]])!r}"),
+            columns=["Layer", "raw: three closest library tokens",
+                     "pc64: three closest library tokens"],
+            rows=rows, nb=nb,
+            neighbourhood_only=i >= len(labelled_positions)))
     return tables
 
 
@@ -318,15 +341,19 @@ def _add_probe_section(rec, tok, model, pool, fname, row, gen,
              f"reply verdict: {gen['reply_kind']}"]
     if gen["reply_detail"]:
         notes.append(gen["reply_detail"])
+    after_task = [p for p in (max(task_pos) + 1, max(task_pos) + 2)
+                  if p < len(ids)] if task_pos else []
     rec.add_probe(
         f"{row['probe']} ({fname})", row["rendered_prompt_exact"], task,
         replies, grading, notes,
-        token_tables(tok, pool, ids, hidden, labelled))
+        token_tables(tok, pool, ids, hidden, labelled,
+                     neighbourhood_only_positions=after_task),
+        reply_for_rows=row["response_exact"])
 
 
 def run_experiment(title, stages, checks, counts=None, out_dir=None,
                    checks_only=False, grading_plural=True, intro=None,
-                   open_pieces=()):
+                   open_pieces=(), targets=()):
     """stages: [record jsonl filenames]. checks: list of dicts with keys
     stage, probe, token (reply piece text, stripped), layer, setting,
     topic, cos; optional occurrence (default 0), rank (default 1).
@@ -337,7 +364,10 @@ def run_experiment(title, stages, checks, counts=None, out_dir=None,
     grading_plural: reveal grading form matching this runner's counts
     (see recreation.grade_reply). intro: the experiment's own
     plain-words "What this page shows" text from its run.py (R-233);
-    open_pieces: extra token pieces whose tables start open."""
+    open_pieces: extra token pieces whose tables start open.
+    targets: explicit target-neighbourhood targets no CHECK row
+    names, dicts with probe, token and optional occurrence, layer,
+    setting, glance (see recreation.Recreation.add_target)."""
     if not checks_only and not out_dir:
         raise ValueError(
             "show-all mode needs out_dir (the experiment folder) to "
@@ -377,7 +407,19 @@ def run_experiment(title, stages, checks, counts=None, out_dir=None,
         "shown for every probe, with the full rendered prompt "
         "folded under each one. Run details and counts are at "
         "the end.",
+        "Target neighbourhood: offsets -2, -1, 0, +1, +2 around "
+        "each target token named in the result-at-a-glance rows, "
+        "nearest three at every layer, raw beside pc64; whitespace "
+        "tokens identified by symbol, id and exact piece, and the "
+        "library matched token identified by id and piece.",
     ])
+    for target in targets:
+        recreation.add_target(
+            target["probe"], target["token"],
+            occurrence=target.get("occurrence", 0),
+            layer=target.get("layer", 21),
+            setting=target.get("setting", "pc64"),
+            glance=target.get("glance", True))
     # neighbour-check hidden states: single forward per checked probe
     for chk in checks:
         key = (chk["stage"], chk["probe"])
@@ -429,9 +471,12 @@ def run_experiment(title, stages, checks, counts=None, out_dir=None,
             {probe: rec for (_f, probe), (_r, rec) in recs_by_probe.items()},
             {probe: row for (_f, probe), (row, _c) in recs_by_probe.items()})
         counts_line = f"{label}: {detail}; match={ok}"
-        if not checks:
-            # limits: no CHECK rows, so the summary table is the counts
-            # and verdict (the verdict itself is in the header).
+        if not checks and not targets:
+            # No CHECK rows and no explicit targets, so the summary
+            # table is the counts and verdict (the verdict itself is
+            # in the run details). With explicit targets (limits)
+            # the glance is the target rows, as on the committed
+            # page, and the counts stay in the footnote.
             m = re.search(r"\(record ([^)]*)\)", detail)
             recreation.add_summary_row(
                 f"counts {label}",

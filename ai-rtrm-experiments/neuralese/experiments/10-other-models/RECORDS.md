@@ -1,7 +1,7 @@
 # Records map: 10-other-models
 
 Exact evidence for [`README.md`](README.md) in this folder. No `run.py`: records only.
-Shared single copies: [library](../shared/library/), [runner engine](../shared/runner-engine/), [original Llama records](../shared/records-llama-int8/), [docs](../shared/docs/). Old-to-new path map: [`../shared/README.md`](../shared/README.md).
+Shared single copies: [library](../shared/library/), [runner engine](../shared/runner-engine/), [original Llama records](../../archive/records-llama-int8/), [docs](../shared/docs/). Old-to-new path map: [`../shared/README.md`](../shared/README.md).
 
 Original files below are unedited. The models in this folder are Qwen and GPT-2 XL, plus Llama feasibility records in bf16; there is no int8 Llama default here, and each file's own header names its model. Each link below carries one scope line: what the file covers, and which part of it belongs to this experiment.
 
@@ -18,8 +18,8 @@ Original files below are unedited. The models in this folder are Qwen and GPT-2 
 
 ## Shared machinery, pool, and calibration
 
-- [`LLAMA32_3B_FEASIBILITY_2026-12-17.txt`](../shared/records-llama-int8/LLAMA32_3B_FEASIBILITY_2026-12-17.txt) — Model-choice feasibility record for the main Llama line; not other-model evidence, despite sitting in this folder's map.
-- [`LLAMA32_3B_SOLO_BF16_2026-12-17.txt`](../shared/records-llama-int8/LLAMA32_3B_SOLO_BF16_2026-12-17.txt) — Solo bf16 Llama feasibility record for the main Llama line; not other-model evidence, despite sitting in this folder's map.
+- [`LLAMA32_3B_FEASIBILITY_2026-12-17.txt`](../../archive/records-llama-int8/LLAMA32_3B_FEASIBILITY_2026-12-17.txt) — Model-choice feasibility record for the main Llama line; not other-model evidence, despite sitting in this folder's map.
+- [`LLAMA32_3B_SOLO_BF16_2026-12-17.txt`](../../archive/records-llama-int8/LLAMA32_3B_SOLO_BF16_2026-12-17.txt) — Solo bf16 Llama feasibility record for the main Llama line; not other-model evidence, despite sitting in this folder's map.
 
 ## Notes and corrections
 

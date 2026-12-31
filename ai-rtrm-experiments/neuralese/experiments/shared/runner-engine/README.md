@@ -38,7 +38,7 @@ macOS are untested; please report a DIFFERS verdict there — it helps
 us learn which CPUs differ. Full detail under "What you need" below.
 
 Clean, self-contained runners for the experiments, checked against the
-original records in [`../records-llama-int8/`](../records-llama-int8/)
+original records in [`../../../archive/records-llama-int8/`](../../../archive/records-llama-int8/)
 (which are append-only and never edited). Start with the two most
 important experiments:
 

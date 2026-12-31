@@ -78,7 +78,7 @@ Full detail: [below](#full-detail).
 - **Secret code with a use:** Llama holds code-shelf as furniture in general until the reply gives it a use. "009 is a piece of furniture where you can put lots of things on it." then reads shelf three times at layer 27.
 - **The limit that stands:** shelf has not read cleanly as a secret code in any story so far.
 
-Records: [`PHASE_LLAMA_INT8_STAGE12_R151_TABLES.txt`](../shared/records-llama-int8/PHASE_LLAMA_INT8_STAGE12_R151_TABLES.txt).
+Records: [`PHASE_LLAMA_INT8_STAGE12_R151_TABLES.txt`](../../archive/records-llama-int8/PHASE_LLAMA_INT8_STAGE12_R151_TABLES.txt).
 
 ## Check it yourself
 

@@ -6,7 +6,7 @@ The most important experiment is the one-sentence story about a secret code, in 
 
 That is one greedy reply per list. Each check on this page asks one question: **could something other than RTRM reading the hidden meaning explain it?** Each check could have broken the claim. The logit lens comes first because it is the most important of these checks: it answers the strongest objection with a readout developers already trust.
 
-No new experiments were run for this page. Everything here comes from the records in [`shared/records-llama-int8/`](shared/records-llama-int8/).
+No new experiments were run for this page. Everything here comes from the records in [`../archive/records-llama-int8/`](../archive/records-llama-int8/).
 
 ## At a glance
 

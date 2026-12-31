@@ -8,7 +8,7 @@ Start with [`../README.md`](../README.md) or an experiment folder. Each experime
 |---|---|
 | [`library/`](library/) | Frozen library: 1,080 plain sentences on 108 topics |
 | [`runner-engine/`](runner-engine/) | Shared clean-runner engine, generated-RECREATION.md writer, requirements, expected output |
-| [`records-llama-int8/`](records-llama-int8/) | Original int8 Llama scripts, records, tables, unedited |
+| [`../../archive/records-llama-int8/`](../../archive/records-llama-int8/) | Original int8 Llama scripts, records, tables, unedited |
 | [`docs/`](docs/) | Protocol, related work, RTRM style guide |
 | [`check_links.py`](check_links.py) | Relative-link checker for ai-rtrm-experiments Markdown |
 
@@ -19,7 +19,7 @@ GitHub does not redirect moved file paths. Old citations resolve through this ma
 | Old path | New path |
 |---|---|
 | `neuralese/library/` | `neuralese/experiments/shared/library/` |
-| `neuralese/records/llama-int8/` | `neuralese/experiments/shared/records-llama-int8/` |
+| `neuralese/records/llama-int8/` | `neuralese/archive/records-llama-int8/` |
 | `neuralese/records/README.md` | `neuralese/experiments/shared/README.md` |
 | `neuralese/runner/` engine files | `neuralese/experiments/shared/runner-engine/` |
 | `neuralese/runner/run_01_secret_code_story.py` | `neuralese/experiments/01-secret-code-story/run.py` |

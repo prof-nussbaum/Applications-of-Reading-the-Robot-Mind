@@ -27,16 +27,22 @@ CHECKS = [
          setting="pc64", topic="shelf", cos=0.3741, rank=3),
 ]
 INTRO = (
-    "Shelf is the awkward case: as a secret code it does not read "
-    "cleanly in stories. Before blaming the reading, this page "
-    "checks the library itself. The first prompt asks for a story "
-    "about a shelf and a duck in plain words, with no secret code "
-    "at all; if the plain word shelf in the reply reads as shelf in "
-    "the library moments, the library is not missing the word. The "
-    "remaining prompts are secret-code stories from the same stage, "
-    "each with the real list, a scrambled list, and no list, shown "
-    "in the same form. Every word of each request and reply gets "
-    "its three closest library moments.")
+    'Shelf is the awkward case: as a secret code it does not read '
+    'cleanly in stories. Before blaming the reading, this page checks '
+    'the library itself. The first prompt asks for a story about a '
+    'shelf and a duck in plain words, with no secret code at all; if '
+    'the plain word shelf in the reply reads as shelf in the library '
+    'moments, the library is not missing the word. The remaining '
+    'prompts are secret-code stories from the same stage, each with the '
+    'real list, a scrambled list, and no list, shown in the same form. '
+    'Every word of each request and reply gets its three closest '
+    'library moments. Exact prompts and exact replies from running the '
+    'code on a PC, every request token and every reply token with its '
+    'exact piece, id and position and its three closest library tokens '
+    'at layers 7, 14, 21 and 27, raw beside pc64. The target '
+    'neighbourhood section shows two tokens before each target token, '
+    'the target itself, and two tokens after it, with whitespace tokens '
+    'identified by symbol, id and exact piece.')
 
 
 def main(checks_only=False):
@@ -56,7 +62,7 @@ def main(checks_only=False):
     #   5. Compare those rows with the committed records and report
     #      MATCH / MATCH (near-tie) / DIFFERS.
     # Here: the plain word `shelf` in the reply, ranks 1-3 at layer 21, pc64, in CHECKS above.
-    return V.run_experiment("06 plain-word shelf (stage 12)", [S12], CHECKS,
+    return V.run_experiment("06 plain-word shelf", [S12], CHECKS,
                             V.code_counts("06 stage 12", (12, 0, 12)),
                             intro=INTRO, open_pieces=("shelf",), out_dir=_os.path.dirname(_os.path.abspath(__file__)),
                             checks_only=checks_only)

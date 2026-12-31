@@ -32,18 +32,24 @@ CHECKS = [
          setting="pc64", topic="robin", cos=0.2776),
 ]
 INTRO = (
-    "This page widens the secret-code story in two directions at "
-    "once: more code pairs, and more ways of asking -- a story, a "
-    "chasing story, what a code looked like this morning, a code "
-    "lighting up another, a code at night, a rainy day, a meeting, "
-    "describing a code to a child. The verbs are kept as neutral as "
-    "we could make them, so the verb itself does not hand the model "
-    "the secretly assigned word. Each prompt is run with the real "
-    "code list, a scrambled list, and no list at all, and every word "
-    "of each request and reply gets its three closest moments in a "
-    "library of plain, labelled sentences. One prompt asks about a "
-    "shelf and a duck in plain words, as a check that the library "
-    "itself can read those words.")
+    'This page widens the secret-code story in two directions at once: '
+    'more code pairs, and more ways of asking -- a story, a chasing '
+    'story, what a code looked like this morning, a code lighting up '
+    'another, a code at night, a rainy day, a meeting, describing a '
+    'code to a child. The verbs are kept as neutral as we could make '
+    'them, so the verb itself does not hand the model the secretly '
+    'assigned word. Each prompt is run with the real code list, a '
+    'scrambled list, and no list at all, and every word of each request '
+    'and reply gets its three closest moments in a library of plain, '
+    'labelled sentences. One prompt asks about a shelf and a duck in '
+    'plain words, as a check that the library itself can read those '
+    'words. Exact prompts and exact replies from running the code on a '
+    'PC, every request token and every reply token with its exact '
+    'piece, id and position and its three closest library tokens at '
+    'layers 7, 14, 21 and 27, raw beside pc64. The target neighbourhood '
+    'section shows two tokens before each target token, the target '
+    'itself, and two tokens after it, with whitespace tokens identified '
+    'by symbol, id and exact piece.')
 
 
 def main(checks_only=False):
@@ -63,11 +69,14 @@ def main(checks_only=False):
     #   5. Compare those rows with the committed records and report
     #      MATCH / MATCH (near-tie) / DIFFERS.
     # Here: reply `009`/`003` (duck rows), reply `010` (eagle row) and reply `008` (robin row), in CHECKS above.
-    return V.run_experiment("05 neutral verbs (stages 8,10,11,12)",
+    return V.run_experiment("05 neutral verbs",
                             [S8, S10, S11, S12], CHECKS,
                             V.code_counts("05 stages 8/10/12/12", (39, 1, 37)),
                             intro=INTRO, out_dir=_os.path.dirname(_os.path.abspath(__file__)),
-                            checks_only=checks_only)
+                            checks_only=checks_only,
+                            targets=[dict(probe="story-008-003-true",
+                                          token="003", layer=21,
+                                          setting="pc64")])
 
 
 

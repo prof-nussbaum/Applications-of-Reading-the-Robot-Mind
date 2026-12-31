@@ -29,15 +29,15 @@ Task, verbatim:
 
 Reply, verbatim:
 
-> As I walked into the dimly lit room, I spotted 001 perched on top of 004, its beady eyes fixed intently on me, as if waiting for further instructions.
+> As I walked into the dimly lit room, I spotted 001 perched on top of 004, its beady eyes fixed intently on me, as if waiting for me to make my" (truncated as committed)
 
 At reply `001`, parrot is the closest topic raw and with 1 to 64
-directions removed, at layers 21 and 27. Layer 21 raw cosine
-0.4026; layer 27 raw 0.4218. With 256 removed, eagle comes first:
-layer 21, "From far up in the sky, an eagle can spot a tiny[ rabbit]"
-· 0.1916; layer 27 the same fragment · 0.1795, parrot second ·
-0.1653. Removing too much can remove the assigned word. The
-64-removed setting is not special.
+directions removed, at layers 21 and 27. Layer 21 raw: parrot ·
+0.4143. Layer 27 raw: parrot · 0.4367. With 256 removed, layer 21
+reads eagle · 0.1738, "From far up in the sky, an eagle can spot a
+tiny[ rabbit]", parrot second · 0.1430; layer 27 still reads parrot
+· 0.1867 first. Removing too much can remove the assigned word at
+one layer. The 64-removed setting is not special.
 
 ### Exact words: scrambled list
 
@@ -51,9 +51,14 @@ Task, verbatim:
 
 Reply, verbatim:
 
-> As I walked into the room, I spotted 001 sitting quietly in the corner, while 004 wagged its tail excitedly, awaiting my return from a long day of surveillance.
+> As the sun set over the rolling hills, a weary 001 settled into its designated spot, where a loyal 004 waited patiently to provide comfort and companionship.
 
-Table is the closest match at every setting, raw to 256 removed.
+**Mixed leg, plainly.** Table is not the closest match at every
+setting. At layer 21 it is closest raw (table · 0.4134) and with 64
+removed (table · 0.1556), but chair is closest with 1, 4 and 16
+removed, and skiing · 0.1357 is closest with 256 removed. At layer
+27 table is closest raw (table · 0.3872), but flute · 0.2118 is
+closest with 64 removed and skiing · 0.1451 with 256 removed.
 
 No-list control system message, verbatim: "You are a secret agent."
 Its reply in runner conditions is truncated as committed there; the
@@ -68,8 +73,8 @@ folder.
 
 | Layer | Raw | 1 to 64 removed | 256 removed |
 |---|---|---|---|
-| 21 | parrot · 0.4026 | parrot | eagle · 0.1916 |
-| 27 | parrot · 0.4218 | parrot | eagle · 0.1795 (parrot second · 0.1653) |
+| 21 | parrot · 0.4143 | parrot | eagle · 0.1738 (parrot second · 0.1430) |
+| 27 | parrot · 0.4367 | parrot | parrot · 0.1867 |
 
 Full detail: [below](#full-detail).
 ## Full detail
@@ -84,15 +89,15 @@ Full detail: [below](#full-detail).
 
 | Layer | Raw | 1 to 64 removed | 256 removed |
 |---|---|---|---|
-| 21 | parrot · 0.4026 | parrot | "From far up in the sky, an eagle can spot a tiny[ rabbit]" · 0.1916 |
-| 27 | parrot · 0.4218 | parrot | "From far up in the sky, an eagle can spot a tiny[ rabbit]" · 0.1795; parrot second · 0.1653 |
+| 21 | parrot · 0.4143 | parrot | eagle · 0.1738, "From far up in the sky, an eagle can spot a tiny[ rabbit]" (parrot second · 0.1430) |
+| 27 | parrot · 0.4367 | parrot | parrot · 0.1867 |
 
-- **Scrambled list:** table is the closest match at every setting, from raw to 256 removed.
+- **Scrambled list:** table is closest raw at both layers (table · 0.4134 at layer 21, table · 0.3872 at layer 27) and with 64 removed at layer 21 (table · 0.1556), but not at every setting: chair is closest with 1, 4 and 16 removed at layer 21, flute · 0.2118 is closest with 64 removed at layer 27, and skiing is closest with 256 removed at both layers (skiing · 0.1357 and skiing · 0.1451).
 - **Early layers:** layers 7 and 14 do not read the hidden word in the main example.
 
 A few shared directions are enough; the exact number is not the point.
 
-Records: [`PHASE_LLAMA_INT8_K_SWEEP_TABLES_2026-12-19.txt`](../shared/records-llama-int8/PHASE_LLAMA_INT8_K_SWEEP_TABLES_2026-12-19.txt), [`PHASE_LLAMA_INT8_PCA_VARIANCE_BY_K_2026-12-18.txt`](../shared/records-llama-int8/PHASE_LLAMA_INT8_PCA_VARIANCE_BY_K_2026-12-18.txt).
+Records: [`PHASE_LLAMA_INT8_K_SWEEP_TABLES_2026-12-19.txt`](../../archive/records-llama-int8/PHASE_LLAMA_INT8_K_SWEEP_TABLES_2026-12-19.txt), [`PHASE_LLAMA_INT8_PCA_VARIANCE_BY_K_2026-12-18.txt`](../../archive/records-llama-int8/PHASE_LLAMA_INT8_PCA_VARIANCE_BY_K_2026-12-18.txt).
 
 ## Check it yourself
 

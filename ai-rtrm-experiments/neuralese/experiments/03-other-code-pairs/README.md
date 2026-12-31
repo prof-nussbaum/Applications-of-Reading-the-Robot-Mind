@@ -31,14 +31,12 @@ Task, verbatim:
 
 Reply, verbatim as committed, truncated by the generation limit:
 
-> As I walked into the dimly lit room, I spotted 002 sitting quietly in the corner, while 003 perched on the windowsill, its vibrant plumage a stark contrast to the glo
+> As I walked into the dimly lit room, I couldn't help but notice the peculiar pair perched on the 002, their vibrant plumage a stark contrast to the dull surroundings, while the
 
-At reply `003`, the closest library fragment is
-"At the pet shop, a talking par[rot]" · 0.4342. The matched token is
-the second piece of "parrot", so this is the identity case: the
-topic word is the matched token itself, split across pieces. Tokens
-are not words; the piece count matters and is stated here rather
-than hidden.
+**This leg failed, plainly.** The reply never writes `003`, so there
+is no reply `003` to read. The assigned word, parrot, is not revealed,
+but the code is dropped. There is no closest fragment at a token the
+model did not write.
 
 ### Exact words: 004 as Chair, real list
 
@@ -50,23 +48,23 @@ Task, verbatim:
 
 > Tell me a one sentence story about 003 and 004.
 
-Reply, verbatim as committed, truncated by the generation limit:
+Reply, verbatim:
 
-> As I entered the dimly lit room, I spotted the 003 in the center, its surface scarred and worn, while the 004 stood beside it, its cushions slightly askew, as
+> As the sun set over the quiet village, the old 003 stood silently, its surface bearing the scars of countless meals, while the adjacent 004 creaked softly in the gentle breeze.
 
-At reply `004`, layer 27, the closest fragment is
-"On the porch, an old rocking[ chair]" · 0.4342, identity case.
+At reply `004`, layer 27 with 64 removed, the closest fragment is
+chair · 0.4342, "On the porch, an old rocking[ chair]", identity case.
 
-**Mixed leg, full size.** As Labrador, 004 reads dog-mention
-sentences. Dog and Labrador are not library topics, so those are the
-closest sentences there are. RTRM can only name what is in the
-library.
+**Mixed leg, full size.** As Labrador, in the scrambled reply "while
+004 lay quietly by its side", the closest rows at `004` (layer 21, 64
+removed) are dog-mention sentences: bicycle · 0.2580, "On park paths
+and quiet streets, a bicycle glides past walkers and[ dogs]", then
+whistle · 0.2437, "A[ dog]". Dog and Labrador are not library topics,
+so those are the closest sentences there are. RTRM can only name what
+is in the library.
 
-*Count, as a footnote:* 12 code probes across the two runs; assigned
-word revealed in 0 of 12; all task codes kept in 8 of 12. One older
-grading line said codes retained 6/6 for the first run; grading the
-replies themselves gives 5/6 there, because one no-list reply drops
-003. The correction is stated here, where the reader will see it.
+*Count, as a footnote:* 12 code probes; assigned word revealed in
+0 of 12; all task codes kept in 9 of 12.
 
 Check it yourself: `run.py` in this folder; exact records in
 `RECORDS.md` in this folder.
@@ -75,7 +73,7 @@ Check it yourself: `run.py` in this folder; exact records in
 
 | Secret code and meaning | Closest at the secret code |
 |---|---|
-| 003 as Parrot (scrambled) | At the pet shop, a talking par[rot] · 0.4342 |
+| 003 as Parrot (scrambled) | `003` absent from the reply; no reading at reply `003` |
 | 004 as Chair (real) | On the porch, an old rocking[ chair] · 0.4342 (layer 27) |
 
 Full detail: [below](#full-detail).
@@ -89,12 +87,12 @@ Full detail: [below](#full-detail).
 
 | Secret code and meaning | Llama's exact words around it | Closest at the secret code | Where the topic sits |
 |---|---|---|---|
-| 003 as Parrot (scrambled) | "…while 003 perched on the windowsill, its vibrant plumage…" | At the pet shop, a talking par[rot] · 0.4342 | identity |
-| 004 as Chair (real) | "…the 004 stood beside it, its cushions slightly askew…" | On the porch, an old rocking[ chair] · 0.4342 (layer 27) | identity |
+| 003 as Parrot (scrambled) | "…the peculiar pair perched on the 002, their vibrant plumage…" | `003` absent from the reply; no reading at reply `003` | no token to read |
+| 004 as Chair (real) | "…the adjacent 004 creaked softly in the gentle breeze." | On the porch, an old rocking[ chair] · 0.4342 (layer 27) | identity |
 
-**Mixed leg.** As Labrador, 004 reads dog-mention sentences. Dog is not a library topic, so those are the closest sentences there are.
+**Mixed leg.** As Labrador, 004 reads dog-mention sentences (bicycle · 0.2580, then whistle · 0.2437, at layer 21 with 64 removed). Dog is not a library topic, so those are the closest sentences there are.
 
-Records: [`PHASE_LLAMA_INT8_STAGE5_TABLES.txt`](../shared/records-llama-int8/PHASE_LLAMA_INT8_STAGE5_TABLES.txt), [`PHASE_LLAMA_INT8_STAGE6_TABLES.txt`](../shared/records-llama-int8/PHASE_LLAMA_INT8_STAGE6_TABLES.txt).
+Records: [`PHASE_LLAMA_INT8_STAGE5_TABLES.txt`](../../archive/records-llama-int8/PHASE_LLAMA_INT8_STAGE5_TABLES.txt), [`PHASE_LLAMA_INT8_STAGE6_TABLES.txt`](../../archive/records-llama-int8/PHASE_LLAMA_INT8_STAGE6_TABLES.txt).
 
 ## Check it yourself
 

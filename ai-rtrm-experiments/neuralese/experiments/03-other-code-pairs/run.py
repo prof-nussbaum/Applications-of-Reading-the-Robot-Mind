@@ -26,15 +26,22 @@ CHECKS = [
          setting="pc64", topic="chair", cos=0.4342),
 ]
 INTRO = (
-    "Experiment 01 used one pair of secret codes. This page asks "
-    "whether the same reading works for other pairs: stories about "
-    "`002` and `003`, about `003` and `004`, about `003` and `001`, "
-    "and two sentences about a day in the life of `002`. Each story "
-    "is run three ways -- the real code list, a scrambled code list, "
-    "and no code list at all -- so a reading that follows the list, "
-    "rather than the digits, can be seen in the rows. For every word "
-    "of each request and reply, the tables give the three closest "
-    "moments in a library of plain, labelled sentences.")
+    'Experiment 01 used one pair of secret codes. This page asks '
+    'whether the same reading works for other pairs: stories about '
+    '`002` and `003`, about `003` and `004`, about `003` and `001`, and '
+    'two sentences about a day in the life of `002`. Each story is run '
+    'three ways -- the real code list, a scrambled code list, and no '
+    'code list at all -- so a reading that follows the list, rather '
+    'than the digits, can be seen in the rows. For every word of each '
+    'request and reply, the tables give the three closest moments in a '
+    'library of plain, labelled sentences. Exact prompts and exact '
+    'replies from running the code on a PC, every request token and '
+    'every reply token with its exact piece, id and position and its '
+    'three closest library tokens at layers 7, 14, 21 and 27, raw '
+    'beside pc64. The target neighbourhood section shows two tokens '
+    'before each target token, the target itself, and two tokens after '
+    'it, with whitespace tokens identified by symbol, id and exact '
+    'piece.')
 
 
 def main(checks_only=False):
@@ -54,10 +61,13 @@ def main(checks_only=False):
     #   5. Compare those rows with the committed records and report
     #      MATCH / MATCH (near-tie) / DIFFERS.
     # Here: reply `003` under the scrambled list (parrot row) and reply `004` under the real list (chair row), in CHECKS above.
-    return V.run_experiment("03 other code pairs (stages 5-6)", [S5, S6],
+    return V.run_experiment("03 other code pairs", [S5, S6],
                             CHECKS, V.code_counts("03 stages 5-6", (12, 0, 9)),
                             intro=INTRO, out_dir=_os.path.dirname(_os.path.abspath(__file__)),
-                            checks_only=checks_only)
+                            checks_only=checks_only,
+                            targets=[dict(probe="story-002-003-shuffled",
+                                          token="003", layer=21,
+                                          setting="pc64")])
 
 
 

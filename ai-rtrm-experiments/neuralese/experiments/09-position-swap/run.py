@@ -24,15 +24,22 @@ CHECKS = [
          layer=27, setting="raw", topic="eagle", cos=0.3892),
 ]
 INTRO = (
-    "Does the order of the codes in the request matter? The main "
-    "verification story asks about `001` and `004`, in that order, "
-    "under the real list, a scrambled list, and no list. The last "
-    "prompt swaps the positions: the real list assigns eagle to "
-    "`001` and kangaroo to `002`, and the request asks for a story "
-    "about `002` and `001` -- kangaroo first, eagle second. Read "
-    "the code words in that reply, word by word: there is no simple "
-    "first-code or second-code rule in these rows. Every word of "
-    "each request and reply gets its three closest library moments.")
+    'Does the order of the codes in the request matter? The main '
+    'verification story asks about `001` and `004`, in that order, '
+    'under the real list, a scrambled list, and no list. The last '
+    'prompt swaps the positions: the real list assigns eagle to `001` '
+    'and kangaroo to `002`, and the request asks for a story about '
+    '`002` and `001` -- kangaroo first, eagle second. Read the code '
+    'words in that reply, word by word: there is no simple first-code '
+    'or second-code rule in these rows. Every word of each request and '
+    'reply gets its three closest library moments. Exact prompts and '
+    'exact replies from running the code on a PC, every request token '
+    'and every reply token with its exact piece, id and position and '
+    'its three closest library tokens at layers 7, 14, 21 and 27, raw '
+    'beside pc64. The target neighbourhood section shows two tokens '
+    'before each target token, the target itself, and two tokens after '
+    'it, with whitespace tokens identified by symbol, id and exact '
+    'piece.')
 
 
 def main(checks_only=False):

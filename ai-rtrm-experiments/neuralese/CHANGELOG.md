@@ -36,7 +36,7 @@ At Paul's request, `WHY-THIS-MATTERS/`, `experiment-401/`, `secret-code/` and `s
 
 ## 2026-12-24: START-HERE rewritten for new readers
 
-- **START-HERE** now opens with the finding in one minute, shows the main experiment with its picture (the top of the stage-picture v3 from [`records/llama-int8/`](experiments/shared/records-llama-int8/)), answers "isn't that just the next word?" with the logit lens in one paragraph, lists what the result does not show, and ends with a short glossary and the book. The detailed checks it used to repeat live in `strengthening-experiments/` and [`experiments/`](experiments/).
+- **START-HERE** now opens with the finding in one minute, shows the main experiment with its picture (the top of the stage-picture v3 from [`records/llama-int8/`](archive/records-llama-int8/)), answers "isn't that just the next word?" with the logit lens in one paragraph, lists what the result does not show, and ends with a short glossary and the book. The detailed checks it used to repeat live in `strengthening-experiments/` and [`experiments/`](experiments/).
 - **README** now puts why it matters and the problem before the tables, and says plainly what part of Paul's thesis was tested.
 
 ## 2026-12-24: tidy-up for new readers
@@ -45,7 +45,7 @@ At Paul's request, `WHY-THIS-MATTERS/`, `experiment-401/`, `secret-code/` and `s
 - **Library page.** [`library/`](experiments/shared/library/) now has a README saying what the library is, how it was written and checked, and how it is used.
 - **Protocol marked historical.** [`docs/PROTOCOL.md`](experiments/shared/docs/PROTOCOL.md) now opens with a note that it is the original design, not what ran.
 - **Stale paths fixed.** START-HERE and the strengthening page no longer show `experiment-401/` paths.
-- **Kaggle review moved.** The internal review of the Kaggle notebook moved from the experiment 01 folder to [`records/llama-int8/`](experiments/shared/records-llama-int8/).
+- **Kaggle review moved.** The internal review of the Kaggle notebook moved from the experiment 01 folder to [`records/llama-int8/`](archive/records-llama-int8/).
 ## 2026-12-23: three-way runner verdict (R-197)
 
 - **Verdict.** Every runner (01-09, limits, `run_all.py`) now reports MATCH (exact, exit 0), MATCH (near-tie: reply diverges only at a token with teacher-forced logit gap below 0.1, headline rows and counts still match, probe/token pair/gap printed, exit 0), or DIFFERS (gap 0.1 or more, row off at 4 dp, or count changed; exit 1). Near-ties seen in our re-run are named in `runner/README.md`; another CPU may show different ones.
@@ -65,7 +65,7 @@ At Paul's request, `WHY-THIS-MATTERS/`, `experiment-401/`, `secret-code/` and `s
 
 - **Experiment folders.** Each experiment now has its own folder in [`experiments/`](experiments/), with a plain overview, the exact task, the result, what would have broken the claim, and links to its records.
 - **Moves.** Files moved with `git mv`, so their history is preserved:
-  - the int8 Llama records → [`records/llama-int8/`](experiments/shared/records-llama-int8/);
+  - the int8 Llama records → [`records/llama-int8/`](archive/records-llama-int8/);
   - the earlier GPT-2, GPT-2 XL and Qwen lines → [`earlier-models/`](archive/);
   - the library → [`library/`](experiments/shared/library/);
   - protocol, related work and style guide → [`docs/`](experiments/shared/docs/);

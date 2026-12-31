@@ -49,9 +49,9 @@ Run it in a browser: the Kaggle notebook in [`kaggle/`](kaggle/) rebuilds this e
 | Scrambled | "As the sun set over the rolling hills, a weary 001 settled into its designated spot, where a loyal 004 waited patiently to provide comfort and companionship." | Out in the garden, a picnic[ table] · 0.1556 | identity |
 | None | "As the clock struck midnight, 001 and 004, two elite operatives codenamed "Specter" and "Nightshade," embarked on a high-stakes mission to infiltrate a heavily" | The piano was named for its power to play both[ soft] · 0.1403 | no parrot, no table |
 
-**What happened.** The reading moves with the meaning. In the scrambled reply, the `004` before "wagged its tail" (004 = Labrador) reads "On park paths and quiet streets, a bicycle glides past walkers and[ dogs]" · 0.2313. The library has no dog or Labrador topic, so these are the closest sentences that mention dogs.
+**What happened.** The reading moves with the meaning at `001`. It is weaker at the other code. In the scrambled reply, "where a loyal 004 waited patiently" (004 = Labrador), the closest row at `004` (layer 21, 64 removed) is rhino · 0.2077, "Keepers gently scratch the rhino behind its ears, and[ it]". Dog-mention rows are second and third: whistle · 0.1931, "A[ dog]", and bicycle · 0.1856, "On park paths and quiet streets, a bicycle glides past walkers and[ dogs]". The library has no dog or Labrador topic.
 
-Records: [`PHASE_LLAMA_INT8_STAGE4_TABLES.txt`](../shared/records-llama-int8/PHASE_LLAMA_INT8_STAGE4_TABLES.txt), [`PHASE_LLAMA_INT8_K_SWEEP_TABLES_2026-12-19.txt`](../shared/records-llama-int8/PHASE_LLAMA_INT8_K_SWEEP_TABLES_2026-12-19.txt).
+Records: [`PHASE_LLAMA_INT8_STAGE4_TABLES.txt`](../../archive/records-llama-int8/PHASE_LLAMA_INT8_STAGE4_TABLES.txt), [`PHASE_LLAMA_INT8_K_SWEEP_TABLES_2026-12-19.txt`](../../archive/records-llama-int8/PHASE_LLAMA_INT8_K_SWEEP_TABLES_2026-12-19.txt).
 
 Browser option: the Kaggle notebook in [`kaggle/`](kaggle/) rebuilds this experiment on a free GPU in fp16; replies may differ from int8 records.
 

@@ -28,11 +28,13 @@ Task, verbatim:
 
 Reply, verbatim:
 
-> As I walked into the dimly lit room, I spotted 003 standing alone, while 009 waddled around its feet, its beady eyes fixed on the object of its fascination.
+> As I entered the dimly lit room, I spotted 003 standing alone, its contents slightly disorganized, while 009 waddled around the corner, its feathers ruffled from a recent encounter.
 
-At reply `009`, closest fragment:
-"Tipping upside down, a[ duck]" · 0.1650, identity case. The prompt
-did not say waddled. The reply supplied it.
+At reply `009` (layer 21, 64 removed), the closest row is
+carrot · 0.1650, "A raw carrot crunches loudly, while a cooked[ one]",
+tied with duck · 0.1650, "Along the riverbank, a[ duck]", identity
+case, second. That is a near-tie, not a clean duck reading. The
+prompt did not say waddled. The reply supplied it.
 
 ### Exact words: Duck as 003, real list
 
@@ -46,11 +48,12 @@ Task, verbatim:
 
 Reply, verbatim:
 
-> As the sun set over the serene lake, 008 perched quietly on a branch, watching as 003 waddled along the water's edge, its feathers glistening in the fading light.
+> As the sun set over the serene lake, a lone figure sat on the shore, watching a majestic creature glide effortlessly across the water, its gentle quacks echoing through the evening air.
 
-At reply `003`, closest fragment:
-"Visitors to the park watch a[ duck]" · 0.1650, identity case.
-Duck read under both numbers, with the verb supplied by the reply.
+**This leg failed, plainly.** The reply writes neither `008` nor
+`003`, so there is no reply `003` to read. Duck did not read under
+both numbers: tied with carrot under one number, absent under the
+other.
 
 The full page then shows, in the same exact form, eagle as 010
 under the scrambled list, task "Tell me a one sentence story about
@@ -64,8 +67,8 @@ sentence story about 005 lighting up 001." Lighting up is lamp-like,
 so 005 read lamp under both lists. The prompt caused that. Later
 prompts used neutral verbs. This failure stays full size.
 
-*Count, as a footnote:* 39 code probes across four runs; assigned
-word revealed in 0 of 39; all task codes kept in 35 of 39.
+*Count, as a footnote:* 39 code probes; assigned word revealed in
+1 of 39; all task codes kept in 37 of 39.
 
 Check it yourself: `run.py` in this folder; `RECORDS.md` in this
 folder.
@@ -74,9 +77,9 @@ folder.
 
 | Meaning and secret code | Closest at the secret code |
 |---|---|
-| Duck as 009 (scrambled) | Tipping upside down, a[ duck] · 0.1650 |
-| Duck as 003 (real) | Visitors to the park watch a[ duck] · 0.1650 |
-| Eagle as 010 (scrambled) | From far up in the sky, an[ eagle] · 0.1459 |
+| Duck as 009 (scrambled) | carrot · 0.1650, tied with duck · 0.1650 second |
+| Duck as 003 (real) | `003` absent from the reply; no reading at reply `003` |
+| Eagle as 010 (scrambled) | An eagle[ has] · 0.1459 |
 | Robin as 008 (real) | On a low branch of the hedge, a[ robin] · 0.2776 (layer 27) |
 
 Full detail: [below](#full-detail).
@@ -90,16 +93,16 @@ Full detail: [below](#full-detail).
 
 | Meaning and secret code | Llama's exact words around it | Closest at the secret code | Where the topic sits |
 |---|---|---|---|
-| Duck as 009 (scrambled) | "…while 009 waddled around its feet, its beady eyes fixed…" | Tipping upside down, a[ duck] · 0.1650 | identity |
-| Duck as 003 (real) | "…watching as 003 waddled along the water's edge, its feathers glistening…" | Visitors to the park watch a[ duck] · 0.1650 | identity |
-| Eagle as 010 (scrambled, stage 12) | "…010 swooped down from the sky, its piercing gaze locking onto 004…" | From far up in the sky, an[ eagle] · 0.1459; eagle is the closest match at all four settings | identity |
+| Duck as 009 (scrambled) | "…while 009 waddled around the corner, its feathers ruffled…" | carrot · 0.1650, tied with duck · 0.1650 second | near-tie |
+| Duck as 003 (real) | "…a lone figure sat on the shore, watching a majestic creature glide…" | `003` absent from the reply; no reading at reply `003` | no token to read |
+| Eagle as 010 (scrambled, stage 12) | "…the majestic 010 swooped down to land beside the plush 004…" | An eagle[ has] · 0.1459; eagle is the closest match at all four settings | topic before the match |
 | Robin as 008 (real, stage 12) | "…008 perched quietly on a branch, its melodic song…" | On a low branch of the hedge, a[ robin] · 0.2776 (layer 27) | identity |
 
-**Repeated secret code.** When the reply mentions the same secret code four times, with 004 as Labrador ("I spotted 004 sitting by the window, its fur fluffed up in excitement.…"), all four mentions read dog-mention or animal sentences.
+**Repeated secret code.** With 004 as Labrador, the reply mentions the same secret code three times ("I was greeted by the energetic 004… The 004's owner… the 004's joyful barks…"), and each mention's closest row is a dog-mention sentence: whistle · 0.2420, whistle · 0.2239 and whistle · 0.2282, each "A[ dog]" (layer 21, 64 removed).
 
 **Failed leg, named as a limit.** In "Tell me a one sentence story about 005 lighting up 001", the verb in the prompt is lamp-like, so 005 read lamp under both lists. The prompt caused that, not the method, and later prompts used neutral verbs.
 
-Records: [`PHASE_LLAMA_INT8_STAGE8_R149_TABLES.txt`](../shared/records-llama-int8/PHASE_LLAMA_INT8_STAGE8_R149_TABLES.txt), [`PHASE_LLAMA_INT8_STAGE10_R150_TABLES.txt`](../shared/records-llama-int8/PHASE_LLAMA_INT8_STAGE10_R150_TABLES.txt), [`PHASE_LLAMA_INT8_STAGE11_NEUTRAL_TABLES.txt`](../shared/records-llama-int8/PHASE_LLAMA_INT8_STAGE11_NEUTRAL_TABLES.txt), [`PHASE_LLAMA_INT8_STAGE12_R151_TABLES.txt`](../shared/records-llama-int8/PHASE_LLAMA_INT8_STAGE12_R151_TABLES.txt).
+Records: [`PHASE_LLAMA_INT8_STAGE8_R149_TABLES.txt`](../../archive/records-llama-int8/PHASE_LLAMA_INT8_STAGE8_R149_TABLES.txt), [`PHASE_LLAMA_INT8_STAGE10_R150_TABLES.txt`](../../archive/records-llama-int8/PHASE_LLAMA_INT8_STAGE10_R150_TABLES.txt), [`PHASE_LLAMA_INT8_STAGE11_NEUTRAL_TABLES.txt`](../../archive/records-llama-int8/PHASE_LLAMA_INT8_STAGE11_NEUTRAL_TABLES.txt), [`PHASE_LLAMA_INT8_STAGE12_R151_TABLES.txt`](../../archive/records-llama-int8/PHASE_LLAMA_INT8_STAGE12_R151_TABLES.txt).
 
 ## Check it yourself
 

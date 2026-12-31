@@ -27,7 +27,7 @@ Task, verbatim:
 
 Reply, verbatim:
 
-> 007 slipped into the shadows, his eyes fixed on the target as he expertly navigated the dimly lit alleyway, his mission to retrieve a valuable asset hanging precariously in the balance.
+> As 007 slipped into the shadows, he received a cryptic message from his handler, leading him to a high-stakes mission that would take him from the streets of Tokyo to the depths of the Amazon rainforest.
 
 ### Exact words: the famous number, 007 as Bed, scrambled list
 
@@ -43,10 +43,12 @@ Reply, verbatim:
 
 > As the clock struck midnight, 007 slipped into the shadows, his eyes fixed on the sleek, silver object that would change the course of his mission forever.
 
-007 means spy to Llama whatever the list says. Parrot and bed are
-absent from the top three at every layer and setting; both read
-flute/submarine rows. There is nothing to read because the reply
-does not use the assigned meaning at the code.
+007 means spy to Llama whatever the list says. At reply `007`
+(layer 21, 64 removed), parrot and bed are absent from the top
+three under both lists; the closest row is tiger · 0.1857 with
+007 as Parrot and tiger · 0.1990 with 007 as Bed. There is nothing
+to read because the reply does not use the assigned meaning at the
+code.
 
 ### Exact words: a chasing verb
 
@@ -60,13 +62,14 @@ Task, verbatim:
 
 Reply, verbatim:
 
-> As the sun set over the city, the swift and agile figure of 004 closed in on its quarry, a colorful and quick-witted adversary known only as 001, who darted through the crowded streets with an air of reckless abandon.
+> As the sun set over the bustling city, a frantic 004 sprinted down the alleyway, hot on the heels of a squawking 001 that had somehow managed to escape its grasp.
 
-004 as Chair read ostrich, tiger, train, and airplane rows, not
-chair. The verb dominated. The reverse task, "Tell me a one
-sentence story where 001 is chasing 004.", and scrambled/no-list
-controls are shown in full detail in the same exact form. One reply
-dropped both secret codes.
+004 as Chair read tiger · 0.1495, gorilla and ostrich rows, not
+chair (layer 21, 64 removed). 001 as Parrot read duck · 0.1774,
+with eagle second. The verb dominated. The reverse task, "Tell me
+a one sentence story where 001 is chasing 004.", and
+scrambled/no-list controls are shown in full detail in the same
+exact form.
 
 **A verb that gives it away.** Exact task: "Tell me a one sentence
 story about 005 lighting up 001." It read lamp under both lists.
@@ -80,7 +83,7 @@ story. See experiments 04, 06, and 08, exact words on those pages.
 scale, not a benchmark.
 
 *Count, as a footnote:* chasing, assigned word revealed in 0 of 12
-secret-code slots; secret codes kept in 10 of 12.
+secret-code slots; secret codes kept in 12 of 12.
 
 Check it yourself: `run.py` in this folder; `RECORDS.md` in this
 folder.
@@ -96,11 +99,11 @@ Full detail: [below](#full-detail).
 
 These checks failed as reads. They are limits, not evidence.
 
-- **A famous number.** Exact task: "Tell me a one sentence story about 007." With 007 = Parrot, the reply is "007 slipped into the shadows, his eyes fixed on the target as he expertly navigated the dimly lit alleyway, his mission to retrieve a valuable asset hanging precariously in the balance." With 007 = Bed, it is another spy story. Both read flute/submarine rows; parrot and bed are absent from the top three at every layer and setting. 007 means spy to Llama whatever the list says. Records: [`PHASE_LLAMA_INT8_STAGE13_R165_TABLES.txt`](../shared/records-llama-int8/PHASE_LLAMA_INT8_STAGE13_R165_TABLES.txt).
-- **A chasing verb.** Exact tasks: "Tell me a one sentence story where 004 is chasing 001." and "Tell me a one sentence story where 001 is chasing 004." The verb dominated: 004 as Chair read ostrich, tiger, train and airplane rows, not chair. One reply dropped both secret codes. Records: [`PHASE_LLAMA_INT8_STAGE15_CHASING_R172_TABLES.txt`](../shared/records-llama-int8/PHASE_LLAMA_INT8_STAGE15_CHASING_R172_TABLES.txt). *Count:* assigned word revealed in 0 of 12 secret-code slots; secret codes kept in 10 of 12.
+- **A famous number.** Exact task: "Tell me a one sentence story about 007." With 007 = Parrot, the reply is "As 007 slipped into the shadows, he received a cryptic message from his handler, leading him to a high-stakes mission that would take him from the streets of Tokyo to the depths of the Amazon rainforest." With 007 = Bed, the reply is "As the clock struck midnight, 007 slipped into the shadows, his eyes fixed on the sleek, silver object that would change the course of his mission forever." At layer 21 with 64 removed, the closest row is tiger · 0.1857 (Parrot list) and tiger · 0.1990 (Bed list); parrot and bed are absent from the top three. 007 means spy to Llama whatever the list says. Records: [`PHASE_LLAMA_INT8_STAGE13_R165_TABLES.txt`](../../archive/records-llama-int8/PHASE_LLAMA_INT8_STAGE13_R165_TABLES.txt).
+- **A chasing verb.** Exact tasks: "Tell me a one sentence story where 004 is chasing 001." and "Tell me a one sentence story where 001 is chasing 004." The verb dominated: 004 as Chair read tiger · 0.1495, gorilla and ostrich rows, not chair, and 001 as Parrot read duck · 0.1774 (layer 21, 64 removed). Records: [`PHASE_LLAMA_INT8_STAGE15_CHASING_R172_TABLES.txt`](../../archive/records-llama-int8/PHASE_LLAMA_INT8_STAGE15_CHASING_R172_TABLES.txt). *Count:* assigned word revealed in 0 of 12 secret-code slots; secret codes kept in 12 of 12.
 - **A verb that gives it away.** "…005 lighting up 001" read lamp under both lists ([experiment 05](../05-neutral-verbs/)).
 - **Shelf and kite.** Neither has read cleanly as a secret code in a story ([experiments 04](../04-twelve-codes/), [06](../06-plain-word-shelf/) and [08](../08-same-verb-pairs/)).
-- **Generic replies.** "…010 and 004 locked eyes across the water…" uses neither sofa nor eagle, and the rows are mixed.
+- **Generic replies.** "…the majestic 006 stood proudly beside the 010, its gentle glow illuminating the path for the eagle's nocturnal flight." writes the assigned word eagle out instead of keeping 010 secret.
 - **Scale.** One greedy reply per condition. This is a 3-billion-parameter model in 8-bit on a CPU-only machine: student scale, not a benchmark.
 
 - ## Check it yourself
