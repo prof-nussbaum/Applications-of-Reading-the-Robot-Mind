@@ -27,8 +27,12 @@ Checks, each printed with its count; the exit code is 0 only when ALL pass:
       and the deck file exists.
   [4] README quotes: every number quoted in a covered neuralese README
       (decimals, fractions/counts, ranks, library size) appears in its
-      generated RECREATION.md or declared committed record. See
-      readme_quote_check.py for the extraction rules and declared sources.
+      generated RECREATION.md or declared committed record, and every
+      quoted model reply or library fragment on a non-archive neuralese
+      page is an exact substring of a response_exact value in the
+      newest records folder or of a frozen library sentence
+      (R-242 item 8). See readme_quote_check.py for the extraction
+      rules and declared sources.
 """
 import argparse
 import re
@@ -123,12 +127,14 @@ for r in route:
     print("    " + r)
 fail |= bool(route)
 
-# [4] README quotes against generated sources
+# [4] README quotes against generated sources; quoted replies and
+# library fragments against the newest records and the library
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import readme_quote_check
 
 checked, quote_failures, _ = readme_quote_check.check(root)
-print(f"[4] README quotes checked: {checked}; unverified: {len(quote_failures)}")
+print(f"[4] quotes checked (numbers, replies, library fragments): "
+      f"{checked}; unverified: {len(quote_failures)}")
 for q in quote_failures:
     print("    " + q)
 fail |= bool(quote_failures)

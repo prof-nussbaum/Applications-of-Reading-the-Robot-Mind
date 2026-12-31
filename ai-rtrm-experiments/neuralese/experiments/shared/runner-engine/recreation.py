@@ -6,8 +6,14 @@ row is hand-made: every prompt, reply, grading line, neighbour row,
 CHECK row and count in the file is data produced by that run, presented
 in the reader-first form Paul approved 2026-12-29 (R-233): big
 headings, a medium plain-words intro supplied by each experiment's own
-run.py, the result at a glance in plain-sentence labels, then each
-prompt in words -- told to the model, asked, reply, grading in words,
+run.py, the result at a glance in plain-sentence labels, then --
+prominently, right after the glance -- the target neighbourhood:
+two tokens before each target token, the target itself, and two
+tokens after it (offsets -2, -1, 0, +1, +2), nearest three at every
+layer and setting, whitespace tokens identified exactly by symbol,
+id and exact piece, and each library matched token identified by id
+and exact piece. Then each prompt in words -- told to the model,
+asked, reply, grading in words,
 the full rendered prompt folded -- and word-by-word tables folded one
 token at a time (code tokens open), each neighbour a topic, a cosine,
 a symbol for where the topic sits in the left-context fragment
@@ -77,8 +83,11 @@ def verdict_of(failures, near_ties):
 def _cell(text):
     """One Markdown table cell: pipes and newlines cannot break the row.
     The words themselves are shown verbatim apart from that escaping."""
-    return str(text).replace("|", "\\|").replace("\r\n", "<br>").replace(
-        "\n", "<br>")
+    # escape pipes that are not already escaped: a caller cell such
+    # as the logit-lens cell arrives with \| separators and must not
+    # be double-escaped into \\| in the rendered table
+    return re.sub(r"(?<!\\)\|", r"\\|", str(text)).replace(
+        "\r\n", "<br>").replace("\n", "<br>")
 
 
 def _fence(text):
@@ -98,24 +107,70 @@ TOPIC_MARKS = {
 }
 
 
-def neighbour_cell(rows):
+WHITESPACE_SYMBOLS = {" ": "␣ SPACE", "\t": "⇥ TAB",
+                      "\n": "⏎ NEWLINE", "\r": "␍ CARRIAGE-RETURN"}
+
+
+def whitespace_name(piece):
+    """Exact name for a piece's whitespace, never a generic space:
+    a wholly-whitespace piece is named character by character with
+    its exact piece; a piece that starts or ends with whitespace
+    says so, with the symbol. '' when the piece has no whitespace
+    at either end."""
+    piece = str(piece)
+    if piece and piece.strip() == "":
+        return (" + ".join(WHITESPACE_SYMBOLS.get(
+                    c, f"U+{ord(c):04X}") for c in piece)
+                + f" ({len(piece)} whitespace character"
+                f"{'s' if len(piece) > 1 else ''}, piece {piece!r})")
+    bits = []
+    if piece[:1].isspace():
+        bits.append("starts with "
+                    + WHITESPACE_SYMBOLS.get(piece[0],
+                                             f"U+{ord(piece[0]):04X}"))
+    if piece[-1:].isspace() and len(piece) > 1:
+        bits.append("ends with "
+                    + WHITESPACE_SYMBOLS.get(piece[-1],
+                                             f"U+{ord(piece[-1]):04X}"))
+    return "; ".join(bits)
+
+
+def piece_label(piece):
+    """Exact piece, with its whitespace named: piece ' shelf'
+    [starts with ␣ SPACE]; piece ' ' [␣ SPACE (1 whitespace
+    character, piece ' ')]."""
+    name = whitespace_name(piece)
+    return f"piece {str(piece)!r}" + (f" [{name}]" if name else "")
+
+
+def neighbour_cell(rows, matched=False):
     """Three closest library tokens, one Markdown cell (R-233 form).
 
     rows: [(cosine, topic, left_fragment, topic_where), ...] as returned
-    by the caller's RTRM readout. Each neighbour is the topic in bold,
-    the cosine, and a symbol for where the topic sits -- no mark: the
-    topic appears earlier in the fragment; ◦: the topic is not in the
-    fragment; ●: the matched token is the topic itself (identity
-    case) -- then the left-context fragment in small type, ending at
-    the matched token in bold [brackets]. Distance (1 - cosine) is
-    dropped as redundant (R-233)."""
+    by the caller's RTRM readout, optionally with two more items per
+    row, (matched_token_id, matched_piece): the library token the
+    fragment ends at, identified exactly. Each neighbour is the topic
+    in bold, the cosine, and a symbol for where the topic sits -- no
+    mark: the topic appears earlier in the fragment; ◦: the topic is
+    not in the fragment; ●: the matched token is the topic itself
+    (identity case) -- then the left-context fragment in small type,
+    ending at the matched token in bold [brackets]. With matched=True
+    (the target-neighbourhood form) each neighbour also names the
+    library matched token by id and exact piece, whitespace included,
+    so a whitespace matched token can be told from any other.
+    Distance (1 - cosine) is dropped as redundant (R-233)."""
     parts = []
-    for cos, topic, fragment, where in rows:
+    for row in rows:
+        cos, topic, fragment, where = row[:4]
         frag = str(fragment).replace("|", "\\|")
         frag = re.sub(r"(\[[^\]]*\])\s*$", r"**\1**", frag)
         mark = TOPIC_MARKS.get(where, f" ({where})")
-        parts.append(f"**{str(topic).replace('|', chr(92) + '|')}** "
-                     f"{cos:.4f}{mark}<br><sub>{frag}</sub>")
+        part = (f"**{str(topic).replace('|', chr(92) + '|')}** "
+                f"{cos:.4f}{mark}<br><sub>{frag}</sub>")
+        if matched and len(row) >= 6 and row[4] is not None:
+            part += (f"<br><sub>library matched token: id {row[4]} · "
+                     f"{piece_label(row[5])}</sub>")
+        parts.append(part)
     return "<br>".join(parts)
 
 
@@ -475,6 +530,7 @@ def _short_column(column):
         if column.startswith(prefix):
             column = column[len(prefix):]
     column = re.sub(r": three closest.*$", "", column)
+    column = re.sub(r"^k=(\d+)$", r"\1", column)
     if column.startswith("logit lens"):
         return "logit lens (top-5 next pieces; watched ranks)"
     return column
@@ -488,8 +544,74 @@ def _html(text):
 LOBE_WORDS = {
     "task": "the request",
     "reply": "the reply",
-    "prompt": "the rest of the prompt",
+    "prompt": "the prompt before the request",
 }
+
+
+def lobe_label(lobe, seen_task):
+    if lobe == "prompt" and seen_task:
+        return "the prompt after the request"
+    return LOBE_WORDS.get(lobe, lobe)
+
+
+def _table_parts(entry):
+    """One token table as a dict, from any accepted entry form:
+    (heading, columns, rows), (heading, columns, rows, nb), or a dict
+    with those keys plus optional neighbourhood_only. nb, when given,
+    is aligned with rows x columns: each item is None (no structured
+    neighbours for that cell, e.g. a logit-lens cell) or the neighbour
+    rows neighbour_cell renders, matched token id/piece included.
+    neighbourhood_only tables (for example the prompt tokens just
+    after the request, needed when a target is absent from the reply
+    and its neighbourhood is read around the request) appear in the
+    target neighbourhood but not in the word-by-word tables."""
+    if isinstance(entry, dict):
+        return dict(heading=entry["heading"], columns=list(entry["columns"]),
+                    rows=list(entry["rows"]), nb=entry.get("nb"),
+                    neighbourhood_only=bool(
+                        entry.get("neighbourhood_only")))
+    heading, columns, rows = entry[:3]
+    return dict(heading=heading, columns=list(columns), rows=list(rows),
+                nb=entry[3] if len(entry) > 3 else None,
+                neighbourhood_only=False)
+
+
+def _parse_token_heading(heading):
+    """(lobe, position, id, exact piece) from a token-table heading
+    'reply token pos=118 id=4119 piece=\\'001\\'', or None."""
+    m = re.match(r"(\w+) token pos=(\d+) id=(\d+) piece=(.+)$",
+                 str(heading))
+    if not m:
+        return None
+    lobe, pos, tok_id, piece_repr = m.groups()
+    if piece_repr.endswith(" REPLY-CODE"):
+        piece_repr = piece_repr[:-len(" REPLY-CODE")]
+    try:
+        import ast
+        piece = ast.literal_eval(piece_repr)
+    except (ValueError, SyntaxError):
+        piece = piece_repr.strip("'\"")
+    return lobe, int(pos), int(tok_id), str(piece)
+
+
+def _check_target(label):
+    """Target named by a CHECK label, as a dict, or None. Labels:
+    '<probe> reply <token> [occurrence <n>] L<layer>-<setting> rank<r>
+    [(record file)]' and '<probe> reply <token> L<layer> lens'."""
+    m = re.match(r"(.+?) reply (\S+)(?: occurrence (\d+))? "
+                 r"L(\d+)-(\S+) rank(\d+)"
+                 r"(?: \([^)]*\.jsonl\))?$", str(label))
+    if m:
+        probe, token, occ, layer, setting, _rank = m.groups()
+        return dict(probe=probe, token=token,
+                    occurrence=int(occ or 0), layer=int(layer),
+                    setting=setting)
+    m = re.match(r"(\S+) reply (\S+) L(\d+) lens$", str(label))
+    if m:
+        probe, token, layer = m.groups()
+        return dict(probe=probe, token=token, occurrence=0,
+                    layer=int(layer), setting="lens")
+    return None
 
 
 class Recreation:
@@ -512,6 +634,7 @@ class Recreation:
         self.open_pieces = set(open_pieces)
         self.check_rows = []      # (label, record, rerun, ok)
         self.summary_rows = []    # extra summary rows (limits counts)
+        self.targets = []         # explicit neighbourhood targets
         self.control_notes = []
         self.probes = []          # structured probe dicts, run order
         self.counts_lines = []
@@ -524,29 +647,81 @@ class Recreation:
     def add_summary_row(self, label, record, rerun, ok):
         self.summary_rows.append((label, record, rerun, bool(ok)))
 
+    def add_target(self, probe, token, occurrence=0, layer=21,
+                   setting="pc64", glance=True):
+        """One explicit target-neighbourhood target: the token named
+        here gets the -2..+2 section right after the result at a
+        glance. Targets are also derived from the CHECK rows, so this
+        is for targets no CHECK row names -- a token absent from the
+        reply, a condition with no headline check, the limits page.
+        With glance=True (the default) a result-at-a-glance row for
+        this target is generated from the token tables when no CHECK
+        row already covers it; the value is read from the tables,
+        never typed in."""
+        self.targets.append(dict(probe=probe, token=str(token),
+                                 occurrence=int(occurrence),
+                                 layer=int(layer), setting=str(setting),
+                                 glance=bool(glance), explicit=True))
+
     def add_probe(self, heading, prompt, task, replies, grading_lines,
-                  notes, token_tables):
+                  notes, token_tables, reply_for_rows=None):
         """One probe, same form for result and controls alike.
 
         replies: [(label, exact_reply), ...] -- label says whose reply
         it is (generated in this rerun / committed record read
         teacher-forced). token_tables: [(token_heading, columns, rows)]
-        with rows already rendered as Markdown cells."""
+        with rows already rendered as Markdown cells, optionally with
+        structured neighbour rows as a fourth item (see _table_parts)
+        so the target neighbourhood can name each library matched
+        token by id and exact piece. reply_for_rows: the exact reply
+        the neighbour rows read, when that is not replies[0] (the
+        record reply, where a generated reply is shown beside it)."""
         self.probes.append(dict(
             heading=heading, prompt=prompt, task=task,
             replies=list(replies), grading=list(grading_lines),
-            notes=list(notes), token_tables=list(token_tables)))
+            notes=list(notes), token_tables=list(token_tables),
+            reply_for_rows=reply_for_rows))
 
     # -- pieces of the page -------------------------------------------
 
+    def _glance_rows(self):
+        """Result-at-a-glance rows as (plain label, this-run value):
+        the CHECK and summary rows, plus a generated row for each
+        explicit target no CHECK row covers (its value read from the
+        token tables). The page is the PC-run output, in the form of
+        the committed pages: one value column, no record comparison
+        and no MATCH/DIFFERS column -- that comparison is the
+        terminal CHECK output and the verdict in the run details."""
+        rows = [(plain_check_label(label), rerun)
+                for label, _record, rerun, _ok
+                in self.check_rows + self.summary_rows]
+        covered = set()
+        for label, _r, _v, _ok in self.check_rows:
+            target = _check_target(label)
+            if target:
+                covered.add((target["probe"], target["token"],
+                             target["occurrence"], target["layer"],
+                             target["setting"]))
+        for target in self.targets:
+            if not target.get("glance"):
+                continue
+            key = (target["probe"], target["token"],
+                   target["occurrence"], target["layer"],
+                   target["setting"])
+            if key in covered:
+                continue
+            label = (f"{target['probe']} reply {target['token']} "
+                     f"occurrence {target['occurrence']} "
+                     f"L{target['layer']}-{target['setting']} rank1")
+            rows.append((plain_check_label(label),
+                         self._target_top1(target)))
+        return rows
+
     def _front(self):
         out = [f"# {self.title}", "",
-               "> Generated by `run.py` in this folder from this run. "
-               "Every word and number below comes from the run; none "
-               "is typed by hand. Do not edit this file. To "
-               "regenerate it, run `python3 run.py` in this folder. "
-               "Editorial explanation is in `README.md` in this "
-               "folder, separate from this file.", "",
+               "> Output created by running the code on a PC. Every "
+               "token, neighbour and number below comes from that "
+               "run; none is typed by hand.", "",
                "## What this page shows", ""]
         out.append(self.intro or
                    "For every word of each request and reply below, we "
@@ -554,15 +729,12 @@ class Recreation:
                    "closest moments in a library of plain, labelled "
                    "sentences.")
         out += ["", "## The result at a glance", ""]
-        rows = self.check_rows + self.summary_rows
+        rows = self._glance_rows()
         if rows:
-            out += ["| What we checked | Original record | This run "
-                    "| Same? |", "|---|---|---|---|"]
-            for label, record, rerun, ok in rows:
-                out.append(
-                    f"| {_cell(plain_check_label(label))} | "
-                    f"{_cell(record)} | {_cell(rerun)} | "
-                    f"{'MATCH' if ok else 'DIFFERS'} |")
+            out += ["| What we checked | This run (PC) |",
+                    "|---|---|"]
+            for label, value in rows:
+                out.append(f"| {_cell(label)} | {_cell(value)} |")
             out.append("")
         else:
             out += ["No headline check rows: this runner has no "
@@ -571,10 +743,324 @@ class Recreation:
                     "the word-by-word rows follow in full.", ""]
         return out
 
+    # -- target neighbourhood ------------------------------------------
+
+    def _all_targets(self):
+        """Neighbourhood targets in order: derived from the CHECK
+        rows (one per probe/token/occurrence, however many ranks,
+        layers or settings were checked), with explicit add_target
+        targets merged in -- an explicit target for the same
+        probe/token/occurrence replaces the derived one in place,
+        so its layer/setting drive the top-three line."""
+        targets = []
+        seen = {}
+        for label, _r, _v, _ok in self.check_rows:
+            target = _check_target(label)
+            if not target:
+                continue
+            key = (target["probe"], target["token"],
+                   target["occurrence"])
+            if key not in seen:
+                seen[key] = len(targets)
+                targets.append(dict(target, explicit=False))
+        for target in self.targets:
+            key = (target["probe"], target["token"],
+                   target["occurrence"])
+            if key in seen:
+                targets[seen[key]] = target
+            else:
+                seen[key] = len(targets)
+                targets.append(target)
+        return targets
+
+    def _probe_for(self, probe_name):
+        for probe in self.probes:
+            name = probe_words(probe["heading"])[1]
+            if (name == probe_name
+                    or name.endswith("-" + probe_name)
+                    or probe["heading"].startswith(probe_name + " ")):
+                return probe
+        return None
+
+    @staticmethod
+    def _parsed_tables(probe):
+        tables = []
+        for entry in probe["token_tables"]:
+            parts = _table_parts(entry)
+            parsed = _parse_token_heading(parts["heading"])
+            if parsed:
+                lobe, pos, tok_id, piece = parsed
+                tables.append(dict(parts, lobe=lobe, pos=pos,
+                                   id=tok_id, piece=piece))
+        return tables
+
+    def _locate_target(self, target):
+        """(probe, target table or None, where, reply occurrences).
+        The target is read in the reply; when it is absent from the
+        reply, its occurrence in the request is used instead and
+        labelled as such, never silently."""
+        probe = self._probe_for(target["probe"])
+        if probe is None:
+            return None, None, None, 0
+        tables = self._parsed_tables(probe)
+        reply = [t for t in tables if t["lobe"] == "reply"
+                 and t["piece"].strip() == target["token"]]
+        occ = target["occurrence"]
+        if occ < len(reply):
+            return probe, reply[occ], "reply", len(reply)
+        task = [t for t in tables if t["lobe"] == "task"
+                and t["piece"].strip() == target["token"]]
+        if task:
+            return probe, task[min(occ, len(task) - 1)], "task", \
+                len(reply)
+        return probe, None, None, len(reply)
+
+    @staticmethod
+    def _setting_column(table, setting):
+        # pc64 and the k=64 column of a k sweep are the same reading
+        aliases = {str(setting)}
+        if str(setting) == "pc64":
+            aliases |= {"64", "k64", "k=64"}
+        elif str(setting) in ("64", "k64", "k=64"):
+            aliases |= {"pc64"}
+        for i, col in enumerate(table["columns"]):
+            short = _short_column(col)
+            if short in aliases or col in aliases or \
+                    any(col.startswith(a + ":") or
+                        col.startswith(a + " ") for a in aliases):
+                return i
+        return None
+
+    def _target_top(self, target, count):
+        probe, table, where, _n = self._locate_target(target)
+        if table is None or where != "reply":
+            return None
+        col = self._setting_column(table, target["setting"])
+        if col is None:
+            return None
+        for row_i, row in enumerate(table["rows"]):
+            if str(row[0]) != f"L{target['layer']}":
+                continue
+            nb = table.get("nb")
+            if nb and nb[row_i][col]:
+                return [(r[1], r[0]) for r in nb[row_i][col][:count]]
+            # neighbour starts only: the fragment's bold [matched]
+            # piece must not be read as a topic
+            found = re.findall(
+                r"(?:^|<br>)\*\*([^*]+)\*\* (-?\d+\.\d{4})",
+                str(row[col]))
+            return [(topic, float(cos)) for topic, cos in found[:count]]
+        return None
+
+    def _target_top1(self, target):
+        top = self._target_top(target, 1)
+        if not top:
+            return f"token {target['token']} absent from reply"
+        topic, cos = top[0]
+        return f"{topic} {cos:.4f}"
+
+    def _code_facts(self, targets):
+        """Exact token-piece facts for the secret codes in the target
+        tasks, derived from the token tables themselves: each code
+        alone and with a leading space, token ids and exact pieces.
+        [] when no target is a three-digit code."""
+        if not any(re.fullmatch(r"\d{3}", t["token"]) for t in targets):
+            return []
+        codes = []
+        for target in targets:
+            probe = self._probe_for(target["probe"])
+            if probe:
+                for code in re.findall(r"\b\d{3}\b", probe["task"]):
+                    if code not in codes:
+                        codes.append(code)
+        ids = {}
+        space_id = None
+        for probe in self.probes:
+            for table in self._parsed_tables(probe):
+                if table["piece"] == " ":
+                    space_id = table["id"]
+                stripped = table["piece"].strip()
+                if stripped in codes and table["piece"] == stripped:
+                    ids.setdefault(stripped, table["id"])
+        rows = []
+        for code in codes:
+            if code not in ids:
+                continue
+            rows.append(f"| `{code}` | [{ids[code]}] | "
+                        f"[{code!r}] | 1 |")
+            if space_id is not None:
+                rows.append(f"| ` {code}` | [{space_id}, {ids[code]}] "
+                            f"| [{' '!r}, {code!r}] | 2 |")
+        if not rows:
+            return []
+        return (["Exact token-piece facts, encoded with no special "
+                 "tokens added:", "",
+                 "| Exact text | Token ids | Exact pieces | "
+                 "Number of tokens |", "|---|---|---|---|"]
+                + rows + [""])
+
+    def _neighbourhood(self):
+        """The target neighbourhood section, right after the result
+        at a glance: offsets -2, -1, 0 (target), +1, +2 around each
+        target token, nearest three at every layer and setting in
+        that probe's token tables. Every token is identified by
+        offset, token number, position, id and exact piece, with
+        whitespace named by symbol; every neighbour names its library
+        matched token by id and exact piece when the caller supplied
+        structured neighbour rows."""
+        targets = self._all_targets()
+        if not targets:
+            return []
+        settings, layers, has_lens = [], [], False
+        for target in targets:
+            _probe, table, _where, _n = self._locate_target(target)
+            if table is None:
+                continue
+            for col in table["columns"][1:]:
+                short = _short_column(col)
+                if short.startswith("logit lens"):
+                    has_lens = True
+                elif short not in settings:
+                    settings.append(short)
+            for row in table["rows"]:
+                layer = str(row[0]).lstrip("L")
+                if layer.isdigit() and layer not in layers:
+                    layers.append(layer)
+        numeric = [s for s in settings if s.isdigit()]
+        if settings == ["raw", "pc64"]:
+            settings_words = "raw beside pc64"
+        elif numeric:
+            settings_words = ("raw beside k="
+                              + "/".join(numeric)
+                              + " shared directions removed")
+        else:
+            settings_words = ", ".join(settings)
+        out = ["## Target neighbourhood: two tokens before, target, "
+               "two tokens after", ""]
+        out += self._code_facts(targets)
+        out += ["Whitespace tokens are identified exactly, never as "
+                "a generic space: ␣ SPACE is piece `' '` id 220; "
+                "⇥ TAB and ⏎ NEWLINE are named with their own ids; "
+                "a piece that starts with a space says so. In every "
+                "neighbour row the library matched token is also "
+                "identified by id and exact piece, so a whitespace "
+                "token in the library entry can be told from any "
+                "other. Offsets are token positions relative to the "
+                "target: -2, -1, 0 (target), +1, +2. Every row shows "
+                f"the three closest library tokens, {settings_words}, "
+                f"at layers {', '.join(layers)}."
+                + (" The logit-lens top five and watched ranks are "
+                   "beside them." if has_lens else ""), ""]
+        for target in targets:
+            probe, table, where, reply_count = \
+                self._locate_target(target)
+            cond = None
+            for suffix in CONDITION_SUFFIXES:
+                if target["probe"] == suffix or \
+                        target["probe"].endswith("-" + suffix):
+                    cond = suffix
+            if target["probe"] in CONDITION_WORDS or \
+                    target["probe"].startswith("system-story-"):
+                heading = (f"{CONDITION_WORDS[cond]}, target "
+                           f"`{target['token']}`")
+            else:
+                heading = (f"{target['probe']}, target "
+                           f"`{target['token']}`")
+            out += [f"### Target neighbourhood: {heading}", ""]
+            if probe is None:
+                out += [f"Probe `{target['probe']}` is not in this "
+                        f"recreation; no neighbourhood row is "
+                        f"invented for it.", ""]
+                continue
+            reply = probe.get("reply_for_rows") or \
+                probe["replies"][0][1]
+            out += [f"Exact task: {probe['task']}", "",
+                    f"Exact reply: {reply}", ""]
+            top = self._target_top(target, 3)
+            top_words = ("absent" if not top else
+                         ", ".join(f"{topic} {cos:.4f}"
+                                   for topic, cos in top))
+            out += [f"Top three in this PC run at "
+                    f"L{target['layer']}-{target['setting']}: "
+                    f"{top_words}.", ""]
+            if table is None:
+                out += [f"**Target token `{target['token']}` occurs "
+                        f"in neither task nor reply.**", ""]
+                continue
+            if where == "task":
+                out += [f"**Target token `{target['token']}` is "
+                        f"absent from the reply** (reply occurrences: "
+                        f"{reply_count}). The neighbourhood below is "
+                        f"around its occurrence in the task instead, "
+                        f"labelled as such; the reply rows are in the "
+                        f"word-by-word tables.", ""]
+            out += [f"Target: `{target['token']}` in the {where}, "
+                    f"token {table['pos'] + 1}, position "
+                    f"{table['pos']}, id {table['id']}, "
+                    f"{piece_label(table['piece'])}.", "",
+                    "| Offset | Token number | Position | Id | "
+                    "Exact piece |",
+                    "|---:|---:|---:|---:|---|"]
+            by_pos = {t["pos"]: t
+                      for t in self._parsed_tables(probe)}
+            missing = []
+            for off in (-2, -1, 0, 1, 2):
+                neighbour = by_pos.get(table["pos"] + off)
+                if neighbour is None:
+                    missing.append(off)
+                    out.append(f"| {off:+d} | | | | not in this "
+                               f"probe's token tables |")
+                    continue
+                name = whitespace_name(neighbour["piece"])
+                out.append(
+                    f"| {off:+d} | {neighbour['pos'] + 1} | "
+                    f"{neighbour['pos']} | {neighbour['id']} | "
+                    f"`{neighbour['piece']!r}`"
+                    + (f" [{name}]" if name else "") + " |")
+            out.append("")
+            headers = []
+            for col in table["columns"][1:]:
+                short = _short_column(col)
+                headers.append("logit lens"
+                               if short.startswith("logit lens")
+                               else f"{short}: three closest")
+            out.append("| Offset / exact token | Layer | "
+                       + " | ".join(headers) + " |")
+            out.append("|---|---|" + "---|" * len(headers))
+            for off in (-2, -1, 0, 1, 2):
+                neighbour = by_pos.get(table["pos"] + off)
+                if neighbour is None:
+                    continue
+                label = (f"{off:+d} · token {neighbour['pos'] + 1} · "
+                         f"position {neighbour['pos']} · id "
+                         f"{neighbour['id']} · "
+                         f"{piece_label(neighbour['piece'])}")
+                for row_i, row in enumerate(neighbour["rows"]):
+                    cells = []
+                    for col_i in range(1, len(neighbour["columns"])):
+                        nb = neighbour.get("nb")
+                        if nb and nb[row_i][col_i]:
+                            cells.append(neighbour_cell(
+                                nb[row_i][col_i], matched=True))
+                        else:
+                            cell = str(row[col_i])
+                            cells.append(cell if "<sub>" in cell
+                                         else _cell(cell))
+                    out.append(f"| {label} | {row[0]} | "
+                               + " | ".join(cells) + " |")
+            out.append("")
+            if missing:
+                out += [f"Offset(s) "
+                        f"{', '.join(f'{o:+d}' for o in missing)} "
+                        f"fall outside this probe's token tables, so "
+                        f"no neighbour row is invented for them.", ""]
+        return out
+
     def _key(self):
         columns = []
         for probe in self.probes:
-            for _heading, cols, _rows in probe["token_tables"]:
+            for entry in probe["token_tables"]:
+                cols = _table_parts(entry)["columns"]
                 for col in cols[1:]:
                     short = _short_column(col)
                     if short not in columns:
@@ -594,7 +1080,9 @@ class Recreation:
             "appears earlier in the fragment.",
             "- The secret-code words are open; tap any other word to "
             "unfold it. Words are tokens: a word may be more than one "
-            "token piece, and each piece gets its own table.",
+            "token piece, and each piece gets its own table. Token "
+            "numbers run through the whole prompt and reply in order "
+            "and never reset: token 1 is position 0.",
         ]
         if any("logit lens" in c for c in columns):
             lines[0] += (" The logit-lens column instead lists the "
@@ -621,8 +1109,9 @@ class Recreation:
                 show = {" ": "␣", "\n": "⏎", "\t": "⇥"}.get(piece, "␣")
             is_open = bool(flag or re.fullmatch(r"\d{3}", show)
                            or show in self.open_pieces)
-            summary = (f"<b>{_html(show)}</b> <sub>word {word_number} "
-                       f"· position {pos} · id {tok_id}</sub>")
+            summary = (f"<b>{_html(show)}</b> <sub>token "
+                       f"{int(pos) + 1} · position {pos} · "
+                       f"id {tok_id}</sub>")
         else:
             is_open = False
             summary = f"<b>{_html(heading)}</b>"
@@ -702,22 +1191,30 @@ class Recreation:
                 "</details>", ""]
         tokens = []
         counters = {}
-        for heading, columns, rows in probe["token_tables"]:
+        for entry in probe["token_tables"]:
+            parts = _table_parts(entry)
+            if parts["neighbourhood_only"]:
+                continue
+            heading = parts["heading"]
             lobe = heading.split(" ", 1)[0]
             counters[lobe] = counters.get(lobe, 0) + 1
             tokens.append((lobe, self._token_md(
-                heading, columns, rows, counters[lobe])))
+                heading, parts["columns"], parts["rows"],
+                counters[lobe])))
         return "\n".join(out), tokens
 
     def _probe_md(self, index, total, probe):
         header, tokens = self._probe_parts(index, total, probe)
         out = [header]
         last_lobe = None
+        seen_task = False
         for lobe, md in tokens:
             if lobe != last_lobe:
                 out += [f"### Word by word: "
-                        f"{LOBE_WORDS.get(lobe, lobe)}", ""]
+                        f"{lobe_label(lobe, seen_task)}", ""]
                 last_lobe = lobe
+            if lobe == "task":
+                seen_task = True
             out.append(md)
         return "\n".join(out)
 
@@ -739,9 +1236,8 @@ class Recreation:
         if model_line:
             out.append(f"- Model: {model_line}")
         out += [f"- Verdict: **{verdict}**",
-                "- Mode: show-all (default). `--checks-only` prints "
-                "the picked check rows to the terminal and does not "
-                "write this file."]
+                "- Mode: show-all. Running the code on a PC writes "
+                "this file."]
         if layout_note:
             out.append(f"- Layout: {layout_note}")
         out += ["", "Scope of this recreation:", ""]
@@ -780,6 +1276,7 @@ class Recreation:
         """The whole recreation as one Markdown text (the form written
         when it fits in about 1 MB)."""
         out = self._front()
+        out += self._neighbourhood()
         out += self._middle_notes(failures, near_ties)
         out += self._key()
         total = len(self.probes)
@@ -807,23 +1304,30 @@ class Recreation:
         for i, probe in enumerate(self.probes, 1):
             words, name, _stage = probe_words(probe["heading"])
             slug = re.sub(r"[^A-Za-z0-9]+", "-", name).strip("-").lower()
+            # committed PC-run pages name the story conditions'
+            # parts true/shuffled/none, not system-story-true etc.
+            if slug.startswith("system-story-"):
+                slug = slug[len("system-story-"):]
             header, tokens = self._probe_parts(i, total, probe)
             # chunk this probe's token tables if it alone is huge
             chunks = []
             cur, cur_size, last_lobe = [], len(header), None
+            seen_task = False
             for lobe, md in tokens:
                 piece = (f"### Word by word: "
-                         f"{LOBE_WORDS.get(lobe, lobe)}\n\n" + md
+                         f"{lobe_label(lobe, seen_task)}\n\n" + md
                          if lobe != last_lobe else md)
                 if cur and cur_size + len(piece) > PART_BYTES:
                     chunks.append(cur)
                     cur, cur_size, last_lobe = [], len(header), None
                     piece = (f"### Word by word: "
-                             f"{LOBE_WORDS.get(lobe, lobe)} "
+                             f"{lobe_label(lobe, seen_task)} "
                              f"(continued)\n\n" + md)
                 cur.append(piece)
                 cur_size += len(piece)
                 last_lobe = lobe
+                if lobe == "task":
+                    seen_task = True
             chunks.append(cur)
             for j, chunk in enumerate(chunks, 1):
                 base = f"RECREATION_rows_{slug}"
@@ -841,12 +1345,12 @@ class Recreation:
                     part_title += f" (part {j} of {len(chunks)})"
                 text = "\n".join(
                     [part_title, "",
-                     "> Generated by `run.py` in this folder from "
-                     "this run; none of it is typed by hand. This is "
-                     "one prompt's word-by-word rows, split out "
-                     "because the whole recreation is over about "
-                     "1 MB. Summary, index, run details and counts "
-                     "are in [`RECREATION.md`](RECREATION.md).", "",
+                     "> Output created by running the code on a PC; "
+                     "none of it is typed by hand. This is one "
+                     "prompt's word-by-word rows, split out because "
+                     "the whole recreation is over about 1 MB. "
+                     "Summary, index, run details and counts are in "
+                     "[`RECREATION.md`](RECREATION.md).", "",
                      header] + chunk +
                     ["", "Back to [`RECREATION.md`](RECREATION.md).",
                      ""])
@@ -854,6 +1358,7 @@ class Recreation:
                 if j == 1:
                     index.append((i, words, fname, probe["task"]))
         out = self._front()
+        out += self._neighbourhood()
         out += self._middle_notes(failures, near_ties)
         out += self._key()
         out += ["## The prompts, one file each", "",
@@ -872,7 +1377,8 @@ class Recreation:
         return files
 
     def write(self, folder, verdict, failures=(), near_ties=(),
-              versions=None, model_line=""):
+              versions=None, model_line="", generated_at=None,
+              machine=None):
         """Write RECREATION.md (plus RECREATION_rows_<probe>.md parts
         when split) into the experiment's own folder; return the
         RECREATION.md path. Written even when the verdict is DIFFERS:
@@ -881,7 +1387,9 @@ class Recreation:
         mixes two runs' rows."""
         folder = os.path.abspath(folder)
         files = self.render_files(verdict, failures, near_ties,
-                                  versions, model_line)
+                                  versions, model_line,
+                                  generated_at=generated_at,
+                                  machine=machine)
         for fname, text in files.items():
             path = os.path.join(folder, fname)
             tmp = path + ".tmp"

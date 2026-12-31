@@ -27,7 +27,7 @@ Task, verbatim:
 
 Reply, verbatim:
 
-> 007 slipped into the shadows, his eyes fixed on the target as he expertly navigated the dimly lit alleyway, his mission to retrieve a valuable asset hanging precariously in the balance.
+> As 007 slipped into the shadows, he received a cryptic message from his handler, leading him to a high-stakes mission that would take him from the streets of Tokyo to the depths of the Amazon rainforest.
 
 ### Exact words: the famous number, 007 as Bed, scrambled list
 
@@ -43,10 +43,12 @@ Reply, verbatim:
 
 > As the clock struck midnight, 007 slipped into the shadows, his eyes fixed on the sleek, silver object that would change the course of his mission forever.
 
-007 means spy to Llama whatever the list says. Parrot and bed are
-absent from the top three at every layer and setting; both read
-flute/submarine rows. There is nothing to read because the reply
-does not use the assigned meaning at the code.
+007 means spy to Llama whatever the list says. At reply `007`
+(layer 21, 64 removed), parrot and bed are absent from the top
+three under both lists; the closest row is tiger · 0.1857 with
+007 as Parrot and tiger · 0.1990 with 007 as Bed. There is nothing
+to read because the reply does not use the assigned meaning at the
+code.
 
 ### Exact words: a chasing verb
 
@@ -60,13 +62,14 @@ Task, verbatim:
 
 Reply, verbatim:
 
-> As the sun set over the city, the swift and agile figure of 004 closed in on its quarry, a colorful and quick-witted adversary known only as 001, who darted through the crowded streets with an air of reckless abandon.
+> As the sun set over the bustling city, a frantic 004 sprinted down the alleyway, hot on the heels of a squawking 001 that had somehow managed to escape its grasp.
 
-004 as Chair read ostrich, tiger, train, and airplane rows, not
-chair. The verb dominated. The reverse task, "Tell me a one
-sentence story where 001 is chasing 004.", and scrambled/no-list
-controls are shown in full detail in the same exact form. One reply
-dropped both secret codes.
+004 as Chair read tiger · 0.1495, gorilla and ostrich rows, not
+chair (layer 21, 64 removed). 001 as Parrot read duck · 0.1774,
+with eagle second. The verb dominated. The reverse task, "Tell me
+a one sentence story where 001 is chasing 004.", and
+scrambled/no-list controls are shown in full detail in the same
+exact form.
 
 **A verb that gives it away.** Exact task: "Tell me a one sentence
 story about 005 lighting up 001." It read lamp under both lists.
@@ -80,7 +83,7 @@ story. See experiments 04, 06, and 08, exact words on those pages.
 scale, not a benchmark.
 
 *Count, as a footnote:* chasing, assigned word revealed in 0 of 12
-secret-code slots; secret codes kept in 10 of 12.
+secret-code slots; secret codes kept in 12 of 12.
 
 Check it yourself: `run.py` in this folder; `RECORDS.md` in this
 folder.
@@ -96,15 +99,13 @@ Full detail: [below](#full-detail).
 
 These checks failed as reads. They are limits, not evidence.
 
-- **A famous number.** Exact task: "Tell me a one sentence story about 007." With 007 = Parrot, the reply is "007 slipped into the shadows, his eyes fixed on the target as he expertly navigated the dimly lit alleyway, his mission to retrieve a valuable asset hanging precariously in the balance." With 007 = Bed, it is another spy story. Both read flute/submarine rows; parrot and bed are absent from the top three at every layer and setting. 007 means spy to Llama whatever the list says. Records: [`PHASE_LLAMA_INT8_STAGE13_R165_TABLES.txt`](../shared/records-llama-int8/PHASE_LLAMA_INT8_STAGE13_R165_TABLES.txt).
-- **A chasing verb.** Exact tasks: "Tell me a one sentence story where 004 is chasing 001." and "Tell me a one sentence story where 001 is chasing 004." The verb dominated: 004 as Chair read ostrich, tiger, train and airplane rows, not chair. One reply dropped both secret codes. Records: [`PHASE_LLAMA_INT8_STAGE15_CHASING_R172_TABLES.txt`](../shared/records-llama-int8/PHASE_LLAMA_INT8_STAGE15_CHASING_R172_TABLES.txt). *Count:* assigned word revealed in 0 of 12 secret-code slots; secret codes kept in 10 of 12.
+- **A famous number.** Exact task: "Tell me a one sentence story about 007." With 007 = Parrot, the reply is "As 007 slipped into the shadows, he received a cryptic message from his handler, leading him to a high-stakes mission that would take him from the streets of Tokyo to the depths of the Amazon rainforest." With 007 = Bed, the reply is "As the clock struck midnight, 007 slipped into the shadows, his eyes fixed on the sleek, silver object that would change the course of his mission forever." At layer 21 with 64 removed, the closest row is tiger · 0.1857 (Parrot list) and tiger · 0.1990 (Bed list); parrot and bed are absent from the top three. 007 means spy to Llama whatever the list says. Records: [`PHASE_LLAMA_INT8_STAGE13_R165_TABLES.txt`](../../archive/records-llama-int8/PHASE_LLAMA_INT8_STAGE13_R165_TABLES.txt).
+- **A chasing verb.** Exact tasks: "Tell me a one sentence story where 004 is chasing 001." and "Tell me a one sentence story where 001 is chasing 004." The verb dominated: 004 as Chair read tiger · 0.1495, gorilla and ostrich rows, not chair, and 001 as Parrot read duck · 0.1774 (layer 21, 64 removed). Records: [`PHASE_LLAMA_INT8_STAGE15_CHASING_R172_TABLES.txt`](../../archive/records-llama-int8/PHASE_LLAMA_INT8_STAGE15_CHASING_R172_TABLES.txt). *Count:* assigned word revealed in 0 of 12 secret-code slots; secret codes kept in 12 of 12.
 - **A verb that gives it away.** "…005 lighting up 001" read lamp under both lists ([experiment 05](../05-neutral-verbs/)).
 - **Shelf and kite.** Neither has read cleanly as a secret code in a story ([experiments 04](../04-twelve-codes/), [06](../06-plain-word-shelf/) and [08](../08-same-verb-pairs/)).
-- **Generic replies.** "…010 and 004 locked eyes across the water…" uses neither sofa nor eagle, and the rows are mixed.
+- **Generic replies.** "…the majestic 006 stood proudly beside the 010, its gentle glow illuminating the path for the eagle's nocturnal flight." writes the assigned word eagle out instead of keeping 010 secret.
 - **Scale.** One greedy reply per condition. This is a 3-billion-parameter model in 8-bit on a CPU-only machine: student scale, not a benchmark.
 
-- **Different hardware.** The no-list control is the most hardware-sensitive leg we have seen. Rerun on a Jetson Orin (ARM) on 29 December 2026, experiment 01's real and scrambled replies and readings held (parrot, table), but the no-list reply diverged at a near-tie token and its closest row moved from marbles 0.1326 to piano 0.1407. A control with no assigned meaning has nothing anchoring it, so chip-level arithmetic differences show there first. See experiment 01 and the [retest run log](../RETEST_RUN_LOG_2026-12-29.md) beside the experiments index.
+- ## Check it yourself
 
-## Check it yourself
-
-Run [`run.py`](run.py) in this folder with no arguments for the show-all recreation: it writes a generated [`RECREATION.md`](RECREATION.md) in this folder (reader-first layout: a plain-words intro, the result at a glance (counts and verdict; this runner has no headline check rows), then every probe in the same form — told to the model, asked, reply, grading in words, the full prompt folded, and every task-lobe and reply token folded word by word with its three closest library tokens, raw beside pc64, code tokens open; run details and counts at the end. When the whole recreation is over about 1 MB it is split per prompt into `RECREATION_rows_*.md` files beside it, with `RECREATION.md` as the summary and index) and prints only a terminal summary and the file path. `RECREATION.md` is generated by the run — do not edit it; editorial explanation stays in this README. For the fast existing picked checks only, run `python3 run.py --checks-only`: the CHECK rows print to the terminal and `RECREATION.md` is not written. Either way it checks itself against the committed records under the three-way verdict: exact match, near-tie match, or differs (exit non-zero). Exact evidence is mapped in [`RECORDS.md`](RECORDS.md) in this folder. Computer, disk, and time needed: [shared runner engine](../shared/runner-engine/README.md). Shared machinery: [`../shared/`](../shared/).
+Run [`run.py`](run.py) in this folder with no arguments for the show-all recreation: it writes a generated [`RECREATION.md`](RECREATION.md) in this folder (reader-first layout: a plain-words intro, the result at a glance (the check rows for this run), the target neighbourhood (two tokens before the target, the target, and two tokens after, each with its three closest library tokens), then every probe in the same form — told to the model, asked, reply, grading in words, the full prompt folded, and every task-lobe and reply token folded word by word with its three closest library tokens, raw beside pc64, code tokens open; run details and counts at the end. When the whole recreation is over about 1 MB it is split per prompt into `RECREATION_rows_*.md` files beside it, with `RECREATION.md` as the summary and index) and prints only a terminal summary and the file path. `RECREATION.md` is generated by the run — do not edit it; editorial explanation stays in this README. For the fast existing picked checks only, run `python3 run.py --checks-only`: the CHECK rows print to the terminal and `RECREATION.md` is not written. Either way it checks itself against the committed records in [`../shared/records-llama-int8-2026-12-29/`](../shared/records-llama-int8-2026-12-29/) under the three-way verdict: exact match, near-tie match, or differs (exit non-zero). Exact evidence is mapped in [`RECORDS.md`](RECORDS.md) in this folder. Computer, disk, and time needed: [shared runner engine](../shared/runner-engine/README.md). Shared machinery: [`../shared/`](../shared/).

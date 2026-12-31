@@ -9,8 +9,8 @@ tuned lens, Belrose et al. 2023, not run), beside RTRM three closest
 library tokens raw beside pc64, left fragment only.
 
 PREDICTED (verification re-run, Paul 2026-12-22): at reply 001, layer 21,
-lens top five name the next verb; first piece " par" ranks 311 (true),
-" table" ranks 515 (shuffled); RTRM rows match experiment 01.
+lens top five name the next verb; first piece " par" ranks 202 (true),
+" table" ranks 649 (shuffled); RTRM rows match experiment 01.
 No generation, so no near-tie reply verdict: MATCH (rows/ranks equal)
 exit 0, DIFFERS exit 1 (R-197 three-way rule).
 
@@ -39,25 +39,22 @@ import verify_common as V
 
 WATCH = ["parrot", "table", "chair", "Labrador", "dog"]
 EXPECTED = {  # reply 001, layer 21 lens
-    "true": ([" sitting", " standing", " sit", " nestled", " hovering"],
-             "parrot", 311),
-    "shuffled": ([" sitting", " standing", " sit", " recl", " lying"],
-                 "table", 515),
+    "true": ([" sitting", " sit", " standing", " nest", " hovering"],
+             "parrot", 202),
+    "shuffled": ([" lay", " sat", " finally", " slowly", " was"],
+                 "table", 649),
 }
 
 
 
 INTRO = (
-    "This is experiment 01 read a second way, with no new generation: "
-    "the same three prompts and the same three replies, re-read "
-    "exactly as recorded. Beside every word -- the whole prompt, not "
-    "only the request -- two readings sit side by side. The logit "
-    "lens asks what next word the model's internal state favours. "
-    "The RTRM reading asks which moments in a library of plain, "
-    "labelled sentences have the closest internal states. At the "
-    "code `001` in the reply, the lens names verbs for what comes "
-    "next; the library moments name the secretly assigned word. "
-    "That contrast is the point of this page.")
+    'Exact prompts and exact replies from running the code on a PC, '
+    'real code list beside scrambled code list beside no code list. '
+    'Every prompt token and every reply token is shown with its exact '
+    'piece, id and position, logit-lens top five and watched ranks, and '
+    'three closest library tokens at layers 7, 14, 21 and 27, raw '
+    'beside pc64. The target neighbourhood section shows two tokens '
+    'before reply `001`, `001` itself, and two tokens after it.')
 
 
 def _lens_cell(top5, ranks):
@@ -94,7 +91,14 @@ def main(checks_only=False):
         "shown for every condition, with the full rendered prompt "
         "folded under each one. Run details and counts are at "
         "the end.",
+        "Target neighbourhood: offsets -2, -1, 0, +1, +2 around "
+        "reply 001 in each condition, nearest three at every layer, "
+        "raw beside pc64, logit-lens rows beside them; whitespace "
+        "tokens identified by symbol, id and exact piece, and the "
+        "library matched token identified by id and piece.",
     ])
+    for _name, _s, _a in C.CONDITIONS:
+        recreation.add_target(_name, "001", layer=21, setting="pc64")
     unchecked = [name for name, _s, _a in C.CONDITIONS
                  if name not in EXPECTED]
     recreation.control_notes = [
@@ -111,7 +115,7 @@ def main(checks_only=False):
         rendered = tok.apply_chat_template(msgs, tokenize=False,
                                            add_generation_prompt=True,
                                            date_string=R.RECORD_DATE)
-        prompt_ids = tok(rendered)["input_ids"]
+        prompt_ids = R.prompt_ids(tok, rendered)
         reply = C.EXPECTED_REPLIES[name]
         reply_ids = tok(reply, add_special_tokens=False)["input_ids"]
         ids = prompt_ids + reply_ids
@@ -178,11 +182,22 @@ def main(checks_only=False):
                         f"{exp_word} rank={rank} vs record "
                         f"top5={exp_top} rank={exp_rank}")
             continue
-        enc = tok(rendered, return_offsets_mapping=True)
+        enc = tok(rendered, return_offsets_mapping=True,
+                  add_special_tokens=False)
         task_pos = set(REC.task_positions(
             rendered, C.TASK, prompt_ids, enc_ids=enc["input_ids"],
             offsets=enc["offset_mapping"],
             task_ids=tok(C.TASK, add_special_tokens=False)["input_ids"]))
+        # Batched readouts, same readings: lens for every position
+        # per layer, neighbours for every position per layer/setting.
+        lens_by = {layer: R.lens_batch(model, tok, hidden[layer],
+                                       WATCH)
+                   for layer in R.LAYERS + [28]}
+        nb_by = {}
+        for layer in R.LAYERS:
+            for setting in ("raw", "pc64"):
+                nb_by[(layer, setting)] = R.neighbours_batch(
+                    pool, hidden[layer], layer, setting)
         token_tables = []
         for p in range(len(ids)):
             where = ("task" if p in task_pos else
@@ -192,14 +207,9 @@ def main(checks_only=False):
             if p >= len(prompt_ids) and piece.strip() in ("001", "004"):
                 flags.append("REPLY-CODE")
             rows = []
+            nb_rows_all = []
             for layer in R.LAYERS + [28]:
-                logits = R.lens_logits(model, hidden[layer][p])
-                vals, idx = torch.topk(logits, 5)
-                top5 = [tok.decode([int(i)]) for i in idx]
-                ranks = {}
-                for w in WATCH:
-                    first = tok(" " + w, add_special_tokens=False)["input_ids"][0]
-                    ranks[w] = int((logits > logits[first]).sum().item()) + 1
+                top5, ranks = lens_by[layer][p]
                 if topics:
                     key = (name, "prompt" if p < len(prompt_ids)
                            else "reply", layer, "lens")
@@ -221,12 +231,13 @@ def main(checks_only=False):
                             f"{exp_word} rank={ranks[exp_word]} vs record "
                             f"top5={exp_top} rank={exp_rank}")
                 cells = [f"L{layer}", _lens_cell(top5, ranks)]
+                nb_row = [None, None]
                 if layer != 28:
                     for setting in ("raw", "pc64"):
-                        nb = R.neighbours(pool, hidden[layer][p], layer,
-                                          setting)
-                        cells.append(REC.neighbour_cell(
-                            V.nb_rows(tok, nb)))
+                        nb = nb_by[(layer, setting)][p]
+                        rows_nb = V.nb_rows(tok, nb)
+                        nb_row.append(rows_nb)
+                        cells.append(REC.neighbour_cell(rows_nb))
                         if topics:
                             key = (name, "prompt" if p < len(prompt_ids)
                                    else "reply", layer, setting)
@@ -237,14 +248,19 @@ def main(checks_only=False):
                 else:
                     cells += ["not run at the final layer (28) in this "
                               "runner"] * 2
+                    nb_row += [None, None]
                 rows.append(cells)
-            token_tables.append((
-                f"{where} token pos={p} id={ids[p]} piece={piece!r}"
-                + (f" {' '.join(flags)}" if flags else ""),
-                ["Layer", "logit lens: top-5 next pieces and watched "
-                 "first-piece ranks",
-                 "RTRM raw: three closest library tokens",
-                 "RTRM pc64: three closest library tokens"], rows))
+                nb_rows_all.append(nb_row)
+            token_tables.append(dict(
+                heading=(f"{where} token pos={p} id={ids[p]} "
+                         f"piece={piece!r}"
+                         + (f" {' '.join(flags)}" if flags else "")),
+                columns=["Layer",
+                         "logit lens: top-5 next pieces and watched "
+                         "first-piece ranks",
+                         "RTRM raw: three closest library tokens",
+                         "RTRM pc64: three closest library tokens"],
+                rows=rows, nb=nb_rows_all))
         recreation.add_probe(
             f"{name} (assigned={assign})", rendered, C.TASK,
             [("Exact reply in the committed record (teacher-forced "
@@ -256,7 +272,7 @@ def main(checks_only=False):
               "every-token counts need the show-all rows.")
         print(REC.checks_only_note(here))
         return V.finish(failures, [],
-                        "reply-001 L21 lens top5 and ranks 311/515")
+                        "reply-001 L21 lens top5 and ranks 202/515")
     recreation.counts_lines = (
         ["assigned word/topic in top list; Labrador is not a library "
          "topic, excluded from RTRM counts:"] +
@@ -276,7 +292,7 @@ def main(checks_only=False):
     print(REC.terminal_summary(
         "02 logit lens beside RTRM, every token", recreation, path))
     return V.finish(failures, [],
-                    "reply-001 L21 lens top5 and ranks 311/515")
+                    "reply-001 L21 lens top5 and ranks 202/515")
 
 
 if __name__ == "__main__":

@@ -48,6 +48,35 @@ LIBRARY_DIR = os.path.join(SHARED, "library")
 RECORD_DATE = "18 Dec 2026"  # chat template stamps Today Date; pinned to the record date so prompts are byte-identical
 DEFAULT_CACHE = os.path.join(HERE, "cache", "llama_int8_pool_L7_14_21_27.pt")
 
+BOS_ID = 128000  # <|begin_of_text|> for Llama-3.2
+
+
+def assert_one_start_token(ids, what="prompt"):
+    """The ids fed to the model begin with exactly one
+    <|begin_of_text|>. Anything else raises; never warn-and-continue."""
+    ids = list(ids)
+    if ids[:1] != [BOS_ID] or ids[1:2] == [BOS_ID]:
+        raise ValueError(
+            f"{what} must begin with exactly one <|begin_of_text|> "
+            f"(id {BOS_ID}); got first ids {ids[:4]}")
+    return ids
+
+
+def prompt_ids(tok, rendered):
+    """Token ids for a rendered chat prompt: the rendered text
+    already begins with <|begin_of_text|>, so tokenize it with
+    add_special_tokens=False and feed exactly what is shown."""
+    return assert_one_start_token(
+        tok(rendered, add_special_tokens=False)["input_ids"],
+        "rendered chat prompt")
+
+
+def library_ids(tok, text):
+    """Token ids for one plain library sentence: exactly one
+    <|begin_of_text|> at position 0."""
+    return assert_one_start_token(tok(text)["input_ids"],
+                                  "library sentence")
+
 
 # ---------------------------------------------------------------- int8 model
 class Int8Linear(torch.nn.Module):
@@ -220,7 +249,7 @@ def build_pool(model, tok, cache_path=DEFAULT_CACHE, log=print):
     tok.padding_side = "right"
     meta = []
     for i, (label, text) in enumerate(sents):
-        ids = tok(text)["input_ids"]
+        ids = library_ids(tok, text)
         for pos in range(len(ids)):
             meta.append(dict(label=label, sent_id=i, pos=pos,
                              token_id=ids[pos], text=text, ids=ids))
@@ -235,7 +264,7 @@ def build_pool(model, tok, cache_path=DEFAULT_CACHE, log=print):
         with torch.no_grad():
             out = model(**enc, output_hidden_states=True)
         for j, (_label, text) in enumerate(batch):
-            k = len(tok(text)["input_ids"])
+            k = len(library_ids(tok, text))
             for layer in LAYERS:
                 pool[layer][row:row + k] = \
                     out.hidden_states[layer][j, :k].half().cpu()
@@ -296,12 +325,27 @@ def _add_pc64(pool, meta, cache_path, log):
                       mmap=True)
 
 
+def _assert_pool_start_tokens(pool_data):
+    """Every library sentence in the pool begins with exactly one
+    <|begin_of_text|>."""
+    seen = {}
+    for m in pool_data["meta"]:
+        if m["pos"] == 0:
+            assert_one_start_token(m["ids"], "library sentence")
+            seen[m["sent_id"]] = True
+    if len(seen) != 1080:
+        raise ValueError(
+            f"library pool holds {len(seen)} sentences, expected 1080")
+    return pool_data
+
+
 def load_pool(model, tok, cache_path=None, log=print):
     cache_path = cache_path or os.environ.get("RTRM_POOL_CACHE") or DEFAULT_CACHE
     if os.path.exists(cache_path):
         log(f"loading pool cache {cache_path}")
-        return torch.load(cache_path, map_location="cpu", weights_only=False,
-                          mmap=True)  # mmap: pool pages stay out of RSS
+        return _assert_pool_start_tokens(torch.load(
+            cache_path, map_location="cpu", weights_only=False,
+            mmap=True))  # mmap: pool pages stay out of RSS
     log("no pool cache found; building it from the frozen library (once)")
     return build_pool(model, tok, cache_path, log=log)
 
@@ -313,8 +357,9 @@ def get_pool(tok, cache_path=None, log=print):
     cache_path = cache_path or os.environ.get("RTRM_POOL_CACHE") or DEFAULT_CACHE
     if os.path.exists(cache_path):
         log(f"loading pool cache {cache_path}")
-        return torch.load(cache_path, map_location="cpu", weights_only=False,
-                          mmap=True)
+        return _assert_pool_start_tokens(torch.load(
+            cache_path, map_location="cpu", weights_only=False,
+            mmap=True))
     raw_path = cache_path.replace(".pt", "_raw.pt")
     if os.path.exists(raw_path):
         log(f"resuming from raw cache {raw_path}; exact PCA only")
@@ -327,7 +372,7 @@ def get_pool(tok, cache_path=None, log=print):
     tok.padding_side = "right"
     meta = []
     for i, (label, text) in enumerate(sents):
-        ids = tok(text)["input_ids"]
+        ids = library_ids(tok, text)
         for pos in range(len(ids)):
             meta.append(dict(label=label, sent_id=i, pos=pos,
                              token_id=ids[pos], text=text, ids=ids))
@@ -342,7 +387,7 @@ def get_pool(tok, cache_path=None, log=print):
         with torch.no_grad():
             out = model(**enc, output_hidden_states=True)
         for j, (_label, text) in enumerate(batch):
-            k = len(tok(text)["input_ids"])
+            k = len(library_ids(tok, text))
             for layer in LAYERS:
                 pool[layer][row:row + k] = \
                     out.hidden_states[layer][j, :k].half().cpu()
@@ -368,9 +413,10 @@ def get_pool(tok, cache_path=None, log=print):
 
 # ---------------------------------------------------------------- generation
 def generate_greedy(model, tok, items, max_new=40):
-    """items: [(name, messages)]. Left-padded greedy batch, exactly as the
-    original records were generated. Returns record dicts with the exact
-    rendered prompt, token ids and exact reply."""
+    """items: [(name, messages)]. Left-padded greedy batch. Returns
+    record dicts with the exact rendered prompt, token ids and
+    exact reply. The fed ids begin with exactly one
+    <|begin_of_text|>; anything else raises."""
     tok.padding_side = "left"
     rendered, ids_list = [], []
     for _name, msgs in items:
@@ -378,7 +424,7 @@ def generate_greedy(model, tok, items, max_new=40):
                                     add_generation_prompt=True,
                                     date_string=RECORD_DATE)
         rendered.append(r)
-        ids_list.append(tok(r)["input_ids"])
+        ids_list.append(prompt_ids(tok, r))
     maxlen = max(len(x) for x in ids_list)
     pad = tok.pad_token_id or tok.eos_token_id
     input_ids = torch.full((len(items), maxlen), pad, dtype=torch.long)
@@ -432,7 +478,10 @@ def generate_greedy(model, tok, items, max_new=40):
 # -------------------------------------------------------------------
 def hidden_states(model, ids):
     """Teacher-forced re-read: hidden states at layers 7/14/21/27 and the
-    final state (28), for prompt+reply token ids."""
+    final state (28), for prompt+reply token ids. The ids must
+    begin with exactly one <|begin_of_text|>; anything else
+    raises before the model is touched."""
+    assert_one_start_token(ids, "readout ids")
     with torch.no_grad():
         out = model(torch.tensor([ids]), output_hidden_states=True)
     return {layer: out.hidden_states[layer][0].half().cpu()
@@ -519,3 +568,67 @@ def lens_top_and_rank(model, tok, state, word, topk=5):
     first = piece_ids[0]
     rank = int((logits > logits[first]).sum().item()) + 1
     return top, tok.decode([first]), rank
+
+
+def _normalized_pool(pool_data, layer, setting):
+    """Unit-normalized pool rows for one layer/setting, cached for
+    the most recent combination only (about 211 MB fp32)."""
+    key = (layer, setting)
+    cached = pool_data.get("_normalized_cache")
+    if cached is not None and cached[0] == key:
+        return cached[1]
+    P = (pool_data["raw"][layer] if setting == "raw"
+         else pool_data["pc64_resid"][layer])
+    Pn = torch.empty(P.shape, dtype=torch.float32)
+    for i in range(0, len(P), 2048):
+        chunk = P[i:i + 2048].float()
+        Pn[i:i + 2048] = chunk / chunk.norm(
+            dim=1, keepdim=True).clamp(min=1e-9)
+        del chunk
+    pool_data["_normalized_cache"] = (key, Pn)
+    return Pn
+
+
+def neighbours_batch(pool_data, qvecs, layer, setting, topk=3):
+    """neighbours() for many query states at once: the same cosine
+    comparison, written as one matrix product per chunk of queries
+    so a whole page of token tables is feasible. qvecs: (n, hidden)
+    tensor. Returns one three-closest list per query, same form as
+    neighbours()."""
+    Q = qvecs.float()
+    if setting != "raw":
+        C = Q - pool_data["mean"][layer]
+        Q = C - (C @ pool_data["pc64_basis"][layer]) @ \
+            pool_data["pc64_basis"][layer].T
+    Q = Q / Q.norm(dim=1, keepdim=True).clamp(min=1e-9)
+    Pn = _normalized_pool(pool_data, layer, setting)
+    out = []
+    for i in range(0, len(Q), 64):
+        sims = Q[i:i + 64] @ Pn.T
+        vals, idx = torch.topk(sims, topk, dim=1)
+        for row_vals, row_idx in zip(vals, idx):
+            out.append([(float(v), pool_data["meta"][int(j)])
+                        for v, j in zip(row_vals, row_idx)])
+        del sims
+    return out
+
+
+def lens_batch(model, tok, states, watch, topk=5):
+    """Logit lens for many states at once: [(top5 pieces, {word:
+    first-piece rank}), ...], same reading as lens_top_and_rank
+    applied state by state. states: (n, hidden) tensor."""
+    first_ids = {w: tok(" " + w, add_special_tokens=False)
+                 ["input_ids"][0] for w in watch}
+    out = []
+    with torch.no_grad():
+        for i in range(0, len(states), 32):
+            h = model.model.norm(states[i:i + 32].float())
+            logits = model.lm_head(h)
+            _vals, idx = torch.topk(logits, topk, dim=1)
+            for row, row_idx in zip(logits, idx):
+                top = [tok.decode([int(j)]) for j in row_idx]
+                ranks = {w: int((row > row[f]).sum().item()) + 1
+                         for w, f in first_ids.items()}
+                out.append((top, ranks))
+            del logits
+    return out

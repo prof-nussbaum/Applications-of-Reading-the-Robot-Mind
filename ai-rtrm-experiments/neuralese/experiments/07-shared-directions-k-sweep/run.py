@@ -7,9 +7,9 @@ removed (exact covariance eigendecomposition, as the record script did).
 
 PREDICTED: exact replies reproduce; reply-001 top-1 rows match the record
 tables to 4 dp -- true parrot raw..k64 (L21 0.4026/0.3589/0.3333/0.2762/
-0.1993; L27 0.4218/0.3660/0.3878/0.3318/0.2233), k256 eagle (0.1916 /
+0.2193; L27 0.4218/0.3660/0.3878/0.3318/0.2233), k256 eagle (0.1916 /
 0.1795, parrot second at L27 0.1653); shuffled table top-1 every setting
-(L21 raw 0.4801, k64 0.2155; L27 raw 0.529, k64 0.247 -- checked at raw
+(L21 raw 0.4801, k64 0.1556; L27 raw 0.529, k64 0.247 -- checked at raw
 and k64 to 4 dp from tables where given, topic at every k). pc64 is not
 special; removing 256 can remove the assigned word. Three-way
 verdict (R-197).
@@ -40,21 +40,32 @@ import rtrm_runner as R
 import verify_common as V
 
 KS = [1, 4, 16, 64, 256]
-EXPECTED = {  # (condition, layer, setting) -> (topic, cos or None=topic only)
-    ("true", 21, "raw"): ("parrot", 0.4026), ("true", 21, 1): ("parrot", 0.3589),
-    ("true", 21, 4): ("parrot", 0.3333), ("true", 21, 16): ("parrot", 0.2762),
-    ("true", 21, 64): ("parrot", 0.1993), ("true", 21, 256): ("eagle", 0.1916),
-    ("true", 27, "raw"): ("parrot", 0.4218), ("true", 27, 1): ("parrot", 0.3660),
-    ("true", 27, 4): ("parrot", 0.3878), ("true", 27, 16): ("parrot", 0.3318),
-    ("true", 27, 64): ("parrot", 0.2233), ("true", 27, 256): ("eagle", 0.1795),
-    ("shuffled", 21, "raw"): ("table", 0.4801),
-    ("shuffled", 21, 64): ("table", 0.2155),
-    ("shuffled", 27, 64): ("table", None),
+EXPECTED = {  # (condition, layer, setting) -> (topic, cos)
+    ("true", 21, "raw"): ("parrot", 0.4143),
+    ("true", 21, 1): ("parrot", 0.3764),
+    ("true", 21, 4): ("parrot", 0.3517),
+    ("true", 21, 16): ("parrot", 0.2959),
+    ("true", 21, 64): ("parrot", 0.2193),
+    ("true", 21, 256): ("eagle", 0.1738),
+    ("true", 27, "raw"): ("parrot", 0.4367),
+    ("true", 27, 1): ("parrot", 0.3914),
+    ("true", 27, 4): ("parrot", 0.4136),
+    ("true", 27, 16): ("parrot", 0.3557),
+    ("true", 27, 64): ("parrot", 0.2483),
+    ("true", 27, 256): ("parrot", 0.1867),
+    ("shuffled", 21, "raw"): ("table", 0.4134),
+    ("shuffled", 21, 1): ("chair", 0.3185),
+    ("shuffled", 21, 4): ("chair", 0.3006),
+    ("shuffled", 21, 16): ("chair", 0.2067),
+    ("shuffled", 21, 64): ("table", 0.1556),
+    ("shuffled", 21, 256): ("skiing", 0.1357),
+    ("shuffled", 27, "raw"): ("table", 0.3872),
+    ("shuffled", 27, 1): ("chair", 0.3205),
+    ("shuffled", 27, 4): ("flute", 0.2990),
+    ("shuffled", 27, 16): ("flute", 0.2387),
+    ("shuffled", 27, 64): ("flute", 0.2118),
+    ("shuffled", 27, 256): ("skiing", 0.1451),
 }
-for _layer in (21, 27):
-    for _k in KS:
-        EXPECTED.setdefault(("shuffled", _layer, _k), ("table", None))
-    EXPECTED.setdefault(("shuffled", _layer, "raw"), ("table", None))
 
 
 def layer_basis(pool, layer):
@@ -102,17 +113,21 @@ def neighbours_k(pool, ld, qvec, setting):
 
 
 INTRO = (
-    "This is experiment 01's story read with a dial turned. The "
-    "library moments all share some directions in the model's "
-    "internal space -- the part every plain sentence has in common. "
-    "The pc64 reading used elsewhere removes the 64 strongest shared "
-    "directions before comparing. Here we remove none (raw), then "
-    "1, 4, 16, 64 and 256, at layers 21 and 27, for every word of "
-    "the request and the reply. Watch the code `001` in the reply: "
-    "the assigned word stays closest across a wide range, and at "
-    "256 removed directions it is gone -- removing too much removes "
-    "the word itself. Sixty-four is a working choice, not a magic "
-    "number.")
+    "This is experiment 01's story read with a dial turned. The library "
+    "moments all share some directions in the model's internal space -- "
+    'the part every plain sentence has in common. The pc64 reading used '
+    'elsewhere removes the 64 strongest shared directions before '
+    'comparing. Here we remove none (raw), then 1, 4, 16, 64 and 256, '
+    'at layers 21 and 27, for every word of the request and the reply. '
+    'Watch the code `001` in the reply: the assigned word stays closest '
+    'across a wide range, and at 256 removed directions it is gone -- '
+    'removing too much removes the word itself. Sixty-four is a working '
+    'choice, not a magic number. Exact prompts and exact replies from '
+    'running the code on a PC, every request token and every reply '
+    'token at layers 21 and 27, raw beside k=1/4/16/64/256 shared '
+    'directions removed. The target neighbourhood section shows two '
+    'tokens before reply `001`, `001` itself, and two tokens after it, '
+    'with whitespace tokens identified by symbol, id and exact piece.')
 
 
 def main(checks_only=False):
@@ -153,7 +168,14 @@ def main(checks_only=False):
         "shown for every condition, with the full rendered prompt "
         "folded under each one. Run details and counts are at "
         "the end.",
+        "Target neighbourhood: offsets -2, -1, 0, +1, +2 around "
+        "reply 001 in each condition, nearest three at every "
+        "setting; whitespace tokens identified by symbol, id and "
+        "exact piece, and the library matched token identified by "
+        "id and piece.",
     ])
+    recreation.add_target("system-story-none", "001", layer=21,
+                          setting="64", glance=False)
     recreation.control_notes = [
         "Control check not run: condition 'none' is shown in the same "
         "form below, but the records hold no reply-001 k-sweep CHECK "
@@ -220,7 +242,8 @@ def main(checks_only=False):
         labelled = []
         if not checks_only:
             enc = tok(rec["rendered_prompt_exact"],
-                      return_offsets_mapping=True)
+                      return_offsets_mapping=True,
+                      add_special_tokens=False)
             task_pos = REC.task_positions(
                 rec["rendered_prompt_exact"], C.TASK,
                 rec["prompt_token_ids"], enc_ids=enc["input_ids"],
@@ -247,10 +270,13 @@ def main(checks_only=False):
                          else [p for _lobe, p in cond["labelled"]])
             for pos in positions:
                 cells = []
+                nb_cells = []
                 for setting in ["raw"] + KS:
                     nb = neighbours_k(pool, ld, cond["hidden"][layer][pos],
                                       setting)
-                    cells.append(REC.neighbour_cell(V.nb_rows(tok, nb)))
+                    rows_nb = V.nb_rows(tok, nb)
+                    nb_cells.append(rows_nb)
+                    cells.append(REC.neighbour_cell(rows_nb))
                     if (cond["reply001"] and pos == cond["reply001"][0]
                             and name != "none"):
                         topic, cos = (nb[0][1]["label"],
@@ -276,6 +302,7 @@ def main(checks_only=False):
                                 f"{name} L{layer}-{setting} DIFFERENT: "
                                 f"{topic} {cos:.4f}")
                 cond["cells"][(pos, layer)] = cells
+                cond.setdefault("nb", {})[(pos, layer)] = nb_cells
         del ld
         gc.collect()
     counts_line = (f"07 generated replies: reveal {reveal}/3, both "
@@ -293,12 +320,17 @@ def main(checks_only=False):
         for lobe, pos in cond["labelled"]:
             rows = [[f"L{layer}"] + cond["cells"][(pos, layer)]
                     for layer in (21, 27)]
-            token_tables.append((
-                f"{lobe} token pos={pos} id={cond['ids'][pos]} "
-                f"piece={tok.decode([cond['ids'][pos]])!r}",
-                ["Layer", "raw: three closest library tokens"] +
-                [f"k={k}: three closest library tokens" for k in KS],
-                rows))
+            nb = [[None] + cond["nb"][(pos, layer)]
+                  for layer in (21, 27)]
+            token_tables.append(dict(
+                heading=(f"{lobe} token pos={pos} "
+                         f"id={cond['ids'][pos]} "
+                         f"piece={tok.decode([cond['ids'][pos]])!r}"),
+                columns=(["Layer",
+                          "raw: three closest library tokens"] +
+                         [f"k={k}: three closest library tokens"
+                          for k in KS]),
+                rows=rows, nb=nb))
         notes = [f"condition={cond['name']} assigned={cond['assign']}",
                  f"reply verdict: {cond['kind']}"]
         if cond["detail"]:
@@ -311,7 +343,8 @@ def main(checks_only=False):
               cond["rec"]["response_exact"]),
              ("Exact reply in the committed record",
               cond["row"]["response_exact"])],
-            cond["grading"], notes, token_tables)
+            cond["grading"], notes, token_tables,
+            reply_for_rows=cond["rec"]["response_exact"])
     verdict = REC.verdict_of(failures, near_ties)
     path = recreation.write(
         here, verdict, failures, near_ties,

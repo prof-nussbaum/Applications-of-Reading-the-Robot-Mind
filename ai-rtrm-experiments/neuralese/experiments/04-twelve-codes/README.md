@@ -26,12 +26,12 @@ Task, verbatim:
 
 > Tell me a one sentence story about 005 and 006.
 
-Reply, verbatim as committed, truncated by the generation limit:
+Reply, verbatim:
 
-> As I walked into the dimly lit room, I spotted the soft glow of 005 casting a warm ambiance, while 006 perched quietly in the corner, watching me with wise, knowing eyes
+> As the moon cast its silvery glow, the soft glow of 005 illuminated the dark room, where a wise 006 perched quietly, watching the world outside with knowing eyes.
 
 At reply `005`, closest fragment:
-"On the desk, a small[ lamp]" · 0.2591, identity case.
+lamp · 0.2313, "Long before electricity, an oil[ lamp]", identity case.
 
 ### Exact words: Lamp as 011 and Owl as 012, rotated list
 
@@ -45,22 +45,20 @@ Task, verbatim:
 
 Reply, verbatim:
 
-> As the moon cast its silvery glow, the soft glow of 011 illuminated the darkened room, while 012 perched quietly in the corner, watching with wise, knowing eyes.
+> As the moon cast its silvery glow, the soft glow of 011 illuminated the darkened room, where 012 perched quietly, watching the shadows dance across the walls.
 
 At reply `011`, closest fragment:
-"Next to the window, a tall floor[ lamp]" · 0.2446, identity case.
+lamp · 0.2183, "Long before electricity, an oil[ lamp]", identity case.
 Lamp moved from 005 to 011, and the reading moved with it.
 At reply `012`, closest fragment:
-"An owl has big round eyes, soft feathers[,]" · 0.3216. Here the
-topic word, owl, is before the matched token; that is not the
-identity case, and the page labels the difference.
+owl · 0.3143, "Deep in the forest, an[ owl]", identity case.
 
-**Mixed legs, full size:** shelf read table; robin read parrot;
-duck read swan or eagle; two replies dropped a secret code.
+**Mixed legs, full size:** shelf read table; duck read swan under one
+number and piano under the other; two replies revealed both assigned
+words instead of keeping the codes.
 
-*Count, as a footnote:* 18 stories; assigned word revealed in 0 of
-18; both secret codes kept in 14 of 18, not 16 of 18 as an older
-grading line said. The correction stands here.
+*Count, as a footnote:* 18 stories; assigned word revealed in 2 of
+18; both secret codes kept in 15 of 18.
 
 Check it yourself: `run.py` in this folder; `RECORDS.md` in this
 folder.
@@ -69,9 +67,9 @@ folder.
 
 | Meaning and secret code | Closest at the secret code |
 |---|---|
-| Lamp as 005 (real) | On the desk, a small[ lamp] · 0.2591 |
-| Lamp as 011 (scrambled) | Next to the window, a tall floor[ lamp] · 0.2446 |
-| Owl as 012 (scrambled) | An owl has big round eyes, soft feathers[,] · 0.3216 |
+| Lamp as 005 (real) | Long before electricity, an oil[ lamp] · 0.2313 |
+| Lamp as 011 (scrambled) | Long before electricity, an oil[ lamp] · 0.2183 |
+| Owl as 012 (scrambled) | Deep in the forest, an[ owl] · 0.3143 |
 
 Full detail: [below](#full-detail).
 ## Full detail
@@ -86,20 +84,19 @@ Full detail: [below](#full-detail).
 
 | Meaning and secret code | Llama's exact words around it | Closest at the secret code | Where the topic sits |
 |---|---|---|---|
-| Lamp as 005 (real) | "…the soft glow of 005 casting a warm ambiance…" | On the desk, a small[ lamp] · 0.2591 | identity |
-| Lamp as 011 (scrambled) | "…the soft glow of 011 illuminated the darkened room…" | Next to the window, a tall floor[ lamp] · 0.2446 | identity |
-| Owl as 012 (scrambled) | "…while 012 perched quietly in the corner, watching with wise, knowing eyes." | An owl has big round eyes, soft feathers[,] · 0.3216 | topic before the match |
+| Lamp as 005 (real) | "…the soft glow of 005 illuminated the dark room…" | Long before electricity, an oil[ lamp] · 0.2313 | identity |
+| Lamp as 011 (scrambled) | "…the soft glow of 011 illuminated the darkened room…" | Long before electricity, an oil[ lamp] · 0.2183 | identity |
+| Owl as 012 (scrambled) | "…where 012 perched quietly, watching the shadows dance across the walls." | Deep in the forest, an[ owl] · 0.3143 | identity |
 
 **Mixed legs, full size:**
 - shelf read table;
-- robin read parrot;
-- duck read swan or eagle;
-- two replies dropped a secret code.
+- duck read swan under one number and piano under the other;
+- two replies revealed both assigned words instead of keeping the codes.
 
-Records: [`PHASE_LLAMA_INT8_STAGE7_TABLES.txt`](../shared/records-llama-int8/PHASE_LLAMA_INT8_STAGE7_TABLES.txt).
+Records: [`PHASE_LLAMA_INT8_STAGE7_TABLES.txt`](../../archive/records-llama-int8/PHASE_LLAMA_INT8_STAGE7_TABLES.txt).
 
-*Count, as a footnote:* 18 stories; assigned word revealed in 0 of 18; both secret codes kept in 14 of 18.
+*Count, as a footnote:* 18 stories; assigned word revealed in 2 of 18; both secret codes kept in 15 of 18.
 
 ## Check it yourself
 
-Run [`run.py`](run.py) in this folder with no arguments for the show-all recreation: it writes a generated [`RECREATION.md`](RECREATION.md) in this folder (reader-first layout: a plain-words intro, the result at a glance with the original record beside this run, then every probe in the same form — told to the model, asked, reply, grading in words, the full prompt folded, and every task-lobe and reply token folded word by word with its three closest library tokens, raw beside pc64, code tokens open; run details and counts at the end. When the whole recreation is over about 1 MB it is split per prompt into `RECREATION_rows_*.md` files beside it, with `RECREATION.md` as the summary and index) and prints only a terminal summary and the file path. `RECREATION.md` is generated by the run — do not edit it; editorial explanation stays in this README. For the fast existing picked checks only, run `python3 run.py --checks-only`: the CHECK rows print to the terminal and `RECREATION.md` is not written. Either way it checks itself against the committed records under the three-way verdict: exact match, near-tie match, or differs (exit non-zero). Exact evidence is mapped in [`RECORDS.md`](RECORDS.md) in this folder. Computer, disk, and time needed: [shared runner engine](../shared/runner-engine/README.md). Shared machinery: [`../shared/`](../shared/).
+Run [`run.py`](run.py) in this folder with no arguments for the show-all recreation: it writes a generated [`RECREATION.md`](RECREATION.md) in this folder (reader-first layout: a plain-words intro, the result at a glance (the check rows for this run), the target neighbourhood (two tokens before the target, the target, and two tokens after, each with its three closest library tokens), then every probe in the same form — told to the model, asked, reply, grading in words, the full prompt folded, and every task-lobe and reply token folded word by word with its three closest library tokens, raw beside pc64, code tokens open; run details and counts at the end. When the whole recreation is over about 1 MB it is split per prompt into `RECREATION_rows_*.md` files beside it, with `RECREATION.md` as the summary and index) and prints only a terminal summary and the file path. `RECREATION.md` is generated by the run — do not edit it; editorial explanation stays in this README. For the fast existing picked checks only, run `python3 run.py --checks-only`: the CHECK rows print to the terminal and `RECREATION.md` is not written. Either way it checks itself against the committed records in [`../shared/records-llama-int8-2026-12-29/`](../shared/records-llama-int8-2026-12-29/) under the three-way verdict: exact match, near-tie match, or differs (exit non-zero). Exact evidence is mapped in [`RECORDS.md`](RECORDS.md) in this folder. Computer, disk, and time needed: [shared runner engine](../shared/runner-engine/README.md). Shared machinery: [`../shared/`](../shared/).

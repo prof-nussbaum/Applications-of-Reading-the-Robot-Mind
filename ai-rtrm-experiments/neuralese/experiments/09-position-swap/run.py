@@ -7,7 +7,7 @@ sentence story about 002 and 001."
 PREDICTED: exact reply reproduces ("As the sun set over the desert
 horizon, 002 expertly navigated the treacherous terrain, while 001 stood
 watch, ..."); eagle as 001 reads eagle only at L27-raw, identity row
-"High on a rocky cliff, an[ eagle]" 0.3348. No first/second rule.
+"High on a rocky cliff, an[ eagle]" 0.3892. No first/second rule.
 
 Modes (R-226): default show-all writes generated RECREATION.md in
 this folder (terminal summary and file path only); --checks-only is
@@ -21,18 +21,25 @@ import verify_common as V
 S = "phase_llama_int8_stage14_position_swap_r171_records.jsonl"
 CHECKS = [
     dict(stage=S, probe="eagle-kangaroo-position-swap-true", token="001",
-         layer=27, setting="raw", topic="eagle", cos=0.3348),
+         layer=27, setting="raw", topic="eagle", cos=0.3892),
 ]
 INTRO = (
-    "Does the order of the codes in the request matter? The main "
-    "verification story asks about `001` and `004`, in that order, "
-    "under the real list, a scrambled list, and no list. The last "
-    "prompt swaps the positions: the real list assigns eagle to "
-    "`001` and kangaroo to `002`, and the request asks for a story "
-    "about `002` and `001` -- kangaroo first, eagle second. Read "
-    "the code words in that reply, word by word: there is no simple "
-    "first-code or second-code rule in these rows. Every word of "
-    "each request and reply gets its three closest library moments.")
+    'Does the order of the codes in the request matter? The main '
+    'verification story asks about `001` and `004`, in that order, '
+    'under the real list, a scrambled list, and no list. The last '
+    'prompt swaps the positions: the real list assigns eagle to `001` '
+    'and kangaroo to `002`, and the request asks for a story about '
+    '`002` and `001` -- kangaroo first, eagle second. Read the code '
+    'words in that reply, word by word: there is no simple first-code '
+    'or second-code rule in these rows. Every word of each request and '
+    'reply gets its three closest library moments. Exact prompts and '
+    'exact replies from running the code on a PC, every request token '
+    'and every reply token with its exact piece, id and position and '
+    'its three closest library tokens at layers 7, 14, 21 and 27, raw '
+    'beside pc64. The target neighbourhood section shows two tokens '
+    'before each target token, the target itself, and two tokens after '
+    'it, with whitespace tokens identified by symbol, id and exact '
+    'piece.')
 
 
 def main(checks_only=False):

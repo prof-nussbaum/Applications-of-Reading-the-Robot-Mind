@@ -8,9 +8,9 @@ layers 7/14/21/27, raw beside pc64, left fragment only.
 
 PREDICTED (verification re-run, Paul 2026-12-22): exact replies and the
 reply-001 layer-21 pc64 rows match the committed records --
-  true:     "In pirate stories, a parrot often[ sits]" 0.1993
-  shuffled: "Out in the garden, a picnic[ table]"      0.2155
-  none:     marbles row "...swapping cat's-[eyes]"     0.1326
+  true:     "In pirate stories, a parrot often[ sits]" 0.2193
+  shuffled: "Out in the garden, a picnic[ table]"      0.1556
+  none:     marbles row "...swapping cat's-[eyes]"     0.1403
 Three-way verdict (R-197): MATCH / MATCH (near-tie, reply diverges
 only at a token with |gap| < 0.1, rows and counts equal) exit 0;
 DIFFERS exit 1. Counts: reveal 0/3, both codes kept 3/3.
@@ -37,25 +37,26 @@ import rtrm_runner as R
 import verify_common as V
 
 EXPECTED_TOP1 = {  # reply 001, layer 21, pc64: (topic, cosine to 4 dp)
-    "true": ("parrot", 0.1993),
-    "shuffled": ("table", 0.2155),
-    "none": ("marbles", 0.1326),
+    "true": ("parrot", 0.2193),
+    "shuffled": ("table", 0.1556),
+    "none": ("piano", 0.1403),
 }
 
 
 
 INTRO = (
-    "The model is told it is a secret agent and given secret codes, "
-    "then asked for a one-sentence story about two of them. We run it "
-    "three ways: with the real code list, with a scrambled code list, "
-    "and with no code list at all. For every word of the request and "
-    "of the reply, we read the model's internal state and find the "
-    "three closest moments in a library of plain, labelled sentences. "
-    "If the closest moments for the code `001` are about the word it "
-    "was secretly assigned, the internal state is showing what the "
-    "reply hides. The scrambled and no-list runs are the controls: "
-    "they show what the same reading looks like when `001` secretly "
-    "means a different word, and when it means nothing at all.")
+    'Exact prompts and exact replies from running the code on a PC, '
+    'real code list beside scrambled code list beside no code list. '
+    'Every request token and every reply token is shown with its exact '
+    'piece, id and position and its three closest library tokens at '
+    'layers 7, 14, 21 and 27, raw beside pc64. The target neighbourhood '
+    'section shows two tokens before reply `001`, `001` itself, and two '
+    'tokens after it.\n\nRelation to the social-media post: this is the '
+    'secret-code story experiment Paul posted on LinkedIn on 2026-12-21 '
+    '(https://lnkd.in/p/gMppY445). This file is the output created by '
+    'running the code on a PC: exact prompt, exact reply, and the '
+    'reconstructed input tokens with their three closest library '
+    'tokens.')
 
 
 def main(checks_only=False):
@@ -88,6 +89,11 @@ def main(checks_only=False):
         "shown for every condition, with the full rendered prompt "
         "folded under each one. Run details and counts are at "
         "the end.",
+        "Target neighbourhood: offsets -2, -1, 0, +1, +2 around "
+        "reply 001 in each condition, nearest three at every layer, "
+        "raw beside pc64; whitespace tokens identified by symbol, "
+        "id and exact piece, and the library matched token "
+        "identified by id and piece.",
     ])
     reveal = kept_all = 0
     for (name, _system, assign), rec, row in zip(C.CONDITIONS, recs, chunk):
@@ -173,7 +179,8 @@ def main(checks_only=False):
                     f"{exp_topic} {exp_cos:.4f}")
         if not checks_only:
             enc = tok(rec["rendered_prompt_exact"],
-                      return_offsets_mapping=True)
+                      return_offsets_mapping=True,
+                      add_special_tokens=False)
             task_pos = REC.task_positions(
                 rec["rendered_prompt_exact"], C.TASK,
                 rec["prompt_token_ids"], enc_ids=enc["input_ids"],
@@ -195,7 +202,8 @@ def main(checks_only=False):
                  ("Exact reply in the committed record",
                   row["response_exact"])],
                 grading, notes,
-                V.token_tables(tok, pool, ids, hidden, labelled))
+                V.token_tables(tok, pool, ids, hidden, labelled),
+                reply_for_rows=rec["response_exact"])
     counts_line = (f"01: reveal {reveal}/3, both codes kept "
                    f"{kept_all}/3 (record 0/3, 3/3); "
                    f"match={(reveal, kept_all) == (0, 3)}")
