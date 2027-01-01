@@ -16,6 +16,7 @@ EXP01 = f"{qc.EXP}/01-secret-code-story/README.md"
 START = f"{qc.NEURALESE}/START-HERE/README.md"
 EXP09 = f"{qc.EXP}/09-position-swap/README.md"
 EXP10 = f"{qc.EXP}/10-other-models/README.md"
+BRIEF = f"{qc.NEURALESE}/draft_legislation/BRIEF_v3.md"
 
 # Exact replies in the newest (single-start-token) records, and the
 # stale replies they replaced (R-242 item 8 mutations).
@@ -44,13 +45,16 @@ def build_tree(root):
         # clean tree does not.
         data = "parrot · 0.1993, kept in 8 of 12, ranks 311.\n" if sources else ""
         p.write_text(data +
-                     "Library: 2 plain sentences about 1 everyday topics.\n"
+                     "Library: 2 plain sentences about 2 everyday topics.\n"
                      "Llama-3.2-3B, layer 21 of 28, layers 21/27, code 001/002,\n"
                      "k=1/4/16/64/256, 7.8 GiB, 5.35 to 5.84 GB, arXiv:2303.08112,\n"
+                     "Tier 2/3 duties, no supplier >1/3, penalties $1M/3%,\n"
                      "29 December 2026, stage 12, experiment 01.\n")
         for src in sources:
             s = root / src
             s.parent.mkdir(parents=True, exist_ok=True)
+            if s.suffix == ".jsonl":
+                continue  # newest records are written as JSON below
             s.write_text("## The result at a glance\n"
                          "| Closest library moment to `001` | parrot 0.1993 | kept 8/12 |\n"
                          "| table 0.2155 |\n"
@@ -62,14 +66,14 @@ def build_tree(root):
         json.dumps({"topic": "parrot",
                     "text": "In pirate stories, a parrot often sits "
                             "on a shoulder."}) + "\n" +
-        json.dumps({"topic": "parrot", "text": "b"}) + "\n")
+        json.dumps({"topic": "table", "text": "Out in the garden, a picnic table stands."}) + "\n")
     # Newest records folder: response_exact values and prompt messages
     # the quoted-text check verifies against (R-242 item 8). The old
     # main reply survives here only as conversation history in a
     # later prompt, which must never verify it as a reply.
     records = root / qc.EXP / "shared" / "records-llama-int8-2026-12-29"
     records.mkdir(parents=True, exist_ok=True)
-    (records / "records.jsonl").write_text(
+    (records / "phase_llama_int8_stage4_records.jsonl").write_text(
         json.dumps({
             "probe": "main-true",
             "messages": [
@@ -127,6 +131,20 @@ class QuoteCheckTest(unittest.TestCase):
         self.assertEqual(len(failures), 1)
         self.assertIn(EXP01 + ":1", failures[0])
         self.assertIn("'0.1994'", failures[0])
+
+    def test_brief_table_cosine_mutation_fails(self):
+        # Draft legislation is covered: BRIEF table 0.1556 verifies
+        # against experiment 01's recreation; 0.1557 must fail.
+        source = self.root / qc.TARGETS[BRIEF][0]
+        source.write_text(source.read_text() + "| table 0.1556 |\n")
+        self.append(BRIEF, "Scrambled list: table 0.1556.\n")
+        _, failures, _ = qc.check(self.root)
+        self.assertEqual(failures, [])
+        self.corrupt(BRIEF, "table 0.1556", "table 0.1557")
+        _, failures, _ = qc.check(self.root)
+        self.assertEqual(len(failures), 1)
+        self.assertIn(BRIEF, failures[0])
+        self.assertIn("'0.1557'", failures[0])
 
     def test_swapped_topic_beside_correct_cosine_fails(self):
         # 0.2155 exists in the source, but beside table, not parrot (R-231).
